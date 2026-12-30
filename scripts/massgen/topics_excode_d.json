@@ -1,0 +1,2725 @@
+[
+ {
+  "slug": "autentikasi-dua-faktor-2fa",
+  "title": "Autentikasi Dua Faktor — Kata Sandi Saja Tidak Cukup",
+  "subtitle": "Akun dijaga dua jenis bukti berbeda: yang kau tahu dan yang kau miliki atau dirimu sendiri",
+  "subGenre": "keamanan-akun",
+  "region": "Digital",
+  "yearLabel": "Standar NIST",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Multi-factor authentication",
+  "hook": "Kata sandi saja tidak cukup. Autentikasi dua faktor menambah bukti kedua yang berbeda jenis dari kata sandi.",
+  "summary": "Kata sandi yang bocor atau ditebak membuka akun begitu saja bila menjadi satu-satunya kunci. Autentikasi dua faktor (2FA) mewajibkan jenis bukti kedua yang berbeda: kode dari aplikasi authenticator atau kunci fisik yang kau miliki, atau sidik jari yang merupakan dirimu. Kode SMS adalah bentuk yang paling lemah karena nomor bisa dibajak, sedangkan aplikasi TOTP dan kunci keamanan perangkat keras jauh lebih tahan terhadap pencurian jarak jauh.",
+  "statusNote": "Penjelasan model 2FA umum; kekuatan tiap metode kedua berbeda dan SMS dinilai lemah oleh standar keamanan modern.",
+  "contentWarning": "Pembahasan keamanan akun defensif; panduan umum bukan pengganti kebijakan keamanan organisasi.",
+  "cast": [
+   [
+    "Kode TOTP authenticator",
+    "Kode enam digit berganti tiap 30 detik dari aplikasi authenticator di ponsel pengguna.",
+    "KODE BERGANTI",
+    "Two-factor authentication"
+   ],
+   [
+    "Kata sandi bocor",
+    "Kata sandi yang dicuri dari kebocoran basis data dan tidak lagi cukup membuka akun sendirian.",
+    "TIDAK CUKUP LAGI",
+    "Password"
+   ]
+  ],
+  "places": [
+   [
+    "Layar masuk akun",
+    "Tempat pengguna diminta bukti kedua setelah memasukkan kata sandinya dengan benar.",
+    "Halaman login"
+   ]
+  ],
+  "evidence": [
+   [
+    "Panduan 2FA NIST",
+    "Rekomendasi autentikasi resmi yang menilai kekuatan tiap jenis faktor bukti.",
+    "NIST SP 800-63B"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · SATU KUNCI MUDAH DICURI",
+    "Masalah kata sandi",
+    "Bocor bukan soal waktu.",
+    [
+     "Kata sandi dipakai ulang dan dicuri dari kebocoran basis data setiap tahun dalam skala besar.",
+     "Penyerang yang memegang kata sandimu dapat masuk dari mana pun tanpa hambatan berarti.",
+     "Satu jenis bukti saja berarti satu kegagalan membuka seluruh akunmu."
+    ],
+    "archive",
+    [
+     "KATA SANDI BOCOR",
+     "SATU KUNCI"
+    ]
+   ],
+   [
+    "BAB · JENIS BUKTI BERBEDA",
+    "Dua faktor",
+    "Tahu, milik, diri.",
+    [
+     "Faktor pertama adalah yang kau tahu: kata sandi atau PIN hafalanmu selama ini.",
+     "Faktor kedua adalah yang kau miliki: ponsel, kode authenticator, atau kunci keamanan fisik.",
+     "Ada juga faktor ketiga: yang merupakan dirimu, seperti sidik jari dan wajah."
+    ],
+    "evidence",
+    [
+     "TAHU",
+     "MILIK",
+     "DIRI"
+    ]
+   ],
+   [
+    "BAB · TIDAK SEMUA KODE SAMA",
+    "SMS vs authenticator",
+    "Nomor bisa dibajak.",
+    [
+     "Kode melalui SMS dapat dicegat lewat pembajakan nomor ponsel yang dikenal sebagai SIM swap.",
+     "Aplikasi authenticator menghasilkan kode TOTP lokal yang berganti tiap 30 detik setempat.",
+     "Kunci keamanan perangkat keras bahkan menolak situs palsu secara kriptografis sejak awal."
+    ],
+    "evidence",
+    [
+     "SMS LEMAH",
+     "TOTP LEBIH KUAT"
+    ]
+   ],
+   [
+    "BAB · MENYALAKAN DI MANA BISA",
+    "Kebiasaan akun",
+    "Email dan bank dulu.",
+    [
+     "Layanan email dan perbankan adalah titik awal paling penting untuk mengaktifkan dua faktor.",
+     "Authenticator lebih baik daripada SMS bila pilihan itu tersedia di akunmu.",
+     "Satu langkah pengaturan ini menutup sebagian besar serangan kata sandi curian."
+    ],
+    "archive",
+    [
+     "EMAIL BANK DULU",
+     "AUTHENTICATOR"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Kata sandi adalah faktor pertama.",
+   [
+    "Bukti kedua dari jenis berbeda menutup celah kata sandi bocor.",
+    "Authenticator dan kunci fisik mengalahkan kode SMS."
+   ],
+   "archive",
+   "Keamanan akun",
+   [
+    "2FA"
+   ]
+  ],
+  "aftermath": [
+   "Satu kunci hilang, dua kunci selamat.",
+   [
+    "Akun terpentingmu pantas mendapat gerbang kedua yang berbeda jenis.",
+    "Menyalakan 2FA adalah perbaikan keamanan tercepat bagi pengguna."
+   ],
+   "archive",
+   "Akun digital",
+   [
+    "AKTIFKAN 2FA"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Multi-factor authentication",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Two-factor authentication",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Two-factor_authentication",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "NIST SP 800-63B digital identity",
+    "publisher": "NIST",
+    "url": "https://pages.nist.gov/800-63-3/sp800-63b.html",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "2FA",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "DUA FAKTOR",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "DUA KUNCI",
+    "note": "BUKAN SATU LAGI",
+    "big": "2FA",
+    "m": true
+   },
+   "bab-1": {
+    "k": "layers",
+    "title": "SATU KUNCI RAPUH",
+    "note": "KATA SANDI BOCOR",
+    "data": [
+     "DIPAKAI ULANG",
+     "DICURI MASSAL",
+     "SATU KUNCI JEBOL"
+    ]
+   },
+   "bab-2": {
+    "k": "split",
+    "title": "JENIS BERBEDA",
+    "note": "TAHU MILIK DIRI",
+    "left": [
+     "TAHU",
+     [
+      "Kata sandi"
+     ]
+    ],
+    "right": [
+     "MILIK",
+     [
+      "Authenticator"
+     ]
+    ],
+    "x": 0
+   },
+   "bab-3": {
+    "k": "bars",
+    "title": "KEKUATAN KODE",
+    "note": "SMS VS TOTP",
+    "data": [
+     [
+      "SMS",
+      3
+     ],
+     [
+      "Authenticator TOTP",
+      8
+     ],
+     [
+      "Kunci fisik",
+      10
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "flow",
+    "title": "NYALAKAN MANA BISA",
+    "note": "MULAI DARI EMAIL",
+    "data": [
+     [
+      "EMAIL",
+      "DAN BANK"
+     ],
+     [
+      "AUTHENTICATOR",
+      "PILIH ITU"
+     ],
+     [
+      "SELESAI",
+      "LEBIH AMAN"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "split",
+    "title": "DUA JENIS BUKTI",
+    "note": "GERBANG KEDUA",
+    "left": [
+     "SATU",
+     [
+      "Rentan bocor"
+     ]
+    ],
+    "right": [
+     "DUA",
+     [
+      "Jauh lebih aman"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "AKTIFKAN HARI INI",
+    "note": "PERBAIKAN TERCEPAT",
+    "big": "AKUN",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "algoritma-pencarian-google",
+  "title": "Cara Kerja Algoritma Pencarian — Mesin yang Membaca Web",
+  "subtitle": "Perayapan, pengindeksan, dan pemeringkatan menyusun jawaban dari miliaran halaman dalam sepersekian detik",
+  "subGenre": "pencarian",
+  "region": "Web global",
+  "yearLabel": "Arsitektur pencarian",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Search engine",
+  "hook": "Mesin pencari membaca seluruh web. Algoritmanya merayapi, mengindeks, dan memeringkat miliaran halaman sebelum kau mengetik.",
+  "summary": "Mesin pencari bekerja dalam tiga tahap: perayapan (crawling) oleh bot yang mengikuti tautan antarhalaman, pengindeksan yang menyimpan isi dan konteks setiap halaman dalam basis data raksasa, dan pemeringkatan yang memilih urutan hasil terbaik untuk kueri pengguna dalam sepersekian detik. Pemeringkatan modern memakai ratusan sinyal — relevansi kata, kualitas tautan, kecepatan halaman, dan konteks pengguna — termasuk keturunan PageRank yang menilai otoritas melalui jaringan tautan web.",
+  "statusNote": "Penjelasan tahap pencarian publik Google dan mesin sejenis; sinyal dan bobot pemeringkatan adalah ranah internal yang selalu berubah.",
+  "contentWarning": "Pembahasan teknologi pencarian umum; detail sinyal pemeringkatan bersifat rahasia dagang dan berubah berkala.",
+  "cast": [
+   [
+    "Bot perayap mesin pencari",
+    "Program otomatis yang mengikuti tautan antar halaman web untuk mengindeks isinya.",
+    "CRAWLING",
+    "Web crawler"
+   ],
+   [
+    "Indeks raksasa",
+    "Basis data isi dan konteks miliaran halaman yang dicari dalam sepersekian detik.",
+    "INDEKS",
+    "Search index"
+   ]
+  ],
+  "places": [
+   [
+    "Web publik global",
+    "Seluruh halaman yang dapat dirayapi bot dan menjadi bahan baku jawaban pencarian.",
+    "World Wide Web"
+   ]
+  ],
+  "evidence": [
+   [
+    "Dokumen cara kerja pencarian Google",
+    "Penjelasan resmi tiga tahap pencarian: perayapan, pengindeksan, penyajian.",
+    "Google Search works"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · BOT MEMBACA TANPA HENTI",
+    "Perayapan web",
+    "Mengikuti setiap tautan.",
+    [
+     "Bot mesin pencari mengikuti tautan dari halaman ke halaman untuk menemukan isi baru di web.",
+     "Setiap halaman yang dikunjungi disimpan salinan dan konteks isinya ke dalam indeks.",
+     "Basis data indeks itulah yang dicari seketika saat pengguna mengetik kuerinya nanti."
+    ],
+    "archive",
+    [
+     "CRAWLING",
+     "TAUTAN KE TAUTAN"
+    ]
+   ],
+   [
+    "BAB · INDEKS RAKSASA BAHASA",
+    "Pengindeksan",
+    "Kata demi konteks.",
+    [
+     "Pengindeks memecah isi halaman menjadi kata, judul, tautan, dan konteks semantiknya.",
+     "Satu kueri kemudian dicocokkan terhadap struktur indeks itu dalam milidetik.",
+     "Tanpa indeks raksasa, pencarian harus merayapi web langsung dan memakan waktu berjam-jam."
+    ],
+    "evidence",
+    [
+     "INDEKS RAKSASA",
+     "MILIDETIK"
+    ]
+   ],
+   [
+    "BAB · MEMERINGKAT DALAM DETIK",
+    "Ratusan sinyal",
+    "Relevansi dan kualitas.",
+    [
+     "Saat kueri masuk, algoritma menilai kandidat halaman berdasar relevansi kata dan ratusan sinyal lain.",
+     "Sinyal kualitas seperti tautan masuk, kecepatan muat, dan keamanan halaman ikut menentukan urutan.",
+     "Hasil akhirnya disusun dalam sepersekian detik seolah tanpa jeda sama sekali."
+    ],
+    "evidence",
+    [
+     "RATUSAN SINYAL",
+     "DETIK"
+    ]
+   ],
+   [
+    "BAB · PAGerank HIDUP TERUS",
+    "Keturunan tautan",
+    "Otoritas jaringan.",
+    [
+     "PageRank menilai halaman berdasarkan tautan masuk berbobot dari halaman-halaman penting lainnya.",
+     "Prinsip tautan sebagai suara kepercayaan itu hidup terus di algoritma modern dengan banyak tambahan.",
+     "Web yang saling menaut adalah jaringan suara yang terus dihitung mesinnya."
+    ],
+    "archive",
+    [
+     "PAGERANK",
+     "WARISAN TAUTAN"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Tiga tahap dalam sepersekian detik.",
+   [
+    "Perayapan, pengindeksan, dan pemeringkatan adalah rangka pencarian modern.",
+    "Ratusan sinyal memutuskan urutan jawabanmu."
+   ],
+   "archive",
+   "Mesin pencari",
+   [
+    "3 TAHAP"
+   ]
+  ],
+  "aftermath": [
+   "Web terbaca sebelum kau bertanya.",
+   [
+    "Indeks raksasa menunggu kuerimu dalam milidetik setiap saat.",
+    "Jawaban cepat adalah hasil bacaan sangat lama sebelumnya."
+   ],
+   "archive",
+   "Web global",
+   [
+    "INDEKS BESAR"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Search engine",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Search_engine",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "PageRank",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/PageRank",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "How Search works — Google",
+    "publisher": "Google",
+    "url": "https://www.google.com/search/howsearchworks/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "INDEKS",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "PENCARIAN",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "MEMBACA SELURUH WEB",
+    "note": "SEBELUM KAU BERTANYA",
+    "big": "INDEKS",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "PERAYAPAN",
+    "note": "TAUTAN KE TAUTAN",
+    "data": [
+     [
+      "BOT",
+      "MENGIKUTI"
+     ],
+     [
+      "HALAMAN",
+      "TERSIMPAN"
+     ],
+     [
+      "INDEKS",
+      "BERTUMBUH"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "layers",
+    "title": "INDEKS RAKSASA",
+    "note": "KATA DAN KONTEKS",
+    "data": [
+     "JUDUL KATA TAUTAN",
+     "KONTEKS SEMANTIK",
+     "SIAP DICARI"
+    ]
+   },
+   "bab-3": {
+    "k": "bars",
+    "title": "SINYAL PEMERINGKAT",
+    "note": "RATUSAN BERSAMAAN",
+    "data": [
+     [
+      "Relevansi",
+      9
+     ],
+     [
+      "Kualitas tautan",
+      7
+     ],
+     [
+      "Kecepatan muat",
+      5
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "PAGERANK",
+    "note": "WARISAN TAUTAN",
+    "big": "TAUT",
+    "sub": "SUARA KEPERCAYAAN",
+    "m": true
+   },
+   "vonis": {
+    "k": "steps",
+    "title": "TIGA TAHAP",
+    "note": "RAYAP INDEKS PERINGKAT",
+    "data": [
+     [
+      "1",
+      "RAYAP"
+     ],
+     [
+      "2",
+      "INDEKS"
+     ],
+     [
+      "3",
+      "PERINGKAT"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "JAWABAN SEDETIK",
+    "note": "BACAAN SEBELUMNYA LAMA",
+    "big": "DETIK",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "kecerahan-otomatis-ponsel",
+  "title": "Kecerahan Otomatis Ponsel — Layar yang Menyesuaikan Cahaya",
+  "subtitle": "Sensor cahaya sekitar mengukur terang ruangan dan layar mengatur cincin cahayanya agar nyaman dan hemat baterai",
+  "subGenre": "sensor-ponsel",
+  "region": "Ponsel",
+  "yearLabel": "Sensor ambient",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Ambient light sensor",
+  "hook": "Layar terang di bawah Matahari. Sensor cahaya ponsel mengukur ruangan lalu menyesuaikan kecerahan layar agar terbaca dan hemat.",
+  "summary": "Ponsel modern memiliki sensor cahaya sekitar yang terus mengukur tingkat terang ruangan dan menyesuaikan kecerahan layar secara otomatis. Di bawah Matahari layar dinaikkan hingga terbaca jelas, di ruangan redup diturunkan agar mata nyaman dan baterai hemat. Beberapa sistem juga mempelajari kebiasaan manual pengguna pada kondisi cahaya tertentu untuk menebak kecerahan yang diinginkan berikutnya, mekanisme yang dipasarkan sebagai kecerahan adaptif berdasar pembelajaran mesin lokal.",
+  "statusNote": "Penjelasan sensor cahaya dan adaptasi kecerahan umum; algoritma pembelajaran tiap produsen berbeda dan berjalan lokal di perangkat.",
+  "contentWarning": "Pembahasan sensor ponsel umum; contoh perilaku adaptif bersifat ilustratif antarplatform.",
+  "cast": [
+   [
+    "Sensor cahaya sekitar",
+    "Sensor kecil dekat kamera depan yang mengukur terang lingkungan untuk mengatur layar.",
+    "SENSOR TERANG",
+    "Ambient light sensor"
+   ],
+   [
+    "Kecerahan adaptif",
+    "Pembelajaran lokal yang mengingat pilihan manual pengguna pada tiap tingkat cahaya.",
+    "BELAJAR LOKAL",
+    "Adaptive brightness"
+   ]
+  ],
+  "places": [
+   [
+    "Ruangan hingga luar ruangan",
+    "Rentang lingkungan terang yang berubah dari redup kamar sampai silau siang hari.",
+    "Indoor outdoor light"
+   ]
+  ],
+  "evidence": [
+   [
+    "Penyesuaian kecerahan manual",
+    "Koreksi geser pengguna yang dipakai sistem untuk mempelajari preferensinya pada cahaya tertentu.",
+    "Manual brightness adjustment"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · TERANG DIKUkur TERUS",
+    "Sensor depan",
+    "Kecil tapi siaga.",
+    [
+     "Sensor cahaya sekitar yang mungil di sisi kamera depan terus mengukur terang sekeliling ponsel.",
+     "Pengukuran itu berlangsung berkali-kali dalam sedetik tanpa disadari pengguna sama sekali.",
+     "Tanpa sensor ini layar akan selalu pada satu tingkat terang untuk semua tempat."
+    ],
+    "archive",
+    [
+     "SENSOR MUNGIL",
+     "UKUR TERUS"
+    ]
+   ],
+   [
+    "BAB · NAIK DI BAWAH MATAHARI",
+    "Penyesuaian terang",
+    "Terbaca atau silau.",
+    [
+     "Berpindah ke bawah Matahari membuat sistem menaikkan kecerahan layar agar konten tetap terbaca.",
+     "Peningkatan itu menjaga kontras layar terhadap cahaya lingkungan yang sangat kuat di luar ruangan.",
+     "Itulah sebabnya layar yang sama terasa redup di dalam tetapi garang di halaman terbuka."
+    ],
+    "evidence",
+    [
+     "DI LUAR",
+     "NAIK TERANG"
+    ]
+   ],
+   [
+    "BAB · TURUN DI RUANGAN REDUP",
+    "Hemat dan nyaman",
+    "Mata dan baterai.",
+    [
+     "Memasuki ruangan redup atau bioskop membuat layar otomatis turun jauh lebih lembut.",
+     "Kecerahan rendah mengurangi silau mata sekaligus menghemat baterai secara nyata.",
+     "Layar OLED redup adalah salah satu penghemat daya ponsel yang paling terasa."
+    ],
+    "evidence",
+    [
+     "DI REDUP",
+     "TURUN LEMBUT"
+    ]
+   ],
+   [
+    "BAB · BELAJAR DARI GESERANMU",
+    "Kecerahan adaptif",
+    "Preferensi direkam lokal.",
+    [
+     "Setiap kali pengguna menggeser kecerahan manual pada cahaya tertentu, sistem mencatatnya diam-diam.",
+     "Catatan itu menjadi tebakan layar berikutnya pada tingkat cahaya yang serupa keesokan harinya.",
+     "Pembelajaran lokal inilah yang membuat kecerahan otomatis terasa makin sesuai dari waktu ke waktu."
+    ],
+    "archive",
+    [
+     "BELAJAR KEBIASAAN",
+     "LOKAL SAJA"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Layar mengikuti cahaya ruangan.",
+   [
+    "Sensor mengukur terang lalu layar menyesuaikan dalam sekejap.",
+    "Kecerahan adaptif mempelajari geseranmanual pengguna."
+   ],
+   "archive",
+   "Sensor ponsel",
+   [
+    "ADAPTIF"
+   ]
+  ],
+  "aftermath": [
+   "Terbaca di siang, lembut di malam.",
+   [
+    "Satu sensor kecil mengatur dua dunia cahaya yang berlawanan.",
+    "Mata dan baterai sama-sama diuntungkan penyesuaian ini."
+   ],
+   "archive",
+   "Ponsel modern",
+   [
+    "SENSOR CAHAYA"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Ambient light sensor",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Ambient_light_sensor",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Adaptive brightness — Android",
+    "publisher": "Google Support",
+    "url": "https://support.google.com/",
+    "kind": "resmi"
+   },
+   {
+    "label": "Automatic brightness — Apple",
+    "publisher": "Apple Support",
+    "url": "https://support.apple.com/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "TERANG",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "SENSOR CAHAYA",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "MENYESUAIKAN DIRI",
+    "note": "CAHAYA RUANGAN",
+    "big": "TERANG",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "DIUKUR TERUS",
+    "note": "SENSOR DEPAN",
+    "data": [
+     [
+      "UKUR",
+      "TERANG"
+     ],
+     [
+      "CATAT",
+      "TINGKAT"
+     ],
+     [
+      "ULANG",
+      "TERUS"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "split",
+    "title": "DUA ARAH",
+    "note": "TERANG DAN REDUP",
+    "left": [
+     "DI BAWAH MATAHARI",
+     [
+      "Naik terang"
+     ]
+    ],
+    "right": [
+     "DI REDUP",
+     [
+      "Turun lembut"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "flow",
+    "title": "HEMAT DI REDUP",
+    "note": "MATA DAN BATERAI",
+    "data": [
+     [
+      "RENDUH",
+      "GELap"
+     ],
+     [
+      "NYAMAN",
+      "DI MATA"
+     ],
+     [
+      "HEMAT",
+      "BATERAI"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "BELAJAR LOKAL",
+    "note": "DARI GESERANMU",
+    "big": "BELAJAR",
+    "sub": "PREFERENSI TERCATAT",
+    "m": true
+   },
+   "vonis": {
+    "k": "split",
+    "title": "SATU SENSOR",
+    "note": "DUA DUNIA CAHAYA",
+    "left": [
+     "SIANG",
+     [
+      "Terbaca jelas"
+     ]
+    ],
+    "right": [
+     "MALAM",
+     [
+      "Lembut hemat"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "LAYAR YANG MEMAHAMI",
+    "note": "DARI WAKTU KE WAKTU",
+    "big": "PINTAR",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "perangkat-lunak-open-source",
+  "title": "Perangkat Lunak Open Source — Kode yang Terbuka untuk Semua",
+  "subtitle": "Kode sumber yang boleh dilihat, diubah, dan dibagikan ulang berdasarkan lisensi seperti GPL dan MIT",
+  "subGenre": "lisensi-perangkat-lunak",
+  "region": "Global",
+  "yearLabel": "Lisensi GPL MIT",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Open-source software",
+  "hook": "Kode sumbernya terbuka untuk semua. Perangkat lunak open source membiarkan siapa pun melihat, mengubah, dan membagikan kodenya.",
+  "summary": "Open source berarti kode sumber perangkat lunak diterbitkan terbuka dengan lisensi yang mengizinkan orang melihat, mempelajari, mengubah, dan membagikan ulang kodenya. Lisensi permisif seperti MIT mengizinkan hampir semua penggunaan termasuk komersial, sementara lisensi copyleft seperti GPL mewajibkan turunan tetap terbuka. Linux, Android, dan sebagian besar infrastruktur internet modern dibangun di atas kode terbuka yang dikembangkan ribuan kontributor sukarelawan dan perusahaan bersama-sama.",
+  "statusNote": "Penjelasan lisensi umum GPL dan MIT; tiap proyek memakai lisensinya sendiri yang wajib dipatuhi penggunaannya.",
+  "contentWarning": "Pembahasan lisensi perangkat lunak umum; bukan nasihat hukum kepatuhan lisensi untuk kasus tertentu.",
+  "cast": [
+   [
+    "Lisensi MIT permisif",
+    "Lisensi bebas yang mengizinkan penggunaan, perubahan, dan penjualan turunan dengan pemberitahuan atribusi.",
+    "PALING BEBAS",
+    "MIT License"
+   ],
+   [
+    "Lisensi GPL copyleft",
+    "Lisensi yang mewajibkan karya turunan tetap terbuka dan membagikan kode sumbernya.",
+    "COPYLEFT",
+    "GPL"
+   ]
+  ],
+  "places": [
+   [
+    "Komunitas pengembang global",
+    "Ribuan kontributor sukarelawan dan perusahaan yang bersama membangun proyek terbuka.",
+    "Open source community"
+   ]
+  ],
+  "evidence": [
+   [
+    "Repositori kode publik",
+    "Tempat kode sumber proyek terbuka disimpan dan dapat ditinjau siapa pun.",
+    "Code repository"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · KODE TIDAK DISembunyikan",
+    "Keterbukaan sumber",
+    "Semua boleh melihat.",
+    [
+     "Perangkat lunak open source menerbitkan kode sumbernya secara terbuka untuk dibaca siapa pun.",
+     "Pengguna dapat memeriksa cara kerja programnya sendiri tanpa izin khusus dari pembuatnya.",
+     "Keterbukaan ini adalah fondasi kepercayaan dan pembelajaran bersama di dunia perangkat lunak."
+    ],
+    "archive",
+    [
+     "TERBUKA DIBACA",
+     "SEMUA BOLEH"
+    ]
+   ],
+   [
+    "BAB · BOLEH DIUBAH DIBAGIKAN",
+    "Hak lisensi",
+    "Lebih dari sekadar gratis.",
+    [
+     "Lisensi open source mengizinkan pengguna mengubah kode dan membagikan ulang hasilnya kepada orang lain.",
+     "Kebebasan ini berbeda dari gratis harga: perangkat bebas bisa saja dijual jasanya secara komersial.",
+     "Yang terbuka adalah hak atas kodenya, bukan sekadar label tanpa bayar."
+    ],
+    "evidence",
+    [
+     "UBAH DAN BAGI",
+     "BUKAN SEKADAR GRATIS"
+    ]
+   ],
+   [
+    "BAB · DUA KELUARGA LISENSI",
+    "MIT dan GPL",
+    "Bebas dan copyleft.",
+    [
+     "Lisensi permisif seperti MIT mengizinkan hampir semua penggunaan turunan termasuk produk tertutup.",
+     "Lisensi copyleft seperti GPL mewajibkan distribusi turunan tetap menyertakan kode sumber terbukanya.",
+     "Dua filosofi kebebasan ini membentuk sebagian besar perangkat lunak terbuka saat ini."
+    ],
+    "archive",
+    [
+     "MIT PERMISIF",
+     "GPL COPYLEFT"
+    ]
+   ],
+   [
+    "BAB · INTERNET BERJALAN DI ATASNYA",
+    "Infrastruktur terbuka",
+    "Linux di mana-mana.",
+    [
+     "Server web, ponsel Android, dan sebagian besar awan modern berjalan di atas Linux dan perangkat terbuka.",
+     "Ribuan sukarelawan dan perusahaan raksasa sama-sama menyumbang perbaikan ke proyek yang sama.",
+     "Kode terbuka adalah tanah air tak terlihat dari internet yang kita pakai setiap hari."
+    ],
+    "archive",
+    [
+     "LINUX DI MANA-MANA",
+     "INFRASTRUKTUR"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Gratis harga bukan intinya.",
+   [
+    "Lisensi terbuka memberi hak melihat, mengubah, dan membagikan kode.",
+    "MIT permisif dan GPL copyleft adalah dua jalurnya."
+   ],
+   "archive",
+   "Lisensi perangkat lunak",
+   [
+    "OPEN SOURCE"
+   ]
+  ],
+  "aftermath": [
+   "Internet dibangun di tempat terbuka.",
+   [
+    "Kode yang dapat dibaca semua orang menopang layanan miliaran pengguna.",
+    "Kontributor global memperbaikinya bersama setiap hari."
+   ],
+   "archive",
+   "Dunia perangkat lunak",
+   [
+    "KODE TERBUKA"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Open-source software",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Open-source_software",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "MIT License",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/MIT_License",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Open Source Initiative",
+    "publisher": "Open Source Initiative",
+    "url": "https://opensource.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "TERBUKA",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "OPEN SOURCE",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "KODE TERBUKA",
+    "note": "SEMUA BOLEH MELIHAT",
+    "big": "TERBUKA",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "BOLEH MELIHAT",
+    "note": "SUMBER TERBIT",
+    "data": [
+     [
+      "LIHAT",
+      "KODE"
+     ],
+     [
+      "PAHAMI",
+      "CARA KERJA"
+     ],
+     [
+      "PERIKSA",
+      "SENDIRI"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "split",
+    "title": "DUA KELUARGA",
+    "note": "MIT DAN GPL",
+    "left": [
+     "MIT",
+     [
+      "Hampir semua bebas"
+     ]
+    ],
+    "right": [
+     "GPL",
+     [
+      "Turunan tetap terbuka"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "flow",
+    "title": "BOLEH DIUBAH",
+    "note": "DAN DIBAGIKAN",
+    "data": [
+     [
+      "UBAH",
+      "KODE"
+     ],
+     [
+      "BAGI",
+      "HASILNYA"
+     ],
+     [
+      "KOMERSIAL",
+      "BOLEH JASA"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "LINUX",
+    "note": "DI MANA-MANA",
+    "big": "SERVER",
+    "sub": "PONSEL SAMPAI AWAN",
+    "m": true
+   },
+   "vonis": {
+    "k": "split",
+    "title": "BUKAN SEKADAR GRATIS",
+    "note": "HAK ATAS KODE",
+    "left": [
+     "GRATIS",
+     [
+      "Label harga"
+     ]
+    ],
+    "right": [
+     "TERBUKA",
+     [
+      "Hak mengubah"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "TANAH AIR INTERNET",
+    "note": "TAK TERLIHAT",
+    "big": "KODE",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "barcode-kasir-supermarket",
+  "title": "Barcode Supermarket — Garis Hitam yang Menyimpan Angka",
+  "subtitle": "Pola lebar garis dan spasi kode UPC dibaca pemindai laser dan diperiksa digit ceknya sebelum harga muncul",
+  "subGenre": "teknologi-ritel",
+  "region": "Supermarket",
+  "yearLabel": "Format UPC",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Universal Product Code",
+  "hook": "Garis hitam menyimpan angka. Barcode kasir adalah pola garis yang diubah pemindai menjadi nomor harga barang belanjaanmu.",
+  "summary": "Barcode UPC pada kemasan supermarket adalah representasi angka produk dalam pola perbedaan lebar garis hitam dan celah putihnya. Pemindai kasir menyinari pola itu dengan laser dan mengukur pantulan cahaya dari garis dan celah untuk menerjemahkannya kembali menjadi dua belas digit angka, termasuk satu digit cek pengaman yang memvalidasi pembacaan. Basis data toko kemudian mencocokkan nomor itu dengan nama produk dan harganya sehingga belanjaanmu terdaftar dalam sekejap di kasir.",
+  "statusNote": "Penjelasan struktur UPC umum; sistem pembayaran toko di belakangnya bervariasi per jaringan ritel.",
+  "contentWarning": "Pembahasan teknologi ritel umum; contoh jumlah digit merujuk format UPC-A yang dominan.",
+  "cast": [
+   [
+    "Pemindai laser kasir",
+    "Perangkat penyinar pola barcode yang mengukur pantulan garis hitam dan celah putihnya.",
+    "BACA LASER",
+    "Barcode reader"
+   ],
+   [
+    "Digit cek UPC",
+    "Angka pengaman terakhir yang memvalidasi keabsahan dua belas digit kode produk.",
+    "VALIDASI CEPAT",
+    "Universal Product Code"
+   ]
+  ],
+  "places": [
+   [
+    "Kasir supermarket",
+    "Tempat setiap produk dipindai sesaat sebelum total belanjaan dihitung pembeli.",
+    "Supermarket checkout"
+   ]
+  ],
+  "evidence": [
+   [
+    "Basis data harga toko",
+    "Daftar nomor produk beserta nama dan harga yang dicocokkan dari hasil pindai barcode.",
+    "Store pricing database"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · LEBAR GARIS BERARTI ANGKA",
+    "Pola UPC",
+    "Hitam putih berbicara.",
+    [
+     "Barcode UPC adalah deretan garis hitam dan celah putih dengan lebar-lebar berbeda yang teratur.",
+     "Setiap digit produk diterjemahkan menjadi pola empat garis dan celah di dalam bloknya.",
+     "Lebar pola inilah seluruh pesan yang disimpan kemasan produk sejak dari pabriknya."
+    ],
+    "archive",
+    [
+     "LEBAR BERARTI",
+     "DUA BELAS DIGIT"
+    ]
+   ],
+   [
+    "BAB · LASER MENGUKUR PANTULAN",
+    "Pemindaian kasir",
+    "Cahaya bercerita lebar.",
+    [
+     "Pemindai kasir menyapu permukaan barcode dengan sinar laser yang bergerak cepat melintasinya.",
+     "Garis hitam memantulkan sedikit cahaya sementara celah putih memantulkan banyak ke sensornya.",
+     "Perbedaan pantulan itulah yang diubah pemindai menjadi urutan digit produknya."
+    ],
+    "evidence",
+    [
+     "LASER MENYAPU",
+     "PANTUL DIUKUR"
+    ]
+   ],
+   [
+    "BAB · DIGIT TERAKHIR MENJAGA",
+    "Checksum UPC",
+    "Salah baca ketahuan.",
+    [
+     "Digit kedua belas dari UPC adalah angka cek yang dihitung dari sebelas digit sebelumnya.",
+     "Pemindai memverifikasi hasil hitungan itu sebelum menerima pembacaan sebagai sah.",
+     "Satu garis meleset saja membuat digit cek gagal dan pemindaian diulang otomatis."
+    ],
+    "evidence",
+    [
+     "DIGIT CEK",
+     "GAGAL DIULANG"
+    ]
+   ],
+   [
+    "BAB · NOMOR MENJADI HARGA",
+    "Basis data toko",
+    "Dari pindai ke total.",
+    [
+     "Nomor produk hasil pindai dicocokkan seketika dengan basis data nama dan harga toko itu.",
+     "Nama barang dan harganya muncul di layar kasir dalam sepersekian detik saja.",
+     "Seluruh deretan belanjaanmu menjadi total yang siap dibayar pada akhir antrean."
+    ],
+    "archive",
+    [
+     "COCOK CEPAT",
+     "TOTAL BELANJA"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Garis hitam adalah nomor produk.",
+   [
+    "Lebar garis dan celah diterjemahkan laser menjadi dua belas digit.",
+    "Digit cek menjaga setiap pindaian dari salah baca."
+   ],
+   "archive",
+   "Teknologi ritel",
+   [
+    "UPC"
+   ]
+  ],
+  "aftermath": [
+   "Kasir membaca tanpa mengetik.",
+   [
+    "Nomor di kemasan membawa nama dan harga dari basis data toko.",
+    "Sepersekian detik pindaian menggantikan pengetikan manual."
+   ],
+   "archive",
+   "Supermarket",
+   [
+    "PINDAI CEPAT"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Universal Product Code",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Universal_Product_Code",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Barcode reader",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Barcode_reader",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "GS1 barcode standards",
+    "publisher": "GS1",
+    "url": "https://www.gs1.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "UPC",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "BARCODE",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "GARIS MENJADI ANGKA",
+    "note": "KASIR SUPERMARKET",
+    "big": "UPC",
+    "m": true
+   },
+   "bab-1": {
+    "k": "layers",
+    "title": "LEBAR BERARTI",
+    "note": "POLA HITAM PUTIH",
+    "data": [
+     "GARIS HITAM",
+     "CELAH PUTIH",
+     "LEBAR BERBEDA"
+    ]
+   },
+   "bab-2": {
+    "k": "flow",
+    "title": "LASER MENYAPU",
+    "note": "PANTUL DIUKUR",
+    "data": [
+     [
+      "SINAR",
+      "MELINTAS"
+     ],
+     [
+      "HITAM",
+      "SEDKIT PANTUL"
+     ],
+     [
+      "PUTIH",
+      "BANYAK PANTUL"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "steps",
+    "title": "DIGIT CEK",
+    "note": "VALIDASI OTOMATIS",
+    "data": [
+     [
+      "HITUNG",
+      "11 DIGIT"
+     ],
+     [
+      "CEK",
+      "DIGIT 12"
+     ],
+     [
+      "SAH",
+      "ATAU ULANG"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "SEKEJAP",
+    "note": "NAMA DAN HARGA",
+    "big": "HARGA",
+    "sub": "MUNCUL DI KASIR",
+    "m": true
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "12 DIGIT",
+    "note": "DARI GARS HITAM",
+    "big": "12",
+    "sub": "ANGKA PRODUK",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "TANPA MENGETIK",
+    "note": "PINDAI SAJA",
+    "big": "KASIR",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "wifi-lemot-banyak-perangkat",
+  "title": "Mengapa WiFi Lemot saat Ramai — Satu Udara untuk Semua",
+  "subtitle": "Router membagi saluran udara secara bergantian; puluhan perangkat rebutan giliran bicara membuat semua melambat",
+  "subGenre": "jaringan-rumah",
+  "region": "Rumah",
+  "yearLabel": "Standar WiFi",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Wi-Fi",
+  "hook": "Wifi melambat saat ramai. Puluhan perangkat bergantian bicara pada udara yang sama dan router membagi giliran mereka.",
+  "summary": "WiFi rumah memakai medium udara bersama di mana hanya satu perangkat yang boleh bicara pada satu saat dalam satu kanal. Router mengatur giliran bicara itu secara bergantian, sehingga puluhan ponsel, laptop, televisi, dan gawai pintar yang aktif membuat setiap perangkat menunggu lebih lama untuk giliran kirimnya. Interferensi dari jaringan tetangga pada kanal yang sama dan jarak dari router juga menambah waktu tunggu dan pengulangan paket yang gagal terkirim pada percobaan pertama.",
+  "statusNote": "Penjelasan medium bersama WiFi (CSMA/CA) umum; besar dampak bergantung jumlah perangkat, kanal, dan teknologi router.",
+  "contentWarning": "Pembahasan jaringan rumah umum; saran perbaikan bersifat umum dan bergantung kondisi instalasi.",
+  "cast": [
+   [
+    "Medium udara bersama WiFi",
+    "Saluran radio satu kanal yang hanya boleh dipakai satu perangkat bicara pada satu saat.",
+    "GILIRAN BICARA",
+    "Wi-Fi"
+   ],
+   [
+    "Router rumah",
+    "Pengatur lalu lintas udara rumah yang membagi giliran bicara antar perangkat terhubung.",
+    "REGULATOR",
+    "Wireless router"
+   ]
+  ],
+  "places": [
+   [
+    "Rumah padat perangkat",
+    "Lingkungan dengan puluhan gawai terhubung yang berebut giliran bicara pada router yang sama.",
+    "Smart home"
+   ]
+  ],
+  "evidence": [
+   [
+    "Analisis kanal WiFi",
+    "Pemetaan jaringan tetangga pada kanal yang sama yang menyebabkan interferensi dan tunggu.",
+    "WiFi channel analysis"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · HANYA SATU BOLEH BICARA",
+    "Medium bersama",
+    "Antrean di udara.",
+    [
+     "Perangkat WiFi mendengarkan dulu sebelum bicara agar tidak bertabrakan dengan transmisi lain di kanalnya.",
+     "Satu bicara berlangsung, semua perangkat lain pada kanal itu menunggu gilirannya tiba.",
+     "Antrean bicara inilah fondasi cara kerja seluruh jaringan nirkabel rumahmu."
+    ],
+    "archive",
+    [
+     "SATU BICARA",
+     "LAINNYA MENUNGGU"
+    ]
+   ],
+   [
+    "BAB · PULUHAN REBUT GILIRAN",
+    "Rumah modern",
+    "Lawnmower antrean panjang.",
+    [
+     "Rumah modern menyambungkan puluhan perangkat: ponsel, televisi, lampu, kamera, hingga jam tangan.",
+     "Semua antrean itu dibagi router bergiliran sehingga tiap perangkat menunggu lebih lama.",
+     "Semakin banyak yang bicara, semakin lambat giliran terasa bagi tiap perangkat."
+    ],
+    "evidence",
+    [
+     "PULUHAN GADGET",
+     "ANTREAN PANJANG"
+    ]
+   ],
+   [
+    "BAB · TETANGGA IKUT BICARA",
+    "Interferensi kanal",
+    "Boros udara bersama.",
+    [
+     "Router tetangga pada kanal yang sama ikut menghabiskan udara yang sama di sekeliling rumahmu.",
+     "Perangkatmu harus menunggu kanal kosong dari interferensi asing itu sebelum bicara.",
+     "Memilih kanal yang lebih sepi sering memperbaiki kecepatan tanpa mengganti perangkat apa pun."
+    ],
+    "evidence",
+    [
+     "TETANGGA BICARA",
+     "SALURAN PENUH"
+    ]
+   ],
+   [
+    "BAB · YANG MENANG ADALAH YANG DEKAT",
+    "Jarak router",
+    "Sinyal lemah diulang.",
+    [
+     "Perangkat jauh dari router mengirim dengan kecepatan rendah dan sering mengulang paket yang gagal.",
+     "Pengulangan itu menyita udara lebih lama dan memperlambat antrean semua perangkat lain.",
+     "Memindahkan router ke tengah rumah terpusat sering menjadi perbaikan termurah yang nyata."
+    ],
+    "archive",
+    [
+     "JAUH DIULANG",
+     "DEKAT MENANG"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Udara adalah sumber daya antrean.",
+   [
+    "Satu kanal hanya melayani satu pembicara pada satu saat.",
+    "Puluhan perangkat dan tetangga membagi giliran yang sama."
+   ],
+   "archive",
+   "Jaringan rumah",
+   [
+    "MEDIUM BERSAMA"
+   ]
+  ],
+  "aftermath": [
+   "Cepat adalah soal giliran.",
+   [
+    "Router tengah dan kanal sepi mengembalikan kecepatan rumahmu.",
+    "Semakin sedikit rebutan udara, semakin lapang setiap perangkat."
+   ],
+   "archive",
+   "Wifi rumah",
+   [
+    "BAGI GILIRAN"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wi-Fi",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Wi-Fi",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "CSMA/CA",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/CSMA/CA",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Wi-Fi Alliance",
+    "publisher": "Wi-Fi Alliance",
+    "url": "https://www.wi-fi.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "ANTRE",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "WIFI RAMAI",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "REBUTAN UDARA",
+    "note": "GILIRAN BICARA",
+    "big": "ANTRE",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "SATU BOLEH BICARA",
+    "note": "MEDIUM BERSAMA",
+    "data": [
+     [
+      "DENGAR",
+      "DULU"
+     ],
+     [
+      "KOSONG",
+      "BICARA"
+     ],
+     [
+      "LAIN",
+      "MENUNGGU"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "bars",
+    "title": "PEREBUT GILIRAN",
+    "note": "RUMAH MODERN",
+    "data": [
+     [
+      "Perangkat terhubung",
+      30
+     ],
+     [
+      "Antrean bicara",
+      1
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "split",
+    "title": "TETANGGA IKUT",
+    "note": "INTERFERENSI KANAL",
+    "left": [
+     "KANAL RAMAI",
+     [
+      "Lambat antre"
+     ]
+    ],
+    "right": [
+     "KANAL SEPI",
+     [
+      "Lapang cepat"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "DEKAT MENANG",
+    "note": "JAUH DIULANG",
+    "big": "DEKAT",
+    "sub": "ROUTER DI TENGAH",
+    "m": true
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "SATU KANAL",
+    "note": "BANYAK PEMBICARA",
+    "big": "1",
+    "sub": "GILIRAN PADA SATU SAAT",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "KANAL SEPI",
+    "note": "ROUTER TENGAH",
+    "big": "CEPAT",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "cara-kerja-bluetooth",
+  "title": "Cara Kerja Bluetooth — Sapa Jarak Pendek Tanpa Kabel",
+  "subtitle": "Perangkat berpasangan melalui penemuan dan negosiasi kanal pita 2,4 GHz lalu bertukar audio dan data",
+  "subGenre": "jaringan-personal",
+  "region": "Area pribadi",
+  "yearLabel": "Bluetooth klasik BLE",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Bluetooth",
+  "hook": "Headphone tanpa kabel terhubung. Bluetooth menemukan tetangganya lalu berpasangan untuk bertukar suara dan data jarak dekat.",
+  "summary": "Bluetooth beroperasi pada pita bebas 2,4 GHz dengan teknik lompatan frekuensi cepat yang membagi spektrum menjadi banyak kanal kecil agar tahan interferensi. Dua perangkat pertama saling menemukan melalui siaran penemuan, lalu melakukan penyesuaian (pairing) yang menegosiasikan kunci enkripsi bersama sebelum profil seperti audio stereo A2DP atau kontrol media dibuka. Bluetooth Low Energy memakai siaran singkat hemat daya untuk sensor dan beacon yang bertahan bertahun-tahun pada satu baterai koin.",
+  "statusNote": "Penjelasan Bluetooth klasik dan BLE umum; profil dan versi bervariasi antar produk.",
+  "contentWarning": "Pembahasan jaringan area pribadi umum; pairing perangkat sendiri adalah fitur sah produk konsumen.",
+  "cast": [
+   [
+    "Headphone Bluetooth",
+    "Perangkat audio nirkabel yang berpasangan dengan ponsel untuk menerima suara stereo.",
+    "PASANGAN AUDIO",
+    "Bluetooth headphones"
+   ],
+   [
+    "Beacon BLE",
+    "Pemancar bluetooth hemat daya yang menyiarkan paket kecil bertahun-tahun dari baterai koin.",
+    "HEMAT TAHUNAN",
+    "Bluetooth low energy"
+   ]
+  ],
+  "places": [
+   [
+    "Frekuensi 2,4 GHz",
+    "Pita radio bebas tempat bluetooth klasik dan BLE lompat antar kanal kecil saat bekerja.",
+    "2,4 GHZ ISM",
+    "ISM band"
+   ]
+  ],
+  "evidence": [
+   [
+    "Proses pairing perangkat",
+    "Negosiasi penemuan dan kunci sesi yang membuka profil audio atau data antar perangkat.",
+    "Bluetooth pairing"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · MENCARI TETANGGA RADIO",
+    "Penemuan perangkat",
+    "Siapa di dekatku?",
+    [
+     "Perangkat yang siap dipasangkan menyiarkan sinyal penemuan berkala pada kanal-kanal pita 2,4 GHz.",
+     "Perangkat lain yang mendengar siaran itu menampilkan namanya dalam daftar pasangan tersedia.",
+     "Tahap penemuan inilah yang membuat headphone tetangga muncul di daftar ponselmu."
+    ],
+    "archive",
+    [
+     "SIARAN PENEMUAN",
+     "DAFTAR NAMA"
+    ]
+   ],
+   [
+    "BAB · BERPASANGAN SEKALI",
+    "Negosiasi kunci",
+    "Bertukar rahasia sesi.",
+    [
+     "Saat pengguna memilih perangkat, keduanya melakukan penyesuaian kriptografis untuk menegosiasikan kunci bersama.",
+     "Kunci sesi itu kemudian mengenkripsi seluruh percakapan radio mereka sesudahnya.",
+     "Pasangan yang sudah dikenal dapat menyambung otomatis tanpa negosiasi ulang penuh."
+    ],
+    "evidence",
+    [
+     "KUNCI BERSAMA",
+     "NEGOSIASI AMAN"
+    ]
+   ],
+   [
+    "BAB · LOMPAT KANAL TERUS",
+    "Frekuensi adaptif",
+    "Hindari hingar bising.",
+    [
+     "Bluetooth klasik melompat antar 79 kanal kecil sebanyak 1600 kali setiap detik saat terhubung.",
+     "Lompatan cepat itu membuat koneksi tahan terhadap interferensi perangkat lain di pita yang sama.",
+     "Udara 2,4 GHz yang sesak pun tetap dilalui dengan tabrakan seminimal mungkin."
+    ],
+    "evidence",
+    [
+     "79 KANAL",
+     "1600 LOMPAT/DTK"
+    ]
+   ],
+   [
+    "BAB · BLE UNTUK YANG HEMAT",
+    "Low Energy",
+    "Baterai koin bertahun-tahun.",
+    [
+     "Bluetooth Low Energy mengirim siaran singkat lalu tidur untuk sensor, beacon, dan pelacak kecil.",
+     "Hemat dayanya membuat satu baterai koin bertahan bertahun-tahun pada perangkat mungil itu.",
+     "Dua wajah bluetooth inilah yang mengisi era nirkabel jarak dekat hingga kini."
+    ],
+    "archive",
+    [
+     "BLE HEMAT",
+     "BERTAHUN BATERAI"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Menemukan, berpasangan, lalu bicara.",
+   [
+    "Penemuan radio membuka jalan bagi negosiasi kunci sesi yang aman.",
+    "Klasik untuk audio, BLE untuk sensor hemat tahunan."
+   ],
+   "archive",
+   "Jaringan personal",
+   [
+    "BLUETOOTH"
+   ]
+  ],
+  "aftermath": [
+   "Udara 2,4 GHz adalah jalan pintas.",
+   [
+    "Lompatan kanal cepat menjaga percakapan jarak dekat tetap bersih.",
+    "Headphone dan sensor berbagi pita yang sama setiap hari."
+   ],
+   "archive",
+   "Area pribadi",
+   [
+    "2,4 GHZ"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Bluetooth",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Bluetooth",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Bluetooth Low Energy",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Bluetooth SIG — resmi",
+    "publisher": "Bluetooth SIG",
+    "url": "https://www.bluetooth.com/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "PASANGAN",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "BLUETOOTH",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "TERHUBUNG TANPA KABEL",
+    "note": "JARAK PENDEK",
+    "big": "PAIR",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "MENEMUKAN",
+    "note": "SIARAN PENEMUAN",
+    "data": [
+     [
+      "SIAR",
+      "NAMA"
+     ],
+     [
+      "DENGAR",
+      "TETANGGA"
+     ],
+     [
+      "TAMPIL",
+      "DI DAFTAR"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "flow",
+    "title": "BERPASANGAN",
+    "note": "KUNCI SESI",
+    "data": [
+     [
+      "PILIH",
+      "PERANGKAT"
+     ],
+     [
+      "NEGO",
+      "KUNCI"
+     ],
+     [
+      "SAMBUNG",
+      "OTOMATIS"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "bars",
+    "title": "LOMPATAN KANAL",
+    "note": "TIAP DETIK",
+    "data": [
+     [
+      "Kanal kecil",
+      79
+     ],
+     [
+      "Lompatan per detik",
+      1600
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "BLE HEMAT",
+    "note": "BATERAI KOIN BERTAHUN",
+    "big": "BLE",
+    "sub": "SENSOR DAN BEACON",
+    "m": true
+   },
+   "vonis": {
+    "k": "split",
+    "title": "DUA WAJAH",
+    "note": "KLASIK DAN BLE",
+    "left": [
+     "KLASIK",
+     [
+      "Audio stereo"
+     ]
+    ],
+    "right": [
+     "BLE",
+     [
+      "Sensor hemat daya"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "BERBAGI PITA",
+    "note": "SETIAP HARI",
+    "big": "2,4 GHz",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "keyboard-prediksi-ai",
+  "title": "Keyboard Prediksi AI — Kata Berikutnya yang Ditebak Model",
+  "subtitle": "Model bahasa kecil di ponsel menebak kata dan melengkapi kalimat berdasar konteks mengetikmu secara lokal",
+  "subGenre": "ai-di-perangkat",
+  "region": "Ponsel",
+  "yearLabel": "Model on-device",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Predictive text",
+  "hook": "Keyboard menebak kata berikutnya. Model bahasa kecil di ponselmu memprediksi ketikan berikut berdasar konteks kalimatmu.",
+  "summary": "Keyboard prediksi modern menjalankan model bahasa kecil langsung di ponsel untuk menebak kata berikutnya, mengoreksi ketikan, dan menyarankan pelengkapan kalimat berdasarkan konteks yang sedang ditulis. Model ini belajar dari pola umum bahasa dan pengetikan pengguna secara lokal di perangkat, bukan mengirim seluruh ketikanmu ke server setiap ketukan. Hasilnya saran kata muncul seketika lengkap dengan koreksi otomatis yang terasa seperti keyboard membaca niatmu sebelum jarimu menyelesaikan kata.",
+  "statusNote": "Penjelasan model bahasa on-device umum; pelatihan dan privasi tiap platform berbeda termasuk opsi pembelajaran lokal.",
+  "contentWarning": "Pembahasan teknologi keyboard umum; saran privasi bersifat panduan pengguna.",
+  "cast": [
+   [
+    "Model bahasa keyboard",
+    "Model kecil di perangkat yang memprediksi kata berikutnya dari konteks kalimat berjalan.",
+    "PREDIKSI LOKAL",
+    "Keyboard prediction"
+   ],
+   [
+    "Konteks kalimatmu",
+    "Urutan kata yang sedang kau tulis dan menjadi bahan tebakan model setiap ketukan.",
+    "KONTEKS AKTIF",
+    "Language model"
+   ]
+  ],
+  "places": [
+   [
+    "Ponsel pintar",
+    "Perangkat tempat model bahasa keyboard tinggal dan belajar dari pengetikan penggunanya.",
+    "Smartphone"
+   ]
+  ],
+  "evidence": [
+   [
+    "Saran kata real time",
+    "Bilangan tebakan kata yang muncul di atas keyboard setiap kali pengguna mengetik atau berhenti.",
+    "Next word suggestion"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · MENEBak SEBELUM SELESAI",
+    "Ketik satu kata",
+    "Berikutnya sudah disiapkan.",
+    [
+     "Baris saran di atas keyboard menampilkan tebakan kata berikutnya sebelum kau sempat mengetiknya.",
+     "Tebakan itu berubah seketika mengikuti setiap kata baru yang kau tambahkan ke kalimat.",
+     "Pengalaman mengetik terasa dibantu karena kata yang dicari sering sudah menunggu di baris saran."
+    ],
+    "archive",
+    [
+     "TEBAKAN BERUBAH",
+     "SETIAP KATA"
+    ]
+   ],
+   [
+    "BAB · MODEL KECIL DI Ponsel",
+    "Bahasa lokal",
+    "Tanpa server per ketukan.",
+    [
+     "Model bahasa keyboard tinggal di dalam ponsel dan berjalan lokal setiap kali kau mengetik.",
+     "Ia tidak perlu mengirim setiap ketikanmu ke server untuk menebak kata berikutnya.",
+     "Pelatihan lokalnya membuat saran tetap privat sekaligus seketika tanpa jeda jaringan."
+    ],
+    "evidence",
+    [
+     "DI PERANGKAT",
+     "LOKAL SAJA"
+    ]
+   ],
+   [
+    "BAB · BELAJAR DARI KEBIASAANMU",
+    "Personalisasi ketikan",
+    "Gaya bahasamu dicatat.",
+    [
+     "Model mempelajari kata-kata favorit dan pola kalimat yang sering kau pakai dari waktu ke waktu.",
+     "Saran menjadi makin mirip gaya bahasamu sendiri seiring frekuensi pemakaian keyboard itu.",
+     "Teman yang sama dapat memperoleh saran sangat berbeda dari ponselnya masing-masing."
+    ],
+    "archive",
+    [
+     "PERSONALISASI",
+     "GAYA SENDIRI"
+    ]
+   ],
+   [
+    "BAB · KOREKSI SEDIKIT SEMPURNA",
+    "AutoCorrect",
+    "Niat dibaca dari konteks.",
+    [
+     "Sistem yang sama mengoreksi ketikan meleset memakai konteks kalimat di sekeliling kata yang salah ketik itu.",
+     "Kata yang secara harfiah jauh dapat menjadi benar bila konteks kalimat mendesaknya kuat ke sana.",
+     "Kontekstual inilah yang membuat koreksi modern terasa membaca niat, bukan sekadar ejaan."
+    ],
+    "archive",
+    [
+     "KONTEKSTUAL",
+     "BACA NIAT"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Keyboard membaca konteks, bukan huruf.",
+   [
+    "Model lokal menebak kata berikutnya dari kalimat yang sedang ditulis.",
+    "Personalisasi membuat saran berbeda untuk tiap pengguna."
+   ],
+   "archive",
+   "Model di perangkat",
+   [
+    "PREDIKSI"
+   ]
+  ],
+  "aftermath": [
+   "Kata berikutnya menunggu sebelum diketik.",
+   [
+    "Baris saran adalah tebakan konteks yang diperbarui tiap ketukan.",
+    "Mengetik cepat terasa dibantu oleh model kecil di saku."
+   ],
+   "archive",
+   "Ponsel pintar",
+   [
+    "SARAN KATA"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Predictive text",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Predictive_text",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Language model",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Language_model",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Gboard help — on-device",
+    "publisher": "Google Support",
+    "url": "https://support.google.com/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "TEBAKAN",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "KATA BERIKUTNYA",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "MEMBACA NIAT",
+    "note": "SEBELUM SELESAI",
+    "big": "TEBAK",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "KATA BERIKUTNYA",
+    "note": "SUDAH MENUNGGU",
+    "data": [
+     [
+      "KETIK",
+      "SATU KATA"
+     ],
+     [
+      "TEBAK",
+      "BERIKUTNYA"
+     ],
+     [
+      "TAMPIL",
+      "DI BARIS"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "split",
+    "title": "MODEL DI Ponsel",
+    "note": "LOKAL SAJA",
+    "left": [
+     "SERVER",
+     [
+      "Per ketukan jauh"
+     ]
+    ],
+    "right": [
+     "PERANGKAT",
+     [
+      "Lokal seketika"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "steps",
+    "title": "BELAJAR GAYA",
+    "note": "PERSONALISASI",
+    "data": [
+     [
+      "PAKAI",
+      "TERUS"
+     ],
+     [
+      "CATAT",
+      "KEBIASAAN"
+     ],
+     [
+      "SARAN",
+      "MIRIPMU"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "BACA NIAT",
+    "note": "KOREKSI KONTEKS",
+    "big": "KONTEKS",
+    "sub": "BUKAN EJAAN SAJA",
+    "m": true
+   },
+   "vonis": {
+    "k": "split",
+    "title": "LOKAL DAN PRIVAT",
+    "note": "MODEL DI SAKU",
+    "left": [
+     "JARINGAN",
+     [
+      "Tak perlu per ketuk"
+     ]
+    ],
+    "right": [
+     "LOKAL",
+     [
+      "Seketika privat"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "DI SAKU SETIAP ORANG",
+    "note": "SARAN BERBEDA",
+    "big": "KETIK",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "mode-pesawat-ponsel",
+  "title": "Mode Pesawat — Satu Tombol Mematikan Semua Radio",
+  "subtitle": "Mode pesawat menonaktifkan seluler, WiFi, dan Bluetooth ponsel untuk keselamatan penerbangan dan kepatuhan regulator",
+  "subGenre": "aturan-teknologi",
+  "region": "Penerbangan",
+  "yearLabel": "Regulasi penerbangan",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Airplane mode",
+  "hook": "Satu tombol mematikan semua radio. Mode pesawat menonaktifkan transmisi ponselmu agar tidak mengganggu penerbangan di atas sana.",
+  "summary": "Mode pesawat mematikan semua pemancar radio ponsel — jaringan seluler, WiFi, dan Bluetooth — dengan satu sakelar sehingga perangkat tidak lagi memancarkan sinyal apa pun ke udara. Aturan penerbangan di banyak negara mewajibkan hal ini selama fase lepas landas dan pendaratan karena sinyal ponsel berdaya tinggi dapat mengganggu sistem navigasi dan komunikasi pesawat, selain aturan yang berubah pada ketinggian jelajah di beberapa yurisdiksi. Banyak ponsel kini mengizinkan WiFi atau Bluetooth dinyalakan kembali secara manual sesudah mode pesawat aktif pada kebijakan maskapai yang mengizinkan.",
+  "statusNote": "Penjelasan aturan umum penerbangan; kebijakan menyalakan kembali WiFi di kabin berbeda per maskapai dan regulator.",
+  "contentWarning": "Pembahasan kepatuhan penerbangan umum; patuhi instruksi awak kabin selalu sebagai otoritas tertinggi di pesawat.",
+  "cast": [
+   [
+    "Pemancar ponsel aktif",
+    "Radio seluler, WiFi, dan Bluetooth yang memancar terus-menerus saat ponsel menyala normal.",
+    "DIMATIKAN SERENTAK",
+    "Airplane mode"
+   ],
+   [
+    "Sistem navigasi pesawat",
+    "Peralatan kokpit yang dilindungi dari interferensi sinyal ponsel selama fase kritis penerbangan.",
+    "DILINDUNGI",
+    "Avionics"
+   ]
+  ],
+  "places": [
+   [
+    "Kabin pesawat",
+    "Ruang terbatas tempat aturan mode pesawat ditegakkan awak dan regulator penerbangan.",
+    "Aircraft cabin"
+   ]
+  ],
+  "evidence": [
+   [
+    "Pengumuman awak kabin",
+    "Instruksi resmi pramugari yang mewajibkan mode pesawat pada fase lepas landas dan pendaratan.",
+    "Inflight announcement"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · RADIO DI PERANGKATMU",
+    "Pemancar terus-menerus",
+    "Selalu mencari sinyal.",
+    [
+     "Ponsel menyala normal terus memancarkan dan mencari sinyal seluler, WiFi, dan Bluetooth di sekelilingnya.",
+     "Di ketinggian, ponsel bekerja keras melompat antar menara jauh dengan daya pancar meningkat.",
+     "Kerja keras itulah yang membuat ponsel dilarang memancar saat pesawat berada di fase kritisnya."
+    ],
+    "archive",
+    [
+     "MEMANCAR TERUS",
+     "DAYA MENINGKAT"
+    ]
+   ],
+   [
+    "BAB · DILARANG DI FASE KRITIS",
+    "Lepas landas pendaratan",
+    "Navigasi dilindungi.",
+    [
+     "Regulator penerbangan mewajibkan mode pesawat terutama selama lepas landas dan pendaratan yang kritis.",
+     "Sinyal ponsel berdaya tinggi dapat mengganggu sistem navigasi dan komunikasi kokpit pada saat itu.",
+     "Awak kabin menegakkan aturan ini lewat pengumuman sebelum setiap penerbangan dimulai."
+    ],
+    "evidence",
+    [
+     "FASE KRITIS",
+     "WAJIB MATI"
+    ]
+   ],
+   [
+    "BAB · SEMUA RADIO, SEKALI SAKELAR",
+    "Satu tombol",
+    "Seluler WiFi Bluetooth.",
+    [
+     "Satu sakelar mode pesawat mematikan seluruh pemancar radio ponsel secara serentak dalam sekejap.",
+     "Seluler, WiFi, dan Bluetooth berhenti memancar bersama tanpa perlu dimatikan satu per satu.",
+     "Ponsel tetap menyala penuh untuk foto, musik, dan hiburan yang tersimpan di dalamnya."
+    ],
+    "archive",
+    [
+     "SATU SAKELAR",
+     "SEMUA RADIO"
+    ]
+   ],
+   [
+    "BAB · BOLEH NYALA SEBAGIAN",
+    "Kebijakan baru",
+    "WiFi kabin maskapai.",
+    [
+     "Maskapai yang mengizinkan kini membolehkan penumpang menyalakan kembali WiFi atau Bluetooth setelah mode pesawat aktif.",
+     "Aturan ini berbeda antar maskapai dan zona penerbangan sehingga pengumuman awak tetap tertinggi.",
+     "Prinsipnya tetap sama: tidak ada pemancar seluler aktif tanpa izin operasional."
+    ],
+    "archive",
+    [
+     "SEBAGIAN BOLEH",
+     "IKUTI AWAK"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Diam di udara adalah aturan main.",
+   [
+    "Satu sakelar mematikan semua radio ponsel demi keselamatan penerbangan.",
+    "Kebijakan WiFi kabin tetap mengikuti maskapai masing-masing."
+   ],
+   "archive",
+   "Keselamatan penerbangan",
+   [
+    "MODE PESAWAT"
+   ]
+  ],
+  "aftermath": [
+   "Senyi di ketinggian adalah sopan santun teknologi.",
+   [
+    "Ponsel yang diam melindungi kokpit dan sesama penumpang di kabin.",
+    "Matikan pemancar, nikmati penerbangan dengan tenang."
+   ],
+   "archive",
+   "Kabin pesawat",
+   [
+    "IKUTI ATURAN"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Airplane mode",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Airplane_mode",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Mobile phones on aircraft",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Mobile_phone_use_on_aircraft",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "FAA — portable electronic devices",
+    "publisher": "FAA",
+    "url": "https://www.faa.gov/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "MODE",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "PESAWAT",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "SEMUA RADIO MATI",
+    "note": "SELAMA DI UDARA",
+    "big": "MODE",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "MEMANCAR TERUS",
+    "note": "RADIO NORMAL",
+    "data": [
+     [
+      "SELULER",
+      "AKTIF"
+     ],
+     [
+      "WIFI",
+      "AKTIF"
+     ],
+     [
+      "BLUETOOTH",
+      "AKTIF"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "layers",
+    "title": "FASE KRITIS",
+    "note": "WAJIB MODE PESAWAT",
+    "data": [
+     "LEPAS LANDAS",
+     "PENDARATAN",
+     "NAVIGASI DILINDUNGI"
+    ]
+   },
+   "bab-3": {
+    "k": "bignum",
+    "title": "SATU SAKELAR",
+    "note": "SEMUA RADIO MATI",
+    "big": "1",
+    "sub": "SAKELAR UNTUK SEMUA",
+    "m": true
+   },
+   "bab-4": {
+    "k": "split",
+    "title": "SEBAGIAN BOLEH",
+    "note": "KEBIJAKAN MASKAPAI",
+    "left": [
+     "SELULER",
+     [
+      "Tetap mati"
+     ]
+    ],
+    "right": [
+     "WIFI KABIN",
+     [
+      "Bila diizinkan"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "IKUTI AWAK",
+    "note": "OTORITAS TERTINGGI",
+    "big": "WAJIB",
+    "sub": "SELAMA FASE KRITIS",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "TENANG DI KETINGGIAN",
+    "note": "NIKMATI PENERBANGAN",
+    "big": "DAMAI",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "jaringan-temukan-perangkat",
+  "title": "Jaringan Temukan Perangkat — Ponsel Asing Menemukan Barangmu",
+  "subtitle": "Bluetooth crowdsourced melaporkan lokasi barang hilang lewat perangkat orang lain secara terenkripsi dan anonim",
+  "subGenre": "jaringan-crowdsourced",
+  "region": "Global ",
+  "yearLabel": "Apple dan Google",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Find My",
+  "hook": "Ponsel orang asing melacak barangmu. Jaringan temukan memakai ponsel sekitar untuk melaporkan posisi barang hilmu secara anonim terenkripsi.",
+  "summary": "Jaringan temukan perangkat seperti Apple Find My dan Google Find Hub mengubah ratusan juta ponsel di seluruh dunia menjadi jaringan pencarian sukarela. Pelacak kecil atau ponsel hilang memancarkan sinyal Bluetooth berkala, ponsel asing yang lewat menerimanya dan melaporkan posisi terenkripsinya ke server jaringan tanpa mengetahui pemiliknya. Pemilik asli kemudian melihat posisi itu di petanya karena hanya kuncinya yang dapat membuka laporan tersebut. Anonimitas dua arah ini membuat jaringan raksasa bekerja tanpa mengorbankan privasi pemilik maupun pelapor.",
+  "statusNote": "Penjelasan jaringan crowdsourced besar umum; mekanisme kunci dan kebijakan tiap platform berbeda detailnya.",
+  "contentWarning": "Pembahasan teknologi pelacakan legal milik sendiri; penyalahgunaan pelacak terhadap orang lain adalah pelanggaran hukum di banyak yurisdiksi.",
+  "cast": [
+   [
+    "Pelacak barang hilang",
+    "Tag kecil atau ponsel yang memancarkan sinyal Bluetooth berkala untuk ditemukan jaringan.",
+    "PANCAR PERIODIK",
+    "Find My network"
+   ],
+   [
+    "Ponsel asing pelapor",
+    "Perangkat orang lain yang meneruskan posisi terenkripsi tanpa tahu pemilik barang itu.",
+    "PELAPOR ANONIM",
+    "Crowdsourcing"
+   ]
+  ],
+  "places": [
+   [
+    "Kota ramai setiap hari",
+    "Lautan ponsel asing yang menjadi mata jaringan temukan di tempat umum.",
+    "Crowded cities"
+   ]
+  ],
+  "evidence": [
+   [
+    "Laporan lokasi terenkripsi",
+    "Paket posisi yang hanya dapat dibuka kunci pemilik barang aslinya di server jaringan.",
+    "Encrypted location report"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · BARANG HILANG DI KOTA",
+    "Kunci tertinggal",
+    "Bluetooth mungil berteriak.",
+    [
+     "Pelacak kecil di kunci atau tas memancarkan sinyal Bluetooth singkat secara berkala setiap hari.",
+     "Sinyalnya tidak membawa posisi apa pun; ia hanya pengenal yang berubah-ubah demi privasi.",
+     "Di kota ramai, sinyal kecil itu akan didengar banyak ponsel asing yang lewat."
+    ],
+    "archive",
+    [
+     "SIARAN PERIODIK",
+     "PENGENAL BERUBAH"
+    ]
+   ],
+   [
+    "BAB · ORANG ASING MELAPORKAN",
+    "Jaringan sukarela",
+    "Tanpa tahu pemiliknya.",
+    [
+     "Ponsel asing yang menerima sinyal meneruskan waktu dan perkiraan posisinya ke server jaringan.",
+     "Laporan itu terenkripsi oleh kunci pemilik barang sehingga pelapor tidak tahu barang milik siapa.",
+     "Ratusan juta ponsel sukarela membentuk jaringan mata raksasa tanpa pemilik yang terpapar."
+    ],
+    "evidence",
+    [
+     "LAPOR TERENKRIPSI",
+     "ANONIM DUA ARAH"
+    ]
+   ],
+   [
+    "BAB · HANYA PEMILIK MEMBACA",
+    "Kunci membuka peta",
+    "Privasi di kedua sisi.",
+    [
+     "Pemilik membuka aplikasi temukan dan hanya kuncinyalah yang dapat mendekripsi laporan posisi barangnya.",
+     "Pelapor asing tidak pernah mengetahui siapa pemilik barang yang baru saja dilaporkannya.",
+     "Arsitektur kunci publik inilah yang membuat pencarian ramai tetap privat bagi semua pihak."
+    ],
+    "evidence",
+    [
+     "HANYA PEMILIK",
+     "BUKA PETA"
+    ]
+   ],
+   [
+    "BAB · BATAS PENYALAHGUNAAN",
+    "Pelacak dan stalking",
+    "Hukum melarang mengintai.",
+    [
+     "Teknologi yang sama dapat disalahgunakan memasang pelacak pada barang orang lain tanpa izin.",
+     "Platform modern memperingatkan bunyi periodik dan deteksi pelacak tak dikenal di ponsel pengguna.",
+     "Melacak orang lain tanpa persetujuan adalah pelanggaran hukum di banyak yurisdiksi dunia."
+    ],
+    "archive",
+    [
+     "DILARANG MENGINTAI",
+     "PERINGATAN SISTEM"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Orang asing menjadi mata barangmu.",
+   [
+    "Ponsel sukarela melaporkan posisi terenkripsi tanpa tahu pemiliknya.",
+    "Hanya kunci pemilik yang membuka peta kembali."
+   ],
+   "archive",
+   "Jaringan temukan",
+   [
+    "FIND MY"
+   ]
+  ],
+  "aftermath": [
+   "Privasi dan pencarian berbagi jalan.",
+   [
+    "Jaringan raksasa bekerja anonim di kedua ujungnya sekaligus.",
+    "Barang hilang ditemukan kembali tanpa identitas pemiliknya ikut terpapar."
+   ],
+   "archive",
+   "Kota modern",
+   [
+    "ANONIM"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Find My (Apple)",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Find_My",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "AirTag",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/AirTag",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Google Find Hub",
+    "publisher": "Google",
+    "url": "https://support.google.com/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "TEMUKAN",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "VISI JARINGAN",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "MATA DI MANA-MANA",
+    "note": "TANPA TAHU PEMILIK",
+    "big": "TEMUKAN",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "SIARAN PERIODIK",
+    "note": "PELACAK KECIL",
+    "data": [
+     [
+      "PANCAR",
+      "SINYAL"
+     ],
+     [
+      "BERUBAH",
+      "PENGENAL"
+     ],
+     [
+      "TUNGGU",
+      "DIDENGAR"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "flow",
+    "title": "LAPOR ANONIM",
+    "note": "PONSEL ASING",
+    "data": [
+     [
+      "TERIMA",
+      "SINYAL"
+     ],
+     [
+      "LAPOR",
+      "TERENKRIPSI"
+     ],
+     [
+      "SERVER",
+      "SIMPAN"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "split",
+    "title": "HANYA PEMILIK",
+    "note": "KUNCI MEMBUKA PETA",
+    "left": [
+     "PELAPOR",
+     [
+      "Tak tahu pemilik"
+     ]
+    ],
+    "right": [
+     "PEMILIK",
+     [
+      "Baca posisi"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "layers",
+    "title": "BATAS HUKUM",
+    "note": "ANTI PENGINTAIAN",
+    "data": [
+     "PERINGATAN BUNYI",
+     "DETEKSI TAK DIKENAL",
+     "LARANGAN HUKUM"
+    ]
+   },
+   "vonis": {
+    "k": "split",
+    "title": "ANONIM DUA ARAH",
+    "note": "CARI TANPA INTIP",
+    "left": [
+     "PEMILIK",
+     [
+      "Privat"
+     ]
+    ],
+    "right": [
+     "PELAPOR",
+     [
+      "Anonim"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "BARANG HILANG KEMBALI",
+    "note": "PRIVASI TETAP",
+    "big": "PETA",
+    "m": true
+   }
+  }
+ }
+]

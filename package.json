@@ -1,0 +1,51 @@
+{
+  "name": "korex-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KOREX Studio — mesin konten kriminal vertikal 9:16 (Next.js + Remotion). Riset teratribusi, aset nyata, art noir elegan, ditutup sumber bacaan.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate-content.mjs",
+    "editorial:gate": "node scripts/editorial-gate.mjs",
+    "qc": "tsx scripts/qc.ts",
+    "qa:visual": "tsx scripts/visual-qa.ts",
+    "qa:compare": "python scripts/compare-images.py",
+    "manifests": "tsx scripts/export-manifests.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "render": "remotion render src/remotion/index.ts KorexVertical out/korex.mp4 --props=props.example.json",
+    "render:list": "remotion compositions src/remotion/index.ts",
+    "frames": "tsx scripts/frames-for.ts",
+    "footage:prepare": "node scripts/prepare-footage.mjs",
+    "footage:check": "node scripts/check-footage.mjs",
+    "youtube:auth": "tsx scripts/youtube-auth.ts",
+    "youtube:upload": "tsx scripts/youtube-upload.ts",
+    "youtube:upload:all": "tsx scripts/youtube-upload-all.ts",
+    "youtube:schedule": "tsx scripts/youtube-schedule.ts",
+    "youtube:update-tags": "tsx scripts/youtube-update-tags.ts",
+    "youtube:metadata": "tsx scripts/export-youtube-metadata.ts",
+    "render:youtube": "tsx scripts/render-all.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/media-utils": "^4.0.550",
+    "@remotion/player": "^4.0.0",
+    "@speechify/api": "^5.0.0",
+    "lucide-react": "^0.462.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
+  }
+}

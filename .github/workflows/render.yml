@@ -1,0 +1,94 @@
+name: Render Videos (per channel, resumable via artifacts)
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Channel yang dirender
+        type: choice
+        options: [all, timenull, korex, excode]
+        default: all
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - channel: timenull
+            shard: 1
+            folder: time-null
+            slugs: "ahmad-suradji-dukun,aileen-wuornos,albert-fish-grey-man,alexander-pichushkin-moskovia,allan-legere-new-brunswick,anatoly-onoprienko-ukraina,anders-breivik-utoya,andrei-chikatilo,angeline-bali,arif-nuryanta-suap-cpo,arthur-shawcross-rochester,asabri,baekuni-bekasi,behram-thug-india,bela-kiss-cinkota,belle-gunness,bernie-madoff-ponzi,bjorka-hacker,bobby-joe-long-florida,bom-bali-2002,bom-marriott-ritz-2009,boston-marathon-bombing,boston-strangler-desalvo,breivik-utoya-2011,brenda-spencer-mondays,brenton-tarrant-christchurch,btk-dennis-rader,bts-4g-johnny-plate,cameron-hooker-colleen-stan,carl-panzram-penjara,casey-anthony-acquitted,charles-albright-dallas,charles-cullen-perawat,charles-manson,charles-sobhraj-bikini-killer,charles-whitman-ut-tower,christchurch-shootings,coral-watts-texas-canada,danny-rolling-gainesville,david-parker-ray-truth-consequences,db-cooper,dean-corll-houston,delphi-murders-richard-allen,dennis-nilsen-london,dorothea-puente-sacramento"
+          - channel: timenull
+            shard: 2
+            folder: time-null
+            slugs: "duta-palma-surya-darmadi,e-ktp-setya-novanto,earle-nelson-gorilla-man,ed-gein-plainfield,ed-kemper-coed,el-chapo-sinaloa,elizabeth-smart,francis-heaulme-prancis,fred-rose-west-gloucester,fritz-haarmann-hanover,fritz-honka-hamburg,ftx-sam-bankman-fried,gabby-petito,genene-jones-texas,gerald-stano-florida,gilgo-beach-heuermann,golden-state-killer,green-river-ridgway,gypsy-rose-blanchard,h-h-holmes-chicago,hambalang,harold-shipman-dokter,harry-powers-falling-springs,henri-landru-gambais,henry-lee-lucas-pengakuan,henry-wallace-charlotte,herb-baumeister-fox-hollow,herbert-mullin-santa-cruz,hillside-strangler,idaho-murders-kohberger,in-dragon-nia-kurnia-sari,indra-kenz-binomo,ion-rimaru-bucharest,israel-keyes,ivan-milat-backpacker,jack-the-ripper,jasaman-girsang-simalungun,jeffrey-dahmer,jeffrey-macdonald-fort-bragg,jiwasraya,joel-rifkin-new-york,john-allen-muhammad-beltway,john-bunting-snowtown,john-christie-10-rillington,john-haigh-acid-bath"
+          - channel: timenull
+            shard: 3
+            folder: time-null
+            slugs: "john-wayne-gacy,jonbenet-ramsey,juana-barraza-meksiko,kanjuruhan,kaoru-kobayashi-nara,karl-grossmann-berlin,kasus-duren-tiga-sambo,katherine-knight-aber-main,km50-laskar-fpi,kopi-sianida-jessica-wongso,larry-eyler-illinois,lee-chun-jae-hwaseong,leonard-lake-charles-ng,leonarda-cianciulli-italia,levi-bellfield-london,lindbergh-kidnapping,lindsay-buziak-vancouver,lonnie-franklin-grim-sleeper,luis-garavito-colombia,luka-magnotta-kanada,mandalay-bay-las-vegas,marcel-petiot-paris,marie-besnard-loudun,mark-lundy-selandia,mark-personette-marissa-harvey,marsinah,masumi-hayashi-wakayama,menendez-bersaudara-vonis-ulang,menendez-brothers,michael-rafferty-ontario,michael-swango-dokter,mikhail-popkov-angarsk,moses-sithole-afrika-selatan,munir-thalib,nanang-gimbal-sandy-permana,nannie-doss-giggles,natalee-holloway,novel-baswedan,oj-simpson,oj-simpson-dua-pengadilan,oklahoma-city-bombing,pablo-escobar-medellin,patrice-alegre-toulouse,paul-bernardo-kanada,pedrinho-matador-brasil"
+          - channel: timenull
+            shard: 4
+            folder: time-null
+            slugs: "pedro-lopez-monster-andes,penganiayaan-david-ozora,peter-kurten-duesseldorf,peter-sutcliffe-yorkshire,peter-tobin-skotlandia,prada-lucky-namo,rafael-alun-gratifikasi,randall-woodfield-i5-bandit,randy-kraft-scoreboard-killer,richard-chase-sacramento,richard-kuklinski-iceman,richard-ramirez-night-stalker,richard-speck-chicago-nurses,robert-durst-berman,robert-hansen-alaska,robert-maudsley-broadmoor,robert-pickton-pig-farm,robert-rhoades-trucker,ryan-jombang-pembunuh-anak,ryland-headley-louisa-dunne,sada-abe-tokyo-1936,samuel-little-jumlah-gelap,scott-peterson,scott-peterson-laci,sergey-tkach-ukraina,shanda-sharer-indiana,son-of-sam-berkowitz,stephen-port-london,steve-wright-suffolk-strangler,steven-griffiths-bradford,ted-bundy,timah-harvey-moeis,timothy-mcveigh-oklahoma,tokyo-sarin-ochida-1995,tsutomu-miyazaki-jepang,unabomber,velma-barfield-north-carolina,vina-cirebon,wayne-williams-atlanta,william-bonin-freeway-killer,william-lee-suff-freeway,yang-xinhai-zhoukou,yoo-young-chul-korea,yuyun-eka-bengkulu-2016,zodiac-killer"
+          - channel: korex
+            shard: 1
+            folder: korex
+            slugs: "air-terjun-angel-tertinggi,amnesia-masa-kecil-anak,artemis-ii-keliling-bulan,axolotl-regenerasi-tubuh,bakteri-tercepat-thiovulum,bambu-berbunga-massal,baobab-simpan-air,belalang-sembah-predator,beluga-canary-laut,belut-listrik-voltase,beo-kelabu-afrika-alex,berang-berang-pegang-tangan,bersin-awam-kecepatan,beruang-kutub-bulu-transparan,beruang-madu-terkecil,bintang-laut-regenerasi,bulan-menjauh-dari-bumi,bunyi-tidak-di-vakum,burung-hantu-gudang-jantung,burung-hantu-leher-putar,burung-hantu-putar-kepala,burung-hantu-salju-berburu,burung-lyrebird-peniru,burung-navigasi-bintang,burung-unta-mata-besar,cegukan-diafragma-kejang,coelacanth-fosil-hidup,coelacanth-ikan-purba,crispr-cas12a2-sel-kanker,cumi-raksasa-mata-besar,danau-baikal,danau-toba-kawah-raksasa,daun-musim-gugur-warna,deja-vu-sudah-pernah,efek-mandela-ingatan-kolektif,efek-mpemba-misteri,es-berbunyi-danau-mencair,es-mengapung-anomali-air,eukaliptus-pelangi-kulit,everest-masih-tumbuh,frisson-musik-merinding,gajah-afrika-infrasonik,ginkgo-fosil-hidup,great-barrier-reef-kehidupan,great-blue-hole"
+          - channel: korex
+            shard: 2
+            folder: korex
+            slugs: "grizzly-salmon-terjun,gurita-cincin-biru-racun,gurita-tiga-jantung,gurun-pasir-bernyanyi,harimau-terbesar-kucing,hiu-gergaji-paruh,hiu-hantu-chimaera-csiro,ikan-angler-umpan-cahaya,ikan-gabus-berjalan-darat,ikan-lumpur-berjalan-darat,ilusi-bulan-horizon,ingatan-palsu-saran,jantung-berdetak-sendiri,jaringan-jamur-pohon-mikoriza,jerapah-jantung-tekanan,kakapo-booming-kawin,kakatua-menari-musik,kanguru-tak-bisa-mundur,kantong-semar-nepenthes,kapal-tertua-turki-kekova,katak-goliath-terbesar,katak-hutan-beku,katak-kaca-transparan,katak-kayu-beku-hidup,katak-panah-racun-warna,katak-terbang-wallace,kelelawar-echolokasi-bukan-buta,kiwi-penciuman-burung,koala-sidik-jari-manusia,kolibri-terbang-mundur,komodo-kadal-terbesar,krakatau-1883,kucing-tutul-bolivia,kuda-laut-jantan-hamil,kuda-nil-keringat-merah,kumbang-badak-angkat-beban,kumbang-bombardier-semprot,kumbang-kotoran-navigasi-bintang,kunang-kunang-cahaya-dingin,kupu-kupu-kaki-pengecap,kura-galapagos-harriet,laba-darwin-jaring-sutra,langit-biru-rayleigh,larva-kumbang-harimau-perangkap,laut-mati-mengapung"
+          - channel: korex
+            shard: 3
+            folder: korex
+            slugs: "lebah-tari-goyang,lebah-tukang-kayu,lemur-ekor-cincin-berjemur,lobster-tak-menua-alami,lubang-hitam-penyedot,lukisan-gua-sulawesi-67800,lumba-lumba-echolokasi,lumba-lumba-tidur-separuh,lumba-senyum-rahang,madu-tak-basi,makaw-hyacinth-paruh,mekanisme-antikythera,mengapa-bintang-berkelip,mengapa-laut-asin,mengapa-sungai-berbelok,menguap-menular-manusia,merpati-pos-cher-ami,migrasi-kupu-monarch,mimpi-tidur-rem,moa-raksasa-punah,monyet-bibir-oranye-kongo,ngengat-atlas-sayap-terbesar,nil-vs-amazon-terpanjang,orca-budaya-kawanan,otak-86-miliar-neuron,paradoks-olbers-langit-gelap,pareidolia-wajah-awan,pari-manta-plankton,paus-biru-jantung-raksasa,paus-budaya-lagu,paus-sperma-otak-terbesar,paus-sperma-tidur-vertikal,pelatuk-lidah-tengkorak,penguin-adelie-batu-cinta,penguin-gentoo-renang-cepat,penguin-kaisar-erami-telur,penguin-rockhopper-lompat,perpustakaan-alexandria,peta-bawah-es-antarktika,petir-lebih-panas-matahari,piramida-agung-giza,pisang-beri-botani,pisang-radioaktif,platipus-deteksi-listrik,platipus-indra-listrik"
+          - channel: korex
+            shard: 4
+            folder: korex
+            slugs: "pohon-ek-ribuan-spesies,pohon-tertua-dunia,rafflesia-bunga-terbesar,raja-ampat-surga-laut,rayap-jamur-termitarium,refleks-bersin-cahaya,rubah-kutub-ganti-bulu,sahara-gurun-terluas,salamander-raksasa-jepang,salju-berkilau-kristal-es,saturnus-bisa-mengapung,segitiga-bermuda-mitos,semut-api-rakit-hidup,semut-peluru-sengatan,semut-penenun-daun-jahit,semut-petani-jamur-attah,semut-raksasa-fosil-titanomyrma,semut-superkoloni-dunia,semut-tentara-afrika,sequoia-general-sherman,shoebill-paruh-sepatu,sidik-lidah-unik,singa-jantan-surai-hitam,sinyal-wow-1977,stonehenge-batu-misterius,tardigrade-tahan-luar-angkasa,tardigrade-tak-mati,tarian-lebah-waggle,telinga-berdenging-tinnitus,tembok-besar-tiongkok,teripang-keluarkan-organ,tikus-telanjang-eusosial,titan-arum-bau-bangkai,tuatara-tiga-mata,tulang-sekuat-baja,tupai-terbang-selaput,ubur-ubur-abadi-turritopsis,unta-punuk-lemak,vaksin-flu-mrna-2026,venus-panas-terbakar,venus-perangkap-lalat,voynich-manuskrip-kode,wombat-kotoran-kubus,wombat-kubus,zeptoverse-lhc"
+          - channel: excode
+            shard: 1
+            folder: excode
+            slugs: "adaptor-switching-power,agen-ai-24-jam-dots,agen-proaktif-claude-duet,ai-tebak-pin-gerakan-jari,algoritma-pencarian-google,antena-uhf-tulang-ikan,arm-vs-x86-prosesor,arpanet-paket-pertama,asisten-suara-kata-bangun,atm-tarik-tunai,autentikasi-dua-faktor-2fa,autofill-formulir-browser,avatar-video-griffin-tavus,ban-sepeda-valve-pentil,barcode-kasir-supermarket,baterai-boros-aplikasi-latar,baterai-laptop-siklus-sehat,baterai-lithium-ion,biometrik-sidik-jari,bitcoin-tambang-digital,blender-pisau-vortex,blockchain-buku-besar,bluetooth-gelombang-pendek,bor-listrik-torsi,bug-pertama-ngengat,cache-browser-jalan-pintas,captcha-bukan-tes,cara-kerja-ac-pendingin,cara-kerja-antivirus-modern,cara-kerja-bluetooth,cara-kerja-cd,cara-kerja-mesin-cuci,cara-kerja-pemblokir-iklan,cara-kerja-spam-filter,cara-kerja-ssh-terminal-aman,cartridge-game-pin-rom,cdn-konten-dekat,charger-cepat-usb-pd,compiler-bahasa-mesin,computer-use-ai-agen,cookie-browser-ingatan-web,cpu-otak-komputer,dark-web-vs-deep-web,deepfake-deteksi-muka,deteksi-liveness-biometrik"
+          - channel: excode
+            shard: 2
+            folder: excode
+            slugs: "dinamo-sepeda-generator,dns-buku-telepon-internet,docker-container-kapal,drone-motor-brushless-esc,drone-terbang-propeller,e-passport-chip,edge-computing,edit-gambar-berlapis-ai,enkripsi-disk-penuh,enkripsi-kunci-publik,enkripsi-ujung-ke-ujung-pesan,esim-vs-sim-fisik,eskalator-anak-tangga,exhaust-fan-dapur,fiber-optik-cahaya-data,firewall-penjaga-gerbang,fotografi-malam-komputasi,fotokopi-xerografi-drum,fungsi-hash-satu-arah,fyp-tiktok-algoritma,galon-isi-ulang-gravitasi,gembok-kombinasi-reset,gergaji-mesin-rantai,gimbal-ponsel-3sumbu,gps-jam-angkasa,gpu-vs-cpu-paralel,hairdryer-elemen-kipas,hdmi-handshake-edid,http-vs-https-aman,jam-pintar-deteksi-jantung,jam-quartz-32768,jaringan-5g-lebih-dari-cepat,jaringan-temukan-perangkat,joystick-analog-potensio,kabel-koaksial-tv,kabel-thunderbolt-satu-colokan,kalkulator-solar-sel,kamera-sensor-cmos,karburator-motor-campur,kecerahan-otomatis-ponsel,ketel-listrik-mati-otomatis,keyboard-mekanik-switch,keyboard-prediksi-ai,kipas-angin-motor,kode-biner-nol-satu"
+          - channel: excode
+            shard: 3
+            folder: excode
+            slugs: "kompas-ponsel-kalibrasi,kompor-gas-termokopel,kompor-induksi-kumparan,kompor-listrik-spiral,komputer-kuantum-qubit,kulkas-berbunyi-kompresor,kunci-imobilizer-motor,kunci-pintar-solenoid,kunci-u-sepeda,lampu-emergency-isi-ulang,lampu-led-driver,lampu-neon-ballast,lan-rj45-pasangan,layar-120hz-baterai,layar-oled-vs-lcd,layar-sentuh-kapasitif,lidar-melihat-jarak,lift-pemberat-kontra,linux-open-source-kernel,malware-virus-cacing,mengapa-aplikasi-minta-izin-lokasi,mengapa-game-lag-ping,mengapa-hp-panas-charging,mengapa-layar-berkedip-pwm,mengapa-vpn-melambat,mesin-jahit-jarum-motor,microsd-flash-nand,microwave-magnetron-panas,mode-pesawat-ponsel,mode-samaran-browser-privasi,neural-network-belajar,oven-listrik-elemen,pagerank-google-ranking,passkey-pengganti-password,pendingin-cpu-heatsink,penguat-sinyal-wifi-repeater,perangkat-lunak-open-source,pompa-air-sentrifugal,pompa-ban-piston,pompa-dispenser-galon-elektrik,power-bank-baterai-aman,printer-3d-lapis,printer-inkjet-nozzle,prompt-injection-keamanan-ai,proyektor-dlp-cermin"
+          - channel: excode
+            shard: 4
+            folder: excode
+            slugs: "qr-code,qris-pembayaran-qr,radiator-mobil-termostat,ram-vs-penyimpanan,ransomware-ancaman-tebus,rantai-sepeda-derailleur,relai-elektromagnetik-sakelar,remote-tv-inframerah,rice-cooker-termostat,sakelar-dimmer-triac,sel-surya-listrik-cahaya,sensor-gerak-pir,sensor-parkir-ultrasonik,serat-optik-cahaya-kaca,setrika-uap-termostat,sinkronisasi-waktu-ntp,sinyal-hilang-lift-faraday,smtp-email-perjalanan,solder-listrik-timah,speaker-cone-mag,speedometer-sepeda-sensor,ssd-nvme-vs-sata,ssd-vs-hdd-putar,starlink-orbit-rendah,stopkontak-proteksi-surge,streaming-bitrate-adaptif,tetikus-nirkabel-dongle,timbangan-digital-loadcell,timbangan-pegas-warung,token-llm-kara-chatgpt,tor-bawang-berlapis,touchpad-kapasitif,transistor-sakelar-abadi,transkripsi-live-420ms,vacuum-cyclone-dirtcup,voice-cloning-api-xai,vpn-terowongan-privasi,vr-headset-dunia-lain,webcam-mikrofon-array,websocket-vs-polling,weker-lonceng-pegas,wifi-gelombang-router,wifi-lemot-banyak-perangkat,wireless-charging-qi-panas,www-berners-lee-web"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install dependencies (with browser cache)
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/remotion
+            node_modules/.cache
+          key: remotion-${{ hashFiles('package-lock.json') }}
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Render shard
+        if: ${{ inputs.channel == 'all' || inputs.channel == matrix.channel }}
+        run: npm run render:youtube -- --only=${{ matrix.slugs }} --workers=1 --concurrency=4
+      - name: Upload videos
+        if: ${{ inputs.channel == 'all' || inputs.channel == matrix.channel }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.folder }}-${{ matrix.shard }}
+          path: out/${{ matrix.folder }}/*.mp4
+          if-no-files-found: warn
+          retention-days: 7

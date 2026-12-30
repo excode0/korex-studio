@@ -1,0 +1,362 @@
+[
+{
+ "slug": "layar-oled-vs-lcd",
+ "title": "OLED vs LCD — Lampu di Belakang vs Lampu di Depan",
+ "subtitle": "LCD butuh lampu latar raksasa, OLED menyalakan tiap piksel sendiri",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Teknologi Layar", "eraStart": "2007-01-01", "status": "historis",
+ "wiki": "OLED",
+ "hook": "Layar LCD itu seperti jendela berpenggorden di depan lampu ruangan raksasa. Layar OLED membuang lampunya: setiap pikselnya adalah lampu kecil sendiri yang bisa padam total. Itulah sebabnya warna hitam OLED benar-benar hitam, bukan abu-abu gelap.",
+ "summary": "LCD klasik memakai panel kristal cair yang membuka-menutup cahaya dari lampu latar (backlight) LED untuk membentuk gambar; piksel hitam hanya menutup cahaya, sehingga masih bocor sebagian. OLED (organic light-emitting diode) membuat setiap subpiksel memancarkan cahayanya sendiri dan dapat dimatikan total per piksel, menghasilkan hitam sejati dan kontras tak hingga, dengan penyesuaian biaya dan umur tertentu.",
+ "statusNote": "Perbandingan hitam dan kontras adalah karakteristik teknologi yangmapan; perbedaan biaya dan umur bervariasi antar-produsen.",
+ "contentWarning": "Konten edukasi teknologi layar. OLED vs LCD dibahas sebagai dua arsitektur pemancar yang berbeda.",
+ "cast": [
+  ["OLED", "Layar yang tiap pikselnya memancarkan cahaya sendiri dan bisa padam total.", "HITAM SEJATI", "OLED"],
+  ["LCD + LED backlight", "Panel kristal cair yang mengatur cahaya dari lampu latar di belakangnya.", "BUTUH LAMPU LATAR", "Liquid-crystal display"]
+ ],
+ "places": [["Ponsel dan TV modern", "Perangkat tempat OLED dan LCD bersaing paling terlihat.", "OLED"]],
+ "evidence": [["Piksel padam total OLED", "Keadaan piksel OLED mati total yang menghasilkan hitam tanpa bocor cahaya.", "OLED"]],
+ "milestones": [
+  ["BAB · JENDELA DAN LAMPU RUANGAN", "LCD klasik", "Cahaya selalu menyala di belakang.", ["LCD tidak menghasilkan cahaya sendiri sama sekali.", "Di belakang panelnya menyala lampu LED raksasa yang bersinar terus.", "Kristal cair hanya membuka dan menutup gorden untuk membentuk gambar."], "archive", ["BACKLIGHT", "GORDEN CAIR"]],
+  ["BAB · SETIAP PIKSEL LAMPU SENDIRI", "OLED emissive", "Padam berarti padam.", ["Di OLED, setiap subpiksel adalah dioda organik yang bercahaya sendiri.", "Piksel hitam dimatikan total, bukan hanya ditutup gordennya.", "Hasilnya hitam sejati dan kontras yang tidak tertandingi LCD biasa."], "evidence", ["EMISSIVE", "HITAM TOTAL"]],
+  ["BAB · KEKURANGAN OLED", "Burn-in dan biaya", "Ada harga untuk hitam sempurna.", ["Piksel organik OLED menua tidak merata dengan pemakaian bertahun-tahun.", "Gambar statis yang lama dapat meninggalkan bekas permanen (burn-in) pada panel lama.", "Panel besarnya juga umumnya lebih mahal daripada LCD setara."], "street", ["BURN-IN", "LEBIH MAHAL"]],
+  ["BAB · LCD JUGA MAJU", "Mini-LED lokal", "Gorden yang makin pintar.", ["LCD modern memakai ribuan mini-LED lokal (local dimming) di belakang panel.", "Zona lampu latar itu bisa redup per area mendekati hitam OLED.", "Persaingan layar kini adalah soal seberapa pintar gorden dan lampunya bekerja sama."], "archive", ["MINI-LED", "LOCAL DIMMING"]]
+ ],
+ "verdict": ["Hitam sejati lahir dari lampu yang bisa padam sendiri.", ["LCD mengatur cahaya belakang; OLED memancarkan cahaya per piksel.", "Dua filsafat layar yang sama-sama matang — dengan harga berbeda."], "archive", "Teknologi Layar", ["EMISSIVE", "BACKLIGHT"]],
+ "aftermath": ["MicroLED mengintip.", ["MicroLED menjanjikan emisi per piksel tanpa kelemahan organik OLED.", "Layar masa depan mungkin mewarisi yang terbaik dari keduanya."], "archive", "Layar Masa Depan", ["MICROLED"]],
+ "sources": [
+  {"label": "OLED", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/OLED", "kind": "ensiklopedia"},
+  {"label": "Liquid-crystal display", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Liquid-crystal_display", "kind": "ensiklopedia"},
+  {"label": "OLED — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",270,155,180,110,"none","a",2.5],["rect",270,155,180,36,"a2","none",1],["text",360,322,"OLED vs LCD","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"HITAM SEJATI","note":"OLED VS LCD","big":"OLED","m":true},
+  "bab-1": {"k":"layers","title":"JENDELA LCD","note":"LAMPU DI BELAKANG","data":["LED BACKLIGHT","KRISTAL CAIR","GORDEN PIKSEL"]},
+  "bab-2": {"k":"split","title":"PIKSEL SENDIRI","note":"OLED EMISSIVE","left":["LCD HITAM",["Bocor cahaya"]],"right":["OLED HITAM",["Padam total"]]},
+  "bab-3": {"k":"bars","title":"KELEMAHAN RELATIF","note":"SKOR ILUSTRASI","data":[["BURN-IN OLED",7],["BIAYA OLED",8],["BOCOR LCD",6]]},
+  "bab-4": {"k":"bignum","title":"MINI-LED MENJAWAB","note":"LOCAL DIMMING","big":"RIBUAN","sub":"ZONA LAMPU LOKAL","m":true},
+  "vonis": {"k":"split","title":"JAWABAN","note":"DUA ARSITEKTUR","left":["LCD",["Atur cahaya belakang"]],"right":["OLED",["Pancar per piksel"]]},
+  "sesudahnya": {"k":"photohero","title":"MICROLED MENGINTIP","note":"MASA DEPAN LAYAR","big":"µLED","m":true}
+ }
+},
+{
+ "slug": "baterai-lithium-ion",
+ "title": "Baterai Lithium-ion — Kursi Goyang Ion",
+ "subtitle": "Ion lithium bolak-balik antara dua elektroda, ribuan siklus",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "1991 Komersial", "eraStart": "1991-01-01", "status": "historis",
+ "wiki": "Lithium-ion battery",
+ "hook": "Di dalam ponselmu, lithium tidak benar-benar ‘terbakar’ untuk menghasilkan listrik. Ion-ionnya digoyang bolak-balik antara dua elektroda, seperti kursi goyang mikroskopis: saat mengisi daya mereka menyeberang ke grafit, saat dipakai mereka kembali. Gerakan bolak-balik itulah baterai modern.",
+ "summary": "Baterai lithium-ion menyimpan energi dengan memindahkan ion lithium antara katoda (mis. lithium cobalt oxide) dan anoda grafit melalui elektrolit, tanpa reaksi kimia konsumsi permanen yang besar. Sel komersial pertama dipasarkan Sony pada 1991, dan kimia ini kini menopang ponsel, laptop, dan kendaraan listrik, dengan kapasitas yang menurun bertahap seiring siklus dan usia.",
+ "statusNote": "Sony memasarkan sel lithium-ion komersial pertama pada 1991; kimia katoda bervariasi antarprodusen (LCO, NMC, LFP, dan lain-lain).",
+ "contentWarning": "Konten edukasi elektrokimia. Baterai lithium dibahas sebagai sistem penyimpanan energi, bukan panduan pembongkaran.",
+ "cast": [
+  ["Ion lithium bergoyang", "Pembawa muatan yang berpindah antara katoda dan anoda saat isi dan pakai.", "BOLAK-BALIK", "Lithium-ion battery"],
+  ["Sel komersial 1991", "Baterai lithium-ion pertama yang dipasarkan Sony pada 1991.", "1991", "Lithium-ion battery"]
+ ],
+ "places": [["Ponsel dan mobil listrik", "Perangkat yang hidup dari goyangan ion lithium-ion.", "Lithium-ion battery"]],
+ "evidence": [["Kapasitas menurun per siklus", "Penurunan kapasitas terukur yang terjadi bertahap setiap pengisian dan pemakaian.", "Lithium-ion battery"]],
+ "milestones": [
+  ["BAB · KURSI GOYANG ION", "Bolak-balik elektroda", "Mengisi adalah pindah alamat.", ["Saat baterai diisi, ion lithium dipaksa menyeberang dan menetap di anoda grafit.", "Saat dipakai, ion itu kembali ke katoda sambil melepaskan elektron lewat sirkuit luar.", "Listrik yang kamu pakai adalah arus dari kepulangan para ion itu."], "evidence", ["ANODA GRAFIT", "KATODA"]],
+  ["BAB · 1991 KE PASARAN", "Sony komersial pertama", "Sel yang bisa diisi ulang.", ["Pada 1991 Sony memasarkan sel lithium-ion komersial pertama untuk kamera video.", "Kepadatan energinya jauh melampaui baterai isi ulang generasi sebelumnya.", "Ponsel dan laptop portabel yang ramping lahir dari keping ini."], "archive", ["1991", "SONY"]],
+  ["BAB · MENUA JUGA", "Kapasitas turun", "Siklus dan panas mempercepat.", ["Setiap siklus penuh mengurangi kapasitas maksimum secara bertahap.", "Panas dan tegangan ekstrem mempercepat degradasi sel.", "Itulah sebabnya baterai lama bertahan lebih singkat dari barunya."], "street", ["DEGRADASI", "SIKLUS"]],
+  ["BAB · BUKAN SATU KIMIA", "LCO, NMC, LFP", "Rasa berbeda, keluarga sama.", ["Katoda lithium-ion hadir dalam banyak resep: LCO, NMC, LFP, dan lainnya.", "Masing-masing menukar kepadatan energi dengan keamanan dan umur.", "Mobil listrik dan ponsel memilih keseimbangan berbeda dari keluarga yang sama."], "archive", ["LFP", "NMC", "LCO"]]
+ ],
+ "verdict": ["Energi dari bolak-balik.", ["Ion lithium bergoyang antara elektroda menyimpan dunia portabelmu.", "Baterai yang menua adalah harga dari goyangan yang tak pernah benar-benar gratis."], "archive", "Elektrokimia", ["BOLAK-BALIK", "1991"]],
+ "aftermath": ["Solid-state mengintip.", ["Baterai dengan elektrolit padat diteliti untuk kepadatan dan keamanan lebih tinggi.", "Kursi goyang ion itu mungkin segera berganti lantai."], "archive", "Riset Baterai", ["SOLID-STATE"]],
+ "sources": [
+  {"label": "Lithium-ion battery", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery", "kind": "ensiklopedia"},
+  {"label": "History of lithium-ion — Nobel", "publisher": "Nobel Prize", "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/", "kind": "resmi"},
+  {"label": "Lithium-ion battery — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",250,150,80,120,"panel","a",2.5],["rect",390,150,80,120,"none","a2",2.5],["path","M330 185 C360 200 360 220 390 205","dg","none",3],["text",360,322,"LITHIUM-ION","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"KURSI GOYANG ION","note":"BOLAK-BALIK","big":"Li-ion","m":true},
+  "bab-1": {"k":"flow","title":"BOLAK-BALIK","note":"ISI DAN PAKAI","data":[["ISI","ION KE ANODA"],["PAKAI","ION PULANG"],["LISTRIK","DARI ARUSNYA"]]},
+  "bab-2": {"k":"steps","title":"1991","note":"SEL KOMERSIAL SONY","data":[["KAMERA VIDEO",""],["KEPADATAN","NAIK"],["PONSEL RAMPING","LAHIR"]]},
+  "bab-3": {"k":"bars","title":"KAPASITAS MENURUN","note":"% SISA (ILUSTRASI SIKLUS)","data":[["BARU",100],["500 SIKLUS",85],["1000 SIKLUS",75]]},
+  "bab-4": {"k":"split","title":"BUKAN SATU KIMIA","note":"KELUARGA BESAR","left":["KEPADATAN TINGGI",["LCO/NMC"]],"right":["AMAN AWET",["LFP"]]},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"BOLAK-BALIK ION","big":"1991","sub":"SEL KOMERSIAL PERTAMA","m":true},
+  "sesudahnya": {"k":"photohero","title":"SOLID-STATE MENGINTIP","note":"RISET BATERAI","big":"BARU","m":true}
+ }
+},
+{
+ "slug": "kamera-sensor-cmos",
+ "title": "Kamera Digital — Sensor yang Menghitung Cahaya",
+ "subtitle": "CMOS mengubah foton menjadi angka, Bayer memilah warna",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "CMOS Modern", "eraStart": "2000-01-01", "status": "historis",
+ "wiki": "Image sensor",
+ "hook": "Kamera ponselmu tidak ‘melihat’ gambar. Sensor CMOS-nya menghitung foton yang jatuh ke jutaan sumur kecil, mengubahnya menjadi tegangan, lalu menjadi angka. Warna pun dipilah oleh filter Bayer mungil di atas setiap piksel — sebelum algoritma menebak sisanya.",
+ "summary": "Sensor gambar CMOS modern mengubah cahaya menjadi muatan listrik di fotodioda tiap piksel, dibaca sebagai tegangan lalu didigitalkan (ADC). Filter warna Bayer (merah, hijau, biru) di atas piksel membuat tiap lokasi hanya merekam satu warna, dan proses demosaicing merekonstruksi warna penuh di tiap piksel. Ukuran piksel dan sensor sama pentingnya dengan jumlah megapiksel.",
+ "statusNote": "Prinsip CMOS dan Bayer adalah teknologi standar kamera modern; ukuran dan kinerja tiap sensor bervariasi antarprodusen.",
+ "contentWarning": "Konten edukasi pencitraan digital. Sensor kamera dijelaskan sebagai pengubah cahaya menjadi data.",
+ "cast": [
+  ["Sensor CMOS", "Chip yang mengubah foton menjadi tegangan di jutaan piksel.", "JUTAAN PIKSEL", "Image sensor"],
+  ["Filter Bayer", "Susunan filter R-G-B di atas piksel untuk merekam warna.", "RGGB", "Bayer filter"]
+ ],
+ "places": [["Ponsel dan kamera mirrorless", "Perangkat yang memakai sensor CMOS sebagai matanya.", "Image sensor"]],
+ "evidence": [["Demosaicing piksel", "Proses merekonstruksi warna penuh dari data satu warna per piksel.", "Image sensor"]],
+ "milestones": [
+  ["BAB · FOTON JADI ANGKA", "Sumur fotodioda", "Menghitung cahaya.", ["Setiap piksel sensor adalah sumur kecil penangkap foton.", "Semakin banyak foton terkumpul, semakin besar tegangan yang terbaca.", "Kamera pertama-tama adalah mesin hitung cahaya yang sangat teliti."], "evidence", ["FOTODIODA", "ADC"]],
+  ["BAB · WARNA DIPILAH DULU", "Filter Bayer RGGB", "Satu warna per piksel.", ["Di atas tiap piksel duduk filter merah, hijau, atau biru dalam pola Bayer.", "Sensor hanya merekam satu warna pada tiap lokasi piksel.", "Warna lengkap di piksel tetangga harus ditebak dari data sekitarnya."], "archive", ["RGGB", "DEMOSAIC"]],
+  ["BAB · ANGKA MENJADI GAMBAR", "Pembacaan chip", "Tegangan ke nilai.", ["Chip pembacaan mengubah tegangan tiap piksel menjadi angka digital.", "Prosesor kamera lalu menyusun angka itu menjadi gambar utuh.", "Foto yang kamu lihat adalah hasil hitung, bukan tangkapan langsung."], "archive", ["ADC", "PROSESOR GAMBAR"]],
+  ["BAB · MEGAPIKSEL BUKAN SEGALANYA", "Ukuran piksel penting", "Lebih besar lebih banyak cahaya.", ["Piksel yang lebih besar menangkap lebih banyak foton per piksel.", "Itu sebabnya kamera bersensor besar unggul di cahaya redup.", "Jumlah piksel hanyalah satu angka dari banyak penentu kualitas."], "street", ["UKURAN PIKSEL", "CAHAYA REDUP"]]
+ ],
+ "verdict": ["Mata yang menghitung, bukan melihat.", ["CMOS mengubah foton menjadi angka; Bayer memilah warna; algoritma menyatukannya.", "Fotomu adalah aritmetika cahaya yang berhasil menyamar sebagai gambar."], "archive", "Pencitraan Digital", ["CMOS", "RGGB"]],
+ "aftermath": ["Komputasi mengambil alih.", ["Kamera modern menggabungkan banyak bingkai dan menebak detail dengan AI.", "Sensornya tetap menghitung — sisanya makin banyak tebakan cerdas."], "archive", "Komputasi Citra", ["MULTI-FRAME"]],
+ "sources": [
+  {"label": "Image sensor", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Image_sensor", "kind": "ensiklopedia"},
+  {"label": "Bayer filter", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Bayer_filter", "kind": "ensiklopedia"},
+  {"label": "CMOS — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",270,160,180,100,"none","a",2.5],["rect",295,185,30,30,"a2","none",1],["rect",330,185,30,30,"a","none",1],["rect",365,185,30,30,"a2","none",1],["rect",400,185,30,30,"dg","none",1],["text",360,322,"RGGB","13","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"MENGHITUNG CAHAYA","note":"CMOS","big":"CMOS","m":true},
+  "bab-1": {"k":"flow","title":"FOTON JADI ANGKA","note":"SUMUR FOTODIODA","data":[["FOTON","MASUK"],["MUATAN","TERKUMPUL"],["ANGKA","TERBACA"]]},
+  "bab-2": {"k":"layers","title":"WARNA DIPILAH","note":"FILTER RGGB BAYER","data":["MERAH","HIJAU","BIRU","DEMOSAIC"]},
+  "bab-3": {"k":"steps","title":"ANGKA JADI GAMBAR","note":"PROSESOR KAMERA","data":[["TEGANGAN",""],["ADC","DIGITAL"],["GAMBAR","UTUH"]]},
+  "bab-4": {"k":"split","title":"BUKAN MEGAPIKSEL SAJA","note":"UKURAN PIKSEL PENTING","left":["BANYAK PIKSEL",["Kecil-kecil"]],"right":["PIKSEL BESAR",["Banyak foton"]]},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"ARITMETIKA CAHAYA","big":"RGGB","sub":"FILTER BAYER DI TIAP PIKSEL","m":true},
+  "sesudahnya": {"k":"photohero","title":"MULTI-FRAME AI","note":"TEBAKAN CERDAS","big":"AI","m":true}
+ }
+},
+{
+ "slug": "fyp-tiktok-algoritma",
+ "title": "FYP TikTok — Cara Mesin Menebak Seleramu",
+ "subtitle": "Jam tontonan, selesai, dan berbagi — sinyal yang dibaca tanpa henti",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Rekomendasi Konten", "eraStart": "2020-01-01", "status": "historis",
+ "wiki": "TikTok",
+ "hook": "Setiap detik kamu menahan jempol di satu video, menonton sampai selesai, atau melewatkannya dalam dua detik adalah sinyal. Sistem rekomendasi TikTok membaca sinyal-sinyal kecil itu dan menyusun For You Page-mu — mesin penebak selera yang tidak pernah berhenti belajar tentangmu.",
+ "summary": "Menurut penjelasan resmi TikTok, rekomendasi For You mempertimbangkan sinyal seperti interaksi pengguna (suka, komentar, bagikan, tonton selesai, lewati), informasi video (keterangan, musik, hashtag), serta pengaturan perangkat dan bahasa. Sistem mencampur video yang sudah dikenal orang dengan konten baru dari kreator kecil, dan sinyal kuat seperti penyelesaian tontonan dapat membuka distribusi yang lebih luas.",
+ "statusNote": "Penjelasan ini mengikuti keterangan resmi platform; detail model dan bobot persisnya adalah rahasia internal perusahaan.",
+ "contentWarning": "Konten edukasi sistem rekomendasi. Cara kerja FYP dijelaskan berdasarkan keterangan resmi, bukan bocoran internal.",
+ "cast": [
+  ["For You Page", "Umpan rekomendasi personal TikTok yang disusun dari sinyal interaksi.", "PERSONAL", "TikTok"],
+  ["Sinyal tontonan", "Data seperti selesai menonton, melewatkan, suka, dan berbagi yang dibaca sistem.", "SINYAL", "TikTok"]
+ ],
+ "places": [["Umpan For You", "Layar tempat mesin rekomendasi menayangkan tebakannya.", "For You Page"]],
+ "evidence": [["Eksperimen penonton baru", "Akun baru yang cepat terbentuk seleranya dari interaksi awal pengguna.", "TikTok"]],
+ "milestones": [
+  ["BAB · JEMPOLMU BUKAN NOI", "Tonton selesai adalah sinyal", "Melewat pun bicara.", ["Menonton sampai selesai memberi sinyal kuat bahwa konten itu cocok.", "Melewatkan dalam dua detik juga sinyal — tapi sinyal penolakan.", "Sistem membaca setiap gerakan jempolmu sebagai kosakata selera."], "evidence", ["SELESAI TONTON", "LEWAT = TOLAK"]],
+  ["BAB · SELERA KAMU DIPELAJARI CEPAT", "Cold start singkat", "Akun baru pun langsung diarahkan.", ["Video pertama yang kamu tonton habis membentuk tebakan awal sistem.", "Eksperimen akun baru menunjukkan preferensi terbentuk hanya dalam belasan interaksi.", "Mesinnya tidak menunggu lama untuk mulai menebak dirimu."], "archive", ["COLD START", "CEPAT BELAJAR"]],
+  ["BAB · KREATOR KECIL PUNYA KESEMPATAN", "Konten baru diuji", "Tes audiens kecil dulu.", ["Video baru diuji ke audiens kecil yang modelnya mengira akan cocok.", "Jika sinyalnya kuat, distribusinya diperluas bertahap.", "Viral bukan sulap — ia adalah hasil ujian bertahap yang lolos."], "street", ["UJI KECIL", "DIPERLUAS"]],
+  ["BAB · BOBOTNYA TERSEMBUNYI", "Model internal", "Rahasia perusahaan.", ["Sinyal mana yang paling berat tidak pernah diumumkan presisi.", "Penjelasan resmi hanya menyebut kategori-kategorinya.", "FYP adalah kotak hitam yang transparan kategori, gelap bobot."], "archive", ["KOTAK HITAM", "BOBOT RAHASIA"]]
+ ],
+ "verdict": ["Jempolmu adalah kurikulumnya.", ["Selesai menonton, berbagi, dan melewatkan adalah kosakata yang dibaca FYP.", "Mesin itu tidak tahu siapa kamu — ia hanya sangat baik menebak dari sinyalmu."], "archive", "Sistem Rekomendasi", ["SINYAL", "INTERAKSI"]],
+ "aftermath": ["Platform lain meniru pola yang sama.", ["Umpan video vertikal pendek kini menjadi standar industri.", "Mesin penebak selera itu adalah salah satu sistem paling berpengaruh di dunia."], "archive", "Media Sosial", ["STANDAR BARU"]],
+ "sources": [
+  {"label": "TikTok — For You Page recommendation", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/TikTok", "kind": "ensiklopedia"},
+  {"label": "How TikTok recommends videos — official", "publisher": "TikTok Newsroom", "url": "https://newsroom.tiktok.com/", "kind": "resmi"},
+  {"label": "Recommendation system — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",315,140,90,150,"none","a",2.5],["rect",335,165,50,35,"panel","a2",1.5],["text",360,322,"FYP","13","mt","middle",800]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"MENEBak SELERAMU","note":"SINYAL JEMPOL","big":"FYP","m":true},
+  "bab-1": {"k":"flow","title":"JEMPOL BICARA","note":"SELESAI VS LEWAT","data":[["TONTON HABIS","SINYAL KUAT"],["LEWAT 2 DETIK","TOLAK"],["BAGIKAN","SANGAT KUAT"]]},
+  "bab-2": {"k":"steps","title":"CEPAT BELAJAR","note":"COLD START","data":[["VIDEO PERTAMA",""],["BELASAN INTERAKSI",""],["SELERA TERBENTUK","TEBAKAN"]]},
+  "bab-3": {"k":"flow","title":"UJI BERTAHAP","note":"KREATOR KECIL","data":[["AUDIENS KECIL","DIUJI"],["SINYAL KUAT",""],["DIPERLUAS","BERTAHAP"]]},
+  "bab-4": {"k":"bignum","title":"BOBOT TERSEMBUNYI","note":"MODEL INTERNAL","big":"?","sub":"KATEGORI TERBUKA, BOBOT GELAP","m":true},
+  "vonis": {"k":"split","title":"JAWABAN","note":"JEMPOL = KURIKULUM","left":["SINYALMU",["Tonton, suka, bagikan"]],"right":["TEBAKANNYA",["Umpan For You"]]},
+  "sesudahnya": {"k":"photohero","title":"DITIRU SEMUA PLATFORM","note":"VIDEO VERTIKAL PENDEK","big":"FYP","m":true}
+ }
+},
+{
+ "slug": "pagerank-google-ranking",
+ "title": "PageRank — Suara dari Seluruh Web",
+ "subtitle": "Tautan adalah suara; halaman yang disuarakan banyak halaman penting menang",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Stanford 1996-1998", "eraStart": "1996-01-01", "status": "historis",
+ "wiki": "PageRank",
+ "hook": "Bagaimana Google tahu halaman mana yang paling penting dari miliaran laman? Jawaban awalnya elegan: tautan adalah suara. Halaman yang ditaut banyak halaman penting lain mendapat suara lebih besar — itulah PageRank, algoritma 1990-an yang menghidupkan Google.",
+ "summary": "PageRank, dikembangkan Larry Page dan Sergey Brin di Stanford pada 1996-1998, mengukur kepentingan halaman berdasarkan tautan masuk yang diberi bobot oleh PageRank halaman penaut itu sendiri (dengan faktor damping yang lazim dirujuk 0,85 pada model aslinya). Algoritma ini menjadi fondasi historis peringkat Google, meskipun ranking modern menambahkan ratusan sinyal lain di atasnya.",
+ "statusNote": "Faktor damping 0,85 adalah nilai pada makalah asli; ranking Google modern jauh melampaui PageRank murni.",
+ "contentWarning": "Konten edukasi algoritma pencarian. PageRank dijelaskan sebagai fondasi historis, bukan ranking Google saat ini secara utuh.",
+ "cast": [
+  ["PageRank", "Skor kepentingan halaman berdasarkan tautan masuk berbobot.", "0,85 DAMPING (ASLI)", "PageRank"],
+  ["Larry Page & Sergey Brin", "Duo Stanford pencipta PageRank dan pendiri Google.", "1996–1998", "Larry Page"]
+ ],
+ "places": [["Indeks web Google", "Basis data halaman yang diberi peringkat oleh PageRank dan penerusnya.", "PageRank"]],
+ "evidence": [["Makalah PageRank 1998", "Paper ‘The Anatomy of a Large-Scale Hypertextual Web Search Engine’.", "PageRank"]],
+ "milestones": [
+  ["BAB · TAUTAN ADALAH SUARA", "1996–1998 Stanford", "Dua mahasiswa dan satu ide.", ["Larry Page dan Sergey Brin bertanya: bagaimana jika tautan adalah suara kepercayaan?", "Halaman yang ditaut banyak halaman penting mendapat skor lebih tinggi.", "Suara dari halaman penting berbobot lebih besar dari suara halaman acak."], "archive", ["SUARA TAUTAN", "BOBOT"]],
+  ["BAB · 0,85 DI MAKALAH ASLI", "Faktor damping", "Peselancar acak yang sabar.", ["Model aslinya memakai faktor damping sekitar 0,85 agar peselancar sesekali melompat acak.", "Matematika itu membuat skor semua halaman saling terkait dan seimbang.", "Angka 0,85 itu menjadi angka paling terkenal dalam sejarah pencarian."], "evidence", ["0,85", "DAMPING"]],
+  ["BAB · DARI RISET KE GOOGLE", "1998 pendirian", "Algoritma menjadi perusahaan.", ["PageRank menjadi jantung mesin pencari BackRub di Stanford.", "Sistem itu berevolusi menjadi Google yang diluncurkan sebagai perusahaan pada 1998.", "Satu rumus tautan mengubah cara manusia menemukan informasi."], "archive", ["1998", "GOOGLE"]],
+  ["BAB · KINI JAUH LEBIH BESAR", "Ratusan sinyal modern", "PageRank hanyalah fondasi.", ["Ranking Google hari ini memakai ratusan sinyal relevansi, kualitas, dan konteks.", "PageRank murni sudah lama bukan satu-satunya penentu.", "Namun ide suara tautannya bertahan di dalam setiap pembaruan."], "street", ["RATUSAN SINYAL", "FONDASI"]]
+ ],
+ "verdict": ["Suara tautan memilih pemenang web.", ["PageRank mengubah tautan menjadi suara berbobot dengan damping 0,85.", "Dari makalah Stanford 1998 lahir cara dunia mencari."], "archive", "Algoritma Pencarian", ["0,85", "1998"]],
+ "aftermath": ["Ditinggalkan sebagai angka publik.", ["Google berhenti memublikasikan PageRank publik pada 2016.", "Skornya tetap bekerja di dalam, hanya tak lagi dipamerkan."], "archive", "Pencarian Web", ["2016"]],
+ "sources": [
+  {"label": "PageRank", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/PageRank", "kind": "ensiklopedia"},
+  {"label": "The Anatomy of a Large-Scale Hypertextual Web Search Engine", "publisher": "Stanford", "url": "https://infolab.stanford.edu/~backrub/google.html", "kind": "resmi"},
+  {"label": "Google history — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["circ",360,205,54,"panel","a",2.5],["circ",270,160,16,"none","a2",2],["line",282,172,330,195,"iv",2.5,0],["text",360,322,"0,85","13","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"SUARA DARI WEB","note":"TAUTAN = SUARA","big":"0,85","m":true},
+  "bab-1": {"k":"flow","title":"SUARA BERBOBOT","note":"HALAMAN PENTING LEBIH DIDENGAR","data":[["TAUTAN MASUK","SUARA"],["BOBOT PENAUT","PENTING"],["SKOR","TINGGI"]]},
+  "bab-2": {"k":"bignum","title":"FAKTOR DAMPING","note":"MAKALAH ASLI","big":"0,85","sub":"ANGKA PALING TERKENAL","m":true},
+  "bab-3": {"k":"steps","title":"1998","note":"BACKRUB → GOOGLE","data":[["RISET STANFORD",""],["GOOGLE LAHIR",""],["WEB BERUBAH",""]]},
+  "bab-4": {"k":"bars","title":"DULU VS KINI","note":"JUMLAH SINYAL (ILUSTRASI)","data":[["PAGERANK",1],["GOOGLE MODERN",200]]},
+  "vonis": {"k":"split","title":"JAWABAN","note":"TAUTAN ADALAH SUARA","left":["SUARA",["Dari halaman penting"]],"right":["SKOR",["PageRank"]]},
+  "sesudahnya": {"k":"photohero","title":"TAK LAGI DIPUBLIKASIKAN","note":"SEJAK 2016","big":"2016","m":true}
+ }
+},
+{
+ "slug": "enkripsi-kunci-publik",
+ "title": "Kunci Publik — Kotak Surat yang Hanya Pemiliknya Bisa Buka",
+ "subtitle": "Enkripsi dengan kunci umum, dekripsi hanya dengan kunci privat",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Diffie–Hellman 1976 · RSA 1977", "eraStart": "1977-01-01", "status": "historis",
+ "wiki": "Public-key cryptography",
+ "hook": "Ada jenis brankas yang siapa pun bisa menguncinya, tapi hanya pemiliknya yang bisa membuka. Itulah kunci publik: kotak surat tertutup yang menggantung di depan rumahmu. Siapa pun bisa mengirim surat terkunci ke dalamnya — hanya kuncinya yang membuka isinya.",
+ "summary": "Kriptografi kunci publik (diperkenalkan konsepnya Diffie–Hellman 1976 dan diwujudkan sebagai RSA oleh Rivest, Shamir, dan Adleman 1977) memakai pasangan kunci matematis: kunci publik boleh dibagikan ke siapa pun untuk mengenkripsi, sedangkan kunci privat tetap rahasia untuk mendekripsi. Pasangan asimetris inilah yang memungkinkan komunikasi aman dan tanda tangan digital tanpa pernah berbagi rahasia terlebih dahulu.",
+ "statusNote": "Tanggal konsep 1976 dan RSA 1977 adalah tonggak yangmapan; keamanan praktis bergantung implementasi dan manajemen kunci.",
+ "contentWarning": "Konten edukasi kriptografi publik. Kunci publik dijelaskan sebagai konsep matematika terbuka, bukan panduan penyembunyian aktivitas ilegal.",
+ "cast": [
+  ["Kunci publik", "Kunci terbuka yang dipakai siapa pun untuk mengenkripsi pesan ke pemiliknya.", "BOLEH DISIARKAN", "Public-key cryptography"],
+  ["RSA 1977", "Sistem kunci publik pertama yang dipublikasikan Rivest, Shamir, dan Adleman.", "1977", "RSA (cryptosystem)"]
+ ],
+ "places": [["Browser dan email aman", "Tempat kriptografi kunci publik bekerja setiap hari tanpa terlihat.", "Public-key cryptography"]],
+ "evidence": [["Pasangan kunci matematis", "Hubungan satu arah antara kunci publik untuk enkripsi dan kunci privat untuk dekripsi.", "Public-key cryptography"]],
+ "milestones": [
+  ["BAB · KOTAK SURAT TERTUTUP", "Siapa pun bisa mengunci", "Hanya pemilik membuka.", ["Bayangkan kotak surat logam dengan slot di depan rumah.", "Siapa pun bisa memasukkan amplop terkunci lewat slot itu.", "Hanya pemilik dengan kunci yang bisa mengambil dan membacanya."], "archive", ["KOTAK SURAT", "KUNCI PRIVAT"]],
+  ["BAB · 1976 KONSEP, 1977 WUJUD", "Diffie–Hellman dan RSA", "Berbagi tanpa berbagi rahasia.", ["Pada 1976 Diffie dan Hellman menguraikan gagasan kunci publik.", "Setahun kemudian RSA mewujudkan sistem praktis pertamanya.", "Untuk pertama kalinya, orang asing bisa berkomunikasi aman tanpa pernah bertemu."], "evidence", ["1976", "1977 RSA"]],
+  ["BAB · DUA KEGUNAAN SATU PASANGAN", "Enkripsi dan tanda tangan", "Kunci privat juga bisa menandatangani.", ["Kunci publik mengenkripsi, kunci privat mendekripsi pesan rahasia.", "Dibalik, kunci privat menandatangani dan semua orang bisa memverifikasi dengan kunci publik.", "Satu pasangan matematis melayani kerahasiaan dan keaslian sekaligus."], "archive", ["ENKRIPSI", "TANDA TANGAN"]],
+  ["BAB · KERJA TAK TERLIHAT TIAP HARI", "Browser dan sertifikat", "Di balik gembokmu.", ["Setiap koneksi HTTPS memakai pertukaran kunci publik di awal handshake.", "Email, VPN, dan tanda tangan digital memakai pasangan yang sama.", "Kotak surat 1977 itu kini mengunci seluruh internet publik."], "street", ["HTTPS", "TIAP HARI"]]
+ ],
+ "verdict": ["Berbagi kunci tanpa membocorkan rahasia.", ["Kunci publik mengunci untuk semua, kunci privat membuka hanya untuk pemilik.", "Pasangan asimetris 1977 ini adalah fondasi kepercayaan digital modern."], "archive", "Kriptografi", ["1977", "RSA"]],
+ "aftermath": ["Kuantum mengancam, kriptografi pasca-kuantum lahir.", ["Komputer kuantum cukup besar dapat mengancam RSA di masa depan.", "Standar kriptografi pasca-kuantum kini disiapkan sebelum hari itu tiba."], "archive", "Kriptografi Masa Depan", ["PQC"]],
+ "sources": [
+  {"label": "Public-key cryptography", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Public-key_cryptography", "kind": "ensiklopedia"},
+  {"label": "RSA (cryptosystem)", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)", "kind": "ensiklopedia"},
+  {"label": "Diffie–Hellman — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",290,165,140,95,"none","a",2.5],["circ",360,205,18,"panel","a2",2.5],["text",360,322,"KUNCI PUBLIK","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"KOTAK SURAT TERTUTUP","note":"1977 RSA","big":"RSA","m":true},
+  "bab-1": {"k":"layers","title":"KOTAK DI DEPAN RUMAH","note":"SLOT UNTUK SEMUA","data":["SIAPA PUN BISA KIRIM","HANYA PEMILIK BUKA","KUNCINYA RAHASIA"]},
+  "bab-2": {"k":"steps","title":"1976 → 1977","note":"KONSEP KE SISTEM","data":[["DIFFIE–HELLMAN","1976"],["RSA","1977"],["AMAN TANPA BERTEMU",""]]},
+  "bab-3": {"k":"split","title":"DUA KEGUNAAN","note":"SATU PASANGAN","left":["ENKRIPSI",["Publik kunci, privat buka"]],"right":["TANDA TANGAN",["Privat tanda, publik verifikasi"]]},
+  "bab-4": {"k":"bignum","title":"KERJA TIAP HARI","note":"DI BALIK GEMBOK","big":"TIAP HARI","sub":"HTTPS DAN EMAIL AMAN","m":true},
+  "vonis": {"k":"split","title":"JAWABAN","note":"ASIMETRIS","left":["PUBLIK",["Mengunci"]],"right":["PRIVAT",["Membuka"]]},
+  "sesudahnya": {"k":"photohero","title":"ERA PASCAKUANTUM","note":"STANDAR BARU DISIAPKAN","big":"PQC","m":true}
+ }
+},
+{
+ "slug": "fungsi-hash-satu-arah",
+ "title": "Fungsi Hash — Sidik Jari Digital Satu Arah",
+ "subtitle": "Input berapa pun panjangnya, output tetap pendek dan unik",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "SHA-256 & Lainnya", "eraStart": "2001-01-01", "status": "historis",
+ "wiki": "Cryptographic hash function",
+ "hook": "Fungsi hash adalah mesin yang mengubah apa pun — dari satu huruf sampai novel — menjadi sidik jari huruf-acak sepanjang tetap. Ubah satu bit saja pada input, sidik jarinya berubah total. Dan mundur dari sidik jari ke isi aslinya, secara komputasi, hampir mustahil. Itulah satu arahnya.",
+ "summary": "Fungsi hash kriptografis (mis. SHA-256 pada keluarga SHA-2, standar federal sejak 2001) memetakan data berukuran sembarang menjadi keluaran berukuran tetap dengan sifat: mudah dihitung maju, sangat sulit dibalik, dan perubahan kecil pada input menghasilkan keluaran yang tampak acak total (avalanche effect). Fungsinya menopang pemeriksaan integritas, penyimpanan kata sandi terhash (dengan salt dan fungsi lambat), dan rantai blok blockchain.",
+ "statusNote": "SHA-256 distandardisasi sebagai bagian FIPS 180-2 pada 2002 (rancangan 2001); keamanan praktis hash bergantung pada algoritma dan cara pemakaiannya.",
+ "contentWarning": "Konten edukasi kriptografi hash. Hash dijelaskan sebagai sidik jari data, bukan alat menyembunyikan identitas pelanggar hukum.",
+ "cast": [
+  ["SHA-256", "Fungsi hash populer dengan keluaran tetap 256 bit (64 karakter heksadesimal).", "256 BIT", "SHA-2"],
+  ["Avalanche effect", "Sifat perubahan kecil pada input menghasilkan perubahan total pada keluaran hash.", "SATU BIT BERUBAH", "Avalanche effect"]
+ ],
+ "places": [["Sistem verifikasi file", "Tempat hash dipakai memeriksa integritas unduhan dan data.", "Cryptographic hash function"]],
+ "evidence": [["Perubahan input mengubah total", "Perbedaan keluaran hash yang drastis akibat perubahan satu karakter saja.", "Cryptographic hash function"]],
+ "milestones": [
+  ["BAB · APAPUN MASUK, TETAP PENDEK KELUAR", "Ukuran tetap", "Novel dan huruf sama panjang.", ["Masukkan satu karakter atau seluruh novel ke SHA-256.", "Keluaran keduanya tetap 256 bit — tepatnya 64 karakter heksadesimal.", "Sidik jari digital itu ukurannya tidak peduli seberapa besar isinya."], "archive", ["256 BIT", "64 HEKS"]],
+  ["BAB · UBAH SATU BIT, BERUBAH TOTAL", "Avalanche effect", "Efek salju kriptografis.", ["Ubah satu huruf pada data dan sidik jarinya berubah hampir seluruhnya.", "Tidak ada jejak kemiripan yang tersisa untuk ditebak.", "Karakteristik inilah yang membuat hash sangat baik untuk deteksi manipulasi."], "evidence", ["AVALANCHE", "TOTAL BERUBAH"]],
+  ["BAB · MUDAH MAJU, MUSTAHIL MUNDUR", "Satu arah komputasi", "Sidik jari tanpa jari.", ["Menghitung hash dari data adalah operasi cepat.", "Mencari data asal dari hash-nya adalah pekerjaan komputasi raksasa.", "Asimetri itulah inti keamanan yang dibangun di atasnya."], "archive", ["MUDAH MAJU", "SULIT MUNDUR"]],
+  ["BAB · DI MANA-MANA TANPA TERLIHAT", "Integritas dan kata sandi", "Di balik layar verifikasi.", ["Pengunduhan memeriksa hash untuk memastikan file utuh dan asli.", "Sistem menyimpan hash kata sandi, bukan kata sandi itu sendiri.", "Blockchain merantai blok-bloknya dengan hash juga."], "street", ["INTEGRITAS", "KATA SANDI"]]
+ ],
+ "verdict": ["Sidik jari yang tidak bisa dibuat jarinya.", ["Hash mengubah apa pun menjadi sidik tetap 256 bit yang sensitif total dan satu arah.", "Integritas digital modern bertumpu pada ketidakmampuan mesin untuk mundur."], "archive", "Kriptografi", ["SHA-256", "SATU ARAH"]],
+ "aftermath": ["Algoritma lama diteliti terus.", ["SHA-1 yang lebih tua perlahan ditinggalkan karena kelemahannya ditemukan.", "Sidik jari digital pun punya masa pensiun."], "archive", "Kriptografi", ["SHA-1 PENSIUN"]],
+ "sources": [
+  {"label": "Cryptographic hash function", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function", "kind": "ensiklopedia"},
+  {"label": "SHA-2", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/SHA-2", "kind": "ensiklopedia"},
+  {"label": "FIPS 180-2 — NIST", "publisher": "NIST", "url": "https://www.nist.gov/", "kind": "resmi"}
+ ],
+ "motif": [["rect",210,180,120,70,"panel","a",2.5],["rect",390,180,120,70,"none","a2",2.5],["text",270,222,"DATA APA PUN","13","iv","middle",700],["text",450,222,"256 BIT","14","iv","middle",700],["text",360,322,"SATU ARAH","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"SIDIK JARI DIGITAL","note":"SATU ARAH","big":"256 BIT","m":true},
+  "bab-1": {"k":"bars","title":"UKURAN TETAP","note":"KARAKTER HEKS SHA-256","data":[["1 HURUF",64],["1 NOVEL",64]]},
+  "bab-2": {"k":"split","title":"AVALANCHE","note":"SATU BIT BERUBAH","left":["SEBELUM",["a3f9…"]],"right":["SESUDAH",["x71c… total beda"]]},
+  "bab-3": {"k":"flow","title":"MAJU MUDAH","note":"MUNDUR MAHAKULIT","data":[["DATA",""],["HASH","CEPAT"],["BALIK?","RAKSASA"]]},
+  "bab-4": {"k":"steps","title":"DI MANA-MANA","note":"TANPA TERLIHAT","data":[["UNduhan","DIPERIKSA"],["KATA SANDI","DIHASH"],["BLOK DIRANTAI"]]},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"TETAP 256 BIT","big":"64 HEKS","sub":"DARI APA PUN","m":true},
+  "sesudahnya": {"k":"photohero","title":"SHA-1 PENSIUN","note":"ALGORITMA MENUA","big":"SHA-2","m":true}
+ }
+},
+{
+ "slug": "blockchain-buku-besar",
+ "title": "Blockchain — Buku Besar yang Salinannya di Mana-mana",
+ "subtitle": "Blok dirantai hash, semua salinan harus sepakat sebelum berubah",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "2008 Nakamoto", "eraStart": "2008-01-01", "status": "historis",
+ "wiki": "Blockchain",
+ "hook": "Bayangkan buku catatan yang halamannya tidak bisa dirobek, dan setiap orang di kota memegang salinannya. Untuk mengubah satu baris, semua salinan harus sepakat dulu — dan halaman baru dijahit ke halaman lama dengan sidik jari digitalnya. Itulah blockchain, buku besar terdistribusi yang diusulkan Satoshi Nakamoto pada 2008.",
+ "summary": "Blockchain adalah buku besar terdistribusi yang terdiri dari blok-blok berisi transaksi, dihubungkan berurutan melalui hash kriptografis blok sebelumnya (dengan pohon Merkle untuk transaksi di dalamnya). Salinan struktur itu disimpan banyak node dan perubahan diterima melalui mekanisme konsensus jaringan — bukan oleh satu admin — sehingga catatan lama praktis sulit diubah sepihak. Makalah Nakamoto 2008 memperkenalkannya sebagai fondasi Bitcoin, dan konsepnya kini dipakai lebih luas dari mata uang kripto.",
+ "statusNote": "Makalah ‘Bitcoin: A Peer-to-Peer Electronic Cash System’ terbit 2008; mekanisme konsensus bervariasi antar-jaringan (PoW, PoS, dan lainnya).",
+ "contentWarning": "Konten edukasi buku besar terdistribusi. Blockchain dijelaskan sebagai teknologi catatan, bukan ajakan investasi aset kripto.",
+ "cast": [
+  ["Satoshi Nakamoto", "Nama samaran pencipta Bitcoin dan makalah blockchain 2008.", "2008", "Satoshi Nakamoto"],
+  ["Blok dan hash rantai", "Unit catatan yang tertaut hash blok sebelumnya dalam rantai tak terputus.", "MERKLE + HASH", "Blockchain"]
+ ],
+ "places": [["Jaringan node global", "Penyimpanan salinan buku besar yang tersebar di banyak komputer.", "Blockchain"]],
+ "evidence": [["Rantai hash antarblok", "Pengaitan kriptografis yang mengamankan urutan dan isi seluruh blok.", "Blockchain"]],
+ "milestones": [
+  ["BAB · BUKU YANG TIDAK BISA DIROBEK", "Halaman dirantai hash", "Hapus satu, semua ketahuan.", ["Setiap blok berisi hash kriptografis blok tepat di depannya.", "Mengubah satu baris lama akan merusak seluruh rantai sesudahnya.", "Memalsukan sejarah berarti menulis ulang semua salinan sekaligus."], "archive", ["Rantai HASH", "TAK BISA ROBEK"]],
+  ["BAB · SALINAN DI MANA-MANA", "Node terdistribusi", "Tidak ada admin tunggal.", ["Ribuan komputer menyimpan salinan buku besar yang sama.", "Untuk menambahkan halaman baru, jaringan harus mencapai kesepakatan konsensus.", "Tidak ada satu server pun yang bisa memerintahkannya berubah sendirian."], "evidence", ["NODE", "KONSENSUS"]],
+  ["BAB · 2008 SEORANG NAKAMOTO", "Makalah sembilan halaman", "Proposal yang mengubah keuangan digital.", ["Pada 2008 makalah ‘Bitcoin: A Peer-to-Peer Electronic Cash System’ diunggah ke mailing list.", "Penulisnya memakai nama samaran Satoshi Nakamoto dan tidak pernah mengungkap identitasnya.", "Struktur blok berantai dalam makalah itu adalah blockchain modern."], "archive", ["2008", "NAKAMOTO"]],
+  ["BAB · LEBIH DARI MATA UANG", "Aplikasi catatan", "Aset digital sampai rantai pasok.", ["Teknologi yang sama dipakai untuk catatan aset, sertifikat, dan rantai pasok.", "Sebagian jaringan memakai bukti kepemilikan (proof-of-stake) bukan penambangan.", "Blockchain kini adalah pola buku besar, bukan hanya nama satu koin."], "street", ["CATATAN", "PASOK"]]
+ ],
+ "verdict": ["Buku besar tanpa pustakawan tunggal.", ["Blok dirantai hash dan disepakati jaringan — mengubah masa lalu praktis mustahil sepihak.", "Proposal sembilan halaman 2008 itu menjadi pola catatan era internet."], "archive", "Buku Besar Terdistribusi", ["2008", "KONSENSUS"]],
+ "aftermath": ["Identitas penciptanya tetap misteri.", ["Siapa Satoshi Nakamoto tetap tidak teridentifikasi resmi sampai hari ini.", "Makalahnya yang pendek itu terus dibaca ulang dunia."], "archive", "Sejarah Digital", ["MISTERI"]],
+ "sources": [
+  {"label": "Blockchain", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Blockchain", "kind": "ensiklopedia"},
+  {"label": "Satoshi Nakamoto", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto", "kind": "ensiklopedia"},
+  {"label": "Bitcoin white paper — bitcoin.org", "publisher": "Bitcoin.org", "url": "https://bitcoin.org/bitcoin.pdf", "kind": "resmi"}
+ ],
+ "motif": [["rect",200,185,80,70,"none","a",2.5],["rect",320,185,80,70,"none","a2",2.5],["rect",440,185,80,70,"none","iv",2.5],["line",280,220,320,220,"dg",3,0],["line",400,220,440,220,"dg",3,0],["text",360,322,"BLOK → BLOK → BLOK","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"BUKU TAK BISA DIROBEK","note":"2008 NAKAMOTO","big":"2008","m":true},
+  "bab-1": {"k":"layers","title":"RANTAI HASH","note":"SETIAP BLOK TERKAIT","data":["BLOK 1","BLOK 2 — HASH BLOK 1","BLOK 3 — HASH BLOK 2"]},
+  "bab-2": {"k":"split","title":"SALINAN DI MANA-MANA","note":"TANPA ADMIN TUNGGAL","left":["TERPUSAT",["Satu server kuasa"]],"right":["TERDISTRIBUSI",["Jaringan sepakat"]]},
+  "bab-3": {"k":"steps","title":"2008","note":"MAKALAH 9 HALAMAN","data":[["DITERBITKAN",""],["SAMARAN","NAKAMOTO"],["BITCOIN","LAHIR"]]},
+  "bab-4": {"k":"bignum","title":"LEBIH DARI KOIN","note":"POLA CATATAN","big":"BUKU BESAR","sub":"ASET, SERTIFIKAT, PASOK","m":true},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"RANTAI HASH + KONSENSUS","big":"2008","sub":"SALINAN DI MANA-MANA","m":true},
+  "sesudahnya": {"k":"photohero","title":"PENCIPTANYA MISTERI","note":"TAK TERIDENTIFIKASI","big":"?","m":true}
+ }
+},
+{
+ "slug": "bitcoin-tambang-digital",
+ "title": "Penambangan Bitcoin — Lomba Pecahkan Teka-teki Hash",
+ "subtitle": "Komputer berlomba menemukan hash berawalan nol, hadiahnya koin baru",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Proof-of-Work", "eraStart": "2009-01-01", "status": "historis",
+ "wiki": "Bitcoin mining",
+ "hook": "Penambang Bitcoin pada dasarnya berlomba menebak angka yang membuat hash bloknya berawalan banyak nol. Siapa yang berhasil duluan mengunggah blok baru, ia mendapat hadiah koin baru dan biaya transaksi. Lomba itu sengaja dibuat sulit — dan kesulitannya menyesuaikan otomatis tiap sekitar dua minggu.",
+ "summary": "Penambangan Bitcoin adalah proses proof-of-work: penambang mengubah nilai nonce berulang kali sampai hash SHA-256 blok kandidat memenuhi target kesulitan jaringan (awalan nol yang dituntut). Blok pertama yang memenuhi syarat disiarkan dan ditambahkan ke rantai, penambangnya menerima imbalan blok dan biaya transaksi. Kesulitan disesuaikan ulang secara berkala (sekitar tiap 2.016 blok, kira-kira dua minggu) agar waktu blok rata-rata tetap sekitar sepuluh menit.",
+ "statusNote": "Mekanisme PoW dan penyesuaian kesulitan adalah protokol Bitcoin yangmapan; imbalan blok berkurang melalui halving berkala.",
+ "contentWarning": "Konten edukasi protokol Bitcoin. Penambangan dijelaskan sebagai mekanisme konsensus, bukan rekomendasi investasi atau instruksi menambang.",
+ "cast": [
+  ["Penambang PoW", "Komputer yang berlomba menemukan hash blok yang memenuhi target kesulitan.", "NONCE", "Bitcoin mining"],
+  ["Penyesuaian kesulitan", "Mekanisme otomatis yang menjaga rata-rata blok sekitar sepuluh menit.", "TIAP ±2.016 BLOK", "Bitcoin mining"]
+ ],
+ "places": [["Jaringan Bitcoin global", "Arena lomba hash yang tersebar di banyak pool penambangan.", "Bitcoin mining"]],
+ "evidence": [["Hash berawalan nol", "Syarat keluaran hash yang dicari penambang dalam setiap percobaan nonce.", "Bitcoin mining"]],
+ "milestones": [
+  ["BAB · LOMBA TEBAK ANGKA", "Nonce berputar", "Hash berawalan nol dicari.", ["Setiap percobaan mengubah satu angka kecil bernama nonce dalam blok kandidat.", "Hash SHA-256-nya dihitung ulang dari awal setiap kali.", "Penambang mengulang jutaan sampai triliunan kali sampai menemukan awalan nol yang dituntut."], "archive", ["NONCE", "AWALAN NOL"]],
+  ["BAB · PEMENANG DIBERIKAN KOIN", "Imbalan blok", "Lomba yang dibayar protokol.", ["Blok pertama yang menemukan hash yang sah disiarkan ke jaringan.", "Jaringan memvalidasi dan menerimanya sebagai blok berikutnya.", "Penambang pemenang menerima imbalan blok baru plus biaya transaksi di blok itu."], "evidence", ["BLOK BARU", "IMBALAN"]],
+  ["BAB · SULITNYA MENYESUAIKAN DIRI", "Tiap ±2.016 blok", "Rata-rata tetap sepuluh menit.", ["Jika penambang bertambah cepat, kesulitan naik otomatis pada penyesuaian berikutnya.", "Jika melambat, kesulitan turun agar blok tetap sekitar sepuluh menit.", "Termometer jaringan itu menjaga ritme apapun jumlah pesertanya."], "archive", ["±10 MENIT", "OTOMATIS"]],
+  ["BAB · HADIAH BERKURANG", "Halving berkala", "Pasokan yang mengecil terjadwal.", ["Imbalan blok Bitcoin dipotong dua melalui peristiwa halving tiap 210.000 blok.", "Pasokan akhirnya mendekati batas 21 juta koin yang ditetapkan protokol.", "Penambangan adalah penerbitan terkendali, bukan pencetakan bebas."], "street", ["HALVING", "21 JUTA"]]
+ ],
+ "verdict": ["Lomba hash yang menjaga ritme.", ["Penambang berlomba menemukan hash berawalan nol dan pemenangnya menerbitkan blok berikutnya.", "Kesulitan otomatis menjaga ritme sepuluh menit selamanya."], "archive", "Proof-of-Work", ["NONCE", "10 MENIT"]],
+ "aftermath": ["Konsumsi energi menjadi debat.", ["Kebutuhan energi penambangan PoW menjadi topik kebijakan publik yang hidup.", "Lomba hash itu kini juga lomba legitimasi di mata dunia."], "archive", "Kebijakan Energi", ["DEBAT"]],
+ "sources": [
+  {"label": "Bitcoin mining", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Bitcoin_mining", "kind": "ensiklopedia"},
+  {"label": "Bitcoin — Wikipedia", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Bitcoin", "kind": "ensiklopedia"},
+  {"label": "Bitcoin white paper", "publisher": "Bitcoin.org", "url": "https://bitcoin.org/bitcoin.pdf", "kind": "resmi"}
+ ],
+ "motif": [["rect",270,165,180,95,"none","a",2.5],["text",360,215,"0000…","20","dg","middle",800],["text",360,322,"NONCE → HASH NOL","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"LOMBA HASH NOL","note":"PROOF-OF-WORK","big":"0000","m":true},
+  "bab-1": {"k":"flow","title":"TEBAK NONCE","note":"JUTAAN KALI","data":[["UBAH","NONCE"],["HASH SHA-256","BARU"],["ULANG","TRILIUNAN"]]},
+  "bab-2": {"k":"split","title":"PEMENANG DIBayar","note":"IMBALAN BLOK","left":["MENANG",["Blok diterbitkan"]],"right":["HADIAH",["Koin baru + biaya"]]},
+  "bab-3": {"k":"bars","title":"RITME TETAP","note":"MENIT PER BLOK (TARGET)","data":[["TARGET",10],["CEPAT",5],["SETELAH SESUAI",10]]},
+  "bab-4": {"k":"steps","title":"HALVING","note":"21 JUTA BATAS","data":[["IMBALAN","MENURUN"],["210 RB BLOK",""],["PASOKAN","TERBATAS"]]},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"LOMBA YANG MENJAGA RITME","big":"±10 MENIT","sub":"DISESUAIKAN OTOMATIS","m":true},
+  "sesudahnya": {"k":"photohero","title":"DEBAT ENERGI","note":"LEGITIMASI PoW","big":"PoW","m":true}
+ }
+}
+]

@@ -1,0 +1,2734 @@
+[
+ {
+  "slug": "mengapa-aplikasi-minta-izin-lokasi",
+  "title": "Mengapa Aplikasi Meminta Izin Lokasi",
+  "subtitle": "Aplikasi meminta lokasi untuk layanan lokal, iklan, dan keamanan — bedakan izin presisi dan perkiraan",
+  "subGenre": "privasi",
+  "region": "Ponsel",
+  "yearLabel": "Android dan iOS",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Location permission",
+  "hook": "Aplikasi cuaca tahu kotamu. Izin lokasi adalah gerbang yang menentukan seberapa banyak posisi ponselmu boleh dibagikan ke aplikasi.",
+  "summary": "Aplikasi meminta izin lokasi karena banyak layanan membutuhkannya: cuaca dan peta butuh kota pengguna, transportasi butuh titik jemput, kamera butuh tag tempat foto, dan sistem keamanan butuh verifikasi perangkat. Android dan iOS membagi izin menjadi lokasi presisi (titik GPS akurat) dan lokasi perkiraan (area kasar beberapa kilometer) serta opsi hanya saat aplikasi dipakai. Memilih perkiraan bila cukup adalah langkah privasi paling sederhana.",
+  "statusNote": "Penjelasan model izin Android dan iOS saat ini; nama menu dapat berubah antarversi tetapi struktur presisi/perkiraan stabil.",
+  "contentWarning": "Pembahasan izin sistem operasi; panduan privasi bersifat umum bukan nasihat hukum.",
+  "cast": [
+   [
+    "Sistem izin Android dan iOS",
+    "Dua platform yang membagi lokasi menjadi presisi GPS dan perkiraan area kasar untuk aplikasi.",
+    "PRESISI VS PERKIRAAN",
+    "Location permission"
+   ],
+   [
+    "Pengguna ponsel",
+    "Pemilik keputusan yang menentukan seberapa akurat lokasi boleh dibagikan.",
+    "KEPUTUSAN PENGGUNA",
+    "Mobile app"
+   ]
+  ],
+  "places": [
+   [
+    "Pengaturan ponsel",
+    "Tempat izin lokasi tiap aplikasi dapat ditinjau dan dicabut kapan saja.",
+    "Settings privacy"
+   ]
+  ],
+  "evidence": [
+   [
+    "Panel izin per aplikasi",
+    "Daftar aplikasi yang memiliki akses lokasi pada pengaturan privasi ponsel.",
+    "App permissions settings"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · LAYANAN MEMANG BUTUH",
+    "Alasan sah",
+    "Cuaca sampai ojek.",
+    [
+     "Aplikasi cuaca butuh kotamu, peta butuh posisimu, dan ojek daring butuh titik jemput yang tepat.",
+     "Kamera menambahkan koordinat pada foto agar album kenangan tertata menurut tempat.",
+     "Sebagian izin lokasi memang fungsional, bukan sekadar rasa ingin tahu pengembang."
+    ],
+    "archive",
+    [
+     "LAYANAN LOKAL",
+     "FUNGSIONAL"
+    ]
+   ],
+   [
+    "BAB · DUA TINGKAT AKURASI",
+    "Presisi dan perkiraan",
+    "Pilih seperlunya.",
+    [
+     "Android dan iOS kini menawarkan lokasi presisi berupa titik GPS akurat hingga hitungan meter.",
+     "Ada pula lokasi perkiraan berupa area kasar beberapa kilometer yang cukup untuk cuaca dan berita lokal.",
+     "Banyak aplikasi tetap berfungsi baik dengan perkiraan, sehingga presisi adalah kemewahan yang opsional."
+    ],
+    "evidence",
+    [
+     "PRESISI GPS",
+     "PERKIRAAN AREA"
+    ]
+   ],
+   [
+    "BAB · HANYA SAAT DIPAKAI",
+    "Kontrol waktu",
+    "Latar belakang dibatasi.",
+    [
+     "Sistem modern membedakan izin saat aplikasi dipakai dan izin selalu di latar belakang.",
+     "Izin latar belakang yang luas adalah yang paling berisiko karena posisi terus terkirim diam-diam.",
+     "Indikator sistem kini menunjukkan kapan aplikasi benar-benar mengakses lokasi."
+    ],
+    "evidence",
+    [
+     "SAAT DIPAKAI",
+     "BUKAN SELALU"
+    ]
+   ],
+   [
+    "BAB · TINJAU SECARA BERKALA",
+    "Kebiasaan pengguna",
+    "Cabut yang tak perlu.",
+    [
+     "Daftar aplikasi berizin lokasi dapat ditinjau di pengaturan privasi kapan saja.",
+     "Cabut akses aplikasi yang tidak lagi terpakai atau hanya butuh perkiraan kota.",
+     "Perubahan kecil ini memutus banyak aliran data posisi diam-diam dari ponselmu."
+    ],
+    "archive",
+    [
+     "TINJAU BERKALA",
+     "CABUT TAK PERLU"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Izin lokasi adalah keran, bukan saklar.",
+   [
+    "Presisi dan waktu akses adalah dua tuas utama yang bisa diatur pengguna.",
+    "Perkiraan kota cukup untuk banyak layanan sehari-hari."
+   ],
+   "archive",
+   "Privasi ponsel",
+   [
+    "PRESISI?",
+    "PERKIRAAN?"
+   ]
+  ],
+  "aftermath": [
+   "Posisimu adalah data yang hidup.",
+   [
+    "Setiap aplikasi berizin lokasi dapat mencatat riwayat pergerakanmu.",
+    "Kontrol berkala adalah kebersihan digital paling sederhana."
+   ],
+   "archive",
+   "Pengaturan privasi",
+   [
+    "TINJAU IZIN"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Location permissions — Android",
+    "publisher": "Google Support",
+    "url": "https://support.google.com/",
+    "kind": "resmi"
+   },
+   {
+    "label": "Location services privacy — Apple",
+    "publisher": "Apple Support",
+    "url": "https://support.apple.com/",
+    "kind": "resmi"
+   },
+   {
+    "label": "Mobile location privacy — EFF",
+    "publisher": "Electronic Frontier Foundation",
+    "url": "https://www.eff.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "IZIN",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "LOKASI APLIKASI",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "MINTA LOKASIMU",
+    "note": "IZIN PENGGUNA",
+    "big": "IZIN",
+    "m": true
+   },
+   "bab-1": {
+    "k": "layers",
+    "title": "ALASAN SAH",
+    "note": "LAYANAN LOKAL",
+    "data": [
+     "CUACA DAN PETA",
+     "OJEK DAN KAMERA",
+     "KEAMANAN AKUN"
+    ]
+   },
+   "bab-2": {
+    "k": "split",
+    "title": "DUA AKURASI",
+    "note": "PRESISI VS PERKIRAAN",
+    "left": [
+     "PRESISI",
+     [
+      "Titik GPS meteran"
+     ]
+    ],
+    "right": [
+     "PERKIRAAN",
+     [
+      "Area kilometer"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "steps",
+    "title": "WAKTU AKSES",
+    "note": "SAAT DIPAKAI SAJA",
+    "data": [
+     [
+      "SAAT",
+      "DIPAKAI"
+     ],
+     [
+      "INDIKATOR",
+      "TERLIHAT"
+     ],
+     [
+      "LATAR",
+      "DIBATASI"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "flow",
+    "title": "TINJAU BERKALA",
+    "note": "KEBIASAAN PENGGUNA",
+    "data": [
+     [
+      "BUKA",
+      "PENGATURAN"
+     ],
+     [
+      "TINJAU",
+      "DAFTAR IZIN"
+     ],
+     [
+      "CABUT",
+      "YANG TAK PERLU"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "split",
+    "title": "PILIH SECUKUPNYA",
+    "note": "PRIVASI PRAKTIS",
+    "left": [
+     "PRESISI",
+     [
+      "Bila butuh titik"
+     ]
+    ],
+    "right": [
+     "PERKIRAAN",
+     [
+      "Bila cukup kota"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "TINJAU BERKALA",
+    "note": "KEBERSIHAN DIGITAL",
+    "big": "PRIVASI",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "streaming-bitrate-adaptif",
+  "title": "Streaming Bitrate Adaptif — Video yang Menyesuaikan Jaringanmu",
+  "subtitle": "Pemutar mengukur kecepatan unduh terus-menerus dan berganti kualitas video agar putaran tidak tersendat",
+  "subGenre": "streaming",
+  "region": "Internet video",
+  "yearLabel": "Standar HLS/DASH",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Adaptive bitrate streaming",
+  "hook": "Kualitas video naik turun sendiri. Streaming adaptif adalah sistem yang terus mengukur jaringanmu dan mengganti kualitas video secara diam-diam.",
+  "summary": "Streaming adaptif memecah video menjadi potongan kecil pada banyak tingkat kualitas, dari rendah untuk jaringan lambat sampai tinggi untuk jaringan cepat. Pemutar mengunduh potongan berikutnya pada tingkat yang dipilih berdasarkan kecepatan unduh terukur potongan sebelumnya, memakai protokol seperti HLS Apple dan DASH MPEG. Hasilnya video jarang berhenti di tengah: kualitas merendah sesaat saat jaringan macet, lalu naik lagi ketika lapang.",
+  "statusNote": "Penjelasan HLS dan DASH sebagai standar industri; implementasi tiap platform bervariasi parameternya.",
+  "contentWarning": "Pembahasan teknologi streaming; contoh bitrate bersifat ilustratif umum.",
+  "cast": [
+   [
+    "Pemutar video adaptif",
+    "Perangkat lunak pemutar yang mengukur throughput dan memilih tingkat kualitas potongan video berikutnya.",
+    "ALGORITMA PEMUTAR",
+    "Adaptive bitrate streaming"
+   ],
+   [
+    "Server video HLS/DASH",
+    "Penyimpan potongan video multi-kualitas yang dikirim sesuai permintaan pemutar.",
+    "POTONGAN MULTI-KUALITAS",
+    "HTTP Live Streaming"
+   ]
+  ],
+  "places": [
+   [
+    "Internet rumah",
+    "Jaringan yang kecepatan efektifnya berubah-ubah dan menjadi dasar keputusan adaptif pemutar.",
+    "Home broadband"
+   ]
+  ],
+  "evidence": [
+   [
+    "Manifest playlist HLS/DASH",
+    "File indeks berisi daftar tingkat kualitas yang ditawarkan satu judul video.",
+    "HLS playlist"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · VIDEO DIPOTONG KECIL",
+    "HLS dan DASH",
+    "Bukan satu file utuh.",
+    [
+     "Video streaming modern dipotong menjadi segmen-segmen berdurasi beberapa detik saja.",
+     "Setiap segmen tersedia dalam banyak tingkat kualitas, dari buram ringan sampai tajam penuh.",
+     "Pemutar tidak mengunduh satu file raksasa; ia mengunduh segmen demi segmen seperlunya."
+    ],
+    "archive",
+    [
+     "POTONGAN SEGMEN",
+     "MULTI-KUALITAS"
+    ]
+   ],
+   [
+    "BAB · UKUR LALU PILIH",
+    "Kecepatan terukur",
+    "Setiap segmen memberi data.",
+    [
+     "Pemutar mencatat berapa cepat segmen terakhir selesai terunduh dari jaringanmu.",
+     "Angka throughput itulah dasar memilih kualitas segmen berikutnya secara real time.",
+     "Jaringan cepat mendapat segmen tajam; jaringan padat otomatis turun ke kualitas ringan."
+    ],
+    "evidence",
+    [
+     "UKUR THROUGHPUT",
+     "PILIH KUALITAS"
+    ]
+   ],
+   [
+    "BAB · DUA FAMILI BESAR",
+    "HLS dan DASH",
+    "Dua nama satu ide.",
+    [
+     "HLS dari Apple mempopulerkan playlist teks berisi daftar varian kualitas yang bisa dipilih pemutar.",
+     "DASH dari MPEG adalah saudara standarnya dengan manifest XML yang ekuivalen fungsinya.",
+     "Hampir semua layanan video besar kini berbicara dalam salah satu atau kedua dialek ini."
+    ],
+    "archive",
+    [
+     "HLS APPLE",
+     "DASH MPEG"
+    ]
+   ],
+   [
+    "BAB · TANPA BERHENTI DI TENGAH",
+    "Pengalaman pengguna",
+    "Turun sesaat, bukan macet.",
+    [
+     "Saat jaringan melambat, kualitas turun beberapa detik alih-alih pemutaran berhenti menunggu.",
+     "Saat jaringan lapang kembali, kualitas naik bertahap menuju tajam semula.",
+     "Adaptasi berkelanjutan inilah yang membuat streaming terasa mulus di jaringan yang tak pernah stabil sempurna."
+    ],
+    "archive",
+    [
+     "TURUN SESAAT",
+     "NAIK BERTAHAP"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Kualitas mengikuti jaringan, bukan sebaliknya.",
+   [
+    "Segmen kecil dan pengukuran terus-menerus adalah inti streaming adaptif.",
+    "HLS dan DASH adalah dua dialek standarnya."
+   ],
+   "archive",
+   "Streaming video",
+   [
+    "HLS",
+    "DASH"
+   ]
+  ],
+  "aftermath": [
+   "Video modern adalah aliran keputusan.",
+   [
+    "Setiap beberapa detik pemutar memutuskan nasib kualitas berikutnya.",
+    "Kelancaran yang terasa adalah hasil adaptasi yang tak terlihat."
+   ],
+   "archive",
+   "Internet video",
+   [
+    "ADAPTIF TERUS"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "HTTP Live Streaming (HLS)",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Adaptive bitrate streaming",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "DASH Industry Forum",
+    "publisher": "DASH Industry Forum",
+    "url": "https://dashif.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "ADAPTIF",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "HLS · DASH",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "MENYESUAIKAN DIRI",
+    "note": "SEGMEN PER SEGMEN",
+    "big": "HLS",
+    "m": true
+   },
+   "bab-1": {
+    "k": "layers",
+    "title": "VIDEO DIPOTONG",
+    "note": "SEGMEN KECIL",
+    "data": [
+     "SEGMEN DETIKAN",
+     "BANYAK KUALITAS",
+     "UNDUH SEPERLUNYA"
+    ]
+   },
+   "bab-2": {
+    "k": "flow",
+    "title": "UKUR LALU PILIH",
+    "note": "SETIAP SEGMEN",
+    "data": [
+     [
+      "UNDUH",
+      "SEGMEN"
+     ],
+     [
+      "UKUR",
+      "KECEPATAN"
+     ],
+     [
+      "PILIH",
+      "KUALITAS"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "split",
+    "title": "DUA STANDAR",
+    "note": "SATU IDE",
+    "left": [
+     "HLS",
+     [
+      "Dari Apple"
+     ]
+    ],
+    "right": [
+     "DASH",
+     [
+      "Dari MPEG"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "steps",
+    "title": "TANPA MACET",
+    "note": "PENGALAMAN PENGGUNA",
+    "data": [
+     [
+      "MACET",
+      "KUALITAS TURUN"
+     ],
+     [
+      "LAPANG",
+      "NAIK LAGI"
+     ],
+     [
+      "PUTAR",
+      "TERUS"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "PER SEGMEN",
+    "note": "UKUR TERUS",
+    "big": "SEGMEN",
+    "sub": "KEPUTUSAN KUALITAS",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "ALIRAN KEPUTUSAN",
+    "note": "TIAP BEBERAPA DETIK",
+    "big": "ADAPTIF",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "websocket-vs-polling",
+  "title": "WebSocket vs Polling — Dua Cara Ponsel Mendengar Kabar",
+  "subtitle": "Polling bertanya berulang kali; WebSocket membuka satu saluran dua arah yang dijaga tetap hidup",
+  "subGenre": "jaringan-web",
+  "region": "Web",
+  "yearLabel": "RFC 6455",
+  "eraStart": "2011-12-01",
+  "status": "historis",
+  "wiki": "WebSocket",
+  "hook": "Server menunggumu bertanya terus. Polling membuat klien bertanya berulang, WebSocket membuka satu jalur dua arah yang terus terjaga.",
+  "summary": "Polling adalah pola klien bertanya ke server secara berkala: sudah ada yang baru? WebSocket menggantikannya dengan satu koneksi persisten berbasis protokolnya sendiri di atas TCP, tempat server dan klien bisa saling mengirim pesan kapan pun tanpa membuka permintaan baru. Batasnya: polling sederhana dan melewati semua infrastruktur HTTP biasa, sedangkan WebSocket butuh pengelolaan koneksi, ping penjaga hidup, dan infrastruktur khusus. Keduanya tetap hidup berdampingan hingga 2026.",
+  "statusNote": "Penjelasan pola arsitektur umum; detail protokol merujuk RFC 6455 untuk WebSocket.",
+  "contentWarning": "Pembahasan jaringan web; contoh kasus bersifat arsitektur umum.",
+  "cast": [
+   [
+    "Klien polling",
+    "Aplikasi yang bertanya berulang secara berkala apakah ada data baru di server.",
+    "BERTANYA TERUS",
+    "Polling (computer science)"
+   ],
+   [
+    "Koneksi WebSocket",
+    "Satu saluran TCP persisten dua arah antara klien dan server yang dijaga tetap hidup.",
+    "SATU JALUR HIDUP",
+    "WebSocket"
+   ]
+  ],
+  "places": [
+   [
+    "Browser dan server web",
+    "Dua ujung tempat polling dan WebSocket bersaing menjadi cara mendengar kabar terbaru.",
+    "Web browser server"
+   ]
+  ],
+  "evidence": [
+   [
+    "RFC 6455",
+    "Dokumen standar protokol WebSocket yang diterbitkan IETF pada 2011.",
+    "RFC 6455"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · BERTANYA TAK HENTI",
+    "Polling klasik",
+    "Sudah ada yang baru?",
+    [
+     "Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu.",
+     "Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel percuma.",
+     "Pola ini sederhana dan menembus semua firewall karena berbentuk permintaan web biasa."
+    ],
+    "archive",
+    [
+     "BERTANYA BERULANG",
+     "BOROS KOSONG"
+    ]
+   ],
+   [
+    "BAB · SATU SALURAN DUA ARAH",
+    "WebSocket",
+    "Server bisa menyapa duluan.",
+    [
+     "WebSocket membuka satu koneksi TCP persisten yang kedua ujungnya bisa mengirim kapan pun.",
+     "Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ada kabar.",
+     "Satu jabat tangan awal di HTTP kemudian berubah menjadi jalur permanen gesit."
+    ],
+    "evidence",
+    [
+     "SATU KONEKSI",
+     "DUA ARAH"
+    ]
+   ],
+   [
+    "BAB · MENJAGA JALUR TETAP HIDUP",
+    "Ping dan reconnect",
+    "Biaya persisten.",
+    [
+     "Koneksi persisten butuh pesan ping berkala agar tidak diputus diam-diam oleh perantara jaringan.",
+     "Klien harus menangani putus sambung dan menyambung ulang dengan cerdas.",
+     "Infrastruktur server juga harus memegang banyak koneksi terbuka sekaligus."
+    ],
+    "evidence",
+    [
+     "PING BERKALA",
+     "SAMBUNG ULANG"
+    ]
+   ],
+   [
+    "BAB · KAPAN MEMILIH MANA",
+    "Keputusan arsitek",
+    "Sederhana vs seketika.",
+    [
+     "Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala.",
+     "WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus seketika.",
+     "Banyak sistem nyata memakai polling untuk data lambat dan WebSocket untuk data hidup."
+    ],
+    "archive",
+    [
+     "POLLING LAMBAT",
+     "WEBSOCKET SEKETIKA"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Bertanya terus atau dijaga terhubung.",
+   [
+    "Polling menawar kesederhanaan dengan biaya pertanyaan kosong.",
+    "WebSocket menawar keseketikaan dengan biaya koneksi persisten."
+   ],
+   "archive",
+   "Arsitektur web",
+   [
+    "2 POLA"
+   ]
+  ],
+  "aftermath": [
+   "Keduanya masih hidup berdampingan.",
+   [
+    "Web bukan medan satu pemenang.",
+    "Kebutuhan data menentukan pola yang dipilih arsitek."
+   ],
+   "archive",
+   "Jaringan web",
+   [
+    "PILIH TEPAT"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "WebSocket",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/WebSocket",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Polling — computer science",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Polling_(computer_science)",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "RFC 6455 — WebSocket Protocol",
+    "publisher": "IETF",
+    "url": "https://www.rfc-editor.org/rfc/rfc6455",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "WS",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "WEBSOCKET",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "DUA CARA MENDENGAR",
+    "note": "POLLING VS WEBSOCKET",
+    "big": "2 CARA",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "POLLING",
+    "note": "BERTANYA BERULANG",
+    "data": [
+     [
+      "TANYA",
+      "ADA BARU?"
+     ],
+     [
+      "KOSONG",
+      "TANYA LAGI"
+     ],
+     [
+      "TERUS",
+      "BERULANG"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "steps",
+    "title": "WEBSOCKET",
+    "note": "SALURAN PERSISTEN",
+    "data": [
+     [
+      "JABAT",
+      "TANGAN HTTP"
+     ],
+     [
+      "JALUR",
+      "TERBUKA"
+     ],
+     [
+      "DUA ARAH",
+      "BEBAS"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "layers",
+    "title": "BIAYA HIDUP",
+    "note": "PING DAN SAMBUNG ULANG",
+    "data": [
+     "PING BERKALA",
+     "RECONNECT CERDAS",
+     "KONEKSI TERBUKA BANYAK"
+    ]
+   },
+   "bab-4": {
+    "k": "split",
+    "title": "PILIH MANA",
+    "note": "KEBUTUHAN DATA",
+    "left": [
+     "POLLING",
+     [
+      "Data lambat cukup"
+     ]
+    ],
+    "right": [
+     "WEBSOCKET",
+     [
+      "Harus seketika"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "split",
+    "title": "DUA POLA HIDUP",
+    "note": "BUKAN SATU PEMENANG",
+    "left": [
+     "POLLING",
+     [
+      "Sederhana"
+     ]
+    ],
+    "right": [
+     "WEBSOCKET",
+     [
+      "Seketika"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "PILIH TEPAT",
+    "note": "BERDASAR DATA",
+    "big": "ARSITEK",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "edge-computing",
+  "title": "Edge Computing — Komputer di Dekat Penggunamu",
+  "subtitle": "Fungsi aplikasi dijalankan di server tepi yang dekat pengguna, bukan satu pusat data jauh di benua lain",
+  "subGenre": "infrastruktur",
+  "region": "Awan global",
+  "yearLabel": "Arsitektur modern",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Edge computing",
+  "hook": "Komputer di dekatmu bekerja. Edge computing memindahkan sebagian kerja aplikasi ke server yang dekat dengan penggunamu di mana pun.",
+  "summary": "Edge computing menjalankan kode dan data sedekat mungkin dengan pengguna akhir, pada jaringan tepi (edge) ratusan titik di seluruh dunia, alih-alih memusatkannya di satu pusat data jauh. Fungsi tepi seperti personalisasi halaman, autentikasi cepat, dan pemrosesan API ringan berjalan di server terdekat sehingga latensinya turun drastis dibanding perjalanan ke benua lain. Beda dengan CDN yang meng-cache konten statis, edge mengeksekusi kode dinamis sesuai permintaan setiap pengguna.",
+  "statusNote": "Penjelasan arsitektur edge modern; batas dengan CDN bersifat praktis dan sering tumpang tindih pada penyedia yang sama.",
+  "contentWarning": "Pembahasan infrastruktur awan; contoh latensi bersifat ilustratif umum.",
+  "cast": [
+   [
+    "Server tepi global",
+    "Jaringan ratusan titik komputasi di kota-kota dunia yang menjalankan fungsi dekat pengguna.",
+    "RATUSAN TITIK",
+    "Edge computing"
+   ],
+   [
+    "Pusat data terpusat",
+    "Model lama yang menjalankan semua kode di segelintir lokasi jauh dari pengguna kebanyakan.",
+    "MODEL LAMA",
+    "Data center"
+   ]
+  ],
+  "places": [
+   [
+    "Kota-kota pengguna",
+    "Tempat server tepi terdekat melayani permintaan dalam hitungan milidetik perjalanan.",
+    "Global cities"
+   ]
+  ],
+  "evidence": [
+   [
+    "Fungsi tepi tanpa server",
+    "Kode kecil yang di-deploy ke jaringan tepi dan berjalan sesuai permintaan pengguna.",
+    "Serverless edge functions"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · JAUH ITU LAMBAT",
+    "Masalah jarak",
+    "Cahaya pun butuh waktu.",
+    [
+     "Permintaan ke pusat data di benua lain menempuh perjalanan bolak-balik yang memakan waktu terasa.",
+     "Untuk aplikasi interaktif, jeda jarak itu berubah menjadi halaman yang lambat merespons.",
+     "Edge computing lahir dari fisika sederhana: lebih dekat berarti lebih cepat."
+    ],
+    "archive",
+    [
+     "JARAK MAKAN WAKTU",
+     "LATENSI"
+    ]
+   ],
+   [
+    "BAB · RATUSAN TITIK TEpi",
+    "Jaringan global",
+    "Dekat hampir di mana saja.",
+    [
+     "Penyedia awan kini menjalankan fungsi di ratusan kota di seluruh dunia sekaligus.",
+     "Permintaan pengguna dirutekan otomatis ke titik tepi terdekat yang tersedia.",
+     "Kode yang sama dapat berjalan di semua titik tanpa memikirkan lokasi pusat."
+    ],
+    "evidence",
+    [
+     "RATUSAN KOTA",
+     "RUTE TERDEKAT"
+    ]
+   ],
+   [
+    "BAB · BEDA DENGAN CDN",
+    "Eksekusi vs cache",
+    "Dinamis, bukan sekadar salinan.",
+    [
+     "CDN menyimpan salinan konten statis agar gambar dan video cepat tiba dari tepi.",
+     "Edge mengeksekusi kode dinamis per pengguna: personalisasi, autentikasi, dan logika API ringan.",
+     "Batas keduanya kabur pada penyedia modern, tetapi ide dasarnya berbeda."
+    ],
+    "archive",
+    [
+     "CDN CACHE",
+     "EDGE EKSEKUSI"
+    ]
+   ],
+   [
+    "BAB · RINGAN DI TEPI, BERAT DI PUSAT",
+    "Pembagian kerja",
+    "Arsitektur hibrida.",
+    [
+     "Tugas ringan dan sensitif latensi tinggal di tepi dekat pengguna.",
+     "Basis data besar dan komputasi berat tetap berada di pusat data utama.",
+     "Kombinasi keduanya adalah pola dominan layanan web modern hingga 2026."
+    ],
+    "archive",
+    [
+     "RINGAN KE TEPI",
+     "BERAT KE PUSAT"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Dekat adalah fitur arsitektur.",
+   [
+    "Edge memindahkan kode ke arah pengguna, bukan menunggu pengguna datang.",
+    "CDN meng-cache benda mati; edge menjalankan logika hidup."
+   ],
+   "archive",
+   "Awan modern",
+   [
+    "EDGE",
+    "CDN"
+   ]
+  ],
+  "aftermath": [
+   "Pusatnya kini di mana-mana.",
+   [
+    "Ratusan titik tepi membuat jawaban terasa lokal di setiap kota.",
+    "Fisika cahaya tetap menjadi batas akhir kecepatan."
+   ],
+   "archive",
+   "Internet global",
+   [
+    "TERSERBAR"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Edge computing",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Edge_computing",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Content delivery network",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Cloudflare Workers docs",
+    "publisher": "Cloudflare",
+    "url": "https://developers.cloudflare.com/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "EDGE",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "TEPI AWAN",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "DEKAT PENGGUNA",
+    "note": "EDGE COMPUTING",
+    "big": "EDGE",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "MASALAH JARAK",
+    "note": "CAHAYA BUTUH WAKTU",
+    "data": [
+     [
+      "MINTA",
+      "JAUH"
+     ],
+     [
+      "PULANG",
+      "LAMA"
+     ],
+     [
+      "TERASA",
+      "LAMBAT"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "layers",
+    "title": "RATUSAN TITIK",
+    "note": "DI SELURUH DUNIA",
+    "data": [
+     "KOTA-KOTA PENGGUNA",
+     "RUTE KE TERDEKAT",
+     "KODE SAMA"
+    ]
+   },
+   "bab-3": {
+    "k": "split",
+    "title": "CDN VS EDGE",
+    "note": "CACHE VS EKSEKUSI",
+    "left": [
+     "CDN",
+     [
+      "Salinan benda mati"
+     ]
+    ],
+    "right": [
+     "EDGE",
+     [
+      "Logika hidup"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "flow",
+    "title": "PEMBAGIAN KERJA",
+    "note": "HIBRIDA MODERN",
+    "data": [
+     [
+      "RINGAN",
+      "KE TEPI"
+     ],
+     [
+      "BERAT",
+      "KE PUSAT"
+     ],
+     [
+      "CEPAT",
+      "DAN KUAT"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "RATUSAN KOTA",
+    "note": "PUSAT DI MANA-MANA",
+    "big": "TEPI",
+    "sub": "DEKAT PENGGUNA",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "JAWABAN LOKAL",
+    "note": "DI SETIAP KOTA",
+    "big": "CEPAT",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "sinkronisasi-waktu-ntp",
+  "title": "Sinkronisasi Waktu NTP — Semua Jam Menyerah pada Satu Jam Atom",
+  "subtitle": "Network Time Protocol menyelaraskan jam miliaran perangkat ke jam atom melalui rantai strata berlapis",
+  "subGenre": "protokol",
+  "region": "Internet",
+  "yearLabel": "RFC 5900",
+  "eraStart": "2010-07-01",
+  "status": "historis",
+  "wiki": "Network Time Protocol",
+  "hook": "Jam di semua perangkat sama. NTP menyelaraskan miliaran jam perangkat ke rujukan jam atom yang tak pernah meleset jauh.",
+  "summary": "Network Time Protocol (NTP) menyelaraskan jam sistem komputer di seluruh internet ke waktu acuan bertingkat: jam atom di lapisan strata 1, server strata 2 di bawahnya, dan seterusnya hingga perangkat pengguna. Protokol ini mengukur waktu tempuh paket pergi-pulang dan mengestimasi offset jam lokal, lalu menyesuaikannya bertahap agar tidak melompat kasar. Tanpa NTP, catatan log server, sertifikat TLS, dan transaksi keuangan akan kacau oleh jam perangkat yang meleset menit demi menit.",
+  "statusNote": "Penjelasan protokol RFC 5900; akurasi praktis bergantung topologi jaringan dan kualitas sumber waktu perangkat.",
+  "contentWarning": "Pembahasan protokol jaringan; contoh besaran offset bersifat ilustratif umum.",
+  "cast": [
+   [
+    "Jam atom strata 1",
+    "Sumber waktu acuan paling akurat yang menjadi induk semua lapisan NTP di bawahnya.",
+    "ACUAN UTAMA",
+    "NTP"
+   ],
+   [
+    "Perangkat pengguna",
+    "Komputer dan ponsel yang jam lokalnya dikoreksi bertahap oleh protokol NTP.",
+    "JAM DIKOREKSI",
+    "Network Time Protocol"
+   ]
+  ],
+  "places": [
+   [
+    "Internet global",
+    "Jaringan tempat rantai strata waktu menyebar dari jam atom ke miliaran perangkat.",
+    "Internet"
+   ]
+  ],
+  "evidence": [
+   [
+    "Strata NTP",
+    "Jenjang lapisan sumber waktu dari strata 1 di dekat jam atom sampai strata klien pengguna.",
+    "Stratum (NTP)"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · JAM Ponsel BOHONG PELAN",
+    "Drift alami",
+    "Kristal meleset tiap hari.",
+    [
+     "Jam kuarsa di ponsel dan server meleset detik hingga menit seiring waktu karena presisi kristalnya terbatas.",
+     "Tanpa koreksi, log dan transaksi dari perangkat berbeda akan tercatat pada waktu yang saling bertentangan.",
+     "NTP lahir untuk membuat semua perangkat sepakat soal sekarang yang sama."
+    ],
+    "archive",
+    [
+     "DRIFT KUARSA",
+     "MELESET PELAN"
+    ]
+   ],
+   [
+    "BAB · BERTINGKAT DARI ATOM",
+    "Strata waktu",
+    "Rantai kepercayaan.",
+    [
+     "Jam atom adalah sumber strata 1 yang menjadi induk rujukan waktu jaringan.",
+     "Server strata 2 menyelaraskan diri kepadanya, lalu strata 3 menyelaraskan ke strata 2.",
+     "Rantai berjenjang ini menyebar ke miliaran perangkat tanpa membebani jam atomnya."
+    ],
+    "evidence",
+    [
+     "STRATA 1",
+     "JAM ATOM"
+    ]
+   ],
+   [
+    "BAB · MENGUKUR BOLAK-BALIK",
+    "Offset paket",
+    "Perjalanan pulang-pergi.",
+    [
+     "NTP mengirim paket bertanda waktu dan mencatat waktu kirim, tiba, balas, dan kembali.",
+     "Dari empat cap waktu itu protokol mengestimasi offset jam lokal dan keterlambatan jaringan.",
+     "Koreksi diterapkan bertahap agar jam tidak melompat kasar di tengah sistem berjalan."
+    ],
+    "evidence",
+    [
+     "4 CAP WAKTU",
+     "ESTIMASI OFFSET"
+    ]
+   ],
+   [
+    "BAB · TANPA DIA, SEMUA KACAU",
+    "Taruhan global",
+    "Sertifikat sampai log.",
+    [
+     "Sertifikat TLS memeriksa tanggal berlaku sehingga jam meleset bisa menolak koneksi yang sah.",
+     "Log server dari banyak negara hanya bisa diurutkan bermakna bila jamnya sepakat.",
+     "NTP adalah infrastruktur diam-diam yang menopang hampir semua sistem digital modern."
+    ],
+    "archive",
+    [
+     "TLS DAN LOG",
+     "SEPAKAT WAKTU"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Internet sepakat soal sekarang.",
+   [
+    "Rantai strata membawa waktu jam atom ke setiap perangkat.",
+    "Koreksi bertahap menjaga jam tetap jujur tanpa lompatan."
+   ],
+   "archive",
+   "Protokol NTP",
+   [
+    "STRATA",
+    "OFFSET"
+   ]
+  ],
+  "aftermath": [
+   "Waktu adalah layanan publik tak terlihat.",
+   [
+    "Setiap koneksi aman dan log yang rapi berutang pada NTP.",
+    "Jam yang diam-diam diluruskan adalah fondasi kepercayaan digital."
+   ],
+   "archive",
+   "Internet",
+   [
+    "SINKRON TERUS"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Network Time Protocol",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Network_Time_Protocol",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "RFC 5900 — NTPv4",
+    "publisher": "IETF",
+    "url": "https://www.rfc-editor.org/rfc/rfc5900",
+    "kind": "resmi"
+   },
+   {
+    "label": "NTP servers — pool.ntp.org",
+    "publisher": "NTP Pool Project",
+    "url": "https://www.ntppool.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "NTP",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "SINKRON WAKTU",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "SATU WAKTU GLOBAL",
+    "note": "TANPA NTP KACAU",
+    "big": "NTP",
+    "m": true
+   },
+   "bab-1": {
+    "k": "steps",
+    "title": "JAM MELESET",
+    "note": "DRIFT KUARSA",
+    "data": [
+     [
+      "KUARSA",
+      "MELESET"
+     ],
+     [
+      "HARI",
+      "DEMI HARI"
+     ],
+     [
+      "LOG",
+      "BERTENTANGAN"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "layers",
+    "title": "STRATA ATOM",
+    "note": "RANTAI KEPERCAYAAN",
+    "data": [
+     "STRATA 1 JAM ATOM",
+     "STRATA 2 SERVER",
+     "STRATA PENGGUNA"
+    ]
+   },
+   "bab-3": {
+    "k": "flow",
+    "title": "UKUR BOLAK-BALIK",
+    "note": "ESTIMASI OFFSET",
+    "data": [
+     [
+      "KIRIM",
+      "PAKET WAKTU"
+     ],
+     [
+      "CATAT",
+      "4 CAP"
+     ],
+     [
+      "KOREKSI",
+      "BERTAHAP"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "split",
+    "title": "TARUHAN DIAM-DIAM",
+    "note": "TLS SAMPAI LOG",
+    "left": [
+     "TANPA NTP",
+     [
+      "Sertifikat ditolak"
+     ]
+    ],
+    "right": [
+     "DENGAN NTP",
+     [
+      "Semua sepakat"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "MILIARAN JAM",
+    "note": "SATU ACUAN ATOM",
+    "big": "ATOM",
+    "sub": "MELALUI STRATA",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "WAKTU PUBLIK TAK TERLIHAT",
+    "note": "FONDASI DIGITAL",
+    "big": "WAKTU",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "enkripsi-ujung-ke-ujung-pesan",
+  "title": "Enkripsi Ujung-ke-Ujung Pesan — Hanya Dua Ujung yang Bisa Membaca",
+  "subtitle": "Pesan dikunci di gawai pengirim dan hanya dibuka di gawai penerima; server hanya membawa amplop tertutup",
+  "subGenre": "keamanan-komunikasi",
+  "region": "Aplikasi pesan",
+  "yearLabel": "Protokol Signal",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "End-to-end encryption",
+  "hook": "Hanya pengirim dan penerima bisa membaca. Enkripsi ujung-ke-ujung mengunci pesan di perangkatmu sebelum server menyentuhnya.",
+  "summary": "Enkripsi ujung-ke-ujung (E2EE) pada aplikasi pesan modern mengenkripsi isi pesan di perangkat pengirim dengan kunci yang hanya dimiliki perangkat penerima, biasanya melalui protokol Signal dengan pertukaran kunci Diffie-Hellman berlapis dan kunci sesi yang berganti per pesan (forward secrecy). Server hanya meneruskan ciphertext tanpa kunci, sehingga tidak dapat membaca isi walau menyimpan pesannya. Batasannya: E2EE melindungi isi dalam perjalanan, bukan gawai yang sudah terinfeksi atau tangkapan layar penerima.",
+  "statusNote": "Penjelasan prinsip E2EE modern (Signal Protocol); fitur tiap aplikasi bervariasi termasuk enkripsi cadangan cloud.",
+  "contentWarning": "Pembahasan kriptografi komunikatif umum untuk edukasi; bukan panduan menghindari penegakan hukum.",
+  "cast": [
+   [
+    "Kunci privat pengguna",
+    "Kunci rahasia di perangkat penerima yang tidak pernah meninggalkan gawai pemiliknya.",
+    "HANYA DI GADGET",
+    "End-to-end encryption"
+   ],
+   [
+    "Server pesan",
+    "Pengantar ciphertext yang meneruskan pesan tanpa kemampuan membacanya.",
+    "AMPLOP TERTUTUP",
+    "Signal Protocol"
+   ]
+  ],
+  "places": [
+   [
+    "Gawai pengirim menuju penerima",
+    "Dua ujung tempat pesan dikunci dan dibuka, tanpa titik baca di tengahnya.",
+    "Pengirim ke penerima"
+   ]
+  ],
+  "evidence": [
+   [
+    "Pertukaran kunci Signal",
+    "Skema Diffie-Hellman berlapis yang menegosiasikan kunci sesi baru tiap pesan.",
+    "Signal Protocol"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · AMPLOP TERTUTUP",
+    "Peran server",
+    "Pengantar buta.",
+    [
+     "Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya.",
+     "Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima.",
+     "Walau operator server jahat, isi percakapan tetap bukan miliknya."
+    ],
+    "archive",
+    [
+     "SERVER BUTA",
+     "CIPHERTEXT SAJA"
+    ]
+   ],
+   [
+    "BAB · KUNCI BERTUKAR AMAN",
+    "Diffie-Hellman",
+    "Tanpa pernah bertemu fisik.",
+    [
+     "Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik.",
+     "Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslinya.",
+     "Penyerang yang menyadap seluruh negosiasi tetap tidak dapat menurunkannya."
+    ],
+    "evidence",
+    [
+     "NEGOSIASI KUNCI",
+     "TANPA BERTEMU"
+    ]
+   ],
+   [
+    "BAB · KUNCI BARU TIAP PESAN",
+    "Forward secrecy",
+    "Bocor satu, lain aman.",
+    [
+     "Protokol modern seperti Signal mengganti kunci sesi pada setiap pesan atau sesi singkat.",
+     "Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat percakapan.",
+     "Inilah makna forward secrecy: masa lalu tetap terkunci walau kunci kini jatuh."
+    ],
+    "evidence",
+    [
+     "KUNCI PER PESAN",
+     "FORWARD SECRECY"
+    ]
+   ],
+   [
+    "BAB · BATASNYA DI UJUNG",
+    "Keamanan gawai",
+    "E2EE bukan jimat.",
+    [
+     "Enkripsi melindungi isi dalam perjalanan, bukan layar yang sudah disadap perangkat lunak jahat.",
+     "Tangkapan layar penerima dan cadangan cloud yang tak terenkripsi adalah jalur baca lain.",
+     "Keamanantotal selalu ditentukan ujung terlemahnya: gawai manusia dan perangkatnya."
+    ],
+    "archive",
+    [
+     "UJUNG TERLEMAH",
+     "BUKAN JIMAT"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Dua ujung memegang kunci.",
+   [
+    "Server hanya mengantar amplop tertutup selamanya.",
+    "Forward secrecy menjaga masa lalu tetap terkunci."
+   ],
+   "archive",
+   "Aplikasi pesan",
+   [
+    "E2EE",
+    "SIGNAL"
+   ]
+  ],
+  "aftermath": [
+   "Privasi adalah arsitektur, bukan janji.",
+   [
+    "Tanpa kunci di server, tidak ada yang bisa diserahkan secara paksa di sana.",
+    "Titik lemah selalu berpindah ke gawai penggunanya."
+   ],
+   "archive",
+   "Kriptografi pesan",
+   [
+    "AMPLOP TERTUTUP"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "End-to-end encryption",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/End-to-end_encryption",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Signal Protocol",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Signal_Protocol",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Signal — resmi",
+    "publisher": "Signal",
+    "url": "https://signal.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "E2EE",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "UJUNG KE UJUNG",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "AMPLOP TERTUTUP",
+    "note": "SERVER HANYA PENGANTAR",
+    "big": "E2EE",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "SERVER BUTA",
+    "note": "HANYA CIPHERTEXT",
+    "data": [
+     [
+      "PESAN",
+      "DIKIRIM"
+     ],
+     [
+      "SERVER",
+      "MENERUSKAN"
+     ],
+     [
+      "DIBACA",
+      "DI PENERIMA"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "steps",
+    "title": "KUNCI BERSAMA",
+    "note": "DIFFIE-HELLMAN",
+    "data": [
+     [
+      "TUKAR",
+      "PUBLIK"
+     ],
+     [
+      "NEGOSIASI",
+      "AMAN"
+     ],
+     [
+      "KUNCI",
+      "TAK TERKIRIM"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "layers",
+    "title": "KUNCI BARU",
+    "note": "TIAP PESAN",
+    "data": [
+     "KUNCI SESI BARU",
+     "FORWARD SECRECY",
+     "MASA LALU TERKUNCI"
+    ]
+   },
+   "bab-4": {
+    "k": "split",
+    "title": "BATAS UJUNG",
+    "note": "BUKAN JIMAT",
+    "left": [
+     "DALAM PERJALANAN",
+     [
+      "Aman"
+     ]
+    ],
+    "right": [
+     "DI GADGET",
+     [
+      "Tergantung ujung"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "2 UJUNG",
+    "note": "SERVER TANPA KUNCI",
+    "big": "KUNCI",
+    "sub": "HANYA DI GADGET",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "ARSITEKTUR PRIVASI",
+    "note": "BUKAN SEKADAR JANJI",
+    "big": "E2EE",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "mengapa-vpn-melambat",
+  "title": "Mengapa VPN Memperlambat Internetmu",
+  "subtitle": "Tunel enkripsi menambah beban, jarak server menambah latensi, dan protokol lama menambah overhead di setiap paket",
+  "subGenre": "jaringan-privasi",
+  "region": "Internet",
+  "yearLabel": "Teknologi VPN",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Virtual private network",
+  "hook": "VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi, jarak server, dan protokol tunel yang berat.",
+  "summary": "VPN memperlambat koneksi melalui tiga mekanisme utama: enkripsi dan dekripsi di setiap paket menambah kerja prosesor; lalu lintas diputar melalui server VPN yang sering lebih jauh daripada tujuan asli; dan protokol lama seperti OpenVPN dapat menambah overhead dan fragmentasi paket. Pemilihan server terdekat yang kosong, protokol modern WireGuard yang ramping, dan perangkat keras bertenaga dapat meminimalkan perlambatan hingga nyaris tak terasa untuk sebagian besar pemakaian.",
+  "statusNote": "Penjelasan faktor teknis umum; besar perlambatan nyata berbeda per penyedia, server, dan jaringan pengguna.",
+  "contentWarning": "Pembahasan jaringan umum; VPN sah untuk privasi dan kerja jarak jauh, bukan alat menghindari hukum.",
+  "cast": [
+   [
+    "Server VPN jauh",
+    "Titik putar lalu lintas yang sering berada lebih jauh daripada tujuan asli pengguna.",
+    "RUTE MEMUTAR",
+    "Virtual private network"
+   ],
+   [
+    "Protokol WireGuard",
+    "Protokol VPN modern ramping dengan overhead kecil dibanding protokol pendahulunya.",
+    "RINGAN MODERN",
+    "WireGuard"
+   ]
+  ],
+  "places": [
+   [
+    "Jaringan rumah pengguna",
+    "Garis awal internet yang ikut menentukan seberapa terasa tambahan beban VPN.",
+    "Home network"
+   ]
+  ],
+  "evidence": [
+   [
+    "Uji kecepatan sebelum-sesudah",
+    "Perbandingan throughput dan latensi yang menunjukkan besar perlambatan VPN pada jaringan tertentu.",
+    "VPN speed test"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · ENKRIPSI BUKAN GRATIS",
+    "Kerja prosesor",
+    "Setiap paket diproses.",
+    [
+     "Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima.",
+     "Perangkat lemah seperti router murah terasa paling berat menanggung kerja kriptografi ekstra ini.",
+     "CPU yang bekerja lebih keras berarti waktu tempuh tiap paket ikut bertambah."
+    ],
+    "archive",
+    [
+     "ENKRIPSI BERBIAYA",
+     "CPU KERJA"
+    ]
+   ],
+   [
+    "BAB · RUTE MEMUTAR JAUH",
+    "Geografi server",
+    "Semakin jauh semakin lambat.",
+    [
+     "Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet.",
+     "Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang nyata.",
+     "Server terdekat biasanya memberi perlambatan paling kecil dibanding server jauh."
+    ],
+    "evidence",
+    [
+     "SERVER JAUH",
+     "LATENSI NAIK"
+    ]
+   ],
+   [
+    "BAB · PROTOKOL MEMBUAT BEDA",
+    "WireGuard vs OpenVPN",
+    "Ramping menang.",
+    [
+     "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut.",
+     "WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil.",
+     "Memilih protokol yang tepat sering lebih berdampak daripada mengganti penyedia."
+    ],
+    "evidence",
+    [
+     "WireGuard RINGAN",
+     "OVERHEAD KECIL"
+    ]
+   ],
+   [
+    "BAB · SERVER PENUH PENUH SESAK",
+    "Kapasitas bersama",
+    "Jam sibuk terasa.",
+    [
+     "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk.",
+     "Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata.",
+     "Server kosong di luar jam ramai dapat terasa jauh lebih cepat pada penyedia yang sama."
+    ],
+    "archive",
+    [
+     "JAM SIBUK",
+     "SERVER PENUH"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Perlambatan adalah harga rute aman.",
+   [
+    "Enkripsi, jarak, dan protokol adalah tiga pajak utamanya.",
+    "Server dekat plus WireGuard meminimalkan ketiganya."
+   ],
+   "archive",
+   "Jaringan pribadi",
+   [
+    "3 PENYEBAB"
+   ]
+  ],
+  "aftermath": [
+   "Cepat atau aman adalah spesifikasi.",
+   [
+    "VPN yang baik mengecilkan pajaknya hingga tak terasa.",
+    "Pilihan server dan protokol menentukan pengalaman harianmu."
+   ],
+   "archive",
+   "Privasi jaringan",
+   [
+    "PILIH TEPAT"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Virtual private network",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Virtual_private_network",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "WireGuard",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/WireGuard",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "VPN performance — research",
+    "publisher": "IEEE",
+    "url": "https://ieeexplore.ieee.org/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "VPN",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "LAMBATNYA",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "PAJAK KEAMANAN",
+    "note": "ENKRIPSI JARAK PROTOKOL",
+    "big": "VPN",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "BIAYA ENKRIPSI",
+    "note": "DI SETIAP PAKET",
+    "data": [
+     [
+      "PAKET",
+      "DATANG"
+     ],
+     [
+      "DIENKRIPSI",
+      "DIKIRIM"
+     ],
+     [
+      "DIDEKRIPSI",
+      "DI TERIMA"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "steps",
+    "title": "RUTE MEMUTAR",
+    "note": "GEOGRAFI SERVER",
+    "data": [
+     [
+      "KELUAR",
+      "DARI RUMAH"
+     ],
+     [
+      "PUTAR",
+      "KE SERVER VPN"
+     ],
+     [
+      "LANJUT",
+      "KE TUJUAN"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "split",
+    "title": "PROTOKOL BERBEDA",
+    "note": "RINGAN VS BERAT",
+    "left": [
+     "LAMA",
+     [
+      "Overhead besar"
+     ]
+    ],
+    "right": [
+     "WIREGUARD",
+     [
+      "Overhead kecil"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "layers",
+    "title": "SERVER SESAK",
+    "note": "JAM SIBUK",
+    "data": [
+     "SERIBUAN PENGGUNA",
+     "ANTREAN SERVER",
+     "LATENSI NAIK"
+    ]
+   },
+   "vonis": {
+    "k": "split",
+    "title": "3 PAJAK UTAMA",
+    "note": "SEMUA BISA DIKECILKAN",
+    "left": [
+     "JAUH DAN PENUH",
+     [
+      "Makin lambat"
+     ]
+    ],
+    "right": [
+     "DEKAT DAN RINGAN",
+     [
+      "Nyaris tak terasa"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "PILIH TEPAT",
+    "note": "SERVER DAN PROTOKOL",
+    "big": "CEPAT",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "deteksi-liveness-biometrik",
+  "title": "Deteksi Liveness Biometrik — Wajahmu Harus Hidup untuk Lolos",
+  "subtitle": "Sistem biometrik modern menguji tanda kehidupan untuk menolak foto, video lama, dan topeng palsu",
+  "subGenre": "keamanan-biometrik",
+  "region": "Ponsel dan pembayaran",
+  "yearLabel": "ISO/IEC 30107",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Biometric presentation attack detection",
+  "hook": "Wajahmu harus hidup untuk lolos. Deteksi liveness menguji tanda kehidupan agar foto dan video rekaman gagal menipunya.",
+  "summary": "Deteksi liveness (presentation attack detection) membedakan manusia hidup dari artefak presentasi seperti foto cetak, video rekaman, dan topeng. Caranya beragam: meminta gerakan mengikuti tantangan, menganalisis kedalaman wajah tiga dimensi, tekstur kulit, dan refleksi cahaya inframerah, hingga mengukur aliran darah wajah. Sistem pembayaran dan ponsel modern memakainya bersama pengenalan wajah agar bukti biometrik benar-benar berasal dari orang hidup di depan sensor saat itu juga.",
+  "statusNote": "Penjelasan teknologi anti-spoofing umum; standar pengujian memakai ISO/IEC 30107.",
+  "contentWarning": "Pembahasan keamanan biometrik defensif untuk edukasi sistem; bukan panduan melewati sistem keamanan mana pun.",
+  "cast": [
+   [
+    "Sistem liveness",
+    "Lapisan uji kehidupan yang memeriksa wajah hidup sebelum pengenalan wajah dijalankan.",
+    "UJI HIDUP",
+    "Liveness detection"
+   ],
+   [
+    "Foto dan video palsu",
+    "Artefak presentasi berupa gambar diam atau rekaman yang berusaha meniru pemilik wajah.",
+    "SERANGAN PRESENTASI",
+    "Presentation attack"
+   ]
+  ],
+  "places": [
+   [
+    "Kamera ponsel",
+    "Sensor utama tempat uji liveness wajah berlangsung dalam keseharian pengguna.",
+    "Smartphone camera"
+   ]
+  ],
+  "evidence": [
+   [
+    "ISO/IEC 30107",
+    "Standar pengujian ketahanan sistem biometrik terhadap serangan presentasi.",
+    "ISO 30107"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · FOTO BISA MENIPU KAMERA",
+    "Serangan presentasi",
+    "Gambar diam berbohong.",
+    [
+     "Pengenalan wajah awal hanya mencocokkan pola gambar dan bisa ditipu foto cetak pemiliknya.",
+     "Video rekaman menambahkan gerakan sehingga tiruan dan foto hidup tampak mirip bagi sistem sederhana.",
+     "Deteksi liveness lahir sebagai penjaga gerbang sebelum pencocokan wajah dilakukan."
+    ],
+    "archive",
+    [
+     "FOTO MENIPU",
+     "VIDEO PALSU"
+    ]
+   ],
+   [
+    "BAB · TANTANGAN GERAKAN",
+    "Uji interaktif",
+    "Ikuti instruksi acak.",
+    [
+     "Sistem meminta pengguna menoleh, tersenyum, atau berkedip sesuai urutan acak saat itu.",
+     "Urutan yang selalu berubah membuat rekaman lama gagal mengikuti tantangan baru.",
+     "Interaksi hidup inilah bukti termudah bahwa ada manusia di depan kamera."
+    ],
+    "evidence",
+    [
+     "TANTANGAN ACAK",
+     "GERAK HIDUP"
+    ]
+   ],
+   [
+    "BAB · FISIKA KULIT ASLI",
+    "Analisis sensor",
+    "Tekstur dan kedalaman.",
+    [
+     "Sistem lanjutan menganalisis tekstur kulit, pantulan inframerah, dan kedalaman tiga dimensi wajah.",
+     "Foto datar gagal pada kedalaman, layar gagal pada pantulan, topeng gagal pada tekstur.",
+     "Beberapa sistem bahkan melacak aliran darah wajah melalui perubahan warna sangat halus."
+    ],
+    "evidence",
+    [
+     "INFRAMERAH",
+     "KEDALAMAN 3D"
+    ]
+   ],
+   [
+    "BAB · LOMBA SENJATA TERUS",
+    "Keamanan berlapis",
+    "Standar terus diuji.",
+    [
+     "Pembuat serangan terus menaikkan kualitas topeng dan video sintetisnya.",
+     "Pengujian standar seperti ISO/IEC 30107 mengukur seberapa tahan sistem terhadap serangan itu.",
+     "Liveness modern adalah beberapa lapis uji gerak, fisik, dan fisiologi sekaligus."
+    ],
+    "archive",
+    [
+     "ISO 30107",
+     "UJI TAHANAN"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Hidup adalah bukti yang tak bisa difoto.",
+   [
+    "Liveness memeriksa gerak, kedalaman, dan fisiologi sekaligus.",
+    "Foto diam berhenti bekerja sebagai kunci."
+   ],
+   "archive",
+   "Keamanan biometrik",
+   [
+    "LIVENESS"
+   ]
+  ],
+  "aftermath": [
+   "Wajah menjadi sandi yang bergerak.",
+   [
+    "Identitas kini termasuk membuktikan diri sedang hidup saat itu.",
+    "Lomba dengan tiruan sintetis tidak pernah benar-benar selesai."
+   ],
+   "archive",
+   "Ponsel modern",
+   [
+    "HIDUP = BUKTI"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Biometric presentation attack detection",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Biometric_presentation_attack_detection",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "Facial recognition system",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Facial_recognition_system",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "ISO/IEC 30107 — NIST biometrics",
+    "publisher": "NIST",
+    "url": "https://www.nist.gov/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "HIDUP",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "LIVENESS",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "BUKTIKAN HIDUP",
+    "note": "ANTI SPOOFING",
+    "big": "HIDUP",
+    "m": true
+   },
+   "bab-1": {
+    "k": "flow",
+    "title": "FOTO MENIPU",
+    "note": "SISTEM SEDERHANA",
+    "data": [
+     [
+      "FOTO",
+      "DICETAK"
+     ],
+     [
+      "KAMERA",
+      "TERTIPU"
+     ],
+     [
+      "SISTEM",
+      "GAGAL AMAN"
+     ]
+    ]
+   },
+   "bab-2": {
+    "k": "steps",
+    "title": "TANTANGAN GERAK",
+    "note": "URUTAN ACAK",
+    "data": [
+     [
+      "MINTA",
+      "TOLEH"
+     ],
+     [
+      "MINTA",
+      "TERSENYUM"
+     ],
+     [
+      "CEK",
+      "IKUTI"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "layers",
+    "title": "FISIKA KULIT",
+    "note": "SENSOR LANJUTAN",
+    "data": [
+     "TEKSTUR KULIT",
+     "INFRAMERAH",
+     "KEDALAMAN 3D"
+    ]
+   },
+   "bab-4": {
+    "k": "split",
+    "title": "STANDAR UJI",
+    "note": "ISO 30107",
+    "left": [
+     "SERANGAN",
+     [
+      "Makin realistis"
+     ]
+    ],
+    "right": [
+     "SISTEM",
+     [
+      "Harus tahan"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "BUKTI HIDUP",
+    "note": "BUKAN SEKADAR WAJAH",
+    "big": "LIVE",
+    "sub": "SAAT ITU JUGA",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "SANDI YANG BERGERAK",
+    "note": "IDENTITAS HIDUP",
+    "big": "2026",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "e-passport-chip",
+  "title": "Chip E-Passport — Paspor yang Berbicara Tanpa Suara",
+  "subtitle": "Chip NFC di paspor menyimpan data pemilik dan tanda tangan digital penerbit yang diverifikasi petugas perlintasan",
+  "subGenre": "dokumen-digital",
+  "region": "Perlintasan dunia",
+  "yearLabel": "Standar ICAO",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Electronic passport",
+  "hook": "Paspor menyimpan data di chip. Chip e-passport menyimpan identitasmu yang ditandatangani digital oleh negara penerbitnya.",
+  "summary": "E-passport atau paspor elektronik menyematkan chip RFID pasif di sampulnya yang menyimpan data halaman biodata pemilik — nama, foto wajah digital, dan nomor dokumen — beserta tanda tangan kriptografis negara penerbit. Petugas perlintasan membaca chip tanpa kontak melalui pembaca NFC dan memverifikasi tanda tangan itu terhadap sertifikat negara penerbit dalam infrastruktur ICAO PKD, sehingga perubahan data chip dapat dideteksi. Chip bersifat pasif tanpa baterai dan hanya aktif dipicu medan pembaca jarak dekat.",
+  "statusNote": "Penjelasan ICAO Doc 9303 umum; fitur keamanan lanjutan seperti BAC atau EAC bervariasi per negara penerbit.",
+  "contentWarning": "Pembahasan dokumen perjalanan resmi; contoh verifikasi bersifat edukasi umum tentang dokumen sah milik sendiri.",
+  "cast": [
+   [
+    "Chip RFID pasif",
+    "Chip tanpa baterai di sampul paspor yang aktif oleh medan magnet pembaca jarak dekat.",
+    "TANPA BATERAI",
+    "Electronic passport"
+   ],
+   [
+    "Infrastruktur PKD ICAO",
+    "Sistem pertukaran sertifikat antarnegara untuk memverifikasi tanda tangan chip paspor.",
+    "VERIFIKASI GLOBAL",
+    "ICAO Public Key Directory"
+   ]
+  ],
+  "places": [
+   [
+    "Pos pemeriksaan imigrasi",
+    "Tempat chip paspor dibaca dan tanda tangan digitalnya diverifikasi petugas.",
+    "Immigration checkpoint"
+   ]
+  ],
+  "evidence": [
+   [
+    "Dokumen ICAO 9303",
+    "Spesifikasi internasional dokumen perjalanan terbaca mesin termasuk e-passport.",
+    "ICAO Doc 9303"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · LEMBAR BISA DIPALSUKAN",
+    "Masalah kertas",
+    "Tinta tak cukup bukti.",
+    [
+     "Paspor kertas murni bergantung pada tinta, hologram, dan keahlian pemeriksa manusia di loket.",
+     "Pemalsuan yang rapi dapat lolos dari mata tanpa bantuan mesin verifikasi.",
+     "Chip elektronik lahir untuk memberi paspor bukti kriptografis yang tidak bisa ditiru tinta."
+    ],
+    "archive",
+    [
+     "KERTAS TERBATAS",
+     "BUTUH BUKTI"
+    ]
+   ],
+   [
+    "BAB · CHIP TANPA BATERAI",
+    "RFID pasif",
+    "Menyala oleh pembaca.",
+    [
+     "Chip di sampul paspor tidak memiliki baterai maupun sumber daya sendiri.",
+     "Ia hanya aktif sesaat ketika medan magnet pembaca NFC berada sangat dekat dengannya.",
+     "Karena pasif, data di dalamnya tidak terus-menerus disiarkan ke sekeliling pemegangnya."
+    ],
+    "evidence",
+    [
+     "PASIF",
+     "DEKAT NFC SAJA"
+    ]
+   ],
+   [
+    "BAB · DITANDATANGANI NEGARA",
+    "Tanda tangan digital",
+    "Asli atau berubah ketahuan.",
+    [
+     "Data biodata di chip ditandatangani secara kriptografis oleh otoritas penerbit paspor itu.",
+     "Petugas memverifikasi tanda tangan tersebut terhadap sertifikat negara penerbit lewat infrastruktur ICAO.",
+     "Satu perubahan data pun membuat tanda tangan gagal dan pemalsuan terdeteksi."
+    ],
+    "evidence",
+    [
+     "TANDA TANGAN",
+     "TERDETEKSI UBAH"
+    ]
+   ],
+   [
+    "BAB · DIBACA TANPA SENTUH",
+    "Perlintasan otomatis",
+    "Detik, bukan menit.",
+    [
+     "Gerbang otomatis membaca chip, memotret wajah, dan mencocokkannya dalam hitungan detik.",
+     "Pemeriksaan manual tetap tersedia untuk dokumen yang gagal verifikasi otomatis.",
+     "Kecepatan gerbang modern berutang pada kecepatan pembacaan chip tanpa kontak itu."
+    ],
+    "archive",
+    [
+     "GERBANG OTOMATIS",
+     "HITUNGAN DETIK"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Paspor kini membawa buktinya sendiri.",
+   [
+    "Chip pasif menyimpan data biodata bertanda tangan negara.",
+    "Verifikasi kriptografis menggantikan tebakan mata manusia."
+   ],
+   "archive",
+   "Dokumen ICAO",
+   [
+    "E-PASSPORT"
+   ]
+  ],
+  "aftermath": [
+   "Identitas yang terverifikasi mesin.",
+   [
+    "Setiap perlintasan adalah pemeriksaan tanda tangan digital lintas negara.",
+    "Kertas tetap ada, kini didukung bukti elektronik."
+   ],
+   "archive",
+   "Perlintasan dunia",
+   [
+    "PKD ICAO"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Electronic passport",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Electronic_passport",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "ICAO Doc 9303",
+    "publisher": "ICAO",
+    "url": "https://www.icao.int/",
+    "kind": "resmi"
+   },
+   {
+    "label": "Passport — Britannica",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/",
+    "kind": "ensiklopedia"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "E-PASSPORT",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "CHIP ICAO",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "PASPOR BERCHIP",
+    "note": "TANDA TANGAN DIGITAL",
+    "big": "CHIP",
+    "m": true
+   },
+   "bab-1": {
+    "k": "layers",
+    "title": "BATAS KERTAS",
+    "note": "TINTA TAK CUKUP",
+    "data": [
+     "TINTA DAN HOLOGRAM",
+     "MATA MANUSIA",
+     "BISA DITIRU"
+    ]
+   },
+   "bab-2": {
+    "k": "steps",
+    "title": "CHIP PASIF",
+    "note": "TANPA BATERAI",
+    "data": [
+     [
+      "NFC",
+      "MENDEKAT"
+     ],
+     [
+      "CHIP",
+      "AKTIF"
+     ],
+     [
+      "DATA",
+      "TERBACA"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "flow",
+    "title": "VERIFIKASI TANDA",
+    "note": "SERTIFIKAT NEGARA",
+    "data": [
+     [
+      "BACA",
+      "DATA CHIP"
+     ],
+     [
+      "CEK",
+      "TANDA TANGAN"
+     ],
+     [
+      "COCOK",
+      "ATAU TOLAK"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "bignum",
+    "title": "HITUNGAN DETIK",
+    "note": "GERBANG OTOMATIS",
+    "big": "DETIK",
+    "sub": "VERIFIKASI LINTAS NEGARA",
+    "m": true
+   },
+   "vonis": {
+    "k": "split",
+    "title": "BUKTI ELEKTRONIK",
+    "note": "DI SAMPUL PASPOR",
+    "left": [
+     "KERTAS",
+     [
+      "Tetap dibawa"
+     ]
+    ],
+    "right": [
+     "CHIP",
+     [
+      "Yang memverifikasi"
+     ]
+    ]
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "IDENTITAS TERVERIFIKASI",
+    "note": "MESIN LINTAS NEGARA",
+    "big": "ICAO",
+    "m": true
+   }
+  }
+ },
+ {
+  "slug": "cara-kerja-pemblokir-iklan",
+  "title": "Cara Kerja Pemblokir Iklan — Daftar Larangan untuk Peramban",
+  "subtitle": "Filter lists berisi aturan URL yang harus ditolak peramban sebelum sempat dimuat server iklan",
+  "subGenre": "peramban",
+  "region": "Web",
+  "yearLabel": "EasyList dan uBlock",
+  "eraStart": "2026-01-01",
+  "status": "historis",
+  "wiki": "Adblock Plus",
+  "hook": "Iklan hilang sebelum sempat tampil. Pemblokir iklan bekerja dengan daftar aturan yang melarang peramban meminta data iklan.",
+  "summary": "Pemblokir iklan bekerja dengan filter lists: daftar aturan teks yang cocok dengan URL server iklan, pelacak, atau elemen halaman tertentu. Ekstensi mencocokkan setiap permintaan jaringan halaman terhadap daftar itu dan membatalkannya sebelum terunduh, atau menyembunyikan elemen yang sudah cocok dengan aturan kosmetik. Daftar komunitas seperti EasyList dipelihara ribuan sukarelawan; pemblokiran terjadi lokal di peramban sehingga halaman tidak perlu menunggu iklan yang tidak pernah datang.",
+  "statusNote": "Penjelasan model filter list umum (Adblock Plus, uBlock Origin); daftar komunitas utama dipelihara publik.",
+  "contentWarning": "Pembahasan teknologi peramban umum; pemblokiran iklan untuk situs yang mengandalkan iklan adalah pilihan pengguna dengan konsekuensi ekosistemnya.",
+  "cast": [
+   [
+    "Filter list komunitas",
+    "Daftar aturan publik berisi pola URL iklan dan pelacak yang harus diblokir peramban.",
+    "EASYLIST DKK",
+    "Adblock Plus"
+   ],
+   [
+    "Ekstensi pemblokir",
+    "Perangkat lunak peramban yang mencocokkan dan membatalkan permintaan jaringan secara lokal.",
+    "PEMBLOKIR LOKAL",
+    "uBlock Origin"
+   ]
+  ],
+  "places": [
+   [
+    "Halaman web pengguna",
+    "Tempat permintaan iklan dibatalkan sebelum sempat meninggalkan peramban sama sekali.",
+    "Web page"
+   ]
+  ],
+  "evidence": [
+   [
+    "EasyList",
+    "Daftar filter komunitas terbesar yang dipelihara sukarelawan dan dipakai jutaan peramban.",
+    "EasyList"
+   ]
+  ],
+  "milestones": [
+   [
+    "BAB · DAFTAR LARANGAN",
+    "Filter lists",
+    "Aturan pola URL.",
+    [
+     "Inti pemblokir iklan adalah daftar teks berisi pola alamat server iklan dan pelacak yang dikenal.",
+     "Ratusan ribu aturan dalam daftar besar seperti EasyList dipelihara sukarelawan di seluruh dunia.",
+     "Daftar itu diperbarui rutin mengikuti server iklan baru yang muncul setiap minggu."
+    ],
+    "archive",
+    [
+     "EASYLIST",
+     "Pola URL DILARANG"
+    ]
+   ],
+   [
+    "BAB · COCOKKAN SEBELUM MINTA",
+    "Keputusan lokal",
+    "Tidak sempat terunduh.",
+    [
+     "Setiap kali halaman meminta sesuatu, ekstensi mencocokkannya dengan daftar larangan dalam milidetik.",
+     "Permintaan yang cocok dibatalkan di dalam peramban sebelum meninggalkan perangkat pengguna.",
+     "Iklan tidak pernah terunduh, sehingga halaman lebih cepat dan lebih hemat data."
+    ],
+    "evidence",
+    [
+     "SEBELUM UNDUH",
+     "DIBATALKAN LOKAL"
+    ]
+   ],
+   [
+    "BAB · SEMBUNYIKAN SISA KOSMETIK",
+    "Aturan elemen",
+    "Ruang kosong ditutup.",
+    [
+     "Sebagian iklan datang dari server yang sama dengan isi halaman sehingga tidak bisa diblokir putus.",
+     "Aturan kosmetik menyembunyikan elemen halaman yang cocok dengan pola iklan yang dikenal.",
+     "Gabungan blokir jaringan dan sembunyi kosmetik membuat halaman bersih dari sisa iklan."
+    ],
+    "archive",
+    [
+     "BLOKIR JARINGAN",
+     "SEMBUNYI KOSMETIK"
+    ]
+   ],
+   [
+    "BAB · PERANG PERMANEN",
+    "Kucing dan tikus",
+    "Daftar melawan deteksi.",
+    [
+     "Ribuan situs mendeteksi pemblokir dan meminta pengguna mematikannya agar pendapatan iklan mengalir.",
+     "Daftar komunitas melawan balik dengan aturan baru untuk varian iklan yang menyamar.",
+     "Ekosistem iklan dan pemblokirnya adalah evolusi berpasangan yang tidak pernah selesai."
+    ],
+    "archive",
+    [
+     "DETEKSI BLOKIR",
+     "EVOLUSI PASANGAN"
+    ]
+   ]
+  ],
+  "verdict": [
+   "Daftar larangan adalah otaknya.",
+   [
+    "Filter lists sukarelawan memberi tahu peramban apa yang harus ditolak.",
+    "Pemblokiran lokal terjadi sebelum iklan sempat lahir di halaman."
+   ],
+   "archive",
+   "Peramban web",
+   [
+    "FILTER LIST"
+   ]
+  ],
+  "aftermath": [
+   "Halaman bersih adalah keputusan lokal.",
+   [
+    "Komunitas memelihara daftarnya untuk jutaan peramban setiap hari.",
+    "Pertarungan daftar dan deteksi terus berevolusi."
+   ],
+   "archive",
+   "Web terbuka",
+   [
+    "EASYLIST"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Adblock Plus",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/Adblock_Plus",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "uBlock Origin",
+    "publisher": "Wikipedia EN",
+    "url": "https://en.wikipedia.org/wiki/UBlock_Origin",
+    "kind": "ensiklopedia"
+   },
+   {
+    "label": "EasyList — resmi",
+    "publisher": "EasyList",
+    "url": "https://easylist.to/",
+    "kind": "resmi"
+   }
+  ],
+  "motif": [
+   [
+    "rect",
+    250,
+    160,
+    220,
+    120,
+    "panel",
+    "a",
+    2.5
+   ],
+   [
+    "text",
+    360,
+    205,
+    "BLOKIR",
+    "24",
+    "iv",
+    "middle",
+    800
+   ],
+   [
+    "text",
+    360,
+    322,
+    "FILTER LIST",
+    "12",
+    "mt",
+    "middle",
+    700
+   ]
+  ],
+  "viz": {
+   "prolog": {
+    "k": "photohero",
+    "title": "IKLAN DITOLAK",
+    "note": "SEBELUM TERUNDUH",
+    "big": "BLOKIR",
+    "m": true
+   },
+   "bab-1": {
+    "k": "layers",
+    "title": "DAFTAR LARANGAN",
+    "note": "POLA URL IKLAN",
+    "data": [
+     "SERVER IKLAN",
+     "PELACAK",
+     "RATUSAN RIBU ATURAN"
+    ]
+   },
+   "bab-2": {
+    "k": "flow",
+    "title": "CEK SEBELUM MINTA",
+    "note": "KEPUTUSAN LOKAL",
+    "data": [
+     [
+      "HALAMAN",
+      "MEMINTA"
+     ],
+     [
+      "EKSTENSI",
+      "MENCOCOKKAN"
+     ],
+     [
+      "COCOK",
+      "DIBATALKAN"
+     ]
+    ]
+   },
+   "bab-3": {
+    "k": "split",
+    "title": "DUA CARA BLOKIR",
+    "note": "JARINGAN DAN KOSMETIK",
+    "left": [
+     "JARINGAN",
+     [
+      "Tidak terunduh"
+     ]
+    ],
+    "right": [
+     "KOSMETIK",
+     [
+      "Disembunyikan"
+     ]
+    ]
+   },
+   "bab-4": {
+    "k": "steps",
+    "title": "PERANG ABADI",
+    "note": "DETEKSI VS DAFTAR",
+    "data": [
+     [
+      "SITUS",
+      "MENDETEKSI"
+     ],
+     [
+      "PENGGUNA",
+      "MEMILIH"
+     ],
+     [
+      "DAFTAR",
+      "MELAWAN BALIK"
+     ]
+    ]
+   },
+   "vonis": {
+    "k": "bignum",
+    "title": "LOKAL DI PERAMBAN",
+    "note": "SEBELUM IKLAN DATANG",
+    "big": "LOKAL",
+    "sub": "DIBATALKAN DULU",
+    "m": true
+   },
+   "sesudahnya": {
+    "k": "photohero",
+    "title": "EVOLUSI PASANGAN",
+    "note": "DAFTAR VS DETEKSI",
+    "big": "TERUS",
+    "m": true
+   }
+  }
+ }
+]

@@ -1,0 +1,362 @@
+[
+{
+ "slug": "dns-buku-telepon-internet",
+ "title": "DNS — Buku Telepon Internet",
+ "subtitle": "Mengetik nama, komputer menanyakan nomornya ke hierarki",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "RFC 1034/1035 · 1983", "eraStart": "1983-01-01", "status": "historis",
+ "wiki": "Domain Name System",
+ "hook": "Pernah kepikiran bagaimana browser tahu harus membuka server yang mana saat kamu mengetik google.com? Komputer sebenarnya tidak paham nama seperti itu. Dialah DNS, sistem yang menerjemahkan nama menjadi deretan angka alamat IP.",
+ "summary": "DNS (Domain Name System) adalah hierarki server yang menerjemahkan nama domain yang mudah diingat manusia menjadi alamat IP numerik. Browser bertanya ke resolver rekursif, yang menelusuri root server, server TLD (.com, .id), lalu server otoritatif domain asal sambil memanfaatkan cache dengan TTL. Spesifikasi dasarnya RFC 1034 dan 1035 pada 1983.",
+ "statusNote": "Mekanisme hierarkis dan caching DNS adalah standar RFC; implementasi resolver bervariasi antarPenyedia.",
+ "contentWarning": "Konten edukasi jaringan. DNS dijelaskan sebagai infrastruktur publik, bukan alat intrusi.",
+ "cast": [
+  ["Resolver rekursif", "Server yang menerima pertanyaan browser dan menelusuri hierarki DNS sampai menemukan jawaban.", "PENELUSUR", "Domain Name System"],
+  ["Server otoritatif", "Server milik pemilik domain yang memegang catatan resmi alamatnya.", "CATATAN RESMI DOMAIN", "Domain Name System"]
+ ],
+ "places": [["Hierarki root–TLD–otoritatif", "Tiga lapis sistem DNS dari root server sampai server domain asal.", "Domain Name System"]],
+ "evidence": [["Catatan DNS dan TTL", "Rekaman A/AAAA beserta masa berlaku cache yang mengendalikan seberapa lama jawaban disimpan.", "Domain Name System"]],
+ "milestones": [
+  ["BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN", "Alamat IP", "Browser butuh nomor.", ["Server di internet sebenarnya ditemukan lewat alamat IP numerik.", "Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka.", "DNS menjembatani keduanya setiap kali kamu membuka situs."], "map", ["NAMA", "→ IP"]],
+  ["BAB · HIERARKI TIGA LAPIS", "Root, TLD, otoritatif", "Bertanya ke atasan.", ["Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id.", "Ia lalu diarahkan ke server TLD, yang tahu server otoritatif domain tujuan.", "Server otoritatif pemilik domain akhirnya memberi alamat IP-nya."], "evidence", ["ROOT", "TLD", "OTORITATIF"]],
+  ["BAB · CACHE MEMPERCEPAT", "TTL catatan", "Jawaban disimpan sementara.", ["Setiap catatan DNS punya TTL, masa berlaku cache-nya.", "Resolver dan browser menyimpan jawaban sampai TTL habis.", "Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal."], "archive", ["TTL", "QUERY TAMBAH CEPAT"]],
+  ["BAB · 1983 DITULIS STANDAR", "RFC 1034/1035", "Desain yang awet.", ["Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035.", "Desain hierarki terdistribusi itu masih menopang internet hari ini.", "Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama."], "archive", ["1983", "RFC 1034/1035"]]
+ ],
+ "verdict": ["Nama adalah alamat sahabat, IP adalah alamat mesin.", ["Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa.", "DNS adalah buku telepon terdistribusi terbesar yang pernah dibuat manusia."], "map", "Internet Global", ["ROOT", "TLD", "OTORITATIF"]],
+ "aftermath": ["DNS‑over‑HTTPS mengubah jalur.", ["DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver.", "Buku teleponnya sama, amplopnya kini tersegel."], "archive", "Keamanan DNS", ["DoH", "DoT"]],
+ "sources": [
+  {"label": "Domain Name System", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Domain_Name_System", "kind": "ensiklopedia"},
+  {"label": "RFC 1034 — Domain names", "publisher": "IETF", "url": "https://www.rfc-editor.org/rfc/rfc1034.txt", "kind": "resmi"},
+  {"label": "RFC 1035 — Implementation", "publisher": "IETF", "url": "https://www.rfc-editor.org/rfc/rfc1035.txt", "kind": "resmi"}
+ ],
+ "motif": [["rect",180,150,110,80,"panel","a",2.5],["rect",305,150,110,80,"none","a2",2.5],["rect",430,150,110,80,"none","iv",2.5],["text",235,198,"BROWSER","13","iv","middle",700],["text",360,198,"RESOLVER","13","iv","middle",700],["text",485,198,"OTORITATIF","13","iv","middle",700],["text",360,322,"NAMA → IP","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"NAMA UNTUK MANUSIA","note":"MESIN BUTUH ANGKA","big":"DNS","m":true},
+  "bab-1": {"k":"split","title":"DUA BAHASA","note":"NAMA VS NOMOR","left":["MANUSIA",["contoh.id"]],"right":["MESIN",["203.0.113.7"]]},
+  "bab-2": {"k":"flow","title":"HIERARKI TIGA LAPIS","note":"ROOT → TLD → OTORITATIF","data":[["ROOT","SIAPA .ID"],["TLD","SIAPA DOMAIN"],["OTORITATIF","ALAMAT ASLI"]]},
+  "bab-3": {"k":"steps","title":"CACHE DAN TTL","note":"JAWABAN DISIMPAN","data":[["TANYA",""],["SIMPAN","SAMPAI TTL"],["PAKAI LAGI","CEPAT"]]},
+  "bab-4": {"k":"bignum","title":"RFC 1034/1035","note":"STANDAR 1983","big":"1983","sub":"DESAIN YANG MASIH DIPAKAI","m":true},
+  "vonis": {"k":"split","title":"JAWABAN","note":"BUKU TELEPON TERDISTRIBUSI","left":["PERTANYAAN",["Nama domain"]],"right":["JAWABAN",["Alamat IP"]]},
+  "sesudahnya": {"k":"photohero","title":"AMPLONYA TERSEGEL","note":"DoH / DoT","big":"DNS","m":true}
+ }
+},
+{
+ "slug": "http-vs-https-aman",
+ "title": "HTTP vs HTTPS — Huruf S yang Menjaga Rahasiamu",
+ "subtitle": "S yang berarti TLS: enkripsi antara browser dan server",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Web Modern", "eraStart": "2015-01-01", "status": "historis",
+ "wiki": "HTTPS",
+ "hook": "Huruf S di https:// itu kecil, tapi kerjanya besar. Ia berarti koneksi dienkripsi TLS sehingga orang di jaringan yang sama tidak bisa membaca isi pesanmu. Bedanya bukan soal kecepatan membuka halaman — bedanya soal siapa yang bisa mengintip di tengah jalan.",
+ "summary": "HTTPS adalah HTTP yang berjalan di atas TLS (Transport Layer Security). Sebelum data aplikasi dikirim, browser dan server melakukan handshake: memvalidasi sertifikat server yang diterbitkan certificate authority dan menyepakati kunci sesi simetris untuk mengenkripsi seluruh percakapan. HTTP polos (port 80) mengirim data sebagai teks terbuka; HTTPS default-nya port 443.",
+ "statusNote": "Mekanisme TLS dan sertifikat adalah standar IETF; mayoritas situs web kini memakai HTTPS secara default.",
+ "contentWarning": "Konten edukasi keamanan web. HTTPS dijelaskan sebagai enkripsi transport, bukan perlindungan mutlak dari semua ancaman.",
+ "cast": [
+  ["TLS handshake", "Protokol jabat tangan browser–server untuk menyepakati enkripsi.", "PENJAGA", "Transport Layer Security"],
+  ["Certificate authority", "Otoritas penerbit sertifikat yang menjamin identitas server.", "CA DISTRUST LIST", "Certificate authority"]
+ ],
+ "places": [["Port 443 vs 80", "Gerbang jaringan tempat HTTPS dan HTTP polos lewat.", "HTTPS"]],
+ "evidence": [["Gembok browser", "Indikator visual bahwa koneksi terenkripsi dan sertifikat valid di browser modern.", "HTTPS"]],
+ "milestones": [
+  ["BAB · HURUF S ITU KERJA", "TLS di balik layar", "Enkripsi sepanjang jalan.", ["HTTPS menambahkan huruf S yang berarti Secure lewat protokol TLS.", "Seluruh isi halaman, kata sandi, dan cookie dienkripsi dalam perjalanan.", "Penyadap di Wi-Fi kopi hanya melihat kumpulan byte tak terbaca."], "evidence", ["TLS", "TERENKRIPSI"]],
+  ["BAB · JABAT TANGAN DULU", "Handshake sertifikat", "Kenalan sebelum bicara.", ["Sebelum data mengalir, server menunjukkan sertifikat digitalnya.", "Browser memvalidasi sertifikat itu ke certificate authority tepercaya.", "Baru setelah identitas cocok, kunci sesi disepakati untuk enkripsi percakapan."], "archive", ["SERTIFIKAT", "VALIDASI CA"]],
+  ["BAB · HTTP POLOS TERBUKA", "Port 80", "Semua bisa membaca.", ["HTTP asli mengirim permintaan dan respons sebagai teks terbuka.", "Siapa pun di jalur jaringan dapat membaca dan bahkan mengubahnya.", "Karena itu browser modern menandai situs HTTP dengan peringatan tidak aman."], "street", ["PORT 80", "TEKS TERBUKA"]],
+  ["BAB · HAMPIR SEMUA KINI HTTPS", "443 sebagai default", "Web yang tersegel.", ["Sebagian besar lalu lintas web kini terenkripsi HTTPS.", "Mesin pencari dan browser memberi keuntungan reputasi pada situs aman.", "Huruf S yang dulu opsional kini menjadi syarat kepercayaan dasar."], "archive", ["PORT 443", "DEFAULT WEB"]]
+ ],
+ "verdict": ["S berarti tersegel.", ["TLS mengenkripsi percakapanmu dari ujung ke ujung setelah sertifikat divalidasi.", "HTTP polos mengirim surat terbuka; HTTPS mengirim amplop tertutup."], "evidence", "Web Publik", ["TLS", "443"]],
+ "aftermath": ["TLS 1.3 makin cepat.", ["Versi TLS 1.3 memangkas langkah handshake dan memperbaiki keamanan default.", "Gembok kecil di browser itu kini menopang hampir seluruh web."], "archive", "Standar Web", ["TLS 1.3"]],
+ "sources": [
+  {"label": "HTTPS", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/HTTPS", "kind": "ensiklopedia"},
+  {"label": "RFC 8446 — TLS 1.3", "publisher": "IETF", "url": "https://www.rfc-editor.org/rfc/rfc8446.txt", "kind": "resmi"},
+  {"label": "Transport Layer Security", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",250,155,220,100,"none","a",2.5],["circ",360,190,20,"panel","a2",2.5],["text",360,198,"S","18","iv","middle",800],["text",360,322,"PORT 443","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"HURUF S KECIL","note":"KERJA BESAR","big":"HTTPS","m":true},
+  "bab-1": {"k":"split","title":"DUA SURAT","note":"TERBUKA VS TERSEGEL","left":["HTTP",["Teks terbuka"]],"right":["HTTPS",["Terenkripsi"]]},
+  "bab-2": {"k":"flow","title":"HANDSHAKE","note":"SEBELUM DATA MENGALIR","data":[["SERTIFIKAT","DITUNJUKKAN"],["VALIDASI","CA"],["SEPAKAT","KUNCI SESI"]]},
+  "bab-3": {"k":"bars","title":"PORT","note":"GERBANG JARINGAN","data":[["HTTP 80",80],["HTTPS 443",443]]},
+  "bab-4": {"k":"bignum","title":"DEFAULT WEB KINI","note":"MAYORITAS TERENKRIPSI","big":"443","sub":"HTTPS MENJADI SYARAT","m":true},
+  "vonis": {"k":"split","title":"JAWABAN","note":"AMPLONYA TERTUTUP","left":["HTTP",["Surat terbuka"]],"right":["HTTPS",["TLS tersegel"]]},
+  "sesudahnya": {"k":"photohero","title":"TLS 1.3","note":"LEBIH CEPAT DAN AMAN","big":"TLS","m":true}
+ }
+},
+{
+ "slug": "cpu-otak-komputer",
+ "title": "CPU — Pusat Pengambilan Keputusan Komputermu",
+ "subtitle": "Fetch, decode, execute — miliaran kali per detik",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Arsitektur Komputer", "eraStart": "1971-01-01", "status": "historis",
+ "wiki": "Central processing unit",
+ "hook": "Anggap saja CPU sebagai pusat pengambilan keputusan di komputer. Setiap kali kamu membuka aplikasi atau mengetik sesuatu, ada jutaan instruksi yang harus diproses. Dan CPU harus mengerjakannya dengan sangat cepat — miliaran siklus per detik.",
+ "summary": "CPU menjalankan siklus fetch–decode–execute: mengambil instruksi dari memori, menerjemahkannya, lalu mengeksekusinya di ALU dan register. Kecepatan clock diukur gigahertz (miliaran siklus per detik) dan performa modern ditopang banyak inti (core), pipeline, serta cache berlapis L1/L2/L3 yang menyimpan data terdekat. Intel 4004 pada 1971 umumnya disebut prosesor komersial pertama.",
+ "statusNote": "Angka GHz dan jumlah inti bervariasi antar-generasi prosesor; siklus fetch-decode-execute adalah model konseptual standar.",
+ "contentWarning": "Konten edukasi arsitektur komputer. Siklus CPU dijelaskan sebagai model konseptual dari implementasi nyata yang lebih kompleks.",
+ "cast": [
+  ["CPU (prosesor)", "Otak komputasi yang menjalankan instruksi program miliaran kali per detik.", "GHz · MULTI-CORE", "Central processing unit"],
+  ["Intel 4004", "Prosesor komersial pertama yang dipasarkan pada 1971.", "1971", "Intel 4004"]
+ ],
+ "places": [["Socket motherboard", "Tempat prosesor terpasang dan terhubung ke RAM serta chipset.", "Central processing unit"]],
+ "evidence": [["Cache L1/L2/L3", "Lapisan memori ultralipat di dalam CPU yang mempercepat akses data terdekat.", "CPU cache"]],
+ "milestones": [
+  ["BAB · TIGA LANGKAH SELALU", "Fetch–decode–execute", "Siklus abadi.", ["CPU berputar dalam siklus ambil–terjemahkan–jalankan tanpa henti.", "Program apa pun pada akhirnya adalah deretan instruksi mungil ini.", "Tiga kata itu adalah seluruh hidup seorang prosesor."], "evidence", ["FETCH", "DECODE", "EXECUTE"]],
+  ["BAB · MILIARAN PER DETIK", "Gigahertz", "Clock yang berdetak.", ["Clock CPU diukur dalam gigahertz. Satu GHz berarti satu miliar siklus per detik.", "Prosesor modern berjalan beberapa GHz dengan banyak inti bekerja paralel.", "Kecepatan mengetikmu yang terpapah seketika adalah hasil detak itu."], "archive", ["GHz", "MILYARAN CYCLE"]],
+  ["BAB · CACHE DI LAPIS DALAM", "L1, L2, L3", "Meja terdekat prosesor.", ["Mengambil data dari RAM itu lambat dibanding kecepatan CPU.", "Cache L1, L2, dan L3 menyimpan data yang baru dipakai sangat dekat dengan inti.", "CPU seperti pekerja yang menyimpan alat favorit di meja, bukan di gudang."], "archive", ["L1", "L2", "L3"]],
+  ["BAB · 1971: PROSESOR LAHIR", "Intel 4004", "Komputer dalam satu chip.", ["Pada 1971 Intel memasarkan 4004, prosesor komersial pertama dalam satu keping silikon.", "Ia hanya mampu beberapa ribu operasi per detik — chip kalkulator sebenarnya.", "Dari situlah seluruh industri komputasi pribadi bermula."], "archive", ["1971", "4004"]]
+ ],
+ "verdict": ["Otak yang mendetikkan miliaran keputusan.", ["Fetch–decode–execute, gigahertz, banyak inti, dan cache berlapis menopang semua yang kamu lakukan di komputer.", "CPU adalah pusat keputusan yang berdetak tanpa pernah kelelahan."], "archive", "Arsitektur Komputer", ["GHz", "MULTI-CORE"]],
+ "aftermath": ["Kecepatan per inti melambat, paralelisme naik.", ["Perang GHz mereda; pabrikan menambah inti dan akselerator khusus.", "Detak 1971 itu kini adalah orkestra silikon multikore."], "archive", "Kemajuan Prosesor", ["MULTI-CORE"]],
+ "sources": [
+  {"label": "Central processing unit", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Central_processing_unit", "kind": "ensiklopedia"},
+  {"label": "Intel 4004", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Intel_4004", "kind": "ensiklopedia"},
+  {"label": "CPU cache", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/CPU_cache", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",290,150,140,110,"none","a",3],["rect",345,185,30,40,"panel","a2",2],["text",360,322,"FETCH · DECODE · EXECUTE","11","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"OTAK KOMPUTER","note":"MILYARAN SIKLUS/DETIK","big":"CPU","m":true},
+  "bab-1": {"k":"flow","title":"TIGA LANGKAH SELALU","note":"SIKLUS ABADI","data":[["FETCH","AMBIL"],["DECODE","TERJEMAHKAN"],["EXECUTE","JALANKAN"]]},
+  "bab-2": {"k":"bignum","title":"DETAK GIGAHERTZ","note":"CYCLE PER DETIK","big":"GHz","sub":"MILYARAN DETAK","m":true},
+  "bab-3": {"k":"layers","title":"CACHE DI MEJA","note":"DARI TERCEPAT","data":["L1 PALING DEKAT","L2","L3","RAM DI GUDANG"]},
+  "bab-4": {"k":"steps","title":"1971","note":"INTEL 4004","data":[["SATU CHIP","PROSESOR"],["RIBUAN OPS/DETIK","AWALNYA"],["REVOLUSI","DIMULAI"]]},
+  "vonis": {"k":"split","title":"JAWABAN","note":"PUSAT KEPUTUSAN","left":["FETCH–DECODE–EXECUTE",["Siklus"]],"right":["GHz + CORE",["Skala modern"]]},
+  "sesudahnya": {"k":"photohero","title":"ORKESTRA SILIKON","note":"MULTI-CORE KINI","big":"CORE","m":true}
+ }
+},
+{
+ "slug": "ram-vs-penyimpanan",
+ "title": "RAM vs Penyimpanan — Meja Kerja vs Gudang Arsip",
+ "subtitle": "Yang satu volatile dan kilat, yang lain permanen dan sabar",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Memori Komputer", "eraStart": "2000-01-01", "status": "historis",
+ "wiki": "Random-access memory",
+ "hook": "RAM itu meja kerjamu: semua yang sedang dikerjakan terbuka di atasnya, tapi begitu listrik mati, mejanya langsung kosong. Penyimpanan adalah gudangnya: lebih lambat dijangkau, tapi file dan foto berhargamu aman menginap bertahun-tahun. Keduanya memori, kenapa mereka begitu berbeda?",
+ "summary": "RAM adalah memori volatil yang cepat untuk data dan program yang sedang berjalan; isinya hilang saat daya mati. Penyimpanan (SSD/HDD) bersifat non-volatil dan mempertahankan data tanpa daya, tetapi jauh lebih lambat dari RAM. Komputer menukarkan file antara keduanya: sistem operasi memuat program dari penyimpanan ke RAM saat dibuka, karena CPU hanya bekerja langsung dengan data di RAM dan cache-nya.",
+ "statusNote": "Perbedaan volatil vs non-volatil adalah definisi standar; rasio kecepatan bervariasi antar-generasi perangkat.",
+ "contentWarning": "Konten edukasi memori komputer. RAM vs penyimpanan dijelaskan sebagai dua peran berbeda, bukan saingan.",
+ "cast": [
+  ["RAM", "Meja kerja volatil tempat program berjalan saat ini juga.", "CEPAT · VOLATIL", "Random-access memory"],
+  ["Memory paging", "Mekanisme sistem operasi menukar data antara RAM dan penyimpanan saat RAM penuh.", "SWAPPING", "Memory paging"]
+ ],
+ "places": [["Slot DIMM motherboard", "Tempat modul RAM terpasang di dekat prosesor.", "Random-access memory"]],
+ "evidence": [["Hilang saat mati daya", "Sifat volatil RAM yang mengosongkan isinya seketika listrik padam.", "Random-access memory"]],
+ "milestones": [
+  ["BAB · MEJA YANG KOSONG SAAT LAMPU MATI", "Volatile", "RAM tidak menyimpan apa pun.", ["RAM menyimpan program dan data yang sedang bekerja.", "Begitu komputer mati, seluruh isi RAM lenyap seketika.", "Itulah sebabnya pekerjaan yang belum disimpan bisa hilang saat listrik padam."], "archive", ["VOLATIL", "LISTRIK MATI = KOSONG"]],
+  ["BAB · GUDANG YANG SABAR", "Non-volatil", "File menginap bertahun-tahun.", ["SSD dan HDD menyimpan file tanpa membutuhkan daya.", "Foto, dokumen, dan sistem operasi tinggal di sana dengan aman.", "Harganya: jauh lebih lambat dijangkau daripada RAM."], "evidence", ["NON-VOLATIL", "TETAP ADA"]],
+  ["BAB · CPU HANYA BEKERJA DI MEJA", "Dimuat dulu baru jalan", "RAM adalah lantai kerjanya.", ["CPU tidak menjalankan program langsung dari penyimpanan.", "Sistem operasi memuatnya ke RAM terlebih dahulu.", "RAM penuh membuat komputer mulai menukar data ke penyimpanan — terasa melambat."], "archive", ["MUAT KE RAM", "SWAPPING"]],
+  ["BAB · LEBIH BANYAK MEJA, LEBIH LAPANG", "Kapasitas RAM", "Terasa di multitasking.", ["RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret.", "Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat.", "Dua angka itu menjawab dua pertanyaan berbeda."], "street", ["MULTITASKING", "BUKAN PENGGANTI"]]
+ ],
+ "verdict": ["Meja untuk bekerja, gudang untuk menyimpan.", ["RAM volatile dan kilat, penyimpanan permanen dan lambat.", "Komputer membutuhkan keduanya persis karena mereka berbeda."], "archive", "Memori Komputer", ["VOLATIL", "NON-VOLATIL"]],
+ "aftermath": ["Hibrida makin canggih.", ["NVMe dan RAM generasi baru mempersempit jurang kecepatan keduanya.", "Meja dan gudang kini dihubungkan jalan tol serat optik digital."], "archive", "Teknologi Memori", ["NVMe"]],
+ "sources": [
+  {"label": "Random-access memory", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Random-access_memory", "kind": "ensiklopedia"},
+  {"label": "Memory hierarchy", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Memory_hierarchy", "kind": "ensiklopedia"},
+  {"label": "Volatile memory — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",200,180,140,60,"none","a",2.5],["rect",380,180,140,60,"none","a2",2.5],["text",270,215,"RAM","16","iv","middle",800],["text",450,215,"SSD/HDD","14","iv","middle",800],["text",360,322,"MEJA vs GUDANG","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"MEJA VS GUDANG","note":"DUA JENIS MEMORI","big":"RAM","m":true},
+  "bab-1": {"k":"split","title":"VOLATIL","note":"LISTRIK MATI = KOSONG","left":["RAM SAAT HIDUP",["Penuh kerja"]],"right":["RAM SAAT MATI",["Kosong total"]]},
+  "bab-2": {"k":"layers","title":"HIERARKI KECEPATAN","note":"DARI TERCEPAT","data":["CPU CACHE","RAM","SSD/HDD"]},
+  "bab-3": {"k":"flow","title":"DIMUAT DULU","note":"CPU BEKERJA DI RAM","data":[["BUKA APLIKASI","DARI GUDANG"],["MUAT KE","RAM"],["CPU","BEKERJA"]]},
+  "bab-4": {"k":"bars","title":"KECEPATAN RELATIF","note":"ILUSTRASI SKALA","data":[["CACHE",100],["RAM",30],["SSD",1]]},
+  "vonis": {"k":"split","title":"JAWABAN","note":"DUA PERAN BERBEDA","left":["RAM",["Cepat, sementara"]],"right":["PENYIMPANAN",["Lambat, permanen"]]},
+  "sesudahnya": {"k":"photohero","title":"JURANG MEMPERSKEMPIT","note":"NVMe MODERN","big":"CEPAT","m":true}
+ }
+},
+{
+ "slug": "gpu-vs-cpu-paralel",
+ "title": "GPU vs CPU — Seribu Kaki di Satu Kepala",
+ "subtitle": "CPU sedikit inti sangat cepat; GPU ribuan inti serentak",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Komputasi Paralel", "eraStart": "2007-01-01", "status": "historis",
+ "wiki": "Graphics processing unit",
+ "hook": "CPU itu pelari cepat dengan sedikit kaki yang sangat kuat. GPU sebaliknya: ribuan tangan kecil yang masing-masing sederhana, tapi mengerjakan jutaan tugas gambar sekaligus. Itulah sebabnya kartu grafis yang sama kini juga melatih kecerdasan buatan.",
+ "summary": "CPU dirancang untuk logika bercabang kompleks dengan sedikit inti cepat dan latensi rendah. GPU memiliki ribuan inti lebih sederhana yang unggul pada tugas paralel massal yang sama — pertama rendering grafis, kemudian juga komputasi umum dan pelatihan AI melalui CUDA (2007) dan seterusnya. GPU modern jauh melampaui CPU pada operasi matriks besar yang menjadi basis deep learning.",
+ "statusNote": "Perbandingan inti adalah ilustrasi arsitektur umum; angka pasti bervariasi besar antar-model GPU dan CPU.",
+ "contentWarning": "Konten edukasi arsitektur komputasi. Perbandingan GPU–CPU disajikan sebagai spesialisasi, bukan perlombaan mutlak.",
+ "cast": [
+  ["GPU", "Prosesor paralel ribuan inti untuk grafis dan komputasi massal.", "RIBUAN INTI", "Graphics processing unit"],
+  ["CUDA", "Platform komputasi paralel Nvidia sejak 2007 yang membuka GPU untuk AI.", "2007", "CUDA"]
+ ],
+ "places": [["Slot PCIe kartu grafis", "Rumah GPU yang berdampingan dengan CPU di motherboard.", "Graphics processing unit"]],
+ "evidence": [["Operasi matriks AI", "Jenis hitung yang membuat GPU jauh unggul untuk pelatihan deep learning.", "Graphics processing unit"]],
+ "milestones": [
+  ["BAB · SEDIKIT KAKI, SANGAT KUAT", "CPU inti cepat", "Untuk keputusan bercabang.", ["CPU punya sedikit inti yang sangat cepat dan cerdas menghadapi cabang logika.", "Ia unggul menjalankan sistem operasi dan program dengan langkah tak terduga.", "Satu pelari cepat ini tidak pernah tergantikan posisinya."], "archive", ["SEDIKIT INTI", "SANGAT CEPAT"]],
+  ["BAB · RIBUAN TANGAN KECIL", "GPU paralel massal", "Jutaan piksel sekaligus.", ["Setiap piksel di layarmu adalah tugas kecil yang bisa dikerjakan tetangganya.", "GPU membagi pekerjaan itu ke ribuan inti sederhana yang bekerja serentak.", "Hasilnya gambar bergerak mulus yang tidak sanggup ditarik satu inti pun."], "evidence", ["RIBUAN INTI", "PARALEL MASSAL"]],
+  ["BAB · DARI GAMBAR KE AI", "CUDA 2007", "Kelerengnya berputar.", ["Pada 2007 CUDA membuka GPU untuk komputasi non-grafis.", "Para peneliti menyadari operasi matriks AI sangat cocok untuk ribuan inti itu.", "Kartu gambar pun menjadi mesin latih kecerdasan buatan dunia."], "archive", ["2007 CUDA", "AI"]],
+  ["BAB · BUKAN SATU LAWAN SATU", "Dua spesialis", "Tim, bukan duel.", ["Komputer modern membagi pekerjaan: CPU memimpin dan memutuskan, GPU mengerjakan hitungan masal.", "Menghapus salah satu akan melumpuhkan separuh kemampuannya.", "Mereka adalah duo, bukan rival."], "street", ["DUO", "SPESIALISASI"]]
+ ],
+ "verdict": ["Pelari cepat dan tentara semut.", ["CPU menangani logika kompleks, GPU menangani paralel massal.", "AI modern hidup di atas pundak ribuan tangan kecil GPU."], "archive", "Komputasi Modern", ["RIBUAN INTI", "PARALEL"]],
+ "aftermath": ["GPU jadi komoditas strategis.", ["Permintaan GPU untuk AI melampaui pasar game dan membentuk geopolitik chip.", "Ribuan tangan kecil itu kini menentukan kurikulum riset dunia."], "archive", "Industri AI", ["STRATEGIS"]],
+ "sources": [
+  {"label": "Graphics processing unit", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit", "kind": "ensiklopedia"},
+  {"label": "CUDA", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/CUDA", "kind": "ensiklopedia"},
+  {"label": "GPU vs CPU — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["rect",250,165,90,90,"none","a",2.5],["circ",275,190,8,"iv","none",2],["circ",315,190,8,"a2","none",2],["rect",380,165,90,90,"none","a2",2.5],["text",295,322,"CPU","13","mt","middle",800],["text",425,322,"GPU","13","mt","middle",800]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"SEDIKIT VS RIBUAN","note":"CPU VS GPU","big":"GPU","m":true},
+  "bab-1": {"k":"split","title":"PELARI CEPAT","note":"CPU UNTUK LOGIKA","left":["CPU",["Sedikit inti","Sangat cepat"]],"right":["SIFATNYA",["Logika bercabang","Latensi rendah"]]},
+  "bab-2": {"k":"layers","title":"RIBUAN TANGAN","note":"PARALEL MASSAL","data":["PIKSEL","KONKUREN","MENARIK MULUS"]},
+  "bab-3": {"k":"steps","title":"2007 CUDA","note":"DARI GAMBAR KE AI","data":[["CUDA LAHIR",""],["MATRIKS AI","COCOK"],["GPU JADI","MESIN AI"]]},
+  "bab-4": {"k":"split","title":"DUO","note":"BUKAN DUEL","left":["CPU",["Memimpin"]],"right":["GPU",["Hitung massal"]]},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"SPESIALISASI GANDA","big":"DUO","sub":"DUA-DUANYA DIBUTUHKAN","m":true},
+  "sesudahnya": {"k":"photohero","title":"KOMODITAS STRATEGIS","note":"ERA AI","big":"AI","m":true}
+ }
+},
+{
+ "slug": "ssd-vs-hdd-putar",
+ "title": "SSD vs HDD — Chip Senyap vs Piringan Berputar",
+ "subtitle": "Tanpa bagian bergerak, SSD melesat; HDD tetap raja kapasitas murah",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Penyimpanan Modern", "eraStart": "2000-01-01", "status": "historis",
+ "wiki": "Solid-state drive",
+ "hook": "Hard disk klasik menyimpan data di piringan logam yang berputar ribuan putaran per menit, dibaca lengan mekanik yang menari di atasnya. SSD membuang semua itu: chip memori flash yang tanpa suara dan tanpa gerak, sekian kali lebih cepat. Kenapa HDD masih dijual? Karena sepotong harga per terabyte-nya belum tertandingi.",
+ "summary": "HDD menyimpan data secara magnetis pada piringan berputar (umumnya 5.400–7.200 rpm) yang dibaca head mekanis; SSD menyimpan data dalam sel memori flash NAND tanpa bagian bergerak. Akibatnya SSD unggul besar pada kecepatan akses acak dan daya tahan guncangan, sementara HDD tetap unggul pada biaya per terabyte untuk arsip berkapasitas raksasa.",
+ "statusNote": "Kecepatan dan harga per TB bervariasi antar-model dan pasar; SSD NVMe modern jauh melampaui SATA pada throughput.",
+ "contentWarning": "Konten edukasi penyimpanan. SSD vs HDD dibahas sebagai pertukaran kecepatan dan biaya.",
+ "cast": [
+  ["SSD (NAND flash)", "Penyimpanan chip tanpa bagian bergerak dengan akses acak kilat.", "TANPA GERAK", "Solid-state drive"],
+  ["HDD (piringan magnetis)", "Penyimpanan klasik piringan berputar yang murah per terabyte.", "5400–7200 RPM", "Hard disk drive"]
+ ],
+ "places": [["Bay penyimpanan laptop", "Tempat SSD atau HDD terpasang di perangkatmu.", "Solid-state drive"]],
+ "evidence": [["Sel NAND flash", "Unit penyimpan elektronik SSD yang menahan muatan listrik sebagai data.", "Flash memory"]],
+ "milestones": [
+  ["BAB · PIRINGAN YANG MENARI", "HDD mekanik", "Putar dan luncur.", ["Di dalam HDD ada piringan magnetis yang berputar ribuan kali per menit.", "Lengan mekanik melayang di atasnya membaca pola magnetik.", "Kecepatan aksesnya dibatasi seberapa cepat lengan itu bisa pindah."], "archive", ["7200 RPM", "LENGAN MEKANIK"]],
+  ["BAB · CHIP YANG DIAM", "SSD flash", "Tanpa satu pun gerak.", ["SSD menyimpan data dalam sel NAND yang menahan muatan listrik.", "Tidak ada piringan, tidak ada lengan, tidak ada getaran.", "Akses acaknya melesat karena tidak ada yang perlu menunggu putaran."], "evidence", ["NAND", "TANPA GERAK"]],
+  ["BAB · KECEPATAN BUKAN SEGALANYA", "Harga per terabyte", "HDD masih menang.", ["SSD jauh lebih cepat, tetapi lebih mahal per terabyte di kapasitas besar.", "Untuk arsip video dan cadangan raksasa, HDD tetap ekonomis.", "Pasar membagi peran: SSD untuk sistem dan aplikasi, HDD untuk massa data."], "street", ["CEPAT", "MURAH MASSAL"]],
+  ["BAB · LEBIH KUAT DIJATUHKAN", "Tanpa piringan rapuh", "Guncangan bukan masalah.", ["Laptop dengan HDD rusak parah saat terjatuh di piringannya.", "SSD yang tanpa gerak jauh lebih tahan terhadap guncangan dan getaran.", "Senangnya bekerja dari pangkuan pun menjadi alasan SSD menang."], "archive", ["TAHAN GUNCANGAN", "JATUH AMAN"]]
+ ],
+ "verdict": ["Satu senyap dan kilat, satu murah dan lapang.", ["SSD mengandalkan chip tanpa gerak; HDD mengandalkan piringan ekonomis.", "Komputer modern sering memakai keduanya, masing-masing pada tugas terbaiknya."], "archive", "Penyimpanan Modern", ["NAND", "5400–7200"]],
+ "aftermath": ["NVMe memper lebar jurang.", ["Antarmuka NVMe modern melipatgandakan lagi keunggulan SSD atas HDD.", "Piringan berputar kini adalah teknologi warisan yang terhormat."], "archive", "Penyimpanan", ["NVMe"]],
+ "sources": [
+  {"label": "Solid-state drive", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Solid-state_drive", "kind": "ensiklopedia"},
+  {"label": "Hard disk drive", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Hard_disk_drive", "kind": "ensiklopedia"},
+  {"label": "Flash memory — Britannica", "publisher": "Britannica", "url": "https://www.britannica.com/", "kind": "ensiklopedia"}
+ ],
+ "motif": [["circ",300,205,52,"none","a",3],["rect",390,175,120,60,"none","a2",2.5],["text",300,322,"HDD PUTAR","11","mt","middle",700],["text",450,322,"SSD DIAM","11","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"PUTAR VS DIAM","note":"HDD VS SSD","big":"SSD","m":true},
+  "bab-1": {"k":"steps","title":"PIRINGAN MENARI","note":"HDD MEKANIK","data":[["PUTAR","7200 RPM"],["LUNCUR","LENGAN"],["BACA","MAGNETIK"]]},
+  "bab-2": {"k":"split","title":"CHIP DIAM","note":"SSD FLASH","left":["HDD",["Bergerak"]],"right":["SSD",["Tanpa gerak"]]},
+  "bab-3": {"k":"bars","title":"HARGA PER TB (ILUSTRASI)","note":"MAYORITAS PASAR","data":[["HDD",1],["SSD",3]]},
+  "bab-4": {"k":"bignum","title":"TAHAN GUNCANGAN","note":"SSD TANPA PIRINGAN","big":"AMAN","sub":"JATUH BUKAN DRAMA","m":true},
+  "vonis": {"k":"split","title":"JAWABAN","note":"DUA PERAN","left":["SSD",["Sistem dan aplikasi"]],"right":["HDD",["Arsip massal"]]},
+  "sesudahnya": {"k":"photohero","title":"NVMe MEMPERLEBAR","note":"JURANG KECEPATAN","big":"NVMe","m":true}
+ }
+},
+{
+ "slug": "transistor-sakelar-abadi",
+ "title": "Transistor — Sakelar yang Mengubah Dunia",
+ "subtitle": "Ditemukan 1947, kini puluhan miliar dalam satu keping",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Bell Labs 1947", "eraStart": "1947-12-23", "status": "historis",
+ "wiki": "Transistor",
+ "hook": "Satu transistor pada dasarnya sakelar listrik kecil yang bisa menyala, mati, atau memperkuat sinyal. Pada Desember 1947 tiga ilmuwan Bell Labs menunjukkan prototipenya — dan dunia tidak pernah sama lagi. Dalam chip modern tersimpan puluhan miliar sakelar mungil seperti itu.",
+ "summary": "Transistor efek medan dan bipolar adalah sakelar elektronik yang mengendalikan aliran arus dengan tegangan kecil, sekaligus dapat memperkuat sinyal. Prototipe transistor kontak titik berhasil dibuat Bardeen, Brattain, dan Shockley di Bell Labs pada Desember 1947. Transistor menjadi fondasi mikroelektronika: prosesor modern memuat puluhan miliar transistor dalam kepingan sebesar perangko.",
+ "statusNote": "Tanggal demonstrasi 23 Desember 1947 adalah tonggak yangmapan; jumlah transistor per chip bervariasi antar-generasi prosesor.",
+ "contentWarning": "Konten edukasi semikonduktor. Transistor dijelaskan sebagai sakelar dan penguat elektronik.",
+ "cast": [
+  ["Tim Bell Labs 1947", "Bardeen, Brattain, dan Shockley yang mendemonstrasikan transistor pertama.", "23 DES 1947", "Transistor"],
+  ["Transistor chip modern", "Puluhan miliar sakelar dalam satu prosesor mutakhir.", "PULUHAN MILIAR", "Transistor"]
+ ],
+ "places": [["Bell Labs, New Jersey", "Laboratorium tempat transistor pertama didemonstrasikan pada 1947.", "Bell Labs"]],
+ "evidence": [["Prototipe kontak titik", "Perangkat laboratorium 1947 yang membuktikan penguatan sinyal semikonduktor.", "Transistor"]],
+ "milestones": [
+  ["BAB · DESEMBER 1947", "Bell Labs", "Sakelar yang bisa berpikir kolektif.", ["Pada 23 Desember 1947 tim Bell Labs mendemonstrasikan transistor yang berfungsi.", "Ia bisa menyalakan dan mematikan arus dengan sinyal kecil, dan memperkuatnya.", "Tabung vakum raksasa yang panas dan boros punya pengganti mungil seketika."], "archive", ["1947", "BELL LABS"]],
+  ["BAB · SAKELAR DAN PENGUAT", "Dua sihir satu alat", "Logika dan suara lahir darinya.", ["Sebagai sakelar, transistor mewujudkan logika 1 dan 0 dalam komputer.", "Sebagai penguat, ia membesarkan sinyal radio, audio, dan sensor.", "Satu keluarga perangkat menopang dua revolusi sekaligus."], "evidence", ["SAKELAR", "PENGUAT"]],
+  ["BAB · PULUHAN MILIAR DALAM SATU CHIP", "Skala nanometer", "Tersembunyi di perangko silikon.", ["Prosesor modern memuat puluhan miliar transistor dalam kepingan seukuran perangko.", "Setiap transistor kini berukuran puluhan nanometer.", "Kepadatan itu dicapai dengan litografi ultraviolet ekstrem yang rumit."], "archive", ["PULUHAN M", "NANOMETER"]],
+  ["BAB · DARI RADIO KE SEMUA", "Perjalanan perangkat", "Tidak ada elektronik modern tanpanya.", ["Radio transistor pertama membuka elektronika portabel pada 1950-an.", "Komputer, ponsel, dan satelit semuanya berdiri di atas sakelar yang sama.", "Penemuan satu ruangan laboratorium itu menjadi infrastruktur peradaban."], "street", ["1950-AN", "DI MANA-MANA"]]
+ ],
+ "verdict": ["Sakelar terkecil, dampak terbesar.", ["Dari prototipe 1947 menjadi puluhan miliar per chip, transistor adalah sel dasar dunia digital.", "Tanpa sakelar mungil ini, tidak ada komputer di sakumu."], "archive", "Mikroelektronika", ["1947", "PULUHAN M"]],
+ "aftermath": ["Batas fisik terus dikejar.", ["Ukuran transistor mendekati batas atom dan riset material baru bermunculan.", "Sakelar 1947 itu masih menunggu penerusnya."], "archive", "Semikonduktor", ["NANOMETER"]],
+ "sources": [
+  {"label": "Transistor", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Transistor", "kind": "ensiklopedia"},
+  {"label": "Bell Labs transistor — Nobel", "publisher": "Nobel Prize", "url": "https://www.nobelprize.org/prizes/physics/1956/", "kind": "resmi"},
+  {"label": "Transistor history — IEEE", "publisher": "IEEE", "url": "https://www.ieee.org/", "kind": "resmi"}
+ ],
+ "motif": [["line",300,260,300,150,"a",3,0],["line",360,260,360,150,"a2",3,0],["line",300,200,420,200,"iv",3,0],["text",360,322,"SAKELAR 1947","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"SAKELAR ABADI","note":"23 DES 1947","big":"1947","m":true},
+  "bab-1": {"k":"steps","title":"DESEMBER 1947","note":"BELL LABS","data":[["DEMO","23 DES"],["SAKELAR","BEKERJA"],["PENGUAT","TERBUKTI"]]},
+  "bab-2": {"k":"split","title":"DUA SIHIR","note":"LOGIKA DAN SUARA","left":["SEBAGAI SAKELAR",["1 dan 0 komputer"]],"right":["SEBAGAI PENGUAT",["Sinyal radio dan audio"]]},
+  "bab-3": {"k":"bignum","title":"PULUHAN MILIAR","note":"DALAM SATU CHIP","big":"PULUHAN M","sub":"SEUKURAN PERANGKO","m":true},
+  "bab-4": {"k":"steps","title":"KE MANA-MANA","note":"DARI RADIO KE SEMUA","data":[["1950-AN","RADIO PORTABEL"],["KOMPUTER",""],["PONSEL","SATELIT"]]},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"SEL DASAR DUNIA DIGITAL","big":"1947","sub":"SAKELAR TERKECIL BERDAMPAK TERBESAR","m":true},
+  "sesudahnya": {"k":"photohero","title":"MENDEKATI BATAS ATOM","note":"MATERIAL BARU","big":"NANO","m":true}
+ }
+},
+{
+ "slug": "wifi-gelombang-router",
+ "title": "WiFi — Internet Tanpa Kabel Lewat Gelombang",
+ "subtitle": "Router meneriakkan data ke udara, laptopmu menangkapnya",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "IEEE 802.11 · 1997", "eraStart": "1997-01-01", "status": "historis",
+ "wiki": "Wi-Fi",
+ "hook": "Router di sudut ruangan terus-menerus meneriakkan data ke udara dengan gelombang radio. Laptop dan ponselmu menangkap teriakan itu, membalas balik dalam giliran yang diatur protokol 802.11. Bedanya dengan kabel fiber hanya satu: mediumnya udara, bukan kaca.",
+ "summary": "WiFi adalah teknologi jaringan area lokal nirkabel keluarga IEEE 802.11 (standar pertama terbit 1997) yang memakai gelombang radio pita 2,4 GHz, 5 GHz, dan kini 6 GHz. Titik akses (router) dan perangkat bergiliran berbicara dalam kanal yang sama dengan mekanisme CSMA/CA untuk menghindari tabrakan, mengubah data menjadi gelombang radio yang dimodulasi dan kembali menjadi bit.",
+ "statusNote": "Spesifikasi 802.11 pertama terbit 1997; Wi-Fi Alliance menstandarkan merek dagang dan sertifikasi interoperabilitas.",
+ "contentWarning": "Konten edukasi jaringan nirkabel. WiFi dijelaskan sebagai teknologi radio publik standar.",
+ "cast": [
+  ["Router / titik akses", "Perangkat yang memancarkan dan menerima gelombang WiFi untuk jaringan lokal.", "802.11", "Wi-Fi"],
+  ["IEEE 802.11", "Keluarga standar WiFi yang pertama terbit pada 1997.", "1997", "IEEE 802.11"]
+ ],
+ "places": [["Ruangan dan kantor", "Lingkungan dalam ruangan tempat gelombang WiFi dirancang bekerja.", "Wi-Fi"]],
+ "evidence": [["Modulasi radio 2,4/5/6 GHz", "Cara data diubah menjadi gelombang elektromagnetik pada pita WiFi.", "Wi-Fi"]],
+ "milestones": [
+  ["BAB · UDARA SEBAGAI KABEL", "Gelombang radio", "Medium tak terlihat.", ["Router mengubah data menjadi gelombang radio dan memancarkannya ke ruangan.", "Antena ponsel menangkap gelombang itu dan mengubahnya kembali menjadi bit.", "Udara di sekitarmu sesungguhnya dipenuhi lalu lintas tak terlihat."], "evidence", ["2,4 GHz", "5 GHz"]],
+  ["BAB · GILIRAN BERBICARA", "CSMA/CA", "Mencegah tabrakan.", ["Semua perangkat berbagi kanal radio yang sama.", "Mereka mendengarkan dulu, lalu berbicara bergiliran agar tidak bertabrakan.", "WiFi adalah percakapan sopan dalam satu frekuensi ramai."], "archive", ["BERGILIRAN", "ANTI TABRAKAN"]],
+  ["BAB · 1997 STANDAR LAHIR", "IEEE 802.11", "Awal WiFi publik.", ["Keluarga standar 802.11 pertama terbit pada 1997.", "Kecepatan awalnya hanya sekitar 2 Mbps — terasa ajaib saat itu.", "Generasi berikutnya melipatgandakannya berulang kali hingga gigabit."], "archive", ["1997", "2 Mbps AWAL"]],
+  ["BAB · FREKUENSI BARU 6 GHZ", "Wi-Fi 6E", "Lahan lebih lapang.", ["Pita 2,4 dan 5 GHz makin padat di kota-kota besar.", "Kini sebagian perangkat memakai pita 6 GHz yang lebih lapang.", "Sama seperti tol baru di udara untuk lalu lintas data."], "street", ["6 GHz", "WIFI 6E"]]
+ ],
+ "verdict": ["Kabel yang tak terlihat.", ["Router dan perangkat bergiliran berbicara lewat gelombang radio standar 802.11.", "Udara ruanganmu adalah jaringan — hanya saja mediumnya tak terlihat."], "archive", "Jaringan Nirkabel", ["802.11", "1997"]],
+ "aftermath": ["Generasi terus naik.", ["Wi-Fi 7 dan seterusnya memperluas kanal dan efisiensi spektral.", "Teriakan router itu kini membawa gigabit tanpa kabel satu pun."], "archive", "Standar WiFi", ["802.11be"]],
+ "sources": [
+  {"label": "Wi-Fi", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Wi-Fi", "kind": "ensiklopedia"},
+  {"label": "IEEE 802.11", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/IEEE_802.11", "kind": "ensiklopedia"},
+  {"label": "Wi-Fi Alliance", "publisher": "Wi-Fi Alliance", "url": "https://www.wi-fi.org/", "kind": "resmi"}
+ ],
+ "motif": [["path","M300 230 C330 195 390 195 420 230","a","none",3],["path","M270 255 C315 205 405 205 450 255","a2","none",3],["circ",360,260,10,"iv","none",2],["text",360,322,"802.11","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"UDARA SEBAGAI KABEL","note":"802.11 · 1997","big":"WiFi","m":true},
+  "bab-1": {"k":"flow","title":"RADIO BOLAK-BALIK","note":"PITA 2,4 / 5 / 6 GHz","data":[["ROUTER","PANCAR"],["UDARA","GELOMBANG"],["PONSEL","TANGKAP"]]},
+  "bab-2": {"k":"steps","title":"GILIRAN BERBICARA","note":"CSMA/CA","data":[["DENGARKAN",""],["BICARA","BERGILIRAN"],["ANTI","TABRAKAN"]]},
+  "bab-3": {"k":"bars","title":"KECEPATAN NAIK","note":"Mbps (ILUSTRASI GENERASI)","data":[["1997",2],["ERA AC",1300],["ERA 6E",2400]]},
+  "bab-4": {"k":"bignum","title":"PITA 6 GHz","note":"WIFI 6E","big":"6 GHz","sub":"TOL BARU DI UDARA","m":true},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"KABEL TAK TERLIHAT","big":"802.11","sub":"GELOMBANG RADIO STANDAR","m":true},
+  "sesudahnya": {"k":"photohero","title":"GENERASI 7","note":"GIGABIT NIRKABEL","big":"Wi-Fi 7","m":true}
+ }
+},
+{
+ "slug": "fiber-optik-cahaya-data",
+ "title": "Fiber Optik — Data yang Bepergian sebagai Cahaya",
+ "subtitle": "Serat kaca setipis rambut dengan pantulan dalam total",
+ "subGenre": "teknologi", "region": "Dunia", "yearLabel": "Telekomunikasi Modern", "eraStart": "1988-01-01", "status": "historis",
+ "wiki": "Optical fiber",
+ "hook": "Internet antarbenua-mu tidak merambat sebagai listrik, melainkan sebagai kedipan cahaya dalam serat kaca setipis rambut. Cahaya itu memantul terus di dinding bagian dalam serat tanpa pernah bocor keluar — pantulan dalam total. Kabel transatlantik pertama yang masif mulai bekerja pada 1988.",
+ "summary": "Serat optik membawa data sebagai pulsa cahaya yang terperangkap di inti kaca oleh pantulan dalam total (indeks bias inti lebih tinggi dari kelongsong). Sistem modern memakai laser dan detektor dengan multiplexing panjang gelombang (WDM) dan penguat optik untuk mengirim terabit per detik melintasi samudra melalui kabel bawah laut, di mana serat pertama TAT-8 bekerja mulai 1988.",
+ "statusNote": "TAT-8 (1988) adalah kabel serat transatlantik pertama; kapasitas terabit adalah orde sistem modern gabungan banyak pasangan serat dan WDM.",
+ "contentWarning": "Konten edukasi fotonik jaringan. Fiber optik dijelaskan sebagai pemandu cahaya dalam kaca.",
+ "cast": [
+  ["Kabel bawah laut serat", "Jaringan kabel samudra pembawa pulsa cahaya antarbenua.", "TAT-8 · 1988", "Optical fiber"],
+  ["Pantulan dalam total", "Mekanisme cahaya memantul di dalam inti serat tanpa bocor keluar.", "INDEKS BIAS", "Total internal reflection"]
+ ],
+ "places": [["Dasar Samudra Atlantik dan Pasifik", "Rute kabel serat bawah laut penghubung benua.", "Optical fiber"]],
+ "evidence": [["Pulsa laser WDM", "Sinyal cahaya multi-panjang gelombang yang membawa terabit data sekaligus.", "Optical fiber"]],
+ "milestones": [
+  ["BAB · CAHAYA DALAM KACA", "Pantulan dalam total", "Sekali masuk, terus memantul.", ["Pulsa cahaya ditembakkan ke inti serat kaca setipis rambut.", "Karena indeks bias inti lebih tinggi, cahaya memantul total di batasnya.", "Ia berkelok ribuan kilometer di dalam kaca tanpa bocor keluar."], "evidence", ["INTI KACA", "PANTUL TOTAL"]],
+  ["BAB · LEBIH DARI SEHELAI RAMBUT", "Banyak kanal cahaya", "WDM membagi warna.", ["Sistem modern mengirim banyak panjang gelombang cahaya sekaligus dalam satu serat.", "Teknik ini disebut wavelength division multiplexing (WDM).", "Satu helai kaca setipis rambut membawa percakapan jutaan orang sekaligus."], "archive", ["WDM", "MULTI WARNA"]],
+  ["BAB · 1988 MENYEBERANGI ATLANTIK", "TAT-8 pertama", "Serat bawah laut masif.", ["Kabel TAT-8 mulai beroperasi 1988, kabel serat transatlantik pertama.", "Ia menggantikan kabel tembaga koaksial yang jauh lebih lambat dan tipis kapasitasnya.", "Internet antarbenua sejak itu berdenyut sebagai cahaya di dasar laut."], "archive", ["1988", "TAT-8"]],
+  ["BAB · TAHAN INTERFERENSI", "Bukan listrik", "Kebal derau elektromagnetik.", ["Karena pembawanya cahaya, bukan arus listrik, serat kebal interferensi elektromagnetik.", "Sinyalnya dapat menempuh jarak jauh dengan penguat optik di tengah jalan.", "Badai elektromagnetik pun tidak mudah mengganggunya."], "street", ["KEBAL", "PENGUAT OPTIK"]]
+ ],
+ "verdict": ["Internet adalah cahaya yang terperangkap.", ["Pantulan dalam total menjaga pulsa laser di dalam serat kaca melintasi samudra.", "Takdir data globalmu adalah berkelok sebagai cahaya dalam gelas tipis."], "archive", "Fotonik Jaringan", ["WDM", "1988"]],
+ "aftermath": ["Terabit menjadi norma.", ["Kabel modern membawa puluhan terabit per detik melalui banyak pasangan serat.", "Serat setipis rambut itu kini menanggung peradaban digital."], "archive", "Kabel Bawah Laut", ["TERABIT"]],
+ "sources": [
+  {"label": "Optical fiber", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Optical_fiber", "kind": "ensiklopedia"},
+  {"label": "TAT-8", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/TAT-8", "kind": "ensiklopedia"},
+  {"label": "Submarine communications cable", "publisher": "Wikipedia EN", "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable", "kind": "ensiklopedia"}
+ ],
+ "motif": [["path","M180 230 C280 195 440 195 540 230","a","none",4],["path","M180 245 C280 215 440 215 540 245","a2","none",3],["text",360,322,"PANTUL TOTAL","12","mt","middle",700]],
+ "viz": {
+  "prolog": {"k":"photohero","title":"DATA SEBAGAI CAHAYA","note":"TAT-8 · 1988","big":"CAHAYA","m":true},
+  "bab-1": {"k":"flow","title":"CAHAYA TERPERANGKAP","note":"PANTULAN DALAM TOTAL","data":[["TEMBAK","PULSA"],["PANTUL","DI INTI"],["TIBA","SAMPAI BENUA"]]},
+  "bab-2": {"k":"split","title":"BANYAK WARNA","note":"WDM","left":["SEHELAI SERAT",["Banyak panjang gelombang"]],"right":["SEKALIGUS",["Terabit data"]]},
+  "bab-3": {"k":"steps","title":"1988","note":"TAT-8 ATLANTIK","data":[["KABEL TEMBAGA","DIGANTI"],["SERAT","MASUK"],["INTERNET","ANTARBENUA"]]},
+  "bab-4": {"k":"bignum","title":"KEBAL DERAU","note":"BUKAN LISTRIK","big":"KEBAL","sub":"PENGUAT OPTIK TENGAH JALAN","m":true},
+  "vonis": {"k":"bignum","title":"JAWABAN","note":"CAHAYA DALAM KACA","big":"WDM","sub":"TERABIT DALAM SEHELAI SERAT","m":true},
+  "sesudahnya": {"k":"photohero","title":"DASAR SAMUDRA BERDENYUT","note":"KABEL MODERN","big":"TERABIT","m":true}
+ }
+}
+]
