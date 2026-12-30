@@ -1,0 +1,88 @@
+{
+ "slug": "bts-4g-johnny-plate",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Delapan triliun rupiah. Itu taksiran uang negara yang hilang dari proyek menara sinyal di desa-desa terjauh. Dan menteri...\"",
+   "expectedFile": "footage/bts-4g-johnny-plate/prolog.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JANJI SINYAL — Empat ribu titik, delapan triliun hilang.",
+   "description": "Footage bab: Empat ribu titik, delapan triliun hilang. (2020 – 2022). Narasi: Proyeknya bernama BTS 4G BAKTI, milik Kementerian Komunikasi dan Informatika. Ada lima paket pembangunan menara untuk daerah 3T: terdepan, terluar, tertinggal. ...",
+   "expectedFile": "footage/bts-4g-johnny-plate/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENTERI AKTIF — Ditangkap saat masih menjabat.",
+   "description": "Footage bab: Ditangkap saat masih menjabat. (17 Mei 2023). Narasi: Pada 17 Mei 2023, Kejaksaan Agung menetapkan Menteri Kominfo aktif Johnny G. Plate sebagai tersangka, lalu menahannya di hari yang sama. Dua nama lain ikut dite...",
+   "expectedFile": "footage/bts-4g-johnny-plate/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS PERTAMA — Lima belas tahun penjara.",
+   "description": "Footage bab: Lima belas tahun penjara. (8 November 2023). Narasi: Enam bulan setelah penahanan, Pengadilan Tipikor Jakarta memvonis Johnny lima belas tahun penjara. Ditambah denda satu miliar dan uang pengganti 15,5 miliar rup...",
+   "expectedFile": "footage/bts-4g-johnny-plate/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BANDING — Vonisnya tetap, bebannya bertambah.",
+   "description": "Footage bab: Vonisnya tetap, bebannya bertambah. (12 Februari 2024). Narasi: Di tingkat banding, hukuman penjara Johnny tetap lima belas tahun. Yang naik adalah tagihannya: uang pengganti menjadi 16,1 miliar rupiah ditambah sepuluh ribu ...",
+   "expectedFile": "footage/bts-4g-johnny-plate/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · DUA ARAH KASASI — Satu ditolak, satu dipangkas.",
+   "description": "Footage bab: Satu ditolak, satu dipangkas. (9 Juli 2024). Narasi: Di Mahkamah Agung, nasib Johnny dan Anang berpisah. Kasasi Johnny ditolak pada 9 Juli 2024. Satu unit Land Rover miliknya dirampas negara. Sembilan hari kemudia...",
+   "expectedFile": "footage/bts-4g-johnny-plate/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tetap lima belas tahun.",
+   "description": "Footage penutup jawaban: Hasil akhirnya inkrah: lima belas tahun penjara. Kasasi ditolak Juli 2024, Peninjauan Kembali ditolak pada 9 Mei 2025. Denda satu miliar dan...",
+   "expectedFile": "footage/bts-4g-johnny-plate/vonis.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Layar tanpa sinyal.",
+   "description": "Footage sesudahnya: Delapan triliun lebih itu mudah ditulis dalam laporan audit. Yang sulit dihitung adalah warga di desa 3T yang sampai hari ini masih menunggu...",
+   "expectedFile": "footage/bts-4g-johnny-plate/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/bts-4g-johnny-plate/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

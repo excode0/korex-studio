@@ -1,0 +1,79 @@
+{
+ "slug": "timothy-mcveigh-oklahoma",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"168 orang dalam gedung federal. Timothy McVeigh meledakkan Gedung Federal Alfred P. Murrah Oklahoma City pada 1995 sebel...\"",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/prolog.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TRUK BOM DI PAGI HARI — Gedung federal hancur.",
+   "description": "Footage bab: Gedung federal hancur. (19 April 1995 Oklahoma). Narasi: Pada pagi 19 April 1995 McVeigh memarkir truk sewaan berisi bom dua ton di depan Gedung Federal Alfred P. Murrah di Oklahoma City. Ledakan bom itu menghancurkan...",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP JAM YANG SAMA — Tanpa plat truk rental.",
+   "description": "Footage bab: Tanpa plat truk rental. (Patroli jalan raya Oklahoma). Narasi: McVeigh ditangkap patroli jalan raya Oklahoma dalam jam yang sama setelah ledakan karena truk sewaannya tidak berplat nomor yang sah di jalan raya. Penangkapan ...",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEBELAS VONIS MATI FEDERAL — Tingkat pertama terbukti.",
+   "description": "Footage bab: Tingkat pertama terbukti. (Pengadilan 1997). Narasi: Pada 1997 pengadilan federal memvonis McVeigh bersalah atas sebelas dakwaan pembunuhan tingkat pertama dalam vonis bersalahnya itu. Hukuman mati federal dijatuh...",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI FEDERAL 2001 — Terre Haute Indiana.",
+   "description": "Footage bab: Terre Haute Indiana. (11 Juni 2001). Narasi: Timothy McVeigh dieksekusi suntik mati federal di Penjara Terre Haute, Indiana, pada Juni 2001. Eksekusi federal itu adalah yang pertama dilaksanakan pemerintah...",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 168 tewas, 11 vonis mati federal.",
+   "description": "Footage penutup jawaban: Pengadilan federal memvonis sebelas pembunuhan tingkat pertama dengan hukuman mati pada 1997 atas ledakan Gedung Murrah 1995. Eksekusi sunti...",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/vonis.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Oklahoma City mengingat Murrah selamanya.",
+   "description": "Footage sesudahnya: Lokasi Gedung Federal Murrah yang hancur itu kini menjadi memorial nasional bagi seratus enam puluh delapan korbannya di Oklahoma City. Von ...",
+   "expectedFile": "footage/timothy-mcveigh-oklahoma/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/timothy-mcveigh-oklahoma/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

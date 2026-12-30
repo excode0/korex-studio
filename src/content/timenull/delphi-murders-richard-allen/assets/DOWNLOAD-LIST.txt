@@ -1,0 +1,59 @@
+DOWNLOAD LIST — delphi-murders-richard-allen (channel timenull)
+Judul: Delphi — Dua Remaja & Jembatan yang Menunggu Keadilan
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Richard Allen (murderer), Delphi murders, Monon High Bridge, Carroll County, Indiana, Delphi
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua sahabat remaja pergi ke jalur Monon High Bridge untuk foto. Libby sempat merekam video pembunuhnya — dan rekaman itu menunggu 7 tahun un
+     Isi narasi:  Delphi — Dua Remaja & Jembatan yang Menunggu Keadilan
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua sahabat menghilang.
+     Isi narasi:  13 Februari 2017, Abby Williams (13) dan Libby German (14) berjalan di jalur Monon dekat Delphi, Indiana. Libby memposting foto mereka di jembatan — dan secara 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pria di rekaman itu.
+     Isi narasi:  Libby merekam video pendek pria yang berjalan ke arah mereka di jembatan — kemudian dirilis polisi sebagai ‘Bridge Guy’. Audio ‘Down the hill’ dari rekaman menj
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Proyek ulang menemukan peluru.
+     Isi narasi:  Tim penyelidikan ulang menemukan peluru .40 tak terpakai di lokasi penemuan jasad yang cocok dengan pistol milik Richard Allen. Allen — karyawan toko lokal Delp
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Vonis Delphi.
+     Isi narasi:  Juri Carroll County memvonis Allen bersalah atas pembunuhan Abby & Libby. Hakim menjatuhkan 130 tahun penjara (65 tahun per korban). Keluarga korban menyebut vo
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Allen: 130 tahun penjara.
+     Isi narasi:  Richard Allen divonis bersalah atas pembunuhan Abby Williams & Libby German (Nov 2024). Hakim menjatuhkan 130 tahun penjara — 65 tahun untuk setiap korban. Bukt
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Untuk Abby & Libby.
+     Isi narasi:  Keluarga mendirikan beasiswa Abby & Libby serta jalur edukasi keselamatan jalur pejalan kaki. Jembatan Monon kini menjadi situs peringatan dengan tanda ‘Abby & 
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

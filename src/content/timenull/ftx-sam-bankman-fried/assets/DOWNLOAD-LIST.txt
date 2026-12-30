@@ -1,0 +1,64 @@
+DOWNLOAD LIST — ftx-sam-bankman-fried (channel timenull)
+Judul: FTX — Kerajaan Kripto yang Runtuh dalam Seminggu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Sam Bankman-Fried, Caroline Ellison, John J. Ray III, Nassau, Bahamas, FTX
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dalam seminggu November 2022, bursa kripto bernilai miliaran dolar itu bangkrut. Uang pelanggan disisipkan ke perusahaan saudara yang berdag
+     Isi narasi:  FTX — Kerajaan Kripto yang Runtuh dalam Seminggu
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Neraca Alameda bocor.
+     Isi narasi:  2 November 2022, CoinDesk menerbitkan neraca Alameda Research yang didominasi token FTT buatannya sendiri. Investor & pesaing Binance menarik dana besar-besaran
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bab 11 di Delaware.
+     Isi narasi:  11 November 2022 FTX & Alameda mengajukan kebangkrutan Bab 11 di AS. CEO baru John J. Ray III menyebut tata kelola FTX ‘terburuk’ dalam karier penyelamatan pulu
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Bahama menyerahkan SBF.
+     Isi narasi:  12 Desember 2022 SBF ditangkap di Nassau, Bahama atas permintaan AS. Ia diekstradisi ke New York dan ditahan tanpa jaminan setelah awalnya dibebaskan bersyarat.
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Juri Manhattan memutuskan.
+     Isi narasi:  November 2023 Caroline Ellison & eksekutif lain bersaksi bahwa dana pelanggan disalurkan ke Alameda. Juri memvonis SBF bersalah atas ketujuh dakwaan. Ia menjadi
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Vonis SBF.
+     Isi narasi:  28 Maret 2024 hakim menjatuhkan 25 tahun penjara federal kepada Sam Bankman-Fried. Ia mengajukan banding — yang ditolak pengadilan banding (2025 pemberitaan). K
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: SBF: 25 tahun penjara federal.
+     Isi narasi:  Sam Bankman-Fried dinyatakan bersalah tujuh dakwaan penipuan oleh juri Manhattan (Nov 2023). Ia divonis 25 tahun penjara federal pada 28 Maret 2024. Keruntuhan 
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Rezim kripto baru.
+     Isi narasi:  FTX direorganisasi untuk membayar kembali pelanggan dalam proses kepailitan AS. Kongres AS dan Uni Eropa memperketat regulasi bursa kripto pasca-FTX. ‘SBF’ menj
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

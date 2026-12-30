@@ -1,0 +1,292 @@
+{
+ "slug": "btk-dennis-rader",
+ "channel": "timenull",
+ "title": "BTK — ‘Bind Them, Torture Them, Kill Them’",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 8,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 5,
+  "existingPhotoFiles": 5,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Selama 31 tahun Wichita takut pada tanda ‘BTK’. Pembunuhnya bermain kucing-kucingan dengan polisi — sampai satu disket menyerahkan namanya sendiri.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Wichita",
+    "title": "archive.org:Golf_Wichita_-_Dethatching — Golf Wichita - Dethatching",
+    "sourceUrl": "https://archive.org/download/Golf_Wichita_-_Dethatching/Golf_Wichita_-_Dethatching.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · OTERO — Satu keluarga lenyap.",
+   "dateLabel": "15 Januari 1974",
+   "brief": "15 Januari 1974, empat anggota keluarga Otero dibunuh di rumah mereka di Wichita. Pelaku meninggalkan surat ke surat kabar menandatangani ‘BTK’ — Bind, Torture, Kill. Kota itu belajar nama baru untuk ketakutan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DUA DEKADE — Sepuluh korban, nol tersangka.",
+   "dateLabel": "1977 – 1991",
+   "brief": "Tujuh korban lagi menyusul hingga 1991 — total 10 pembunuhan Rader menurut pengakuannya. Ia menahan diri sesudahnya; Wichita perlahan bernapas. Rader menjadi warga dihormati: dewan gereja, pramuka, compliance officer.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KEMBALI BICARA — Polisi dijawab tantangan.",
+   "dateLabel": "2004 – 2005",
+   "brief": "2004 surat BTK muncul lagi. Rader mengirim puisi, boneka berikat, dan disket ke stasiun televisi. Ia bertanya ke polisi: apakah disket bisa dilacak? Polisi meyakinkannya: tidak. Itu jebakan yang ia telan mentah-mentah.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · METADATA — Nama di dalam file.",
+   "dateLabel": "25 Februari 2005",
+   "brief": "Isi disket memuat data tersembunyi: nama ‘Dennis’ dan sebagai penulis file, ‘Christ Lutheran Church’. FBI menelusuri gereja itu — pendeta dan pemimpin dewan: Dennis Rader. Ia ditangkap di rumahnya di Park City keesokan paginya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · MENGAKU — 10 seumur hidup.",
+   "dateLabel": "Juni 2005",
+   "brief": "Rader mengaku 10 pembunuhan di pengadilan dan meminta maaf — tanpa menangis. Hakim menjatuhkan 10 seumur hidup berturut-turut, minimum 175 tahun. Ia tidak akan pernah bebas.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 10 seumur hidup berturut-turut.",
+   "dateLabel": "",
+   "brief": "Dennis Rader mengaku membunuh 10 orang (1974–1991) dan divonis 10 seumur hidup berturut-turut (2005). Penangkapannya berawal dari metadata disket yang ia kirim sendiri ke polisi. Ia menjalani hukumannya di penjara Kansas hingga hari ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wichita bernapas.",
+   "dateLabel": "",
+   "brief": "Keluarga korban mendirikan penanda peringatan untuk ke-10 korban Rader. Kasus ini menjadi studi forensik digital: metadata membunuh pelaku paling hati-hati sekalipun. Akronim BTK kini diajarkan di sekolah kriminal sebagai contoh kegilaan pu",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Dennis Rader",
+   "caption": "‘BTK Killer’; divonis 175 tahun minimum pada 2005.",
+   "role": "TERPIDANA · 10 SEUMUR HIDUP",
+   "wikiTitle": "Dennis Rader",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADennis_Rader_1963.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Dennis_Rader_1963.jpg",
+   "pageTitle": "File:Dennis Rader 1963.jpg",
+   "credit": "Wichita Heights High School",
+   "license": "Public domain",
+   "targetPath": "photos/dennis-rader.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis_Rader_1963.jpg?width=1400",
+   "existingFile": "photos/dennis-rader.jpg",
+   "sizeBytes": 23194
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Keluarga Otero (4 korban)",
+   "caption": "Joseph, Julie, Joseph Jr. & Josie Otero — dibunuh 15 Jan 1974.",
+   "role": "KORBAN PERTAMA",
+   "wikiTitle": "Dennis Rader",
+   "sourceUrl": "https://studylib.net/doc/10173864/dennis-rader?p=5",
+   "imageUrl": "https://s2.studylib.net/store/data/010173864_1-568065ccec3f592ac8f10d169d694363.png",
+   "pageTitle": "Dennis Rader: The BTK Killer - Case Study Presentation",
+   "credit": "studylib.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/keluarga-otero-4-korban.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis_Rader_1963.jpg?width=1400",
+   "existingFile": "photos/keluarga-otero-4-korban.jpg",
+   "sizeBytes": 23194,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/keluarga-otero-4-korban.png",
+   "searchQuery": "Dennis Rader rader"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Wichita, Kansas",
+   "caption": "Kota tempat Rader membunuh 10 korban & tinggal sebagai warga teladan.",
+   "role": null,
+   "wikiTitle": "Wichita, Kansas",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWichita%2C_Kansas_skyline.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Wichita,_Kansas_skyline.jpg",
+   "pageTitle": "File:Wichita, Kansas skyline.jpg",
+   "credit": "Quintin Soloviev",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/wichita-kansas.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Wichita,_Kansas_skyline.jpg?width=1400",
+   "existingFile": "photos/wichita-kansas.jpg",
+   "sizeBytes": 684177
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sedgwick County Jail, Kansas",
+   "caption": "Tempat Rader menjalani masa tahannya pasca-vonis.",
+   "role": null,
+   "wikiTitle": "Sedgwick County",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sedgwick_County",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/sedgwick-county-jail-kansas",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Disket ‘Christ Lutheran Church’",
+   "caption": "Disket (Feb 2005) yang metadatanya membocorkan identitas Rader.",
+   "role": null,
+   "wikiTitle": "Dennis Rader",
+   "sourceUrl": "https://www.britannica.com/biography/Dennis-Rader",
+   "imageUrl": "https://cdn.britannica.com/33/193933-050-1D981E56/Dennis-Rader-sentencing-hearing-2005.jpg",
+   "pageTitle": "Dennis Rader BTK, Floppy Disk, Murders, & Facts Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/disket-christ-lutheran-church.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis_Rader_1963.jpg?width=1400",
+   "existingFile": "photos/disket-christ-lutheran-church.jpg",
+   "sizeBytes": 23194,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/disket-christ-lutheran-church.jpg",
+   "searchQuery": "Dennis Rader rader"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Surat-syarat BTK",
+   "caption": "Komunikasi Rader dari 1974 hingga 2005 yang mengejar publisitas.",
+   "role": null,
+   "wikiTitle": "Dennis Rader",
+   "sourceUrl": "https://okmagazine.com/p/btk-killer-dennis-rader-fascination-reading-violent-books-handwritten-letters/",
+   "imageUrl": "https://media.okmagazine.com/brand-img/sOa3Ivkax/1200x628/btk-killer-dennis-rader-fascination-reading-violent-books-handwritten-letters-ok-1641917887086.jpg",
+   "pageTitle": "BTK Killer Dennis Rader Letters Reveal Violence Fascination",
+   "credit": "okmagazine.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/surat-syarat-btk.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis_Rader_1963.jpg?width=1400",
+   "existingFile": "photos/surat-syarat-btk.jpg",
+   "sizeBytes": 23194,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/surat-syarat-btk.jpg",
+   "searchQuery": "Dennis Rader rader"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

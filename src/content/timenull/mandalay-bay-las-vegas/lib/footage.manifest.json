@@ -1,0 +1,88 @@
+{
+ "slug": "mandalay-bay-las-vegas",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di atas festival country Route 91, tembakan beruntun datang dari jendela lantai 32 hotel. Motifnya hingga kini tidak dik...\"",
+   "expectedFile": "footage/mandalay-bay-las-vegas/prolog.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ROUTE 91 — Festival jadi TKP.",
+   "description": "Footage bab: Festival jadi TKP. (1 Oktober 2017 · 22.05). Narasi: 1 Oktober 2017 pukul 22.05, tembakan beruntun pertama terdengar di festival country Route 91 Harvest. Sumber suara berada di jendela lantai 32 Mandalay Bay di s...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 91 DETIK — Gelombang utama.",
+   "description": "Footage bab: Gelombang utama. (1 Oktober 2017 · malam). Narasi: Gelombang tembakan utama berlangsung sekitar 91 detik menurut laporan LVMPD. Total serangan dari suite berlangsung sekitar 10 menit dengan jeda. 60 orang tewas ...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SUITE 32-135 — Paddock ditemukan tewas.",
+   "description": "Footage bab: Paddock ditemukan tewas. (1 Oktober 2017 · 23.24). Narasi: Polisi menerobos suite 32-135 dan menemukan Stephen Paddock tewas bunuh diri. Ratusan senjata & amunisi ditemukan di kamar dan mobilnya menurut LVMPD. Tidak ada...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAPORAN RESMI — Tanpa motif resmi.",
+   "description": "Footage bab: Tanpa motif resmi. (Januari 2018). Narasi: LVMPD merilis laporan awal Januari 2018: tidak ada motif yang dapat ditetapkan. FBI kemudian menegaskan hal serupa — tidak ada ideologi atau pesan yang ditemuka...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · VIVA LAS VEGAS — Kota yang menyala berkabung.",
+   "description": "Footage bab: Kota yang menyala berkabung. (2017 – kini). Narasi: Las Vegas meredupkan lampu Strip sebagai penghormatan semalam setelah serangan. Monumen musisi & korban Route 91 dibangun di lokasi festival. Setiap 1 Oktober, ...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pelaku tewas. Motif: tidak resmi ditemukan.",
+   "description": "Footage penutup jawaban: Stephen Paddock ditemukan tewas bunuh diri di suite Mandalay Bay pada malam serangan. LVMPD/FBI tidak menetapkan motif resmi apa pun untuk p...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/vonis.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — 91 detik di Strip.",
+   "description": "Footage sesudahnya: Lokasi festival kini menjadi ruang terbuka kenangan Route 91. Keluarga korban terus menuntut jawaban motif yang tidak pernah dijawab laporan...",
+   "expectedFile": "footage/mandalay-bay-las-vegas/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/mandalay-bay-las-vegas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "indra-kenz-binomo",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ia memamerkan supercar sambil menjanjikan kaya dari ponsel. 83.000 orang menaruh uangnya — lalu ‘raja investasi’ itu dit...\"",
+   "expectedFile": "footage/indra-kenz-binomo/prolog.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SULTAN — Kaya dari layar ponsel.",
+   "description": "Footage bab: Kaya dari layar ponsel. (2021 – 2022). Narasi: Indra Kenz memamerkan mobil mewah dan jet pribadi sambil mengajak publik ‘trading santai’. Ia adalah afiliator Binomo — platform yang kemudian dinyatakan Polri ...",
+   "expectedFile": "footage/indra-kenz-binomo/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP — Raja itu ditahan.",
+   "description": "Footage bab: Raja itu ditahan. (Februari 2022). Narasi: Februari 2022, Bareskrim menetapkan Indra tersangka penipuan & pencucian uang. Ia memamerkan permohonan maaf dan klarifikasi di media sosial. Lalu ia mengenakan...",
+   "expectedFile": "footage/indra-kenz-binomo/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ASET DISITA — Bugatti disita.",
+   "description": "Footage bab: Bugatti disita. (2022). Narasi: Penyidik menyita supercar, jam tangan mewah, dan rekening miliaran rupiah. Korban melapor mencapai puluhan ribu orang menurut dakwaan. Nilai kerugian korban dit...",
+   "expectedFile": "footage/indra-kenz-binomo/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 10 TAHUN — Vonis di Tangerang.",
+   "description": "Footage bab: Vonis di Tangerang. (November 2022). Narasi: PN Tangerang memvonis Indra Kenz 10 tahun penjara. Ia dinyatakan bersalah penipuan investasi dan pencucian uang. Vonis itu dikuatkan di tingkat banding/kasasi....",
+   "expectedFile": "footage/indra-kenz-binomo/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · EFEK JERA — Afiliator lain berhati-hati.",
+   "description": "Footage bab: Afiliator lain berhati-hati. (2023 – kini). Narasi: Sejumlah promotor investasi bodong lain ditangkap setelah kasus ini. Bappebti & Kominfo memperketat blokir platform ilegal. ‘Sultan’ kini menjadi kata yang dihi...",
+   "expectedFile": "footage/indra-kenz-binomo/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Indra Kenz: 10 tahun.",
+   "description": "Footage penutup jawaban: PN Tangerang memvonis Indra Kesuma 10 tahun penjara (2022). Ia terbukti melakukan penipuan investasi dan pencucian uang terkait Binomo. Aset...",
+   "expectedFile": "footage/indra-kenz-binomo/vonis.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — 83.000 orang menunggu.",
+   "description": "Footage sesudahnya: Sebagian korban memperoleh kembali dananya lewat lelang aset; prosesnya bertahun-tahun. Regulator memperketat iklan keuangan di media sosial...",
+   "expectedFile": "footage/indra-kenz-binomo/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/indra-kenz-binomo/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

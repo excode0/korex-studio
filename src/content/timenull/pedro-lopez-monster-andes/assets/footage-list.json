@@ -1,0 +1,223 @@
+{
+ "slug": "pedro-lopez-monster-andes",
+ "channel": "timenull",
+ "title": "Pedro López — Monster Andes dan Angka yang Tak Terverifikasi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "300+ klaim, 3 vonis. Pedro López mengaku membunuh ratusan anak di Andes — pengadilan hanya membuktikan tiga. Nasib akhirnya tak diketahui.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENGAKU 300 LEBIH — Angka yang meledak.",
+   "dateLabel": "Interogasi 1980-an",
+   "brief": "Setelah ditangkap di Ekuador pada 1980, López mengaku membunuh ratusan anak di Kolombia dan Ekuador. Angka klaimnya melampaui 300 nama dalam pengakuan kepada penyidik. Media internasional menjulukinya Monster of the Andes dari angka itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HANYA TIGA TERBUKTI — Satu dakwaan terpadu.",
+   "dateLabel": "Vonis Ekuador 1981",
+   "brief": "Pengadilan Ekuador hanya memvonisnya atas tiga pembunuhan dalam dakwaan gabungan. Hukuman maksimal Ekuador saat itu membatasinya pada 16 tahun penjara. Sebagian besar klaimnya tidak pernah mencapai verifikasi pengadilan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BEBAS BERSYARAT 1994 — Lalu lenyap dari catatan.",
+   "dateLabel": "Diserahkan ke Kolombia",
+   "brief": "Setelah menjalani hukumannya, López dibebaskan bersyarat pada 1994. Ia diserahkan ke Kolombia atas dakwaan lama di sana. Otoritas Kolombia kemudian membebaskannya karena bukti yang tidak cukup.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NASIB AKHIR TAK DIKETAHUI — Tidak ada catatan resmi lanjutan.",
+   "dateLabel": "Setelah 1994",
+   "brief": "Tidak ada catatan resmi publik yang meyakinkan tentang nasib López sesudah 1994. Angka 300+ tetap menjadi klaim pengakuan, bukan vonis pengadilan. Kasusnya menjadi pelajaran abadi membedakan pengakuan dari bukti.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 300 klaim, 3 vonis.",
+   "dateLabel": "Ekuador–Kolombia",
+   "brief": "Pengadilan Ekuador hanya membuktikan tiga pembunuhan pada 1981. Pengakuan ratusan korban tidak pernah terverifikasi pengadilan secara utuh.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka yang harus dibaca hati-hati.",
+   "dateLabel": "Andes",
+   "brief": "Nama López kini menjadi contoh studi pengakuan ekstrem dan batas verifikasinya. Setiap penyebutan angkanya wajib menyertakan label klaim versus vonis.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pedro Alonso López",
+   "caption": "Pria yang mengaku membunuh ratusan anak; hanya tiga vonis resmi di Ekuador.",
+   "role": "3 VONIS · KLAIM 300+ CONTESTED",
+   "wikiTitle": "Pedro López (serial killer)",
+   "sourceUrl": "https://medium.com/@criminalmatters/he-served-14-years-in-prison-for-murdering-up-to-300-girls-no-one-has-seen-him-since-his-1998-4b4fb8fe8e6b",
+   "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/0*kBDtENrLVtqjGOG3.jpg",
+   "pageTitle": "Where is Pedro Lopez, the Serial Killer Who Murdered 300+ Young Girls? by Criminal Matters Medium",
+   "credit": "medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pedro-alonso-l-pez",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pedro-alonso-l-pez.jpg",
+   "searchQuery": "Pedro López (serial killer) serial"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Penyidik Ekuador",
+   "caption": "Tim yang memeriksa pengakuan López dan memverifikasi sebagian kecil klaimnya.",
+   "role": "VERIFIKASI SEBAGIAN",
+   "wikiTitle": "Pedro López (serial killer)",
+   "sourceUrl": "https://myastro.com/myastropedia/pedro-lopez-serial-killer",
+   "imageUrl": "https://myastro-reports.nyc3.digitaloceanspaces.com/myastro/files_media/celebrities/PedroLpezserialkiller/post_1722_900.png",
+   "pageTitle": "Pedro Lopez Serial Killerâs natal birth chart, kundli, horoscope, astrology forecast, relationships, important life phases and e",
+   "credit": "myastro.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penyidik-ekuador",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penyidik-ekuador.png",
+   "searchQuery": "Pedro López (serial killer) serial"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Andes Ekuador–Kolombia",
+   "caption": "Rentang wilayah Andes tempat López mengaku beroperasi pada 1978–1980.",
+   "role": null,
+   "wikiTitle": "Andes",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Andes",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_Andes-Chile.jpg",
+   "pageTitle": "File:Panoramic view Andes-Chile.jpg",
+   "credit": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/andes-ekuador-kolombia.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic_view_Andes-Chile.jpg?width=1400",
+   "existingFile": "photos/andes-ekuador-kolombia.jpg",
+   "sizeBytes": 748355
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis tiga pembunuhan 1981",
+   "caption": "Satu-satunya vonis resmi atas López di pengadilan Ekuador.",
+   "role": null,
+   "wikiTitle": "Pedro López (serial killer)",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=8tkxCtp9-_w",
+   "imageUrl": "https://i.ytimg.com/vi/8tkxCtp9-_w/maxresdefault.jpg",
+   "pageTitle": "Pedro Alonso LÃ³pez, serial killer Responsible for 300 Death's - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-tiga-pembunuhan-1981",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-tiga-pembunuhan-1981.jpg",
+   "searchQuery": "Pedro López (serial killer) serial"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

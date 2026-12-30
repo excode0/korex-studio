@@ -1,0 +1,79 @@
+{
+ "slug": "dennis-nilsen-london",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"15 korban di London utara. Dennis Nilsen membunuh antara 1978 dan 1983 — ditangkap pada 9 Februari 1983 setelah pipa sal...\"",
+   "expectedFile": "footage/dennis-nilsen-london/prolog.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PUB DAN STASIUN — Korban dari kehidupan malam.",
+   "description": "Footage bab: Korban dari kehidupan malam. (1978–1983). Narasi: Nilsen membunuh di London utara antara 1978 dan 1983, korbannya terutama dari pub dan stasiun. Sebanyak 15 korban diakui darinya selama interogasi penyidik. Ia ...",
+   "expectedFile": "footage/dennis-nilsen-london/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PIPA MAMPET — Tukang ledeng menemukan.",
+   "description": "Footage bab: Tukang ledeng menemukan. (9 Februari 1983). Narasi: Pada 9 Februari 1983 tukang ledeng memeriksa pipa tersumbat di Cranley Gardens. Di dalamnya ditemukan sisa manusia yang memicu panggilan polisi. Penggeledahan b...",
+   "expectedFile": "footage/dennis-nilsen-london/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 15 — Enam vonis seumur hidup.",
+   "description": "Footage bab: Enam vonis seumur hidup. (Interogasi 1983). Narasi: Nilsen mengaku atas 15 pembunuhan kepada penyidik. Pada November 1983 ia menerima enam hukuman seumur hidup atas dakwaan terpilih. Pengadilan Inggris menjatuhka...",
+   "expectedFile": "footage/dennis-nilsen-london/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2018 — Di penjara.",
+   "description": "Footage bab: Di penjara. (12 Mei 2018). Narasi: Dennis Nilsen wafat di penjara pada 12 Mei 2018. Ia telah menjalani 35 tahun dari hukuman seumur hidupnya. Kasusnya tetap menjadi rujukan penyidikan kejahatan b...",
+   "expectedFile": "footage/dennis-nilsen-london/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 15 korban, 6 hukuman seumur hidup.",
+   "description": "Footage penutup jawaban: Pengakuan Nilsen mencakup 15 korban antara 1978 dan 1983. Enam vonis seumur hidup dikunci pengadilan Inggris pada 1983....",
+   "expectedFile": "footage/dennis-nilsen-london/vonis.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Reformasi pencatatan orang hilang.",
+   "description": "Footage sesudahnya: Kegagalan menghubungkan laporan orang hilang menjadi bahan reformasi kepolisian Inggris. Pipa Cranley Gardens tetap menjadi simbol penemuan ...",
+   "expectedFile": "footage/dennis-nilsen-london/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/dennis-nilsen-london/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

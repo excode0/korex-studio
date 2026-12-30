@@ -1,0 +1,79 @@
+{
+ "slug": "richard-chase-sacramento",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"6 korban dalam sebulan. Richard Chase membunuh di Sacramento pada Desember 1977 hingga Januari 1978, lalu divonis mati p...\"",
+   "expectedFile": "footage/richard-chase-sacramento/prolog.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DES 1977 DIMULAI — Rumah-rumah diserang malam hari.",
+   "description": "Footage bab: Rumah-rumah diserang malam hari. (Sacramento). Narasi: Serangan mematikan pertama Chase terjadi pada Desember 1977 di Sacramento. Kalifonia hanya mengetahuinya setelah korban berikutnya ditemukan. Desember 1977 samp...",
+   "expectedFile": "footage/richard-chase-sacramento/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP JAN 1978 — Di luar apartemennya.",
+   "description": "Footage bab: Di luar apartemennya. (27 Januari 1978). Narasi: Chase ditangkap pada 27 Januari 1978 setelah perburuan singkat penyidik. Bukti di apartemennya menghubungkannya dengan rangkaian serangan itu. Penangkapan menga...",
+   "expectedFile": "footage/richard-chase-sacramento/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS 1979 — Hukuman mati dijatuhkan.",
+   "description": "Footage bab: Hukuman mati dijatuhkan. (Enam dakwaan). Narasi: Pada 1979 juri memvonis Chase bersalah atas enam pembunuhan. Pengadilan menjatuhkan vonis mati kepadanya. Kompetensi mentalnya menjadi inti perdebatan banding b...",
+   "expectedFile": "footage/richard-chase-sacramento/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT DI PENJARA — Sebelum eksekusi.",
+   "description": "Footage bab: Sebelum eksekusi. (26 Desember 1980). Narasi: Chase ditemukan tewas di selnya pada 26 Desember 1980. Penyebabnya overdosis obat resep yang menurut penyidikan diselundupkan kepadanya. Vonis matinya tidak per...",
+   "expectedFile": "footage/richard-chase-sacramento/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 6 korban, vonis tanpa eksekusi.",
+   "description": "Footage penutup jawaban: Juri mengakui enam pembunuhan dan menjatuhkan hukuman mati pada 1979. Chase wafat di penjara pada 1980 sebelum hukumannya dilaksanakan....",
+   "expectedFile": "footage/richard-chase-sacramento/vonis.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kompetensi jadi pelajaran.",
+   "description": "Footage sesudahnya: Kasus Chase menjadi rujukan perdebatan kompetensi mental terdakwa di California. Enam nama korbannya tetap menjadi pusat catatan resmi perka...",
+   "expectedFile": "footage/richard-chase-sacramento/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/richard-chase-sacramento/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

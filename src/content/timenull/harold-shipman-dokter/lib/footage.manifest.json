@@ -1,0 +1,79 @@
+{
+ "slug": "harold-shipman-dokter",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"215 korban diperkirakan inkuiri. Dokter Harold Shipman membunuh pasien lansianya selama puluhan tahun — vonis 2000 atas ...\"",
+   "expectedFile": "footage/harold-shipman-dokter/prolog.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DOKTER TERPERCAYA — Puluhan tahun tanpa curiga.",
+   "description": "Footage bab: Puluhan tahun tanpa curiga. (Hyde, Manchester). Narasi: Shipman menjadi dokter umum terpercaya di Hyde selama puluhan tahun. Pasien-pasien lansianya meninggal rutin dan dimakamkan tanpa pertanyaan besar. Di balik kep...",
+   "expectedFile": "footage/harold-shipman-dokter/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SERTIFIKAT YANG Janggal — Kecurigaan dimulai.",
+   "description": "Footage bab: Kecurigaan dimulai. (1998). Narasi: Ketidakwajaran pada sertifikat kremasi dan pola kematian memicu penyelidikan polisi pada 1998. Shipman ditangkap dan didakwa atas pembunuhan sejumlah pasiennya....",
+   "expectedFile": "footage/harold-shipman-dokter/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 15 VONIS SEUMUR HIDUP — Pengadilan memvonis.",
+   "description": "Footage bab: Pengadilan memvonis. (31 Januari 2000). Narasi: Pada 31 Januari 2000 Shipman divonis bersalah atas 15 pembunuhan. Ia menerima 15 hukuman seumur hidup berurutan. Vonis itu adalah salah satu yang terbesar dalam...",
+   "expectedFile": "footage/harold-shipman-dokter/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · INKUIRI MENGUNGKAP 215 — Angka sesungguhnya dibuka.",
+   "description": "Footage bab: Angka sesungguhnya dibuka. (Laporan 2002–2005). Narasi: Inkuiri publik kemudian memperkirakan Shipman membunuh sekurangnya 215 korban sepanjang kariernya. Angka itu berdasar telaah catatan medis dan pola kematian pas...",
+   "expectedFile": "footage/harold-shipman-dokter/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 15 vonis, 215 perkiraan inkuiri.",
+   "description": "Footage penutup jawaban: Pengadilan memvonis 15 pembunuhan pada Januari 2000 dengan hukuman seumur hidup berurutan. Inkuiri publik memperkirakan total korbannya seku...",
+   "expectedFile": "footage/harold-shipman-dokter/vonis.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Reformasi sertifikat kematian Inggris.",
+   "description": "Footage sesudahnya: Kasus Shipman mengubah cara Inggris mengaudit sertifikat kematian dan resep dokter. Rekomendasi inkuiri menjadi fondasi pengawasan medis mod...",
+   "expectedFile": "footage/harold-shipman-dokter/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/harold-shipman-dokter/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

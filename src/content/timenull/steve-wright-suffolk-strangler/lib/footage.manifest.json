@@ -1,0 +1,79 @@
+{
+ "slug": "steve-wright-suffolk-strangler",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lima perempuan dalam enam minggu. Steve Wright membunuh lima pekerja seks Ipswich pada akhir 2006 sebelum ditangkap Dese...\"",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/prolog.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LIMA HILANG DALAM ENAM MINGGU — Ipswich panik.",
+   "description": "Footage bab: Ipswich panik. (Oktober–Desember 2006). Narasi: Lima perempuan pekerja seks hilang satu per satu dari jalanan Ipswich pada akhir 2006. Jasad mereka mulai ditemukan berurutan di kawasan pedesaan Suffolk sekita...",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DNA DI PAKAIAN KORBAN — Petunjuk menjadi kunci.",
+   "description": "Footage bab: Petunjuk menjadi kunci. (Penyidikan Desember 2006). Narasi: DNA yang ditemukan dari pakaian salah satu korban cocok dengan Steve Wright. Pencocokan itu mengarah pada penangkapan Wright pada Desember 2006. Ia kemudian did...",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LIMA VONIS — Seumur hidup tarif penuh.",
+   "description": "Footage bab: Seumur hidup tarif penuh. (Februari 2008). Narasi: Pada Februari 2008 juri memvonis Wright bersalah atas kelima dakwaan pembunuhan. Hukuman penjara seumur hidup tarif penuh dijatuhkan kepadanya saat putusan itu....",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TETAP DI PENJARA — Tarif penuh berjalan.",
+   "description": "Footage bab: Tarif penuh berjalan. (Hingga kini). Narasi: Steve Wright tetap menjalani hukuman seumur hidup tarif penuhnya di penjara Inggris. Ipswich dan Suffolk mengingat akhir 2006 sebagai masa teror terpadat mereka...",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lima vonis dari enam minggu.",
+   "description": "Footage penutup jawaban: DNA pakaian korban menangkap Wright pada Desember 2006. Vonis 2008 memberinya seumur hidup tarif penuh....",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/vonis.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ipswich mengingat akhir 2006.",
+   "description": "Footage sesudahnya: Operasi kepolisian terbesar Suffolk lahir dari enam minggu teror itu. Lima perempuan itu kini tercatat namanya dalam sejarah kota....",
+   "expectedFile": "footage/steve-wright-suffolk-strangler/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/steve-wright-suffolk-strangler/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "peter-sutcliffe-yorkshire",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"13 korban dalam lima tahun. Peter Sutcliffe, Yorkshire Ripper, ditangkap pada 2 Januari 1981 — dan wafat di penjara pada...\"",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/prolog.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KORBAN PERTAMA 1975 — Wilma McCann tewas.",
+   "description": "Footage bab: Wilma McCann tewas. (Leeds). Narasi: Wilma McCann (28) dibunuh pada Oktober 1975 di Leeds — korban pertama yang dikaitkan dengan Sutcliffe. Serangan-serangan berikutnya menyebar ke Bradford dan Man...",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIINTEROGASI, DILEPAS — Peluang yang hilang.",
+   "description": "Footage bab: Peluang yang hilang. (1977–1979). Narasi: Sutcliffe pernah diinterogasi polisi beberapa kali selama perburuan dan dibebaskan. Penyelidikan kemudian dikritik karena fokus sempit pada pekerja seks sebagai...",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TERTANGKAP 1981 — Pelat nomor palsu.",
+   "description": "Footage bab: Pelat nomor palsu. (2 Januari 1981). Narasi: Sutcliffe ditangkap pada 2 Januari 1981 di Sheffield setelah mobilnya diperiksa polisi. Penyelidikan mengaitkannya dengan rangkaian pembunuhan lima tahun itu. I...",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEUMUR HIDUP 1981 — Wafat 2020.",
+   "description": "Footage bab: Wafat 2020. (20 vonis). Narasi: Pada 1981 Sutcliffe mengaku bersalah atas 13 pembunuhan dan 7 dakwaan percobaan. Pengadilan menjatuhkan 20 hukuman seumur hidup berurutan kepadanya. Ia wafat di...",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 13 vonis, 20 hukuman seumur hidup.",
+   "description": "Footage penutup jawaban: Pengakuan bersalahnya mengakui 13 korban antara 1975 dan 1980. Kegagalan interogasi awal menjadi pelajaran reformasi kepolisian Inggris....",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/vonis.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Reformasi penyidikan Inggris.",
+   "description": "Footage sesudahnya: Kasus Sutcliffe memicu perubahan cara polisi mencatat dan menghubungkan laporan lintas wilayah. Nama Yorkshire Ripper tetap menjadi rujukan ...",
+   "expectedFile": "footage/peter-sutcliffe-yorkshire/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/peter-sutcliffe-yorkshire/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

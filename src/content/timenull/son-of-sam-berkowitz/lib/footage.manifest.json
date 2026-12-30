@@ -1,0 +1,79 @@
+{
+ "slug": "son-of-sam-berkowitz",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"6 nyawa dalam 13 bulan. David Berkowitz meneror New York pada 1976–77 sebagai Son of Sam — ditangkap pada 10 Agustus 197...\"",
+   "expectedFile": "footage/son-of-sam-berkowitz/prolog.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SERANGAN PERTAMA 1976 — Bronx, tengah malam.",
+   "description": "Footage bab: Bronx, tengah malam. (29 Juli 1976). Narasi: Serangan mematikan pertama Berkowitz terjadi pada dini hari 29 Juli 1976 di Bronx. Dua korban muda ditembak di dalam mobil yang terparkir. Rangkaian serangan se...",
+   "expectedFile": "footage/son-of-sam-berkowitz/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KOTA DALAM KETAKUTAN — Musim panas yang dingin.",
+   "description": "Footage bab: Musim panas yang dingin. (1976–1977). Narasi: Sebanyak 6 orang tewas dan 7 lainnya terluka dalam rangkaian penembakan itu. Media memberi pelaku nama Son of Sam mengikuti surat-suratnya kepada polisi dan per...",
+   "expectedFile": "footage/son-of-sam-berkowitz/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TIKET PARKIR PENENTU — Mobil yang terlihat.",
+   "description": "Footage bab: Mobil yang terlihat. (10 Agustus 1977). Narasi: Setelah serangan 31 Juli 1977 di Brooklyn, polisi menemukan tiket parkir yang terkait dengan mobil Berkowitz. Ia ditangkap pada 10 Agustus 1977 di Yonkers tanpa...",
+   "expectedFile": "footage/son-of-sam-berkowitz/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ENAM SEUMUR HIDUP — Pengakuan bersalah.",
+   "description": "Footage bab: Pengakuan bersalah. (1978). Narasi: Pada 1978 Berkowitz mengaku bersalah atas pembunuhan-pembunuhan itu. Pengadilan menjatuhkan enam hukuman seumur hidup yang berjalan berurutan. Ia hidup di penja...",
+   "expectedFile": "footage/son-of-sam-berkowitz/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 13 bulan, 6 hukuman seumur hidup.",
+   "description": "Footage penutup jawaban: Pengakuan bersalah 1978 mengunci enam hukuman seumur hidup berurutan untuk Berkowitz. New York musim panas 1976–77 tetap menjadi bab tergela...",
+   "expectedFile": "footage/son-of-sam-berkowitz/vonis.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Masih di penjara dekade 2020-an.",
+   "description": "Footage sesudahnya: Berkowitz beberapa kali ditolak pembebasan bersyarat oleh dewan penjara New York. Namanya tetap menjadi rujukan studi kepolisian atas teror ...",
+   "expectedFile": "footage/son-of-sam-berkowitz/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/son-of-sam-berkowitz/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

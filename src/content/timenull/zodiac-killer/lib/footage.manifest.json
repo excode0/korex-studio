@@ -1,0 +1,97 @@
+{
+ "slug": "zodiac-killer",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"‘Ini Zodiac Berbicara.’ Surat-surat itu meneror California sepanjang 1969 — dan pembunuhnya tak pernah ditemukan....\"",
+   "expectedFile": "footage/zodiac-killer/prolog.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KORBAN PERTAMA — Lake Herman Road.",
+   "description": "Footage bab: Lake Herman Road. (20 Desember 1968). Narasi: 20 Desember 1968, David Faraday (17) dan Betty Lou Jensen (16) ditembak di mobil di Lake Herman Road. Media menyebut serangan misterius pertama di wilayah itu. ...",
+   "expectedFile": "footage/zodiac-killer/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SURAT PERTAMA — ‘Ini Zodiac Berbicara’.",
+   "description": "Footage bab: ‘Ini Zodiac Berbicara’. (4 Juli 1969). Narasi: Juli 1969, tiga surat kabar menerima surat bertanda tangan misterius: assassin menyebut dirinya ‘Zodiac’. Ia mengklaim membunuh pasangan lain di Blue Rock Sprin...",
+   "expectedFile": "footage/zodiac-killer/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DANAU BERRYESSA — Dua dipotong, satu selamat.",
+   "description": "Footage bab: Dua dipotong, satu selamat. (September 1969). Narasi: 27 September 1969, Bryan Hartnell & Cecelia Shepard diserang di Lake Berryessa; Hartnell selamat, Shepard tewas dua hari kemudian. Pelaku memakai tudung dengan ...",
+   "expectedFile": "footage/zodiac-killer/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · STINE — Korban terakhir terkonfirmasi.",
+   "description": "Footage bab: Korban terakhir terkonfirmasi. (11 Oktober 1969). Narasi: 11 Oktober 1969, sopir taksi Paul Stine ditembak di Washington Street, San Francisco. Saksi terakhir melihat pelaku meninggalkan taksi dengan santai. Itulah ser...",
+   "expectedFile": "footage/zodiac-killer/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · 340 TERPECAHKAN — Amatir memenangkan.",
+   "description": "Footage bab: Amatir memenangkan. (2020). Narasi: Desember 2020, tim pemecah amatir (David Oranchak dkk.) mengumumkan sandi 340 terpecahkan setelah 51 tahun. Isinya tidak menyebut nama — hanya ejekan dingin pen...",
+   "expectedFile": "footage/zodiac-killer/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · BELUM TERTANGKAP — Nama yang hilang.",
+   "description": "Footage bab: Nama yang hilang. (Hingga kini). Narasi: Arthur Leigh Allen, tersangka historis utama, tidak pernah didakwa dan wafat 1992. Tes DNA modern tidak mengonfirmasi identitas lain siapa pun di pengadilan. Zo...",
+   "expectedFile": "footage/zodiac-killer/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tidak ada vonis. Tidak ada nama resmi.",
+   "description": "Footage penutup jawaban: Zodiac tidak pernah ditangkap, diadili, atau diidentifikasi secara hukum siapa pun. Arthur Leigh Allen adalah tersangka historis yang tidak ...",
+   "expectedFile": "footage/zodiac-killer/vonis.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sandi yang menunggu.",
+   "description": "Footage sesudahnya: FBI masih menerima petunjuk Zodiac dan mengarsipkan sandi 13 & 32 sebagai belum terpecahkan. Keluarga korban menolak mitos: jurnalisme kini ...",
+   "expectedFile": "footage/zodiac-killer/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/zodiac-killer/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "slug": "carl-panzram-penjara",
+ "channel": "timenull",
+ "title": "Carl Panzram — Pengakuan 21 Pembunuhan dari Sel",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "21 pembunuhan diakui. Carl Panzram menulis pengakuannya dari penjara — Amerika mengantungnya pada 1930.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PENJAHAT BERULANG — Hidup di dalam keluar penjara.",
+   "dateLabel": "Awal abad ke-20",
+   "brief": "Panzram menjalani hidup berulang keluar-masuk penjara sejak remaja di Minnesota. Ia mengaku melakukan perampokan, pemerkosaan, dan pembunuhan di banyak negara bagian. Catatan resminya membentang jauh sebelum vonis terakhirnya dijatuhkan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MENULIS DARI SEL — Pengakuan blak-blakan.",
+   "dateLabel": "Leavenworth",
+   "brief": "Di Penjara Federal Leavenworth Panzram menulis autobiografi pengakuannya untuk penjaga Henry Lesser. Naskah itu mendokumentasikan pengakuan 21 pembunuhan dengan nada tanpa penyesalan. Dokumen tersebut kemudian diterbitkan sebagai karya krim",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI PENJAGA — Pembunuhan sipir.",
+   "dateLabel": "1929–1930",
+   "brief": "Panzram dihukum mati atas pembunuhan seorang penjaga penjara pada 1929. Vonis pengadilan itu lebih sempit daripada klaim autobiografinya yang luas. Ia menjalani hari-hari terakhirnya menunggu eksekusi di Leavenworth.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG 1930 — Leavenworth federal.",
+   "dateLabel": "5 September 1930",
+   "brief": "Carl Panzram digantung di Penjara Federal Leavenworth pada 5 September 1930. Ia berusia 39 tahun membawa naskah pengakuan yang melebihi vonis pengadilannya. Pembedaan pengakuan dan vonis menjadi pelajaran permanen dari namanya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 21 diakui, satu vonis mati.",
+   "dateLabel": "5 September 1930",
+   "brief": "Pengadilan hanya memvonis pembunuhan penjaga untuk eksekusinya. Klaim autobiografinya tetap berlabel pengakuan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Naskah dari sel yang abadi.",
+   "dateLabel": "Leavenworth",
+   "brief": "Autobiografi Panzram kini dibaca sebagai dokumen kriminologi historis. Leavenworth mengingatnya sebagai narator kejahatannya sendiri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Carl Panzram",
+   "caption": "Penjahat yang digantung 1930 setelah menulis pengakuan 21 pembunuhan dari penjara.",
+   "role": "EKSEKUSI 1930",
+   "wikiTitle": "Carl Panzram",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Panzram",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Carl_Panzram.jpg",
+   "pageTitle": "File:Carl Panzram.jpg",
+   "credit": "Oregon",
+   "license": "Public domain",
+   "targetPath": "photos/carl-panzram.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Panzram.jpg?width=1400",
+   "existingFile": "photos/carl-panzram.jpg",
+   "sizeBytes": 48648
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Henry Lesser",
+   "caption": "Penjaga muda penerima naskah autobiografi pengakuan Panzram di Leavenworth.",
+   "role": "PENERIMA NASKAH",
+   "wikiTitle": "Carl Panzram",
+   "sourceUrl": "https://www.killercentral.com/carl-panzram/",
+   "imageUrl": "https://www.killercentral.com/wp-content/uploads/2018/07/Carl-Panzram.jpg",
+   "pageTitle": "Carl Panzram - Killer Central",
+   "credit": "www.killercentral.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/henry-lesser.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Panzram.jpg?width=1400",
+   "existingFile": "photos/henry-lesser.jpg",
+   "sizeBytes": 48648,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/henry-lesser.jpg",
+   "searchQuery": "Carl Panzram carl"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Leavenworth, Kansas",
+   "caption": "Penjara federal tempat Panzram menulis pengakuan dan digantung pada 1930.",
+   "role": null,
+   "wikiTitle": "Leavenworth Penitentiary",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth_Penitentiary",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Leavenworth-prison.jpg",
+   "pageTitle": "File:Leavenworth-prison.jpg",
+   "credit": "Americasroof",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/leavenworth-kansas.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Leavenworth-prison.jpg?width=1400",
+   "existingFile": "photos/leavenworth-kansas.jpg",
+   "sizeBytes": 226052
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Autobiografi Panzram",
+   "caption": "Naskah pengakuan Panzram yang kemudian diterbitkan sebagai dokumen kriminal historis.",
+   "role": null,
+   "wikiTitle": "Carl Panzram",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/carl-panzram-34302.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/carl-panzram-3.jpg",
+   "pageTitle": "Carl Panzram Biography - Facts, Childhood, Family Life & Achievements",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/autobiografi-panzram.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Panzram.jpg?width=1400",
+   "existingFile": "photos/autobiografi-panzram.jpg",
+   "sizeBytes": 48648,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/autobiografi-panzram.jpg",
+   "searchQuery": "Carl Panzram carl"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

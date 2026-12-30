@@ -1,0 +1,64 @@
+DOWNLOAD LIST — green-river-ridgway (channel timenull)
+Judul: Green River — Pembunuh Paling Produktif Seattle
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Gary Ridgway, Green River (Washington), King County, Washington, Green River
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sepanjang Sungai Green, jasad-jasad perempuan ditemukan selama bertahun-tahun. Pria yang membunuh mereka bekerja sebagai pengecat truk — dan
+     Isi narasi:  Green River — Pembunuh Paling Produktif Seattle
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Korban pertama ditemukan.
+     Isi narasi:  1982: jasad perempuan mulai ditemukan di sepanjang Green River, King County. Usianya belasan hingga dua puluhan; banyak yang pekerja seks jalanan. Pasukan polis
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Selusin tahun pembunuhan.
+     Isi narasi:  Pembunuhan berlanjut hingga 1998. Ridgway membunuh dengan modus menjemput korban sebagai pelanggan. Ia adalah warga berkamuflase: pengecat truk Boeing, ayah, su
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Ridgway ditangkap.
+     Isi narasi:  Pengujian DNA akhirnya mencocokkan air liur Ridgway dengan bukti dari TKP lama. 30 November 2001, ia ditangkap di pabriknya di Renton. Untuk pertama kalinya ter
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Deal untuk nyawanya.
+     Isi narasi:  Ridgway mengaku 71 pembunuhan dan menunjukkan lokasi-lokasi baru sebagai imbalan bebas hukuman mati. Jaksa menerima 48 seumur hidup di Washington (+1 Oregon) = 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Tua di penjara.
+     Isi narasi:  Ridgway menjalani hukuman seumur hidup di penjara Washington tanpa parole. Pencarian sisa jasad korban yang belum ditemukan berlanjut bertahun-tahun. Keluarga k
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 49 seumur hidup berturut-turut.
+     Isi narasi:  Gary Ridgway mengaku 71 pembunuhan dalam plea deal (2003) untuk menghindari hukuman mati. Ia divonis 48 seumur hidup berturut-turut di Washington dan 1 di Orego
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sungai yang mengingat.
+     Isi narasi:  Nama-nama korban Green River kini dibacakan dalam peringatan tahunan King County. Task Force Green River menjadi model satuan kasus berantai di AS. Pelajaran in
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

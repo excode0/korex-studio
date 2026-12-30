@@ -1,0 +1,69 @@
+DOWNLOAD LIST — marsinah (channel timenull)
+Judul: Marsinah — Buruh yang Ditemukan di Gubuk
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Marsinah, Porong, Nganjuk Regency, Marsinah
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Seorang buruh berani menagih upah. Tiga hari kemudian ia ditemukan tewas. Siapa yang membayar upah terakhir itu?
+     Isi narasi:  Marsinah — Buruh yang Ditemukan di Gubuk
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Menagih upah.
+     Isi narasi:  Awal Mei 1993. Ratusan buruh PT Catur Putra Surya di Porong mogok menuntut upah minimum yang belum dibayar penuh. Marsinah, 24 tahun, menjadi juru bicara yang b
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tiga hari lenyap.
+     Isi narasi:  3 Mei, Marsinah menghilang. Keluarga dan serikat mencarinya tanpa hasil. 8 Mei, warga menemukan jasad perempuan di gubuk Wilangan, Nganjuk. Identitasnya: Marsin
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Sembilan orang ditahan.
+     Isi narasi:  Polisi menahan sembilan pekerja pabrik yang sama — bukan orang luar. Sebagian mengaku dalam kondisi yang kemudian dipersoalkan. Komnas HAM turun tangan dan meny
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Hukuman tanpa jawaban.
+     Isi narasi:  Pengadilan menghukum sejumlah pekerja dengan pidana ringan hingga sedang. Tidak satu pun vonis itu menyebut aktor intelektual di balik pembunuhan. Publik mencat
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Rekayasa itu resmi.
+     Isi narasi:  Komnas HAM menerbitkan temuan: pelanggaran HAM berat dalam penanganan kasus Marsinah. Penyelidikan pro-justitia yang direkomendasikan tidak pernah melonjak menj
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Negara mengingatnya.
+     Isi narasi:  Marsinah dikenang sebagai pahlawan buruh dan penerima Penghargaan Yap Thiam Hien. Tiga puluh tahun setelah kematiannya, negara menyebut namanya dengan hormat. T
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Vonis tanpa pelaku intelektual.
+     Isi narasi:  Sejumlah pekerja pabrik dihukum dalam proses yang dikritik Komnas HAM sebagai rekayasa. Tidak ada putusan yang menghukum perencana pembunuhan Marsinah. Status k
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Namanya tetap ditagih.
+     Isi narasi:  Serikat buruh dan aktivis HAM membaca nama Marsinah setiap peringatan buruh 1 Mei. Pengakuan sebagai pahlawan buruh adalah pengakuan publik, bukan putusan pidan
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

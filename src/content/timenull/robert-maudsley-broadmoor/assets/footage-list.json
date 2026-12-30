@@ -1,0 +1,223 @@
+{
+ "slug": "robert-maudsley-broadmoor",
+ "channel": "timenull",
+ "title": "Robert Maudsley — Hannibal Broadmoor yang Tak Pernah Bebas",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Tiga tahanan Broadmoor dibunuh. Robert Maudsley membunuh sesama tahanan rumah sakit jiwa Inggris pada 1978 dan menjalani seumur hidup tanpa bebas.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PEMBUNUHAN PERTAMA 1974 — Vonis awal.",
+   "dateLabel": "John Farrell tewas",
+   "brief": "Maudsley membunuh John Farrell pada 1974 dan divonis bersalah atas pembunuhan tersebut. Ia dikirim menjalani hukuman di rumah sakit jiwa keamanan tinggi Broadmoor, Berkshire. Vonis awal itulah yang menempatkannya di antara pasien-pasien for",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA TAHANAN 1978 — Dua hari berdarah.",
+   "dateLabel": "Juli 1978",
+   "brief": "Pada Juli 1978 Maudsley membunuh tiga sesama tahanan Broadmoor dalam rentang dua hari berdarah. Dua petugas yang mencoba menghentikannya turut terluka dalam peristiwa tersebut. Media Inggris kemudian memberinya julukan Hannibal berdasar kla",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEumur HIDUP BERLAPIS — Tarif tanpa bebas.",
+   "dateLabel": "Pengadilan 1978",
+   "brief": "Pengadilan Inggris memvonis Maudsley lagi dengan hukuman seumur hidup atas pembunuhan tahanan itu. Vonis berlapis itu mengunci kebebasannya tanpa kemungkinan pembebasan bersyarat yang realistis baginya. Ia dipindahkan ke penjara keamanan ti",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TETAP TERKURUNG — Puluhan tahun penjara.",
+   "dateLabel": "Hingga kini",
+   "brief": "Robert Maudsley tetap berada di penjara keamanan tinggi Inggris hingga hari ini tanpa pernah bebas. Ia telah menjalani kurungan lebih lama daripada hampir semua terpidana Inggris lainnya. Namanya tetap menjadi rujukan pembunuh tahanan palin",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga tahanan lagi tervonis.",
+   "dateLabel": "Inggris 1978",
+   "brief": "Pengadilan memvonis Maudsley seumur hidup berlapis atas pembunuhan tiga tahanan Broadmoor 1978. Klaim kanibalisme tetap berlabel media, bukan temuan pengadilan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hannibal Broadmoor yang tak pernah keluar.",
+   "dateLabel": "Inggris",
+   "brief": "Julukan media atas Maudsley hidup jauh melampaui berkas pengadilannya. Broadmoor dan penjara keamanan tinggi Inggris tetap menahannya hingga kini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Robert Maudsley",
+   "caption": "Pembunuh tahanan Broadmoor yang menjalani seumur hidup berlapis di penjara keamanan tinggi Inggris.",
+   "role": "SEUMUR HIDUP",
+   "wikiTitle": "Robert Maudsley",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/robert-maudsley-34351.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/robert-maudsley-1.jpg",
+   "pageTitle": "Robert Maudsley Biography - Facts, Childhood, Murders",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/robert-maudsley",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/robert-maudsley.jpg",
+   "searchQuery": "Robert Maudsley maudsley"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Broadmoor Hospital",
+   "caption": "Rumah sakit jiwa keamanan tinggi tempat Maudsley membunuh tiga tahanan pada 1978.",
+   "role": "TOKOH/KONTEKS",
+   "wikiTitle": "Robert Maudsley",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/robert-maudsley-34351.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/robert-maudsley-2.jpg",
+   "pageTitle": "Robert Maudsley Biography - Facts, Childhood, Murders",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/broadmoor-hospital",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/broadmoor-hospital.jpg",
+   "searchQuery": "Robert Maudsley maudsley"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Broadmoor, Berkshire Inggris",
+   "caption": "Rumah sakit jiwa keamanan tinggi tempat tiga tahanan dibunuh Maudsley pada Juli 1978.",
+   "role": null,
+   "wikiTitle": "Broadmoor",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Broadmoor",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Broadmoor_Hospital_-_geograph.org.uk_-_106921.jpg",
+   "pageTitle": "File:Broadmoor Hospital - geograph.org.uk - 106921.jpg",
+   "credit": "Andrew Smith",
+   "license": "CC BY-SA 2.0",
+   "targetPath": "photos/broadmoor-berkshire-inggris.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Broadmoor_Hospital_-_geograph.org.uk_-_106921.jpg?width=1400",
+   "existingFile": "photos/broadmoor-berkshire-inggris.jpg",
+   "sizeBytes": 89411
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis tambahan 1978",
+   "caption": "Putusan pengadilan atas pembunuhan tiga tahanan Broadmoor oleh Maudsley.",
+   "role": null,
+   "wikiTitle": "Robert Maudsley",
+   "sourceUrl": "https://allthatsinteresting.com/robert-maudsley",
+   "imageUrl": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2025/05/robert-john-maudsley-featured.jpg",
+   "pageTitle": "Robert Maudsley, The Serial Killer Known As 'Hannibal The Cannibal'",
+   "credit": "allthatsinteresting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-tambahan-1978",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-tambahan-1978.jpg",
+   "searchQuery": "Robert Maudsley maudsley"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,64 @@
+DOWNLOAD LIST — novel-baswedan (channel timenull)
+Judul: Novel Baswedan — Air Keras Pukul 05.45
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Novel Baswedan, Novel Baswedan acid attack, Kelapa Gading, North Jakarta District Court, Novel Baswedan
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pukul 05.45 sepulang subuh, air keras menyambar wajah seorang penyidik KPK. Mata kirinya nyaris buta. Tersangkanya tertangkap dua tahun kemu
+     Isi narasi:  Novel Baswedan — Air Keras Pukul 05.45
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Air keras menyambar.
+     Isi narasi:  11 April 2017, pukul 05.45. Novel Baswedan pulang dari masjid dekat rumahnya di Kelapa Gading. Dua orang bermotor menyiramkan air keras ke wajahnya dan kabur. N
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Berobat sejauh mata.
+     Isi narasi:  Novel diterbangkan ke Singapura untuk perawatan mata mendesak. Mata kirinya mengalami kerusakan berat menurut tim dokter. Publik bertanya: siapa yang ingin peny
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Pemburu tanpa wajah.
+     Isi narasi:  Dua tahun polisi memburu pelaku. Nama-nama anggota Polri disebut dalam spekulasi publik. Novel menuduh penyerangan terkait kasus-kasus besar yang ia tangani — t
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Vonis yang menghebohkan.
+     Isi narasi:  Ronny Bugis dan Rahmat Kadir divonis masing-masing 2 tahun oleh PN Jakarta Utara. Tuntutan jaksa hanya 1 tahun — jauh di bawah luka permanen korban. Komisi III 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Yang belum diadili.
+     Isi narasi:  Novel kemudian menjadi ASN di BIN dan tetap bersuara untuk KPK. Siapa pemesan penyerangan ini tidak pernah masuk berkas pengadilan. Setiap kasus penyidik KPK di
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pelaku lapangan: 2 tahun.
+     Isi narasi:  Ronny Bugis & Rahmat Kadir divonis masing-masing 2 tahun penjara (PN Jakarta Utara, 2020). Tuntutan jaksa yang hanya 1 tahun mendapat kritik luas dari publik da
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Mata kiri Novel.
+     Isi narasi:  Novel Baswedan pulih sebagian besar setelah operasi di Singapura dan Jakarta. Ia melanjutkan pengabdian di BIN dan tetap vokal soal pemberantasan korupsi. Perta
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

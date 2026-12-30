@@ -1,0 +1,64 @@
+DOWNLOAD LIST — pablo-escobar-medellin (channel timenull)
+Judul: Pablo Escobar — Raja Kokain yang Membeli Negeri
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Pablo Escobar, Luis Carlos Galán, Search Bloc, Medellín, Pablo Escobar
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di Medellín, ia membangun takhta kokain, penjara mewah buatan sendiri, dan menyatakan perang pada negaranya sendiri. 2 Desember 1993, atap-a
+     Isi narasi:  Pablo Escobar — Raja Kokain yang Membeli Negeri
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Medellín menguasai pasar dunia.
+     Isi narasi:  1970-an–80-an Pablo Escobar membangun Kartel Medellín menjadi pemasok kokain terbesar dunia ke AS. Ia membeli politikus, polisi, dan hakim — yang tidak bisa dib
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kandidat presiden dibunuh.
+     Isi narasi:  18 Agustus 1989, kandidat presiden Luis Carlos Galán ditembak di Soacha, Bogotá. Negara Kolombia menyatakan perang total terhadap kartel narkotika. Pembunuhan h
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Bom di udara.
+     Isi narasi:  27 November 1989 bom menghancurkan Avianca Penerbangan 203 di udara — 110 orang tewas. Sasaran yang dimaksud adalah kandidat presiden César Gaviria yang tidak m
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Penjara buatannya sendiri.
+     Isi narasi:  1991 Escobar menyerahkan diri ke ‘La Catedral’ — penjara mewah yang ia bangun & jaga sendiri. Setahun kemudian ia kabur setelah pemerintah mencoba memindahkanny
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Escobar tewas.
+     Isi narasi:  2 Desember 1993, polisi menemukannya di atap rumah persembunyian di Medellín. Escobar tertembak mati dalam baku tembakan pelarian. Kartel Medellín runtuh — pera
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tewas diburu. Tidak pernah divonis.
+     Isi narasi:  Pablo Escobar tidak pernah divonis pengadilan atas kejahatan-kejahatannya. Ia tewas tertembak polisi Kolombia pada 2 Desember 1993 dalam operasi penangkapan. Ri
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Medellín belajar hidup.
+     Isi narasi:  Medellín berubah dari ‘ibu kota pembunuhan dunia’ menjadi kota dengan perpustakaan & kereta gantung untuk barrios miskin. Keluarga korban Escobar mendirikan mus
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

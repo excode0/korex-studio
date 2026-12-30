@@ -1,0 +1,68 @@
+DOWNLOAD LIST — boston-marathon-bombing (channel timenull)
+Judul: Boston Marathon — Garis Finis yang Diledakkan
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Dzhokhar Tsarnaev, Tamerlan Tsarnaev, Boston Marathon bombing, Boston Marathon, Boston Marathon
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hari Patriot, Senin 15 April 2013. Di garis finis Maraton Boston, dua bom panci presto meledak 12 detik terpisah.
+     Isi narasi:  Boston Marathon — Garis Finis yang Diledakkan
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua ledakan, 12 detik.
+     Isi narasi:  15 April 2013 pukul 14.49, bom pertama meledak di garis finis Boston Marathon. 12 detik kemudian bom kedua — di antara penonton yang tidak bersalah. Tiga tewas 
+     Sumber ditemukan sebelumnya (authentic): archive.org:02VideovigilanciaDeDzhokharYTamerlanTsarnaev — (02) Videovigilancia De Dzhokhar Y Tamerlan Tsarnaev
+       -> https://archive.org/download/02VideovigilanciaDeDzhokharYTamerlanTsarnaev/%2802%29%20Videovigilancia%20de%20Dzhokhar%20y%20Tamerlan%20Tsarnaev.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: FBI merilis foto tersangka.
+     Isi narasi:  Tiga hari kemudian FBI merilis foto dua pria bertopi dari video pengawasan. Jeff Bauman — yang kehilangan kedua kaki — adalah saksi kunci identifikasi. Seluruh 
+     Sumber ditemukan sebelumnya (authentic): archive.org:dzhokhar-tsarnaev-charged-with-conspiring-to-use-wmd-may-face-death-penalty — Dzhokhar Tsarnaev Charged With Conspiring To Use WMD, May Face Death Penalty
+       -> https://archive.org/download/dzhokhar-tsarnaev-charged-with-conspiring-to-use-wmd-may-face-death-penalty/Dzhokhar%20Tsarnaev%20charged%20with%20conspiring%20to%20use%20WMD%2C%20may%20face%20death%20penalty.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kakak tewas, adik buron.
+     Isi narasi:  Malam 19 April: baku tembak sengit di Watertown; Tamerlan Tsarnaev tewas. Dzhokhar kabur dengan mobil curian dan bersembunyi dalam perahu di halaman rumah. Satu
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Dzhokhar dijatuhi mati.
+     Isi narasi:  Juri federal memvonis Dzhokhar Tsarnaev mati atas pembunuhan empat orang (3 korban bom + 1 polisi MIT). Vonis itu sempat dibatalkan pengadilan banding pada 2020
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Kota yang berlari lagi.
+     Isi narasi:  Setahun kemudian Boston Marathon digelar lagi — dengan garis finis yang sama, penonton yang lebih banyak. Slogan ‘Boston Strong’ menjadi penanda ketahanan kota 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Vonis mati dipulihkan MA (2022).
+     Isi narasi:  Dzhokhar Tsarnaev divonis mati federal (2015) atas pembunuhan empat orang. Mahkamah Agung AS memulihkan vonis mati itu pada 2022 setelah banding sempat membatal
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Garis finis yang sama.
+     Isi narasi:  Boston Marathon berikutnya digelar dengan pengamanan berlapis dan jumlah pelari terbesar. Komunitas korban ‘Boston Strong’ mendampingi ratusan penyintas luka pe
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

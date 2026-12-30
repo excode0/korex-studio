@@ -1,0 +1,79 @@
+{
+ "slug": "herb-baumeister-fox-hollow",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 pria di Fox Hollow. Herb Baumeister membunuh pria-pria Indianapolis sebelum ditemukan jasadnya di peternakannya pada 1...\"",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/prolog.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BAR GAY INDIANAPOLIS — Pria diajak ke peternakan.",
+   "description": "Footage bab: Pria diajak ke peternakan. (1993–1996). Narasi: Baumeister mendekati pria-pria di bar-bar gay Indianapolis dan mengajak mereka ke peternakan Fox Hollow milik keluarganya di Westfield. Pria-pria yang datang ke...",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TULANG DI FOX HOLLOW — Polisi menggeledah.",
+   "description": "Footage bab: Polisi menggeledah. (Juni 1996). Narasi: Pada Juni 1996 polisi Indiana menggeledah Fox Hollow Farm setelah petunjuk informan atas hilangnya pria-pria itu. Penggeledahan menemukan sisa-sisa tulang manus...",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BURON KE KANADA — Baumeister kabur ke utara.",
+   "description": "Footage bab: Baumeister kabur ke utara. (Melarikan diri sebelum ditangkap). Narasi: Baumeister melarikan diri ke Kanada pada Juni 1996 setelah mengetahui polisi menyelidiki peternakannya dan hilangnya pria-pria itu. Ia bersembunyi di Taman Prov...",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUNUH DIRI PINERY — Sebelum ditangkap polisi.",
+   "description": "Footage bab: Sebelum ditangkap polisi. (Juli 1996). Narasi: Herb Baumeister ditemukan tewas bunuh diri dengan tembakan di Taman Provinsi Pinery, Ontario, pada Juli 1996. Ia berusia 49 tahun tanpa pernah menghadapi pengad...",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 9 jasad ditemukan, nol vonis pengadilan.",
+   "description": "Footage penutup jawaban: Polisi Indiana menemukan sisa-sisa sembilan pria di Fox Hollow Farm pada Juni 1996 setelah penggeledahan atas peternakan Baumeister. Baumeis...",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/vonis.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Fox Hollow mengingat sembilan nama itu.",
+   "description": "Footage sesudahnya: Peternakan Westfield tempat jasad sembilan pria ditemukan kini abadi dalam sejarah kriminal Indiana selamanya. Status tanpa vonis Baumeister...",
+   "expectedFile": "footage/herb-baumeister-fox-hollow/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/herb-baumeister-fox-hollow/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

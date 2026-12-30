@@ -1,0 +1,64 @@
+DOWNLOAD LIST — duta-palma-surya-darmadi (channel timenull)
+Judul: Duta Palma — Vonis Naik, Rp 39,7 T Hilang
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Duta Palma
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hukumannya naik satu tahun. Tapi tagihannya justru turun hampir empat puluh triliun. Dua keputusan itu lahir dari perkara yang sama, bahkan 
+     Isi narasi:  Duta Palma — Vonis Naik, Rp 39,7 T Hilang
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: 37.095 hektare di dalam hutan.
+     Isi narasi:  Mulai dari lahannya. Di Indragiri Hulu, Riau, lima perusahaan Duta Palma menggarap kelapa sawit di kawasan hutan. Luasnya 37.095 hektare. Menurut jaksa, izinnya
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Buron, lalu menyerahkan diri.
+     Isi narasi:  Surya Darmadi sempat buron. Pada 15 Agustus 2022, ia menyerahkan diri ke Kejaksaan Agung. Di meja penyidik, angka dakwaannya mencuat: sekitar 78 triliun rupiah.
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Jaksa minta seumur hidup, hakim beri 15 tahun.
+     Isi narasi:  Di Pengadilan Negeri Jakarta Pusat, 23 Februari 2023, jaksa menuntut penjara seumur hidup. Majelis hakim menjatuhkan lima belas tahun. Tagihannya sekitar 42 tri
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Penjara naik, tagihan dipotong.
+     Isi narasi:  Satu setengah tahun kemudian, Mahkamah Agung membacakan putusan kasasi Nomor 4950 K/Pid.Sus/2023. Hukuman penjara Surya Darmadi naik menjadi enam belas tahun. T
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Ditolak. Berkasnya inkrah.
+     Isi narasi:  Masih ada satu upaya lagi: Peninjauan Kembali. Pada 19 September 2024, permohonan itu ditolak. Sejak itu putusannya inkrah: enam belas tahun penjara, uang pengg
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 78 triliun, 42 triliun, 2,23 triliun.
+     Isi narasi:  Perjalanan angkanya begini: dakwaan sekitar 78 triliun, vonis pertama sekitar 42 triliun, putusan akhir 2,23 triliun. Di saat yang sama, penjaranya naik dari li
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Hutan yang sudah jadi sawit.
+     Isi narasi:  Hutannya sudah berubah menjadi kebun sawit. Pertanyaannya bukan lagi berapa lama vonisnya. Tapi berapa harga yang adil untuk hutan yang sudah hilang.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

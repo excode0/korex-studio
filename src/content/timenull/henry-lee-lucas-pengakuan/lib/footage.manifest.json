@@ -1,0 +1,79 @@
+{
+ "slug": "henry-lee-lucas-pengakuan",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"600 pengakuan. Henry Lee Lucas mengaku membunuh ratusan orang di seluruh Amerika — sebagian besarnya runtuh saat diperik...\"",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/prolog.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DITANGKAP 1983 — Pengakuan mulai mengalir.",
+   "description": "Footage bab: Pengakuan mulai mengalir. (Texas). Narasi: Henry Lee Lucas ditangkap pada Juni 1983 atas dakwaan pembunuhan di Texas. Dalam interogasi panjang ia mulai mengaku membunuh di puluhan lokasi. Angka pengakuan...",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KLAIM YANG RUNTUH — Perjalanan yang bertabrakan.",
+   "description": "Footage bab: Perjalanan yang bertabrakan. (Pemeriksaan bukti). Narasi: Penyelidik menemukan banyak lokasi pengakuan Lucas berada saat ia terbukti berada jauh di tempat lain. Catatan penjara dan bukti perjalanan membantah sebagian b...",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU VONIS KOKOH — Yang bertahan di pengadilan.",
+   "description": "Footage bab: Yang bertahan di pengadilan. (Becky Powell). Narasi: Satu vonis pembunuhan atas Lucas bertahan secara hukum dan menjadi dasar hukuman matinya. Putusan itulah yang membawanya ke barisan eksekusi Texas selama bertah...",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EKSEKUSI DIBATALKAN — Seumur hidup, lalu wafat.",
+   "description": "Footage bab: Seumur hidup, lalu wafat. (1998–2001). Narasi: Pada 1998 Gubernur George W. Bush mengganti hukuman matinya menjadi penjara seumur hidup. Keraguan atas pengakuan lain menjadi alasan resmi perubahan itu. Lucas...",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu vonis, ratusan keraguan.",
+   "description": "Footage penutup jawaban: Pengakuan 600 nama runtuh oleh bukti perjalanan dan catatan. Hukum hanya mempertahankan satu vonis — dan itulah yang menghukumnya seumur hid...",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/vonis.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pelajaran interogasi palsu.",
+   "description": "Footage sesudahnya: Kasus Lucas menjadi rujukan studi pengakuan palsu dan tekanan interogasi berkepanjangan. Angka pengakuan kini selalu diaudit terhadap bukti ...",
+   "expectedFile": "footage/henry-lee-lucas-pengakuan/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/henry-lee-lucas-pengakuan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

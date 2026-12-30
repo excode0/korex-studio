@@ -1,0 +1,220 @@
+{
+ "slug": "boston-strangler-desalvo",
+ "channel": "timenull",
+ "title": "Boston Strangler — Janji yang Tak Pernah Dibuktikan Penuh",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "13 perempuan dibunuh pada 1962–64. Albert DeSalvo mengakuinya — tanpa pernah diadili atas pembunuhan itu. Pada 2013, DNA hanya mencocokkannya dengan satu korban. Jadi siapa Boston Strangler sebenarnya?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 13 PEREMPUAN, 1962–64 — Rangkaian tanpa pola tertutup.",
+   "dateLabel": "Boston dan sekitarnya",
+   "brief": "Antara 1962 dan 1964, 13 perempuan dibunuh di wilayah Boston dan sekitarnya. Usia korban berkisar dari remaja sampai lansia, tanpa profil tunggal yang jelas. Media menyatukannya sebagai Boston Strangler sejak serangan-serangan awal.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PENGAKUAN TANPA ADILAN — Mengaku, tak pernah disidang.",
+   "dateLabel": "DeSalvo 1964–65",
+   "brief": "Albert DeSalvo ditangkap pada 1964 atas kejahatan perampokan dan penyerangan. Dari balik jeruji ia mengaku kepada psikiater dan pengacaranya sebagai Boston Strangler. Ia tidak pernah diadili atas dakwaan pembunuhan-pembunuhan itu sendiri.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DIBUNUH DI PENJARA — Rahasia ikut terkubur.",
+   "dateLabel": "25 November 1973",
+   "brief": "DeSalvo dipenjara atas perampokan dan kejahatan lain di Walpole State Prison. Pada 25 November 1973 ia ditemukan tewas ditusuk sesama narapidana. Kematiannya menutup kemungkinan validasi pengadilannya atas pengakuannya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DNA 2013: SATU KORBAN — Bukti parsial setengah abad.",
+   "dateLabel": "Mary Sullivan",
+   "brief": "Pada 2013 pengujian DNA menghubungkan DeSalvo dengan Mary Sullivan, korban terakhir 1964. Kecocokan itu hanya berlaku pada satu dari 13 korban rangkaian tersebut. Selebihnya tetap diperdebatkan: pengakuan, kebetulan, atau pelaku berganda.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Nama tanpa vonis.",
+   "dateLabel": "Boston",
+   "brief": "Pengakuan DeSalvo tidak pernah diuji pengadilan atas 13 pembunuhan itu. DNA 2013 hanya mengaitkannya pada satu korban — sisanya tanda tanya yang terbuka.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Misteri tetap terbuka.",
+   "dateLabel": "Boston",
+   "brief": "Berkas Boston Strangler terus diteliti sejarawan dengan bukti yang tersisa. Pengakuan tanpa vonis itu menjadi pelajaran batas bukti dalam sejarah kriminal.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Albert DeSalvo",
+   "caption": "Pria yang mengaku sebagai Boston Strangler, wafat dibunuh di penjara pada 1973.",
+   "role": "PENGAKUAN · 1973 WAFAT",
+   "wikiTitle": "Albert DeSalvo",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Albert_DeSalvo",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Albert_deSalvo2.jpg",
+   "pageTitle": "File:Albert deSalvo2.jpg",
+   "credit": "Federal Bureau of Investigation (FBI) -Strangler Bureau",
+   "license": "Public domain",
+   "targetPath": "photos/albert-desalvo.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_deSalvo2.jpg?width=1400",
+   "existingFile": "photos/albert-desalvo.jpg",
+   "sizeBytes": 45900
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Mary Sullivan",
+   "caption": "Korban terakhir 1964 yang DNA-nya pada 2013 dikaitkan dengan DeSalvo.",
+   "role": "KORBAN · 1964",
+   "wikiTitle": "Mary Sullivan",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mary_Sullivan",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/mary-sullivan",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Boston, Massachusetts",
+   "caption": "Kota tempat 13 serangan 1962–1964 tercatat dalam rangkaian Boston Strangler.",
+   "role": null,
+   "wikiTitle": "Boston",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Boston",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg",
+   "pageTitle": "File:Boston -Massachusetts State House (48718911666).jpg",
+   "credit": "Ajay Suresh from New York, NY, USA",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/boston-massachusetts.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_-Massachusetts_State_House_(48718911666).jpg?width=1400",
+   "existingFile": "photos/boston-massachusetts.jpg",
+   "sizeBytes": 852651
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "DNA 2013 satu korban",
+   "caption": "Kecocokan DNA pada satu korban yang mengaitkan DeSalvo secara forensik pada 2013.",
+   "role": null,
+   "wikiTitle": "Boston Strangler",
+   "sourceUrl": "https://www.themarysue.com/who-was-the-boston-strangler-the-boston-strangler-case-explained/",
+   "imageUrl": "https://www.themarysue.com/wp-content/uploads/2023/03/Albert-DeSalvo.jpg?w=1200&resize=1200%2C806",
+   "pageTitle": "Who Was the Boston Strangler? The Boston Strangler Case, Explained The Mary Sue",
+   "credit": "www.themarysue.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dna-2013-satu-korban",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dna-2013-satu-korban.jpg",
+   "searchQuery": "Boston Strangler boston"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

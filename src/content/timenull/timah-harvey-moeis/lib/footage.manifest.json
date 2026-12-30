@@ -1,0 +1,88 @@
+{
+ "slug": "timah-harvey-moeis",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Enam setengah tahun. Itu vonis pertama untuk perkara yang angkanya disebut tiga ratus triliun. Lalu, kurang dari dua bul...\"",
+   "expectedFile": "footage/timah-harvey-moeis/prolog.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KONTRAK SMELTER — Alurnya rapi di kertas.",
+   "description": "Footage bab: Alurnya rapi di kertas. (2015 – 2022). Narasi: Cerita ini mulai dari bijih timah di Bangka. Menurut jaksa, sebagiannya datang dari tambang ilegal. Bijih itu lalu masuk lewat kontrak sewa smelter swasta. Uang...",
+   "expectedFile": "footage/timah-harvey-moeis/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ANGKA YANG MELEDAK — 271 triliun, lalu 300 triliun.",
+   "description": "Footage bab: 271 triliun, lalu 300 triliun. (27 Maret 2024). Narasi: Publik baru ikut menghitung pada 27 Maret 2024, saat Harvey Moeis keluar dari pemeriksaan dengan rompi tahanan. Ahli lingkungan Bambang Hero Saharjo menaksir ke...",
+   "expectedFile": "footage/timah-harvey-moeis/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PALU PERTAMA — Jaksa minta dua belas, hakim beri enam setengah.",
+   "description": "Footage bab: Jaksa minta dua belas, hakim beri enam setengah. (23 Desember 2024). Narasi: Di Pengadilan Tipikor, jaksa menuntut dua belas tahun. Majelis hakim menjatuhkan enam tahun enam bulan. Ditambah denda satu miliar dan uang pengganti 210 miliar...",
+   "expectedFile": "footage/timah-harvey-moeis/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BANDING — Penjara dikali tiga, tagihan dikali dua.",
+   "description": "Footage bab: Penjara dikali tiga, tagihan dikali dua. (13 Februari 2025). Narasi: Jaksa mengajukan banding. Pada 13 Februari 2025, Pengadilan Tinggi DKI Jakarta membacakan putusannya. Hukuman penjara naik tiga kali lipat, dari enam setengah m...",
+   "expectedFile": "footage/timah-harvey-moeis/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · KASASI — Pintu terakhir tertutup.",
+   "description": "Footage bab: Pintu terakhir tertutup. (25 Juni 2025). Narasi: Harvey masih punya satu pintu lagi: kasasi ke Mahkamah Agung. Pada 25 Juni 2025, majelis kasasi menolak permohonannya. Sejak itu vonis dua puluh tahun itu inkra...",
+   "expectedFile": "footage/timah-harvey-moeis/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Yang tetap: 20 tahun dan Rp 420 miliar.",
+   "description": "Footage penutup jawaban: Vonis akhirnya dua puluh tahun penjara, denda satu miliar rupiah, dan uang pengganti 420 miliar. Bila uang pengganti tidak dibayar, ada subs...",
+   "expectedFile": "footage/timah-harvey-moeis/vonis.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lubangnya belum selesai.",
+   "description": "Footage sesudahnya: Sidangnya sudah berakhir. Tapi di Bangka, bekas tambangnya masih ada. Kerusakan alam ditaksir 271 triliun rupiah. Pemulihannya belum punya t...",
+   "expectedFile": "footage/timah-harvey-moeis/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/timah-harvey-moeis/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

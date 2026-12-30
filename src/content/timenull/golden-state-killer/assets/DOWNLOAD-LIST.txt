@@ -1,0 +1,64 @@
+DOWNLOAD LIST — golden-state-killer (channel timenull)
+Judul: Golden State Killer — 44 Tahun Diburu, Satu Nama Terungkap
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Joseph James DeAngelo, California, Citrus Heights, California, Golden State Killer
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Selama 44 tahun California diburu bayangan berbalaclava. Pelakunya adalah mantan polisi. Ia ditangkap bukan oleh saksi — tetapi oleh silsila
+     Isi narasi:  Golden State Killer — 44 Tahun Diburu, Satu Nama Terungkap
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sacramento dalam ketakutan.
+     Isi narasi:  18 Juni 1976, perempuan Sacramento mulai diserang pemerkosa bertopeng ski di rumahnya sendiri. Ia dikenal sebagai East Area Rapist — menelepon korban lagi sesud
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Original Night Stalker.
+     Isi narasi:  1979–1986 kejahatan berubah: pasangan dibunuh di rumahnya — Goleta, Ventura, Orange County. Modus memakai balaclava, sepatu besar, dan ransel berisi ikatan. 13 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kasus membeku.
+     Isi narasi:  1986 kejahatan berhenti tiba-tiba. Kasus menjadi ‘dingin’ selama 32 tahun. DeAngelo hidup sebagai pensiunan mekanik truk di Citrus Heights. Tidak ada saksi yang
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kerabat jauh menyerahkan nama.
+     Isi narasi:  Penyidik mengunggah DNA TKP ke basis data genealogi publik GEDmatch. Cocokan kerabat jauh membuka silsilah keluarga — mengarah ke satu pohon keluarga: DeAngelo.
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: 11 seumur hidup.
+     Isi narasi:  DeAngelo mengaku bersalah atas 13 pembunuhan dalam plea 2020. Hakim menjatuhkan 11 seumur hidup berturut-turut di California tanpa parole (plus satu vonis Orego
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 11 seumur hidup tanpa parole.
+     Isi narasi:  Joseph DeAngelo mengaku bersalah atas 13 pembunuhan (2020). Ia divonis 11 seumur hidup berturut-turut di California tanpa kemungkinan parole. Identifikasinya le
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: DNA tidak lupa.
+     Isi narasi:  Penyidik di AS dan Eropa meniru metode silsilah DNA untuk ratusan kasus dingin lain. Para korban selamat mendirikan jaringan pendukung Golden State Killer. Mant
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

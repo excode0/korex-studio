@@ -1,0 +1,97 @@
+{
+ "slug": "oj-simpson",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Malam 12 Juni 1994, dua nyawa berakhir di Brentwood. Yang menjadi tersangka adalah bintang olahraga terbesar Amerika....\"",
+   "expectedFile": "footage/oj-simpson/prolog.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BRENTWOOD — Dua nyawa berakhir.",
+   "description": "Footage bab: Dua nyawa berakhir. (12 Juni 1994 · malam). Narasi: Malam 12 Juni 1994, Nicole Brown Simpson dan Ronald Goldman ditemukan tewas di luar apartemen Nicole di Brentwood. Enam hari kemudian limusin menunggu: Simpson ...",
+   "expectedFile": "footage/oj-simpson/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENGEJARAN — Amerika berhenti menonton.",
+   "description": "Footage bab: Amerika berhenti menonton. (17 Juni 1994). Narasi: Helikopter mengikuti Bronco putih Simpson melaju 56 km/jam di tol LA. Seluruh jaringan TV menayangkan langsung; final NBA pun tertunda tayangnya. Simpson menyer...",
+   "expectedFile": "footage/oj-simpson/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIDANG ABAD INI — The Trial of the Century dimulai.",
+   "description": "Footage bab: The Trial of the Century dimulai. (Januari 1995). Narasi: Sidang pidana dibuka di Los Angeles — kamera di semua sudut ruang sidang. Jaksa menayangkan foto TKP dan DNA; pembela menyerang kredibilitas LAPD. Sarung tangan...",
+   "expectedFile": "footage/oj-simpson/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BEBAS — Not guilty.",
+   "description": "Footage bab: Not guilty. (3 Oktober 1995). Narasi: Juri membebaskan Simpson dari kedua tuduhan pembunuhan. Di jalan, sebagian Amerika merayakan; keluarga korban meneteskan air mata. Keputusan pidana itu final — ...",
+   "expectedFile": "footage/oj-simpson/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · PERDATA — Bertanggung jawab.",
+   "description": "Footage bab: Bertanggung jawab. (Februari 1997). Narasi: Sidang perdata keluarga korban di Santa Monica: juri menyatakan Simpson bertanggung jawab. Ia diperintahkan membayar US$33,5 juta. Dua pengadilan, dua jawaban —...",
+   "expectedFile": "footage/oj-simpson/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · SESUDAHNYA — Penjara & akhir hidup.",
+   "description": "Footage bab: Penjara & akhir hidup. (2008 – 2024). Narasi: 2008 Simpson dipenjara di Nevada atas perampokan memorabilia bersenjata. Ia bebas bersyarat 2017 dan tinggal di Las Vegas. 10 April 2024: O.J. Simpson meninggal...",
+   "expectedFile": "footage/oj-simpson/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pidana: bebas. Perdata: bertanggung jawab.",
+   "description": "Footage penutup jawaban: Pengadilan pidana Los Angeles membebaskan O.J. Simpson (3 Okt 1995). Pengadilan perdata menyatakannya bertanggung jawab dan memerintahkan US...",
+   "expectedFile": "footage/oj-simpson/vonis.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sidang yang mengubah TV.",
+   "description": "Footage sesudahnya: Sidang 24/7 melahirkan industri courtroom-TV modern di AS dan seluruh dunia. Keluarga Goldman mendirikan yayasan keadilan korban dan terus m...",
+   "expectedFile": "footage/oj-simpson/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

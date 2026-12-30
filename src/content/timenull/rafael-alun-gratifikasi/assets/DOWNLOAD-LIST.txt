@@ -1,0 +1,64 @@
+DOWNLOAD LIST — rafael-alun-gratifikasi (channel timenull)
+Judul: Rafael Alun — Tas Mewah yang Membuka Brankas
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Rafael Alun Trisambodo, Penganiayaan David Ozora, South Jakarta, Corruption Court (Indonesia), Rafael Alun
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Putranya menganiaya David Ozora hingga koma. Seminggu kemudian, seluruh Indonesia melihat isi garasi seorang pejabat pajak.
+     Isi narasi:  Rafael Alun — Tas Mewah yang Membuka Brankas
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: David Ozora koma.
+     Isi narasi:  20 Februari 2023, David Ozora dianiaya Mario Dandy hingga koma berbulan-bulan. Video penganiayaan menyebar dan kemarahan nasional meledak. Publik bertanya: siap
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pejabat pajak ternyata sultan?
+     Isi narasi:  Nama Rafael Alun, pejabat Ditjen Pajak, muncul. LHKPN-nya menjadi sorotan. Foto Rubicon & Harley milik keluarga beredar — publik menghitung sendiri. KPK membuka
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Rafael jadi tersangka.
+     Isi narasi:  KPK menetapkan Rafael tersangka gratifikasi & pencucian uang. Puluhan miliar aset & rekening disita penyidik. Ia dicopot dari jabatannya di Ditjen Pajak.
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Vonis Rafael.
+     Isi narasi:  PN Tipikor memvonis Rafael 14 tahun penjara. Mario Dandy divonis 12 tahun atas penganiayaan David. Kasasi menguatkan putusan ayah itu.
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: ASN diawasi ulang.
+     Isi narasi:  Presiden memerintahkan reformasi gaya hidup pejabat. LHKPN & harta penyelenggara negara diaudit massal. Nama Rafael jadi kata sandi sinisme publik soal pejabat 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Ayah 14 tahun. Anak 12.
+     Isi narasi:  Rafael Alun divonis 14 tahun atas gratifikasi dan pencucian uang (2024). Mario Dandy divonis 12 tahun atas penganiayaan berat terhadap David Ozora. Kedua vonis 
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: David pulih. Sistem berubah.
+     Isi narasi:  David Ozora menjalani rehabilitasi panjang dan berangsur pulih, menurut keterangan keluarga & kuasa hukum. KPK menyita aset Rafael senilai puluhan miliar untuk 
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

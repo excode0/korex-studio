@@ -1,0 +1,79 @@
+{
+ "slug": "william-lee-suff-freeway",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"12 perempuan di jalan bebas. William Lee Suff membunuh dua belas pekerja seks California antara 1989 dan 1991 sebelum vo...\"",
+   "expectedFile": "footage/william-lee-suff-freeway/prolog.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUA BELAS DI JALAN BEBAS — California pekerja seks.",
+   "description": "Footage bab: California pekerja seks. (1989–1991). Narasi: Jasad-jasad perempuan mulai ditemukan di sepanjang jalan-jalan bebas California antara 1989 dan 1991. Korban-korbannya kebanyakan adalah pekerja seks yang dipik...",
+   "expectedFile": "footage/william-lee-suff-freeway/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP JANUARI 1992 — Polisi menghubungkan.",
+   "description": "Footage bab: Polisi menghubungkan. (Bukti di kendaraan). Narasi: Pada Januari 1992 polisi menangkap Suff setelah bukti di kendaraannya mengaitkannya dengan para korban itu. Penyidikan kemudian menghubungkannya dengan dua bela...",
+   "expectedFile": "footage/william-lee-suff-freeway/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 12 VONIS MATI — Death row menanti.",
+   "description": "Footage bab: Death row menanti. (Pengadilan California 1995). Narasi: Pada 1995 pengadilan California memvonis Suff bersalah atas dua belas dakwaan pembunuhan itu. Hukuman mati dijatuhkan kepadanya menurut putusan pengadilan River...",
+   "expectedFile": "footage/william-lee-suff-freeway/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MORATORIUM MENAHANNYA — Tak ada tanggal eksekusi.",
+   "description": "Footage bab: Tak ada tanggal eksekusi. (Hingga kini). Narasi: Moratorium hukuman mati California yang panjang telah menahan eksekusi Suff selama puluhan tahun lamanya. Ia tetap berada di death row California tanpa tanggal ...",
+   "expectedFile": "footage/william-lee-suff-freeway/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 12 vonis dalam moratorium panjang.",
+   "description": "Footage penutup jawaban: Pengadilan California memvonis dua belas pembunuhan jalan bebas pada 1995. Death row tanpa eksekusi menahannya selama moratorium California ...",
+   "expectedFile": "footage/william-lee-suff-freeway/vonis.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jalan bebas California mengingatnya.",
+   "description": "Footage sesudahnya: Julukan Freeway Killer tetap melekat pada Suff dalam sejarah kriminal California modern. Dua belas perempuan itu kini tercatat namanya dalam...",
+   "expectedFile": "footage/william-lee-suff-freeway/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/william-lee-suff-freeway/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

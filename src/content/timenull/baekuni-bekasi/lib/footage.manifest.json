@@ -1,0 +1,79 @@
+{
+ "slug": "baekuni-bekasi",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 anak dibunuh. Baekuni memakai pakaian perempuan sebagai Kuntilanak Bekasi membunuh sembilan anak laki-laki sebelum die...\"",
+   "expectedFile": "footage/baekuni-bekasi/prolog.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KUNTILANAK BEKASI MUNCUL — Samaran perempuan.",
+   "description": "Footage bab: Samaran perempuan. (1988–1996). Narasi: Anak-anak laki-laki mulai hilang satu per satu di Bekasi dan sekitarnya sejak akhir 1980-an. Penyidik dan publik mulai mengaitkan hilangnya anak itu pada sosok ...",
+   "expectedFile": "footage/baekuni-bekasi/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEMBILAN ANAK HILANG — Pola modus sama.",
+   "description": "Footage bab: Pola modus sama. (Rangkaian terungkap). Narasi: Sembilan anak laki-laki menjadi korban rangkaian itu dalam rentang delapan tahun di wilayah yang sama. Modus pendekatan yang sama pada setiap korban akhirnya me...",
+   "expectedFile": "footage/baekuni-bekasi/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DAN DIVONIS — Hukuman mati jatuh.",
+   "description": "Footage bab: Hukuman mati jatuh. (Pengadilan Indonesia). Narasi: Baekuni ditangkap dan diadili atas pembunuhan sembilan anak laki-laki di Bekasi itu. Pengadilan Indonesia memvonisnya hukuman mati menurut putusan pengadilannya...",
+   "expectedFile": "footage/baekuni-bekasi/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 2010 — Regu tembak melaksanakan.",
+   "description": "Footage bab: Regu tembak melaksanakan. (Juli 2010). Narasi: Baekuni dieksekusi regu tembak pada Juli 2010 setelah seluruh proses hukumnya tuntas. Ia telah menunggu di sel hukuman mati selama lebih dari satu dekade penuh ...",
+   "expectedFile": "footage/baekuni-bekasi/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sembilan vonis dalam satu hukuman mati.",
+   "description": "Footage penutup jawaban: Pengadilan Indonesia memvonis mati Baekuni atas pembunuhan sembilan anak Bekasi. Eksekusi 2010 menutup salah satu kasus anak paling mengerik...",
+   "expectedFile": "footage/baekuni-bekasi/vonis.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bekasi mengingat Kuntilanaknya.",
+   "description": "Footage sesudahnya: Julukan Kuntilanak Bekasi tetap melekat pada modus samaran perempuannya hingga kini. Sembilan nama anak itu menjadi pusat moral seluruh berk...",
+   "expectedFile": "footage/baekuni-bekasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/baekuni-bekasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

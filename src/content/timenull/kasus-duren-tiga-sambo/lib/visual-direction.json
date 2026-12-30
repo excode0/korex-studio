@@ -1,0 +1,447 @@
+{
+ "slug": "kasus-duren-tiga-sambo",
+ "version": "direction-4.0-story",
+ "note": "Storyboard mengikuti story.md terbaru (editorial-6.0): footage/foto arsip + ilustrasi SVG penjelas + tipografi. Implementasi aktif: component/scenes.tsx, component/graphics.tsx, component/primitives.tsx, component/story-data.ts. Data teks/timeline/kartu putusan disimpan terpisah. Semua sound.* adalah intensi desain; audio belum ada.",
+ "visualSystem": {
+  "name": "dossier-footage-svg",
+  "palette": "ink #0A0D12, inkDeep #06080C, panel #121821, paper #E8E1D2, paperInk #1A1712, ivory #F4F0E8, slate #8993A3, gold #D9B44A, crimson #D83B4B",
+  "fonts": [
+   "DM Serif Display (headline)",
+   "Inter (body)",
+   "Manrope (display)",
+   "IBM Plex Mono (label/credit)"
+  ],
+  "layers": [
+   "footage/foto arsip",
+   "ilustrasi SVG penjelas",
+   "kartu data/teks",
+   "caption per frasa"
+  ],
+  "principles": [
+   "Footage/foto nyata menjadi lapisan konteks; ilustrasi SVG menjelaskan hubungan, lokasi, tanggal, dan bukti.",
+   "Tidak ada rekonstruksi penembakan atau dugaan pelecehan; tidak ada aktor; tidak ada tampilan CCTV fiktif.",
+   "Label atribusi konsisten: MENURUT DAKWAAN JAKARTA, MENURUT PUTUSAN PENGADILAN, KLAIM, VERSI AWAL POLISI, PUTUSAN TINGKAT PERTAMA.",
+   "Label aset: ARSIP LOKASI, FOTO ARSIP, ILUSTRASI CCTV, DENAH ABSTRAK — BUKAN DENAH FAKTUAL, PETA SKEMATIS — BUKAN SKALA.",
+   "Tidak memakai gradient; kedalaman memakai scrim solid, border, dan bayangan."
+  ],
+  "safeArea": "Vertikal 1080×1920; caption bottom 300 px, credit bottom 236 px untuk UI TikTok/Reels/Shorts.",
+  "transition": "prolog fade-from-black; bab dossier dip-to-black; penutup fade-to-black; sumber memakai transisi spec.",
+  "audio": "VO Speechify (senja) + backsound + SFX terintegrasi di src/remotion/scenes.tsx via src/lib/audio.ts; timing dari audio asli (scripts/sync-vo-timing.mjs)."
+ },
+ "scenes": [
+  {
+   "id": "prolog",
+   "storyScene": "01 HOOK — ADA YANG TIDAK COCOK",
+   "narrationRef": "prolog.l0",
+   "visualIntent": "Membuka kontradiksi dan pertanyaan: kenapa cerita baku tembak berubah total?",
+   "assets": [
+    "duren-tiga.jpg (ARSIP LOKASI)",
+    "AbstractHousePlan",
+    "BAKU TEMBAK?"
+   ],
+   "assetClassification": "REAL_PHOTO (ARSIP LOKASI) + SVG + TYPOGRAPHY",
+   "shot": "fullbleed-doc; foto arsip 1080×470 di atas, denah abstrak + pin DUREN TIGA di atas foto, tipografi hook di bawah",
+   "camera": "scale 1.00 → 1.04 halus",
+   "syncCue": [
+    "Beberapa hari",
+    "baku tembak",
+    "Satu polisi menembak",
+    "Tapi belakangan"
+   ],
+   "captionRef": "manifest-narasi.json · prolog.chunks",
+   "placeholderStatus": "footage suasana malam/konferensi belum tersedia; foto arsip berlabel ARSIP LOKASI",
+   "motion": [
+    "photo-fade-in",
+    "abstract-house-plan-draw",
+    "hook-text-reveal",
+    "final-question"
+   ],
+   "transition": {
+    "in": "fade-from-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "investigative-low",
+    "ambience": "night city, restrained",
+    "sfx": [
+     "soft impact"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-NEWS-01",
+    "SRC-NEWS-04",
+    "SRC-OFFICIAL-03"
+   ],
+   "currentImplementation": "component/scenes.tsx · HookScene"
+  },
+  {
+   "id": "bab-1",
+   "storyScene": "02 KENALI ORANG-ORANGNYA",
+   "narrationRef": "bab-1.l0-l4",
+   "visualIntent": "Mengenalkan korban, perjalanan Magelang–Jakarta, lalu klaim Putri dengan status hukumnya.",
+   "assets": [
+    "yosua.jpg",
+    "identitas Yosua",
+    "magelang.jpg (ARSIP LOKASI)",
+    "RouteMap",
+    "putri.jpg (TERDAKWA)",
+    "Stamp TIDAK DAPAT DIBUKTIKAN MENURUT HUKUM"
+   ],
+   "assetClassification": "REAL_PHOTO + SVG MAP + TYPOGRAPHY",
+   "shot": "portrait dokumenter + kartu identitas di atas; fase peta+Magelang berganti kartu KLAIM di bawah",
+   "camera": "slow zoom halus pada foto",
+   "syncCue": [
+    "Sehari sebelum",
+    "Putri Candrawathi",
+    "Putri mengaku",
+    "tidak dapat dibuktikan"
+   ],
+   "captionRef": "manifest-narasi.json · bab-1.chunks",
+   "placeholderStatus": "footage Magelang belum tersedia; foto arsip berlabel",
+   "motion": [
+    "identity-card-in",
+    "route-map-draw",
+    "claim-card-in",
+    "claim-stamp"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "calm-before-storm",
+    "ambience": "night road",
+    "sfx": [
+     "stamp hit"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-COURT-02",
+    "SRC-NEWS-08"
+   ],
+   "currentImplementation": "component/scenes.tsx · KenaliOrangScene"
+  },
+  {
+   "id": "bab-2",
+   "storyScene": "03 MALAM DI DUREN TIGA",
+   "narrationRef": "bab-2.l0-l3",
+   "visualIntent": "Memisahkan dakwaan jaksa dan temuan pengadilan tanpa rekonstruksi kekerasan.",
+   "assets": [
+    "duren-tiga.jpg (ARSIP LOKASI)",
+    "RoomDiagram",
+    "kartu MENURUT DAKWAAN JAKSA",
+    "kartu MENURUT PUTUSAN PENGADILAN",
+    "teaser BEBERAPA HARI KEMUDIAN"
+   ],
+   "assetClassification": "REAL_PHOTO (ARSIP LOKASI) + SVG DIAGRAM + TYPOGRAPHY",
+   "shot": "split composition: foto lokasi + diagram ruang tamu abstrak di atas, dua kartu fakta bertumpuk di bawah",
+   "camera": "slow zoom halus",
+   "syncCue": [
+    "dakwaan",
+    "ruang tamu",
+    "Pengadilan kemudian",
+    "dinding",
+    "Tetapi, kepada publik"
+   ],
+   "captionRef": "manifest-narasi.json · bab-2.chunks",
+   "placeholderStatus": "footage lingkungan Duren Tiga belum tersedia; foto arsip berlabel",
+   "motion": [
+    "photo-enter",
+    "room-diagram-draw",
+    "indictment-card",
+    "court-finding-card",
+    "teaser-in"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "tense-held",
+    "ambience": "room tone",
+    "sfx": [
+     "muted low pulse"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-COURT-02",
+    "SRC-NEWS-04",
+    "SRC-NEWS-05"
+   ],
+   "currentImplementation": "component/scenes.tsx · MalamDurenScene"
+  },
+  {
+   "id": "bab-3",
+   "storyScene": "04 VERSI RESMI MULAI DIPERTANYAKAN",
+   "narrationRef": "bab-3.l0-l3",
+   "visualIntent": "Menunjukkan versi awal polisi dan fakta penggantian DVR CCTV yang dinyatakan pengadilan.",
+   "assets": [
+    "PaperCard versi awal polisi",
+    "CctvDiagram",
+    "kartu FAKTA YANG DINYATAKAN DALAM PUTUSAN PENGADILAN",
+    "9 JULI 2022"
+   ],
+   "assetClassification": "SVG ILUSTRASI + TYPOGRAPHY + VISUALISASI DOKUMEN",
+   "shot": "kartu versi awal di atas; panel DVR di bawah; kartu atas bergeser/meredup saat Namun",
+   "camera": "static",
+   "syncCue": [
+    "melecehkan",
+    "menodongkan",
+    "membalas",
+    "Namun",
+    "DVR CCTV",
+    "9 Juli",
+    "Sejak itu"
+   ],
+   "captionRef": "manifest-narasi.json · bab-3.chunks",
+   "placeholderStatus": "footage konferensi pers 11 Juli 2022 belum tersedia; kartu berlabel VISUALISASI DOKUMEN; ikon CCTV berlabel ILUSTRASI CCTV",
+   "motion": [
+    "version-rows-stagger",
+    "version-card-shift",
+    "cctv-diagram-draw",
+    "dvr-date-reveal"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "formal",
+    "ambience": "press room murmur",
+    "sfx": [
+     "camera shutter"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-NEWS-01",
+    "SRC-COURT-03",
+    "SRC-COURT-04"
+   ],
+   "currentImplementation": "component/scenes.tsx · VersiResmiScene"
+  },
+  {
+   "id": "bab-4",
+   "storyScene": "05 PENYELIDIKAN BERGERAK, KETERANGAN BERUBAH",
+   "narrationRef": "bab-4.l0-l6",
+   "visualIntent": "Menunjukkan tujuh titik peristiwa dan titik balik perubahan keterangan Eliezer sampai pernyataan Kapolri.",
+   "assets": [
+    "timeline data-driven 7 titik",
+    "panel detail berganti: tekanan → titik balik → Eliezer → TIDAK ADA BAKU TEMBAK"
+   ],
+   "assetClassification": "SVG/HTML TIMELINE + DATA VISUALIZATION + TYPOGRAPHY",
+   "shot": "timeline vertikal kiri, panel fokus kanan",
+   "camera": "static",
+   "syncCue": [
+    "12 Juli",
+    "18 Juli",
+    "Presiden",
+    "27 Juli",
+    "Richard Eliezer",
+    "6 Agustus",
+    "tidak ada baku tembak"
+   ],
+   "captionRef": "manifest-narasi.json · bab-4.chunks",
+   "placeholderStatus": "footage Kapolri/Presiden/tim khusus/ekshumasi belum tersedia; timeline dan kartu data menjadi visual utama",
+   "motion": [
+    "timeline-nodes-stagger",
+    "line-draw",
+    "detail-card-switch",
+    "banner-tidak-ada-baku-tembak"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "rising pressure",
+    "ambience": "institutional room",
+    "sfx": [
+     "low impact"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-NEWS-02",
+    "SRC-NEWS-03",
+    "SRC-NEWS-06",
+    "SRC-OFFICIAL-05",
+    "SRC-OFFICIAL-01",
+    "SRC-NEWS-18",
+    "SRC-OFFICIAL-03"
+   ],
+   "currentImplementation": "component/scenes.tsx · PenyelidikanScene"
+  },
+  {
+   "id": "bab-5",
+   "storyScene": "06 BUKTI DAN PERSIDANGAN",
+   "narrationRef": "bab-5.l0-l6",
+   "visualIntent": "Menyampaikan temuan forensik, dua keterangan yang bertentangan, dan putusan tingkat pertama.",
+   "assets": [
+    "kartu forensik 5/4/1",
+    "dua kolom testimoni",
+    "kartu HUKUMAN MATI — PUTUSAN TINGKAT PERTAMA"
+   ],
+   "assetClassification": "VISUALISASI DOKUMEN + DATA VISUALIZATION + TYPOGRAPHY",
+   "shot": "fase forensik kartu kertas penuh; fase sidang dua kolom + kartu putusan",
+   "camera": "static",
+   "syncCue": [
+    "22 Agustus",
+    "lima",
+    "empat",
+    "satu peluru",
+    "penyiksaan",
+    "jarak tembak",
+    "Saat perkara",
+    "Sambo membantah",
+    "Eliezer bersaksi",
+    "hukuman mati"
+   ],
+   "captionRef": "manifest-narasi.json · bab-5.chunks",
+   "placeholderStatus": "footage forensik dan ruang sidang belum tersedia; kartu wajib berlabel VISUALISASI TEMUAN — BUKAN FOTO JENAZAH",
+   "motion": [
+    "forensic-numbers-stagger",
+    "forensic-fade",
+    "testimony-columns",
+    "verdict-card"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "solemn then heavy",
+    "ambience": "quiet room",
+    "sfx": []
+   },
+   "sourceRefs": [
+    "SRC-OFFICIAL-01",
+    "SRC-NEWS-07",
+    "SRC-COURT-02",
+    "SRC-NEWS-09",
+    "SRC-NEWS-10"
+   ],
+   "currentImplementation": "component/scenes.tsx · BuktiSidangScene"
+  },
+  {
+   "id": "vonis",
+   "storyScene": "07 PUTUSAN AKHIR — DAN NAMA YOSUA (putusan)",
+   "narrationRef": "vonis.l0-l2",
+   "visualIntent": "Menyampaikan perubahan hukuman di tingkat kasasi MA 8 Agustus 2023.",
+   "assets": [
+    "sambo.jpg (IdCard)",
+    "lima kartu putusan MA"
+   ],
+   "assetClassification": "REAL_PHOTO + DATA CARDS + TYPOGRAPHY",
+   "shot": "headline + IdCard kanan-atas; lima kartu putusan bertumpuk",
+   "camera": "static",
+   "syncCue": [
+    "tingkat kasasi",
+    "seumur hidup",
+    "Putri",
+    "Kuat",
+    "Ricky",
+    "Eliezer"
+   ],
+   "captionRef": "manifest-narasi.json · vonis.chunks",
+   "placeholderStatus": "footage gedung/putusan MA belum tersedia; IdCard foto arsip berlabel bukan suasana MA",
+   "motion": [
+    "id-card-in",
+    "verdict-cards-stagger",
+    "sambo-row-highlight"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "sound": {
+    "musicMood": "final judgment",
+    "ambience": "quiet courtroom",
+    "sfx": [
+     "gavel x2"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-COURT-01",
+    "SRC-NEWS-14"
+   ],
+   "currentImplementation": "component/scenes.tsx · PutusanAkhirScene"
+  },
+  {
+   "id": "sesudahnya",
+   "storyScene": "07 PUTUSAN AKHIR — DAN NAMA YOSUA (catatan & penutup)",
+   "narrationRef": "sesudahnya.l0-l2",
+   "visualIntent": "Catatan perintangan penyidikan lalu menutup tenang pada nama Yosua.",
+   "assets": [
+    "kartu CATATAN PERKARA 6 mantan anak buah",
+    "yosua.jpg",
+    "Nofriansyah Yosua Hutabarat",
+    "27 TAHUN"
+   ],
+   "assetClassification": "REAL_PHOTO + TYPOGRAPHY",
+   "shot": "kartu catatan di tengah; lalu portrait Yosua + nama + 27 TAHUN; fade to black",
+   "camera": "slow zoom 1.00 → 1.07 pada foto",
+   "syncCue": [
+    "Perkara ini",
+    "Pada akhirnya",
+    "Nofriansyah",
+    "Usianya"
+   ],
+   "captionRef": "manifest-narasi.json · sesudahnya.chunks",
+   "placeholderStatus": "foto arsip Yosua tersedia; tidak ada footage reaksi keluarga",
+   "motion": [
+    "note-card-in",
+    "note-fade",
+    "photo-enter",
+    "name-reveal",
+    "fade-to-black"
+   ],
+   "transition": {
+    "in": "dip-to-black",
+    "out": "fade-to-black"
+   },
+   "sound": {
+    "musicMood": "quiet memorial",
+    "ambience": "near silence",
+    "sfx": []
+   },
+   "sourceRefs": [
+    "SRC-COURT-01",
+    "SRC-NEWS-12",
+    "SRC-NEWS-13"
+   ],
+   "currentImplementation": "component/scenes.tsx · NamaYosuaScene"
+  },
+  {
+   "id": "sumber",
+   "storyScene": "SUMBER & RISET",
+   "narrationRef": "sumber.l0-l4",
+   "visualIntent": "Menutup video dengan sumber yang dapat diperiksa.",
+   "assets": [
+    "SourcesScene"
+   ],
+   "assetClassification": "TYPOGRAPHY",
+   "shot": "typography",
+   "camera": "static",
+   "syncCue": [
+    "sumber"
+   ],
+   "captionRef": "manifest-narasi.json · sumber.chunks",
+   "placeholderStatus": "tidak ada placeholder",
+   "motion": [
+    "source-list-stagger"
+   ],
+   "transition": {
+    "in": "spec",
+    "out": "fade-to-black"
+   },
+   "sound": {
+    "musicMood": "quiet",
+    "ambience": "silence",
+    "sfx": []
+   },
+   "sourceRefs": [
+    "semua sumber manifest"
+   ],
+   "currentImplementation": "src/remotion/scenes.tsx · SourcesScene"
+  }
+ ]
+}

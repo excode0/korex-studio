@@ -1,0 +1,79 @@
+{
+ "slug": "karl-grossmann-berlin",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 perempuan Berlin 1921. Karl Grossmann membunuh perempuan-perempuan Berlin sebelum bunuh diri di penjaranya pada 1922....\"",
+   "expectedFile": "footage/karl-grossmann-berlin/prolog.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERLIN PASCA-PERANG — Perempuan rentan hilang.",
+   "description": "Footage bab: Perempuan rentan hilang. (1921 kejahatan). Narasi: Perempuan-perempuan rentan mulai hilang di Berlin yang kacau pasca-Perang Dunia I pada 1921 itu. Penyidik mengaitkan hilangnya perempuan-perempuan itu pada Groß...",
+   "expectedFile": "footage/karl-grossmann-berlin/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BAU MEMBUKA APARTEMEN — Polisi menggeledah.",
+   "description": "Footage bab: Polisi menggeledah. (Agustus 1921). Narasi: Tetangga-tetangga melaporkan bau menyengat yang luar biasa dari apartemen Großmann pada Agustus 1921. Penggeledahan polisi menemukan potongan-potongan tubuh man...",
+   "expectedFile": "footage/karl-grossmann-berlin/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI DIJATUHKAN — Tiga dakwaan terbukti.",
+   "description": "Footage bab: Tiga dakwaan terbukti. (Pengadilan Berlin 1922). Narasi: Pengadilan Berlin memvonis Großmann hukuman mati atas tiga pembunuhan perempuan yang terbukti terhadapnya. Vonis mati itu dijatuhkan menurut putusan pengadilan ...",
+   "expectedFile": "footage/karl-grossmann-berlin/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUNUH DIRI SEBELUM EKSEKUSI — Malam terakhirnya.",
+   "description": "Footage bab: Malam terakhirnya. (Plötzensee 1922). Narasi: Karl Großmann menggantung dirinya di sel penjara Plötzensee pada malam sebelum eksekusinya dilaksanakan. Ia berusia 58 tahun setelah vonis mati atas tiga pembun...",
+   "expectedFile": "footage/karl-grossmann-berlin/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 3 vonis mati tanpa eksekusi negara.",
+   "description": "Footage penutup jawaban: Pengadilan Berlin memvonis tiga pembunuhan perempuan pada 1922 dengan hukuman mati. Bunuh diri di Plötzensee mencegah pelaksanaan eksekusi n...",
+   "expectedFile": "footage/karl-grossmann-berlin/vonis.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gesundbrunnen mengingat baunya.",
+   "description": "Footage sesudahnya: Penemuan apartemen Großmann pada 1921 menjadi salah satu penyidikan paling mengerikan Berlin Weimar. Tiga perempuan itu kini tercatat namany...",
+   "expectedFile": "footage/karl-grossmann-berlin/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/karl-grossmann-berlin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

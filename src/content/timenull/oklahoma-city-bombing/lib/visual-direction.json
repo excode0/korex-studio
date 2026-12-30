@@ -1,0 +1,166 @@
+{
+ "slug": "oklahoma-city-bombing",
+ "channel": "timenull",
+ "version": "direction-1.0-mass150",
+ "note": "Storyboard per bab di manifest-visual.json (director) + arahan di story.md. SVG bespoke per konten di component/svg-animation.tsx.",
+ "scenes": [
+  {
+   "id": "prolog",
+   "director": {
+    "objective": "Menegakkan pertanyaan pembuka cerita.",
+    "subject": "Oklahoma City — Gedung Federal yang Diledakkan dari Dalam",
+    "action": "Panggung malam perlahan mendekat (slow push)",
+    "emotion": "Misteri",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "motion-graphic",
+    "motionEvents": [
+     "slow-push"
+    ],
+    "transitionIn": "fade-from-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-1",
+   "director": {
+    "objective": "Murrah runtuh.",
+    "subject": "Truk Ryder dengan bom ANFO",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "cinematic-wide",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-2",
+   "director": {
+    "objective": "Plat yang hilang.",
+    "subject": "Timothy McVeigh",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "close-up",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-3",
+   "director": {
+    "objective": "McVeigh dihukum mati federal.",
+    "subject": "Timothy McVeigh",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "split-evidence",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-4",
+   "director": {
+    "objective": "McVeigh disuntik mati.",
+    "subject": "Timothy McVeigh",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "close-up",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-5",
+   "director": {
+    "objective": "Memorial Oklahoma.",
+    "subject": "Oklahoma City National Memorial",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "vonis",
+   "director": {
+    "objective": "Menyampaikan putusan pengadilan sesuai atribusi putusannya.",
+    "subject": "McVeigh dieksekusi. Nichols seumur hidup.",
+    "action": "Tipografi vonis besar dengan stempel PUTUSAN",
+    "emotion": "Formal dan final",
+    "composition": "typography",
+    "camera": "static",
+    "medium": "typography",
+    "motionEvents": [
+     "verdict-stamp"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "sesudahnya",
+   "director": {
+    "objective": "Kursi-kursi kosong itu.",
+    "subject": "victim-tribute",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "motion-graphic",
+    "motionEvents": [
+     "scene-progress"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "fade-to-black"
+   }
+  },
+  {
+   "id": "sumber",
+   "director": {
+    "objective": "Menutup video dengan sumber yang bisa diverifikasi pembaca.",
+    "subject": "Daftar sumber bacaan",
+    "action": "Daftar sumber muncul berurutan di atas arsip",
+    "emotion": "Transparan dan dapat diperiksa",
+    "composition": "typography",
+    "camera": "static",
+    "medium": "typography",
+    "motionEvents": [
+     "source-list-stagger"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "fade-to-black"
+   }
+  }
+ ]
+}

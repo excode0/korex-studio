@@ -1,0 +1,69 @@
+DOWNLOAD LIST — vina-cirebon (channel timenull)
+Judul: Vina Cirebon — Delapan Terpidana, Satu Nama Diburu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Vina Cirebon case, Pegi Setiawan, Cirebon, Vina Cirebon
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua anak muda ditemukan tewas di jalan Cirebon. Negara menghukum delapan nama. Satu nama lagi membantah dari balik jeruji.
+     Isi narasi:  Vina Cirebon — Delapan Terpidana, Satu Nama Diburu
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua jasad ditemukan.
+     Isi narasi:  27 Agustus 2016, warga menemukan Vina dan Eky tewas di Jalan Perjuangan, Cirebon. Polisi bergerak cepat: motif yang diumumkan adalah geng motor. Dalam hitungan 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Delapan nama diamankan.
+     Isi narasi:  Delapan orang diamankan dan ditetapkan tersangka. Berita-berita awal menyebut pembunuhan disertai kekerasan seksual. Sebagian terdakwa kemudian mencabut pengaku
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Seumur hidup.
+     Isi narasi:  Pengadilan Negeri Cirebon memvonis tujuh terdakwa dewasa seumur hidup dan satu anak 8 tahun. Banding dan kasasi menguatkan vonis itu: delapan nama inkrah. Di lu
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: DPO yang lama hilang muncul.
+     Isi narasi:  Mei 2024, Polda Jabar menangkap Pegi Setiawan — nama yang disebut lama masuk daftar pencarian. Keluarga Pegi menyatakan ia tidak terlibat dan berada di Bandung 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Tersangka dibebaskan.
+     Isi narasi:  Hakim praperadilan PN Bandung menyatakan penetapan tersangka Pegi tidak sah secara prosedural. Pegi bebas. Ia membantah pernah menjadi anggota geng motor maupun
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Dua kebenaran bertabrakan.
+     Isi narasi:  Keluarga Vina dan sebagian penyidik mempertahankan vonis 2017. Komisi III & aktivis menuntut audit bukti: visum, BAP, dan DPO yang hilang dari berkas. Hingga ki
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Delapan inkrah. Satu bebas prosedural.
+     Isi narasi:  Vonis seumur hidup 2017 terhadap tujuh terdakwa dewasa (dan satu anak) berkekuatan hukum tetap. Pegi Setiawan bukan terpidana: penetapan tersangkanya dibatalkan
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Belum ada kata akhir.
+     Isi narasi:  Keluarga dua korban tetap menuntut kepastian siapa pelaku sesungguhnya. Film dan dokumenter (2024) menghidupkan kembali perdebatan nasional soal bukti. Prinsipn
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

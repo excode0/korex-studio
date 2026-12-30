@@ -1,0 +1,79 @@
+{
+ "slug": "robert-maudsley-broadmoor",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tiga tahanan Broadmoor dibunuh. Robert Maudsley membunuh sesama tahanan rumah sakit jiwa Inggris pada 1978 dan menjalani...\"",
+   "expectedFile": "footage/robert-maudsley-broadmoor/prolog.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEMBUNUHAN PERTAMA 1974 — Vonis awal.",
+   "description": "Footage bab: Vonis awal. (John Farrell tewas). Narasi: Maudsley membunuh John Farrell pada 1974 dan divonis bersalah atas pembunuhan tersebut. Ia dikirim menjalani hukuman di rumah sakit jiwa keamanan tinggi Broadmo...",
+   "expectedFile": "footage/robert-maudsley-broadmoor/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA TAHANAN 1978 — Dua hari berdarah.",
+   "description": "Footage bab: Dua hari berdarah. (Juli 1978). Narasi: Pada Juli 1978 Maudsley membunuh tiga sesama tahanan Broadmoor dalam rentang dua hari berdarah. Dua petugas yang mencoba menghentikannya turut terluka dalam per...",
+   "expectedFile": "footage/robert-maudsley-broadmoor/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEumur HIDUP BERLAPIS — Tarif tanpa bebas.",
+   "description": "Footage bab: Tarif tanpa bebas. (Pengadilan 1978). Narasi: Pengadilan Inggris memvonis Maudsley lagi dengan hukuman seumur hidup atas pembunuhan tahanan itu. Vonis berlapis itu mengunci kebebasannya tanpa kemungkinan pe...",
+   "expectedFile": "footage/robert-maudsley-broadmoor/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TETAP TERKURUNG — Puluhan tahun penjara.",
+   "description": "Footage bab: Puluhan tahun penjara. (Hingga kini). Narasi: Robert Maudsley tetap berada di penjara keamanan tinggi Inggris hingga hari ini tanpa pernah bebas. Ia telah menjalani kurungan lebih lama daripada hampir semua...",
+   "expectedFile": "footage/robert-maudsley-broadmoor/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga tahanan lagi tervonis.",
+   "description": "Footage penutup jawaban: Pengadilan memvonis Maudsley seumur hidup berlapis atas pembunuhan tiga tahanan Broadmoor 1978. Klaim kanibalisme tetap berlabel media, buka...",
+   "expectedFile": "footage/robert-maudsley-broadmoor/vonis.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hannibal Broadmoor yang tak pernah keluar.",
+   "description": "Footage sesudahnya: Julukan media atas Maudsley hidup jauh melampaui berkas pengadilannya. Broadmoor dan penjara keamanan tinggi Inggris tetap menahannya hingga...",
+   "expectedFile": "footage/robert-maudsley-broadmoor/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/robert-maudsley-broadmoor/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

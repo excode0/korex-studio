@@ -1,0 +1,88 @@
+{
+ "slug": "menendez-brothers",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"20 Agustus 1989, José & Kitty Menendez tewas ditembak di rumah Beverly Hills mereka. Putra-putranya memanggil 911 — dan ...\"",
+   "expectedFile": "footage/menendez-brothers/prolog.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RUMAH ITU — Dua orang tua tewas.",
+   "description": "Footage bab: Dua orang tua tewas. (20 Agustus 1989). Narasi: 20 Agustus 1989, José & Kitty Menendez ditembak mati di ruang TV rumah mereka di Beverly Hills. Lyle & Erik memanggil polisi mengaku menemukan orang tua mereka ...",
+   "expectedFile": "footage/menendez-brothers/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP & SIDANG PERTAMA — Ayah yang dituduh.",
+   "description": "Footage bab: Ayah yang dituduh. (1990 – 1993). Narasi: 1990 kedua bersaudara ditangkap. Erik mengaku secara rahasia ke psikolognya. Sidang pertama: pembelaan pelecehan seksual ayah bersaudara selama bertahun-tahun. ...",
+   "expectedFile": "footage/menendez-brothers/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEUMUR HIDUP TANPA PAROLE — Vonis kedua.",
+   "description": "Footage bab: Vonis kedua. (1996). Narasi: 1996 juri kedua memvonis keduanya bersalah pembunuhan tingkat pertama. Hakim menjatuhkan seumur hidup tanpa kemungkinan parole. Keduanya masuk penjara seumur hi...",
+   "expectedFile": "footage/menendez-brothers/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · CERITA DIBUKA LAGI — Dokumenter & kesaksian baru.",
+   "description": "Footage bab: Dokumenter & kesaksian baru. (2020-an). Narasi: Film dokumenter dan kesaksian kerabat soal pelecehan menghidupkan kembali kasus ini di budaya populer. Jaksa LA mengevaluasi ulang bukti selama bertahun-tahun. ...",
+   "expectedFile": "footage/menendez-brothers/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · RESENTENCE — 50 tahun — parole terbuka.",
+   "description": "Footage bab: 50 tahun — parole terbuka. (Mei 2025). Narasi: Mei 2025 hakim LA mengabulkan resentencing: 50-tahun-hingga-seumur-hidup bagi keduanya. Artinya keduanya memenuhi syarat untuk sidang parole — bukan bebas otoma...",
+   "expectedFile": "footage/menendez-brothers/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1996: seumur hidup. 2025: resentenced.",
+   "description": "Footage penutup jawaban: Lyle & Erik Menendez divonis seumur hidup tanpa parole (1996) atas pembunuhan kedua orang tua. Mei 2025 hakim mem-resentence keduanya menjad...",
+   "expectedFile": "footage/menendez-brothers/vonis.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dua jawaban pengadilan.",
+   "description": "Footage sesudahnya: Keluarga korban terbelah soal apakah pelecehan yang diklaim mengubah rasa keadilan. Sidang parole mendatang akan menjadi panggung perdebatan...",
+   "expectedFile": "footage/menendez-brothers/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/menendez-brothers/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "e-ktp-setya-novanto",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1,7 juta KTP elektronik salah cetak dibayar penuh. Rp 2,3 triliun hilang — dan kursi ketua DPR jadi tersangka....\"",
+   "expectedFile": "footage/e-ktp-setya-novanto/prolog.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PROYEK — Satu kartu untuk semua warga.",
+   "description": "Footage bab: Satu kartu untuk semua warga. (2012). Narasi: Tahun 2012, negara memulai proyek e-KTP senilai sekitar Rp 5,9 triliun. Konsorsium pemenang didakwakan diatur sejak awal oleh jaringan politik. Kerugian negara ...",
+   "expectedFile": "footage/e-ktp-setya-novanto/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KPK MASUK — Nama ketua DPR muncul.",
+   "description": "Footage bab: Nama ketua DPR muncul. (2016). Narasi: KPK membuka penyidikan. Nama Setya Novanto — Ketua Komisi III, lalu Ketua DPR — muncul di dakwaan awal. Publik menyaksikan ketua parlemen disebut penerima alira...",
+   "expectedFile": "footage/e-ktp-setya-novanto/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PERANTARA — Andi Narogong bicara.",
+   "description": "Footage bab: Andi Narogong bicara. (2017). Narasi: Andi Agustinus alias Andi Narogong divonis sebagai perantara. Di sidangnya, nama-nama besar disebut menerima fee proyek. Istilah ‘proyek surga’ untuk koruptor m...",
+   "expectedFile": "footage/e-ktp-setya-novanto/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NOVANTO DIVONIS — 15 tahun.",
+   "description": "Footage bab: 15 tahun. (April 2018). Narasi: PN Tipikor memvonis Setya Novanto 15 tahun penjara dan uang pengganti miliaran. Banding dan kasasi menguatkan vonis itu. Salah satu korupsi terbesar pasca-Refor...",
+   "expectedFile": "footage/e-ktp-setya-novanto/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · RANTAI PANJANG — Belum semua selesai.",
+   "description": "Footage bab: Belum semua selesai. (2018 – kini). Narasi: Puluhan terdakwa e-KTP diadili bergantian hingga sangat lama. Setiap sidang membuka nama baru — publik menyimpulkan proyek ini ‘ dibagi ramai-ramai’. Harga satu...",
+   "expectedFile": "footage/e-ktp-setya-novanto/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Novanto: 15 tahun.",
+   "description": "Footage penutup jawaban: PN Tipikor memvonis Setya Novanto 15 tahun penjara (2018). Vonis dikuatkan banding dan kasasi Mahkamah Agung. Puluhan pejabat dan swasta lai...",
+   "expectedFile": "footage/e-ktp-setya-novanto/vonis.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kartu kecil, harga besar.",
+   "description": "Footage sesudahnya: e-KTP kini dipakai 170 juta lebih warga — layanan publik yang lahir dari skandal. KPK menjadikan kasus ini materi kaderisasi anti-korupsi bi...",
+   "expectedFile": "footage/e-ktp-setya-novanto/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/e-ktp-setya-novanto/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

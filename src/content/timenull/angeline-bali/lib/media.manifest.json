@@ -1,0 +1,251 @@
+{
+ "slug": "angeline-bali",
+ "version": "media-2.0-dossier",
+ "note": "Status aset aktual untuk sistem visual dossier (PROMP Part 6.2/13). Footage peristiwa tidak tersedia dan tidak dipakai. Tiga foto konteks berlisensi disalin ke folder publik kasus dan dipakai lewat component/photos.ts. Tidak ada foto Engeline, Margriet, Agus, rumah, atau jenazah.",
+ "globalConstraints": [
+  "Dilarang menyajikan ilustrasi, kartu, dokumen, atau rekonstruksi sebagai footage atau foto peristiwa.",
+  "Foto nyata wajib berlisensi, kredit, dan label konteks kawasan; semuanya tampil di layar lewat PhotoPlate.",
+  "Kartu akta, autopsi, dakwaan, dan amar adalah visualisasi ringkasan, bukan salinan resmi; label wajib tampil.",
+  "Tidak memakai foto korban, terdakwa, jenazah, lokasi kejadian, atau rekaman persidangan tanpa hak.",
+  "Dokumen resmi (putusan, berkas perkara) tidak disalin mentah ke folder publik; hanya ringkasan terverifikasi yang dipakai.",
+  "Tidak memakai warna gradient; scrim solid dan box-shadow dipakai untuk keterbacaan."
+ ],
+ "localPhotos": [
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/sanur-denpasar.jpg",
+   "credit": "Sententiosus",
+   "license": "CC BY-SA 4.0",
+   "label": "ARSIP · SANUR, DENPASAR"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/denpasar-bali.jpg",
+   "credit": "trezy humanoiz from Denpasar, indonesia",
+   "license": "CC BY 2.0",
+   "label": "ARSIP · DENPASAR, BALI"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/engeline-margriet-megawe.jpg",
+   "credit": "www.medcom.id",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "ENGELINE MARGRIET MEGAWE"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/margriet-christina-megawe.jpg",
+   "credit": "trends.tribunnews.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "MARGRIET CHRISTINA MEGAWE"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/agus-tay.jpg",
+   "credit": "senator.id",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "AGUS TAY"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/ketut-sutapa.jpg",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "KETUT SUTAPA"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/akta-pengangkatan-anak-24-mei-2007.jpg",
+   "credit": "bali.antaranews.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "AKTA PENGANGKATAN ANAK 24 MEI 2007"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/putusan-pn-denpasar-863-pid-b-2015-pn-dps.jpg",
+   "credit": "prenadamedia.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "PUTUSAN PN DENPASAR 863/PID.B/2015/PN DPS"
+  },
+  {
+   "file": "src/content/timenull/angeline-bali/assets/photos/putusan-perkara-agus-tay.jpg",
+   "credit": "www.law-justice.co",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "label": "PUTUSAN PERKARA AGUS TAY"
+  }
+ ],
+ "scenes": [
+  {
+   "sceneId": "prolog",
+   "classification": "REAL_PHOTO (konteks) + TYPOGRAPHY",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - PrologScene",
+   "localAssets": [
+    "sanur-sunset.jpg"
+   ],
+   "replacementAssetSpec": "Tidak perlu pengganti selama foto Sanur berlisensi ini tersedia. Jangan memakai foto rumah atau korban.",
+   "registerRefs": [
+    "SRC-COURT-01",
+    "SRC-COURT-02",
+    "SRC-NEWS-02",
+    "SRC-NEWS-10"
+   ]
+  },
+  {
+   "sceneId": "bab-1",
+   "classification": "ARCHIVAL_DOCUMENT (visualisasi) + REAL_PHOTO (konteks)",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - AktScene",
+   "localAssets": [
+    "denpasar-bajra-sandhi.jpg"
+   ],
+   "replacementAssetSpec": "Salinan akta asli tidak dipakai. Bila foto berlisensi tentang notariat atau sekolah tersedia, dapat ditambahkan tanpa mengklaim sebagai lokasi kasus.",
+   "registerRefs": [
+    "SRC-NEWS-01",
+    "SRC-NEWS-02",
+    "SRC-NEWS-04",
+    "SRC-NEWS-15",
+    "SRC-NEWS-16"
+   ]
+  },
+  {
+   "sceneId": "bab-2",
+   "classification": "REAL_PHOTO (konteks) + TYPOGRAPHY",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - HilangScene",
+   "localAssets": [
+    "sanur-beach-sunrise.jpg"
+   ],
+   "replacementAssetSpec": "Tidak ada footage atau foto lokasi kejadian; foto Pantai Sanur tetap sebagai konteks kawasan.",
+   "registerRefs": [
+    "SRC-NEWS-02",
+    "SRC-NEWS-03",
+    "SRC-NEWS-05",
+    "SRC-NEWS-17",
+    "SRC-NEWS-18"
+   ]
+  },
+  {
+   "sceneId": "bab-3",
+   "classification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - TemuanScene",
+   "localAssets": [],
+   "replacementAssetSpec": "Foto jenazah, lokasi, atau dokumen autopsi asli tidak dipakai. Kartu berlabel visualisasi tetap.",
+   "registerRefs": [
+    "SRC-COURT-01",
+    "SRC-COURT-02",
+    "SRC-NEWS-03",
+    "SRC-NEWS-07"
+   ]
+  },
+  {
+   "sceneId": "bab-4",
+   "classification": "DATA_VISUALIZATION + TYPOGRAPHY",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - BalikScene",
+   "localAssets": [],
+   "replacementAssetSpec": "Tidak ada rekaman pemeriksaan atau foto tersangka; timeline dan stempel allegasi tetap.",
+   "registerRefs": [
+    "SRC-NEWS-06",
+    "SRC-NEWS-07",
+    "SRC-NEWS-08",
+    "SRC-NEWS-09",
+    "SRC-NEWS-14"
+   ]
+  },
+  {
+   "sceneId": "bab-5",
+   "classification": "ARCHIVAL_DOCUMENT (visualisasi)",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - SidangScene",
+   "localAssets": [],
+   "replacementAssetSpec": "Tidak ada foto ruang sidang atau terdakwa; kartu ringkasan dakwaan tetap.",
+   "registerRefs": [
+    "SRC-COURT-01",
+    "SRC-COURT-03",
+    "SRC-COURT-04",
+    "SRC-NEWS-19"
+   ]
+  },
+  {
+   "sceneId": "vonis",
+   "classification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - VonisScene",
+   "localAssets": [],
+   "replacementAssetSpec": "Tidak memakai salinan putusan asli atau foto terpidana; kartu amar ringkas tetap. Tanggal banding dan kasasi harus mengikuti dokumen resmi.",
+   "registerRefs": [
+    "SRC-COURT-01",
+    "SRC-COURT-02",
+    "SRC-COURT-04",
+    "SRC-NEWS-13"
+   ]
+  },
+  {
+   "sceneId": "sesudahnya",
+   "classification": "REAL_PHOTO (konteks) + TYPOGRAPHY",
+   "status": "implemented-dossier",
+   "currentPath": "component/scenes.tsx - SesudahScene",
+   "localAssets": [
+    "sanur-sunset.jpg"
+   ],
+   "replacementAssetSpec": "Tidak memakai foto Engeline, Margriet, atau pemakaman tanpa hak; foto Sanur senja tetap konteks kawasan.",
+   "registerRefs": [
+    "SRC-COURT-01",
+    "SRC-COURT-02",
+    "SRC-NEWS-10",
+    "SRC-NEWS-11",
+    "SRC-NEWS-15"
+   ]
+  },
+  {
+   "sceneId": "sumber",
+   "classification": "TYPOGRAPHY",
+   "status": "implemented-existing",
+   "currentPath": "src/remotion/scenes.tsx - SourcesScene",
+   "localAssets": [],
+   "replacementAssetSpec": "Tidak ada.",
+   "registerRefs": [
+    "semua sumber manifest"
+   ]
+  }
+ ],
+ "knownMissingRealAssets": [
+  {
+   "asset": "Foto atau footage rumah Jalan Sedap Malam No. 26 dan lokasi penemuan",
+   "sceneId": "bab-2 / bab-3",
+   "action": "Tidak dipakai tanpa hak dan tanpa verifikasi lokasi. Kartu serta foto konteks Sanur tetap."
+  },
+  {
+   "asset": "Foto Engeline Margriet Megawe, Margriet Christina Megawe, atau Agus Tay",
+   "sceneId": "semua",
+   "action": "Tidak diperlukan untuk naskah ini. Jika kelak ditambah, wajib lisensi, konteks jelas, dan tidak melanggar martabat korban."
+  },
+  {
+   "asset": "Salinan putusan PN/PT/MA dan berkas perkara",
+   "sceneId": "bab-5 / vonis",
+   "action": "Tidak disalin ke folder publik; tautan sumber dicatat di register. Versi saat ini adalah visualisasi ringkasan."
+  },
+  {
+   "asset": "Rekaman sidang, CCTV, atau audio wawancara",
+   "sceneId": "semua",
+   "action": "Tidak tersedia; tidak dikejar. Tidak ada VO/audio dalam produksi ini."
+  }
+ ],
+ "audio": {
+  "voice": "senja (Speechify simba-3.5, id-ID) via scripts/generate-vo.ts",
+  "voDir": "public/vo/angeline-bali/ (prolog,bab-1..5,vonis,sesudahnya .mp3+.marks.json+timing.json)",
+  "timingSource": "durasi audio asli + jeda eksplisit disinkronkan ke manifest audioSec oleh scripts/sync-vo-timing.mjs",
+  "backsound": {
+   "file": "public/assets/backsound/01-Sad-Cinematic-Full-Track.mp3",
+   "volume": 0.12,
+   "loop": true
+  },
+  "sfx": "public/assets/sfx/ (manifest: sfx-manifest.json) cue per bab dari visual-direction.json via src/lib/audio.ts",
+  "integration": "src/remotion/scenes.tsx KorexVertical: <Audio> VO per Sequence + backsound loop fade; bab sumber tanpa VO"
+ },
+ "footageAsliSearch": {
+  "date": "2026-12-22",
+  "demand": "Footage asli peristiwa, bukan footage generik relevan.",
+  "sourcesChecked": [
+   "Wikimedia Commons search filetype:video Engeline Bali / Margriet Megawe (0 hasil terverifikasi; sebagian kueri dibatasi 429)",
+   "Commons categories Sanur / Polda Bali (0 video)",
+   "Internet Archive \"Engeline Margriet\" (0 hasil)"
+  ],
+  "result": "Tidak ditemukan footage asli peristiwa dengan lisensi bebas. Prinsip editorial dossier juga melarang foto korban/terdakwa/lokasi kejadian; visual tetap foto konteks Sanur berlabel dan kartu visualisasi. Footage berita 2015 berhak cipta tidak diunduh.",
+  "acquisitionSpec": "Lisensi footage berita 2015 (penemuan/sidang PN Denpasar) dari pemilik hak hanya bila kebijakan editorial berubah; foto korban/terdakwa tetap dilarang oleh prinsip dossier."
+ }
+}

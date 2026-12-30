@@ -1,0 +1,79 @@
+{
+ "slug": "ed-gein-plainfield",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"2 korban terkonfirmasi pengadilan. Rumah Ed Gein di Plainfield, Wisconsin, menyimpan lebih dari itu pada 1957 — dan tiga...\"",
+   "expectedFile": "footage/ed-gein-plainfield/prolog.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HILANGNYA BERNICE WORDEN — Jejak terakhir di toko.",
+   "description": "Footage bab: Jejak terakhir di toko. (16 November 1957). Narasi: Bernice Worden, pemilik toko perkakas Plainfield, hilang pada pagi 16 November 1957. Jejak terakhirnya mengarah kepada Ed Gein, pelanggan yang dikenal warga. Po...",
+   "expectedFile": "footage/ed-gein-plainfield/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA KORBAN TERKONFIRMASI — Pengadilan menetapkan dua.",
+   "description": "Footage bab: Pengadilan menetapkan dua. (Mary Hogan 1954). Narasi: Pengadilan mengonfirmasi dua korban pembunuhan Gein: Mary Hogan (hilang 1954) dan Bernice Worden (1957). Bukti dari rumahnya menguatkan penetapan tersebut di mu...",
+   "expectedFile": "footage/ed-gein-plainfield/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TIDAK KOMPETEN DIADILI — Institusi, bukan penjara.",
+   "description": "Footage bab: Institusi, bukan penjara. (1958). Narasi: Pada 1958 pengadilan menyatakan Gein tidak kompeten untuk diadili atas pembunuhan tersebut. Ia dipindahkan ke institusi kejiwaan negara bagian Wisconsin. Ia men...",
+   "expectedFile": "footage/ed-gein-plainfield/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TIGA FILM DARI SATU RUMAH — Warisan horor Amerika.",
+   "description": "Footage bab: Warisan horor Amerika. (1960–1991). Narasi: Psycho karya Alfred Hitchcock (1960) terinspirasi dari kasus Gein. The Texas Chain Saw Massacre (1974) dan The Silence of the Lambs (1991) juga berakar padanya....",
+   "expectedFile": "footage/ed-gein-plainfield/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua vonis, tiga film legendaris.",
+   "description": "Footage penutup jawaban: Pengadilan mengonfirmasi dua korban dan menyatakan Gein tidak kompeten diadili. Rumah Plainfield itu kini hidup abadi sebagai asal-usul horo...",
+   "expectedFile": "footage/ed-gein-plainfield/vonis.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wafat di institusi 1984.",
+   "description": "Footage sesudahnya: Gein wafat karena gagal pernapasan di Mendota Mental Health Institute pada 1984. Makamnya di Plainfield kerap menjadi tujuan wisata gelap ya...",
+   "expectedFile": "footage/ed-gein-plainfield/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/ed-gein-plainfield/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

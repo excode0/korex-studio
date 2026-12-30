@@ -1,0 +1,88 @@
+{
+ "slug": "golden-state-killer",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Selama 44 tahun California diburu bayangan berbalaclava. Pelakunya adalah mantan polisi. Ia ditangkap bukan oleh saksi —...\"",
+   "expectedFile": "footage/golden-state-killer/prolog.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SERANGAN PERTAMA — Sacramento dalam ketakutan.",
+   "description": "Footage bab: Sacramento dalam ketakutan. (18 Juni 1976). Narasi: 18 Juni 1976, perempuan Sacramento mulai diserang pemerkosa bertopeng ski di rumahnya sendiri. Ia dikenal sebagai East Area Rapist — menelepon korban lagi sesud...",
+   "expectedFile": "footage/golden-state-killer/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JADI PEMBUNUH — Original Night Stalker.",
+   "description": "Footage bab: Original Night Stalker. (1979 – 1986). Narasi: 1979–1986 kejahatan berubah: pasangan dibunuh di rumahnya — Goleta, Ventura, Orange County. Modus memakai balaclava, sepatu besar, dan ransel berisi ikatan. 13 ...",
+   "expectedFile": "footage/golden-state-killer/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DINGIN 32 TAHUN — Kasus membeku.",
+   "description": "Footage bab: Kasus membeku. (1986 – 2018). Narasi: 1986 kejahatan berhenti tiba-tiba. Kasus menjadi ‘dingin’ selama 32 tahun. DeAngelo hidup sebagai pensiunan mekanik truk di Citrus Heights. Tidak ada saksi yang...",
+   "expectedFile": "footage/golden-state-killer/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DNA KELUARGA — Kerabat jauh menyerahkan nama.",
+   "description": "Footage bab: Kerabat jauh menyerahkan nama. (24 April 2018). Narasi: Penyidik mengunggah DNA TKP ke basis data genealogi publik GEDmatch. Cocokan kerabat jauh membuka silsilah keluarga — mengarah ke satu pohon keluarga: DeAngelo....",
+   "expectedFile": "footage/golden-state-killer/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MENGAKU — 11 seumur hidup.",
+   "description": "Footage bab: 11 seumur hidup. (Juni 2020). Narasi: DeAngelo mengaku bersalah atas 13 pembunuhan dalam plea 2020. Hakim menjatuhkan 11 seumur hidup berturut-turut di California tanpa parole (plus satu vonis Orego...",
+   "expectedFile": "footage/golden-state-killer/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 11 seumur hidup tanpa parole.",
+   "description": "Footage penutup jawaban: Joseph DeAngelo mengaku bersalah atas 13 pembunuhan (2020). Ia divonis 11 seumur hidup berturut-turut di California tanpa kemungkinan parole...",
+   "expectedFile": "footage/golden-state-killer/vonis.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — DNA tidak lupa.",
+   "description": "Footage sesudahnya: Penyidik di AS dan Eropa meniru metode silsilah DNA untuk ratusan kasus dingin lain. Para korban selamat mendirikan jaringan pendukung Golde...",
+   "expectedFile": "footage/golden-state-killer/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/golden-state-killer/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

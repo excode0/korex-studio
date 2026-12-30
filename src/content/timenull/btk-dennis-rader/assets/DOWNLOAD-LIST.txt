@@ -1,0 +1,66 @@
+DOWNLOAD LIST — btk-dennis-rader (channel timenull)
+Judul: BTK — ‘Bind Them, Torture Them, Kill Them’
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Dennis Rader, Wichita, Kansas, Sedgwick County, BTK
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Selama 31 tahun Wichita takut pada tanda ‘BTK’. Pembunuhnya bermain kucing-kucingan dengan polisi — sampai satu disket menyerahkan namanya s
+     Isi narasi:  BTK — ‘Bind Them, Torture Them, Kill Them’
+     Sumber ditemukan sebelumnya (authentic): archive.org:Golf_Wichita_-_Dethatching — Golf Wichita - Dethatching
+       -> https://archive.org/download/Golf_Wichita_-_Dethatching/Golf_Wichita_-_Dethatching.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu keluarga lenyap.
+     Isi narasi:  15 Januari 1974, empat anggota keluarga Otero dibunuh di rumah mereka di Wichita. Pelaku meninggalkan surat ke surat kabar menandatangani ‘BTK’ — Bind, Torture,
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sepuluh korban, nol tersangka.
+     Isi narasi:  Tujuh korban lagi menyusul hingga 1991 — total 10 pembunuhan Rader menurut pengakuannya. Ia menahan diri sesudahnya; Wichita perlahan bernapas. Rader menjadi wa
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Polisi dijawab tantangan.
+     Isi narasi:  2004 surat BTK muncul lagi. Rader mengirim puisi, boneka berikat, dan disket ke stasiun televisi. Ia bertanya ke polisi: apakah disket bisa dilacak? Polisi meya
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Nama di dalam file.
+     Isi narasi:  Isi disket memuat data tersembunyi: nama ‘Dennis’ dan sebagai penulis file, ‘Christ Lutheran Church’. FBI menelusuri gereja itu — pendeta dan pemimpin dewan: De
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: 10 seumur hidup.
+     Isi narasi:  Rader mengaku 10 pembunuhan di pengadilan dan meminta maaf — tanpa menangis. Hakim menjatuhkan 10 seumur hidup berturut-turut, minimum 175 tahun. Ia tidak akan 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 10 seumur hidup berturut-turut.
+     Isi narasi:  Dennis Rader mengaku membunuh 10 orang (1974–1991) dan divonis 10 seumur hidup berturut-turut (2005). Penangkapannya berawal dari metadata disket yang ia kirim 
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Wichita bernapas.
+     Isi narasi:  Keluarga korban mendirikan penanda peringatan untuk ke-10 korban Rader. Kasus ini menjadi studi forensik digital: metadata membunuh pelaku paling hati-hati seka
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

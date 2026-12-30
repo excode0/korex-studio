@@ -1,0 +1,68 @@
+DOWNLOAD LIST — bjorka-hacker (channel timenull)
+Judul: Bjorka — Nama yang Menghantui Server Negara
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Bjorka, Darknet, Ministry of Communication and Informatics (Indonesia), Personal Data Protection Law (Indonesia), Bjorka
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Data diduga jutaan warga muncul di forum gelap. Di tanda-tanganinya tertulis satu nama: Bjorka. Negara bergerak — tetapi siapa di balik nama
+     Isi narasi:  Bjorka — Nama yang Menghantui Server Negara
+     Sumber ditemukan sebelumnya (authentic): File:Anleitung- Der Einstieg ins Darknet mit dem Tor Browser.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/6/61/Anleitung-_Der_Einstieg_ins_Darknet_mit_dem_Tor_Browser.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bjorka mengetik.
+     Isi narasi:  Maret 2022. Akun Bjorka muncul di forum gelap menjual data yang diklaim dari Indonesia. Pemerintah awalnya meremehkan — lalu kebocoran berikutnya membuktikan se
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: 279 juta baris.
+     Isi narasi:  September 2022, Bjorka mengklaim menjual 105 juta data penduduk yang disebut berasal dari KPU. KPU menyatakan data yang beredar bukan data mutakhir mereka — ver
+     Sumber ditemukan sebelumnya (authentic): File:Anonymous Torrenting With I2P (usage of darknet I2Psnark).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/7/7b/Anonymous_Torrenting_With_I2P_%28usage_of_darknet_I2Psnark%29.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: MAH diamankan.
+     Isi narasi:  Pemerintah mengumumkan penangkapan tersangka berinisial MAH di Jawa. Tersangka membantah menjadi Bjorka; ia disebut pengelola kanal. Apakah ini Bjorka sesungguh
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Aturan lahir di tengah krisis.
+     Isi narasi:  DPR mengesahkan UU Pelindungan Data Pribadi (UU 27/2022). Sanksi pidana kebocoran data diatur untuk pertama kalinya secara komprehensif. Bjorka makin jarang mun
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Nama yang belum tertangkap final.
+     Isi narasi:  Serangan siber ke Pusat Data Nasional (2024) membuat nama Bjorka kembali disalahkan publik. Pemerintah tidak mengonfirmasi keterkaitannya dengan kejadian itu. K
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Belum ada vonis Bjorka.
+     Isi narasi:  Hingga kini tidak ada putusan inkrah yang menetapkan identitas ‘Bjorka’ secara final. Tersangka berinisial MAH yang diumumkan pemerintah (2022) membantah menjad
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Server aman?
+     Isi narasi:  Kebocoran data memaksa revisi keamanan siber instansi pemerintah secara bertahap. Sanksi UU PDP mulai ditegakkan terhadap pengendali data yang lalai. Selama dat
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

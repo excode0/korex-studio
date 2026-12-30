@@ -1,0 +1,166 @@
+{
+ "slug": "jack-the-ripper",
+ "channel": "timenull",
+ "version": "direction-1.0-mass150",
+ "note": "Storyboard per bab di manifest-visual.json (director) + arahan di story.md. SVG bespoke per konten di component/svg-animation.tsx.",
+ "scenes": [
+  {
+   "id": "prolog",
+   "director": {
+    "objective": "Menegakkan pertanyaan pembuka cerita.",
+    "subject": "Jack the Ripper — Whitechapel 1888 & Misteri Abadi",
+    "action": "Panggung malam perlahan mendekat (slow push)",
+    "emotion": "Misteri",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "motion-graphic",
+    "motionEvents": [
+     "slow-push"
+    ],
+    "transitionIn": "fade-from-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-1",
+   "director": {
+    "objective": "Whitechapel berdarah.",
+    "subject": "Whitechapel, London Timur",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "cinematic-wide",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-2",
+   "director": {
+    "objective": "Dua dalam satu malam.",
+    "subject": "evidence",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "split-evidence",
+    "camera": "static",
+    "medium": "motion-graphic",
+    "motionEvents": [
+     "scene-progress"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-3",
+   "director": {
+    "objective": "Korban terakhir kanonis.",
+    "subject": "Daftar kanonis polisi",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-4",
+   "director": {
+    "objective": "Ratusan nama, nol vonis.",
+    "subject": "Aaron Kosminski",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "archival-sequence",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-5",
+   "director": {
+    "objective": "Misteri abadi Whitechapel.",
+    "subject": "Whitechapel, London Timur",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "vonis",
+   "director": {
+    "objective": "Menyampaikan putusan pengadilan sesuai atribusi putusannya.",
+    "subject": "Tidak ada vonis dalam 137 tahun.",
+    "action": "Tipografi vonis besar dengan stempel PUTUSAN",
+    "emotion": "Formal dan final",
+    "composition": "typography",
+    "camera": "static",
+    "medium": "typography",
+    "motionEvents": [
+     "verdict-stamp"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "sesudahnya",
+   "director": {
+    "objective": "Namanya tetap perempuan-perempuan itu.",
+    "subject": "Whitechapel, London Timur",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "fade-to-black"
+   }
+  },
+  {
+   "id": "sumber",
+   "director": {
+    "objective": "Menutup video dengan sumber yang bisa diverifikasi pembaca.",
+    "subject": "Daftar sumber bacaan",
+    "action": "Daftar sumber muncul berurutan di atas arsip",
+    "emotion": "Transparan dan dapat diperiksa",
+    "composition": "typography",
+    "camera": "static",
+    "medium": "typography",
+    "motionEvents": [
+     "source-list-stagger"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "fade-to-black"
+   }
+  }
+ ]
+}

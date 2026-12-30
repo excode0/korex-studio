@@ -1,0 +1,79 @@
+{
+ "slug": "pedro-lopez-monster-andes",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"300+ klaim, 3 vonis. Pedro López mengaku membunuh ratusan anak di Andes — pengadilan hanya membuktikan tiga. Nasib akhir...\"",
+   "expectedFile": "footage/pedro-lopez-monster-andes/prolog.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENGAKU 300 LEBIH — Angka yang meledak.",
+   "description": "Footage bab: Angka yang meledak. (Interogasi 1980-an). Narasi: Setelah ditangkap di Ekuador pada 1980, López mengaku membunuh ratusan anak di Kolombia dan Ekuador. Angka klaimnya melampaui 300 nama dalam pengakuan kepada pe...",
+   "expectedFile": "footage/pedro-lopez-monster-andes/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HANYA TIGA TERBUKTI — Satu dakwaan terpadu.",
+   "description": "Footage bab: Satu dakwaan terpadu. (Vonis Ekuador 1981). Narasi: Pengadilan Ekuador hanya memvonisnya atas tiga pembunuhan dalam dakwaan gabungan. Hukuman maksimal Ekuador saat itu membatasinya pada 16 tahun penjara. Sebagian...",
+   "expectedFile": "footage/pedro-lopez-monster-andes/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BEBAS BERSYARAT 1994 — Lalu lenyap dari catatan.",
+   "description": "Footage bab: Lalu lenyap dari catatan. (Diserahkan ke Kolombia). Narasi: Setelah menjalani hukumannya, López dibebaskan bersyarat pada 1994. Ia diserahkan ke Kolombia atas dakwaan lama di sana. Otoritas Kolombia kemudian membebaskann...",
+   "expectedFile": "footage/pedro-lopez-monster-andes/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NASIB AKHIR TAK DIKETAHUI — Tidak ada catatan resmi lanjutan.",
+   "description": "Footage bab: Tidak ada catatan resmi lanjutan. (Setelah 1994). Narasi: Tidak ada catatan resmi publik yang meyakinkan tentang nasib López sesudah 1994. Angka 300+ tetap menjadi klaim pengakuan, bukan vonis pengadilan. Kasusnya menj...",
+   "expectedFile": "footage/pedro-lopez-monster-andes/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 300 klaim, 3 vonis.",
+   "description": "Footage penutup jawaban: Pengadilan Ekuador hanya membuktikan tiga pembunuhan pada 1981. Pengakuan ratusan korban tidak pernah terverifikasi pengadilan secara utuh....",
+   "expectedFile": "footage/pedro-lopez-monster-andes/vonis.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka yang harus dibaca hati-hati.",
+   "description": "Footage sesudahnya: Nama López kini menjadi contoh studi pengakuan ekstrem dan batas verifikasinya. Setiap penyebutan angkanya wajib menyertakan label klaim ver...",
+   "expectedFile": "footage/pedro-lopez-monster-andes/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/pedro-lopez-monster-andes/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

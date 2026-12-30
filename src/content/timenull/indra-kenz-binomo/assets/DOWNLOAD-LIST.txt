@@ -1,0 +1,64 @@
+DOWNLOAD LIST — indra-kenz-binomo (channel timenull)
+Judul: Indra Kenz — Raja Investasi yang Menghisap 83.000 Orang
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Indra Kenz, Tangerang, Binomo, Indra Kenz
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ia memamerkan supercar sambil menjanjikan kaya dari ponsel. 83.000 orang menaruh uangnya — lalu ‘raja investasi’ itu ditangkap.
+     Isi narasi:  Indra Kenz — Raja Investasi yang Menghisap 83.000 Orang
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kaya dari layar ponsel.
+     Isi narasi:  Indra Kenz memamerkan mobil mewah dan jet pribadi sambil mengajak publik ‘trading santai’. Ia adalah afiliator Binomo — platform yang kemudian dinyatakan Polri 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Raja itu ditahan.
+     Isi narasi:  Februari 2022, Bareskrim menetapkan Indra tersangka penipuan & pencucian uang. Ia memamerkan permohonan maaf dan klarifikasi di media sosial. Lalu ia mengenakan
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Bugatti disita.
+     Isi narasi:  Penyidik menyita supercar, jam tangan mewah, dan rekening miliaran rupiah. Korban melapor mencapai puluhan ribu orang menurut dakwaan. Nilai kerugian korban dit
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Vonis di Tangerang.
+     Isi narasi:  PN Tangerang memvonis Indra Kenz 10 tahun penjara. Ia dinyatakan bersalah penipuan investasi dan pencucian uang. Vonis itu dikuatkan di tingkat banding/kasasi.
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Afiliator lain berhati-hati.
+     Isi narasi:  Sejumlah promotor investasi bodong lain ditangkap setelah kasus ini. Bappebti & Kominfo memperketat blokir platform ilegal. ‘Sultan’ kini menjadi kata yang dihi
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Indra Kenz: 10 tahun.
+     Isi narasi:  PN Tangerang memvonis Indra Kesuma 10 tahun penjara (2022). Ia terbukti melakukan penipuan investasi dan pencucian uang terkait Binomo. Aset senilai puluhan mil
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 83.000 orang menunggu.
+     Isi narasi:  Sebagian korban memperoleh kembali dananya lewat lelang aset; prosesnya bertahun-tahun. Regulator memperketat iklan keuangan di media sosial pasca-kasus ini. Pe
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,64 @@
+DOWNLOAD LIST — natalee-holloway (channel timenull)
+Judul: Natalee Holloway — Malam Terakhir di Aruba
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Natalee Holloway, Joran van der Sloot, Oranjestad, Aruba, Alabama, Natalee Holloway
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pelajar 18 tahun itu naik mobil bersama tiga pemuda asing di Aruba. Fajar datang — Natalee tidak pernah kembali.
+     Isi narasi:  Natalee Holloway — Malam Terakhir di Aruba
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Naik mobil yang salah.
+     Isi narasi:  Dini hari 30 Mei 2005, Natalee Holloway (18) terlihat naik mobil bersama Joran van der Sloot dan dua pemuda Aruba. Ia tidak pernah kembali ke hotelnya di Oranje
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lalu dibebaskan.
+     Isi narasi:  Tiga pemuda ditangkap dan diinterogasi berbulan-bulan. Van der Sloot akhirnya dibebaskan 2007 karena bukti dianggap kurang oleh pengadilan Aruba. Tidak ada jasa
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Peru: Flores dibunuh.
+     Isi narasi:  31 Mei 2010 — lima tahun sesudah Holloway hilang — Stephany Flores ditemukan tewas di kamar hotel Lima. Lima hari kemudian van der Sloot ditangkap di Chili. Ia 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Vonis Peru.
+     Isi narasi:  Pengadilan Lima menjatuhkan 28 tahun penjara kepada van der Sloot atas Flores. Ia tetap membantah soal Holloway selama bertahun-tahun dalam penjara. Hukum Peru 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: ‘Saya membunuh Natalee’.
+     Isi narasi:  Di sidang federal Alabama terkait pemerasan keluarga Holloway, van der Sloot mengakui membunuh Natalee. Jaksa AS menyebut pengakuan itu dalam proses ekstradisi 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Divonis membunuh Flores. Holloway: mengaku, belum divonis.
+     Isi narasi:  Joran van der Sloot divonis 28 tahun di Peru (2010) atas pembunuhan Stephany Flores. Pada 2023 ia mengaku membunuh Natalee Holloway di sidang AS — pengakuan, bu
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Aruba yang menunggu.
+     Isi narasi:  Keluarga Holloway menerima pengakuan 2023 sebagai jawaban, meski bukan putusan pengadilan. Van der Sloot menjalani hukuman Peru lalu penjara AS dalam perkara ek
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

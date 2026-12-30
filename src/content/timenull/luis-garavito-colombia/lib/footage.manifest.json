@@ -1,0 +1,79 @@
+{
+ "slug": "luis-garavito-colombia",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"138 dakwaan pembunuhan. Luis Garavito membunuh anak laki-laki Kolombia pada 1992–99 — pengadilan Kolombia memvonisnya pa...\"",
+   "expectedFile": "footage/luis-garavito-colombia/prolog.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERBURU ANAK KOLOMBIA — Modus pedagang keliling.",
+   "description": "Footage bab: Modus pedagang keliling. (1992–1999). Narasi: Garavito menyasar anak laki-laki Kolombia dengan menyamar sebagai pedagang dan pengemis baik hati. Anak-anak itu dibunuh di lokasi-lokasi terpencil setelah diba...",
+   "expectedFile": "footage/luis-garavito-colombia/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ANAK YANG LOLOS — Laporan menjadi kunci.",
+   "description": "Footage bab: Laporan menjadi kunci. (April 1999). Narasi: Pada April 1999 seorang anak berhasil melarikan diri dari Garavito dan melapor. Laporan itu mengarah pada penangkapannya di Villavicencio. Penggeledahan menemuk...",
+   "expectedFile": "footage/luis-garavito-colombia/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 138 DAKWAAN — Vonnis Kolombia.",
+   "description": "Footage bab: Vonnis Kolombia. (Oktober 2000). Narasi: Pada Oktober 2000 pengadilan Kolombia memvonis Garavito atas 138 dakwaan pembunuhan. Hukuman kumulatifnya melebihi seribu tahun sebelum dibatasi hukum Kolombia....",
+   "expectedFile": "footage/luis-garavito-colombia/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2023 — Di penjara Kolombia.",
+   "description": "Footage bab: Di penjara Kolombia. (12 Oktober 2023). Narasi: Luis Garavito wafat di penjara Kolombia pada 12 Oktober 2023. Ia menjalani lebih dari dua dekade hukuman kumulatifnya. Kasusnya tetap menjadi rujukan perlindung...",
+   "expectedFile": "footage/luis-garavito-colombia/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 138 dakwaan, satu vonis raksasa.",
+   "description": "Footage penutup jawaban: Pengadilan Kolombia membuktikan 138 dakwaan pembunuhan pada 2000. Garavito wafat di penjara pada 2023 setelah dua dekade menjalani hukumanny...",
+   "expectedFile": "footage/luis-garavito-colombia/vonis.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perlindungan anak Kolombia diperketat.",
+   "description": "Footage sesudahnya: Kasus Garavito memicu reformasi pencatatan anak hilang dan pengawasan Kolombia. Nama korbannya kini tercatat permanen dalam arsip pengadilan...",
+   "expectedFile": "footage/luis-garavito-colombia/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/luis-garavito-colombia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

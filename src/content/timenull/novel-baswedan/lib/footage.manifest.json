@@ -1,0 +1,88 @@
+{
+ "slug": "novel-baswedan",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pukul 05.45 sepulang subuh, air keras menyambar wajah seorang penyidik KPK. Mata kirinya nyaris buta. Tersangkanya terta...\"",
+   "expectedFile": "footage/novel-baswedan/prolog.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SUBUH ITU — Air keras menyambar.",
+   "description": "Footage bab: Air keras menyambar. (11 April 2017 · 05.45). Narasi: 11 April 2017, pukul 05.45. Novel Baswedan pulang dari masjid dekat rumahnya di Kelapa Gading. Dua orang bermotor menyiramkan air keras ke wajahnya dan kabur. N...",
+   "expectedFile": "footage/novel-baswedan/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SINGAPURA — Berobat sejauh mata.",
+   "description": "Footage bab: Berobat sejauh mata. (Mei 2017). Narasi: Novel diterbangkan ke Singapura untuk perawatan mata mendesak. Mata kirinya mengalami kerusakan berat menurut tim dokter. Publik bertanya: siapa yang ingin peny...",
+   "expectedFile": "footage/novel-baswedan/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA TAHUN GELAP — Pemburu tanpa wajah.",
+   "description": "Footage bab: Pemburu tanpa wajah. (2017 – 2019). Narasi: Dua tahun polisi memburu pelaku. Nama-nama anggota Polri disebut dalam spekulasi publik. Novel menuduh penyerangan terkait kasus-kasus besar yang ia tangani — t...",
+   "expectedFile": "footage/novel-baswedan/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 2 TAHUN — Vonis yang menghebohkan.",
+   "description": "Footage bab: Vonis yang menghebohkan. (Februari 2020). Narasi: Ronny Bugis dan Rahmat Kadir divonis masing-masing 2 tahun oleh PN Jakarta Utara. Tuntutan jaksa hanya 1 tahun — jauh di bawah luka permanen korban. Komisi III ...",
+   "expectedFile": "footage/novel-baswedan/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · PEMESAN? — Yang belum diadili.",
+   "description": "Footage bab: Yang belum diadili. (2020 – kini). Narasi: Novel kemudian menjadi ASN di BIN dan tetap bersuara untuk KPK. Siapa pemesan penyerangan ini tidak pernah masuk berkas pengadilan. Setiap kasus penyidik KPK di...",
+   "expectedFile": "footage/novel-baswedan/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pelaku lapangan: 2 tahun.",
+   "description": "Footage penutup jawaban: Ronny Bugis & Rahmat Kadir divonis masing-masing 2 tahun penjara (PN Jakarta Utara, 2020). Tuntutan jaksa yang hanya 1 tahun mendapat kritik...",
+   "expectedFile": "footage/novel-baswedan/vonis.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mata kiri Novel.",
+   "description": "Footage sesudahnya: Novel Baswedan pulih sebagian besar setelah operasi di Singapura dan Jakarta. Ia melanjutkan pengabdian di BIN dan tetap vokal soal pemberan...",
+   "expectedFile": "footage/novel-baswedan/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/novel-baswedan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

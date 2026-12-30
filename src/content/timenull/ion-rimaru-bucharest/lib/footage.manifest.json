@@ -1,0 +1,79 @@
+{
+ "slug": "ion-rimaru-bucharest",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"4 perempuan Bucharest 1970. Ion Rimaru meneror perempuan Bucharest selama setahun sebelum ditangkap dan dieksekusi pada ...\"",
+   "expectedFile": "footage/ion-rimaru-bucharest/prolog.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TEROR MALAM BUCHAREST — Perempuan sendirian.",
+   "description": "Footage bab: Perempuan sendirian. (1970–1971). Narasi: Perempuan-perempuan yang berjalan sendirian malam hari diserang dan dibunuh secara berurutan di Bucharest. Empat korban meninggal dalam rentang kira-kira setahu...",
+   "expectedFile": "footage/ion-rimaru-bucharest/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN TERAKHIR BERTAHAN — Rimaru terlacak.",
+   "description": "Footage bab: Rimaru terlacak. (Keterangan saksi korban). Narasi: Perempuan korban terakhir Rimaru berhasil bertahan hidup dan memberikan keterangan berharga kepada polisi Bucharest. Keterangannya mengarah langsung pada penang...",
+   "expectedFile": "footage/ion-rimaru-bucharest/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI DIJATUHKAN — Empat dakwaan terbukti.",
+   "description": "Footage bab: Empat dakwaan terbukti. (Pengadilan Rumania). Narasi: Pengadilan Rumania memvonis Rimaru bersalah atas keempat pembunuhan perempuan Bucharest tersebut. Hukuman mati dijatuhkan kepadanya menurut putusan pengadilan R...",
+   "expectedFile": "footage/ion-rimaru-bucharest/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 1971 — Regu tembak Rumania.",
+   "description": "Footage bab: Regu tembak Rumania. (23 Oktober 1971). Narasi: Ion Rimaru dieksekusi regu tembak oleh negara Rumania pada Oktober 1971 sesudah vonis matinya. Ia berusia 25 tahun setelah satu setengah tahun teror malamnya di...",
+   "expectedFile": "footage/ion-rimaru-bucharest/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 4 vonis dari keterangan satu korban selamat.",
+   "description": "Footage penutup jawaban: Pengadilan Rumania memvonis empat pembunuhan perempuan Bucharest dengan hukuman mati pada 1971. Eksekusi regu tembak Oktober 1971 menutup te...",
+   "expectedFile": "footage/ion-rimaru-bucharest/vonis.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bucharest mengingat jalanan malamnya.",
+   "description": "Footage sesudahnya: Julukan Vampir Bucharest melekat pada Rimaru dalam sejarah kriminal Rumania selamanya. Empat perempuan korban itu kini tercatat dalam arsip ...",
+   "expectedFile": "footage/ion-rimaru-bucharest/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/ion-rimaru-bucharest/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

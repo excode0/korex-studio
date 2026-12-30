@@ -1,0 +1,79 @@
+{
+ "slug": "carl-panzram-penjara",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"21 pembunuhan diakui. Carl Panzram menulis pengakuannya dari penjara — Amerika mengantungnya pada 1930....\"",
+   "expectedFile": "footage/carl-panzram-penjara/prolog.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PENJAHAT BERULANG — Hidup di dalam keluar penjara.",
+   "description": "Footage bab: Hidup di dalam keluar penjara. (Awal abad ke-20). Narasi: Panzram menjalani hidup berulang keluar-masuk penjara sejak remaja di Minnesota. Ia mengaku melakukan perampokan, pemerkosaan, dan pembunuhan di banyak negara b...",
+   "expectedFile": "footage/carl-panzram-penjara/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENULIS DARI SEL — Pengakuan blak-blakan.",
+   "description": "Footage bab: Pengakuan blak-blakan. (Leavenworth). Narasi: Di Penjara Federal Leavenworth Panzram menulis autobiografi pengakuannya untuk penjaga Henry Lesser. Naskah itu mendokumentasikan pengakuan 21 pembunuhan dengan...",
+   "expectedFile": "footage/carl-panzram-penjara/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI PENJAGA — Pembunuhan sipir.",
+   "description": "Footage bab: Pembunuhan sipir. (1929–1930). Narasi: Panzram dihukum mati atas pembunuhan seorang penjaga penjara pada 1929. Vonis pengadilan itu lebih sempit daripada klaim autobiografinya yang luas. Ia menjalani...",
+   "expectedFile": "footage/carl-panzram-penjara/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG 1930 — Leavenworth federal.",
+   "description": "Footage bab: Leavenworth federal. (5 September 1930). Narasi: Carl Panzram digantung di Penjara Federal Leavenworth pada 5 September 1930. Ia berusia 39 tahun membawa naskah pengakuan yang melebihi vonis pengadilannya. Pem...",
+   "expectedFile": "footage/carl-panzram-penjara/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 21 diakui, satu vonis mati.",
+   "description": "Footage penutup jawaban: Pengadilan hanya memvonis pembunuhan penjaga untuk eksekusinya. Klaim autobiografinya tetap berlabel pengakuan....",
+   "expectedFile": "footage/carl-panzram-penjara/vonis.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Naskah dari sel yang abadi.",
+   "description": "Footage sesudahnya: Autobiografi Panzram kini dibaca sebagai dokumen kriminologi historis. Leavenworth mengingatnya sebagai narator kejahatannya sendiri....",
+   "expectedFile": "footage/carl-panzram-penjara/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/carl-panzram-penjara/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

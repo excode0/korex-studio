@@ -1,0 +1,79 @@
+{
+ "slug": "allan-legere-new-brunswick",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"4 korban New Brunswick. Allan Legere membunuh empat orang di New Brunswick antara 1989 dan 1990 sebelum wafat dipenjara ...\"",
+   "expectedFile": "footage/allan-legere-new-brunswick/prolog.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · EMPAT KORBAN SETAHUN — New Brunswick timur.",
+   "description": "Footage bab: New Brunswick timur. (1989–1990). Narasi: Empat orang dibunuh di New Brunswick antara November 1989 dan November 1990 dalam rangkaian pembunuhan yang mengguncang Kanada timur itu. Korban-korbannya terma...",
+   "expectedFile": "footage/allan-legere-new-brunswick/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BURU MANUSIA HUTAN TIMUR — Legere melarikan diri.",
+   "description": "Footage bab: Legere melarikan diri. (Perburuan 1990). Narasi: Legere sempat melarikan diri dari tahanan awalnya dan bersembunyi berbulan-bulan di hutan-hutan New Brunswick yang luas itu. Perburuan besar-besaran kepolisian ...",
+   "expectedFile": "footage/allan-legere-new-brunswick/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERBAHAYA SEumur HIDUP — Empat dakwaan terbukti.",
+   "description": "Footage bab: Empat dakwaan terbukti. (Vonis Kanada 1991). Narasi: Pengadilan Kanada memvonis Legere bersalah atas keempat pembunuhan New Brunswick itu pada 1991. Status pelaku berbahaya dengan hukuman seumur hidup dijatuhkan k...",
+   "expectedFile": "footage/allan-legere-new-brunswick/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT DI PENJARA 2023 — Usia tujuh puluh enam.",
+   "description": "Footage bab: Usia tujuh puluh enam. (Agustus 2023). Narasi: Allan Legere wafat di penjara Kanada pada Agustus 2023 setelah menjalani hukuman seumur hidupnya selama lebih dari tiga dekade. Ia berusia tujuh puluh enam tahu...",
+   "expectedFile": "footage/allan-legere-new-brunswick/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 4 vonis berbahaya hingga wafatnya di penjara.",
+   "description": "Footage penutup jawaban: Pengadilan Kanada memvonis empat pembunuhan New Brunswick dengan status berbahaya seumur hidup pada 1991. Legere wafat di penjara Kanada pad...",
+   "expectedFile": "footage/allan-legere-new-brunswick/vonis.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — New Brunswick mengingat perburuannya.",
+   "description": "Footage sesudahnya: Perburuan manusia hutan Kanada timur atas Legere tetap menjadi operasi kepolisian terbesar dalam ingatan provinsi itu. Empat nama korban kin...",
+   "expectedFile": "footage/allan-legere-new-brunswick/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/allan-legere-new-brunswick/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

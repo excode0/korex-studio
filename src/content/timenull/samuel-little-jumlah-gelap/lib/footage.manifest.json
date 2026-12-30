@@ -1,0 +1,79 @@
+{
+ "slug": "samuel-little-jumlah-gelap",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"93 korban terverifikasi FBI. Samuel Little adalah pembunuh berantai paling produktif dalam sejarah AS menurut catatan fe...\"",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/prolog.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 35 TAHUN BERBURU — Korban rentan di banyak negara bagian.",
+   "description": "Footage bab: Korban rentan di banyak negara bagian. (1970–2005). Narasi: Little membunuh perempuan yang hidupnya rentan di banyak kota selama 1970 sampai 2005. Banyak kematiannya awalnya dicatat sebagai overdosis atau kecelakaan. Tan...",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DNA CALIFORNIA — Tiga vonis terkunci.",
+   "description": "Footage bab: Tiga vonis terkunci. (2018). Narasi: Pada 2018 juri California memvonis Little bersalah atas tiga pembunuhan berdasarkan bukti DNA. Vonnis itulah pijakan hukum pertamanya yang kokoh. Dari penjara i...",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MELUKIS KORBAN DARI INGATAN — 93 nama terverifikasi.",
+   "description": "Footage bab: 93 nama terverifikasi. (Pengakuan 2018–19). Narasi: Little menggambar wajah dan lokasi korban dari ingatannya untuk penyidik FBI. Sebanyak 93 korban kemudian terverifikasi oleh FBI melalui rincian tersebut. Angka...",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2020 — Di penjara California.",
+   "description": "Footage bab: Di penjara California. (30 Desember 2020). Narasi: Little wafat di penjara California pada 30 Desember 2020 dalam usia 80 tahun. Jumlah korban sesungguhnya diyakini melebihi yang terverifikasi. Banyak berkasnya ...",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 93 nama, bukan sekadar angka.",
+   "description": "Footage penutup jawaban: Verifikasi FBI atas pengakuan rinci Little mencatat 93 korban — terbanyak dalam sejarah federal. Vonnis California 2018 menjadi jangkar huku...",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/vonis.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Berkas keluarga korban lanjut.",
+   "description": "Footage sesudahnya: Penyidik terus mencocokkan sketsa Little dengan orang hilang yang belum teridentifikasi. Ingatannya yang dilukis menjadi arsip, bukan sekada...",
+   "expectedFile": "footage/samuel-little-jumlah-gelap/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/samuel-little-jumlah-gelap/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

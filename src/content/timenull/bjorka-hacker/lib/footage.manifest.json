@@ -1,0 +1,88 @@
+{
+ "slug": "bjorka-hacker",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Data diduga jutaan warga muncul di forum gelap. Di tanda-tanganinya tertulis satu nama: Bjorka. Negara bergerak — tetapi...\"",
+   "expectedFile": "footage/bjorka-hacker/prolog.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · NAMA MUNCUL — Bjorka mengetik.",
+   "description": "Footage bab: Bjorka mengetik. (Maret 2022). Narasi: Maret 2022. Akun Bjorka muncul di forum gelap menjual data yang diklaim dari Indonesia. Pemerintah awalnya meremehkan — lalu kebocoran berikutnya membuktikan se...",
+   "expectedFile": "footage/bjorka-hacker/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DATA KPU — 279 juta baris.",
+   "description": "Footage bab: 279 juta baris. (September 2022). Narasi: September 2022, Bjorka mengklaim menjual 105 juta data penduduk yang disebut berasal dari KPU. KPU menyatakan data yang beredar bukan data mutakhir mereka — ver...",
+   "expectedFile": "footage/bjorka-hacker/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP? — MAH diamankan.",
+   "description": "Footage bab: MAH diamankan. (September 2022). Narasi: Pemerintah mengumumkan penangkapan tersangka berinisial MAH di Jawa. Tersangka membantah menjadi Bjorka; ia disebut pengelola kanal. Apakah ini Bjorka sesungguh...",
+   "expectedFile": "footage/bjorka-hacker/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UU PDP — Aturan lahir di tengah krisis.",
+   "description": "Footage bab: Aturan lahir di tengah krisis. (Oktober 2022). Narasi: DPR mengesahkan UU Pelindungan Data Pribadi (UU 27/2022). Sanksi pidana kebocoran data diatur untuk pertama kalinya secara komprehensif. Bjorka makin jarang mun...",
+   "expectedFile": "footage/bjorka-hacker/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MSIH BERBURU — Nama yang belum tertangkap final.",
+   "description": "Footage bab: Nama yang belum tertangkap final. (2024 – kini). Narasi: Serangan siber ke Pusat Data Nasional (2024) membuat nama Bjorka kembali disalahkan publik. Pemerintah tidak mengonfirmasi keterkaitannya dengan kejadian itu. K...",
+   "expectedFile": "footage/bjorka-hacker/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Belum ada vonis Bjorka.",
+   "description": "Footage penutup jawaban: Hingga kini tidak ada putusan inkrah yang menetapkan identitas ‘Bjorka’ secara final. Tersangka berinisial MAH yang diumumkan pemerintah (20...",
+   "expectedFile": "footage/bjorka-hacker/vonis.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Server aman?",
+   "description": "Footage sesudahnya: Kebocoran data memaksa revisi keamanan siber instansi pemerintah secara bertahap. Sanksi UU PDP mulai ditegakkan terhadap pengendali data ya...",
+   "expectedFile": "footage/bjorka-hacker/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/bjorka-hacker/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

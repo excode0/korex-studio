@@ -1,0 +1,79 @@
+{
+ "slug": "patrice-alegre-toulouse",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"5 vonis di Toulouse. Patrice Alègre membunuh lima perempuan antara 1989 dan 1997 sebelum divonis seumur hidup pada 2003....\"",
+   "expectedFile": "footage/patrice-alegre-toulouse/prolog.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LIMA PEREMPUAN DELAPAN TAHUN — Toulouse berduka.",
+   "description": "Footage bab: Toulouse berduka. (1989–1997). Narasi: Lima perempuan dibunuh di Toulouse dan sekitarnya antara 1989 dan 1997 dalam serangan-serangan terpisah. Penyidikan awal menghubungkan pola-pola serangan yang s...",
+   "expectedFile": "footage/patrice-alegre-toulouse/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1997 — Bukti menghubungkan.",
+   "description": "Footage bab: Bukti menghubungkan. (Penyidikan menemukan Alègre). Narasi: Pada 1997 penyidik menangkap Patrice Alègre dan menghubungkannya dengan kelima pembunuhan perempuan itu. Bukti forensik dan kesaksian menjadi tulang punggung da...",
+   "expectedFile": "footage/patrice-alegre-toulouse/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LIMA VONIS 2003 — Seumur hidup minimum 22.",
+   "description": "Footage bab: Seumur hidup minimum 22. (Februari 2003). Narasi: Pada Februari 2003 pengadilan Prancis memvonis Alègre atas kelima dakwaan pembunuhan itu. Hukuman penjara seumur hidup dengan masa minimum dua puluh dua tahun d...",
+   "expectedFile": "footage/patrice-alegre-toulouse/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KONTROVERSI PROSEDURAL — Petunjuk terabaikan?",
+   "description": "Footage bab: Petunjuk terabaikan? (Skandal penyidikan Prancis). Narasi: Bertahun-tahun kemudian perdebatan muncul mengenai petunjuk awal yang tidak ditindaklanjuti sebelum penangkapan Alègre. Kritik prosedural itu ditujukan kepada p...",
+   "expectedFile": "footage/patrice-alegre-toulouse/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 5 vonis dalam skandal sistemik.",
+   "description": "Footage penutup jawaban: Pengadilan Prancis memvonis lima pembunuhan pada 2003 dengan seumur hidup minimum 22 tahun. Kontroversi petunjuk terabaikan menjadi bab pros...",
+   "expectedFile": "footage/patrice-alegre-toulouse/vonis.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Toulouse mengingat dua pelajaran.",
+   "description": "Footage sesudahnya: Vonis Alègre dan skandal penyidikannya sama-sama hidup dalam ingatan hukum Prancis. Lima perempuan itu tetap pusat moral dari seluruh berkas...",
+   "expectedFile": "footage/patrice-alegre-toulouse/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/patrice-alegre-toulouse/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

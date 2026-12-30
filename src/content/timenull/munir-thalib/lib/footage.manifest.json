@@ -1,0 +1,97 @@
+{
+ "slug": "munir-thalib",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di atas Samudra Hindia, seorang aktivis tewas keracunan arsenik. Kopi di kabin itulah buktinya....\"",
+   "expectedFile": "footage/munir-thalib/prolog.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PENERBANGAN TERAKHIR — Kopi di ketinggian.",
+   "description": "Footage bab: Kopi di ketinggian. (7 September 2004). Narasi: 7 September 2004. Munir naik Garuda GA-974 menuju Amsterdam untuk kuliah program master. Di kabin ia meminum kopi yang disajikan awak. Tak lama kemudian ia mera...",
+   "expectedFile": "footage/munir-thalib/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · AUTOPSI BELANDA — Arsenik.",
+   "description": "Footage bab: Arsenik. (September 2004). Narasi: Autopsi di Amsterdam menemukan arsenik — racun yang tidak wajar berada di tubuh manusia. Sebab kematian berubah status: dari sakit biasa menjadi pembunuhan. Pen...",
+   "expectedFile": "footage/munir-thalib/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TPFG — Nama-nama besar muncul.",
+   "description": "Footage bab: Nama-nama besar muncul. (Desember 2005). Narasi: Tim Pencari Fakta bentukan presiden menyerahkan laporan: ada dugaan keterlibatan pejabat BIN. Nama deputi Muchdi Pr disebut dalam jejak komunikasi dengan Pollyc...",
+   "expectedFile": "footage/munir-thalib/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · POLLYCARPUS — Pilot di pesawat yang sama.",
+   "description": "Footage bab: Pilot di pesawat yang sama. (2005 – 2006). Narasi: Pollycarpus, mantan pilot Garuda, terbukti ikut dalam penerbangan itu tanpa alasan sah yang jelas. Menurut dakwaan, ia mengotak-atik kursi dan minuman korban. P...",
+   "expectedFile": "footage/munir-thalib/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MUCHDI BEBAS — Satu bebas, satu misteri.",
+   "description": "Footage bab: Satu bebas, satu misteri. (2008). Narasi: Muchdi Pr diadili atas dugaan peran pemesanan — dan dibebaskan pengadilan. Vonis Pollycarpus berubah di kasasi, namun tetap pidana penjara panjang. Tidak ada vo...",
+   "expectedFile": "footage/munir-thalib/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · MASIH DIBICARAKAN — Nama itu kembali.",
+   "description": "Footage bab: Nama itu kembali. (2024 – 2025). Narasi: Dua dekade berlalu, nama-nama lama kembali muncul di pemberitaan dan debat publik. Hingga kini belum ada putusan inkrah baru soal pemesan. Kasus ini menjadi cer...",
+   "expectedFile": "footage/munir-thalib/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Eksekutor divonis. Pemesan: misteri.",
+   "description": "Footage penutup jawaban: Pollycarpus divonis penjara panjang atas pembunuhan Munir. Muchdi Pr dibebaskan oleh pengadilan. Hingga hari ini tidak ada putusan inkrah ya...",
+   "expectedFile": "footage/munir-thalib/vonis.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Belum selesai.",
+   "description": "Footage sesudahnya: Munir dikenang sebagai simbol pembela HAM Indonesia; makamnya di Malang kerap diziarahi. Keluarga dan aktivis terus menuntut pengungkapan pe...",
+   "expectedFile": "footage/munir-thalib/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/munir-thalib/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

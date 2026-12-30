@@ -1,0 +1,79 @@
+{
+ "slug": "henry-wallace-charlotte",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 Charlotte dicekik. Henry Louis Wallace membunuh perempuan-perempuan Charlotte antara 1990 dan 1994 sebelum dieksekusi ...\"",
+   "expectedFile": "footage/henry-wallace-charlotte/prolog.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEREMPUAN DICEKIK DI RUMAH — Sembilan korban diatribusikan.",
+   "description": "Footage bab: Sembilan korban diatribusikan. (1990–1994 Charlotte). Narasi: Perempuan-perempuan mulai ditemukan tewas dicekik di rumah-rumah mereka sendiri di Charlotte antara 1990 dan 1994 secara berurutan. Penyidik Charlotte menghubun...",
+   "expectedFile": "footage/henry-wallace-charlotte/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN SELAMAT MENJELASKAN — Ciri wajah diberikan.",
+   "description": "Footage bab: Ciri wajah diberikan. (1994 penangkapan). Narasi: Seorang perempuan korban Wallace berhasil bertahan hidup dan memberikan ciri-ciri wajah pelakunya kepada polisi Charlotte pada 1994. Keterangannya mengarah pada...",
+   "expectedFile": "footage/henry-wallace-charlotte/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI TIGA KORBAN — Banding tiga dekade.",
+   "description": "Footage bab: Banding tiga dekade. (Pengadilan Carolina Utara). Narasi: Pengadilan Carolina Utara memvonis Wallace hukuman mati atas tiga pembunuhan yang diajukan jaksa kepadanya secara resmi. Proses banding hukumannya berlangsung t...",
+   "expectedFile": "footage/henry-wallace-charlotte/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 2025 — Suntik mati Carolina Utara.",
+   "description": "Footage bab: Suntik mati Carolina Utara. (Oktober 2025). Narasi: Henry Louis Wallace dieksekusi suntik mati oleh negara bagian Carolina Utara pada Oktober 2025 setelah banding panjangnya berakhir. Ia berusia 60 tahun setelah ...",
+   "expectedFile": "footage/henry-wallace-charlotte/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 3 vonis mati dari 9 atribusi Charlotte.",
+   "description": "Footage penutup jawaban: Pengadilan Carolina Utara memvonis hukuman mati atas tiga pembunuhan resmi Wallace yang kemudian dieksekusi suntik mati pada 2025. Atribusi ...",
+   "expectedFile": "footage/henry-wallace-charlotte/vonis.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Charlotte menutup berkas pencekiknya.",
+   "description": "Footage sesudahnya: Eksekusi 2025 Wallace menutup salah satu rangkaian pembunuhan perempuan terpanjang dalam banding Carolina Utara modern. Sembilan nama korban...",
+   "expectedFile": "footage/henry-wallace-charlotte/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/henry-wallace-charlotte/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

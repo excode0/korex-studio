@@ -1,0 +1,79 @@
+{
+ "slug": "marie-besnard-loudun",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dibebaskan tiga kali persidangan. Marie Besnard peracik Loudun diadili atas keracunan keluarganya sebelum bebas penuh pa...\"",
+   "expectedFile": "footage/marie-besnard-loudun/prolog.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KEMATIAN BERURUTAN DI LOUDUN — Keluarga dan kenalan.",
+   "description": "Footage bab: Keluarga dan kenalan. (1927–1950). Narasi: Suami, ibu, dan sejumlah kerabat serta kenalan Besnard meninggal berurutan di Loudun antara 1927 dan 1950. Kematian-kematian itu belakangan dikaitkan dengan ker...",
+   "expectedFile": "footage/marie-besnard-loudun/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1949 — Arsenik ditemukan.",
+   "description": "Footage bab: Arsenik ditemukan. (Penggalian makam). Narasi: Besnard ditangkap pada 1949 setelah penggalian makam-makam keluarganya menemukan arsenik dalam jasad-jasad itu. Ia didakwa atas pembunuhan belasan orang dengan ...",
+   "expectedFile": "footage/marie-besnard-loudun/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TIGA SIDANG BESAR — Ahli bertentangan.",
+   "description": "Footage bab: Ahli bertentangan. (1949–1961). Narasi: Besnard menjalani tiga persidangan besar selama lebih dari sepuluh tahun dengan ahli forensik yang saling bertentangan. Bukti arseniknya diperdebatkan para ahli...",
+   "expectedFile": "footage/marie-besnard-loudun/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BEBAS PENUH 1961 — Pengadilan membebaskan.",
+   "description": "Footage bab: Pengadilan membebaskan. (Februari 1961). Narasi: Pada Februari 1961 pengadilan Prancis membebaskan Marie Besnard penuh dari seluruh dakwaan keracunan terhadapnya. Putusan bebas itu menjadi status hukum finalny...",
+   "expectedFile": "footage/marie-besnard-loudun/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga sidang, nol vonis bersalah.",
+   "description": "Footage penutup jawaban: Pengadilan Prancis membebaskan Besnard penuh dari seluruh dakwaan keracunan Loudun pada 1961. Bukti forensik yang diperdebatkan para ahli ti...",
+   "expectedFile": "footage/marie-besnard-loudun/vonis.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Loudun mengingat peracik yang bebas.",
+   "description": "Footage sesudahnya: Kasus Besnard menjadi salah satu perkara keracunan paling diperdebatkan dalam hukum Prancis. Status bebasnya wajib selalu menyertai setiap p...",
+   "expectedFile": "footage/marie-besnard-loudun/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/marie-besnard-loudun/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

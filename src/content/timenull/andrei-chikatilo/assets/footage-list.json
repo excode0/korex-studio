@@ -1,0 +1,229 @@
+{
+ "slug": "andrei-chikatilo",
+ "channel": "timenull",
+ "title": "Andrei Chikatilo — 52 Korban di Era Soviet",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "52 korban diakui pengadilan. Andrei Chikatilo membunuh selama 12 tahun di Uni Soviet tanpa terdeteksi — lalu ditangkap pada 1990 dan dieksekusi pada 1994.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 12 TAHUN TAK TERDETEKSI — Perempuan dan anak hilang.",
+   "dateLabel": "1978–1990",
+   "brief": "Serangan pertama Chikatilo terjadi pada 1978 dan berlanjut selama 12 tahun di sekitar Rostov. Sebanyak 52 korban perempuan dan anak diakui pengadilan pada akhirnya. Film Soviet dan sistem pelaporan saat itu gagal menyatukan polanya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GOLONGAN DARAH LANGKA — Bukti yang mempersempit.",
+   "dateLabel": "Petunjuk biologis",
+   "brief": "Sampel biologis di lokasi kejadian menunjukkan golongan darah yang langka. Profil itu membantu penyidik mengarahkan pemeriksaan kepada tersangka tertentu. Teknik forensik pada era Soviet itulah yang akhirnya menyambung polanya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 1990 — Di stasiun kereta.",
+   "dateLabel": "20 November 1990",
+   "brief": "Petugas melihat Chikatilo berperilaku mencurigakan di stasiun kereta Rostov pada 20 November 1990. Penangkapan itu membuka pengakuan atas rangkaian pembunuhan bertahun-tahun. Ia mengakui perbuatannya dalam interogasi penyidik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · EKSEKUSI 1994 — Vonis 52 dakwaan.",
+   "dateLabel": "14 Februari 1994",
+   "brief": "Pengadilan pada 1992 memvonisnya bersalah atas 52 pembunuhan. Hukuman mati dijatuhkan dan bandingnya ditolak. Ia dieksekusi pada 14 Februari 1994, berbulan-bulan sebelum Rusia menghentikan eksekusi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 52 vonis untuk 12 tahun buron.",
+   "dateLabel": "14 Februari 1994",
+   "brief": "Pengadilan mengakui 52 korban antara 1978 dan 1990. Eksekusi 1994 menutup era Rostov Ripper di blacklist sejarah kejahatan Soviet.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Reformasi forensik Rusia.",
+   "dateLabel": "Rostov-on-Don",
+   "brief": "Kasus ini mendorong modernisasi pencocokan DNA dan basis data pelanggar di Rusia. Pola kegagalannya masih diajarkan dalam kriminologi perbandingan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Andrei Chikatilo",
+   "caption": "Terpidana 52 pembunuhan di Rostov-on-Don, dieksekusi 1994.",
+   "role": "52 KORBAN · 1994",
+   "wikiTitle": "Andrei Chikatilo",
+   "sourceUrl": "https://allthatsinteresting.com/andrei-chikatilo",
+   "imageUrl": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2018/02/andre-chikatilo-portrait.jpeg",
+   "pageTitle": "Andrei Chikatilo, The 'Red Ripper' Who Butchered 53 Victims",
+   "credit": "allthatsinteresting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/andrei-chikatilo.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/AndriejCzikatilo.png?width=1400",
+   "existingFile": "photos/andrei-chikatilo.png",
+   "sizeBytes": 900009,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/andrei-chikatilo.jpg",
+   "searchQuery": "Andrei Chikatilo andrei"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pengadilan Rostov",
+   "caption": "Majelis yang memvonis Chikatilo pada 1992 setelah 12 tahun perburuan.",
+   "role": "1992",
+   "wikiTitle": "Andrei Chikatilo",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/andrei-chikatilo-8791.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/andrei-chikatilo-1.jpg",
+   "pageTitle": "Andrei Chikatilo Biography - Facts, Childhood, Family Life & Achievements",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengadilan-rostov.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/AndriejCzikatilo.png?width=1400",
+   "existingFile": "photos/pengadilan-rostov.png",
+   "sizeBytes": 900009,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengadilan-rostov.jpg",
+   "searchQuery": "Andrei Chikatilo andrei"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Rostov-on-Don, Rusia",
+   "caption": "Wilayah perburuan Chikatilo selama 1978–1990 di era Soviet hingga Rusia.",
+   "role": null,
+   "wikiTitle": "Rostov-on-Don",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rostov-on-Don",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don_Collage.jpg",
+   "pageTitle": "File:Rostov-on-Don Collage.jpg",
+   "credit": "Smarchenk and Andrew Krizhanovsky (compilation)",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/rostov-on-don-rusia.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostov-on-Don_Collage.jpg?width=1400",
+   "existingFile": "photos/rostov-on-don-rusia.jpg",
+   "sizeBytes": 1610406
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Grup darah langka",
+   "caption": "Kecocokan golongan darah langka dengan air mani di TKP yang membantu penyidikan.",
+   "role": null,
+   "wikiTitle": "Andrei Chikatilo",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Andrei_Chikatilo",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:AndriejCzikatilo.png",
+   "pageTitle": "File:AndriejCzikatilo.png",
+   "credit": "Unknown Unknown",
+   "license": "Public domain",
+   "targetPath": "photos/grup-darah-langka.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/AndriejCzikatilo.png?width=1400",
+   "existingFile": "photos/grup-darah-langka.png",
+   "sizeBytes": 900009
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

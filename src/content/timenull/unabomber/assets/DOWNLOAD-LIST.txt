@@ -1,0 +1,69 @@
+DOWNLOAD LIST — unabomber (channel timenull)
+Judul: Unabomber — 17 Tahun Bom & Satu Manifesto
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Ted Kaczynski, David Kaczynski, Lincoln, Montana, ADX Florence, Unabomber
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Selama 17 tahun, paket-paket misterius meledak di universitas dan maskapai. Penulisnya menuntut agar medianya menerbitkan manifesto 35.000 k
+     Isi narasi:  Unabomber — 17 Tahun Bom & Satu Manifesto
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Universitas Northwestern.
+     Isi narasi:  25 Mei 1978, bom surat meledak di Universitas Northwestern — seorang satpam terluka. FBI menamai pelakunya UNABOM (University and Airline Bombing). Selama 17 ta
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Toko komputer & universitas.
+     Isi narasi:  1985, bom di toko komputer Sacramento menewaskan pemiliknya Hugh Scrutton. Target berikutnya profesor, eksekutif iklan, dan agen CIA. FBI menghimpun profil: pri
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Terbitkan atau berhenti = bom jalan.
+     Isi narasi:  1995 Kaczynski menuntut surat kabar menerbitkan manifesto 35.000 katanya — atau pembunuhan berlanjut. New York Times dan Washington Post menerbitkannya serentak
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kabin Montana.
+     Isi narasi:  3 April 1996, FBI menangkap Ted Kaczynski di kabin terpencil dekat Lincoln, Montana. Di dalamnya ditemukan bahan peledak, bom jadi, dan draf manuskrip. Pria yan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Seumur hidup tanpa parole.
+     Isi narasi:  Kaczynski mengaku bersalah dalam plea deal yang menyelamatkannya dari hukuman mati. Hakim menjatuhkan seumur hidup tanpa kemungkinan pembebasan bersyarat. Ia di
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Kaczynski wafat.
+     Isi narasi:  10 Juni 2023, Ted Kaczynski ditemukan tewas di selnya menurut Biro Penjara Federal. Penyebab resmi: bunuh diri. Tiga korban tewas dan 23 terluka tetap menjadi a
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Seumur hidup tanpa parole.
+     Isi narasi:  Ted Kaczynski mengaku bersalah (1998) dan divonis seumur hidup tanpa parole. 16 bom antara 1978–1995 menewaskan 3 orang dan melukai 23 orang. Ia tewas di sel pa
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Manifesto yang dibaca dunia.
+     Isi narasi:  Manifesto UNABOM tetap dikutip dalam studi radikalisme teknologi hingga hari ini. FBI menjadikan kasus ini pelajaran profil pelaku tunggal berkepanjangan. David
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

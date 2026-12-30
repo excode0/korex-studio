@@ -1,0 +1,79 @@
+{
+ "slug": "behram-thug-india",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"931 korban diklaim kolonial. Behram pemimpin Thuggee India mengaku membunuh sembilan ratus lebih korban dalam catatan In...\"",
+   "expectedFile": "footage/behram-thug-india/prolog.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · THUG MENCEGAT DI JALAN — Rombongan pengendara.",
+   "description": "Footage bab: Rombongan pengendara. (India awal 1800-an). Narasi: Kelompok-kelompok Thuggee India berkelana di jalan-jalan pedesaan mencegat rombongan pelancong yang tidak berdaya. Behram memimpin salah satu kelompok Thuggee p...",
+   "expectedFile": "footage/behram-thug-india/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP KOLONIAL — Sleeman menginterogasi.",
+   "description": "Footage bab: Sleeman menginterogasi. (1830-an Inggris). Narasi: Otoritas kolonial Inggris menangkap Behram pada 1830-an dalam kampanye penindasan Thuggee besar-besaran yang dipimpin pejabat seperti William Sleeman. Dalam int...",
+   "expectedFile": "footage/behram-thug-india/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 931 DIKLAIM ARSIP — Angka yang diperdebatkan.",
+   "description": "Footage bab: Angka yang diperdebatkan. (Catatan kolonial Inggris). Narasi: Menurut arsip interogasi kolonial, Behram mengaku terlibat dalam pembunuhan sembilan ratus tiga puluh satu korban sepanjang karier Thuggee-nya. Angka 931 itu ke...",
+   "expectedFile": "footage/behram-thug-india/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG 1840 — Warisan diperdebatkan.",
+   "description": "Footage bab: Warisan diperdebatkan. (Eksekusi kolonial Inggris). Narasi: Behram digantung oleh otoritas kolonial Inggris pada 1840 setelah proses pengadilannya menurut hukum kolonial saat itu. Eksekusinya menutup salah satu berkas Th...",
+   "expectedFile": "footage/behram-thug-india/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 931 klaim arsip, bukan vonis modern.",
+   "description": "Footage penutup jawaban: Arsip interogasi kolonial mencatat Behram mengaku terlibat dalam 931 pembunuhan Thuggee di India. Sejarawan modern memperlakukan angka itu s...",
+   "expectedFile": "footage/behram-thug-india/vonis.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka yang harus dibaca dengan catatan.",
+   "description": "Footage sesudahnya: Behram kini menjadi pelajaran membaca arsip kolonial dengan kritis dalam sejarah kriminal. Nama dan angka 931-nya wajib selalu disertai labe...",
+   "expectedFile": "footage/behram-thug-india/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/behram-thug-india/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

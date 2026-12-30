@@ -1,0 +1,79 @@
+{
+ "slug": "arthur-shawcross-rochester",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"14 korban seumur hidupnya. Arthur Shawcross membunuh dua anak pada 1972, bebas pada 1987, lalu membunuh lagi di Rocheste...\"",
+   "expectedFile": "footage/arthur-shawcross-rochester/prolog.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUA ANAK 1972 — Pembunuhan pertama.",
+   "description": "Footage bab: Pembunuhan pertama. (Watertown). Narasi: Shawcross membunuh dua anak di Watertown pada 1972 dan divonis atas kejahatan itu. Ia menjalani hukuman sekitar lima belas tahun di penjara negara bagian. Pembe...",
+   "expectedFile": "footage/arthur-shawcross-rochester/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BEBAS LALU MEMBUNUH LAGI — Deretan korban baru.",
+   "description": "Footage bab: Deretan korban baru. (Rochester 1988–90). Narasi: Setelah bebas ia tinggal di Rochester dan mulai membunuh perempuan-perempuan rentan di kota itu. Sebagian korban ditemukan di sepanjang Sungai Genesee selama 19...",
+   "expectedFile": "footage/arthur-shawcross-rochester/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 10 — 250 tahun hingga seumur hidup.",
+   "description": "Footage bab: 250 tahun hingga seumur hidup. (1990). Narasi: Pada 1990 Shawcross mengaku bersalah atas 10 pembunuhan periode Rochester. Total hukumannya mencapai 250 tahun hingga seumur hidup berurutan. Vonis 1972 atas du...",
+   "expectedFile": "footage/arthur-shawcross-rochester/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2008 — Di penjara.",
+   "description": "Footage bab: Di penjara. (10 November 2008). Narasi: Arthur Shawcross wafat di penjara negara bagian New York pada 2008. Ia berusia 63 tahun setelah dua era pembunuhan terpisah vonis. Kasusnya menjadi rujukan deba...",
+   "expectedFile": "footage/arthur-shawcross-rochester/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bebas 1987, membunuh lagi.",
+   "description": "Footage penutup jawaban: Dua era vonis menegaskan pola berulangnya kejahatan. Total hukuman 250 tahun hingga seumur hidup menutupnya....",
+   "expectedFile": "footage/arthur-shawcross-rochester/vonis.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pelajaran pembebasan bersyarat.",
+   "description": "Footage sesudahnya: Rochester mengingat nama-nama korban Sungai Genesee hingga kini. Debat risiko bebas bersyarat memakai kasusnya sebagai contoh utama....",
+   "expectedFile": "footage/arthur-shawcross-rochester/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/arthur-shawcross-rochester/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

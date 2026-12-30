@@ -1,0 +1,69 @@
+DOWNLOAD LIST — munir-thalib (channel timenull)
+Judul: Munir — Racun di Ketinggian 30.000 Kaki
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Munir Said Thalib, Pollycarpus Budiono Priyanto, Muchdi Purwopranjono, Garuda Indonesia Flight 974, Munir
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di atas Samudra Hindia, seorang aktivis tewas keracunan arsenik. Kopi di kabin itulah buktinya.
+     Isi narasi:  Munir — Racun di Ketinggian 30.000 Kaki
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kopi di ketinggian.
+     Isi narasi:  7 September 2004. Munir naik Garuda GA-974 menuju Amsterdam untuk kuliah program master. Di kabin ia meminum kopi yang disajikan awak. Tak lama kemudian ia mera
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Arsenik.
+     Isi narasi:  Autopsi di Amsterdam menemukan arsenik — racun yang tidak wajar berada di tubuh manusia. Sebab kematian berubah status: dari sakit biasa menjadi pembunuhan. Pen
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Nama-nama besar muncul.
+     Isi narasi:  Tim Pencari Fakta bentukan presiden menyerahkan laporan: ada dugaan keterlibatan pejabat BIN. Nama deputi Muchdi Pr disebut dalam jejak komunikasi dengan Pollyc
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Pilot di pesawat yang sama.
+     Isi narasi:  Pollycarpus, mantan pilot Garuda, terbukti ikut dalam penerbangan itu tanpa alasan sah yang jelas. Menurut dakwaan, ia mengotak-atik kursi dan minuman korban. P
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Satu bebas, satu misteri.
+     Isi narasi:  Muchdi Pr diadili atas dugaan peran pemesanan — dan dibebaskan pengadilan. Vonis Pollycarpus berubah di kasasi, namun tetap pidana penjara panjang. Tidak ada vo
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Nama itu kembali.
+     Isi narasi:  Dua dekade berlalu, nama-nama lama kembali muncul di pemberitaan dan debat publik. Hingga kini belum ada putusan inkrah baru soal pemesan. Kasus ini menjadi cer
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Eksekutor divonis. Pemesan: misteri.
+     Isi narasi:  Pollycarpus divonis penjara panjang atas pembunuhan Munir. Muchdi Pr dibebaskan oleh pengadilan. Hingga hari ini tidak ada putusan inkrah yang menyebut siapa pe
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Belum selesai.
+     Isi narasi:  Munir dikenang sebagai simbol pembela HAM Indonesia; makamnya di Malang kerap diziarahi. Keluarga dan aktivis terus menuntut pengungkapan penuh serta pengesahan
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

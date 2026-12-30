@@ -1,0 +1,97 @@
+{
+ "slug": "kanjuruhan",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Usai derby Arema–Persebaya, gas air mata ditembakkan ke tribun penuh. 135 orang tidak pulang dari stadion....\"",
+   "expectedFile": "footage/kanjuruhan/prolog.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DERBY ITU — Arema kalah di kandang.",
+   "description": "Footage bab: Arema kalah di kandang. (1 Oktober 2022). Narasi: 1 Oktober 2022. Arema FC kalah 2–3 dari Persebaya di Kanjuruhan — kekalahan kandang yang menyakitkan. Suporter Aremania turun ke lapangan, sebagian merusak paga...",
+   "expectedFile": "footage/kanjuruhan/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PAGINYA — 135 tidak pulang.",
+   "description": "Footage bab: 135 tidak pulang. (2 Oktober 2022). Narasi: Pagi harinya, rumah sakit penuh keluarga yang mencari kerabat mereka. Pemerintah mengumumkan daftar korban — angka resmi akhir mencapai 135 jiwa. Indonesia terd...",
+   "expectedFile": "footage/kanjuruhan/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TGIPF — Semua lalai.",
+   "description": "Footage bab: Semua lalai. (14 Oktober 2022). Narasi: Tim Gabungan Investigasi bentukan pemerintah merilis laporan: kelalaian berlapis panpel, keamanan, dan aparat. Fakta kunci: FIFA melarang gas air mata untuk pen...",
+   "expectedFile": "footage/kanjuruhan/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SIDANG — Panpel dihukum.",
+   "description": "Footage bab: Panpel dihukum. (Januari 2023). Narasi: Sidang dimulai di PN Surabaya. Ketua Panpel Abdul Haris kini terdakwa. Jaksa menuntut hukuman lebih berat atas peran kelalaiannya. Publik menonton dengan amarah...",
+   "expectedFile": "footage/kanjuruhan/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · VONIS — 1,5 tahun & bebas.",
+   "description": "Footage bab: 1,5 tahun & bebas. (Maret 2023). Narasi: Abdul Haris divonis 1 tahun 6 bulan penjara. Tiga polisi terdakwa dinyatakan bebas oleh majelis — putusan yang memicu gelombang kritik. Vonis ini menjadi salah ...",
+   "expectedFile": "footage/kanjuruhan/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · STADION TERTUTUP — Kanjuruhan menunggu.",
+   "description": "Footage bab: Kanjuruhan menunggu. (2023 – kini). Narasi: Stadion ditutup lama untuk renovasi keamanan sesuai standar FIFA/PT LIB. Keluarga korban mendesak keadilan penuh dan reformasi sepak bola nasional. 135 nama dib...",
+   "expectedFile": "footage/kanjuruhan/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Panpel dihukum. Polisi bebas.",
+   "description": "Footage penutup jawaban: Abdul Haris (Ketua Panpel) divonis 1 tahun 6 bulan penjara oleh PN Surabaya (2023). Tiga anggota kepolisian terdakwa dinyatakan bebas oleh m...",
+   "expectedFile": "footage/kanjuruhan/vonis.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Yang tidak pulang.",
+   "description": "Footage sesudahnya: Reformasi keamanan stadion Indonesia diperketat; Kanjuruhan direnovasi bertahap. Keluarga korban terus menuntut tanggung jawab pejabat perta...",
+   "expectedFile": "footage/kanjuruhan/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/kanjuruhan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

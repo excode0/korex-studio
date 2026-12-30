@@ -1,0 +1,79 @@
+{
+ "slug": "herbert-mullin-santa-cruz",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"13 orang Santa Cruz dibunuh. Herbert Mullin membunuh tiga belas orang di Santa Cruz pada 1972–73 sebelum wafat dipenjara...\"",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/prolog.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DELUSI GEMPA SANTA CRUZ — Pembunuhan mencegah bencana.",
+   "description": "Footage bab: Pembunuhan mencegah bencana. (1972 keyakinan Mullin). Narasi: Mullin meyakini bahwa membunuh orang-orang tertentu akan mencegah gempa bumi besar yang menurut delusinya akan menghancurkan California. Delusi mencegah bencana...",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA BELAS KORBAN ACAK — Senapan dan pisau.",
+   "description": "Footage bab: Senapan dan pisau. (Oktober 1972–Februari 1973). Narasi: Tiga belas orang dibunuh Mullin secara acak di Santa Cruz dengan senjata api dan pisau antara Oktober 1972 dan Februari 1973. Korban-korbannya tidak memiliki hu...",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP FEBRUARI 1973 — Sepuluh dakwaan diajukan.",
+   "description": "Footage bab: Sepuluh dakwaan diajukan. (Santa Cruz polisi). Narasi: Mullin ditangkap polisi Santa Cruz pada Februari 1973 sesudah pembunuhan terakhirnya dalam rangkaian itu. Pengadilan California kemudian memvonisnya bersalah at...",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT DI PENJARA 2022 — Usia tujuh puluh lima.",
+   "description": "Footage bab: Usia tujuh puluh lima. (18 Agustus 2022). Narasi: Herbert Mullin wafat di penjara negara bagian California pada Agustus 2022 setelah hampir lima dekade dipenjara. Ia berusia tujuh puluh lima tahun menjalani huk...",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 10 vonis resmi dari 13 korban acaknya.",
+   "description": "Footage penutup jawaban: Pengadilan California memvonis sepuluh dari tiga belas pembunuhan Santa Cruz dengan seumur hidup pada 1973. Delusi gempa Mullin menjadi pend...",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/vonis.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Santa Cruz mengingat delusinya.",
+   "description": "Footage sesudahnya: Pembunuhan-pembunuhan acak Mullin mengubah ingatan kota pesisir California itu selamanya sejak 1972 hingga 1973. Sepuluh vonis resmi dan tig...",
+   "expectedFile": "footage/herbert-mullin-santa-cruz/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/herbert-mullin-santa-cruz/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

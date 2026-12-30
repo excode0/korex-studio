@@ -1,0 +1,69 @@
+DOWNLOAD LIST — ted-bundy (channel timenull)
+Judul: Ted Bundy — Wajah Tampan yang Membunuh 30 Perempuan
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Ted Bundy, Lake Sammamish State Park, Florida State Prison, Ted Bundy
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ia berpura-pura cedera memakai gips dan meminta tolong mengangkat buku. Perempuan yang menolong tidak pernah pulang.
+     Isi narasi:  Ted Bundy — Wajah Tampan yang Membunuh 30 Perempuan
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Karen Sparks diserang.
+     Isi narasi:  4 Januari 1974, mahasiswi Karen Sparks diserang di kamar asramanya di Seattle dan selamat dengan cedera otak. Musim dingin itu, perempuan-perempuan muda mulai h
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua perempuan siang bolong.
+     Isi narasi:  14 Juli 1974 di Lake Sammamish, Janice Ott dan Denise Naslund dikenalkan pada ‘Ted’ bertopang kruk. Keduanya hilang hari yang sama; jasad mereka ditemukan bermi
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Satu yang selamat.
+     Isi narasi:  15 November 1974, Carol DaRonch lolos dari mobil Bundy setelah diborgol sebelah tangan. Ia menjadi saksi kunci yang selamat — dan ingatannya mengantar penangkap
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Dari perpustakaan & langit-langit.
+     Isi narasi:  1977 Bundy kabur dua kali dari tahanan Colorado: lewat jendela perpustakaan, lalu plafon sel. Kabur kedua membawanya ke Florida dengan identitas palsu. Ia tiba 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Lima mahasiswi diserang.
+     Isi narasi:  15 Januari 1978 dini hari, Bundy menyerang Chi Omega di Florida State University. Dua tewas (Margaret Bowman & Lisa Levy), dua luka berat. Ia menyerang lagi di 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Eksekusi Bundy.
+     Isi narasi:  Setelah tiga vonis mati, Bundy dieksekusi di kursi listrik Florida, 24 Januari 1989. Pagi itu ia mengaku 30 pembunuhan di tujuh negara bagian. Angka sebenarnya 
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tiga hukuman mati. Satu eksekusi.
+     Isi narasi:  Bundy divonis mati tiga kali oleh pengadilan Florida (1979–1980). Ia dieksekusi di kursi listrik Florida State Prison pada 24 Januari 1989. Sebelum eksekusi ia 
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Profiling lahir dari sini.
+     Isi narasi:  Profil kriminal FBI modern dibentuk sebagian dari wawancara akhir Bundy dengan agen Bill Hagmaier. Nama para korban kini dibacakan aktivis sebagai pengingat bah
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

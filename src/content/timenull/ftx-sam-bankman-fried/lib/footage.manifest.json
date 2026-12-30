@@ -1,0 +1,88 @@
+{
+ "slug": "ftx-sam-bankman-fried",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dalam seminggu November 2022, bursa kripto bernilai miliaran dolar itu bangkrut. Uang pelanggan disisipkan ke perusahaan...\"",
+   "expectedFile": "footage/ftx-sam-bankman-fried/prolog.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LAPORAN ITU — Neraca Alameda bocor.",
+   "description": "Footage bab: Neraca Alameda bocor. (2 November 2022). Narasi: 2 November 2022, CoinDesk menerbitkan neraca Alameda Research yang didominasi token FTT buatannya sendiri. Investor & pesaing Binance menarik dana besar-besaran...",
+   "expectedFile": "footage/ftx-sam-bankman-fried/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BANGKRUT — Bab 11 di Delaware.",
+   "description": "Footage bab: Bab 11 di Delaware. (11 November 2022). Narasi: 11 November 2022 FTX & Alameda mengajukan kebangkrutan Bab 11 di AS. CEO baru John J. Ray III menyebut tata kelola FTX ‘terburuk’ dalam karier penyelamatan pulu...",
+   "expectedFile": "footage/ftx-sam-bankman-fried/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP — Bahama menyerahkan SBF.",
+   "description": "Footage bab: Bahama menyerahkan SBF. (12 Desember 2022). Narasi: 12 Desember 2022 SBF ditangkap di Nassau, Bahama atas permintaan AS. Ia diekstradisi ke New York dan ditahan tanpa jaminan setelah awalnya dibebaskan bersyarat....",
+   "expectedFile": "footage/ftx-sam-bankman-fried/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERSALAH TUJUH DAKWAAN — Juri Manhattan memutuskan.",
+   "description": "Footage bab: Juri Manhattan memutuskan. (November 2023). Narasi: November 2023 Caroline Ellison & eksekutif lain bersaksi bahwa dana pelanggan disalurkan ke Alameda. Juri memvonis SBF bersalah atas ketujuh dakwaan. Ia menjadi...",
+   "expectedFile": "footage/ftx-sam-bankman-fried/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · 25 TAHUN — Vonis SBF.",
+   "description": "Footage bab: Vonis SBF. (28 Maret 2024). Narasi: 28 Maret 2024 hakim menjatuhkan 25 tahun penjara federal kepada Sam Bankman-Fried. Ia mengajukan banding — yang ditolak pengadilan banding (2025 pemberitaan). K...",
+   "expectedFile": "footage/ftx-sam-bankman-fried/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — SBF: 25 tahun penjara federal.",
+   "description": "Footage penutup jawaban: Sam Bankman-Fried dinyatakan bersalah tujuh dakwaan penipuan oleh juri Manhattan (Nov 2023). Ia divonis 25 tahun penjara federal pada 28 Mar...",
+   "expectedFile": "footage/ftx-sam-bankman-fried/vonis.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rezim kripto baru.",
+   "description": "Footage sesudahnya: FTX direorganisasi untuk membayar kembali pelanggan dalam proses kepailitan AS. Kongres AS dan Uni Eropa memperketat regulasi bursa kripto p...",
+   "expectedFile": "footage/ftx-sam-bankman-fried/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/ftx-sam-bankman-fried/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

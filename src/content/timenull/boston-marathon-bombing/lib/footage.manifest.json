@@ -1,0 +1,88 @@
+{
+ "slug": "boston-marathon-bombing",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Hari Patriot, Senin 15 April 2013. Di garis finis Maraton Boston, dua bom panci presto meledak 12 detik terpisah....\"",
+   "expectedFile": "footage/boston-marathon-bombing/prolog.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GARIS FINIS — Dua ledakan, 12 detik.",
+   "description": "Footage bab: Dua ledakan, 12 detik. (15 April 2013 · 14.49). Narasi: 15 April 2013 pukul 14.49, bom pertama meledak di garis finis Boston Marathon. 12 detik kemudian bom kedua — di antara penonton yang tidak bersalah. Tiga tewas ...",
+   "expectedFile": "footage/boston-marathon-bombing/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · WAJAHNYA ADA — FBI merilis foto tersangka.",
+   "description": "Footage bab: FBI merilis foto tersangka. (18 April 2013). Narasi: Tiga hari kemudian FBI merilis foto dua pria bertopi dari video pengawasan. Jeff Bauman — yang kehilangan kedua kaki — adalah saksi kunci identifikasi. Seluruh ...",
+   "expectedFile": "footage/boston-marathon-bombing/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · WATERTOWN — Kakak tewas, adik buron.",
+   "description": "Footage bab: Kakak tewas, adik buron. (19 April 2013). Narasi: Malam 19 April: baku tembak sengit di Watertown; Tamerlan Tsarnaev tewas. Dzhokhar kabur dengan mobil curian dan bersembunyi dalam perahu di halaman rumah. Satu...",
+   "expectedFile": "footage/boston-marathon-bombing/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS MATI — Dzhokhar dijatuhi mati.",
+   "description": "Footage bab: Dzhokhar dijatuhi mati. (2015). Narasi: Juri federal memvonis Dzhokhar Tsarnaev mati atas pembunuhan empat orang (3 korban bom + 1 polisi MIT). Vonis itu sempat dibatalkan pengadilan banding pada 2020...",
+   "expectedFile": "footage/boston-marathon-bombing/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · BOSTON STRONG — Kota yang berlari lagi.",
+   "description": "Footage bab: Kota yang berlari lagi. (2013 – kini). Narasi: Setahun kemudian Boston Marathon digelar lagi — dengan garis finis yang sama, penonton yang lebih banyak. Slogan ‘Boston Strong’ menjadi penanda ketahanan kota ...",
+   "expectedFile": "footage/boston-marathon-bombing/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Vonis mati dipulihkan MA (2022).",
+   "description": "Footage penutup jawaban: Dzhokhar Tsarnaev divonis mati federal (2015) atas pembunuhan empat orang. Mahkamah Agung AS memulihkan vonis mati itu pada 2022 setelah ban...",
+   "expectedFile": "footage/boston-marathon-bombing/vonis.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Garis finis yang sama.",
+   "description": "Footage sesudahnya: Boston Marathon berikutnya digelar dengan pengamanan berlapis dan jumlah pelari terbesar. Komunitas korban ‘Boston Strong’ mendampingi ratus...",
+   "expectedFile": "footage/boston-marathon-bombing/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/boston-marathon-bombing/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

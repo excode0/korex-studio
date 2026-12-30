@@ -1,0 +1,79 @@
+{
+ "slug": "richard-speck-chicago-nurses",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"8 perawat dalam semalam. Richard Speck membunuh delapan mahasiswi perawat di townhouse Chicago pada Juli 1966....\"",
+   "expectedFile": "footage/richard-speck-chicago-nurses/prolog.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MASUK TENGAH MALAM — Townhouse perawat Chicago.",
+   "description": "Footage bab: Townhouse perawat Chicago. (13 Juli 1966). Narasi: Speck memasuki townhouse mahasiswi keperawatan di Chicago pada larut 13 Juli 1966. Sembilan penghuni itu diserang dalam semalam oleh penyusup bersenjata itu. De...",
+   "expectedFile": "footage/richard-speck-chicago-nurses/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SATU BERSEMBUNYI — Ia melihat semuanya.",
+   "description": "Footage bab: Ia melihat semuanya. (Korban selamat). Narasi: Seorang mahasiswi kesembilan berhasil bersembunyi dan menyaksikan malam pembantaian itu. Ia menjadi saksi kunci yang menggambarkan pelaku kepada polisi Chicago....",
+   "expectedFile": "footage/richard-speck-chicago-nurses/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DAN DIVONIS — Delapan seumur hidup.",
+   "description": "Footage bab: Delapan seumur hidup. (1967). Narasi: Speck ditangkap beberapa hari setelah peristiwa dan diadili di Illinois pada 1967. Pengadilan memvonisnya atas delapan pembunuhan dengan delapan hukuman seumur ...",
+   "expectedFile": "footage/richard-speck-chicago-nurses/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 1991 — Serangan jantung penjara.",
+   "description": "Footage bab: Serangan jantung penjara. (5 Desember 1991). Narasi: Richard Speck wafat akibat serangan jantung di penjara Illinois pada 1991. Ia berusia 49 tahun menjalani hukuman seumur hidupnya. Malam Chicago 1966 itu tetap m...",
+   "expectedFile": "footage/richard-speck-chicago-nurses/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Delapan dalam semalam.",
+   "description": "Footage penutup jawaban: Pengadilan Illinois memvonis delapan pembunuhan pada 1967. Satu korban selamat menjadi saksi kunci malam itu....",
+   "expectedFile": "footage/richard-speck-chicago-nurses/vonis.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Chicago mengingat townhouse itu.",
+   "description": "Footage sesudahnya: Sembilan perawat dan satu saksi selamat membentuk malam 1966 yang tak terlupakan kota. Vonis seumur hidupnya berakhir hanya dengan kematian ...",
+   "expectedFile": "footage/richard-speck-chicago-nurses/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/richard-speck-chicago-nurses/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

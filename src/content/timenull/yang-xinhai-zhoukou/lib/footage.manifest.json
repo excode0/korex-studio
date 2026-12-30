@@ -1,0 +1,79 @@
+{
+ "slug": "yang-xinhai-zhoukou",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"65 pembunuhan diakui. Yang Xinhai pengembara Tiongkok mengaku membunuh enam puluh lima orang sebelum dieksekusi pada 200...\"",
+   "expectedFile": "footage/yang-xinhai-zhoukou/prolog.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PENGEMBARA TANPA RUMAH — Berjalan kaki membunuh.",
+   "description": "Footage bab: Berjalan kaki membunuh. (2000–2003). Narasi: Yang Xinhai berkelana berjalan kaki melintasi desa-desa Tiongkok tanpa rumah menetap sama sekali. Ia masuk rumah-rumah pedesaan malam hari dan membunuh penghuni...",
+   "expectedFile": "footage/yang-xinhai-zhoukou/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP NOVEMBER 2003 — Pengakuan meledak.",
+   "description": "Footage bab: Pengakuan meledak. (Dugaan perampokan). Narasi: Polisi menangkap Yang pada November 2003 atas dugaan salah satu kejahatannya di Hebei. Dalam interogasi ia kemudian mengaku jauh melampaui kasus penangkapannya ...",
+   "expectedFile": "footage/yang-xinhai-zhoukou/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 65 PEMBUNUHAN — 23 pemerkosaan pula.",
+   "description": "Footage bab: 23 pemerkosaan pula. (Interogasi polisi). Narasi: Yang mengaku membunuh 65 orang, memerkosa 23 perempuan, dan merampok lima kali menurut catatan penyidik. Korban-korbannya tersebar di Henan, Anhui, Shandong, da...",
+   "expectedFile": "footage/yang-xinhai-zhoukou/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 2004 — Vonis mati cepat.",
+   "description": "Footage bab: Vonis mati cepat. (14 Februari 2004). Narasi: Pengadilan Tiongkok memvonis Yang Xinhai hukuman mati atas rangkaian pembunuhannya itu. Ia dieksekusi pada Februari 2004 hanya beberapa bulan sesudah pengakuann...",
+   "expectedFile": "footage/yang-xinhai-zhoukou/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 65 pengakuan dalam tiga tahun berjalan.",
+   "description": "Footage penutup jawaban: Yang mengaku membunuh enam puluh lima orang di empat provinsi Tiongkok antara 2000 dan 2003. Vonis mati dan eksekusi menutup pengembaraannya...",
+   "expectedFile": "footage/yang-xinhai-zhoukou/vonis.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Zhoukou mengingat monster pengembaranya.",
+   "description": "Footage sesudahnya: Pengembara tanpa rumah itu membongkar kerentanan desa-desa Tiongkok era 2000-an awal. Angka 65 tetap berlabel pengakuan dalam setiap penyebu...",
+   "expectedFile": "footage/yang-xinhai-zhoukou/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/yang-xinhai-zhoukou/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

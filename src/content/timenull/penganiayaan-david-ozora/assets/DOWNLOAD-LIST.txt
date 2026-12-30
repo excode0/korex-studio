@@ -1,0 +1,59 @@
+DOWNLOAD LIST — penganiayaan-david-ozora (channel timenull)
+Judul: David Ozora — Koma yang Mengubah Indonesia
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Penganiayaan David Ozora, Mario Dandy Satriyo, Pesanggrahan, Jakarta Selatan, South Jakarta District Court, David Ozora
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Seorang remaja dipukuli hingga koma di gang Jakarta Selatan. Videonya mengubah cara Indonesia melihat ‘anak pejabat’.
+     Isi narasi:  David Ozora — Koma yang Mengubah Indonesia
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: David dipukuli.
+     Isi narasi:  20 Februari 2023. David Ozora dianiaya Mario Dandy di sebuah gang di Pesanggrahan. Menurut dakwaan, pemicu adalah kabar penghinaan terhadap mantan kekasih Mario
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kemarahan meledak.
+     Isi narasi:  Video penganiayaan beredar luas. Nama Mario — putra pejabat pajak — terekspos. Publik menuntut bukan sekadar hukuman, tetapi audit seluruh keluarganya. Di ruang
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Mario dihukum.
+     Isi narasi:  PN Jakarta Selatan memvonis Mario Dandy 12 tahun penjara. Shane Lukas dan Agnes Gracia dihukum di pengadilan anak dengan vonis lebih ringan. Vonis itu langsung 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: David belajar lagi.
+     Isi narasi:  David keluar dari koma dan menjalani rehabilitasi panjang menurut keterangan keluarga. Ia kembali sekolah secara bertahap dengan pendampingan medis. Keluarganya
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Mario: 12 tahun.
+     Isi narasi:  Mario Dandy Satriyo divonis 12 tahun penjara atas penganiayaan berat (2023). Shane Lukas & Agnes Gracia dihukum dalam pengadilan anak terkait peristiwa yang sam
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Satu koma, satu republik belajar.
+     Isi narasi:  David Ozora menjadi wajah kampanye anti-kekerasan terhadap anak. Kasus ini memicu audit gaya hidup pejabat pajak dan ASN secara nasional. Pertanyaannya tetap hi
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

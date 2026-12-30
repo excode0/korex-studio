@@ -1,0 +1,88 @@
+{
+ "slug": "km50-laskar-fpi",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di KM 50 jalan tol, enam anggota Laskar FPI tewas ditembak polisi. Negara menyebut bela diri. Keluarga menyebut pembanta...\"",
+   "expectedFile": "footage/km50-laskar-fpi/prolog.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KM 50 — Enam mobil berhenti.",
+   "description": "Footage bab: Enam mobil berhenti. (7 Desember 2020 · 01.00). Narasi: 7 Desember 2020 dini hari. Rombongan pengawal Habib Rizieq dicegat di KM 50 tol Jakarta–Cikampek. Menurut polisi, anggota yang menyamar diserang lebih dulu dan ...",
+   "expectedFile": "footage/km50-laskar-fpi/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · VERSI BERTABRAKAN — Bela diri atau eksekusi?",
+   "description": "Footage bab: Bela diri atau eksekusi? (Desember 2020). Narasi: Polisi: penyerangan terhadap petugas. Keluarga: eksekusi tanpa perlawanan tanding yang seimbang. Media dan Komnas HAM turun ke lokasi. Jawaban resmi dituntut tr...",
+   "expectedFile": "footage/km50-laskar-fpi/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KOMNAS HAM — Pelanggaran HAM.",
+   "description": "Footage bab: Pelanggaran HAM. (Januari 2021). Narasi: Komnas HAM merilis temuan: terdapat pelanggaran HAM dalam penembakan di KM 50. Kesimpulan finalnya diperdebatkan — cukup untuk memanaskan politik nasional. Kasu...",
+   "expectedFile": "footage/km50-laskar-fpi/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS 2 TAHUN — Dua polisi dihukum ringan.",
+   "description": "Footage bab: Dua polisi dihukum ringan. (2022). Narasi: Dua anggota Polda Metro Jaya diadili di PN Jakarta Selatan. Majelis memvonis keduanya 2 tahun penjara — jauh di bawah tuntutan. Keluarga korban menyebut vonis i...",
+   "expectedFile": "footage/km50-laskar-fpi/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · SESUDAHNYA — Nama-nama yang hidup.",
+   "description": "Footage bab: Nama-nama yang hidup. (2021 – kini). Narasi: FPI dibubarkan pemerintah (2020) dan Habib Rizieq menjalani vonis terpisah atas perkara tes swab. Keluarga KM 50 terus meminta penyelidikan penuh dan keadilan. ...",
+   "expectedFile": "footage/km50-laskar-fpi/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua polisi: 2 tahun.",
+   "description": "Footage penutup jawaban: Dua anggota kepolisian divonis pidana penjara 2 tahun oleh PN Jakarta Selatan (2022). Komnas HAM sebelumnya menyatakan terdapat pelanggaran ...",
+   "expectedFile": "footage/km50-laskar-fpi/vonis.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Enam nama tidak pulang.",
+   "description": "Footage sesudahnya: Keluarga keenam korban menolak narasi bela diri dan terus menuntut proses penuh. FPI resmi dibubarkan; Habib Rizieq menjalani hukuman dalam ...",
+   "expectedFile": "footage/km50-laskar-fpi/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/km50-laskar-fpi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "luka-magnotta-kanada",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 korban, seluruh benua mencarinya. Luka Magnotta membunuh Jun Lin di Montreal pada 2012 lalu ditangkap di Berlin bebera...\"",
+   "expectedFile": "footage/luka-magnotta-kanada/prolog.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEMBUNUHAN DIREKAM SENDIRI — Montreal apartemen.",
+   "description": "Footage bab: Montreal apartemen. (25 Mei 2012). Narasi: Magnotta membunuh Jun Lin di apartemennya di Montreal pada Mei 2012 dalam peristiwa yang direkam kamera sendiri. Video pembunuhan itu kemudian diunggah sang pem...",
+   "expectedFile": "footage/luka-magnotta-kanada/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PAKET MENGHANTAM POS — Ottawa dan Vancouver.",
+   "description": "Footage bab: Ottawa dan Vancouver. (Potongan tubuh terkirim). Narasi: Potongan tubuh Jun Lin dikirimkan melalui pos Kanada ke kantor-kantor penting di Ottawa dan sekolah di Vancouver. Paket-paket mengerikan itu menggemparkan Kanad...",
+   "expectedFile": "footage/luka-magnotta-kanada/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DI BERLIN — Kafe internet Berlin.",
+   "description": "Footage bab: Kafe internet Berlin. (Juni 2012). Narasi: Magnotta melarikan diri ke Eropa setelah pembunuhan dan pengiriman paket-paket pos tersebut. Ia ditangkap di sebuah kafe internet di Berlin beberapa hari kemudi...",
+   "expectedFile": "footage/luka-magnotta-kanada/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP 2014 — Vonis tingkat pertama.",
+   "description": "Footage bab: Vonis tingkat pertama. (Pengadilan Kanada). Narasi: Pada 2014 pengadilan Kanada memvonis Magnotta bersalah atas pembunuhan tingkat pertama Jun Lin. Hukuman penjara seumur hidup dengan kelayakan pembebasan bersyar...",
+   "expectedFile": "footage/luka-magnotta-kanada/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu vonis seumur hidup dari satu video.",
+   "description": "Footage penutup jawaban: Pengadilan Kanada memvonis pembunuhan tingkat pertama Jun Lin pada 2014. Penangkapan Berlin menutup pelarian internasional Magnotta pada 201...",
+   "expectedFile": "footage/luka-magnotta-kanada/vonis.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Era internet mengingat Jun Lin.",
+   "description": "Footage sesudahnya: Kasus Magnotta menjadi peringatan abadi tentang kejahatan era video dan pos internasional. Nama Jun Lin tetap menjadi pusat moral berkas yan...",
+   "expectedFile": "footage/luka-magnotta-kanada/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/luka-magnotta-kanada/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

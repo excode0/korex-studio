@@ -1,0 +1,70 @@
+DOWNLOAD LIST — db-cooper (channel timenull)
+Judul: D.B. Cooper — Pria dengan Parasut yang Tak Pernah Kembali
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): D. B. Cooper, Boeing 727, Clark County, Washington, D.B. Cooper
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Penerbang 305 mendarat di Seattle. Di dalamnya tersisa 36 penumpang selamat — dan satu pria dengan parasut yang melompat ke malam Northwest 
+     Isi narasi:  D.B. Cooper — Pria dengan Parasut yang Tak Pernah Kembali
+     Sumber ditemukan sebelumnya (authentic): archive.org:bitchute_-_d-b-cooper_2022 — BitChute - d-b-cooper (2022)
+       -> https://archive.org/download/bitchute_-_d-b-cooper_2022/20220706%20-%20mlxpaGK4VtKC%20-%20Philadelphia%20Mayor%20Jim%20Kenney%20dancing%20with%20joy%20over%20sanctuary%20city/20220706%20-%20mlxpaGK4VtKC%20-%20Philadelphia%20Mayor%20Jim%20Kenney%20dancing%20with%20joy%20over%20sanctuary%20city.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Cooper naik di Portland.
+     Isi narasi:  Siang 24 November 1971, pria rapi berkacamata hitam membeli tiket satu arah Portland–Seattle. 30 menit setelah lepas landas, ia menyerahkan catatan: bom di kope
+     Sumber ditemukan sebelumnya (authentic): archive.org:dbcooperdeathletter — D B COOPER DEATH LETTER
+       -> https://archive.org/download/dbcooperdeathletter/D%20B%20COOPER%20-%20DEATH%20LETTER.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: 36 penumpang dibebaskan.
+     Isi narasi:  Pesawat mendarat di Seattle. Cooper membebaskan 36 penumpang dan meminta bahan bakar lebih. Ia memerintahkan juru terbang menuju Meksiko dan membuka tangga bela
+     Sumber ditemukan sebelumnya (authentic): archive.org:dbcooperthrillisgone — D B COOPER THRILL IS GONE
+       -> https://archive.org/download/dbcooperthrillisgone/D%20B%20COOPER%20-%20THRILL%20IS%20GONE.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Seribu tersangka.
+     Isi narasi:  FBI memeriksa lebih dari 1.000 orang selama 45 tahun. Nama-nama seperti Richard McCoy (yang membajak penerbangan lain 1972) dicurigai bergantian — tanpa dakwaan
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Lembaran US$20 ditemukan.
+     Isi narasi:  1980, anak-anak menemukan lembaran US$20 membusuk di tepi Sungai Columbia. Nomor serinya cocok dengan uang tebusan — bukti terkuat keterkaitan yang pernah ada. 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: FBI menyerah secara aktif.
+     Isi narasi:  Juli 2016, FBI resmi menutup penyelidikan aktif kasus Cooper. Arsipnya dibuka untuk publik — tetapi identitasnya tidak. D.B. Cooper menjadi buronan sukses satu-
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tidak ada vonis. Tidak ada nama.
+     Isi narasi:  Tidak ada siapa pun yang pernah didakwa atau divonis sebagai D.B. Cooper. FBI menutup penyelidikan aktif pada 2016 tanpa identifikasi resmi. Kasus pembajakan pe
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pintu pesawat berubah selamanya.
+     Isi narasi:  Perangkat pengaman ‘Cooper vane’ dipasang di semua Boeing 727 agar tangga belakang tak dapat dibuka di udara. Setiap pembajakan era modern ditangani dengan pela
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

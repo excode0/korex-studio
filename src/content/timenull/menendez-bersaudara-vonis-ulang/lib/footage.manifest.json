@@ -1,0 +1,79 @@
+{
+ "slug": "menendez-bersaudara-vonis-ulang",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Vonis dibuka lagi. Bersaudara Menendez yang membunuh orang tuanya pada 1989 divonis ulang pada Mei 2025 menjadi 50 tahun...\"",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/prolog.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEMBUNUHAN BEVERLY HILLS — Orang tua ditemukan tewas.",
+   "description": "Footage bab: Orang tua ditemukan tewas. (20 Agustus 1989). Narasi: Jose dan Kitty Menendez ditemukan tewas ditembak di ruang keluarga rumah Beverly Hills mereka. Putra-putra mereka Lyle dan Erik melaporkan penemuan itu kepada p...",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PETERNAKAN DUA SIDANG — Vonis seumur hidup.",
+   "description": "Footage bab: Vonis seumur hidup. (1993–1996). Narasi: Dua persidangan terpisah berakhir dengan vonis bersalah atas pembunuhan tingkat pertama pada 1996. Keduanya menerima hukuman seumur hidup tanpa kemungkinan pemb...",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BUKTI MITIGASI BARU — Usia dan rehabilitasi.",
+   "description": "Footage bab: Usia dan rehabilitasi. (Puluhan tahun kemudian). Narasi: Pengajuan vonis ulang memperdebatkan bukti pelecehan dan keadaan usia mereka saat kejahatan terjadi. Catatan rehabilitasi puluhan tahun di penjara turut diajuka...",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIVONIS ULANG 2025 — 50 sampai seumur hidup.",
+   "description": "Footage bab: 50 sampai seumur hidup. (Mei 2025). Narasi: Pada Mei 2025 hakim memvonis ulang keduanya menjadi 50 tahun hingga seumur hidup. Von is ulang itu membuka kelayakan sidang pembebasan bersyarat bagi keduanya s...",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 35 tahun menuju vonis ulang.",
+   "description": "Footage penutup jawaban: Vonis 1996 seumur hidup diganti Mei 2025 menjadi 50 tahun-seumur hidup. Kelayakan pembebasan bersyarat terbuka sejak putusan 2025 itu....",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/vonis.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bab pembebasan kini terbuka.",
+   "description": "Footage sesudahnya: Dewan pembebasan bersyarat akan menulis bab berikutnya bagi keduanya. Pembunuhan Beverly Hills 1989 tetap menjadi awal tak berubah dari selu...",
+   "expectedFile": "footage/menendez-bersaudara-vonis-ulang/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/menendez-bersaudara-vonis-ulang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "idaho-murders-kohberger",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pukul 04.00 dini hari di Moscow, Idaho, empat mahasiswa dibunuh di rumah mereka. Kota kampus kecil itu tidak pernah sama...\"",
+   "expectedFile": "footage/idaho-murders-kohberger/prolog.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KING ROAD — Empat nyawa malam itu.",
+   "description": "Footage bab: Empat nyawa malam itu. (13 November 2022 · dini hari). Narasi: Dini hari Minggu 13 November 2022, Kaylee Goncalves, Madison Mogen, Xana Kernodle, dan Ethan Chapin dibunuh dengan pisau di rumah King Road, Moscow. Dua teman s...",
+   "expectedFile": "footage/idaho-murders-kohberger/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP DI PENNSYLVANIA — DNA sarung pisau.",
+   "description": "Footage bab: DNA sarung pisau. (30 Desember 2022). Narasi: Penyidik mencocokkan DNA pada sarung pisau di TKP dengan profil keluarga Kohberger lewat silsilah genetik menyusul pengembangan penyelidikan. 30 Desember 2022, ...",
+   "expectedFile": "footage/idaho-murders-kohberger/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIDANG BERPINDAH — Venue dipindah ke Boise.",
+   "description": "Footage bab: Venue dipindah ke Boise. (2023 – 2025). Narasi: Persidangan dipindah ke Boise karena publisitas di Latah County. Pengadilan mengabulkan pengecualian hukuman mati lewat plea yang dinegosiasi keluarga korban. M...",
+   "expectedFile": "footage/idaho-murders-kohberger/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENGAKU BERSALAH — Empat seumur hidup.",
+   "description": "Footage bab: Empat seumur hidup. (Juli 2025). Narasi: Juli 2025 Kohberger mengaku bersalah atas empat pembunuhan tingkat pertama. Hakim menjatuhkan empat seumur hidup berturut-turut tanpa parole. Plea itu menghilan...",
+   "expectedFile": "footage/idaho-murders-kohberger/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mengaku bersalah: 4 seumur hidup.",
+   "description": "Footage penutup jawaban: Bryan Kohberger mengaku bersalah atas empat pembunuhan mahasiswa Universitas Idaho (Juli 2025). Ia divonis empat hukuman seumur hidup bertur...",
+   "expectedFile": "footage/idaho-murders-kohberger/vonis.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — King Road dibongkar.",
+   "description": "Footage sesudahnya: Rumah 1122 King Road dibongkar Universitas Idaho setelah keluarga menyetujui penghancuran. Empat beasiswa & taman memorial didirikan untuk K...",
+   "expectedFile": "footage/idaho-murders-kohberger/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/idaho-murders-kohberger/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

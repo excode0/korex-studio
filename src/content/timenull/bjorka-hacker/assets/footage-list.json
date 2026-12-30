@@ -1,0 +1,297 @@
+{
+ "slug": "bjorka-hacker",
+ "channel": "timenull",
+ "title": "Bjorka — Nama yang Menghantui Server Negara",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 8,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Data diduga jutaan warga muncul di forum gelap. Di tanda-tanganinya tertulis satu nama: Bjorka. Negara bergerak — tetapi siapa di balik nama itu?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Darknet",
+    "title": "File:Anleitung- Der Einstieg ins Darknet mit dem Tor Browser.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Anleitung-_Der_Einstieg_ins_Darknet_mit_dem_Tor_Browser.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · NAMA MUNCUL — Bjorka mengetik.",
+   "dateLabel": "Maret 2022",
+   "brief": "Maret 2022. Akun Bjorka muncul di forum gelap menjual data yang diklaim dari Indonesia. Pemerintah awalnya meremehkan — lalu kebocoran berikutnya membuktikan sebaliknya. Publik mengenal satu nama yang tidak punya wajah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DATA KPU — 279 juta baris.",
+   "dateLabel": "September 2022",
+   "brief": "September 2022, Bjorka mengklaim menjual 105 juta data penduduk yang disebut berasal dari KPU. KPU menyatakan data yang beredar bukan data mutakhir mereka — versi berbeda diperdebatkan ahli. Kebocoran berikutnya menyusul: data vaksinasi, SI",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Darknet",
+    "title": "File:Anonymous Torrenting With I2P (usage of darknet I2Psnark).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Anonymous_Torrenting_With_I2P_%28usage_of_darknet_I2Psnark%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP? — MAH diamankan.",
+   "dateLabel": "September 2022",
+   "brief": "Pemerintah mengumumkan penangkapan tersangka berinisial MAH di Jawa. Tersangka membantah menjadi Bjorka; ia disebut pengelola kanal. Apakah ini Bjorka sesungguhnya? Hingga kini tidak ada vonis inkrah yang menjawabnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · UU PDP — Aturan lahir di tengah krisis.",
+   "dateLabel": "Oktober 2022",
+   "brief": "DPR mengesahkan UU Pelindungan Data Pribadi (UU 27/2022). Sanksi pidana kebocoran data diatur untuk pertama kalinya secara komprehensif. Bjorka makin jarang muncul — tetapi bayangannya tersisa di server.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · MSIH BERBURU — Nama yang belum tertangkap final.",
+   "dateLabel": "2024 – kini",
+   "brief": "Serangan siber ke Pusat Data Nasional (2024) membuat nama Bjorka kembali disalahkan publik. Pemerintah tidak mengonfirmasi keterkaitannya dengan kejadian itu. Kasus ini tetap terbuka: siapa pengendali akun Bjorka sesungguhnya?",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Belum ada vonis Bjorka.",
+   "dateLabel": "",
+   "brief": "Hingga kini tidak ada putusan inkrah yang menetapkan identitas ‘Bjorka’ secara final. Tersangka berinisial MAH yang diumumkan pemerintah (2022) membantah menjadi Bjorka. Hukum yang pasti lahir dari gelombang ini adalah UU Pelindungan Data P",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Server aman?",
+   "dateLabel": "",
+   "brief": "Kebocoran data memaksa revisi keamanan siber instansi pemerintah secara bertahap. Sanksi UU PDP mulai ditegakkan terhadap pengendali data yang lalai. Selama data warga tak terlindungi, nama Bjorka akan terus hidup di imajinasi publik.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "‘Bjorka’ (akun)",
+   "caption": "Persona di forum gelap yang mengklaim membocorkan data Indonesia.",
+   "role": "NAMA AKUN · IDENTITAS DIPERDEBATKAN",
+   "wikiTitle": "Bjorka",
+   "sourceUrl": "https://bjorka.ru/dlya-devochek/zimniy-kombinezon-bj-rka-sun/",
+   "imageUrl": "https://bjorka.ru/wa-data/public/shop/products/69/17/1769/images/8327/8327.970.jpeg",
+   "pageTitle": "ÐÐ¸Ð¼Ð½Ð¸Ð¹ ÐºÐ¾Ð¼Ð±Ð¸Ð½ÐµÐ·Ð¾Ð½ BJORKA Ð¸Ð· Ð¼ÐµÐ¼Ð±ÑÐ°Ð½Ñ 12000Ð¼Ð¼",
+   "credit": "bjorka.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bjorka-akun",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bjorka-akun.jpg",
+   "searchQuery": "Bjorka"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tersangka berinisial MAH",
+   "caption": "Diumumkan pemerintah Sep 2022; membantah sebagai Bjorka.",
+   "role": "TERSANGKA (MENYANGKAL)",
+   "wikiTitle": "Bjorka",
+   "sourceUrl": "https://bjorka.ru/dlya-devochek/",
+   "imageUrl": "https://bjorka.ru/wa-data/public/shop/products/78/17/1778/images/8370/8370.0x400.webp",
+   "pageTitle": "Bjorka Ð¾Ð´ÐµÐ¶Ð´Ð° Ð´Ð»Ñ Ð´ÐµÐ²Ð¾ÑÐµÐº ÐºÑÐ¿Ð¸ÑÑ Ð² Ð¾ÑÐ¸ÑÐ¸Ð°Ð»ÑÐ½Ð¾Ð¼ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ðµ",
+   "credit": "bjorka.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tersangka-berinisial-mah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tersangka-berinisial-mah.webp",
+   "searchQuery": "Bjorka"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang siber (forum gelap)",
+   "caption": "Tempat data diklaim dijual — di luar yurisdiksi langsung Indonesia.",
+   "role": null,
+   "wikiTitle": "Darknet",
+   "sourceUrl": "https://radarbanjarmasin.jawapos.com/tag/ruang-siber",
+   "imageUrl": "https://cdn-jjmn.jawapos.com/images/7/2026/03/30/IMG-20260329-WA0223-1972129556.jpg",
+   "pageTitle": "Tag #ruang siber - Radar Banjarmasin",
+   "credit": "radarbanjarmasin.jawapos.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-siber-forum-gelap.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Internet,_web,_deepweb_et_darknets_illustrés.png?width=1400",
+   "existingFile": "photos/ruang-siber-forum-gelap.png",
+   "sizeBytes": 1006590,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-siber-forum-gelap.jpg",
+   "searchQuery": "Ruang siber (forum gelap)"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kominfo & BSSN, Jakarta",
+   "caption": "Institusi yang mengumumkan respons & regulasi PDP.",
+   "role": null,
+   "wikiTitle": "Ministry of Communication and Informatics (Indonesia)",
+   "sourceUrl": "https://id.pinterest.com/pin/384846730670348957/",
+   "imageUrl": "https://i.pinimg.com/736x/88/d9/18/88d9183e8ceb73e4da5e6189b4ca112d.jpg",
+   "pageTitle": "Girls in ICT Day Indonesia 2021, Efforts of the Ministry of Communication and Information to ... Komunikasi, Sekretaris, Berita",
+   "credit": "id.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kominfo-bssn-jakarta",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kominfo-bssn-jakarta.jpg",
+   "searchQuery": "Ministry of Communication and Informatics (Indonesia) bjorka"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Data KPU 279 juta baris (klaim)",
+   "caption": "Bocoran terbesar yang diklaim Bjorka, Sep 2022.",
+   "role": null,
+   "wikiTitle": "Bjorka",
+   "sourceUrl": "https://bjorka.ru/kombinezony/zimnie-kombinezony/zimnij-kombinezon-bjorka-zvednyj-dozhd/",
+   "imageUrl": "https://bjorka.ru/wa-data/public/shop/products/53/17/1753/images/8127/8127.750x0.jpg",
+   "pageTitle": "ÐÐ¸Ð¼Ð½Ð¸Ð¹ ÐºÐ¾Ð¼Ð±Ð¸Ð½ÐµÐ·Ð¾Ð½ Ð·Ð²ÑÐ·Ð´Ð½ÑÐ¹ Ð´Ð¾Ð¶Ð´Ñ",
+   "credit": "bjorka.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/data-kpu-279-juta-baris-klaim",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/data-kpu-279-juta-baris-klaim.jpg",
+   "searchQuery": "Bjorka"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "UU Pelindungan Data Pribadi 27/2022",
+   "caption": "Regulasi yang lahir di tengah gelombang kebocoran.",
+   "role": null,
+   "wikiTitle": "Personal Data Protection Law (Indonesia)",
+   "sourceUrl": "https://digiserve.co.id/en/insights/blogs/understanding-the-essentials-of-the-personal-data-protection-law-uu-pdp-and-how-to-start-compliance-efforts",
+   "imageUrl": "https://digiserve.co.id/wp-content/uploads/2024/03/image.png",
+   "pageTitle": "Understanding the Essentials of the Personal Data Protection Law (UU PDP) and How to Start Compliance Efforts - Digiserve",
+   "credit": "digiserve.co.id",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/uu-pelindungan-data-pribadi-27-2022",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/uu-pelindungan-data-pribadi-27-2022.png",
+   "searchQuery": "Personal Data Protection Law (Indonesia) bjorka"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

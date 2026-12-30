@@ -1,0 +1,79 @@
+{
+ "slug": "peter-kurten-duesseldorf",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 vonis di Düsseldorf. Peter Kürten membunuh sembilan orang pada 1929–30 — Jerman memenggalnya pada 1931....\"",
+   "expectedFile": "footage/peter-kurten-duesseldorf/prolog.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DÜSSELDORF MENCEKAM — Kota dalam ketakutan.",
+   "description": "Footage bab: Kota dalam ketakutan. (1929–1930). Narasi: Rangkaian penyerangan mematikan mengguncang Düsseldorf dari awal 1929 hingga akhir 1930. Korban-korbannya terutama perempuan dan anak di jalanan serta rumah-rum...",
+   "expectedFile": "footage/peter-kurten-duesseldorf/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN YANG SELAMAT — Laporan terakhir mematikan.",
+   "description": "Footage bab: Laporan terakhir mematikan. (Mei 1930). Narasi: Pada Mei 1930 seorang perempuan korban selamat melaporkan penyerangan Kürten kepada polisi. Laporannya mengarah langsung pada penangkapan Kürten tak lama sesuda...",
+   "expectedFile": "footage/peter-kurten-duesseldorf/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEMBILAN VONIS — Vonis mati dijatuhkan.",
+   "description": "Footage bab: Vonis mati dijatuhkan. (Pengadilan 1931). Narasi: Pengadilan Jerman memvonis Kürten atas sembilan dakwaan pembunuhan pada 1931. Beberapa dakwaan percobaan pembunuhan menyertai vonis utamanya itu. Hukuman mati d...",
+   "expectedFile": "footage/peter-kurten-duesseldorf/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIPENGGAL COLOGNE — Eksekusi dilaksanakan.",
+   "description": "Footage bab: Eksekusi dilaksanakan. (2 Juli 1931). Narasi: Peter Kürten dihukum penggal di Cologne pada 2 Juli 1931. Ia berusia 48 tahun setelah rangkaian vonis terbesar Düsseldorf. Kasusnya menjadi simbol kepanikan kej...",
+   "expectedFile": "footage/peter-kurten-duesseldorf/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 9 vonis, satu penggal.",
+   "description": "Footage penutup jawaban: Pengadilan Jerman membuktikan sembilan pembunuhan pada 1931. Eksekusi Cologne menutup rangkaian Düsseldorf itu....",
+   "expectedFile": "footage/peter-kurten-duesseldorf/vonis.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Düsseldorf Weimar mengingatnya.",
+   "description": "Footage sesudahnya: Nama Kürten tetap menjadi rujukan teror jalanan Jerman antarperang. Vonis 1931 menjadi penanda akhir kepanikannya....",
+   "expectedFile": "footage/peter-kurten-duesseldorf/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/peter-kurten-duesseldorf/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

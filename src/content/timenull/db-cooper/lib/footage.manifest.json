@@ -1,0 +1,88 @@
+{
+ "slug": "db-cooper",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Penerbang 305 mendarat di Seattle. Di dalamnya tersisa 36 penumpang selamat — dan satu pria dengan parasut yang melompat...\"",
+   "expectedFile": "footage/db-cooper/prolog.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIKET SATU ARAH — Cooper naik di Portland.",
+   "description": "Footage bab: Cooper naik di Portland. (24 November 1971 · 14.50). Narasi: Siang 24 November 1971, pria rapi berkacamata hitam membeli tiket satu arah Portland–Seattle. 30 menit setelah lepas landas, ia menyerahkan catatan: bom di kope...",
+   "expectedFile": "footage/db-cooper/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEATTLE — 36 penumpang dibebaskan.",
+   "description": "Footage bab: 36 penumpang dibebaskan. (24 – 25 November 1971). Narasi: Pesawat mendarat di Seattle. Cooper membebaskan 36 penumpang dan meminta bahan bakar lebih. Ia memerintahkan juru terbang menuju Meksiko dan membuka tangga bela...",
+   "expectedFile": "footage/db-cooper/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 45 TAHUN BURU — Seribu tersangka.",
+   "description": "Footage bab: Seribu tersangka. (1972 – 2016). Narasi: FBI memeriksa lebih dari 1.000 orang selama 45 tahun. Nama-nama seperti Richard McCoy (yang membajak penerbangan lain 1972) dicurigai bergantian — tanpa dakwaan...",
+   "expectedFile": "footage/db-cooper/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UANG DI SUNGAI — Lembaran US$20 ditemukan.",
+   "description": "Footage bab: Lembaran US$20 ditemukan. (1980). Narasi: 1980, anak-anak menemukan lembaran US$20 membusuk di tepi Sungai Columbia. Nomor serinya cocok dengan uang tebusan — bukti terkuat keterkaitan yang pernah ada. ...",
+   "expectedFile": "footage/db-cooper/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · DITUTUP AKTIF — FBI menyerah secara aktif.",
+   "description": "Footage bab: FBI menyerah secara aktif. (Juli 2016). Narasi: Juli 2016, FBI resmi menutup penyelidikan aktif kasus Cooper. Arsipnya dibuka untuk publik — tetapi identitasnya tidak. D.B. Cooper menjadi buronan sukses satu-...",
+   "expectedFile": "footage/db-cooper/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tidak ada vonis. Tidak ada nama.",
+   "description": "Footage penutup jawaban: Tidak ada siapa pun yang pernah didakwa atau divonis sebagai D.B. Cooper. FBI menutup penyelidikan aktif pada 2016 tanpa identifikasi resmi....",
+   "expectedFile": "footage/db-cooper/vonis.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pintu pesawat berubah selamanya.",
+   "description": "Footage sesudahnya: Perangkat pengaman ‘Cooper vane’ dipasang di semua Boeing 727 agar tangga belakang tak dapat dibuka di udara. Setiap pembajakan era modern d...",
+   "expectedFile": "footage/db-cooper/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/db-cooper/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "john-christie-10-rillington",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"6 perempuan di Peel Street. John Christie membunuh enam perempuan di rumah 10 Rillington Place London sebelum digantung ...\"",
+   "expectedFile": "footage/john-christie-10-rillington/prolog.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RUMAH NOMOR SEPULUH — Taman belakang menyimpan rahasia.",
+   "description": "Footage bab: Taman belakang menyimpan rahasia. (Notting Hill London). Narasi: Rumah sewaan nomor 10 Rillington Place di Notting Hill menjadi tempat Christie membunuh perempuan-perempuan yang percaya kepadanya. Korban-korbannya termasuk Ru...",
+   "expectedFile": "footage/john-christie-10-rillington/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · EVANS DIGANTUNG KELIRU — Pardon belakangan.",
+   "description": "Footage bab: Pardon belakangan. (1950 eksekusi Evans). Narasi: Timothy Evans, penghuni loteng rumah yang sama, digantung pada 1950 atas pembunuhan istrinya Beryl sendiri. Bertahun-tahun kemudian pengakuan Christie dan penem...",
+   "expectedFile": "footage/john-christie-10-rillington/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAMAN BELAKANG TERBUKA — Jasad ditemukan polisi.",
+   "description": "Footage bab: Jasad ditemukan polisi. (Maret 1953). Narasi: Pada Maret 1953 polisi menemukan jasad-jasad perempuan terkubur di taman belakang dan dinding rumah nomor 10 Rillington Place. Penemuan itu mengarah pada penang...",
+   "expectedFile": "footage/john-christie-10-rillington/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG JULI 1953 — Vonis Fuerst utamanya.",
+   "description": "Footage bab: Vonis Fuerst utamanya. (Pengadilan dan eksekusi). Narasi: Pengadilan Inggris memvonis Christie bersalah atas pembunuhan Ruth Fuerst dengan hukuman mati pada 1953. John Christie digantung di penjara Pentonville pada Jul...",
+   "expectedFile": "footage/john-christie-10-rillington/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 6 korban, 1 pardon untuk yang salah gantung.",
+   "description": "Footage penutup jawaban: Pengadilan Inggris memvonis Christie atas pembunuhan Ruth Fuerst dan menggantungnya pada 1953. Timothy Evans yang digantung 1950 menerima pa...",
+   "expectedFile": "footage/john-christie-10-rillington/vonis.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rillington Place menjadi pelajaran hukum.",
+   "description": "Footage sesudahnya: Rumah nomor sepuluh itu kini sinonim dengan dua kegagalan keadilan Inggris dalam satu alamat yang sama. Enam jasad perempuan dan satu pardon...",
+   "expectedFile": "footage/john-christie-10-rillington/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/john-christie-10-rillington/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

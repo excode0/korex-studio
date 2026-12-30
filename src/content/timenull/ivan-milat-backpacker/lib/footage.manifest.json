@@ -1,0 +1,79 @@
+{
+ "slug": "ivan-milat-backpacker",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"7 backpacker di hutan Belangalo. Ivan Milat membunuh tujuh pelancong muda di hutan New South Wales sebelum divonis seumu...\"",
+   "expectedFile": "footage/ivan-milat-backpacker/prolog.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BACKPACKER HILANG SATU PERSATU — Jalan raya hutan.",
+   "description": "Footage bab: Jalan raya hutan. (1989–1993). Narasi: Para backpacker muda hilang satu per satu di sepanjang jalan raya menuju hutan Belangalo sejak 1989. Korban-korbannya adalah pelancong dari Australia dan berbag...",
+   "expectedFile": "footage/ivan-milat-backpacker/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KUBURAN HUTAN DITEMUKAN — Belangalo terbuka.",
+   "description": "Footage bab: Belangalo terbuka. (1993–1994). Narasi: Jasad-jasad korban mulai ditemukan berkubur dangkal di Hutan Belangalo antara 1993 dan 1994 oleh pencari dan polisi. Penemuan beruntun itu memicu operasi pencar...",
+   "expectedFile": "footage/ivan-milat-backpacker/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SENJATA MENJERAT MILAT — Bukti di rumahnya.",
+   "description": "Footage bab: Bukti di rumahnya. (Penangkapan 1994). Narasi: Bukti senjata api dan barang milik korban di rumahnya mengarah pada penangkapan Ivan Milat pada 1994. Ia didakwa atas tujuh pembunuhan backpacker di Hutan Belan...",
+   "expectedFile": "footage/ivan-milat-backpacker/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 7 VONIS SEumur HIDUP — Di penjara Australia.",
+   "description": "Footage bab: Di penjara Australia. (Pengadilan 1996 wafat 2019). Narasi: Pada 1996 pengadilan Australia memvonis Milat bersalah atas ketujuh pembunuhan backpacker itu. Hukuman penjara seumur hidup dijatuhkan kepadanya menurut putusan...",
+   "expectedFile": "footage/ivan-milat-backpacker/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 7 vonis dari kuburan hutan.",
+   "description": "Footage penutup jawaban: Pengadilan Australia memvonis tujuh pembunuhan backpacker pada 1996. Hutan Belangalo menjadi bukti abadi seluruh rangkaian pembunuhannya....",
+   "expectedFile": "footage/ivan-milat-backpacker/vonis.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Belangalo tak pernah sama lagi.",
+   "description": "Footage sesudahnya: Hutan NSW tempat jasad para backpacker ditemukan kini sinonim dengan nama Milat selamanya. Tujuh nama korban dari tujuh negara kini tercatat...",
+   "expectedFile": "footage/ivan-milat-backpacker/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/ivan-milat-backpacker/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

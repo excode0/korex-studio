@@ -1,0 +1,59 @@
+DOWNLOAD LIST — el-chapo-sinaloa (channel timenull)
+Judul: El Chapo — Pria yang Kabur dari Penjara Dua Kali
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Joaquín Guzmán Loera, Emma Coronel Aispuro, Almoloya de Juárez, Brooklyn, El Chapo
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ia kabur dari penjara supermax Meksiko lewat terowongan berventilasi dan keranjang cucian. Amerika menangkapnya — dan pengadilannya menjadi 
+     Isi narasi:  El Chapo — Pria yang Kabur dari Penjara Dua Kali
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kabur pertama.
+     Isi narasi:  19 Januari 2001, El Chapo kabur dari penjara La Palma, Meksiko — disembunyikan di keranjang cucian kotor menurut penyidikan. Ia menjadi buronan paling dicari di
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kabur dari supermax.
+     Isi narasi:  11 Juli 2015 Guzmán kabur lagi — lewat terowongan 1,5 kilometer dari selnya ke rumah kosong di Almoloya. Terowongan itu berventilasi, berrel, dan berlistrik men
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Los Mochis.
+     Isi narasi:  8 Januari 2016, marinir Meksiko menangkapnya kembali di Los Mochis, Sinaloa, setelah baku tembak. Ia ditempatkan di penjara Cefereso No. 1 — lalu diekstradisi k
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Seumur hidup tanpa parole.
+     Isi narasi:  Sidang di Brooklyn berlangsung berbulan-bulan dengan saksi-saksi kartel yang membongkar operasinya. Juli 2019 hakim menjatuhkan seumur hidup tanpa parole. El Ch
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Seumur hidup tanpa parole (AS).
+     Isi narasi:  Joaquín Guzmán Loera divonis seumur hidup tanpa parole oleh pengadilan federal Brooklyn (2019). Ia diekstradisi dari Meksiko (2017) setelah dua kali kabur dari 
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kartel tidak mati bersamanya.
+     Isi narasi:  Sinaloa terpecah pasca-Guzmán; fentanil menggantikan kokain sebagai komoditas perang baru. Isterinya Emma Coronel divonis 3 tahun di AS (2021) dalam perkara ter
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

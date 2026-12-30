@@ -1,0 +1,79 @@
+{
+ "slug": "yoo-young-chul-korea",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"20 korban diakui. Yoo Young-chul membunuh dua puluh orang Seoul pada 2003–04 sebelum dieksekusi pada 2005....\"",
+   "expectedFile": "footage/yoo-young-chul-korea/prolog.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEOUL DALAM KETAKUTAN — Dua puluh orang hilang.",
+   "description": "Footage bab: Dua puluh orang hilang. (2003–2004). Narasi: Rangkaian pembunuhan menyentakkan Seoul selama sepuluh bulan dari akhir 2003 hingga pertengahan 2004. Korban-korbannya termasuk warga lansia dan pekerja seks di...",
+   "expectedFile": "footage/yoo-young-chul-korea/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP JULI 2004 — Pengakuan penuh.",
+   "description": "Footage bab: Pengakuan penuh. (Penyidikan selesai). Narasi: Yoo Young-chul ditangkap pada Juli 2004 dan segera mengaku atas pembunuhan-pembunuhannya. Pengakuannya mencakup dua puluh korban di Seoul dan kota sekitarnya se...",
+   "expectedFile": "footage/yoo-young-chul-korea/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI CEPAT — Eksekusi dilaksanakan.",
+   "description": "Footage bab: Eksekusi dilaksanakan. (Pengadilan 2005). Narasi: Pengadilan Seoul memvonis Yoo hukuman mati atas dua puluh pembunuhan yang diakui dan terbukti itu. Ia dieksekusi pada Juni 2005 menurut jadwal hukuman mati Kore...",
+   "expectedFile": "footage/yoo-young-chul-korea/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MORATORIUM PANJANG — Korea berhenti mengeksekusi.",
+   "description": "Footage bab: Korea berhenti mengeksekusi. (Setelah 2005). Narasi: Korea Selatan tidak lagi melaksanakan eksekusi setelah era vonis Yoo pada pertengahan 2000-an itu. Debat hukuman mati terus hidup di parlemen dan publik Korea S...",
+   "expectedFile": "footage/yoo-young-chul-korea/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 20 diakui, satu eksekusi dulu.",
+   "description": "Footage penutup jawaban: Pengadilan Seoul memvonis mati Yoo atas dua puluh pembunuhan 2003–04. Eksekusi 2005 menutup era eksekusi aktif Korea Selatan....",
+   "expectedFile": "footage/yoo-young-chul-korea/vonis.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Seoul mengingat sepuluk bulannya.",
+   "description": "Footage sesudahnya: Sepuluh bulan teror Yoo tetap menjadi rujukan debat hukuman mati Korea. Dua puluh korban itu kini tercatat dalam arsip pengadilan Seoul....",
+   "expectedFile": "footage/yoo-young-chul-korea/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/yoo-young-chul-korea/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

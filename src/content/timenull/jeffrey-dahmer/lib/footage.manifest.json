@@ -1,0 +1,97 @@
+{
+ "slug": "jeffrey-dahmer",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Apartemen 213 Milwaukee: bau busuk dikeluhkan tetangga, kejahatan mengerikan tersembunyi....\"",
+   "expectedFile": "footage/jeffrey-dahmer/prolog.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KORBAN PERTAMA — Steven Hicks, 18 tahun.",
+   "description": "Footage bab: Steven Hicks, 18 tahun. (18 Juni 1978). Narasi: 18 Juni 1978, Jeffrey Dahmer yang berusia 18 tahun membunuh hitchhiker Steven Hicks di Ohio. Ia berhenti membunuh selama sembilan tahun. Lalu Milwaukee menjadi ...",
+   "expectedFile": "footage/jeffrey-dahmer/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MILWAUKEE — 17 korban.",
+   "description": "Footage bab: 17 korban. (1987 – 1991). Narasi: Antara 1987 dan 1991 Dahmer membunuh belasan korban lagi — terutama di Milwaukee. Tetangga mengeluh bau busuk dari Apartemen 924 North 25th Street. Polisi menga...",
+   "expectedFile": "footage/jeffrey-dahmer/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KONERAK — Kesalahan polisi.",
+   "description": "Footage bab: Kesalahan polisi. (27 Mei 1991). Narasi: 27 Mei 1991 remaja Konerak Sinthasomphone (14) kabur telanjang dari apartemen Dahmer. Tetangga menelepon 911; polisi datang — dan mengembalikan anak itu kepada ...",
+   "expectedFile": "footage/jeffrey-dahmer/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BORGOL ITU — Tracy Edwards kabur.",
+   "description": "Footage bab: Tracy Edwards kabur. (22 Juli 1991). Narasi: 22 Juli 1991, Tracy Edwards kabur dari apartemen dengan satu borgol masih di pergelangan. Dua polisi membawanya kembali ke Apartemen 213 — dan melihat foto pola...",
+   "expectedFile": "footage/jeffrey-dahmer/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · 15 SEUMUR HIDUP — Devonis di Wisconsin.",
+   "description": "Footage bab: Devonis di Wisconsin. (Februari 1992). Narasi: 1992 Dahmer divonis 15 hukuman seumur hidup berturut-turut di Wisconsin. Ia kemudian divonis satu seumur hidup lagi di Ohio. Total 16 seumur hidup — tanpa hukum...",
+   "expectedFile": "footage/jeffrey-dahmer/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · TEWAS DI PENJARA — Dibunuh sesama narapidana.",
+   "description": "Footage bab: Dibunuh sesama narapidana. (28 November 1994). Narasi: 28 November 1994, narapidana Christopher Scarver memukuli Dahmer hingga tewas di penjara Columbia. Negara tidak sempat mengeksekusinya. 17 keluarga tetap hidup ...",
+   "expectedFile": "footage/jeffrey-dahmer/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 16 seumur hidup. Mati tanpa eksekusi.",
+   "description": "Footage penutup jawaban: Dahmer divonis 15 seumur hidup berturut-turut di Wisconsin dan 1 seumur hidup di Ohio. Ia tewas dipukuli narapidana Christopher Scarver pada...",
+   "expectedFile": "footage/jeffrey-dahmer/vonis.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Apartemen itu dibongkar.",
+   "description": "Footage sesudahnya: Gedung Oxford Apartments dibongkar; lahan kosong di North 25th Street menjadi taman peringatan tak resmi. Kegagalan polisi 27 Mei 1991 diusu...",
+   "expectedFile": "footage/jeffrey-dahmer/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-dahmer/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

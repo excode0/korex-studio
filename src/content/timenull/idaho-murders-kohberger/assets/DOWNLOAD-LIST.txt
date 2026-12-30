@@ -1,0 +1,59 @@
+DOWNLOAD LIST — idaho-murders-kohberger (channel timenull)
+Judul: Idaho — Empat Mahasiswa, Satu Malam di King Road
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Bryan Kohberger, 2022 University of Idaho murders, Moscow, Idaho, University of Idaho, Idaho
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pukul 04.00 dini hari di Moscow, Idaho, empat mahasiswa dibunuh di rumah mereka. Kota kampus kecil itu tidak pernah sama.
+     Isi narasi:  Idaho — Empat Mahasiswa, Satu Malam di King Road
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Empat nyawa malam itu.
+     Isi narasi:  Dini hari Minggu 13 November 2022, Kaylee Goncalves, Madison Mogen, Xana Kernodle, dan Ethan Chapin dibunuh dengan pisau di rumah King Road, Moscow. Dua teman s
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: DNA sarung pisau.
+     Isi narasi:  Penyidik mencocokkan DNA pada sarung pisau di TKP dengan profil keluarga Kohberger lewat silsilah genetik menyusul pengembangan penyelidikan. 30 Desember 2022, 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Venue dipindah ke Boise.
+     Isi narasi:  Persidangan dipindah ke Boise karena publisitas di Latah County. Pengadilan mengabulkan pengecualian hukuman mati lewat plea yang dinegosiasi keluarga korban. M
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Empat seumur hidup.
+     Isi narasi:  Juli 2025 Kohberger mengaku bersalah atas empat pembunuhan tingkat pertama. Hakim menjatuhkan empat seumur hidup berturut-turut tanpa parole. Plea itu menghilan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Mengaku bersalah: 4 seumur hidup.
+     Isi narasi:  Bryan Kohberger mengaku bersalah atas empat pembunuhan mahasiswa Universitas Idaho (Juli 2025). Ia divonis empat hukuman seumur hidup berturut-turut tanpa parol
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: King Road dibongkar.
+     Isi narasi:  Rumah 1122 King Road dibongkar Universitas Idaho setelah keluarga menyetujui penghancuran. Empat beasiswa & taman memorial didirikan untuk Kaylee, Madison, Xana
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,88 @@
+{
+ "slug": "angeline-bali",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Engeline dilaporkan hilang pada 16 Mei 2015. Dua puluh lima hari kemudian, polisi menemukan tubuhnya di halaman rumah se...\"",
+   "expectedFile": "footage/angeline-bali/prolog.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "AKTA TANPA PENGADILAN — Selembar akta, tanpa pengadilan.",
+   "description": "Footage bab: Selembar akta, tanpa pengadilan. (24 Mei 2007 · Denpasar). Narasi: Engeline Margriet Megawe lahir di Canggu, 19 Mei 2007, dari pasangan Hamidah dan Achmad Rosyidi. Lima hari kemudian, Hamidah, Rosyidi, dan Margriet Christina Me...",
+   "expectedFile": "footage/angeline-bali/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "ANAK YANG HILANG — Laporan pukul tujuh malam.",
+   "description": "Footage bab: Laporan pukul tujuh malam. (16 Mei 2015 · Jalan Sedap Malam). Narasi: 16 Mei 2015, pukul 19.30 WITA. Margriet mendatangi Ketut Sutapa, kepala lingkungan Sedap Malam, dan melapor Engeline hilang sejak pukul tiga sore. Ketut menyara...",
+   "expectedFile": "footage/angeline-bali/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "DUA PULUH LIMA HARI — Tubuh itu ada di rumah sendiri.",
+   "description": "Footage bab: Tubuh itu ada di rumah sendiri. (10 Juni 2015 · Jalan Sedap Malam No. 26). Narasi: 10 Juni 2015. Setelah 25 hari, penyidik memeriksa ulang rumah di Jalan Sedap Malam Nomor 26. Di dekat kandang ayam, polisi menemukan tubuh Engeline terkubur. Au...",
+   "expectedFile": "footage/angeline-bali/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "PENGAKUAN YANG BERBALIK — Pengakuan pertama, lalu berbalik.",
+   "description": "Footage bab: Pengakuan pertama, lalu berbalik. (10–17 Juni 2015 · Polda Bali). Narasi: 10 Juni, Agus Tay ditetapkan sebagai tersangka. Empat hari kemudian, Margriet ditahan sebagai tersangka penelantaran anak. Namun pada 17 Juni, Agus menarik peng...",
+   "expectedFile": "footage/angeline-bali/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "DAKWAAN DAN SIDANG — Dua meja, dua cerita.",
+   "description": "Footage bab: Dua meja, dua cerita. (22 Oktober 2015 · PN Denpasar). Narasi: 22 Oktober 2015, sidang pertama dimulai di Pengadilan Negeri Denpasar. Jaksa mendakwa Margriet melakukan pembunuhan berencana, eksploitasi, penelantaran, dan di...",
+   "expectedFile": "footage/angeline-bali/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Seumur hidup dan sepuluh tahun.",
+   "description": "Footage penutup jawaban: 29 Februari 2016, majelis hakim PN Denpasar menyatakan Margriet terbukti melakukan pembunuhan berencana, eksploitasi anak, penelantaran, dan...",
+   "expectedFile": "footage/angeline-bali/vonis.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nama yang tetap tinggal.",
+   "description": "Footage sesudahnya: 6 Desember 2024, Margriet meninggal di rumah sakit karena gagal ginjal kronis. Ia berusia 69 tahun. Hampir sembilan tahun ia menjalani hukum...",
+   "expectedFile": "footage/angeline-bali/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/angeline-bali/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

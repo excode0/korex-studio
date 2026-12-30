@@ -1,0 +1,223 @@
+{
+ "slug": "mark-lundy-selandia",
+ "channel": "timenull",
+ "title": "Mark Lundy — Vonis Ulang Pembunuhan Keluarga Selandia",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Vonis pertamanya dibatalkan. Mark Lundy divonis ulang pada 2013 atas pembunuhan istri dan putrinya di Selandia pada 2000.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KELUARGA DITEMUKAN TEWAS — Palmerston North rumah.",
+   "dateLabel": "Agustus 2000",
+   "brief": "Christine Lundy dan putrinya Amber yang berusia tujuh tahun ditemukan tewas di rumah mereka pada Agustus 2000. Suami dan ayah mereka Mark Lundy menjadi tersangka utama dalam penyidikan kepolisian Selandia Baru itu. Kasus pembunuhan keluarga",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · VONIS PERTAMA 2002 — Dibatalkan banding.",
+   "dateLabel": "Pengadilan Selandia Baru",
+   "brief": "Pada 2002 juri Selandia Baru memvonis Lundy bersalah atas kedua pembunuhan istri dan anaknya itu. Pengadilan banding kemudian membatalkan vonis pertama tersebut atas dasar-dasar yang diajukan pembelanya. Pembatalan itu memerintahkan persida",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SIDANG ULANG 2013 — Juri memvonis lagi.",
+   "dateLabel": "Persidangan kedua",
+   "brief": "Persidangan ulang atas Lundy digelar pada 2013 dengan bukti-bukti yang diperdebatkan kedua pihak secara mendalam. Juri persidangan ulang itu kembali memvonisnya bersalah atas pembunuhan Christine dan Amber Lundy. Vonis ulang itulah yang men",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP LAGI — Tetap dipenjara.",
+   "dateLabel": "Minimum 17 tahun",
+   "brief": "Pengadilan Selandia Baru menjatuhkan dua hukuman seumur hidup dengan minimum tujuh belas tahun kepada Lundy. Ia tetap dipenjara di Selandia Baru menjalani vonis ulangnya itu hingga hari ini. Kasus Lundy kini dibaca sebagai studi vonis yang ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dibatalkan sekali, divonis lagi.",
+   "dateLabel": "Selandia Baru 2013",
+   "brief": "Vonis pertama Lundy dibatalkan banding lalu juri persidangan ulang memvonisnya lagi pada 2013. Dua hukuman seumur hidup minimum tujuh belas tahun berjalan sejak putusan ulang itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dua sidang satu keluarga.",
+   "dateLabel": "Selandia Baru",
+   "brief": "Vonis Lundy yang dibatalkan dan dijatuhkan ulang menjadi rujukan hukum Selandia Baru. Christine dan Amber tetap menjadi pusat moral seluruh berkas pengadilannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Mark Lundy",
+   "caption": "Terpidana vonis ulang Selandia Baru atas pembunuhan istri dan putrinya pada 2000.",
+   "role": "VONIS ULANG 2013",
+   "wikiTitle": "Mark Lundy",
+   "sourceUrl": "https://www.newstalkzb.co.nz/news/national/mark-lundy-timeline-the-events-that-followed-the-deaths-of-christine-and-amber/",
+   "imageUrl": "https://www.nzherald.co.nz/resizer/v2/P7QR2QFNP7ASC6LLWQASF4COQE.jpg?auth=ed9ed8c5966a31150b433ffe85c73b0d97a9af066fd0c4d7c8a9c11763ccf213&width=1440&height=1161&quality=70&smart=true",
+   "pageTitle": "Mark Lundy timeline: The events that followed the deaths of Christine and Amber",
+   "credit": "www.newstalkzb.co.nz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mark-lundy",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mark-lundy.jpg",
+   "searchQuery": "Mark Lundy mark"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Christine dan Amber Lundy",
+   "caption": "Istri dan putri tujuh tahun Lundy korban pembunuhan Palmerston North pada Agustus 2000.",
+   "role": "KORBAN · 2000",
+   "wikiTitle": "Mark Lundy",
+   "sourceUrl": "https://www.newstalkzb.co.nz/news/crime/top-pathologist-on-death-diagnosis-and-why-mark-lundy-is-guilty/",
+   "imageUrl": "https://www.nzherald.co.nz/resizer/v2/JKFID5TVXIU2EXOZ6B4UUV4YMA.jpg?auth=818a69886859a7e11aec27e09d82a64392a441a5ca4109320ead0339e41285a5&width=1440&height=935&quality=70&smart=true",
+   "pageTitle": "Top pathologist on death, diagnosis - and why Mark Lundy is guilty",
+   "credit": "www.newstalkzb.co.nz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/christine-dan-amber-lundy",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/christine-dan-amber-lundy.jpg",
+   "searchQuery": "Mark Lundy mark"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Palmerston North, Selandia Baru",
+   "caption": "Kota tempat istri dan putri Lundy ditemukan tewas di rumah keluarga pada Agustus 2000.",
+   "role": null,
+   "wikiTitle": "Palmerston North",
+   "sourceUrl": "https://blog.studywithnewzealand.govt.nz/category/lifestyle/palmerston-north-a-real-kiwi-student-city/",
+   "imageUrl": "https://images.ctfassets.net/d5o6yop857fx/1SuuMcWV8jq6K4w9aCsXSF/d8d0fe56713e609d47e9b0cf1392dbb7/palmerston-north-a-real-kiwi-student-city-study-with-new-zealand-blog.jpg",
+   "pageTitle": "Palmerston North: a real 'Kiwi' student city Study With New Zealand",
+   "credit": "blog.studywithnewzealand.govt.nz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/palmerston-north-selandia-baru",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/palmerston-north-selandia-baru.jpg",
+   "searchQuery": "Palmerston North mark"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis ulang 2013",
+   "caption": "Putusan persidangan ulang Selandia Baru yang memvonis Lundy atas kedua pembunuhan itu.",
+   "role": null,
+   "wikiTitle": "Mark Lundy",
+   "sourceUrl": "https://www.inkl.com/news/lundy-professes-innocence-twenty-years-on",
+   "imageUrl": "https://images.inkl.com/s3/article/lead_image/16205429/T2ZlD6DTTZsVmkL8lt4c.jpg",
+   "pageTitle": "Lundy professes innocence twenty years on",
+   "credit": "www.inkl.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-ulang-2013",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-ulang-2013.jpg",
+   "searchQuery": "Mark Lundy mark"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

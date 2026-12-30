@@ -1,0 +1,79 @@
+{
+ "slug": "michael-rafferty-ontario",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 anak, seumur hidup Kanada. Michael Rafferty menculik dan membunuh Victoria Stafford delapan tahun di Ontario pada 2009...\"",
+   "expectedFile": "footage/michael-rafferty-ontario/prolog.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ANAK HILANG DARI JALAN — Woodstock Ontario.",
+   "description": "Footage bab: Woodstock Ontario. (8 April 2009). Narasi: Victoria Stafford yang berusia delapan tahun hilang dari jalan dekat rumahnya di Woodstock, Ontario, pada sore 8 April 2009. Pencariannya menjadi salah satu ope...",
+   "expectedFile": "footage/michael-rafferty-ontario/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BUKTI KENDARAAN MENGARAH — Rafferty terlacak.",
+   "description": "Footage bab: Rafferty terlacak. (Penyidikan minggu-minggu). Narasi: Penyidik yang melacak bukti forensik dari kendaraan dan lokasi penemuan jasad korban mengarahkannya pada Michael Rafferty dalam beberapa minggu berikutnya. Ia d...",
+   "expectedFile": "footage/michael-rafferty-ontario/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JURI MEMVONIS BERSALAH — Tingkat pertama terbukti.",
+   "description": "Footage bab: Tingkat pertama terbukti. (Pengadilan Kanada 2012). Narasi: Pada Mei 2012 juri Kanada memvonis Rafferty bersalah atas pembunuhan tingkat pertama Victoria Stafford yang berusia delapan tahun itu. Vonis bersalah penuh itu ...",
+   "expectedFile": "footage/michael-rafferty-ontario/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP KANADA — Tetap dipenjara kini.",
+   "description": "Footage bab: Tetap dipenjara kini. (Kelayakan 25 tahun). Narasi: Pengadilan Kanada menjatuhkan hukuman penjara seumur hidup dengan kelayakan pembebasan bersyarat setelah dua puluh lima tahun kepada Rafferty. Ia tetap dipenjar...",
+   "expectedFile": "footage/michael-rafferty-ontario/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Seumur hidup untuk satu anak Woodstock.",
+   "description": "Footage penutup jawaban: Juri Kanada memvonis pembunuhan tingkat pertama Victoria Stafford berusia delapan tahun pada 2012. Hukuman seumur hidup kelayakan dua puluh ...",
+   "expectedFile": "footage/michael-rafferty-ontario/vonis.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Woodstock mengingat Victoria selamanya.",
+   "description": "Footage sesudahnya: Pencarian terbesar Ontario atas Stafford menjadi pelajaran kepolisian Kanada dalam kasus anak hilang yang sangat besar. Nama Victoria kini t...",
+   "expectedFile": "footage/michael-rafferty-ontario/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/michael-rafferty-ontario/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

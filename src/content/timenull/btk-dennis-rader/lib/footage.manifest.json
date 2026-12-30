@@ -1,0 +1,88 @@
+{
+ "slug": "btk-dennis-rader",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Selama 31 tahun Wichita takut pada tanda ‘BTK’. Pembunuhnya bermain kucing-kucingan dengan polisi — sampai satu disket m...\"",
+   "expectedFile": "footage/btk-dennis-rader/prolog.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · OTERO — Satu keluarga lenyap.",
+   "description": "Footage bab: Satu keluarga lenyap. (15 Januari 1974). Narasi: 15 Januari 1974, empat anggota keluarga Otero dibunuh di rumah mereka di Wichita. Pelaku meninggalkan surat ke surat kabar menandatangani ‘BTK’ — Bind, Torture,...",
+   "expectedFile": "footage/btk-dennis-rader/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA DEKADE — Sepuluh korban, nol tersangka.",
+   "description": "Footage bab: Sepuluh korban, nol tersangka. (1977 – 1991). Narasi: Tujuh korban lagi menyusul hingga 1991 — total 10 pembunuhan Rader menurut pengakuannya. Ia menahan diri sesudahnya; Wichita perlahan bernapas. Rader menjadi wa...",
+   "expectedFile": "footage/btk-dennis-rader/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KEMBALI BICARA — Polisi dijawab tantangan.",
+   "description": "Footage bab: Polisi dijawab tantangan. (2004 – 2005). Narasi: 2004 surat BTK muncul lagi. Rader mengirim puisi, boneka berikat, dan disket ke stasiun televisi. Ia bertanya ke polisi: apakah disket bisa dilacak? Polisi meya...",
+   "expectedFile": "footage/btk-dennis-rader/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · METADATA — Nama di dalam file.",
+   "description": "Footage bab: Nama di dalam file. (25 Februari 2005). Narasi: Isi disket memuat data tersembunyi: nama ‘Dennis’ dan sebagai penulis file, ‘Christ Lutheran Church’. FBI menelusuri gereja itu — pendeta dan pemimpin dewan: De...",
+   "expectedFile": "footage/btk-dennis-rader/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MENGAKU — 10 seumur hidup.",
+   "description": "Footage bab: 10 seumur hidup. (Juni 2005). Narasi: Rader mengaku 10 pembunuhan di pengadilan dan meminta maaf — tanpa menangis. Hakim menjatuhkan 10 seumur hidup berturut-turut, minimum 175 tahun. Ia tidak akan ...",
+   "expectedFile": "footage/btk-dennis-rader/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 10 seumur hidup berturut-turut.",
+   "description": "Footage penutup jawaban: Dennis Rader mengaku membunuh 10 orang (1974–1991) dan divonis 10 seumur hidup berturut-turut (2005). Penangkapannya berawal dari metadata d...",
+   "expectedFile": "footage/btk-dennis-rader/vonis.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wichita bernapas.",
+   "description": "Footage sesudahnya: Keluarga korban mendirikan penanda peringatan untuk ke-10 korban Rader. Kasus ini menjadi studi forensik digital: metadata membunuh pelaku p...",
+   "expectedFile": "footage/btk-dennis-rader/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/btk-dennis-rader/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

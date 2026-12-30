@@ -1,0 +1,88 @@
+{
+ "slug": "asabri",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dana pensiun prajurit dan polisi diputar ke saham berisiko tinggi. Kerugian negara: Rp22,78 triliun. Dua belas terpidana...\"",
+   "expectedFile": "footage/asabri/prolog.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "IURAN PRAJURIT — Iuran prajurit, portofolio berisiko.",
+   "description": "Footage bab: Iuran prajurit, portofolio berisiko. (1 Januari 2012 · Jakarta). Narasi: PT Asabri mengelola Tabungan Hari Tua dan Akumulasi Iuran Pensiun peserta TNI, Polri, dan ASN Kemhan. Iuran itu dipotong dari gaji pokok: pensiun dan tunjangan ...",
+   "expectedFile": "footage/asabri/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "RP22,78 TRILIUN — Kerugian dihitung, delapan didakwa.",
+   "description": "Footage bab: Kerugian dihitung, delapan didakwa. (16 Agustus 2021 · Pengadilan Tipikor Jakarta). Narasi: Kejaksaan Agung meminta BPK menghitung kerugian negara pada 15 Januari 2021. Kerugian 2012–2019 menurut BPK: Rp22.788.566.482.083, dibulatkan Rp22,78 triliun. S...",
+   "expectedFile": "footage/asabri/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "VONIS PERTAMA — Dua puluh tahun untuk dua eks direktur utama.",
+   "description": "Footage bab: Dua puluh tahun untuk dua eks direktur utama. (4 Januari 2022 · Pengadilan Tipikor Jakarta). Narasi: 4 Januari 2022, Adam Rachmat Damiri dan Sonny Widjaja divonis 20 tahun. Bachtiar Effendi dan Hari Setianto mendapat 15 tahun. 5 Januari 2022, Lukman Purnomosidi...",
+   "expectedFile": "footage/asabri/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "ANGKA BERUBAH — Banding memotong—dan menambah.",
+   "description": "Footage bab: Banding memotong—dan menambah. (19 Mei 2022 · Pengadilan Tinggi DKI Jakarta). Narasi: PT DKI mengubah vonis enam terdakwa: Adam Damiri 20→15 tahun; Sonny Widjaja 20→18 tahun. Hari Setianto dan Bachtiar Effendi turun 15→12 tahun. Lukman Purnomosid...",
+   "expectedFile": "footage/asabri/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "NIHIL & INKRAH — Nihil, lalu inkrah.",
+   "description": "Footage bab: Nihil, lalu inkrah. (5 Juli 2025 · Jakarta). Narasi: 12 Januari 2023, Benny Tjokrosaputro divonis nihil karena sudah seumur hidup di Jiwasraya, tetapi wajib membayar Rp5,733 triliun. PT DKI menguatkan vonis nihil ...",
+   "expectedFile": "footage/asabri/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua belas inkrah. Uang belum pulih.",
+   "description": "Footage penutup jawaban: Dua belas orang dinyatakan terbukti. Seluruh proses hukum mereka sudah inkrah. Adam Damiri 15 tahun, Sonny Widjaja 18 tahun, Bachtiar Effend...",
+   "expectedFile": "footage/asabri/vonis.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Uang yang belum kembali.",
+   "description": "Footage sesudahnya: 1 Juli 2025, Dirut Asabri Jeffry Manullang memaparkan pemulihan di Komisi VI DPR. Dari Rp19,97 triliun uang pengganti yang ditetapkan, lapor...",
+   "expectedFile": "footage/asabri/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/asabri/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

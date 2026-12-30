@@ -1,0 +1,79 @@
+{
+ "slug": "brenton-tarrant-christchurch",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"51 jemaah dalam masjidnya. Brenton Tarrant menembaki dua masjid Christchurch pada Maret 2019 sebelum divonis seumur hidu...\"",
+   "expectedFile": "footage/brenton-tarrant-christchurch/prolog.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SALAT JUMAT DISERANG — Dua masjid Christchurch.",
+   "description": "Footage bab: Dua masjid Christchurch. (15 Maret 2019). Narasi: Saat jemaah bersama menunaikan salat Jumat di Masjid Al Noor dan Linwood Christchurch pada 15 Maret 2019, Tarrant membuka tembakan ke dalam masjid-masjid itu. L...",
+   "expectedFile": "footage/brenton-tarrant-christchurch/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP HARI YANG SAMA — Pelarian berakhir cepat.",
+   "description": "Footage bab: Pelarian berakhir cepat. (Polisi Selandia Baru). Narasi: Polisi Selandia Baru menangkap Tarrant pada hari yang sama sesudah kedua penembakan masjid Christchurch itu berakhir. Ia didakwa atas pembunuhan puluhan jemaah ...",
+   "expectedFile": "footage/brenton-tarrant-christchurch/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU BERSALAH PENUH — 51 pembunuhan diakui.",
+   "description": "Footage bab: 51 pembunuhan diakui. (Pengadilan 2020). Narasi: Pada 2020 Tarrant mengaku bersalah penuh atas kelima puluh satu pembunuhan dan dakwaan terorisme dalam persidangannya di Selandia Baru. Pengakuan bersalah penuh...",
+   "expectedFile": "footage/brenton-tarrant-christchurch/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur TANPA PEMBEBASAN — Tanpa keluar selamanya.",
+   "description": "Footage bab: Tanpa keluar selamanya. (Hukuman terberat NZ). Narasi: Pengadilan Selandia Baru menjatuhkan penjara seumur hidup tanpa kemungkinan pembebasan bersyarat mana pun kepada Tarrant. Hukuman itu adalah yang terberat yang ...",
+   "expectedFile": "footage/brenton-tarrant-christchurch/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 51 pengakuan, nol pembebasan selamanya.",
+   "description": "Footage penutup jawaban: Pengadilan Selandia Baru menjatuhkan seumur hidup tanpa pembebasan bersyarat atas pengakuan penuh 51 pembunuhan masjid pada 2020. Hukuman it...",
+   "expectedFile": "footage/brenton-tarrant-christchurch/vonis.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Christchurch mengingat Jumat 15 Maret.",
+   "description": "Footage sesudahnya: Kedua masjid Al Noor dan Linwood kini menjadi memorial hidup bagi jemaah-jemaah yang gugur pada 2019 itu. Lima puluh satu nama korban kini t...",
+   "expectedFile": "footage/brenton-tarrant-christchurch/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/brenton-tarrant-christchurch/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

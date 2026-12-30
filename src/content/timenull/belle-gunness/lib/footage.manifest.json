@@ -1,0 +1,79 @@
+{
+ "slug": "belle-gunness",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"14+ korban diduga. Belle Gunness menghilang setelah kebakaran rumahnya di Indiana pada 1908 — tubuh tanpa kepala yang di...\"",
+   "expectedFile": "footage/belle-gunness/prolog.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · IKLAN PERNIKAHAN — Pelamar datang dan menghilang.",
+   "description": "Footage bab: Pelamar datang dan menghilang. (Awal 1900-an). Narasi: Gunness memasang iklan pernikahan yang menarik pelamar ke peternakannya di La Porte. Sejumlah pelamar terakhir terlihat menuju rumahnya sebelum menghilang. Kelu...",
+   "expectedFile": "footage/belle-gunness/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KEBAKARAN APRIL 1908 — Rumah terbakar semalam.",
+   "description": "Footage bab: Rumah terbakar semalam. (28 April 1908). Narasi: Pada malam 28 April 1908 rumah Gunness terbakar habis. Tiga anaknya ditemukan tewas di reruntuhan, bersama satu jenazah dewasa tanpa kepala. Jenazah itu diident...",
+   "expectedFile": "footage/belle-gunness/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DELAPAN DI BAWAH TANAH — Peternakan menyimpan rahasia.",
+   "description": "Footage bab: Peternakan menyimpan rahasia. (Penggalian lahan). Narasi: Penyelidik menggali lahan peternakan dan menemukan sisa delapan korban terkubur. Temuan itu menghubungkan Gunness dengan rangkaian hilangnya para pelamar. Detai...",
+   "expectedFile": "footage/belle-gunness/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KEPALA YANG TAK PERNAH DITEMUKAN — Misteri tetap terbuka.",
+   "description": "Footage bab: Misteri tetap terbuka. (Nasib Gunness). Narasi: Jenazah tanpa kepala tidak pernah dipastikan sebagai Gunness secara forensik modern. Sejarawan masih membelah dua kemungkinan: tewas dalam kebakaran atau kabur....",
+   "expectedFile": "footage/belle-gunness/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Delapan ditemukan, satu tak teridentifikasi tuntas.",
+   "description": "Footage penutup jawaban: Lahan Gunness menyimpan delapan korban yang ditemukan pada 1908. Nasib Belle Gunness sendiri tetap menjadi misteri yang terbuka....",
+   "expectedFile": "footage/belle-gunness/vonis.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Legenda Indiana bertahan.",
+   "description": "Footage sesudahnya: Peternakan Gunness kini menjadi situs sejarah lokal dan bahan studi kriminal klasik. Tubuh tanpa kepalanya tetap menjadi perdebatan sejarawa...",
+   "expectedFile": "footage/belle-gunness/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/belle-gunness/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

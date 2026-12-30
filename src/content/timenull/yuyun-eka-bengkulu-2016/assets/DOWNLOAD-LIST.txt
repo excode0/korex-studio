@@ -1,0 +1,64 @@
+DOWNLOAD LIST — yuyun-eka-bengkulu-2016 (channel timenull)
+Judul: Yuyun & Eka — Dua Anak, Satu Kebun Sawit
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Yuyun murder case, North Bengkulu Regency, Bengkulu, Yuyun & Eka
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di kebun sawit Bengkulu, dua sahabat pergi mengaji dan tidak pulang. Negara datang ke lokasi — dan vonis terberat dijatuhkan.
+     Isi narasi:  Yuyun & Eka — Dua Anak, Satu Kebun Sawit
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua sahabat hilang.
+     Isi narasi:  2 Mei 2016, Yuyun (14) dan Eka (16) pergi mengaji di desa mereka di Bengkulu Utara. Malam itu mereka tidak pulang. Keluarga menyisir kebun & jalan desa. Keesoka
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Negara turun tangan.
+     Isi narasi:  Presiden Joko Widodo mengunjungi lokasi dan menyatakan kejahatan ini tidak dapat ditoleransi. Polisi menangkap tujuh pelaku dewasa dan satu anak. Publik menuntu
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Mati untuk pelaku utama.
+     Isi narasi:  Pengadilan menjatuhkan hukuman mati bagi salah satu pelaku utama. Pelaku dewasa lain divonis seumur hidup dan panjang. Pelaku di bawah umur diproses dalam penga
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Dari kasus ini lahir aturan keras.
+     Isi narasi:  Pemerintah menerbitkan Perppu 1/2016: kebiri kimia bagi pelaku kejahatan seksual anak. Perdebatan etika medisnya berlangsung hingga hari ini. Tapi fondasinya di
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Nama mereka dijaga.
+     Isi narasi:  Keluarga Yuyun & Eka tetap menjadi suara advokasi perlindungan anak perempuan. Desa Kasie Kasubun memasang pengingat untuk tidak berpergian malam sendirian. Dua
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Hukuman mati dijatuhkan.
+     Isi narasi:  Tujuh pelaku dewasa divonis atas pembunuhan & kekerasan seksual — termasuk hukuman mati bagi pelaku utama. Satu pelaku di bawah umur diproses dalam pengadilan a
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dua nama, satu undang-undang.
+     Isi narasi:  Kasus ini menjadi pemicu Perppu 1/2016 soal pengebirian kimia pelaku kekerasan seksual anak. Advokasi perlindungan anak perempuan di pedesaan menguat pasca-2016
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

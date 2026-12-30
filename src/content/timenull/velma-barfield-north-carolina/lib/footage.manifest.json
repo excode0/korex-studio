@@ -1,0 +1,79 @@
+{
+ "slug": "velma-barfield-north-carolina",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Perempuan pertama dieksekusi modern. Velma Barfield membunuh enam orang Carolina Utara sebelum dieksekusi gas pada 1984 ...\"",
+   "expectedFile": "footage/velma-barfield-north-carolina/prolog.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LANSIA DAN KERABAT MATI — Carolina Utara.",
+   "description": "Footage bab: Carolina Utara. (1974–1978). Narasi: Ibu, saudara angkat, dua lansia yang dirawatnya, dan tunangannya meninggal berurutan di Carolina Utara antara 1974 dan 1978. Kematian-kematian itu belakangan te...",
+   "expectedFile": "footage/velma-barfield-north-carolina/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1978 — Arsenik terbukti.",
+   "description": "Footage bab: Arsenik terbukti. (Tunangan tewas). Narasi: Barfield ditangkap pada 1978 setelah kematian tunangannya Stuart Taylor terbukti keracunan arsenik oleh penyidik. Ia kemudian mengaku membunuh enam orang termas...",
+   "expectedFile": "footage/velma-barfield-north-carolina/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI TUNANGANNYA — Carolina Utara memvonis.",
+   "description": "Footage bab: Carolina Utara memvonis. (Pengadilan 1980). Narasi: Pada 1980 pengadilan Carolina Utara memvonis Barfield bersalah atas pembunuhan tingkat pertama tunangannya. Hukuman mati dijatuhkan kepadanya menurut putusan pe...",
+   "expectedFile": "footage/velma-barfield-north-carolina/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI GAS 1984 — Perempuan pertama modern.",
+   "description": "Footage bab: Perempuan pertama modern. (2 November 1984). Narasi: Velma Barfield dieksekusi kamar gas Carolina Utara pada November 1984 setelah bandingnya berakhir. Ia menjadi perempuan pertama yang dieksekusi di Amerika Serik...",
+   "expectedFile": "footage/velma-barfield-north-carolina/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1 vonis mati, 6 pengakuan kerabat.",
+   "description": "Footage penutup jawaban: Pengadilan Carolina Utara memvonis pembunuhan tunangannya dengan hukuman mati pada 1980. Barfield dieksekusi gas November 1984 sebagai perem...",
+   "expectedFile": "footage/velma-barfield-north-carolina/vonis.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nenek death row yang pertama.",
+   "description": "Footage sesudahnya: Nama Barfield tetap terikat pada kebangkitan hukuman mati perempuan di Amerika modern. Enam korban kerabat dan lansianya kini tercatat dalam...",
+   "expectedFile": "footage/velma-barfield-north-carolina/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/velma-barfield-north-carolina/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

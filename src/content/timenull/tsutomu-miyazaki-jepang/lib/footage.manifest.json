@@ -1,0 +1,79 @@
+{
+ "slug": "tsutomu-miyazaki-jepang",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"4 anak perempuan dibunuh. Tsutomu Miyazaki membunuh empat anak Tokyo pada 1988–89 sebelum dieksekusi Jepang pada 2008....\"",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/prolog.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · EMPAT ANAK HILANG — Tokyo dan Saitama.",
+   "description": "Footage bab: Tokyo dan Saitama. (1988–1989). Narasi: Empat anak perempuan berusia empat hingga tujuh tahun hilang satu per satu pada 1988 dan 1989. Penculikan-penculikan itu mengguncang wilayah Tokyo dan Saitama d...",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERTANGKAP DI TEMPAT — Ayah korban melihatnya.",
+   "description": "Footage bab: Ayah korban melihatnya. (Juli 1989). Narasi: Pada Juli 1989 ayah salah satu korban melihat Miyazaki dalam keadaan mencurigakan dan melaporkannya. Ia ditangkap polisi setempat tak lama sesudah penglihatan a...",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI 1997 — Empat dakwaan terbukti.",
+   "description": "Footage bab: Empat dakwaan terbukti. (Pengadilan Tokyo). Narasi: Pada 1997 pengadilan Tokyo memvonis Miyazaki bersalah atas keempat pembunuhan anak itu. Hukuman mati dijatuhkan kepadanya menurut putusan pengadilan tersebut. B...",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 2008 — Gantung Jepang.",
+   "description": "Footage bab: Gantung Jepang. (17 Juni 2008). Narasi: Tsutomu Miyazaki dieksekusi gantung oleh negara Jepang pada Juni 2008. Ia berusia 45 tahun setelah sebelas tahun menjalani vonis matinya. Kasusnya tetap menjadi...",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Empat vonis, satu hukuman gantung.",
+   "description": "Footage penutup jawaban: Pengadilan Tokyo memvonis empat pembunuhan anak pada 1997. Jepang mengeksekusinya pada Juni 2008 setelah banding panjang....",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/vonis.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tokyo-Saitama tak melupakan empat nama itu.",
+   "description": "Footage sesudahnya: Rangkaian 1988–89 tetap menjadi luka abadi dalam sejarah keamanan anak Jepang. Vonis dan eksekusinya menutup berkas yang mengguncang negara ...",
+   "expectedFile": "footage/tsutomu-miyazaki-jepang/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/tsutomu-miyazaki-jepang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

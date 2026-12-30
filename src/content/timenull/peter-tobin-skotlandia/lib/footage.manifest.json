@@ -1,0 +1,79 @@
+{
+ "slug": "peter-tobin-skotlandia",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tiga vonis terpisah kota. Peter Tobin membunuh tiga perempuan di tiga era berbeda Skotlandia sebelum wafat di penjara pa...\"",
+   "expectedFile": "footage/peter-tobin-skotlandia/prolog.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEREMPUAN HILANG SATU PERSATU — Tiga kota berbeda.",
+   "description": "Footage bab: Tiga kota berbeda. (1991–2006). Narasi: Vicky Hamilton hilang di Bathgate pada 1991 dan Dinah McNicol hilang di Essex pada tahun yang sama. Lima belas tahun kemudian Angelika Kluk hilang di Glasgow se...",
+   "expectedFile": "footage/peter-tobin-skotlandia/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JASAD DI GEREJA GLASGOW — Tobin bekerja di sana.",
+   "description": "Footage bab: Tobin bekerja di sana. (2006). Narasi: Jasad Angelika Kluk ditemukan di gereja Glasgow tempat Tobin bekerja sebagai tukang kebun. Penemuan itu mengarah pada penangkapan Tobin dan penyidikan atas masa...",
+   "expectedFile": "footage/peter-tobin-skotlandia/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DNA MENGHUBUNGKAN MASA LALU — Dua kasus lain dibuka.",
+   "description": "Footage bab: Dua kasus lain dibuka. (Penyidikan 2007–2009). Narasi: Bukti DNA dan catatan perjalanan menghubungkan Tobin dengan hilangnya Hamilton dan McNicol pada 1991. Jasad-jasad keduanya ditemukan kemudian dan dakwaan terpis...",
+   "expectedFile": "footage/peter-tobin-skotlandia/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT DI PENJARA — Tarif 30 tahun tak habis.",
+   "description": "Footage bab: Tarif 30 tahun tak habis. (8 Oktober 2022). Narasi: Peter Tobin wafat di penjara Skotlandia pada Oktober 2022 setelah sakit yang memburuk. Ia telah menjalani vonis-vonisnya dengan tarif hukuman minimum tiga puluh...",
+   "expectedFile": "footage/peter-tobin-skotlandia/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga vonis dari tiga era.",
+   "description": "Footage penutup jawaban: DNA menghubungkan Tobin dengan Hamilton, McNicol, dan Kluk secara terpisah. Tarif tiga puluh tahun berakhir hanya dengan kematian 2022....",
+   "expectedFile": "footage/peter-tobin-skotlandia/vonis.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kasus dingin yang dihangatkan DNA.",
+   "description": "Footage sesudahnya: Perkembangan forensik membuka kembali dua hilangnya perempuan 1991 menjadi vonis. Glasgow, Bathgate, dan Essex kini berbagi satu nama terpid...",
+   "expectedFile": "footage/peter-tobin-skotlandia/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/peter-tobin-skotlandia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

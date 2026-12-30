@@ -1,0 +1,79 @@
+{
+ "slug": "lee-chun-jae-hwaseong",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 DNA Hwaseong, nol persidangan. Lee Chun-jae diidentifikasi DNA Korea Selatan tiga pembunuhan Hwaseong setelah wafatnya...\"",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/prolog.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEPULUH PEREMPUAN HWASEONG — Kasus dingin puluhan tahun.",
+   "description": "Footage bab: Kasus dingin puluhan tahun. (1986–1991 berantai). Narasi: Sepuluh perempuan dan gadis dibunuh secara berantai di Hwaseong, Provinsi Gyeonggi, antara 1986 dan 1991 dalam salah satu misteri kriminal terbesar Korea Selata...",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEE WAFAT DI PENJARA 1994 — Sebelum DNA bicara.",
+   "description": "Footage bab: Sebelum DNA bicara. (Hukuman terpisah adik ipar). Narasi: Lee Chun-jae wafat di penjara Korea Selatan pada 1994 saat menjalani hukuman atas pembunuhan adik iparnya dan pemerkosaan dalam perkara terpisah. Kematian di pe...",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DNA BERBICARA 2019 — Polisi mengumumkan tersangka.",
+   "description": "Footage bab: Polisi mengumumkan tersangka. (Profil genetik cocok tiga lokasi). Narasi: Pada 2019 polisi Korea Selatan mengumumkan bukti DNA profil genetik menghubungkan Lee Chun-jae dengan tiga lokasi pembunuhan Hwaseong lama tersebut. Pengumuman ...",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TAK PERNAH DIADILI SELAMANYA — Kasus Hwaseong tertutup sebagian.",
+   "description": "Footage bab: Kasus Hwaseong tertutup sebagian. (Status hukum tersangka). Narasi: Lee Chun-jae tidak pernah didakwa secara resmi atas pembunuhan-pembunuhan Hwaseong itu karena kematiannya pada 1994 jauh mendahului identifikasi DNA-nya. Sebagi...",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — DNA mengidentifikasi tanpa pernah mengadili.",
+   "description": "Footage penutup jawaban: Polisi Korea Selatan mengidentifikasi DNA Lee Chun-jae pada tiga lokasi pembunuhan Hwaseong lama pada 2019, dua puluh lima tahun setelah kem...",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/vonis.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hwaseong menunggu jawaban puluhan tahun.",
+   "description": "Footage sesudahnya: Sepuluh korban Hwaseong 1986 hingga 1991 kini namanya sebagian dijawab identifikasi DNA 2019 tanpa persidangan pengadilan mana pun. Kasus Le...",
+   "expectedFile": "footage/lee-chun-jae-hwaseong/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/lee-chun-jae-hwaseong/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

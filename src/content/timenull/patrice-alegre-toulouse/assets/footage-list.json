@@ -1,0 +1,223 @@
+{
+ "slug": "patrice-alegre-toulouse",
+ "channel": "timenull",
+ "title": "Patrice Alègre — Pembunuh Toulouse 5 Vonis",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "5 vonis di Toulouse. Patrice Alègre membunuh lima perempuan antara 1989 dan 1997 sebelum divonis seumur hidup pada 2003.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LIMA PEREMPUAN DELAPAN TAHUN — Toulouse berduka.",
+   "dateLabel": "1989–1997",
+   "brief": "Lima perempuan dibunuh di Toulouse dan sekitarnya antara 1989 dan 1997 dalam serangan-serangan terpisah. Penyidikan awal menghubungkan pola-pola serangan yang sama antar korban-korban itu. Publik Prancis mengikuti rangkaian misterius itu se",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1997 — Bukti menghubungkan.",
+   "dateLabel": "Penyidikan menemukan Alègre",
+   "brief": "Pada 1997 penyidik menangkap Patrice Alègre dan menghubungkannya dengan kelima pembunuhan perempuan itu. Bukti forensik dan kesaksian menjadi tulang punggung dakwaan terhadapnya di pengadilan. Ia didakwa atas lima pembunuhan sepanjang delap",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LIMA VONIS 2003 — Seumur hidup minimum 22.",
+   "dateLabel": "Februari 2003",
+   "brief": "Pada Februari 2003 pengadilan Prancis memvonis Alègre atas kelima dakwaan pembunuhan itu. Hukuman penjara seumur hidup dengan masa minimum dua puluh dua tahun dijatuhkan kepadanya. Vonis itu menutup penyidikan delapan tahun rangkaian Toulou",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KONTROVERSI PROSEDURAL — Petunjuk terabaikan?",
+   "dateLabel": "Skandal penyidikan Prancis",
+   "brief": "Bertahun-tahun kemudian perdebatan muncul mengenai petunjuk awal yang tidak ditindaklanjuti sebelum penangkapan Alègre. Kritik prosedural itu ditujukan kepada penyidikan Prancis, bukan membatalkan vonis pengadilannya. Kasus Alègre kini diba",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 5 vonis dalam skandal sistemik.",
+   "dateLabel": "Prancis 2003",
+   "brief": "Pengadilan Prancis memvonis lima pembunuhan pada 2003 dengan seumur hidup minimum 22 tahun. Kontroversi petunjuk terabaikan menjadi bab prosedural terpisah kasusnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Toulouse mengingat dua pelajaran.",
+   "dateLabel": "Toulouse",
+   "brief": "Vonis Alègre dan skandal penyidikannya sama-sama hidup dalam ingatan hukum Prancis. Lima perempuan itu tetap pusat moral dari seluruh berkasnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Patrice Alègre",
+   "caption": "Terpidana lima pembunuhan Toulouse yang menjalani seumur hidup sejak 2003.",
+   "role": "5 VONIS · 2003",
+   "wikiTitle": "Patrice Alègre",
+   "sourceUrl": "https://www.journaldesfemmes.fr/societe/actu/2701503-patrice-alegre-prison-couple-marie-remise-liberte-amour-femme-famille-enfants/",
+   "imageUrl": "https://img-3.journaldesfemmes.fr/xjgQ98MPaoMNsbbJMt74DtBgXb0=/1500x/smart/207439f47c394a5ca1fd39e9221500e5/ccmcms-jdf/22966236.jpg",
+   "pageTitle": "Patrice AlÃ¨gre reste en prison... et en coupleÂ : troublant",
+   "credit": "www.journaldesfemmes.fr",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/patrice-al-gre",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/patrice-al-gre.jpg",
+   "searchQuery": "Patrice Alègre patrice"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Korban perempuan Toulouse",
+   "caption": "Lima perempuan korban pembunuhan Alègre di Toulouse antara 1989 dan 1997.",
+   "role": "1989–97",
+   "wikiTitle": "Patrice Alègre",
+   "sourceUrl": "https://murderpedia.org/male.A/a/alegre-patrice-photos.htm",
+   "imageUrl": "https://murderpedia.org/male.A/images/alegre_patrice/alegre16.jpg",
+   "pageTitle": "Patrice AlÃ¨gre Photos Murderpedia, the encyclopedia of murderers",
+   "credit": "murderpedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/korban-perempuan-toulouse",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/korban-perempuan-toulouse.jpg",
+   "searchQuery": "Patrice Alègre patrice"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Toulouse, Prancis",
+   "caption": "Kota tempat Alègre membunuh lima korbannya sepanjang delapan tahun sebelum ditangkap.",
+   "role": null,
+   "wikiTitle": "Toulouse",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Toulouse",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg",
+   "pageTitle": "File:Toulouse - vue du Vieux Toulouse depuis St Sernin 06.jpg",
+   "credit": "Frédéric Neupont",
+   "license": "CC0",
+   "targetPath": "photos/toulouse-prancis.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg?width=1400",
+   "existingFile": "photos/toulouse-prancis.jpg",
+   "sizeBytes": 903816
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis 2003",
+   "caption": "Putusan pengadilan Prancis atas lima dakwaan pembunuhan Alègre di Toulouse.",
+   "role": null,
+   "wikiTitle": "Patrice Alègre",
+   "sourceUrl": "https://www.cesoirtv.com/news/actu/2224-patrice-alegre-le-tueur-en-serie-a-nouveau-inquiete-par-la-justice/",
+   "imageUrl": "https://www.cesoirtv.com/imgre/fit/~1~tgc~2024~08~21~b5489a03-1ef4-41d0-a68b-b3fe9d6530da.jpeg/660x370/quality/80/focus-point/542,305/patrice-alegre-le-tueur-en-serie-a-nouveau-inquiete-par-la-justice.jpg",
+   "pageTitle": "Patrice AlÃ¨gre : Le tueur en sÃ©rie Ã  nouveau inquiÃ©tÃ© par la justice ? - TV Grandes chaÃ®nes",
+   "credit": "www.cesoirtv.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-2003",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-2003.jpg",
+   "searchQuery": "Patrice Alègre patrice"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

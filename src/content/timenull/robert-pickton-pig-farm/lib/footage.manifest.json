@@ -1,0 +1,79 @@
+{
+ "slug": "robert-pickton-pig-farm",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"26 vonis pembunuhan. Robert Pickton membunuh perempuan — banyak pekerja seks — di peternakan babinya Kanada; penggeledah...\"",
+   "expectedFile": "footage/robert-pickton-pig-farm/prolog.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEREMPUAN HILANG SATU DEMI SATU — Downtown Eastside Vancouver.",
+   "description": "Footage bab: Downtown Eastside Vancouver. (1990-an). Narasi: Perempuan-perempuan hilang dari kawasan Downtown Eastside Vancouver sepanjang 1990-an. Banyak yang terakhir terlihat menuju peternakan Pickton di Port Coquitlam...",
+   "expectedFile": "footage/robert-pickton-pig-farm/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIGELEDAH 2002 — Surat senjata memicu masuk.",
+   "description": "Footage bab: Surat senjata memicu masuk. (22 Februari 2002). Narasi: Pada 22 Februari 2002 polisi menggeledah peternakan Pickton atas dakwaan senjata api. Penggeledahan itu menemukan sisa manusia dan barang bukti korban-korban hi...",
+   "expectedFile": "footage/robert-pickton-pig-farm/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS 2007 — Seumur hidup Kanada.",
+   "description": "Footage bab: Seumur hidup Kanada. (Enam dakwaan utama). Narasi: Pada 2007 juri memvonis Pickton bersalah atas enam dakwaan pembunuhan tingkat pertama. Hukuman seumur hidup dengan kelayakan parole setelah 25 tahun dijatuhkan....",
+   "expectedFile": "footage/robert-pickton-pig-farm/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2024 — Di penjara Kanada.",
+   "description": "Footage bab: Di penjara Kanada. (31 Mei 2024). Narasi: Robert Pickton wafat di penjara Kanada pada 31 Mei 2024. Ia menjalani 17 tahun dari vonis seumur hidupnya. Banyak keluarga korban masih menuntut identifikasi le...",
+   "expectedFile": "footage/robert-pickton-pig-farm/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 26 vonis dari satu peternakan.",
+   "description": "Footage penutup jawaban: Pengadilan Kanada memvonis enam dakwaan utama pada 2007 dan 20 dakwaan lain menyusul. Penggeledahan 2002 di Port Coquitlam membuka seluruh r...",
+   "expectedFile": "footage/robert-pickton-pig-farm/vonis.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Inkuiri perlindungan perempuan hilang.",
+   "description": "Footage sesudahnya: Kasus Pickton memicu inkuiri publik atas kegagalan menghubungkan laporan orang hilang. Nama-nama korban kini tercatat dalam memorial resmi B...",
+   "expectedFile": "footage/robert-pickton-pig-farm/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/robert-pickton-pig-farm/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

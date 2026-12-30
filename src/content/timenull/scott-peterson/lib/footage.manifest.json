@@ -1,0 +1,79 @@
+{
+ "slug": "scott-peterson",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pagi Natal 2002, Laci Peterson (27, hamil 8 bulan) dinyatakan hilang dari Modesto. Suaminya mengaku memancing. Empat bul...\"",
+   "expectedFile": "footage/scott-peterson/prolog.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · NATAL ITU — Laci tidak pulang.",
+   "description": "Footage bab: Laci tidak pulang. (24 Desember 2002). Narasi: 24 Desember 2002, Scott Peterson melapor istrinya Laci (27, hamil 8 bulan) hilang dari rumah mereka di Modesto. Ia mengaku pagi itu memancing di Berkeley Marina...",
+   "expectedFile": "footage/scott-peterson/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TELUK — Laut mengembalikan mereka.",
+   "description": "Footage bab: Laut mengembalikan mereka. (April 2003). Narasi: April 2003 jasad janin laki-laki terdampar di Richmond Point Isabel; jasad Laci ditemukan tak jauh. Lokasi itu berjarak bermil dari tempat Scott mengaku memanci...",
+   "expectedFile": "footage/scott-peterson/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI — Redwood City menjatuhkan mati.",
+   "description": "Footage bab: Redwood City menjatuhkan mati. (2004). Narasi: Sidang dipindah ke Redwood City. Amber Frey — kekasih gelap Scott — bersaksi dan merekam panggilan teleponnya. November 2004 Scott divonis mati atas pembunuhan ...",
+   "expectedFile": "footage/scott-peterson/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MATI DIBATALKAN — Hidup seumur tetap.",
+   "description": "Footage bab: Hidup seumur tetap. (2020 – 2021). Narasi: 2020 Mahkamah Agung California membatalkan hukuman mati karena pemilihan juri — tetapi menguatkan vonis bersalah. 2021 Scott di-resentence seumur hidup tanpa pa...",
+   "expectedFile": "footage/scott-peterson/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bersalah tetap. Mati menjadi seumur hidup.",
+   "description": "Footage penutup jawaban: Scott Peterson divonis membunuh Laci Peterson dan janin Conner (2004). Hukuman matinya dibatalkan Mahkamah Agung California (2020); ia di-re...",
+   "expectedFile": "footage/scott-peterson/vonis.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Conner & Laci.",
+   "description": "Footage sesudahnya: Keluarga Peterson (orang tua Laci) mendirikan advokasi korban dan tetap menuntut keadilan penuh. Teluk San Francisco tetap menjadi lokasi zi...",
+   "expectedFile": "footage/scott-peterson/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

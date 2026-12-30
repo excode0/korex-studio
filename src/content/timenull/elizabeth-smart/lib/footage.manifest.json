@@ -1,0 +1,88 @@
+{
+ "slug": "elizabeth-smart",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Malam 5 Juni 2002, penculik bertopeng masuk kamarnya. Sembilan bulan kemudian, ia ditemukan berjalan di jalan — oleh ora...\"",
+   "expectedFile": "footage/elizabeth-smart/prolog.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KAMAR ITU — Masuk lewat jendela.",
+   "description": "Footage bab: Masuk lewat jendela. (5 Juni 2002 · dini hari). Narasi: Dini hari 5 Juni 2002, pria bertopeng masuk rumah keluarga Smart di Salt Lake City dan menyandera Elizabeth (14) dengan pisau. Adiknya menyaksikan dari tempat t...",
+   "expectedFile": "footage/elizabeth-smart/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HUJAN POSTER — Amerika mencari Elizabeth.",
+   "description": "Footage bab: Amerika mencari Elizabeth. (2002). Narasi: Poster wajah Elizabeth tersebar nasional; program berita kriminal menjadikannya wajah anak hilang paling dikenal. Polisi menyisir jejak Mitchell — termasuk sket...",
+   "expectedFile": "footage/elizabeth-smart/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIA DITEMUKAN — Televisi menyelamatkan.",
+   "description": "Footage bab: Televisi menyelamatkan. (12 Maret 2003). Narasi: 12 Maret 2003, pasangan suami-istri di Sandy, Utah mengenali Mitchell & Barzee dari segmen America's Most Wanted. Mereka menelepon polisi; Elizabeth ditemukan h...",
+   "expectedFile": "footage/elizabeth-smart/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS FEDERAL — Seumur hidup Mitchell.",
+   "description": "Footage bab: Seumur hidup Mitchell. (2009 – 2011). Narasi: Wanda Barzee divonis 15 tahun penjara federal (2009). Brian Mitchell divonis seumur hidup (2011) atas penculikan & penyerangan federal. Elizabeth bersaksi di si...",
+   "expectedFile": "footage/elizabeth-smart/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · SUARA ITU — Advokat global.",
+   "description": "Footage bab: Advokat global. (2003 – kini). Narasi: Elizabeth Smart mendirikan yayasan korban penculikan dan berpidato di kongres banyak negara. Ia menulis memoar ‘My Story’ (2013) yang diterjemahkan luas. Namany...",
+   "expectedFile": "footage/elizabeth-smart/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mitchell seumur hidup federal.",
+   "description": "Footage penutup jawaban: Brian David Mitchell divonis seumur hidup penjara federal (2011) atas penculikan Elizabeth Smart. Wanda Barzee divonis 15 tahun federal (200...",
+   "expectedFile": "footage/elizabeth-smart/vonis.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — 9 bulan, seumur advokasi.",
+   "description": "Footage sesudahnya: Elizabeth Smart menjadi advokat undang-undang anak hilang di banyak parlemen dunia. Nama Mitchell & Barzee hidup sebagai terpidana federal; ...",
+   "expectedFile": "footage/elizabeth-smart/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/elizabeth-smart/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "green-river-ridgway",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Sepanjang Sungai Green, jasad-jasad perempuan ditemukan selama bertahun-tahun. Pria yang membunuh mereka bekerja sebagai...\"",
+   "expectedFile": "footage/green-river-ridgway/prolog.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SUNGAI ITU — Korban pertama ditemukan.",
+   "description": "Footage bab: Korban pertama ditemukan. (1982). Narasi: 1982: jasad perempuan mulai ditemukan di sepanjang Green River, King County. Usianya belasan hingga dua puluhan; banyak yang pekerja seks jalanan. Pasukan polis...",
+   "expectedFile": "footage/green-river-ridgway/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERUS BERTAMBAH — Selusin tahun pembunuhan.",
+   "description": "Footage bab: Selusin tahun pembunuhan. (1980-an – 1990-an). Narasi: Pembunuhan berlanjut hingga 1998. Ridgway membunuh dengan modus menjemput korban sebagai pelanggan. Ia adalah warga berkamuflase: pengecat truk Boeing, ayah, su...",
+   "expectedFile": "footage/green-river-ridgway/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DNA BICARA — Ridgway ditangkap.",
+   "description": "Footage bab: Ridgway ditangkap. (30 November 2001). Narasi: Pengujian DNA akhirnya mencocokkan air liur Ridgway dengan bukti dari TKP lama. 30 November 2001, ia ditangkap di pabriknya di Renton. Untuk pertama kalinya ter...",
+   "expectedFile": "footage/green-river-ridgway/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENGAKU 71 KALI — Deal untuk nyawanya.",
+   "description": "Footage bab: Deal untuk nyawanya. (Desember 2003). Narasi: Ridgway mengaku 71 pembunuhan dan menunjukkan lokasi-lokasi baru sebagai imbalan bebas hukuman mati. Jaksa menerima 48 seumur hidup di Washington (+1 Oregon) = ...",
+   "expectedFile": "footage/green-river-ridgway/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MASIH HIDUP — Tua di penjara.",
+   "description": "Footage bab: Tua di penjara. (2003 – kini). Narasi: Ridgway menjalani hukuman seumur hidup di penjara Washington tanpa parole. Pencarian sisa jasad korban yang belum ditemukan berlanjut bertahun-tahun. Keluarga k...",
+   "expectedFile": "footage/green-river-ridgway/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 49 seumur hidup berturut-turut.",
+   "description": "Footage penutup jawaban: Gary Ridgway mengaku 71 pembunuhan dalam plea deal (2003) untuk menghindari hukuman mati. Ia divonis 48 seumur hidup berturut-turut di Washi...",
+   "expectedFile": "footage/green-river-ridgway/vonis.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sungai yang mengingat.",
+   "description": "Footage sesudahnya: Nama-nama korban Green River kini dibacakan dalam peringatan tahunan King County. Task Force Green River menjadi model satuan kasus berantai...",
+   "expectedFile": "footage/green-river-ridgway/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/green-river-ridgway/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

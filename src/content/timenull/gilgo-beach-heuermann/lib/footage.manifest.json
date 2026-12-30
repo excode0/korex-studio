@@ -1,0 +1,79 @@
+{
+ "slug": "gilgo-beach-heuermann",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Sepuluh set jasad. Pantai Gilgo Long Island menyimpan sisa manusia sejak 2010 — puluhan kematian yang satu per satu dida...\"",
+   "expectedFile": "footage/gilgo-beach-heuermann/prolog.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JASAD DI PINGGIR JALAN — Pencarian orang hilang berubah.",
+   "description": "Footage bab: Pencarian orang hilang berubah. (Desember 2010). Narasi: Pencarian Shannon Gilbert pada Desember 2010 justru membuka penemuan sisa manusia di Gilgo Beach. Penemuan berikutnya datang bergelombang sepanjang koridor pant...",
+   "expectedFile": "footage/gilgo-beach-heuermann/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GILGO FOUR — Empat perempuan sejenis nasib.",
+   "description": "Footage bab: Empat perempuan sejenis nasib. (Pola terhubung). Narasi: Empat korban perempuan ditemukan berdekatan dan dihubungkan sebagai pola tunggal oleh penyidik. Ketiganya berasal dari pencarian jaringan daring dengan pola ser...",
+   "expectedFile": "footage/gilgo-beach-heuermann/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 2023 — Dakwaan pertama diumumkan.",
+   "description": "Footage bab: Dakwaan pertama diumumkan. (Juli 2023). Narasi: Pada Juli 2023 Rex Heuermann ditangkap dan didakwa atas pembunuhan tiga dari Gilgo Four. Penyidik mengaitkannya melalui bukti telepon, kendaraan, dan dokumen ya...",
+   "expectedFile": "footage/gilgo-beach-heuermann/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENUNGGU PERSIDANGAN — Belum ada vonis.",
+   "description": "Footage bab: Belum ada vonis. (Status hukum). Narasi: Dakwaan diperluas pada 2024 mencakup korban tambahan dalam rangkaian yang sama. Perkara ini masih berada pada tahap praperadilan tanpa putusan bersalah. Praduga...",
+   "expectedFile": "footage/gilgo-beach-heuermann/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sepuluh jasad, dakwaan berkelanjutan.",
+   "description": "Footage penutup jawaban: Penemuan 2010 membuka satu rangkaian terpanjang Long Island. Dakwaan 2023 belum menjadi vonis pengadilan....",
+   "expectedFile": "footage/gilgo-beach-heuermann/vonis.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sidang akan menulis bab terakhirnya.",
+   "description": "Footage sesudahnya: Keluarga korban menunggu persidangan sebagai jawaban resmi berikutnya. Sepuluh nama di Ocean Parkway masih menuntut putusan final pengadilan...",
+   "expectedFile": "footage/gilgo-beach-heuermann/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/gilgo-beach-heuermann/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

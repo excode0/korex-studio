@@ -1,0 +1,79 @@
+{
+ "slug": "john-bunting-snowtown",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"11 korban dalam tong. John Bunting dan komplotannya membunuh sebelas orang Australia Selatan dan menyembunyikan jasadnya...\"",
+   "expectedFile": "footage/john-bunting-snowtown/prolog.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KELOMPOK DAN KORBAN KENALAN — Dekat lalu dibunuh.",
+   "description": "Footage bab: Dekat lalu dibunuh. (1992–1999). Narasi: Bunting memimpin lingkaran dekatnya di Adelaide membunuh teman-teman dan kenalan mereka sendiri selama bertahun-tahun. Sebelas korban dibunuh satu per satu anta...",
+   "expectedFile": "footage/john-bunting-snowtown/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TONG DI BANK TUA — Delapan jasad ditemukan.",
+   "description": "Footage bab: Delapan jasad ditemukan. (Snowtown 1999). Narasi: Pada Mei 1999 polisi menggerebek bank tua di Snowtown atas penyelidikan terpisah yang mengarah ke sana. Di dalamnya ditemukan delapan tong berisi jasad-jasad ko...",
+   "expectedFile": "footage/john-bunting-snowtown/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 11 VONIS SEumur HIDUP — Tanpa pembebasan.",
+   "description": "Footage bab: Tanpa pembebasan. (Pengadilan 2003). Narasi: Pada 2003 pengadilan Australia Selatan memvonis Bunting atas sebelas dakwaan pembunuhan. Hukuman seumur hidup tanpa kemungkinan pembebasan bersyarat dijatuhkan ...",
+   "expectedFile": "footage/john-bunting-snowtown/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NAMA SNOWTOWN BERUBAH — Terkenal tongnya.",
+   "description": "Footage bab: Terkenal tongnya. (Kota kecil Australia Selatan). Narasi: John Bunting tetap menjalani hukuman seumur hidup tanpa bebasnya di penjara Australia hingga kini. Kota kecil Snowtown selamanya dikaitkan dengan penemuan tong ...",
+   "expectedFile": "footage/john-bunting-snowtown/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 11 vonis dari delapan tongnya.",
+   "description": "Footage penutup jawaban: Pengadilan Australia Selatan memvonis sebelas pembunuhan pada 2003. Tong-tong bank Snowtown menjadi bukti paling terkenal kasus itu....",
+   "expectedFile": "footage/john-bunting-snowtown/vonis.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Snowtown tak pernah sama lagi.",
+   "description": "Footage sesudahnya: Penggerebekan Mei 1999 mengubah kota kecil itu menjadi nama kejahatan abadi. Sebelas korban Snowtown kini tercatat dalam berkas pengadilan A...",
+   "expectedFile": "footage/john-bunting-snowtown/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/john-bunting-snowtown/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

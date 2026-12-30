@@ -1,0 +1,64 @@
+DOWNLOAD LIST — bts-4g-johnny-plate (channel timenull)
+Judul: BTS 4G — Sinyal yang Tak Pernah Tiba
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): BTS 4G
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Delapan triliun rupiah. Itu taksiran uang negara yang hilang dari proyek menara sinyal di desa-desa terjauh. Dan menteri yang menandatangani
+     Isi narasi:  BTS 4G — Sinyal yang Tak Pernah Tiba
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Empat ribu titik, delapan triliun hilang.
+     Isi narasi:  Proyeknya bernama BTS 4G BAKTI, milik Kementerian Komunikasi dan Informatika. Ada lima paket pembangunan menara untuk daerah 3T: terdepan, terluar, tertinggal. 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ditangkap saat masih menjabat.
+     Isi narasi:  Pada 17 Mei 2023, Kejaksaan Agung menetapkan Menteri Kominfo aktif Johnny G. Plate sebagai tersangka, lalu menahannya di hari yang sama. Dua nama lain ikut dite
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Lima belas tahun penjara.
+     Isi narasi:  Enam bulan setelah penahanan, Pengadilan Tipikor Jakarta memvonis Johnny lima belas tahun penjara. Ditambah denda satu miliar dan uang pengganti 15,5 miliar rup
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Vonisnya tetap, bebannya bertambah.
+     Isi narasi:  Di tingkat banding, hukuman penjara Johnny tetap lima belas tahun. Yang naik adalah tagihannya: uang pengganti menjadi 16,1 miliar rupiah ditambah sepuluh ribu 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Satu ditolak, satu dipangkas.
+     Isi narasi:  Di Mahkamah Agung, nasib Johnny dan Anang berpisah. Kasasi Johnny ditolak pada 9 Juli 2024. Satu unit Land Rover miliknya dirampas negara. Sembilan hari kemudia
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tetap lima belas tahun.
+     Isi narasi:  Hasil akhirnya inkrah: lima belas tahun penjara. Kasasi ditolak Juli 2024, Peninjauan Kembali ditolak pada 9 Mei 2025. Denda satu miliar dan uang pengganti 16,1
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Layar tanpa sinyal.
+     Isi narasi:  Delapan triliun lebih itu mudah ditulis dalam laporan audit. Yang sulit dihitung adalah warga di desa 3T yang sampai hari ini masih menunggu sinyal.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

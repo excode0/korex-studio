@@ -1,0 +1,229 @@
+{
+ "slug": "ed-kemper-coed",
+ "channel": "timenull",
+ "title": "Ed Kemper — Pembunuh Mahasiswa Santa Cruz",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "10 korban, termasuk ibunya sendiri. Ed Kemper membunuh mahasiswa Santa Cruz pada 1972–73 — lalu menyerahkan diri ke polisi dan mengaku semuanya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DUA KAKEK-NENEK 1964 — Pembunuhan pertama.",
+   "dateLabel": "Usia 15 tahun",
+   "brief": "Kemper membunuh kakek dan neneknya di peternakan keluarga California pada 1964 saat berusia 15 tahun. Pengadilan anak menempatkannya di institusi sampai ia dilepas pada akhir 1960-an. Ia kembali ke masyarakat dan mulai kehidupan dewasa di C",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SANTA CRUZ 1972–73 — Pola kampus terdeteksi.",
+   "dateLabel": "Mahasiswa hilang.",
+   "brief": "Selama 1972–1973 mahasiswi-mahasiswi hilang satu per satu di kawasan Santa Cruz. Kemper yang ramah dan berbadan besar membuat banyak korban lengah. Jumlah korbannya di California akhirnya tercatat delapan orang.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MEMBUNUH IBUNYA — Titik akhir rangkaian.",
+   "dateLabel": "21 April 1973",
+   "brief": "Pada 21 April 1973 Kemper membunuh ibunya di rumah keluarga. Ia kemudian membunuh teman ibunya di rumah yang sama pada malam itu. Setelahnya ia menyetir dan menyerahkan diri ke polisi di Colorado.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SEUMUR HIDUP 1973 — Delapan vonis.",
+   "dateLabel": "November 1973",
+   "brief": "Pada November 1973 juri memvonis Kemper bersalah atas delapan pembunuhan. Hukuman seumur hidup dijatuhkan kepadanya di California. Ia tetap berada di penjara California selama lebih dari lima dekade sesudahnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 8 vonis, 1 penyerahan diri.",
+   "dateLabel": "November 1973",
+   "brief": "Pengakuan dan penyerahan dirinya pada 1973 membuka seluruh rangkaian Santa Cruz. Vonnis seumur hidup itu tetap berlaku selama lima dekade lebih.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap di penjara California.",
+   "dateLabel": "California",
+   "brief": "Kemper berulang kali ditolak pembebasan bersyarat oleh dewan penjara California. Kasusnya menjadi rujukan klasik studi pembunuh terorganisasi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Edmund Kemper",
+   "caption": "Terpidana delapan pembunuhan Santa Cruz, divonis seumur hidup pada 1973.",
+   "role": "SEUMUR HIDUP · 1973",
+   "wikiTitle": "Edmund Kemper",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Edmund_Kemper",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Kempermugshot.jpg",
+   "pageTitle": "File:Kempermugshot.jpg",
+   "credit": "Santa Cruz County Sheriff's Office Cropped by Zaostao",
+   "license": "Public domain",
+   "targetPath": "photos/edmund-kemper.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Kempermugshot.jpg?width=1400",
+   "existingFile": "photos/edmund-kemper.jpg",
+   "sizeBytes": 130013
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Korban Santa Cruz",
+   "caption": "Delapan perempuan muda yang dibunuh Kemper pada 1972–1973 di California.",
+   "role": "8 KORBAN",
+   "wikiTitle": "Edmund Kemper",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/edmund-kemper-30702.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/og-edmund-kemper-30702.jpg",
+   "pageTitle": "Edmund Kemper Biography - Facts, Childhood, Life & Crimes of Serial Killer",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/korban-santa-cruz.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Kempermugshot.jpg?width=1400",
+   "existingFile": "photos/korban-santa-cruz.jpg",
+   "sizeBytes": 130013,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/korban-santa-cruz.jpg",
+   "searchQuery": "Edmund Kemper kemper"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Santa Cruz, California",
+   "caption": "Kawasan kampus tempat Kemper memburu korban pada 1972–1973.",
+   "role": null,
+   "wikiTitle": "Santa Cruz, California",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz%2C_California",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Mission_Santa_Cruz_(8321945663).jpg",
+   "pageTitle": "File:Mission Santa Cruz (8321945663).jpg",
+   "credit": "Don DeBold from San Jose, CA, USA",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/santa-cruz-california.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Mission_Santa_Cruz_(8321945663).jpg?width=1400",
+   "existingFile": "photos/santa-cruz-california.jpg",
+   "sizeBytes": 1087379
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penyerahan diri 1973",
+   "caption": "Pengakuan Kemper kepada polisi Pueblo setelah membunuh ibunya pada April 1973.",
+   "role": null,
+   "wikiTitle": "Edmund Kemper",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/edmund-kemper-30702.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/edmund-kemper-2.jpg",
+   "pageTitle": "Edmund Kemper Biography - Facts, Childhood, Life & Crimes of Serial Killer",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penyerahan-diri-1973.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Kempermugshot.jpg?width=1400",
+   "existingFile": "photos/penyerahan-diri-1973.jpg",
+   "sizeBytes": 130013,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penyerahan-diri-1973.jpg",
+   "searchQuery": "Edmund Kemper kemper"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

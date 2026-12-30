@@ -1,0 +1,97 @@
+{
+ "slug": "bom-bali-2002",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pukul 23.05 di Kuta, dua bom meledak dalam hitungan menit. 202 nyawa dari 21 negara lenyap dalam satu malam....\"",
+   "expectedFile": "footage/bom-bali-2002/prolog.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LEDAKAN — Kuta terbakar.",
+   "description": "Footage bab: Kuta terbakar. (12 Oktober 2002 · 23.05). Narasi: 12 Oktober 2002, Sabtu malam. Jalan Legian penuh wisatawan akhir pekan. Bom mobil meledak di depan Sari Club; bom rompi meledak di Paddy's Pub di seberang. 202 ...",
+   "expectedFile": "footage/bom-bali-2002/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KEJUTAN — Indonesia berduka.",
+   "description": "Footage bab: Indonesia berduka. (13 Oktober 2002). Narasi: Pemerintah menyatakan inilah serangan teroris terbesar dalam sejarah Indonesia. Rumah sakit di Denpasar penuh; korban dievakuasi ke Australia. Dunia menyebut: B...",
+   "expectedFile": "footage/bom-bali-2002/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BURONAN — Amrozi tertangkap.",
+   "description": "Footage bab: Amrozi tertangkap. (November 2002). Narasi: Polisi menangkap Amrozi — pemilik mobil L300 yang dijejaki dari plat nomor. Dari pengakuannya, jejak mengarah ke Imam Samudra dan Mukhlas. Jaringan Jemaah Islam...",
+   "expectedFile": "footage/bom-bali-2002/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS MATI — Pengadilan Denpasar.",
+   "description": "Footage bab: Pengadilan Denpasar. (Agustus 2003). Narasi: Amrozi divonis mati. Imam Samudra dan Mukhlas menyusul di sidang terpisah. Hambali ditangkap di Thailand dan diserahkan ke proses hukum AS. Jaksa menyebut otak ...",
+   "expectedFile": "footage/bom-bali-2002/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · EKSEKUSI — Tiga nama dieksekusi.",
+   "description": "Footage bab: Tiga nama dieksekusi. (9 November 2008). Narasi: Di Nusa Kambangan, Amrozi, Imam Samudra, dan Mukhlas dieksekusi regu tembak. Keluarga korban di Kuta merayakan dengan ziarah, bukan dentuman. Monumen Ground Zer...",
+   "expectedFile": "footage/bom-bali-2002/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · SESUDAHNYA — Peringatan tiap tahun.",
+   "description": "Footage bab: Peringatan tiap tahun. (2002 – kini). Narasi: Setiap Oktober, keluarga korban dari 21 negara kembali ke Kuta mengenang 202 nama. Kota yang dulu takut sepi kini hidup — dengan monumen di tengahnya. Pelajaran...",
+   "expectedFile": "footage/bom-bali-2002/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga terpidana mati dieksekusi.",
+   "description": "Footage penutup jawaban: Amrozi, Imam Samudra, dan Mukhlas divonis mati oleh pengadilan Indonesia. Eksekusi dilaksanakan 9 November 2008 di Nusa Kambangan. Pelaku la...",
+   "expectedFile": "footage/bom-bali-2002/vonis.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — 202 nama di Kuta.",
+   "description": "Footage sesudahnya: Monumen Ground Zero menuliskan setiap korban — dari turis hingga warga Bali. Keluarga korban mendirikan yayasan dan beasiswa atas nama korba...",
+   "expectedFile": "footage/bom-bali-2002/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/bom-bali-2002/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "aileen-wuornos",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"7 korban dalam setahun. Aileen Wuornos membunuh tujuh pria di jalan raya Florida pada 1989–90 — lalu dieksekusi pada 200...\"",
+   "expectedFile": "footage/aileen-wuornos/prolog.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · POLA JALAN RAYA — Pria ditemukan tewas di mobil.",
+   "description": "Footage bab: Pria ditemukan tewas di mobil. (1989–1990). Narasi: Para korban ditemukan tewas dengan luka tembak di mobil atau perkemahan di sepanjang jalan raya Florida. Wuornos bekerja sebagai pekerja seks jalanan dan mengak...",
+   "expectedFile": "footage/aileen-wuornos/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1991 — Surat gadai jadi petunjuk.",
+   "description": "Footage bab: Surat gadai jadi petunjuk. (Januari 1991). Narasi: Barang-barang korban yang digadaikan Wuornos mengarahkannya kepada penyidik. Ia ditangkap pada Januari 1991 di sebuah bar di Port Orange. Dari tangkapan itu ran...",
+   "expectedFile": "footage/aileen-wuornos/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU BERSALAH — Enam vonis mati.",
+   "description": "Footage bab: Enam vonis mati. (1992). Narasi: Wuornos mengaku bersalah atas enam pembunuhan dan menerima vonis mati. Pengadilan Florida menjatuhkan hukuman mati atasnya. Kasusnya menjadi perdebatan nasional...",
+   "expectedFile": "footage/aileen-wuornos/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EKSEKUSI 2002 — Florida State Prison.",
+   "description": "Footage bab: Florida State Prison. (9 Oktober 2002). Narasi: Wuornos dieksekusi dengan injeksi mematikan pada 9 Oktober 2002. Ia menjadi perempuan pertama yang dieksekusi di Florida pada era modern hukuman mati. Kisahnya ...",
+   "expectedFile": "footage/aileen-wuornos/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 7 korban, 1 eksekusi.",
+   "description": "Footage penutup jawaban: Pengadilan mengakui enam vonis mati atas pembunuhan jalan raya 1989–90. Florida mengeksekusinya pada 2002 — kasus ini tetap memecah opini pu...",
+   "expectedFile": "footage/aileen-wuornos/vonis.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari berkas menjadi film.",
+   "description": "Footage sesudahnya: Kisah Wuornos diangkat menjadi film Monster (2003) yang memenangkan Piala Oscar. Perdebatan tentang trauma dan keadilan dalam kasusnya terus...",
+   "expectedFile": "footage/aileen-wuornos/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/aileen-wuornos/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

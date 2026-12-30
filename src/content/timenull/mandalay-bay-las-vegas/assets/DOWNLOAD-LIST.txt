@@ -1,0 +1,64 @@
+DOWNLOAD LIST — mandalay-bay-las-vegas (channel timenull)
+Judul: Mandalay Bay — 91 Detik yang Tak Terjelaskan
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Stephen Paddock, 2017 Las Vegas shooting, Mandalay Bay, Route 91 Harvest, Mandalay Bay
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di atas festival country Route 91, tembakan beruntun datang dari jendela lantai 32 hotel. Motifnya hingga kini tidak diketahui siapa pun res
+     Isi narasi:  Mandalay Bay — 91 Detik yang Tak Terjelaskan
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Festival jadi TKP.
+     Isi narasi:  1 Oktober 2017 pukul 22.05, tembakan beruntun pertama terdengar di festival country Route 91 Harvest. Sumber suara berada di jendela lantai 32 Mandalay Bay di s
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Gelombang utama.
+     Isi narasi:  Gelombang tembakan utama berlangsung sekitar 91 detik menurut laporan LVMPD. Total serangan dari suite berlangsung sekitar 10 menit dengan jeda. 60 orang tewas 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Paddock ditemukan tewas.
+     Isi narasi:  Polisi menerobos suite 32-135 dan menemukan Stephen Paddock tewas bunuh diri. Ratusan senjata & amunisi ditemukan di kamar dan mobilnya menurut LVMPD. Tidak ada
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tanpa motif resmi.
+     Isi narasi:  LVMPD merilis laporan awal Januari 2018: tidak ada motif yang dapat ditetapkan. FBI kemudian menegaskan hal serupa — tidak ada ideologi atau pesan yang ditemuka
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Kota yang menyala berkabung.
+     Isi narasi:  Las Vegas meredupkan lampu Strip sebagai penghormatan semalam setelah serangan. Monumen musisi & korban Route 91 dibangun di lokasi festival. Setiap 1 Oktober, 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pelaku tewas. Motif: tidak resmi ditemukan.
+     Isi narasi:  Stephen Paddock ditemukan tewas bunuh diri di suite Mandalay Bay pada malam serangan. LVMPD/FBI tidak menetapkan motif resmi apa pun untuk penembakan massal 1 O
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 91 detik di Strip.
+     Isi narasi:  Lokasi festival kini menjadi ruang terbuka kenangan Route 91. Keluarga korban terus menuntut jawaban motif yang tidak pernah dijawab laporan resmi. Keamanan hot
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

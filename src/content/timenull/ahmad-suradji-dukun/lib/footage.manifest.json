@@ -1,0 +1,79 @@
+{
+ "slug": "ahmad-suradji-dukun",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"42 perempuan diakui. Dukun Ahmad Suradji membunuh puluhan perempuan Deli Serdang 1986–97 sebelum dieksekusi tembak pada ...\"",
+   "expectedFile": "footage/ahmad-suradji-dukun/prolog.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUKUN DAN JANJI GAIB — Perempuan datang berobat.",
+   "description": "Footage bab: Perempuan datang berobat. (Deli Serdang 1986–97). Narasi: Ahmad Suradji dikenal sebagai dukun yang didatangi perempuan-perempuan untuk berbagai hajat hidup mereka. Ia meminta syarat ritual yang mengharuskan korban data...",
+   "expectedFile": "footage/ahmad-suradji-dukun/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DICURIGAI WARGA 1997 — Bau membuka kasus.",
+   "description": "Footage bab: Bau membuka kasus. (Penggalian mencurigakan). Narasi: Warga mulai curiga atas bau dan aktivitas penggalian mencurigakan di sekitar rumah Suradji. Kecurigaan itu membawa polisi menggeledah dan menangkap Suradji pada...",
+   "expectedFile": "footage/ahmad-suradji-dukun/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 42 — Pengakuan puluhan nama.",
+   "description": "Footage bab: Pengakuan puluhan nama. (Interogasi penyidik). Narasi: Suradji mengaku kepada penyidik telah membunuh 42 perempuan antara 1986 dan 1997. Pengakuan itu menjadikannya salah satu pembunuh berantai paling produktif dala...",
+   "expectedFile": "footage/ahmad-suradji-dukun/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 2008 — Regu tembak Indonesia.",
+   "description": "Footage bab: Regu tembak Indonesia. (10 Juli 2008). Narasi: Pengadilan Indonesia memvonis Ahmad Suradji hukuman mati atas pembunuhan-pembunuhannya. Ia dieksekusi regu tembak pada 10 Juli 2008 setelah proses hukumnya tunt...",
+   "expectedFile": "footage/ahmad-suradji-dukun/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 42 diakui dari pekarangan rumahnya.",
+   "description": "Footage penutup jawaban: Suradji mengaku membunuh 42 perempuan Deli Serdang antara 1986 dan 1997. Pengadilan Indonesia mengeksekusinya pada Juli 2008....",
+   "expectedFile": "footage/ahmad-suradji-dukun/vonis.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Deli Serdang mencatat namanya.",
+   "description": "Footage sesudahnya: Kasus dukun pembunuh itu mengubah kewaspadaan warga Sumatera Utara terhadap ritual gaib. 42 perempuan itu kini tercatat dalam arsip kepolisi...",
+   "expectedFile": "footage/ahmad-suradji-dukun/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/ahmad-suradji-dukun/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

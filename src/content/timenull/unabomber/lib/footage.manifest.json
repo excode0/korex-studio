@@ -1,0 +1,97 @@
+{
+ "slug": "unabomber",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Selama 17 tahun, paket-paket misterius meledak di universitas dan maskapai. Penulisnya menuntut agar medianya menerbitka...\"",
+   "expectedFile": "footage/unabomber/prolog.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BOM PERTAMA — Universitas Northwestern.",
+   "description": "Footage bab: Universitas Northwestern. (25 Mei 1978). Narasi: 25 Mei 1978, bom surat meledak di Universitas Northwestern — seorang satpam terluka. FBI menamai pelakunya UNABOM (University and Airline Bombing). Selama 17 ta...",
+   "expectedFile": "footage/unabomber/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TARGET MELUAS — Toko komputer & universitas.",
+   "description": "Footage bab: Toko komputer & universitas. (1985). Narasi: 1985, bom di toko komputer Sacramento menewaskan pemiliknya Hugh Scrutton. Target berikutnya profesor, eksekutif iklan, dan agen CIA. FBI menghimpun profil: pri...",
+   "expectedFile": "footage/unabomber/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MANIFESTO — Terbitkan atau berhenti = bom jalan.",
+   "description": "Footage bab: Terbitkan atau berhenti = bom jalan. (1995). Narasi: 1995 Kaczynski menuntut surat kabar menerbitkan manifesto 35.000 katanya — atau pembunuhan berlanjut. New York Times dan Washington Post menerbitkannya serentak...",
+   "expectedFile": "footage/unabomber/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DITANGKAP — Kabin Montana.",
+   "description": "Footage bab: Kabin Montana. (3 April 1996). Narasi: 3 April 1996, FBI menangkap Ted Kaczynski di kabin terpencil dekat Lincoln, Montana. Di dalamnya ditemukan bahan peledak, bom jadi, dan draf manuskrip. Pria yan...",
+   "expectedFile": "footage/unabomber/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MENGAKU BERSALAH — Seumur hidup tanpa parole.",
+   "description": "Footage bab: Seumur hidup tanpa parole. (1998). Narasi: Kaczynski mengaku bersalah dalam plea deal yang menyelamatkannya dari hukuman mati. Hakim menjatuhkan seumur hidup tanpa kemungkinan pembebasan bersyarat. Ia di...",
+   "expectedFile": "footage/unabomber/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · TEWAS DI SEL — Kaczynski wafat.",
+   "description": "Footage bab: Kaczynski wafat. (10 Juni 2023). Narasi: 10 Juni 2023, Ted Kaczynski ditemukan tewas di selnya menurut Biro Penjara Federal. Penyebab resmi: bunuh diri. Tiga korban tewas dan 23 terluka tetap menjadi a...",
+   "expectedFile": "footage/unabomber/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Seumur hidup tanpa parole.",
+   "description": "Footage penutup jawaban: Ted Kaczynski mengaku bersalah (1998) dan divonis seumur hidup tanpa parole. 16 bom antara 1978–1995 menewaskan 3 orang dan melukai 23 orang...",
+   "expectedFile": "footage/unabomber/vonis.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Manifesto yang dibaca dunia.",
+   "description": "Footage sesudahnya: Manifesto UNABOM tetap dikutip dalam studi radikalisme teknologi hingga hari ini. FBI menjadikan kasus ini pelajaran profil pelaku tunggal b...",
+   "expectedFile": "footage/unabomber/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/unabomber/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

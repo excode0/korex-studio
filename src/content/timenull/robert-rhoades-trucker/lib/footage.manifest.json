@@ -1,0 +1,79 @@
+{
+ "slug": "robert-rhoades-trucker",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 vonis Regina, klaim truk lintas negara. Robert Rhoades membunuh Regina Walters Arizona pada 1990 sebelum vonis truknya...\"",
+   "expectedFile": "footage/robert-rhoades-trucker/prolog.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KABIN TRUK DIMODIFIKASI — Perangkap bergerak sopir.",
+   "description": "Footage bab: Perangkap bergerak sopir. (Jalan raya Arizona). Narasi: Rhoades memodifikasi kabin truk jarak jauhnya dengan ruang kurungan kecil di belakang kursi pengemudi untuk korbannya. Truk besarnya yang melintasi negara-negar...",
+   "expectedFile": "footage/robert-rhoades-trucker/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PATROLI MENEMUKAN WALTERS — Sekarat di truknya.",
+   "description": "Footage bab: Sekarat di truknya. (April 1990 Arizona). Narasi: Pada April 1990 patroli jalan raya Arizona mencurigai truk Rhoades yang terparkir dan menemukan Regina Walters yang sekarat di belakang kabinnya. Remaja 14 tahu...",
+   "expectedFile": "footage/robert-rhoades-trucker/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU TIGA PEMBUNUHAN — Truk lintas negara bagian.",
+   "description": "Footage bab: Truk lintas negara bagian. (Interogasi federal). Narasi: Dalam interogasi penyidik federal Rhoades mengaku telah membunuh tiga perempuan selama perjalanan truknya melintasi negara-negara bagian Amerika barat. Pengakua...",
+   "expectedFile": "footage/robert-rhoades-trucker/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP ARIZONA — Tetap dipenjara kini.",
+   "description": "Footage bab: Tetap dipenjara kini. (Vonis 1992). Narasi: Pada 1992 pengadilan Arizona memvonis Rhoades hukuman penjara seumur hidup atas pembunuhan Regina Walters yang berusia 14 tahun itu. Vonis seumur hidup itulah s...",
+   "expectedFile": "footage/robert-rhoades-trucker/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1 vonis Walters dari pengakuan tiga truknya.",
+   "description": "Footage penutup jawaban: Pengadilan Arizona memvonis seumur hidup atas pembunuhan Regina Walters yang berusia 14 tahun pada 1992. Pengakuan tiga pembunuhan truk jara...",
+   "expectedFile": "footage/robert-rhoades-trucker/vonis.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Truk Arizona itu menjadi bukti abadi.",
+   "description": "Footage sesudahnya: Kasus Rhoades mengubah kewaspadaan patroli jalan raya Amerika terhadap truk-truk mencurigakan di pinggir jalan bebasnya. Nama Regina Walters...",
+   "expectedFile": "footage/robert-rhoades-trucker/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/robert-rhoades-trucker/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

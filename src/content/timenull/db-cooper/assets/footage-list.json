@@ -1,0 +1,311 @@
+{
+ "slug": "db-cooper",
+ "channel": "timenull",
+ "title": "D.B. Cooper — Pria dengan Parasut yang Tak Pernah Kembali",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 8,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 6,
+  "existingPhotoFiles": 6,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Penerbang 305 mendarat di Seattle. Di dalamnya tersisa 36 penumpang selamat — dan satu pria dengan parasut yang melompat ke malam Northwest yang membeku.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "D. B. Cooper",
+    "title": "archive.org:bitchute_-_d-b-cooper_2022 — BitChute - d-b-cooper (2022)",
+    "sourceUrl": "https://archive.org/download/bitchute_-_d-b-cooper_2022/20220706%20-%20mlxpaGK4VtKC%20-%20Philadelphia%20Mayor%20Jim%20Kenney%20dancing%20with%20joy%20over%20sanctuary%20city/20220706%20-%20mlxpaGK4VtKC%20-%20Philadelphia%20Mayor%20Jim%20Kenney%20dancing%20with%20joy%20over%20sanctuary%20city.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIKET SATU ARAH — Cooper naik di Portland.",
+   "dateLabel": "24 November 1971 · 14.50",
+   "brief": "Siang 24 November 1971, pria rapi berkacamata hitam membeli tiket satu arah Portland–Seattle. 30 menit setelah lepas landas, ia menyerahkan catatan: bom di koper, minta US$200.000 dan parasut. Penerbangan 305 berubah menjadi pembajakan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "D. B. Cooper",
+    "title": "archive.org:dbcooperdeathletter — D B COOPER DEATH LETTER",
+    "sourceUrl": "https://archive.org/download/dbcooperdeathletter/D%20B%20COOPER%20-%20DEATH%20LETTER.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SEATTLE — 36 penumpang dibebaskan.",
+   "dateLabel": "24 – 25 November 1971",
+   "brief": "Pesawat mendarat di Seattle. Cooper membebaskan 36 penumpang dan meminta bahan bakar lebih. Ia memerintahkan juru terbang menuju Meksiko dan membuka tangga belakang di udara. Di malam badai atas Clark County, ia melompat dengan dua parasut.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "D. B. Cooper",
+    "title": "archive.org:dbcooperthrillisgone — D B COOPER THRILL IS GONE",
+    "sourceUrl": "https://archive.org/download/dbcooperthrillisgone/D%20B%20COOPER%20-%20THRILL%20IS%20GONE.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 45 TAHUN BURU — Seribu tersangka.",
+   "dateLabel": "1972 – 2016",
+   "brief": "FBI memeriksa lebih dari 1.000 orang selama 45 tahun. Nama-nama seperti Richard McCoy (yang membajak penerbangan lain 1972) dicurigai bergantian — tanpa dakwaan Cooper. Tidak ada satu pun memenuhi bukti resmi FBI.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · UANG DI SUNGAI — Lembaran US$20 ditemukan.",
+   "dateLabel": "1980",
+   "brief": "1980, anak-anak menemukan lembaran US$20 membusuk di tepi Sungai Columbia. Nomor serinya cocok dengan uang tebusan — bukti terkuat keterkaitan yang pernah ada. Tetapi jalur sungai dari titik lompat ke lokasi temuan tetap diperdebatkan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · DITUTUP AKTIF — FBI menyerah secara aktif.",
+   "dateLabel": "Juli 2016",
+   "brief": "Juli 2016, FBI resmi menutup penyelidikan aktif kasus Cooper. Arsipnya dibuka untuk publik — tetapi identitasnya tidak. D.B. Cooper menjadi buronan sukses satu-satunya dalam sejarah penerbangan komersial AS.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tidak ada vonis. Tidak ada nama.",
+   "dateLabel": "",
+   "brief": "Tidak ada siapa pun yang pernah didakwa atau divonis sebagai D.B. Cooper. FBI menutup penyelidikan aktif pada 2016 tanpa identifikasi resmi. Kasus pembajakan penerbangan komersial paling terkenal di dunia ini tetap belum terpecahkan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pintu pesawat berubah selamanya.",
+   "dateLabel": "",
+   "brief": "Perangkat pengaman ‘Cooper vane’ dipasang di semua Boeing 727 agar tangga belakang tak dapat dibuka di udara. Setiap pembajakan era modern ditangani dengan pelajaran dari Penerbangan 305. Hutan Clark County tetap dicari keluarganya — tetapi",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "‘D.B. Cooper’",
+   "caption": "Nama keliru dari media; FBI tidak pernah mengidentifikasi siapa pun secara resmi.",
+   "role": "PEMBJAK · IDENTITAS BELUM TERUNGKAP",
+   "wikiTitle": "D. B. Cooper",
+   "sourceUrl": "https://www.urbandaddy.com/articles/39128/icon-db-cooper",
+   "imageUrl": "https://static.urbandaddy.com/uploads/assets/image/articles/standard/bfecfe9a147e56611c27a40ae9141cbd.jpg",
+   "pageTitle": "Icon: D.B. Cooper The Man Who Got Away",
+   "credit": "www.urbandaddy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/d-b-cooper.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/CompositeB-FBI-1973.jpg?width=1400",
+   "existingFile": "photos/d-b-cooper.jpg",
+   "sizeBytes": 245398,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/d-b-cooper.jpg",
+   "searchQuery": "D. B. Cooper cooper"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "William J. Rataczak",
+   "caption": "Kapten yang mendaratkan pesawat dengan patuh pada 1971.",
+   "role": "PILOT PENERBANGAN 305",
+   "wikiTitle": "D. B. Cooper",
+   "sourceUrl": "https://www.youtube.com/watch?v=wOv1jFZ8wKs&app=desktop",
+   "imageUrl": "https://i.ytimg.com/vi/wOv1jFZ8wKs/maxresdefault.jpg",
+   "pageTitle": "The Mystery Of Skyjacker D.B. Cooper - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/william-j-rataczak.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/CompositeB-FBI-1973.jpg?width=1400",
+   "existingFile": "photos/william-j-rataczak.jpg",
+   "sizeBytes": 245398,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/william-j-rataczak.jpg",
+   "searchQuery": "D. B. Cooper cooper"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Boeing 727, langit Washington",
+   "caption": "Penerbangan 305 Portland–Seattle tempat parasut diluncurkan.",
+   "role": null,
+   "wikiTitle": "Boeing 727",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB-727_Iberia_%28cropped%29.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:B-727_Iberia_(cropped).jpg",
+   "pageTitle": "File:B-727 Iberia (cropped).jpg",
+   "credit": "Iberia Airlines",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/boeing-727-langit-washington.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/B-727_Iberia_(cropped).jpg?width=1400",
+   "existingFile": "photos/boeing-727-langit-washington.jpg",
+   "sizeBytes": 318445
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan Clark County, Washington",
+   "caption": "Zona lompatan Cooper pada malam badai 24 Nov 1971.",
+   "role": null,
+   "wikiTitle": "Clark County, Washington",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AClark_County_Courthouse_%28Vancouver%2C_Washington%29.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Clark_County_Courthouse_(Vancouver,_Washington).jpg",
+   "pageTitle": "File:Clark County Courthouse (Vancouver, Washington).jpg",
+   "credit": "Visitor7",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/hutan-clark-county-washington.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Clark_County_Courthouse_(Vancouver,_Washington).jpg?width=1400",
+   "existingFile": "photos/hutan-clark-county-washington.jpg",
+   "sizeBytes": 820238
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Catatan tebusan di Seattle",
+   "caption": "Tuntutan US$200.000 & 4 parasut yang diserahkan FBI.",
+   "role": null,
+   "wikiTitle": "D. B. Cooper",
+   "sourceUrl": "https://www.vanityfair.com/hollywood/2020/12/db-cooper-hbo-max-documentary",
+   "imageUrl": "https://media.vanityfair.com/photos/5fe10cad2a41ae5e9066a858/16:9/w_1280,c_limit/DB-Cooper-Tout.jpg",
+   "pageTitle": "Nearly 50 Years Later, the Mystery of D.B. Cooper Remains an Obsession Vanity Fair",
+   "credit": "www.vanityfair.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/catatan-tebusan-di-seattle.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/CompositeB-FBI-1973.jpg?width=1400",
+   "existingFile": "photos/catatan-tebusan-di-seattle.jpg",
+   "sizeBytes": 245398,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/catatan-tebusan-di-seattle.jpg",
+   "searchQuery": "D. B. Cooper cooper"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Uang di tepi Columbia (1980)",
+   "caption": "Lembaran US$20 ditemukan anak-anak di bank sungai — kaitannya diperdebatkan.",
+   "role": null,
+   "wikiTitle": "D. B. Cooper",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACompositeB-FBI-1973.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:CompositeB-FBI-1973.jpg",
+   "pageTitle": "File:CompositeB-FBI-1973.jpg",
+   "credit": "Roy Rose",
+   "license": "Public domain",
+   "targetPath": "photos/uang-di-tepi-columbia-1980.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/CompositeB-FBI-1973.jpg?width=1400",
+   "existingFile": "photos/uang-di-tepi-columbia-1980.jpg",
+   "sizeBytes": 245398
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

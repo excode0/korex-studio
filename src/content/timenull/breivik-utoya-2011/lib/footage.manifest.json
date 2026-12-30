@@ -1,0 +1,88 @@
+{
+ "slug": "breivik-utoya-2011",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"22 Juli 2011: bom meledak di Oslo, lalu penembakan di Utøya....\"",
+   "expectedFile": "footage/breivik-utoya-2011/prolog.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BOM OSLO — Ledakan di ibu kota.",
+   "description": "Footage bab: Ledakan di ibu kota. (22 Juli 2011 · 15.25). Narasi: 22 Juli 2011 pukul 15.25, bom mobil meledak di kompleks pemerintah Oslo. Delapan orang tewas; gedung kantor Perdana Menteri rusak berat. Negara mengira itu sera...",
+   "expectedFile": "footage/breivik-utoya-2011/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UTOYA — Pulau musim panas berdarah.",
+   "description": "Footage bab: Pulau musim panas berdarah. (22 Juli 2011 · sore). Narasi: Beberapa jam kemudian, pria berseragam polisi tiba di Pulau Utøya tempat kemah musim panas Partai Buruh. Ia memanggil peserta berkumpul — lalu menembaki mereka ...",
+   "expectedFile": "footage/breivik-utoya-2011/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 21 TAHUN — Penahanan preventif.",
+   "description": "Footage bab: Penahanan preventif. (24 Agustus 2012). Narasi: Pengadilan Oslo memvonis Breivik 21 tahun penjara dengan preventive detention. Artinya: ia dapat ditahan terus-menerus selama dinilai berbahaya. Hukuman terbera...",
+   "expectedFile": "footage/breivik-utoya-2011/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PAROLE DITOLAK — Tetap di dalam.",
+   "description": "Footage bab: Tetap di dalam. (Januari 2022). Narasi: Breivik mengajukan pembebasan bersyarat pertamanya; pengadilan menolaknya pada Januari 2022. Ia tetap menjadi tahanan yang menurut pengadilan masih berbahaya ba...",
+   "expectedFile": "footage/breivik-utoya-2011/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · 22 JULI — Norwegia mengingat.",
+   "description": "Footage bab: Norwegia mengingat. (2011 – kini). Narasi: Setiap 22 Juli, lonceng gereja di seluruh Norwegia dibunyikan untuk 77 korban. Di Utøya kini berdiri memorial ‘The Clearing’ dengan nama-nama korban. Anak-anak ...",
+   "expectedFile": "footage/breivik-utoya-2011/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 21 tahun — dapat diperpanjang seumur hidup.",
+   "description": "Footage penutup jawaban: Anders Behring Breivik divonis 21 tahun dengan penahanan preventif (2012). Permohonan parole pertamanya ditolak pengadilan pada Januari 2022...",
+   "expectedFile": "footage/breivik-utoya-2011/vonis.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lonceng 22 Juli.",
+   "description": "Footage sesudahnya: Memorial Utøya ‘The Clearing’ menuliskan nama setiap korban kemah tersebut. Norwegia merevisi kesiapsiagaan polisi dan keamanan pulau-tanpa-...",
+   "expectedFile": "footage/breivik-utoya-2011/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/breivik-utoya-2011/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

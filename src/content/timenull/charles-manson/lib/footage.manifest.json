@@ -1,0 +1,88 @@
+{
+ "slug": "charles-manson",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Manson tidak memegang pisau di malam itu. Ia hanya memerintahkan ‘keluarga’-nya — dan sembilan orang tewas dalam dua mal...\"",
+   "expectedFile": "footage/charles-manson/prolog.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · CIELO DRIVE — Lima nyawa di satu rumah.",
+   "description": "Footage bab: Lima nyawa di satu rumah. (9 Agustus 1969). Narasi: Malam 9 Agustus 1969, pengikut Manson memasuki rumah di 10050 Cielo Drive, Los Angeles. Sharon Tate (26, hamil 9 bulan), Jay Sebring, Wojtek Frykowski, Abigail ...",
+   "expectedFile": "footage/charles-manson/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MALAM KEDUA — LaBianca dibunuh.",
+   "description": "Footage bab: LaBianca dibunuh. (10 Agustus 1969). Narasi: Malam berikutnya, pengusaha Rosemary & Leno LaBianca dibunuh di rumah mereka di Los Feliz. Kata ‘WAR’ dan ‘HELTER SKELTER’ ditulis di dinding dan kulkas. Polisi...",
+   "expectedFile": "footage/charles-manson/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIDANG — Teori ‘Helter Skelter’.",
+   "description": "Footage bab: Teori ‘Helter Skelter’. (1970 – 1971). Narasi: Sidang dibuka 1970. Jaksa Vincent Bugliosi mendakwa Manson memerintahkan pembunuhan demi memicu perang ras — ‘Helter Skelter’. Empat perempuan terdakwa (Atkins,...",
+   "expectedFile": "footage/charles-manson/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MATI MENJADI SEUMUR HIDUP — Hukuman mati dibatalkan CA.",
+   "description": "Footage bab: Hukuman mati dibatalkan CA. (1972). Narasi: 1972 Mahkamah Agung California membatalkan hukuman mati di negara bagian itu. Von-mati Manson dan pengikutnya menjadi seumur hidup dengan kemungkinan parole. Ti...",
+   "expectedFile": "footage/charles-manson/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MANSON WAFAT — Pemimpin sekte itu mati di penjara.",
+   "description": "Footage bab: Pemimpin sekte itu mati di penjara. (19 November 2017). Narasi: Manson meninggal dalam tahanan usia 83 tahun pada 19 November 2017. Tiga perempuan pengikutnya berulang kali ditolak parole; Krenwinkel & Van Houten masih menja...",
+   "expectedFile": "footage/charles-manson/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Seumur hidup, bukan mati.",
+   "description": "Footage penutup jawaban: Manson dan tiga pengikut perempuan divonis mati 1971; diubah menjadi seumur hidup pada 1972. Tex Watson juga menjalani seumur hidup sejak 19...",
+   "expectedFile": "footage/charles-manson/vonis.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Helter Skelter belum usai dibaca.",
+   "description": "Footage sesudahnya: Rumah Cielo Drive dihancurkan 1994; lahan kosong itu tetap menjadi situs ziarah bisu. Teori perang ras Bugliosi diperdebatkan sejarawan hing...",
+   "expectedFile": "footage/charles-manson/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/charles-manson/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

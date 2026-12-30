@@ -1,0 +1,79 @@
+{
+ "slug": "gypsy-rose-blanchard",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Korban menjadi terpidana. Gypsy Rose Blanchard yang dikurung ibunya seumur hidup mengaku bersalah 2016 dan bebas Desembe...\"",
+   "expectedFile": "footage/gypsy-rose-blanchard/prolog.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SAKIT YANG DIPELIHARA — Kursi roda tipuan.",
+   "description": "Footage bab: Kursi roda tipuan. (Bertahun-tahun). Narasi: Dee Dee membesarkan Gypsy dengan klaim penyakit kronis termasuk kelumpuhan yang belakangan terbukti rekayasa. Donasi dan simpati publik mengalir bertahun-tahun ...",
+   "expectedFile": "footage/gypsy-rose-blanchard/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · IBU DITEMUKAN TEWAS — Springfield berduka.",
+   "description": "Footage bab: Springfield berduka. (14 Juni 2015). Narasi: Pada 14 Juni 2015 Dee Dee Blanchard ditemukan tewas di rumah mereka di Springfield. Gypsy dan pasangannya Nicholas Godejohn ditangkap keesokan hari di Illinois....",
+   "expectedFile": "footage/gypsy-rose-blanchard/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU BERSALAH — Sepuluh tahun penjara.",
+   "description": "Footage bab: Sepuluh tahun penjara. (Pengadilan 2016). Narasi: Pada 2016 Gypsy mengaku bersalah atas pembunuhan tingkat dua atas ibunya. Pengadilan Missouri menjatuhkannya hukuman sepuluh tahun penjara. Godejohn diadili ter...",
+   "expectedFile": "footage/gypsy-rose-blanchard/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BEBAS 2023 — Masa hukuman selesai.",
+   "description": "Footage bab: Masa hukuman selesai. (28 Desember 2023). Narasi: Gypsy Rose Blanchard dibebaskan dari penjara pada Desember 2023 setelah menjalani hukumannya. Ia keluar sebagai perempuan dewasa yang hidup di luar kurungan dan...",
+   "expectedFile": "footage/gypsy-rose-blanchard/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 10 tahun dari kursi roda tipuan.",
+   "description": "Footage penutup jawaban: Pengakuan 2016 memvonis Gypsy sepuluh tahun atas pembunuhan ibunya. Kebebasannya tiba pada Desember 2023....",
+   "expectedFile": "footage/gypsy-rose-blanchard/vonis.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Korban yang hukumannya diketahui publik.",
+   "description": "Footage sesudahnya: Rekayasa medis Dee Dee terbongkar bersama pembunuhannya sendiri. Gypsy hidup bebas kini menulis bab di luar rumah Springfield itu....",
+   "expectedFile": "footage/gypsy-rose-blanchard/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/gypsy-rose-blanchard/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

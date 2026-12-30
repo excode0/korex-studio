@@ -1,0 +1,79 @@
+{
+ "slug": "genene-jones-texas",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 vonis bayi, puluhan dugaan. Genene Jones perawat Texas divonis atas pembunuhan bayi Chelsea McClellan pada 1981....\"",
+   "expectedFile": "footage/genene-jones-texas/prolog.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BAYI MENINGGAL DI UNIT ANAK — Perawat tersangka.",
+   "description": "Footage bab: Perawat tersangka. (San Antonio awal 1980-an). Narasi: Bayi-bayi pasien meninggal secara mencurigakan dalam perawatan perawat Genene Jones di unit intensif anak San Antonio. Kematian-kematian itu awalnya tampak seba...",
+   "expectedFile": "footage/genene-jones-texas/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CHELSEA TERBUKTI DIBUNUH — Dakwaan diajukan.",
+   "description": "Footage bab: Dakwaan diajukan. (September 1981). Narasi: Chelsea McClellan yang berusia 15 bulan meninggal pada September 1981 setelah perawatan Jones di rumah sakit San Antonio. Penyidikan menyimpulkan kematiannya se...",
+   "expectedFile": "footage/genene-jones-texas/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI LALU SEumur HIDUP — Hukuman diubah 1986.",
+   "description": "Footage bab: Hukuman diubah 1986. (Pengadilan 1984). Narasi: Pada 1984 pengadilan Texas memvonis Jones bersalah atas pembunuhan kapital Chelsea McClellan dengan hukuman mati. Hukuman mati itu kemudian diubah menjadi penja...",
+   "expectedFile": "footage/genene-jones-texas/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUGAAN PULUHAN TAK TERPECAH — Tanpa vonis tambahan.",
+   "description": "Footage bab: Tanpa vonis tambahan. (Karier perawat dievaluasi). Narasi: Penyidik dan media menduga puluhan kematian bayi lain selama karier Jones terkait dengannya tanpa pernah terbukti pengadilan. Tidak ada vonis pembunuhan tambaha...",
+   "expectedFile": "footage/genene-jones-texas/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1 vonis bayi, puluhan dugaan tak terVonis.",
+   "description": "Footage penutup jawaban: Pengadilan Texas hanya memvonis pembunuhan Chelsea McClellan dengan hukuman mati diubah seumur hidup. Dugaan puluhan kematian bayi lain sela...",
+   "expectedFile": "footage/genene-jones-texas/vonis.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — San Antonio mengingat Chelsea.",
+   "description": "Footage sesudahnya: Nama Chelsea McClellan menjadi satu-satunya korban vonis resmi dalam seluruh berkas Jones yang kontroversial itu. Kasus perawat Texas itu me...",
+   "expectedFile": "footage/genene-jones-texas/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/genene-jones-texas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

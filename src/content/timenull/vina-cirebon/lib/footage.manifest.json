@@ -1,0 +1,97 @@
+{
+ "slug": "vina-cirebon",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dua anak muda ditemukan tewas di jalan Cirebon. Negara menghukum delapan nama. Satu nama lagi membantah dari balik jeruj...\"",
+   "expectedFile": "footage/vina-cirebon/prolog.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JALAN ITU — Dua jasad ditemukan.",
+   "description": "Footage bab: Dua jasad ditemukan. (27 Agustus 2016 · dini hari). Narasi: 27 Agustus 2016, warga menemukan Vina dan Eky tewas di Jalan Perjuangan, Cirebon. Polisi bergerak cepat: motif yang diumumkan adalah geng motor. Dalam hitungan ...",
+   "expectedFile": "footage/vina-cirebon/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENANGKAPAN — Delapan nama diamankan.",
+   "description": "Footage bab: Delapan nama diamankan. (September 2016). Narasi: Delapan orang diamankan dan ditetapkan tersangka. Berita-berita awal menyebut pembunuhan disertai kekerasan seksual. Sebagian terdakwa kemudian mencabut pengaku...",
+   "expectedFile": "footage/vina-cirebon/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS — Seumur hidup.",
+   "description": "Footage bab: Seumur hidup. (September 2017). Narasi: Pengadilan Negeri Cirebon memvonis tujuh terdakwa dewasa seumur hidup dan satu anak 8 tahun. Banding dan kasasi menguatkan vonis itu: delapan nama inkrah. Di lu...",
+   "expectedFile": "footage/vina-cirebon/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NAMA BARU — DPO yang lama hilang muncul.",
+   "description": "Footage bab: DPO yang lama hilang muncul. (Mei 2024). Narasi: Mei 2024, Polda Jabar menangkap Pegi Setiawan — nama yang disebut lama masuk daftar pencarian. Keluarga Pegi menyatakan ia tidak terlibat dan berada di Bandung ...",
+   "expectedFile": "footage/vina-cirebon/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · PRAPERADILAN — Tersangka dibebaskan.",
+   "description": "Footage bab: Tersangka dibebaskan. (Juli 2024). Narasi: Hakim praperadilan PN Bandung menyatakan penetapan tersangka Pegi tidak sah secara prosedural. Pegi bebas. Ia membantah pernah menjadi anggota geng motor maupun...",
+   "expectedFile": "footage/vina-cirebon/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · MASIH BERDEBAT — Dua kebenaran bertabrakan.",
+   "description": "Footage bab: Dua kebenaran bertabrakan. (2024 – 2025). Narasi: Keluarga Vina dan sebagian penyidik mempertahankan vonis 2017. Komisi III & aktivis menuntut audit bukti: visum, BAP, dan DPO yang hilang dari berkas. Hingga ki...",
+   "expectedFile": "footage/vina-cirebon/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Delapan inkrah. Satu bebas prosedural.",
+   "description": "Footage penutup jawaban: Vonis seumur hidup 2017 terhadap tujuh terdakwa dewasa (dan satu anak) berkekuatan hukum tetap. Pegi Setiawan bukan terpidana: penetapan ter...",
+   "expectedFile": "footage/vina-cirebon/vonis.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Belum ada kata akhir.",
+   "description": "Footage sesudahnya: Keluarga dua korban tetap menuntut kepastian siapa pelaku sesungguhnya. Film dan dokumenter (2024) menghidupkan kembali perdebatan nasional ...",
+   "expectedFile": "footage/vina-cirebon/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/vina-cirebon/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

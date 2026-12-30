@@ -1,0 +1,79 @@
+{
+ "slug": "wayne-williams-atlanta",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"2 vonis resmi Atlanta. Wayne Williams divonis membunuh Jimmy Payne dan Nathaniel Cater Atlanta pada 1981 sebelum atribus...\"",
+   "expectedFile": "footage/wayne-williams-atlanta/prolog.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ANAK-ANAK ATLANTA HILANG — Puluhan kematian misterius.",
+   "description": "Footage bab: Puluhan kematian misterius. (1979–1981 berantai). Narasi: Anak-anak dan pemuda kulit hitam mulai ditemukan tewas satu per satu di Atlanta antara 1979 dan 1981 dalam rangkaian yang mengerikan itu. Sebanyak dua puluh del...",
+   "expectedFile": "footage/wayne-williams-atlanta/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA KORBAN DEWASA MUDA — Bukti serat menghubungkan.",
+   "description": "Footage bab: Bukti serat menghubungkan. (1981 Payne dan Cater). Narasi: Bukti serat dan rambut dari kendaraan serta rumah Williams menghubungkannya dengan pembunuhan Jimmy Ray Payne dan Nathaniel Cater pada 1981. Dua pria dewasa mud...",
+   "expectedFile": "footage/wayne-williams-atlanta/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA VONIS SEumur HIDUP — Berturut dijatuhkan.",
+   "description": "Footage bab: Berturut dijatuhkan. (Pengadilan Georgia 1982). Narasi: Pengadilan Georgia memvonis Williams bersalah atas pembunuhan Jimmy Ray Payne dan Nathaniel Cater pada 1982. Dua hukuman penjara seumur hidup berturut-turut dij...",
+   "expectedFile": "footage/wayne-williams-atlanta/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ATRIBUSI PULUHAN TAK TERJAWAB — Tetap dipenjara kini.",
+   "description": "Footage bab: Tetap dipenjara kini. (Rangkaian penyidik yang sama). Narasi: Sebanyak dua puluh delapan kematian anak dan pemuda Atlanta antara 1979 dan 1981 telah diatribusikan penyidik kepada rangkaian yang sama dengan vonis Williams i...",
+   "expectedFile": "footage/wayne-williams-atlanta/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 2 vonis resmi dari 28 atribusi Atlanta.",
+   "description": "Footage penutup jawaban: Pengadilan Georgia memvonis dua pembunuhan dengan dua hukuman seumur hidup berturut-turut pada 1982 atas bukti serat yang menghubungkan Will...",
+   "expectedFile": "footage/wayne-williams-atlanta/vonis.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Atlanta mengingat anak-anaknya yang hilang.",
+   "description": "Footage sesudahnya: Kasus Williams dan rangkaian Atlanta 1979 hingga 1981 tetap menjadi salah satu misteri kriminal paling diperdebatkan dalam sejarah Amerika S...",
+   "expectedFile": "footage/wayne-williams-atlanta/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/wayne-williams-atlanta/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

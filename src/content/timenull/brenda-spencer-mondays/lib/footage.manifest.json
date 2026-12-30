@@ -1,0 +1,79 @@
+{
+ "slug": "brenda-spencer-mondays",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Senin yang berdarah. Brenda Spencer menembak sekolah dasar San Diego pada 1979 sambil dikutip berkata tidak suka hari Se...\"",
+   "expectedFile": "footage/brenda-spencer-mondays/prolog.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SENIN PAGI SAN DIEGO — Sekolah dasar Cleveland.",
+   "description": "Footage bab: Sekolah dasar Cleveland. (29 Januari 1979). Narasi: Spencer yang berusia 16 tahun menembaki halaman Sekolah Dasar Cleveland dari rumahnya di seberang jalan. Kepala sekolah dan penjaga sekolah tewas sementara dela...",
+   "expectedFile": "footage/brenda-spencer-mondays/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KATA-KATA SENINNYA — I don't like Mondays.",
+   "description": "Footage bab: I don't like Mondays. (Wawancara tahanan). Narasi: Dari tahanan, Spencer dikutip wartawan berkata ia tidak suka hari Senin sebagai alasan aksinya. Kalimat itu kemudian diabadikan menjadi judul lagu I Don't Like ...",
+   "expectedFile": "footage/brenda-spencer-mondays/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU BERSALAH — 25 sampai seumur hidup.",
+   "description": "Footage bab: 25 sampai seumur hidup. (Pengadilan 1980). Narasi: Spencer mengaku bersalah atas pembunuhan dan percobaan pembunuhan dalam persidangannya. Pengadilan California menjatuhkannya hukuman 25 tahun hingga seumur hidu...",
+   "expectedFile": "footage/brenda-spencer-mondays/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PEMBEBASAN DITOLAK — Sidang demi sidang.",
+   "description": "Footage bab: Sidang demi sidang. (Puluhan tahun kemudian). Narasi: Permohonan pembebasan bersyarat Spencer telah berulang kali ditolak dewan pembebasan California. Ia tetap menjalani hukuman seumur hidupnya di penjara negara ba...",
+   "expectedFile": "footage/brenda-spencer-mondays/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 25 sampai seumur hidup untuk Senin itu.",
+   "description": "Footage penutup jawaban: Pengakuan bersalah 1980 menguncinya dalam hukuman seumur hidup. Pembebasan bersyaratnya berkali-kali ditolak sejak itu....",
+   "expectedFile": "footage/brenda-spencer-mondays/vonis.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Judul lagu dari pagi berdarah.",
+   "description": "Footage sesudahnya: Kalimat Senin Spencer hidup jauh melampaui kasus pengadilan San Diego-nya. Kepala sekolah yang gugur tetap menjadi pusat ingatan hari itu....",
+   "expectedFile": "footage/brenda-spencer-mondays/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/brenda-spencer-mondays/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

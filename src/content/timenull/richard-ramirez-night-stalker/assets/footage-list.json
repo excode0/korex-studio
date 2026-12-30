@@ -1,0 +1,229 @@
+{
+ "slug": "richard-ramirez-night-stalker",
+ "channel": "timenull",
+ "title": "Richard Ramirez — Night Stalker Selama 14 Bulan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "14 bulan. 13 nyawa diakui pengadilan. Richard Ramirez meneror Los Angeles dan San Francisco pada 1984–85, divonis mati pada 1989 — dan meninggal di sel penantian eksekusi pada 2013.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SERANGAN PERTAMA 1984 — Pola dimulai.",
+   "dateLabel": "28 Juni 1984",
+   "brief": "Serangan mematikan pertama yang dikaitkan dengan Ramirez terjadi pada 28 Juni 1984 di Los Angeles. Selama 14 bulan berikutnya, rumah-rumah di Los Angeles dan San Francisco diserang pada malam hari. Pola masuk rumah yang sama membuat media m",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP WARGA — Dikejar sampai tertangkap.",
+   "dateLabel": "30 Agustus 1985",
+   "brief": "Pada Agustus 1985 warga East Los Angeles mengenali Ramirez dari fotonya di berita. Mereka mengejarnya melintasi jalan hingga polisi tiba dan menangkapnya dalam keadaan babak belur. Penangkapan oleh publik itulah yang mengakhiri rangkaian 14",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI 1989 — Pengadilan California.",
+   "dateLabel": "13 pembunuhan",
+   "brief": "Pada 1989 juri memvonis Ramirez bersalah atas 13 pembunuhan serta dakwaan perampokan dan pemerkosaan lain. Hukuman mati dijatuhkan kepadanya di California. Ia menghabiskan 24 tahun berikutnya di Death Row San Quentin tanpa pernah dieksekusi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MATI DI PENANTIAN — Sel, bukan kursi eksekusi.",
+   "dateLabel": "10 Juni 2013",
+   "brief": "Ramirez meninggal karena penyebab alami di Death Row pada 10 Juni 2013. Ia berusia 53 tahun saat wafat, setelah 24 tahun menunggu eksekusi yang tidak pernah datang. Kasusnya tetap contoh panjangnya jalur hukuman mati California.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Vonis mati tanpa eksekusi.",
+   "dateLabel": "10 Juni 2013",
+   "brief": "Pengadilan mengakui 13 pembunuhan dan menjatuhkan hukuman mati pada 1989. Negara tidak pernah mengeksekusinya — ia wafat menunggu di sel penantian.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nama Night Stalker abadi di arsip.",
+   "dateLabel": "California",
+   "brief": "Kasus ini menjadi rujukan klasik psikologi forensik dan liputan kejahatan berantai. Korban-korbannya tetap menjadi pusat catatan resmi perkara ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Richard Ramirez",
+   "caption": "Terpidana mati Night Stalker, divonis 1989 atas 13 pembunuhan di California.",
+   "role": "TERVONIS MATI · 1989",
+   "wikiTitle": "Richard Ramirez",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Ramirez",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Richard_Ramirez_1984_mug_shot.jpg",
+   "pageTitle": "File:Richard Ramirez 1984 mug shot.jpg",
+   "credit": "Los Angeles Police Department",
+   "license": "Public domain",
+   "targetPath": "photos/richard-ramirez.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Ramirez_1984_mug_shot.jpg?width=1400",
+   "existingFile": "photos/richard-ramirez.jpg",
+   "sizeBytes": 496373
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Korban 1984–85",
+   "caption": "13 korban pembunuhan yang diakui pengadilan dalam rangkaian serangan 1984–1985.",
+   "role": "13 KORBAN",
+   "wikiTitle": "Richard Ramirez",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_Ramirez_(serial_killer)",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Richard_Ramirez_mugshot_2013.webp/500px-Richard_Ramirez_mugshot_2013.webp.png",
+   "pageTitle": "Richard Ramirez - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/korban-1984-85.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Ramirez_1984_mug_shot.jpg?width=1400",
+   "existingFile": "photos/korban-1984-85.jpg",
+   "sizeBytes": 496373,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/korban-1984-85.png",
+   "searchQuery": "Richard Ramirez ramirez"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Los Angeles dan San Francisco",
+   "caption": "Dua kota California tempat rangkaian serangan 1984–1985 terjadi.",
+   "role": null,
+   "wikiTitle": "Los Angeles",
+   "sourceUrl": "https://ru.pinterest.com/pin/los-angeles-dec-13-edgar-ramirez-arrives-for-the-ad-ad-decangeleslosarrives--693554411347309196/",
+   "imageUrl": "https://i.pinimg.com/736x/f2/a5/c2/f2a5c25314d6e5942774302bfd2593b1.jpg",
+   "pageTitle": "Los Angeles Dec 13 Edgar Ramirez Stock Photo 777394960 Shutterstock Michael cordero jr, Edgar ramirez gif, City of los angeles b",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/los-angeles-dan-san-francisco",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/los-angeles-dan-san-francisco.jpg",
+   "searchQuery": "Los Angeles ramirez"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis 1989",
+   "caption": "Putusan juri atas 13 pembunuhan dan dakwaan terkait lainnya.",
+   "role": null,
+   "wikiTitle": "Richard Ramirez",
+   "sourceUrl": "https://vocal.media/criminal/richard-ramirez-the-night-stalker-s-journey",
+   "imageUrl": "https://res.cloudinary.com/jerrick/image/upload/c_scale,f_jpg,q_auto/648847f1e1be37001d1b3793.jpg",
+   "pageTitle": "Richard Ramirez: The Night Stalker's Journey Criminal",
+   "credit": "vocal.media",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-1989.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Ramirez_1984_mug_shot.jpg?width=1400",
+   "existingFile": "photos/vonis-1989.jpg",
+   "sizeBytes": 496373,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-1989.jpg",
+   "searchQuery": "Richard Ramirez ramirez"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "andrei-chikatilo",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"52 korban diakui pengadilan. Andrei Chikatilo membunuh selama 12 tahun di Uni Soviet tanpa terdeteksi — lalu ditangkap p...\"",
+   "expectedFile": "footage/andrei-chikatilo/prolog.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 12 TAHUN TAK TERDETEKSI — Perempuan dan anak hilang.",
+   "description": "Footage bab: Perempuan dan anak hilang. (1978–1990). Narasi: Serangan pertama Chikatilo terjadi pada 1978 dan berlanjut selama 12 tahun di sekitar Rostov. Sebanyak 52 korban perempuan dan anak diakui pengadilan pada akhir...",
+   "expectedFile": "footage/andrei-chikatilo/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GOLONGAN DARAH LANGKA — Bukti yang mempersempit.",
+   "description": "Footage bab: Bukti yang mempersempit. (Petunjuk biologis). Narasi: Sampel biologis di lokasi kejadian menunjukkan golongan darah yang langka. Profil itu membantu penyidik mengarahkan pemeriksaan kepada tersangka tertentu. Tekni...",
+   "expectedFile": "footage/andrei-chikatilo/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 1990 — Di stasiun kereta.",
+   "description": "Footage bab: Di stasiun kereta. (20 November 1990). Narasi: Petugas melihat Chikatilo berperilaku mencurigakan di stasiun kereta Rostov pada 20 November 1990. Penangkapan itu membuka pengakuan atas rangkaian pembunuhan b...",
+   "expectedFile": "footage/andrei-chikatilo/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EKSEKUSI 1994 — Vonis 52 dakwaan.",
+   "description": "Footage bab: Vonis 52 dakwaan. (14 Februari 1994). Narasi: Pengadilan pada 1992 memvonisnya bersalah atas 52 pembunuhan. Hukuman mati dijatuhkan dan bandingnya ditolak. Ia dieksekusi pada 14 Februari 1994, berbulan-bula...",
+   "expectedFile": "footage/andrei-chikatilo/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 52 vonis untuk 12 tahun buron.",
+   "description": "Footage penutup jawaban: Pengadilan mengakui 52 korban antara 1978 dan 1990. Eksekusi 1994 menutup era Rostov Ripper di blacklist sejarah kejahatan Soviet....",
+   "expectedFile": "footage/andrei-chikatilo/vonis.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Reformasi forensik Rusia.",
+   "description": "Footage sesudahnya: Kasus ini mendorong modernisasi pencocokan DNA dan basis data pelanggar di Rusia. Pola kegagalannya masih diajarkan dalam kriminologi perban...",
+   "expectedFile": "footage/andrei-chikatilo/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/andrei-chikatilo/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

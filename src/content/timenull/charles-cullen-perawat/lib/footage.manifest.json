@@ -1,0 +1,79 @@
+{
+ "slug": "charles-cullen-perawat",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"40 diakui, 11 resmi bersalah. Charles Cullen perawat membunuh pasien rumah sakit dengan obat sebelum pengakuan besarnya ...\"",
+   "expectedFile": "footage/charles-cullen-perawat/prolog.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PERAWAT DI BANYAK RUMAH SAKIT — Unit perawatan intensif.",
+   "description": "Footage bab: Unit perawatan intensif. (1988–2003). Narasi: Cullen bekerja sebagai perawat di berbagai rumah sakit New Jersey dan Pennsylvania selama lima belas tahun kariernya. Ratusan pasien yang dirawatnya meninggal d...",
+   "expectedFile": "footage/charles-cullen-perawat/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · OBAT TAC TERCATAT — Rumah sakit terakhir curiga.",
+   "description": "Footage bab: Rumah sakit terakhir curiga. (Penyakit... daftar obat anomali). Narasi: Penyidik rumah sakit terakhir Cullen menemukan kejanggalan serius dalam pencatatan resep dan pengambilan obat-obatan daruratnya. Temuan itu mengarah pada penang...",
+   "expectedFile": "footage/charles-cullen-perawat/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU EMPAT PULUH — 11 resmi bersalah.",
+   "description": "Footage bab: 11 resmi bersalah. (Interogasi 2003–04). Narasi: Dalam interogasi Cullen mengaku telah membunuh empat puluh orang menurut catatan penyidik New Jersey pada masanya. Ia kemudian mengaku bersalah secara resmi ata...",
+   "expectedFile": "footage/charles-cullen-perawat/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP BERLAPIS — Tanpa bebas ratusan tahun.",
+   "description": "Footage bab: Tanpa bebas ratusan tahun. (Vonis 2004). Narasi: Pengadilan New Jersey dan Pennsylvania menjatuhkan vonis seumur hidup berlapis kepada Cullen pada 2004. Total hukumannya melampaui ratusan tahun penjara tanpa k...",
+   "expectedFile": "footage/charles-cullen-perawat/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 40 diakui, 11 tervonis resmi.",
+   "description": "Footage penutup jawaban: Cullen mengaku bersalah resmi atas sebelas pembunuhan pasien rumah sakit pada 2004 dengan seumur hidup berlapis. Pengakuannya kepada penyidi...",
+   "expectedFile": "footage/charles-cullen-perawat/vonis.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Keamanan rumah sakit berubah selamanya.",
+   "description": "Footage sesudahnya: Kasus Cullen mengubah pengawasan obat dan pengaman pasien rumah sakit di seluruh Amerika Serikat. Puluhan pasien korban itu kini tercatat da...",
+   "expectedFile": "footage/charles-cullen-perawat/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/charles-cullen-perawat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

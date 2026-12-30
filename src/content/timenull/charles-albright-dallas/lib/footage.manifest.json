@@ -1,0 +1,79 @@
+{
+ "slug": "charles-albright-dallas",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 perempuan Dallas dibunuh. Charles Albright membunuh tiga pekerja seks Dallas pada 1990–91 sebelum vonis seumur hidup T...\"",
+   "expectedFile": "footage/charles-albright-dallas/prolog.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA KORBAN DALLAS — Pekerja seks hilang.",
+   "description": "Footage bab: Pekerja seks hilang. (1990–1991). Narasi: Perempuan-perempuan pekerja seks mulai ditemukan dibunuh di Dallas antara Desember 1990 dan Maret 1991 secara berurutan. Korban-korbannya termasuk Mary Lou Prat...",
+   "expectedFile": "footage/charles-albright-dallas/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERLIHAT BERSAMA KORBAN TERAKHIR — Bar Dallas menjadi kunci.",
+   "description": "Footage bab: Bar Dallas menjadi kunci. (Maret 1991). Narasi: Seorang saksi melihat Albright bersama korban terakhirnya Shirley Williams di sebuah bar Dallas sesaat sebelum ia ditemukan tewas pada Maret 1991. Keterangan sa...",
+   "expectedFile": "footage/charles-albright-dallas/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEumur HIDUP SATU VONIS — Pratt resmi divonis.",
+   "description": "Footage bab: Pratt resmi divonis. (Pengadilan Texas 1991). Narasi: Pada 1991 pengadilan Texas memvonis Albright hukuman penjara seumur hidup atas pembunuhan Mary Lou Pratt yang didakwakan resmi kepadanya. Dua korban lainnya yan...",
+   "expectedFile": "footage/charles-albright-dallas/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT DI PENJARA 2020 — Usia delapan puluh tujuh.",
+   "description": "Footage bab: Usia delapan puluh tujuh. (Januari 2020). Narasi: Charles Albright wafat di penjara Texas pada Januari 2020 setelah menjalani hukuman seumur hidupnya selama hampir tiga dekade penuh. Ia berusia delapan puluh tu...",
+   "expectedFile": "footage/charles-albright-dallas/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 3 korban Dallas, 1 vonis resmi seumur hidup.",
+   "description": "Footage penutup jawaban: Pengadilan Texas memvonis seumur hidup atas pembunuhan Mary Lou Pratt pada 1991 yang menjadi satu-satunya vonis resmi Albright. Dua korban D...",
+   "expectedFile": "footage/charles-albright-dallas/vonis.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dallas mengingat tiga nama itu.",
+   "description": "Footage sesudahnya: Kasus Albright menjadi rujukan kegagalan menghubungkan pembunuhan pekerja seks Dallas yang terpisah-pisah pada masanya. Von is Pratt dan dua...",
+   "expectedFile": "footage/charles-albright-dallas/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/charles-albright-dallas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+DOWNLOAD LIST — e-ktp-setya-novanto (channel timenull)
+Judul: e-KTP — Rp 2,3 Triliun dalam Satu Kartu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Setya Novanto, e-KTP corruption case, House of Representatives (Indonesia), Corruption Court (Indonesia), e-KTP
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: 1,7 juta KTP elektronik salah cetak dibayar penuh. Rp 2,3 triliun hilang — dan kursi ketua DPR jadi tersangka.
+     Isi narasi:  e-KTP — Rp 2,3 Triliun dalam Satu Kartu
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu kartu untuk semua warga.
+     Isi narasi:  Tahun 2012, negara memulai proyek e-KTP senilai sekitar Rp 5,9 triliun. Konsorsium pemenang didakwakan diatur sejak awal oleh jaringan politik. Kerugian negara 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Nama ketua DPR muncul.
+     Isi narasi:  KPK membuka penyidikan. Nama Setya Novanto — Ketua Komisi III, lalu Ketua DPR — muncul di dakwaan awal. Publik menyaksikan ketua parlemen disebut penerima alira
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Andi Narogong bicara.
+     Isi narasi:  Andi Agustinus alias Andi Narogong divonis sebagai perantara. Di sidangnya, nama-nama besar disebut menerima fee proyek. Istilah ‘proyek surga’ untuk koruptor m
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: 15 tahun.
+     Isi narasi:  PN Tipikor memvonis Setya Novanto 15 tahun penjara dan uang pengganti miliaran. Banding dan kasasi menguatkan vonis itu. Salah satu korupsi terbesar pasca-Refor
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Belum semua selesai.
+     Isi narasi:  Puluhan terdakwa e-KTP diadili bergantian hingga sangat lama. Setiap sidang membuka nama baru — publik menyimpulkan proyek ini ‘ dibagi ramai-ramai’. Harga satu
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Novanto: 15 tahun.
+     Isi narasi:  PN Tipikor memvonis Setya Novanto 15 tahun penjara (2018). Vonis dikuatkan banding dan kasasi Mahkamah Agung. Puluhan pejabat dan swasta lain divonis dalam perk
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kartu kecil, harga besar.
+     Isi narasi:  e-KTP kini dipakai 170 juta lebih warga — layanan publik yang lahir dari skandal. KPK menjadikan kasus ini materi kaderisasi anti-korupsi birokrasi. Debat publi
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

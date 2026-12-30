@@ -1,0 +1,229 @@
+{
+ "slug": "belle-gunness",
+ "channel": "timenull",
+ "title": "Belle Gunness — Petani Indiana yang Menghilang 1908",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "14+ korban diduga. Belle Gunness menghilang setelah kebakaran rumahnya di Indiana pada 1908 — tubuh tanpa kepala yang ditemukan tidak pernah teridentifikasi sebagai dirinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · IKLAN PERNIKAHAN — Pelamar datang dan menghilang.",
+   "dateLabel": "Awal 1900-an",
+   "brief": "Gunness memasang iklan pernikahan yang menarik pelamar ke peternakannya di La Porte. Sejumlah pelamar terakhir terlihat menuju rumahnya sebelum menghilang. Keluarga korban mulai menelusuri jejak mereka ke alamat yang sama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KEBAKARAN APRIL 1908 — Rumah terbakar semalam.",
+   "dateLabel": "28 April 1908",
+   "brief": "Pada malam 28 April 1908 rumah Gunness terbakar habis. Tiga anaknya ditemukan tewas di reruntuhan, bersama satu jenazah dewasa tanpa kepala. Jenazah itu diidentifikasi sebagai Gunness — identifikasi yang kemudian diperdebatkan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DELAPAN DI BAWAH TANAH — Peternakan menyimpan rahasia.",
+   "dateLabel": "Penggalian lahan",
+   "brief": "Penyelidik menggali lahan peternakan dan menemukan sisa delapan korban terkubur. Temuan itu menghubungkan Gunness dengan rangkaian hilangnya para pelamar. Detail penemuan lahan menjadi dasar dugaan jumlah korbannya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KEPALA YANG TAK PERNAH DITEMUKAN — Misteri tetap terbuka.",
+   "dateLabel": "Nasib Gunness",
+   "brief": "Jenazah tanpa kepala tidak pernah dipastikan sebagai Gunness secara forensik modern. Sejarawan masih membelah dua kemungkinan: tewas dalam kebakaran atau kabur. Kasus ini tetap terbuka lebih dari seabad kemudian.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Delapan ditemukan, satu tak teridentifikasi tuntas.",
+   "dateLabel": "La Porte, Indiana",
+   "brief": "Lahan Gunness menyimpan delapan korban yang ditemukan pada 1908. Nasib Belle Gunness sendiri tetap menjadi misteri yang terbuka.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Legenda Indiana bertahan.",
+   "dateLabel": "Indiana",
+   "brief": "Peternakan Gunness kini menjadi situs sejarah lokal dan bahan studi kriminal klasik. Tubuh tanpa kepalanya tetap menjadi perdebatan sejarawan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Belle Gunness",
+   "caption": "Janda peternak Indiana yang menghilang setelah kebakaran 1908; nasibnya diperdebatkan.",
+   "role": "HILANG 1908",
+   "wikiTitle": "Belle Gunness",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Belle_Gunness",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:BelleGunness.png",
+   "pageTitle": "File:BelleGunness.png",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "targetPath": "photos/belle-gunness.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/BelleGunness.png?width=1400",
+   "existingFile": "photos/belle-gunness.png",
+   "sizeBytes": 267055
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Korban lahan La Porte",
+   "caption": "Delapan korban ditemukan terkubur di lahan Gunness pada 1908.",
+   "role": "8 DITEMUKAN",
+   "wikiTitle": "Belle Gunness",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/belle-gunness-36384.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/belle-gunness-2.jpg",
+   "pageTitle": "Belle Gunness Biography - Childhood, Facts, Family & Crimes of Serial Killer",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/korban-lahan-la-porte.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/BelleGunness.png?width=1400",
+   "existingFile": "photos/korban-lahan-la-porte.png",
+   "sizeBytes": 267055,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/korban-lahan-la-porte.jpg",
+   "searchQuery": "Belle Gunness gunness"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "La Porte, Indiana",
+   "caption": "Peternakan Gunness tempat delapan korban ditemukan terkubur pada 1908.",
+   "role": null,
+   "wikiTitle": "La Porte, Indiana",
+   "sourceUrl": "https://en.wikipedia.org/wiki/La_Porte%2C_Indiana",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Laporte_County_Indiana_courthouse_2.jpg",
+   "pageTitle": "File:Laporte County Indiana courthouse 2.jpg",
+   "credit": "MrHarman",
+   "license": "CC BY 3.0",
+   "targetPath": "photos/la-porte-indiana.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Laporte_County_Indiana_courthouse_2.jpg?width=1400",
+   "existingFile": "photos/la-porte-indiana.jpg",
+   "sizeBytes": 1195488
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Delapan korban di lahan",
+   "caption": "Penemuan sisa korban di peternakan Gunness setelah kebakaran April 1908.",
+   "role": null,
+   "wikiTitle": "Belle Gunness",
+   "sourceUrl": "https://www.grunge.com/385160/things-you-didnt-know-about-serial-killer-belle-gunness/",
+   "imageUrl": "https://www.grunge.com/img/gallery/things-you-didnt-know-about-serial-killer-belle-gunness/l-intro-1618603885.jpg",
+   "pageTitle": "Things You Didn't Know About Serial Killer Belle Gunness",
+   "credit": "www.grunge.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/delapan-korban-di-lahan.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/BelleGunness.png?width=1400",
+   "existingFile": "photos/delapan-korban-di-lahan.png",
+   "sizeBytes": 267055,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/delapan-korban-di-lahan.jpg",
+   "searchQuery": "Belle Gunness gunness"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

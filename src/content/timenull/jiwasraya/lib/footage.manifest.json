@@ -1,0 +1,79 @@
+{
+ "slug": "jiwasraya",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Uang pensiunan-buruh negara diputar ke saham gorengan. Ketika pasar jatuh, Rp 16,8 triliun ikut jatuh — dan nama-nama di...\"",
+   "expectedFile": "footage/jiwasraya/prolog.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PUTARAN — Dana pensiun jadi saham.",
+   "description": "Footage bab: Dana pensiun jadi saham. (2008 – 2017). Narasi: Mulai 2008, Jiwasraya menempatkan dana nasabah pada saham-saham kecil melalui manajer terkait. Return yang dijanjikan tinggi; risiko tidak dibuka ke nasabah. Sa...",
+   "expectedFile": "footage/jiwasraya/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GAGAL BAYAR — Klaim berhenti dibayar.",
+   "description": "Footage bab: Klaim berhenti dibayar. (2018). Narasi: 2018: Jiwasraya gagal membayar klaim dan manfaat polis yang jatuh tempo. Nasabah pensiunan guru & buruh menunggu tanpa kepastian. Negara mulai menghitung lubang...",
+   "expectedFile": "footage/jiwasraya/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEUMUR HIDUP — Heru & Benny dihukum tertinggi.",
+   "description": "Footage bab: Heru & Benny dihukum tertinggi. (2020). Narasi: Pengadilan Tipikor memvonis Heru Hidayat dan Benny Tjokrosaputro seumur hidup. Mahkamah Agung menguatkan vonis itu di kasasi. Eks-direksi Jiwasraya menyusul dih...",
+   "expectedFile": "footage/jiwasraya/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RESTRUKTURISASI — Negara menambal.",
+   "description": "Footage bab: Negara menambal. (2020 – kini). Narasi: Pemerintah menyuntik modal lewat holding IFG dan merestrukturisasi polis nasabah. Nasabah menerima sebagian haknya lewat skema baru. Lubang Rp 16,8 triliun teta...",
+   "expectedFile": "footage/jiwasraya/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Seumur hidup untuk dua nama.",
+   "description": "Footage penutup jawaban: Heru Hidayat divonis seumur hidup oleh PN Tipikor (2020), dikuatkan kasasi MA. Benny Tjokrosaputro juga divonis seumur hidup dalam perkara t...",
+   "expectedFile": "footage/jiwasraya/vonis.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pensiunan menunggu.",
+   "description": "Footage sesudahnya: Restrukturisasi IFG membayar sebagian hak nasabah lewat polis baru. OJK memperketat pengawasan asuransi BUMN pasca-Jiwasraya & Asabri. Nama ...",
+   "expectedFile": "footage/jiwasraya/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/jiwasraya/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

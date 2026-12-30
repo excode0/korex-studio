@@ -1,0 +1,79 @@
+{
+ "slug": "alexander-pichushkin-moskovia",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"48 vonis papan catur. Alexander Pichushkin membunuh empat puluh delapan orang Moskow demi klaim mengisi enam puluh empat...\"",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/prolog.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KORBAN GELANDANGAN MOSKOW — Alkohol beracun manusianya.",
+   "description": "Footage bab: Alkohol beracun manusianya. (1992–2006). Narasi: Pichushkin memburu gelandangan dan pecandu alkohol di taman-taman dan stasiun Moskow selama empat belas tahun. Ia menawarkan vodka yang telah dicampur obat kepd...",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 2006 — Pengakuan catur muncul.",
+   "description": "Footage bab: Pengakuan catur muncul. (Bukti kamera taman). Narasi: Pada 2006 bukti kamera pengawas taman menghubungkan Pichushkin dengan salah satu korbannya dan ia ditangkap polisi Moskow. Dalam interogasi ia mengaku jauh lebi...",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 48 VONIS SEumur HIDUP — Klaim 64 tak tercapai.",
+   "description": "Footage bab: Klaim 64 tak tercapai. (Pengadilan Rusia 2007). Narasi: Pada 2007 pengadilan Rusia memvonis Pichushkin bersalah atas 48 pembunuhan yang terbukti terhadapnya. Hukuman penjara seumur hidup dijatuhkan kepadanya menurut ...",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DI ARKTIK RUSIA — Seumur hidup berjalan.",
+   "description": "Footage bab: Seumur hidup berjalan. (Penjara jauh utara). Narasi: Alexander Pichushkin dipindahkan menjalani seumur hidupnya di kompleks penjara sangat terpencil di Arktik Rusia. Ia tetap dipenjara di sana hingga kini jauh dar...",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 48 terbukti, 64 diklaim caturnya.",
+   "description": "Footage penutup jawaban: Pengadilan Rusia memvonis 48 pembunuhan dengan seumur hidup pada 2007. Klaim mengisi 64 kotak catur adalah pernyataan Pichushkin sendiri, bu...",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/vonis.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Papan catur yang tak terisi penuh.",
+   "description": "Footage sesudahnya: Pichushkin ditangkap pada korban ke-48 sebelum klaim 64 kotaknya tercapai menurut pengakuannya sendiri. Moskow mengingat taman-taman gelanda...",
+   "expectedFile": "footage/alexander-pichushkin-moskovia/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/alexander-pichushkin-moskovia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

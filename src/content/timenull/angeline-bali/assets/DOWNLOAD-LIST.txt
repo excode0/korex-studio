@@ -1,0 +1,64 @@
+DOWNLOAD LIST — angeline-bali (channel timenull)
+Judul: Engeline Megawe — 25 Hari di Halaman Rumah Sendiri
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Engeline Margriet Megawe, Margriet Christina Megawe, Agustay Hamda May, Ketut Sutapa, Engeline Megawe
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Engeline dilaporkan hilang pada 16 Mei 2015. Dua puluh lima hari kemudian, polisi menemukan tubuhnya di halaman rumah sendiri. Ibu angkatnya
+     Isi narasi:  Engeline Megawe — 25 Hari di Halaman Rumah Sendiri
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Selembar akta, tanpa pengadilan.
+     Isi narasi:  Engeline Margriet Megawe lahir di Canggu, 19 Mei 2007, dari pasangan Hamidah dan Achmad Rosyidi. Lima hari kemudian, Hamidah, Rosyidi, dan Margriet Christina Me
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Laporan pukul tujuh malam.
+     Isi narasi:  16 Mei 2015, pukul 19.30 WITA. Margriet mendatangi Ketut Sutapa, kepala lingkungan Sedap Malam, dan melapor Engeline hilang sejak pukul tiga sore. Ketut menyara
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Tubuh itu ada di rumah sendiri.
+     Isi narasi:  10 Juni 2015. Setelah 25 hari, penyidik memeriksa ulang rumah di Jalan Sedap Malam Nomor 26. Di dekat kandang ayam, polisi menemukan tubuh Engeline terkubur. Au
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Pengakuan pertama, lalu berbalik.
+     Isi narasi:  10 Juni, Agus Tay ditetapkan sebagai tersangka. Empat hari kemudian, Margriet ditahan sebagai tersangka penelantaran anak. Namun pada 17 Juni, Agus menarik peng
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Dua meja, dua cerita.
+     Isi narasi:  22 Oktober 2015, sidang pertama dimulai di Pengadilan Negeri Denpasar. Jaksa mendakwa Margriet melakukan pembunuhan berencana, eksploitasi, penelantaran, dan di
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Seumur hidup dan sepuluh tahun.
+     Isi narasi:  29 Februari 2016, majelis hakim PN Denpasar menyatakan Margriet terbukti melakukan pembunuhan berencana, eksploitasi anak, penelantaran, dan diskriminasi terhad
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Nama yang tetap tinggal.
+     Isi narasi:  6 Desember 2024, Margriet meninggal di rumah sakit karena gagal ginjal kronis. Ia berusia 69 tahun. Hampir sembilan tahun ia menjalani hukuman seumur hidup. Kas
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

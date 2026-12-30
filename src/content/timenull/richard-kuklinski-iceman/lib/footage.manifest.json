@@ -1,0 +1,79 @@
+{
+ "slug": "richard-kuklinski-iceman",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"5 vonis bayaran klaim ratusan. Richard Kuklinski Iceman New Jersey divonis lima pembunuhan dengan klaim pembunuh bayaran...\"",
+   "expectedFile": "footage/richard-kuklinski-iceman/prolog.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ICEMAN NEW JERSEY — Dua dekade mafia.",
+   "description": "Footage bab: Dua dekade mafia. (Pembunuh bayaran diklaim). Narasi: Kuklinski mengaku bekerja selama lebih dari dua dekade sebagai pembunuh bayaran untuk keluarga-keluarga mafia New York dan New Jersey dalam pengakuan-pengakuann...",
+   "expectedFile": "footage/richard-kuklinski-iceman/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1986 — Lima korban teridentifikasi.",
+   "description": "Footage bab: Lima korban teridentifikasi. (Penyidikan federal). Narasi: Penyidik federal menangkap Kuklinski pada 1986 setelah bukti atas pembunuhan-pembunuhan yang dilakukannya terkumpul kepadanya. Lima korban pembunuhan yang dapat...",
+   "expectedFile": "footage/richard-kuklinski-iceman/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 5 VONIS SEumur HIDUP — Tambah hukuman New York.",
+   "description": "Footage bab: Tambah hukuman New York. (Pengadilan 1988). Narasi: Pada 1988 pengadilan New Jersey memvonis Kuklinski bersalah atas lima pembunuhan dengan hukuman penjara seumur hidup. Vonis tambahan New York menyusulnya atas d...",
+   "expectedFile": "footage/richard-kuklinski-iceman/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2006 — Penjara New Jersey.",
+   "description": "Footage bab: Penjara New Jersey. (Maret 2006). Narasi: Richard Kuklinski wafat di penjara New Jersey pada Maret 2006 setelah delapan belas tahun menjalani hukuman seumur hidupnya. Ia berusia 70 tahun membawa pengaku...",
+   "expectedFile": "footage/richard-kuklinski-iceman/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 5 vonis, ratusan diklaim sendiri.",
+   "description": "Footage penutup jawaban: Pengadilan New Jersey memvonis lima pembunuhan dengan seumur hidup pada 1988 yang ditambah hukuman New York menyusulnya. Pengakuan bayaran r...",
+   "expectedFile": "footage/richard-kuklinski-iceman/vonis.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Iceman mengingat klaimnya sendiri.",
+   "description": "Footage sesudahnya: Legenda bayaran Kuklinski hidup lebih panjang daripada lima vonis resminya dalam sejarah kriminal Amerika Serikat. Lima korban vonisnya kini...",
+   "expectedFile": "footage/richard-kuklinski-iceman/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/richard-kuklinski-iceman/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

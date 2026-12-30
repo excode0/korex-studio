@@ -1,0 +1,69 @@
+DOWNLOAD LIST — zodiac-killer (channel timenull)
+Judul: Zodiac — Surat yang Tak Pernah Tertangkap
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Arthur Leigh Allen, Zodiac Killer, Lake Herman Road, Pacific Heights, San Francisco, Zodiac
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: ‘Ini Zodiac Berbicara.’ Selama 1969, California menemukan surat-surat itu di kotak surat — dan pembunuhnya tidak pernah ditemukan.
+     Isi narasi:  Zodiac — Surat yang Tak Pernah Tertangkap
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lake Herman Road.
+     Isi narasi:  20 Desember 1968, David Faraday (17) dan Betty Lou Jensen (16) ditembak di mobil di Lake Herman Road. Media menyebut serangan misterius pertama di wilayah itu. 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: ‘Ini Zodiac Berbicara’.
+     Isi narasi:  Juli 1969, tiga surat kabar menerima surat bertanda tangan misterius: assassin menyebut dirinya ‘Zodiac’. Ia mengklaim membunuh pasangan lain di Blue Rock Sprin
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dua dipotong, satu selamat.
+     Isi narasi:  27 September 1969, Bryan Hartnell & Cecelia Shepard diserang di Lake Berryessa; Hartnell selamat, Shepard tewas dua hari kemudian. Pelaku memakai tudung dengan 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Korban terakhir terkonfirmasi.
+     Isi narasi:  11 Oktober 1969, sopir taksi Paul Stine ditembak di Washington Street, San Francisco. Saksi terakhir melihat pelaku meninggalkan taksi dengan santai. Itulah ser
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Amatir memenangkan.
+     Isi narasi:  Desember 2020, tim pemecah amatir (David Oranchak dkk.) mengumumkan sandi 340 terpecahkan setelah 51 tahun. Isinya tidak menyebut nama — hanya ejekan dingin pen
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Nama yang hilang.
+     Isi narasi:  Arthur Leigh Allen, tersangka historis utama, tidak pernah didakwa dan wafat 1992. Tes DNA modern tidak mengonfirmasi identitas lain siapa pun di pengadilan. Zo
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tidak ada vonis. Tidak ada nama resmi.
+     Isi narasi:  Zodiac tidak pernah ditangkap, diadili, atau diidentifikasi secara hukum siapa pun. Arthur Leigh Allen adalah tersangka historis yang tidak pernah didakwa. Lima
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sandi yang menunggu.
+     Isi narasi:  FBI masih menerima petunjuk Zodiac dan mengarsipkan sandi 13 & 32 sebagai belum terpecahkan. Keluarga korban menolak mitos: jurnalisme kini menyebut nama korban
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,69 @@
+DOWNLOAD LIST — jeffrey-dahmer (channel timenull)
+Judul: Jeffrey Dahmer — Monster Milwaukee
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Jeffrey Dahmer, Oxford Apartments, Milwaukee, Columbia Correctional Institution, Jeffrey Dahmer
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di apartemen 213 Milwaukee, kejahatan paling mengerikan Amerika disembunyikan di balik bau busuk yang dikeluhkan tetangga.
+     Isi narasi:  Jeffrey Dahmer — Monster Milwaukee
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Steven Hicks, 18 tahun.
+     Isi narasi:  18 Juni 1978, Jeffrey Dahmer yang berusia 18 tahun membunuh hitchhiker Steven Hicks di Ohio. Ia berhenti membunuh selama sembilan tahun. Lalu Milwaukee menjadi 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: 17 korban.
+     Isi narasi:  Antara 1987 dan 1991 Dahmer membunuh belasan korban lagi — terutama di Milwaukee. Tetangga mengeluh bau busuk dari Apartemen 924 North 25th Street. Polisi menga
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kesalahan polisi.
+     Isi narasi:  27 Mei 1991 remaja Konerak Sinthasomphone (14) kabur telanjang dari apartemen Dahmer. Tetangga menelepon 911; polisi datang — dan mengembalikan anak itu kepada 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tracy Edwards kabur.
+     Isi narasi:  22 Juli 1991, Tracy Edwards kabur dari apartemen dengan satu borgol masih di pergelangan. Dua polisi membawanya kembali ke Apartemen 213 — dan melihat foto pola
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Devonis di Wisconsin.
+     Isi narasi:  1992 Dahmer divonis 15 hukuman seumur hidup berturut-turut di Wisconsin. Ia kemudian divonis satu seumur hidup lagi di Ohio. Total 16 seumur hidup — tanpa hukum
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Dibunuh sesama narapidana.
+     Isi narasi:  28 November 1994, narapidana Christopher Scarver memukuli Dahmer hingga tewas di penjara Columbia. Negara tidak sempat mengeksekusinya. 17 keluarga tetap hidup 
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 16 seumur hidup. Mati tanpa eksekusi.
+     Isi narasi:  Dahmer divonis 15 seumur hidup berturut-turut di Wisconsin dan 1 seumur hidup di Ohio. Ia tewas dipukuli narapidana Christopher Scarver pada 28 Nov 1994. Korban
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Apartemen itu dibongkar.
+     Isi narasi:  Gedung Oxford Apartments dibongkar; lahan kosong di North 25th Street menjadi taman peringatan tak resmi. Kegagalan polisi 27 Mei 1991 diusut hingga pimpinan ke
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

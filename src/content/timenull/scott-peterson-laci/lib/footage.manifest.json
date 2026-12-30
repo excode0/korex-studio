@@ -1,0 +1,79 @@
+{
+ "slug": "scott-peterson-laci",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Vonis matinya dibatalkan. Scott Peterson divonis membunuh istri hamilnya Laci pada 2004 sebelum hukuman matinya dibatalk...\"",
+   "expectedFile": "footage/scott-peterson-laci/prolog.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MALAM NATAL HILANGNYA LACI — Istri hamil delapan bulan.",
+   "description": "Footage bab: Istri hamil delapan bulan. (24 Desember 2002). Narasi: Scott Peterson melaporkan istrinya Laci yang sedang hamil delapan bulan hilang dari rumah mereka di Modesto pada malam Natal 2002. Pencariannya menjadi pemberit...",
+   "expectedFile": "footage/scott-peterson-laci/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JASAD DI TELUK DITEMUKAN — Berbulan-bulan kemudian.",
+   "description": "Footage bab: Berbulan-bulan kemudian. (April 2003). Narasi: Jasad Laci Peterson dan anak laki-laki mereka yang belum lahir kemudian ditemukan terdampar di Teluk San Francisco pada April 2003. Penemuan itu mengubah penyel...",
+   "expectedFile": "footage/scott-peterson-laci/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIVONIS BERSALAH 2004 — Hukuman mati dijatuhkan.",
+   "description": "Footage bab: Hukuman mati dijatuhkan. (Pengadilan California). Narasi: Pada Desember 2004 juri California memvonis Peterson bersalah atas pembunuhan tingkat pertama Laci dan tingkat kedua Conner. Hukuman mati dijatuhkan kepadanya m...",
+   "expectedFile": "footage/scott-peterson-laci/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MATI DIBATALKAN 2020 — Vonis ditegakkan seumur hidup.",
+   "description": "Footage bab: Vonis ditegakkan seumur hidup. (Mahkamah Agung California). Narasi: Pada Agustus 2020 Mahkamah Agung California membatalkan hukuman mati Peterson karena kesalahan seleksi juri dalam persidangannya. Vonis bersalahnya atas kedua p...",
+   "expectedFile": "footage/scott-peterson-laci/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Vonis ditegakkan, mati dibatalkan.",
+   "description": "Footage penutup jawaban: Pengadilan California memvonis bersalah atas pembunuhan Laci dan Conner Peterson pada 2004 dengan hukuman mati awalnya. Mahkamah Agung Calif...",
+   "expectedFile": "footage/scott-peterson-laci/vonis.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Modesto mengingat malam Natal 2002.",
+   "description": "Footage sesudahnya: Kasus Peterson menjadi salah satu persidangan pembunuhan paling diperhatik media dalam sejarah California modern. Laci dan Conner tetap menj...",
+   "expectedFile": "footage/scott-peterson-laci/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/scott-peterson-laci/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

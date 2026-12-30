@@ -1,0 +1,223 @@
+{
+ "slug": "hillside-strangler",
+ "channel": "timenull",
+ "title": "Hillside Strangler — Dua Sepupu di Los Angeles",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "10 korban dalam 4 bulan di Los Angeles. Hillside Strangler ternyata dua orang: sepupu Angelo Buono dan Kenneth Bianchi, ditangkap pada 1979 setelah pola pembunuhannya pecah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 10 KORBAN, 4 BULAN — Los Angeles diteror.",
+   "dateLabel": "Okt 1977–Feb 1978",
+   "brief": "Antara Oktober 1977 dan Februari 1978 sepuluh perempuan dan gadis remaja dibunuh di Los Angeles. Pola penemuan korban membuat media menjuluki pelaku Hillside Strangler. Penyidik belum tahu jumlah pelaku di balik satu nama julukan itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP JANUARI 1979 — Pembunuhan lain membongkar.",
+   "dateLabel": "Bianchi di Bellingham",
+   "brief": "Kenneth Bianchi ditangkap pada Januari 1979 di Washington terkait pembunuhan lain. Bukti dari kasus Washington mengarah kembali ke pola Los Angeles. Sepupunya Angelo Buono kemudian ditangkap di California.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · IMUNISASI UNTUK SATU NAMA — Kesepakatan yang pahit.",
+   "dateLabel": "Kesaksian melawan sepupu",
+   "brief": "Bianchi menerima imunisasi dari tuntutan California dengan imbalan bersaksi melawan Buono. Di pengadilan Buono dinyatakan bersalah dan dijatuhi hukuman seumur hidup pada November 1983. Pengkhianatan hukum itu menjadi perdebatan publik hingg",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DUA SEUMUR HIDUP — Keduanya wafat/dihukum di penjara.",
+   "dateLabel": "Buono 2002, Bianchi",
+   "brief": "Angelo Buono wafat di penjara California pada 2002. Kenneth Bianchi divonis seumur hidup di Washington dan tetap di penjara. Dua nama itu menutup satu julukan Hillside Strangler.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu julukan, dua terpidana seumur hidup.",
+   "dateLabel": "1983",
+   "brief": "Sepuluh korban Los Angeles 1977–78 diakui pengadilan atas dua sepupu itu. Imunisasi Bianchi membeli satu vonis — dan menyulut perdebatan yang tak selesai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Debat imunisasi tak berakhir.",
+   "dateLabel": "Los Angeles",
+   "brief": "Kasus ini terus diajarkan dalam hukum bukti dan etika kesaksian terpidana. Nama Hillside Strangler kini tercatat sebagai dua vonis terpisah.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Angelo Buono Jr.",
+   "caption": "Terpidana seumur hidup Hillside Strangler, wafat di penjara pada 2002.",
+   "role": "SEUMUR HIDUP · 1983",
+   "wikiTitle": "Angelo Buono",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Angelo_Buono",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Angelo_Buono.jpg",
+   "pageTitle": "File:Angelo Buono.jpg",
+   "credit": "Californian law enforcement",
+   "license": "Public domain",
+   "targetPath": "photos/angelo-buono-jr.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo_Buono.jpg?width=1400",
+   "existingFile": "photos/angelo-buono-jr.jpg",
+   "sizeBytes": 66623
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kenneth Bianchi",
+   "caption": "Sepupu Buono yang menjadi saksi imunisasi lalu divonis seumur hidup di Washington.",
+   "role": "SEUMUR HIDUP",
+   "wikiTitle": "Kenneth Bianchi",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kenneth_Bianchi",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:KennethBianchi_1979.jpg",
+   "pageTitle": "File:KennethBianchi 1979.jpg",
+   "credit": "Los Angeles Sheriff's Department",
+   "license": "Public domain",
+   "targetPath": "photos/kenneth-bianchi.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/KennethBianchi_1979.jpg?width=1400",
+   "existingFile": "photos/kenneth-bianchi.jpg",
+   "sizeBytes": 29432
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Los Angeles, California",
+   "caption": "Kawasan Glendale dan sekitarnya tempat korban ditemukan pada 1977–78.",
+   "role": null,
+   "wikiTitle": "Glendale, California",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Glendale%2C_California",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Glendale,_California_skyline.jpg",
+   "pageTitle": "File:Glendale, California skyline.jpg",
+   "credit": "Quintin Soloviev",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/los-angeles-california.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Glendale,_California_skyline.jpg?width=1400",
+   "existingFile": "photos/los-angeles-california.jpg",
+   "sizeBytes": 780103
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kesaksian imunisasi Bianchi",
+   "caption": "Perjanjian imunisasi yang membuat Bianchi bersaksi melawan Buono di pengadilan.",
+   "role": null,
+   "wikiTitle": "Hillside Strangler",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hillside_Strangler",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Evening_Capital_Gazette_Nov_14_1978_page_12.png",
+   "pageTitle": "File:Evening Capital Gazette Nov 14 1978 page 12.png",
+   "credit": "LAPD crime scene officer. November 29, 1977.",
+   "license": "Public domain",
+   "targetPath": "photos/kesaksian-imunisasi-bianchi.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Evening_Capital_Gazette_Nov_14_1978_page_12.png?width=1400",
+   "existingFile": "photos/kesaksian-imunisasi-bianchi.png",
+   "sizeBytes": 242478
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

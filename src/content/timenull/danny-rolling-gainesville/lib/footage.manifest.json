@@ -1,0 +1,79 @@
+{
+ "slug": "danny-rolling-gainesville",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"5 mahasiswa Gainesville dibunuh. Danny Rolling membunuh lima mahasiswa Universitas Florida dalam tiga hari Agustus 1990 ...\"",
+   "expectedFile": "footage/danny-rolling-gainesville/prolog.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA HARI TEROR KAMPUS — Lima mahasiswa tewas.",
+   "description": "Footage bab: Lima mahasiswa tewas. (24–27 Agustus 1990). Narasi: Lima mahasiswa Universitas Florida ditemukan tewas dibunuh dalam apartemen-apartemen mereka di Gainesville antara 24 dan 27 Agustus 1990. Pembunuhan-pembunuhan ...",
+   "expectedFile": "footage/danny-rolling-gainesville/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP KARENA PERAMPOKAN — DNA menghubungkan.",
+   "description": "Footage bab: DNA menghubungkan. (September 1990). Narasi: Rolling ditangkap beberapa minggu kemudian atas perampokan bersenjata di kota lain di Florida pada September 1990. Bukti DNA dari lokasi-lokasi pembunuhan Gaine...",
+   "expectedFile": "footage/danny-rolling-gainesville/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU BERSALAH LIMA — Lima vonis mati dijatuhkan.",
+   "description": "Footage bab: Lima vonis mati dijatuhkan. (Pengadilan Florida 1994). Narasi: Pada 1994 Rolling mengaku bersalah penuh atas kelima pembunuhan mahasiswa Gainesville dalam persidangannya di Florida. Pengadilan Florida kemudian menjatuhkan l...",
+   "expectedFile": "footage/danny-rolling-gainesville/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 2006 — Kursi listrik Florida.",
+   "description": "Footage bab: Kursi listrik Florida. (25 Oktober 2006). Narasi: Danny Harold Rolling dieksekusi kursi listrik Florida pada Oktober 2006 setelah seluruh bandingnya berakhir. Ia berusia 52 tahun setelah menunggu hukuman matiny...",
+   "expectedFile": "footage/danny-rolling-gainesville/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 5 vonis mati dari lima mahasiswa dalam tiga hari.",
+   "description": "Footage penutup jawaban: Rolling mengaku bersalah penuh atas kelima pembunuhan mahasiswa Gainesville pada 1994 dengan lima vonis mati berurutan pengadilan Florida. E...",
+   "expectedFile": "footage/danny-rolling-gainesville/vonis.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gainesville mengingat Agustus 1990.",
+   "description": "Footage sesudahnya: Tiga hari teror kampus itu mengubah keamanan apartemen mahasiswa di seluruh kampus Amerika Serikat selamanya sesudahnya. Lima nama mahasiswa...",
+   "expectedFile": "footage/danny-rolling-gainesville/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/danny-rolling-gainesville/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

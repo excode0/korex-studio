@@ -1,0 +1,69 @@
+DOWNLOAD LIST — oj-simpson (channel timenull)
+Judul: O.J. Simpson — Abad Ini Tidak Akan Melupakan Sidangnya
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): O. J. Simpson, Nicole Brown Simpson, Ron Goldman, Robert Kardashian, O.J. Simpson
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Malam 12 Juni 1994, dua nyawa berakhir di Brentwood. Yang menjadi tersangka adalah bintang olahraga terbesar Amerika.
+     Isi narasi:  O.J. Simpson — Abad Ini Tidak Akan Melupakan Sidangnya
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua nyawa berakhir.
+     Isi narasi:  Malam 12 Juni 1994, Nicole Brown Simpson dan Ronald Goldman ditemukan tewas di luar apartemen Nicole di Brentwood. Enam hari kemudian limusin menunggu: Simpson 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Amerika berhenti menonton.
+     Isi narasi:  Helikopter mengikuti Bronco putih Simpson melaju 56 km/jam di tol LA. Seluruh jaringan TV menayangkan langsung; final NBA pun tertunda tayangnya. Simpson menyer
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: The Trial of the Century dimulai.
+     Isi narasi:  Sidang pidana dibuka di Los Angeles — kamera di semua sudut ruang sidang. Jaksa menayangkan foto TKP dan DNA; pembela menyerang kredibilitas LAPD. Sarung tangan
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Not guilty.
+     Isi narasi:  Juri membebaskan Simpson dari kedua tuduhan pembunuhan. Di jalan, sebagian Amerika merayakan; keluarga korban meneteskan air mata. Keputusan pidana itu final — 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Bertanggung jawab.
+     Isi narasi:  Sidang perdata keluarga korban di Santa Monica: juri menyatakan Simpson bertanggung jawab. Ia diperintahkan membayar US$33,5 juta. Dua pengadilan, dua jawaban —
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] bab-6.mp4  —  tambahan
+     Subjek bab: Penjara & akhir hidup.
+     Isi narasi:  2008 Simpson dipenjara di Nevada atas perampokan memorabilia bersenjata. Ia bebas bersyarat 2017 dan tinggal di Las Vegas. 10 April 2024: O.J. Simpson meninggal
+     Taruh sebagai: assets/bab-6.mp4
+
+[08] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pidana: bebas. Perdata: bertanggung jawab.
+     Isi narasi:  Pengadilan pidana Los Angeles membebaskan O.J. Simpson (3 Okt 1995). Pengadilan perdata menyatakannya bertanggung jawab dan memerintahkan US$33,5 juta (1997). K
+     Taruh sebagai: assets/vonis.mp4
+
+[09] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sidang yang mengubah TV.
+     Isi narasi:  Sidang 24/7 melahirkan industri courtroom-TV modern di AS dan seluruh dunia. Keluarga Goldman mendirikan yayasan keadilan korban dan terus memburu aset Simpson.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

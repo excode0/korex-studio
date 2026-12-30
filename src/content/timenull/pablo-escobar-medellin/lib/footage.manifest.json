@@ -1,0 +1,88 @@
+{
+ "slug": "pablo-escobar-medellin",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di Medellín, Pablo Escobar membangun takhta kokainnya sendiri. 2 Desember 1993, atap-atap kota itu menjadi kuburannya....\"",
+   "expectedFile": "footage/pablo-escobar-medellin/prolog.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RAJA KOKAIN — Medellín menguasai pasar dunia.",
+   "description": "Footage bab: Medellín menguasai pasar dunia. (1976 – 1980-an). Narasi: 1970-an–80-an Pablo Escobar membangun Kartel Medellín menjadi pemasok kokain terbesar dunia ke AS. Ia membeli politikus, polisi, dan hakim — yang tidak bisa dib...",
+   "expectedFile": "footage/pablo-escobar-medellin/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GALÁN — Kandidat presiden dibunuh.",
+   "description": "Footage bab: Kandidat presiden dibunuh. (18 Agustus 1989). Narasi: 18 Agustus 1989, kandidat presiden Luis Carlos Galán ditembak di Soacha, Bogotá. Negara Kolombia menyatakan perang total terhadap kartel narkotika. Pembunuhan h...",
+   "expectedFile": "footage/pablo-escobar-medellin/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · AVIANCA 203 — Bom di udara.",
+   "description": "Footage bab: Bom di udara. (27 November 1989). Narasi: 27 November 1989 bom menghancurkan Avianca Penerbangan 203 di udara — 110 orang tewas. Sasaran yang dimaksud adalah kandidat presiden César Gaviria yang tidak m...",
+   "expectedFile": "footage/pablo-escobar-medellin/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LA CATEDRAL — Penjara buatannya sendiri.",
+   "description": "Footage bab: Penjara buatannya sendiri. (1991 – 1992). Narasi: 1991 Escobar menyerahkan diri ke ‘La Catedral’ — penjara mewah yang ia bangun & jaga sendiri. Setahun kemudian ia kabur setelah pemerintah mencoba memindahkanny...",
+   "expectedFile": "footage/pablo-escobar-medellin/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · ATAP MEDELLÍN — Escobar tewas.",
+   "description": "Footage bab: Escobar tewas. (2 Desember 1993). Narasi: 2 Desember 1993, polisi menemukannya di atap rumah persembunyian di Medellín. Escobar tertembak mati dalam baku tembakan pelarian. Kartel Medellín runtuh — pera...",
+   "expectedFile": "footage/pablo-escobar-medellin/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tewas diburu. Tidak pernah divonis.",
+   "description": "Footage penutup jawaban: Pablo Escobar tidak pernah divonis pengadilan atas kejahatan-kejahatannya. Ia tewas tertembak polisi Kolombia pada 2 Desember 1993 dalam ope...",
+   "expectedFile": "footage/pablo-escobar-medellin/vonis.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Medellín belajar hidup.",
+   "description": "Footage sesudahnya: Medellín berubah dari ‘ibu kota pembunuhan dunia’ menjadi kota dengan perpustakaan & kereta gantung untuk barrios miskin. Keluarga korban Es...",
+   "expectedFile": "footage/pablo-escobar-medellin/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/pablo-escobar-medellin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

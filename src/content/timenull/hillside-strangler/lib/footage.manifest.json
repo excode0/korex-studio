@@ -1,0 +1,79 @@
+{
+ "slug": "hillside-strangler",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"10 korban dalam 4 bulan di Los Angeles. Hillside Strangler ternyata dua orang: sepupu Angelo Buono dan Kenneth Bianchi, ...\"",
+   "expectedFile": "footage/hillside-strangler/prolog.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 10 KORBAN, 4 BULAN — Los Angeles diteror.",
+   "description": "Footage bab: Los Angeles diteror. (Okt 1977–Feb 1978). Narasi: Antara Oktober 1977 dan Februari 1978 sepuluh perempuan dan gadis remaja dibunuh di Los Angeles. Pola penemuan korban membuat media menjuluki pelaku Hillside St...",
+   "expectedFile": "footage/hillside-strangler/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP JANUARI 1979 — Pembunuhan lain membongkar.",
+   "description": "Footage bab: Pembunuhan lain membongkar. (Bianchi di Bellingham). Narasi: Kenneth Bianchi ditangkap pada Januari 1979 di Washington terkait pembunuhan lain. Bukti dari kasus Washington mengarah kembali ke pola Los Angeles. Sepupunya A...",
+   "expectedFile": "footage/hillside-strangler/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · IMUNISASI UNTUK SATU NAMA — Kesepakatan yang pahit.",
+   "description": "Footage bab: Kesepakatan yang pahit. (Kesaksian melawan sepupu). Narasi: Bianchi menerima imunisasi dari tuntutan California dengan imbalan bersaksi melawan Buono. Di pengadilan Buono dinyatakan bersalah dan dijatuhi hukuman seumur h...",
+   "expectedFile": "footage/hillside-strangler/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUA SEUMUR HIDUP — Keduanya wafat/dihukum di penjara.",
+   "description": "Footage bab: Keduanya wafat/dihukum di penjara. (Buono 2002, Bianchi). Narasi: Angelo Buono wafat di penjara California pada 2002. Kenneth Bianchi divonis seumur hidup di Washington dan tetap di penjara. Dua nama itu menutup satu julukan H...",
+   "expectedFile": "footage/hillside-strangler/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu julukan, dua terpidana seumur hidup.",
+   "description": "Footage penutup jawaban: Sepuluh korban Los Angeles 1977–78 diakui pengadilan atas dua sepupu itu. Imunisasi Bianchi membeli satu vonis — dan menyulut perdebatan yan...",
+   "expectedFile": "footage/hillside-strangler/vonis.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Debat imunisasi tak berakhir.",
+   "description": "Footage sesudahnya: Kasus ini terus diajarkan dalam hukum bukti dan etika kesaksian terpidana. Nama Hillside Strangler kini tercatat sebagai dua vonis terpisah....",
+   "expectedFile": "footage/hillside-strangler/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/hillside-strangler/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

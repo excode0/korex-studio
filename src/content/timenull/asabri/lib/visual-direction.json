@@ -1,0 +1,303 @@
+{
+ "slug": "asabri",
+ "version": "direction-2.0-dossier",
+ "note": "Storyboard per scene (PROMP Part 6.3). Implementasi aktif ada di component/scenes.tsx + component/primitives.tsx. Semua sound.* adalah INTENSI desain; pipeline audio AKTIF (lihat field audio di media.manifest.json).",
+ "visualSystem": {
+  "name": "dossier",
+  "palette": "ink #091015, panel #111B21, paper #EAE2D2, ivory #F4F0E8, slate #8C99A2, gold #D6AE55, crimson #C94351, coral #E06453",
+  "fonts": [
+   "DM Serif Display",
+   "Manrope",
+   "Inter",
+   "IBM Plex Mono"
+  ],
+  "principles": [
+   "Tidak ada ilustrasi kartun atau rekonstruksi peristiwa; foto konteks berlisensi, kartu dokumen, dan timeline menjadi bahan utama.",
+   "Semua foto memakai label konteks, kredit, dan lisensi di layar; gedung Asabri dan Bursa Efek tidak pernah disebut sebagai lokasi transaksi atau rapat penempatan dana.",
+   "Dokumen BPK, amar PN, dan perubahan vonis PT adalah visualisasi ringkasan, bukan salinan resmi; label tersebut tampil di kartu.",
+   "Kerugian negara Rp22,78 triliun dibedakan tegas dari uang pengganti Rp19,97 triliun; pidana nihil dibedakan dari bebas dan dari seumur hidup kedua.",
+   "Tidak memakai gradient; kedalaman memakai scrim solid, box-shadow, garis tipis, dan grid halus.",
+   "Tidak menampilkan foto terdakwa, ruang sidang, atau dokumen asli tanpa hak."
+  ],
+  "transition": "prolog: fade-from-black; bab-1 sampai sesudahnya: dip-to-black; sesudahnya keluar fade-to-black lewat renderer; sumber memakai transisi spec yang sudah ada.",
+  "audio": "VO Speechify (senja) + backsound + SFX terintegrasi di src/remotion/scenes.tsx via src/lib/audio.ts; timing dari audio asli (scripts/sync-vo-timing.mjs)."
+ },
+ "scenes": [
+  {
+   "id": "prolog",
+   "act": "PROLOG",
+   "primaryAsset": "gedung-asabri.jpg - foto konteks Gedung Asabri, Jakarta (Akhmad Fauzi, CC BY 3.0)",
+   "supportingAssets": [
+    "Tiga kalimat hook",
+    "Garis waktu 1 Jan 2012 - 31 Mei 2021 - 5 Jul 2025"
+   ],
+   "assetClassification": "REAL_PHOTO + TYPOGRAPHY",
+   "purpose": "Membuka dengan kontras inti: dana pensiun berisiko, kerugian Rp22,78 T, 12 inkrah tetapi uang kembali kecil.",
+   "composition": "fullbleed-doc",
+   "camera": "slow push pada foto",
+   "motion": "foto masuk, tiga kalimat hook muncul bertahap, garis waktu muncul di akhir",
+   "transition": {
+    "in": "fade-from-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Serif 56 untuk kalimat pertama; Inter 31 untuk kalimat kedua; serif 42 emas untuk kalimat ketiga",
+   "sound": {
+    "musicMood": "dossier-low-tension",
+    "ambience": "Jakarta office district, distant traffic",
+    "sfx": [
+     "soft impact"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-OFF-01",
+    "SRC-NEWS-16"
+   ],
+   "currentImplementation": "component/scenes.tsx - PrologScene"
+  },
+  {
+   "id": "bab-1",
+   "act": "ACT 01 - MANDAT",
+   "primaryAsset": "PaperCard visualisasi aliran dana peserta (bukan dokumen resmi)",
+   "supportingAssets": [
+    "gedung-bursa-efek.jpg - konteks pasar modal (Bursa Efek Indonesia, CC BY-SA 4.0)",
+    "Stempel PENEMPATAN MELANGGAR HUKUM"
+   ],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + REAL_PHOTO (konteks)",
+   "purpose": "Menunjukkan mandat dana peserta, iuran sekitar 8%, dan temuan BPK tentang penempatan berisiko tinggi tidak likuid.",
+   "composition": "mixed-media",
+   "camera": "static",
+   "motion": "kartu aliran masuk; baris peserta, iuran, risiko muncul; stempel menghantam; foto bursa masuk di bawah",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Kertas terang, tinta gelap; label mono merah; stempel merah miring",
+   "sound": {
+    "musicMood": "formal",
+    "ambience": "office paper, low room tone",
+    "sfx": [
+     "paper slide",
+     "stamp hit"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-OFF-01",
+    "SRC-NEWS-06"
+   ],
+   "replacementRequirement": "Jangan memakai salinan laporan BPK atau foto transaksi tanpa hak; kartu tetap visualisasi berlabel. Foto bursa tetap konteks pasar modal.",
+   "currentImplementation": "component/scenes.tsx - MandatScene"
+  },
+  {
+   "id": "bab-2",
+   "act": "ACT 02 - AUDIT",
+   "primaryAsset": "PaperCard visualisasi audit BPK dengan angka Rp22,78 T",
+   "supportingAssets": [
+    "Baris diminta, diserahkan, diumumkan",
+    "Strip tiga kolom: didakwa, hadir, absen COVID-19"
+   ],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "purpose": "Menyampaikan hitungan BPK dan sidang pertama delapan terdakwa tanpa mengklaim sebagai salinan laporan.",
+   "composition": "archival-sequence",
+   "camera": "static",
+   "motion": "kartu masuk; angka besar muncul; baris tanggal audit muncul; strip sidang naik",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Kertas terang; angka serif 92; label mono; strip gelap sans",
+   "sound": {
+    "musicMood": "procedural",
+    "ambience": "court corridor, paper",
+    "sfx": [
+     "paper slide",
+     "low thud"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-OFF-01",
+    "SRC-NEWS-01"
+   ],
+   "replacementRequirement": "Tidak memakai salinan LHP BPK asli atau foto ruang sidang; kartu tetap visualisasi dan tanggal penyerahan/pengumuman mengikuti SRC-OFF-01.",
+   "currentImplementation": "component/scenes.tsx - AuditScene"
+  },
+  {
+   "id": "bab-3",
+   "act": "ACT 03 - VONIS PN",
+   "primaryAsset": "PaperCard visualisasi amar PN Tipikor Januari 2022",
+   "supportingAssets": [
+    "Enam baris vonis pejabat dan pihak swasta",
+    "Baris Heru NIHIL dengan subnote Jiwasraya dan Rp12,643 T"
+   ],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "purpose": "Menyampaikan amar tingkat pertama dan menjelaskan nihil Heru tanpa menyamakannya dengan bebas.",
+   "composition": "archival-sequence",
+   "camera": "static",
+   "motion": "kartu masuk; tujuh baris muncul berurutan; baris nihil terakhir menyala merah",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Kertas terang; nama mono; istilah serif 42; nihil crimson",
+   "sound": {
+    "musicMood": "courtroom-tense",
+    "ambience": "courtroom hush",
+    "sfx": [
+     "gavel tap",
+     "paper slide"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-NEWS-03",
+    "SRC-NEWS-04",
+    "SRC-NEWS-05",
+    "SRC-NEWS-06",
+    "SRC-NEWS-07"
+   ],
+   "replacementRequirement": "Tidak memakai salinan putusan asli atau foto terdakwa; tetap kartu ringkasan berlabel.",
+   "currentImplementation": "component/scenes.tsx - VonisPnScene"
+  },
+  {
+   "id": "bab-4",
+   "act": "ACT 04 - BANDING",
+   "primaryAsset": "PaperCard perubahan vonis PN ke PT DKI untuk enam terdakwa",
+   "supportingAssets": [
+    "Baris panah turun dan naik",
+    "Catatan jurnal: Lukman dan Jimmy 19 tahun, salinan belum diakses"
+   ],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "purpose": "Menunjukkan banding memotong empat vonis dan menambah dua, sambil memberi status satu sumber pada angka kasasi.",
+   "composition": "archival-sequence",
+   "camera": "static",
+   "motion": "kartu masuk; enam baris panah muncul; baris naik menyala; catatan satu sumber masuk terakhir",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Kertas terang; angka awal tercoret; angka baru serif; label NAIK/TURUN mono",
+   "sound": {
+    "musicMood": "shifting-verdict",
+    "ambience": "appellate chamber",
+    "sfx": [
+     "paper slide",
+     "tick"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-NEWS-04",
+    "SRC-NEWS-05",
+    "SRC-NEWS-08",
+    "SRC-NEWS-09",
+    "SRC-NEWS-10",
+    "SRC-NEWS-11",
+    "SRC-JOURNAL-01"
+   ],
+   "replacementRequirement": "Tidak memakai salinan putusan banding/kasasi asli; angka 19 tahun wajib tetap berlabel jurnal yang mengutip putusan MA.",
+   "currentImplementation": "component/scenes.tsx - BandingScene"
+  },
+  {
+   "id": "bab-5",
+   "act": "ACT 05 - INKRAH",
+   "primaryAsset": "PaperCard status hukum nihil Benny dan Heru serta metrik inkrah",
+   "supportingAssets": [
+    "Blok Benny: nihil, Rp5,733 T, dikuatkan 4 Des 2023",
+    "Blok Heru: nihil, Rp12,643 T",
+    "Metrik 12 inkrah dan Rp19,97 T"
+   ],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "purpose": "Menjelaskan nihil dua terpidana Jiwasraya dan status inkrah 12 terpidana tanpa mencampur uang pengganti dengan kerugian negara.",
+   "composition": "archival-sequence",
+   "camera": "static",
+   "motion": "kartu masuk; blok Benny lalu Heru muncul; metrik inkrah naik; catatan realisasi kecil menutup",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Kertas terang; nama mono crimson; istilah serif 48; metrik serif 64",
+   "sound": {
+    "musicMood": "final-unresolved",
+    "ambience": "quiet registry office",
+    "sfx": [
+     "paper slide",
+     "low impact"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-NEWS-07",
+    "SRC-NEWS-12",
+    "SRC-NEWS-13",
+    "SRC-NEWS-14",
+    "SRC-NEWS-15",
+    "SRC-NEWS-16"
+   ],
+   "replacementRequirement": "Tidak memakai foto terpidana atau salinan putusan; kartu adalah ringkasan. Angka 12 inkrah dan Rp19,97 T tetap diatribusikan ke laporan 2025.",
+   "currentImplementation": "component/scenes.tsx - InkrahScene"
+  },
+  {
+   "id": "vonis",
+   "act": "ACT 06 - VONIS",
+   "primaryAsset": "PaperCard ringkasan amar terakhir empat direktur dan dua nihil",
+   "supportingAssets": [
+    "Stempel INKRAH",
+    "Catatan perbedaan Rp22,78 T kerugian dan Rp19,97 T uang pengganti"
+   ],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+   "purpose": "Meringkas vonis terakhir yang terdokumentasi untuk direktur dan dua pihak nihil.",
+   "composition": "archival-sequence",
+   "camera": "static",
+   "motion": "kartu masuk; enam baris amar muncul; stempel inkrah turun; catatan perbedaan angka masuk",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Kertas terang; nama mono; istilah serif 42; stempel crimson",
+   "sound": {
+    "musicMood": "final-heavy",
+    "ambience": "courtroom hush",
+    "sfx": [
+     "stamp hit",
+     "low impact"
+    ]
+   },
+   "sourceRefs": [
+    "SRC-OFF-01",
+    "SRC-NEWS-04",
+    "SRC-NEWS-05",
+    "SRC-NEWS-08",
+    "SRC-NEWS-11",
+    "SRC-NEWS-16"
+   ],
+   "replacementRequirement": "Tidak memakai salinan putusan inkrah asli; daftar lengkap 12 terpidana tidak dikarang.",
+   "currentImplementation": "component/scenes.tsx - VonisScene"
+  },
+  {
+   "id": "sesudahnya",
+   "act": "ACT 07 - SESUDAHNYA",
+   "primaryAsset": "gedung-asabri.jpg - foto konteks Gedung Asabri, Jakarta (Akhmad Fauzi, CC BY 3.0)",
+   "supportingAssets": [
+    "Blok rapat Komisi VI DPR 1 Juli 2025",
+    "Tiga metrik: Rp22,78 T, Rp19,97 T, sebagian kecil"
+   ],
+   "assetClassification": "REAL_PHOTO (konteks) + TYPOGRAPHY",
+   "purpose": "Menutup dengan pemulihan yang belum selesai: aset dilelang, realisasi baru sebagian kecil.",
+   "composition": "fullbleed-doc",
+   "camera": "slow push pada foto",
+   "motion": "foto masuk pelan; judul dan blok rapat muncul; tiga metrik naik berurutan",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "fade-to-black"
+   },
+   "typography": "Serif 70 untuk judul; serif 44 untuk blok DPR; sans 27 untuk metrik",
+   "sound": {
+    "musicMood": "solemn-unresolved",
+    "ambience": "Jakarta dusk, office district",
+    "sfx": []
+   },
+   "sourceRefs": [
+    "SRC-OFF-01",
+    "SRC-NEWS-16"
+   ],
+   "replacementRequirement": "Jangan memakai foto rapat DPR atau peserta tanpa hak; foto gedung tetap konteks institusi.",
+   "currentImplementation": "component/scenes.tsx - SesudahScene"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "levi-bellfield-london",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tiga vonis plus penculikan. Levi Bellfield membunuh tiga perempuan London selatan termasuk menculik dan membunuh Milly D...\"",
+   "expectedFile": "footage/levi-bellfield-london/prolog.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MILLY HILANG 2002 — Remaja tiga belas tahun.",
+   "description": "Footage bab: Remaja tiga belas tahun. (Walton-on-Thames). Narasi: Milly Dowler yang berusia 13 tahun hilang dalam perjalanan pulang dari sekolah pada Maret 2002. Pencariannya menjadi salah satu investigasi orang hilang terbesa...",
+   "expectedFile": "footage/levi-bellfield-london/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA KORBAN LAINNYA — London selatan lagi.",
+   "description": "Footage bab: London selatan lagi. (2003–2004). Narasi: Marsha McDonnell dibunuh pada 2003 dan Amelie Delagrange dibunuh pada 2004 di London selatan. Kedua serangan itumenjadi bagian rangkaian yang belakangan terhubu...",
+   "expectedFile": "footage/levi-bellfield-london/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DAN DISIDANG — Bukti telepon dan forensik.",
+   "description": "Footage bab: Bukti telepon dan forensik. (2004–2011). Narasi: Bellfield ditangkap pada 2004 dan bukti forensik serta telepon genggam korban menguatkan dakwaannya. Persidangan atas pembunuhan Milly Dowler digelar pada 2011 ...",
+   "expectedFile": "footage/levi-bellfield-london/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP PENUH — Tarif penuh dijatuhkan.",
+   "description": "Footage bab: Tarif penuh dijatuhkan. (Vonis 2011). Narasi: Pengadilan Inggris menjatuhkan hukuman seumur hidup tarif penuh kepada Bellfield. Ia dipenjara tanpa kemungkinan pembebasan bersyarat oleh dewan pembebasan mana...",
+   "expectedFile": "footage/levi-bellfield-london/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga vonis, satu tarif penuh.",
+   "description": "Footage penutup jawaban: Pengadilan Inggris memvonis Bellfield atas tiga pembunuhan termasuk Milly Dowler pada 2011. Hukuman seumur hidup tarif penuh menutup kebebas...",
+   "expectedFile": "footage/levi-bellfield-london/vonis.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nama Milly tak pernah lenyap dari Inggris.",
+   "description": "Footage sesudahnya: Kasus Dowler mengubah perhatian publik Inggris pada investigasi orang hilang anak. London selatan mengingat tiga korbannya dalam memorial ya...",
+   "expectedFile": "footage/levi-bellfield-london/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/levi-bellfield-london/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

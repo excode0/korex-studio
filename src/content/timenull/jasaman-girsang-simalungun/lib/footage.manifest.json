@@ -1,0 +1,79 @@
+{
+ "slug": "jasaman-girsang-simalungun",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"20 tahun penjara. Jasaman Girsang divonis Pengadilan Negeri Simalungun pada 22 Desember 2025 atas pembunuhan abang kandu...\"",
+   "expectedFile": "footage/jasaman-girsang-simalungun/prolog.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANAH WARISAN TIGA RANTE — Izin yang ditolak.",
+   "description": "Footage bab: Izin yang ditolak. (Sengketa keluarga). Narasi: Tanah warisan di Perladangan Roba Parbuluan menjadi sumber sengketa keluarga itu. Jasaman merasa tanah tiga rante itu haknya berdasarkan pernyataan ibunya semas...",
+   "expectedFile": "footage/jasaman-girsang-simalungun/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 23 APRIL 2025 — Izin tidak diberikan.",
+   "description": "Footage bab: Izin tidak diberikan. (Nagori Mardinding). Narasi: Untuk menjual tanah itu Jasaman membutuhkan izin abang tertuanya selaku ahli waris. Ruslan Girsang menolak dengan alasan harus dibahas dulu dengan ahli waris la...",
+   "expectedFile": "footage/jasaman-girsang-simalungun/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DAKWAAN PRIMAIR PASAL 340 — 20 tahun diminta.",
+   "description": "Footage bab: 20 tahun diminta. (JPU menuntut). Narasi: Jaksa mendakwa Jasaman dengan pembunuhan berencana Pasal 340 KUHP sebagai dakwaan primair. Tuntutan jaksa untuknya adalah 20 tahun penjara. Persidangan digelar ...",
+   "expectedFile": "footage/jasaman-girsang-simalungun/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS 22 DESEMBER 2025 — Sesuai tuntutan jaksa.",
+   "description": "Footage bab: Sesuai tuntutan jaksa. (PN Simalungun). Narasi: Majelis hakim memvonis Jasaman 20 tahun penjara pada 22 Desember 2025. Vonis itu sama dengan tuntutan penuntut umum. Kakak ipar yang terluka menjadi saksi hidup...",
+   "expectedFile": "footage/jasaman-girsang-simalungun/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 20 tahun untuk abang kandungnya.",
+   "description": "Footage penutup jawaban: PN Simalungun memvonis Jasaman Girsang 20 tahun pada 22 Desember 2025. Sengketa tanah tiga rante berakhir di kursi terdakwa....",
+   "expectedFile": "footage/jasaman-girsang-simalungun/vonis.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Keluarga menunggu finalitas.",
+   "description": "Footage sesudahnya: Status upaya hukum lanjutan menentukan kepastian putusan ini secara permanen. Tanah warisan itu kini tercatat dalam berkas perkara pembunuha...",
+   "expectedFile": "footage/jasaman-girsang-simalungun/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/jasaman-girsang-simalungun/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

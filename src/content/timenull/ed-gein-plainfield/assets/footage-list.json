@@ -1,0 +1,229 @@
+{
+ "slug": "ed-gein-plainfield",
+ "channel": "timenull",
+ "title": "Ed Gein — Rumah di Plainfield yang Mengubah Perfilman",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "2 korban terkonfirmasi pengadilan. Rumah Ed Gein di Plainfield, Wisconsin, menyimpan lebih dari itu pada 1957 — dan tiga film horor terbesar Amerika lahir dari kekejaman itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HILANGNYA BERNICE WORDEN — Jejak terakhir di toko.",
+   "dateLabel": "16 November 1957",
+   "brief": "Bernice Worden, pemilik toko perkakas Plainfield, hilang pada pagi 16 November 1957. Jejak terakhirnya mengarah kepada Ed Gein, pelanggan yang dikenal warga. Polisi menggeledah rumah Gein pada hari yang sama dan menemukan bukti menakutkan d",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DUA KORBAN TERKONFIRMASI — Pengadilan menetapkan dua.",
+   "dateLabel": "Mary Hogan 1954",
+   "brief": "Pengadilan mengonfirmasi dua korban pembunuhan Gein: Mary Hogan (hilang 1954) dan Bernice Worden (1957). Bukti dari rumahnya menguatkan penetapan tersebut di muka hukum. Dua nama itulah yang tercatat sebagai korban pembunuhan resminya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TIDAK KOMPETEN DIADILI — Institusi, bukan penjara.",
+   "dateLabel": "1958",
+   "brief": "Pada 1958 pengadilan menyatakan Gein tidak kompeten untuk diadili atas pembunuhan tersebut. Ia dipindahkan ke institusi kejiwaan negara bagian Wisconsin. Ia menghabiskan 26 tahun berikutnya dalam perawatan institusi hingga wafat pada 1984.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TIGA FILM DARI SATU RUMAH — Warisan horor Amerika.",
+   "dateLabel": "1960–1991",
+   "brief": "Psycho karya Alfred Hitchcock (1960) terinspirasi dari kasus Gein. The Texas Chain Saw Massacre (1974) dan The Silence of the Lambs (1991) juga berakar padanya. Satu rumah di Plainfield menjadi cetakan tiga ikon horor sinema.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua vonis, tiga film legendaris.",
+   "dateLabel": "Plainfield, Wisconsin",
+   "brief": "Pengadilan mengonfirmasi dua korban dan menyatakan Gein tidak kompeten diadili. Rumah Plainfield itu kini hidup abadi sebagai asal-usul horor modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wafat di institusi 1984.",
+   "dateLabel": "Wisconsin",
+   "brief": "Gein wafat karena gagal pernapasan di Mendota Mental Health Institute pada 1984. Makamnya di Plainfield kerap menjadi tujuan wisata gelap yang kontroversial.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Edward Gein",
+   "caption": "Pelaku kasus Plainfield 1957 yang dinyatakan tidak kompeten diadili.",
+   "role": "WAFAT 1984",
+   "wikiTitle": "Ed Gein",
+   "sourceUrl": "https://24smi.org/celebrity/39729-ed-gein.html",
+   "imageUrl": "https://24smi.org/public/media/celebrity/2018/09/03/fywiyof01bow-ed-gein.jpg",
+   "pageTitle": "Ð­Ð´ ÐÐµÐ¹Ð½ - Ð±Ð¸Ð¾Ð³ÑÐ°ÑÐ¸Ñ, ÑÐ¾ÑÐ¾, Ð»Ð¸ÑÐ½Ð°Ñ Ð¶Ð¸Ð·Ð½Ñ, Ð¶ÐµÑÑÐ²Ñ, ÑÐ¸Ð»ÑÐ¼Ñ - 24Ð¡ÐÐ",
+   "credit": "24smi.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/edward-gein.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed-Gein.jpeg?width=1400",
+   "existingFile": "photos/edward-gein.jpg",
+   "sizeBytes": 54132,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/edward-gein.webp",
+   "searchQuery": "Ed Gein gein"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bernice Worden",
+   "caption": "Korban yang hilangnya memicu penggeledahan rumah Gein pada November 1957.",
+   "role": "KORBAN · 1957",
+   "wikiTitle": "Ed Gein",
+   "sourceUrl": "https://www.vedantu.com/biography/ed-gein",
+   "imageUrl": "https://www.vedantu.com/seo/content-images/d25125b9-8263-4e5b-a32b-8d464a6e2ed8_compressed_13.jpg",
+   "pageTitle": "Ed Gein: Biography, Crimes & Influence on Modern Horror",
+   "credit": "www.vedantu.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bernice-worden.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed-Gein.jpeg?width=1400",
+   "existingFile": "photos/bernice-worden.jpg",
+   "sizeBytes": 54132,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bernice-worden.jpg",
+   "searchQuery": "Ed Gein gein"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Plainfield, Wisconsin",
+   "caption": "Kota kecil tempat rumah Gein digeledah pada November 1957.",
+   "role": null,
+   "wikiTitle": "Plainfield, Wisconsin",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Plainfield%2C_Wisconsin",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Plainfield.jpg",
+   "pageTitle": "File:Plainfield.jpg",
+   "credit": "Praiawart",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/plainfield-wisconsin.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Plainfield.jpg?width=1400",
+   "existingFile": "photos/plainfield-wisconsin.jpg",
+   "sizeBytes": 701321
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penggeledahan rumah Gein",
+   "caption": "Penemuan bukti di rumah Gein yang menjadi dasar penetapan pengadilan 1957.",
+   "role": null,
+   "wikiTitle": "Ed Gein",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ed_Gein",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Ed-Gein.jpeg",
+   "pageTitle": "File:Ed-Gein.jpeg",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "targetPath": "photos/penggeledahan-rumah-gein.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed-Gein.jpeg?width=1400",
+   "existingFile": "photos/penggeledahan-rumah-gein.jpg",
+   "sizeBytes": 54132
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "anders-breivik-utoya",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"77 orang dalam sehari. Anders Breivik membunuh 77 orang di Oslo dan Utøya pada Juli 2011 sebelum divonis pencegahan seum...\"",
+   "expectedFile": "footage/anders-breivik-utoya/prolog.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BOM OSLO SIANG — Delapan tewas ibu kota.",
+   "description": "Footage bab: Delapan tewas ibu kota. (22 Juli 2011). Narasi: Sebuah bom mobil raksasa meledak di distrik pemerintahan Oslo pada siang 22 Juli 2011 menewaskan delapan orang di sekitarnya. Ledakan itu menghancurkan gedung-g...",
+   "expectedFile": "footage/anders-breivik-utoya/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UTOYA MENJADI KUBURAN — Enam puluh sembilan tewas.",
+   "description": "Footage bab: Enam puluh sembilan tewas. (Penembakan kamp pemuda). Narasi: Beberapa jam kemudian Breivik menyamar sebagai polisi dan menembaki peserta kamp musim panas partai pemuda di Pulau Utøya. Enam puluh sembilan orang kebanyakan ...",
+   "expectedFile": "footage/anders-breivik-utoya/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP HIDUP-HIDUP — Menyerah di pulau.",
+   "description": "Footage bab: Menyerah di pulau. (22 Juli 2011). Narasi: Breivik ditangkap hidup-hidup oleh polisi Norwegia di Utøya pada sore hari yang sama sesudah penembakan berakhir. Ia mengakui kedua serangan Oslo dan Utøya itu ...",
+   "expectedFile": "footage/anders-breivik-utoya/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DETENSI PENCEGAHAN 2012 — Minimum dua puluh satu tahun.",
+   "description": "Footage bab: Minimum dua puluh satu tahun. (Pengadilan Oslo memvonis). Narasi: Pada 2012 pengadilan Oslo memvonis Breivik bersalah atas 77 pembunuhan itu dengan detensi pencegahan minimum dua puluh satu tahun. Detensi pencegahan Norwegia d...",
+   "expectedFile": "footage/anders-breivik-utoya/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 77 vonis dalam detensi tanpa akhir pasti.",
+   "description": "Footage penutup jawaban: Pengadilan Oslo memvonis 77 pembunuhan dengan detensi pencegahan minimum dua puluh satu tahun pada 2012. Detensi Norwegia dapat diperpanjang...",
+   "expectedFile": "footage/anders-breivik-utoya/vonis.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Utøya mengingat 22 Juli selamanya.",
+   "description": "Footage sesudahnya: Kedua serangan 2011 itu tetap menjadi luka nasional terdalam Norwegia modern hingga hari ini. Tujuh puluh tujuh nama korban kini tercatat pe...",
+   "expectedFile": "footage/anders-breivik-utoya/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/anders-breivik-utoya/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

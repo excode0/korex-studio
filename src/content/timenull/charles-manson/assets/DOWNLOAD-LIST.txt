@@ -1,0 +1,64 @@
+DOWNLOAD LIST — charles-manson (channel timenull)
+Judul: Manson — Keluarga yang Membunuh untuk ‘Helter Skelter’
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Charles Manson, Sharon Tate, Vincent Bugliosi, 10050 Cielo Drive, Manson
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Manson tidak memegang pisau di malam itu. Ia hanya memerintahkan ‘keluarga’-nya — dan sembilan orang tewas dalam dua malam.
+     Isi narasi:  Manson — Keluarga yang Membunuh untuk ‘Helter Skelter’
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lima nyawa di satu rumah.
+     Isi narasi:  Malam 9 Agustus 1969, pengikut Manson memasuki rumah di 10050 Cielo Drive, Los Angeles. Sharon Tate (26, hamil 9 bulan), Jay Sebring, Wojtek Frykowski, Abigail 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: LaBianca dibunuh.
+     Isi narasi:  Malam berikutnya, pengusaha Rosemary & Leno LaBianca dibunuh di rumah mereka di Los Feliz. Kata ‘WAR’ dan ‘HELTER SKELTER’ ditulis di dinding dan kulkas. Polisi
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Teori ‘Helter Skelter’.
+     Isi narasi:  Sidang dibuka 1970. Jaksa Vincent Bugliosi mendakwa Manson memerintahkan pembunuhan demi memicu perang ras — ‘Helter Skelter’. Empat perempuan terdakwa (Atkins,
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Hukuman mati dibatalkan CA.
+     Isi narasi:  1972 Mahkamah Agung California membatalkan hukuman mati di negara bagian itu. Von-mati Manson dan pengikutnya menjadi seumur hidup dengan kemungkinan parole. Ti
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Pemimpin sekte itu mati di penjara.
+     Isi narasi:  Manson meninggal dalam tahanan usia 83 tahun pada 19 November 2017. Tiga perempuan pengikutnya berulang kali ditolak parole; Krenwinkel & Van Houten masih menja
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Seumur hidup, bukan mati.
+     Isi narasi:  Manson dan tiga pengikut perempuan divonis mati 1971; diubah menjadi seumur hidup pada 1972. Tex Watson juga menjalani seumur hidup sejak 1971. Manson wafat 201
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Helter Skelter belum usai dibaca.
+     Isi narasi:  Rumah Cielo Drive dihancurkan 1994; lahan kosong itu tetap menjadi situs ziarah bisu. Teori perang ras Bugliosi diperdebatkan sejarawan hingga hari ini — motif 
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,88 @@
+{
+ "slug": "gabby-petito",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Van putihnya terlihat di Grand Teton. Rekaman bodycam polisi memperlihatkan perempuan menangis di pinggir jalan Utah. Se...\"",
+   "expectedFile": "footage/gabby-petito/prolog.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BODYcam — Pinggir jalan Moab.",
+   "description": "Footage bab: Pinggir jalan Moab. (12 Agustus 2021). Narasi: 12 Agustus 2021, polisi Moab, Utah menghentikan van Petito-Laundrie setelah laporan saksi soal ‘insiden domestik’. Bodycam memperlihatkan Gabby menangis; polisi...",
+   "expectedFile": "footage/gabby-petito/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KONTAK TERAKHIR — Wyoming, terpisah.",
+   "description": "Footage bab: Wyoming, terpisah. (27 Agustus 2021). Narasi: 27 Agustus adalah komunikasi terakhir yang terkonfirmasi dari Gabby kepada keluarga. Laundrie kembali ke Florida awal September dengan van Gabby — tanpanya. Kel...",
+   "expectedFile": "footage/gabby-petito/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TETON — Ditemukan.",
+   "description": "Footage bab: Ditemukan. (19 September 2021). Narasi: 19 September 2021 jasad Petito ditemukan di dekat Grand Teton National Park, Wyoming. Otopsi menyimpulkan kematian akibat pembunuhan (pencekikan menurut laporan...",
+   "expectedFile": "footage/gabby-petito/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAUNDRIE TEWAS — Bunuh diri di Florida.",
+   "description": "Footage bab: Bunuh diri di Florida. (20 Oktober 2021). Narasi: 20 Oktober 2021 jasad Brian Laundrie ditemukan di taman Florida dengan luka tembak bunuh diri menurut otopsi. FBI kemudian merilis isi notebook-nya yang mengimp...",
+   "expectedFile": "footage/gabby-petito/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · UNDANG GABBY — Hukum untuk yang ditinggalkan.",
+   "description": "Footage bab: Hukum untuk yang ditinggalkan. (2021 – kini). Narasi: Kongres & negara bagian memperkenalkan rancangan ‘Gabby Petito Act’ soal pelatihan insiden domestik kepolisian. Keluarga mendirikan yayasan bantuan korban hubun...",
+   "expectedFile": "footage/gabby-petito/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — FBI: Laundrie pelakunya. Tanpa vonis.",
+   "description": "Footage penutup jawaban: FBI menyimpulkan Brian Laundrie bertanggung jawab atas kematian Gabby Petito (notebook & bukti lokasi). Laundrie tewas bunuh diri pada Oktob...",
+   "expectedFile": "footage/gabby-petito/vonis.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Untuk Gabby yang menangis di Moab.",
+   "description": "Footage sesudahnya: Yayasan Gabby Petito menyediakan bantuan korban kekerasan domestik lintas negara bagian. Kepolisian AS merevisi pelatihan ‘insiden domestik’...",
+   "expectedFile": "footage/gabby-petito/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/gabby-petito/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "zodiac-killer",
+ "channel": "timenull",
+ "version": "direction-1.0-mass150",
+ "note": "Storyboard per bab di manifest-visual.json (director) + arahan di story.md. SVG bespoke per konten di component/svg-animation.tsx.",
+ "scenes": [
+  {
+   "id": "prolog",
+   "director": {
+    "objective": "Menegakkan pertanyaan pembuka cerita.",
+    "subject": "Zodiac — Surat yang Tak Pernah Tertangkap",
+    "action": "Panggung malam perlahan mendekat (slow push)",
+    "emotion": "Misteri",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "motion-graphic",
+    "motionEvents": [
+     "slow-push"
+    ],
+    "transitionIn": "fade-from-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-1",
+   "director": {
+    "objective": "Lake Herman Road.",
+    "subject": "Lake Herman Road, Benicia",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "cinematic-wide",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-2",
+   "director": {
+    "objective": "‘Ini Zodiac Berbicara’.",
+    "subject": "Sandi 408 & 340",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "split-evidence",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-3",
+   "director": {
+    "objective": "Dua dipotong, satu selamat.",
+    "subject": "Lake Herman Road, Benicia",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "split-evidence",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-4",
+   "director": {
+    "objective": "Korban terakhir terkonfirmasi.",
+    "subject": "Washington Street, San Francisco",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "cinematic-wide",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-5",
+   "director": {
+    "objective": "Amatir memenangkan.",
+    "subject": "Sandi 408 & 340",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "archival-sequence",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "bab-6",
+   "director": {
+    "objective": "Nama yang hilang.",
+    "subject": "Arthur Leigh Allen",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "archival-sequence",
+    "camera": "static",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "vonis",
+   "director": {
+    "objective": "Menyampaikan putusan pengadilan sesuai atribusi putusannya.",
+    "subject": "Tidak ada vonis. Tidak ada nama resmi.",
+    "action": "Tipografi vonis besar dengan stempel PUTUSAN",
+    "emotion": "Formal dan final",
+    "composition": "typography",
+    "camera": "static",
+    "medium": "typography",
+    "motionEvents": [
+     "verdict-stamp"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "dip-to-black"
+   }
+  },
+  {
+   "id": "sesudahnya",
+   "director": {
+    "objective": "Sandi yang menunggu.",
+    "subject": "Sandi 408 & 340",
+    "action": "Adegan generik beranimasi mengikuti progres narasi; foto nyata tampil full-screen saat disebut",
+    "emotion": "Investigatif",
+    "composition": "fullbleed-doc",
+    "camera": "slow-push",
+    "medium": "real-photography-moments",
+    "motionEvents": [
+     "scene-progress",
+     "photo-moments"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "fade-to-black"
+   }
+  },
+  {
+   "id": "sumber",
+   "director": {
+    "objective": "Menutup video dengan sumber yang bisa diverifikasi pembaca.",
+    "subject": "Daftar sumber bacaan",
+    "action": "Daftar sumber muncul berurutan di atas arsip",
+    "emotion": "Transparan dan dapat diperiksa",
+    "composition": "typography",
+    "camera": "static",
+    "medium": "typography",
+    "motionEvents": [
+     "source-list-stagger"
+    ],
+    "transitionIn": "dip-to-black",
+    "transitionOut": "fade-to-black"
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "mikhail-popkov-angarsk",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"78 vonis dua sidang. Mikhail Popkov polisi Angarsk membunuh perempuan selama delapan belas tahun sebelum vonis seumur hi...\"",
+   "expectedFile": "footage/mikhail-popkov-angarsk/prolog.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · POLISI YANG MENAWARKAN TUMPANGAN — Kepercayaan disalahgunakan.",
+   "description": "Footage bab: Kepercayaan disalahgunakan. (1992–2010). Narasi: Sebagai polisi patroli Popkov mendekati perempuan yang mabuk atau berjalan malam dan menawarkan tumpangan. Korban-korbannya dibunuh dan jasadnya ditinggalkan di...",
+   "expectedFile": "footage/mikhail-popkov-angarsk/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DNA MENGHUBUNGKAN LAMA — Kasus dingin hidup.",
+   "description": "Footage bab: Kasus dingin hidup. (Penangkapan 2012). Narasi: Pada 2012 bukti DNA menghubungkan Popkov dengan kasus-kasus pembunuhan lama yang belum terpecahkan. Ia ditangkap dan didakwa atas rangkaian pembunuhan delapan b...",
+   "expectedFile": "footage/mikhail-popkov-angarsk/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 22 VONIS PERTAMA — Seumur hidup pertama.",
+   "description": "Footage bab: Seumur hidup pertama. (Januari 2015). Narasi: Pada 2015 pengadilan Rusia memvonis Popkov atas 22 dakwaan pembunuhan. Hukuman penjara seumur hidup dijatuhkan atas rangkaian dakwaan pertamanya itu. Penyidikan...",
+   "expectedFile": "footage/mikhail-popkov-angarsk/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 56 LAGI DAN SEumur LAGI — Total 78 dakwaan.",
+   "description": "Footage bab: Total 78 dakwaan. (Desember 2018). Narasi: Pada 2018 pengadilan Rusia memvonis Popkov lagi atas 56 pembunuhan tambahan. Hukuman seumur hidup kedua dijatuhkan kepadanya atas dakwaan tambahan itu. Total da...",
+   "expectedFile": "footage/mikhail-popkov-angarsk/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua sidang, 78 nama terbukti.",
+   "description": "Footage penutup jawaban: Pengadilan Rusia memvonis 22 pembunuhan pada 2015 dan 56 lagi pada 2018. Dua hukuman seumur hidup berjalan bersamaan atas totalnya....",
+   "expectedFile": "footage/mikhail-popkov-angarsk/vonis.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angarsk masih menghitung korbannya.",
+   "description": "Footage sesudahnya: Penyidik Rusia terus mencocokkan pengakuan Popkov dengan kasus-kasus lama Angarsk. Nama-nama korban kini tercatat dalam dua berkas vonis pen...",
+   "expectedFile": "footage/mikhail-popkov-angarsk/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/mikhail-popkov-angarsk/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

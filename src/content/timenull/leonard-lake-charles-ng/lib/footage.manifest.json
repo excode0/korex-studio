@@ -1,0 +1,79 @@
+{
+ "slug": "leonard-lake-charles-ng",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"12 korban di satu kabin. Leonard Lake dan Charles Chi-Tat Ng membunuh di Calaveras County, California, pada 1983–85 — La...\"",
+   "expectedFile": "footage/leonard-lake-charles-ng/prolog.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KABIN DI CALAVERAS — Dua pria, satu properti.",
+   "description": "Footage bab: Dua pria, satu properti. (1983–1985). Narasi: Lake dan Ng beroperasi dari properti Lake di Wilseyville, Calaveras County. Sepasang kekasih dan keluarga-keluarga hilang mengarah ke alamat yang sama. Properti...",
+   "expectedFile": "footage/leonard-lake-charles-ng/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JUNE 1985 BERAKHIR — Lake wafat, Ng kabur.",
+   "description": "Footage bab: Lake wafat, Ng kabur. (Penangkapan dan sianida.). Narasi: Pada Juni 1985 Lake ditangkap atas pencurian dan menelan sianida hingga wafat pada hari yang sama. Ng melarikan diri ke Kanada sebelum penggalian properti dimul...",
+   "expectedFile": "footage/leonard-lake-charles-ng/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BURON KE KANADA — Perburuan lintas batas.",
+   "description": "Footage bab: Perburuan lintas batas. (Ekstradisi bertahun). Narasi: Ng ditangkap di Kanada dan menjalani proses ekstradisi yang panjang ke Amerika Serikat. Ia akhirnya diserahkan untuk diadili atas dakwaan rangkaian Calaveras. P...",
+   "expectedFile": "footage/leonard-lake-charles-ng/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS KANADA 1999 — Seumur hidup Ng.",
+   "description": "Footage bab: Seumur hidup Ng. (25 dakwaan). Narasi: Pada 1999 pengadilan Kanada memvonis Ng bersalah atas dakwaan termasuk tiga dakwaan pembunuhan. Ia menerima hukuman seumur hidup dengan parole ineligibility 25 ...",
+   "expectedFile": "footage/leonard-lake-charles-ng/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Belasan korban, dua nasib hukum.",
+   "description": "Footage penutup jawaban: Penggalian Wilseyville menemukan sisa belasan korban pada 1985. Kanada memvonis Ng seumur hidup pada 1999; Lake wafat sebelum diadili....",
+   "expectedFile": "footage/leonard-lake-charles-ng/vonis.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ekstradisi jadi preseden.",
+   "description": "Footage sesudahnya: Kasus Ng menjadi rujukan kerja sama ekstradisi kriminal lintas AS–Kanada. Properti Calaveras itu kini menjadi situs terbatas penyidik....",
+   "expectedFile": "footage/leonard-lake-charles-ng/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/leonard-lake-charles-ng/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

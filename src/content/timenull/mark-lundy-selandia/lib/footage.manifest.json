@@ -1,0 +1,79 @@
+{
+ "slug": "mark-lundy-selandia",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Vonis pertamanya dibatalkan. Mark Lundy divonis ulang pada 2013 atas pembunuhan istri dan putrinya di Selandia pada 2000...\"",
+   "expectedFile": "footage/mark-lundy-selandia/prolog.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KELUARGA DITEMUKAN TEWAS — Palmerston North rumah.",
+   "description": "Footage bab: Palmerston North rumah. (Agustus 2000). Narasi: Christine Lundy dan putrinya Amber yang berusia tujuh tahun ditemukan tewas di rumah mereka pada Agustus 2000. Suami dan ayah mereka Mark Lundy menjadi tersangk...",
+   "expectedFile": "footage/mark-lundy-selandia/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · VONIS PERTAMA 2002 — Dibatalkan banding.",
+   "description": "Footage bab: Dibatalkan banding. (Pengadilan Selandia Baru). Narasi: Pada 2002 juri Selandia Baru memvonis Lundy bersalah atas kedua pembunuhan istri dan anaknya itu. Pengadilan banding kemudian membatalkan vonis pertama tersebut...",
+   "expectedFile": "footage/mark-lundy-selandia/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIDANG ULANG 2013 — Juri memvonis lagi.",
+   "description": "Footage bab: Juri memvonis lagi. (Persidangan kedua). Narasi: Persidangan ulang atas Lundy digelar pada 2013 dengan bukti-bukti yang diperdebatkan kedua pihak secara mendalam. Juri persidangan ulang itu kembali memvonisnya...",
+   "expectedFile": "footage/mark-lundy-selandia/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP LAGI — Tetap dipenjara.",
+   "description": "Footage bab: Tetap dipenjara. (Minimum 17 tahun). Narasi: Pengadilan Selandia Baru menjatuhkan dua hukuman seumur hidup dengan minimum tujuh belas tahun kepada Lundy. Ia tetap dipenjara di Selandia Baru menjalani vonis...",
+   "expectedFile": "footage/mark-lundy-selandia/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dibatalkan sekali, divonis lagi.",
+   "description": "Footage penutup jawaban: Vonis pertama Lundy dibatalkan banding lalu juri persidangan ulang memvonisnya lagi pada 2013. Dua hukuman seumur hidup minimum tujuh belas ...",
+   "expectedFile": "footage/mark-lundy-selandia/vonis.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dua sidang satu keluarga.",
+   "description": "Footage sesudahnya: Vonis Lundy yang dibatalkan dan dijatuhkan ulang menjadi rujukan hukum Selandia Baru. Christine dan Amber tetap menjadi pusat moral seluruh ...",
+   "expectedFile": "footage/mark-lundy-selandia/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/mark-lundy-selandia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

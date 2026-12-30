@@ -1,0 +1,79 @@
+{
+ "slug": "dorothea-puente-sacramento",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 korban di halaman belakang. Dorothea Puente membunuh penyewa kosnya di Sacramento pada 1980-an — sembilan jasad ditemu...\"",
+   "expectedFile": "footage/dorothea-puente-sacramento/prolog.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RUMAH KOS DI F STREET — Penghuni lansia yang rentan.",
+   "description": "Footage bab: Penghuni lansia yang rentan. (Sacramento, 1980-an). Narasi: Dorothea Puente menerima penghuni lansia tunawisma di rumah kosnya di F Street Sacramento. Di balik keramahannya, penghuni hilang satu demi satu selama 1980-an....",
+   "expectedFile": "footage/dorothea-puente-sacramento/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HILANG YANG MEMICU — Satu nama ke polisi.",
+   "description": "Footage bab: Satu nama ke polisi. (November 1988). Narasi: Hilangnya seorang penghuni memicu laporan polisi pada November 1988. Penyelidik menemukan kuburan-kuburan di halaman belakang rumah kos tersebut. Sembilan jasad...",
+   "expectedFile": "footage/dorothea-puente-sacramento/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DI LOS ANGELES — Kabur ke selatan.",
+   "description": "Footage bab: Kabur ke selatan. (1988). Narasi: Puente ditangkap di Los Angeles setelah melarikan diri dari Sacramento. Ia didakwa atas pembunuhan para penghuninya dalam persidangan bertahun-tahun. Tiga dakwa...",
+   "expectedFile": "footage/dorothea-puente-sacramento/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEUMUR HIDUP 1993 — Vonis Sacramento.",
+   "description": "Footage bab: Vonis Sacramento. (Tanpa pembebasan bersyarat). Narasi: Pada 1993 juri memvonis Puente bersalah atas tiga pembunuhan. Hukuman seumur hidup tanpa kemungkinan pembebasan bersyarat dijatuhkan. Ia wafat di penjara Califo...",
+   "expectedFile": "footage/dorothea-puente-sacramento/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 9 kuburan di halaman belakang.",
+   "description": "Footage penutup jawaban: Tiga vonis seumur hidup tanpa parole dijatuhkan pada 1993 untuk sembilan korban yang ditemukan. Halaman rumah kos di F Street itu kini menja...",
+   "expectedFile": "footage/dorothea-puente-sacramento/vonis.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pengawasan rumah kos diperketat.",
+   "description": "Footage sesudahnya: Kasus Puente memicu pengetatan pengawasan rumah kos bagi lansia rentan di California. Sembilan nama korbannya kini tercatat permanen di berk...",
+   "expectedFile": "footage/dorothea-puente-sacramento/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/dorothea-puente-sacramento/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

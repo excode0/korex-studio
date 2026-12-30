@@ -1,0 +1,217 @@
+{
+ "slug": "fritz-honka-hamburg",
+ "channel": "timenull",
+ "title": "Fritz Honka — Sarung Tangan Emas Hamburg",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "4 pria dilacurkan Golden Glove. Fritz Honka membunuh empat peminum terlantar Hamburg dari bar Golden Glove antara 1970 dan 1974.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ST PAULI LUMPUR MALAM — Golden Glove bar.",
+   "dateLabel": "Hamburg 1970–74",
+   "brief": "Honka mencari korban-korbannya di bar Golden Glove distrik lampu merah St. Pauli Hamburg yang kumuh pada malam hari. Pria-pria peminum terlantar yang tidak memiliki keluarga dekat menjadi targetnya yang paling rentan di bar itu. Empat pria ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LOTENG BAU MENYENGAT — Tersembunyi di loteng.",
+   "dateLabel": "Apartemen Honka",
+   "brief": "Sisa-sisa tubuh korban-korban Honka disembunyikan sebagian di loteng apartemen kecilnya di Hamburg itu. Tetangga-tetangga mulai melaporkan bau menyengat luar biasa yang keluar dari loteng apartemennya itu. Laporan bau itulah yang membawa po",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS KAPASITAS BERKURANG — Rumah sakit jiwa seumur hidup.",
+   "dateLabel": "Pengadilan 1976",
+   "brief": "Pada Januari 1976 pengadilan Hamburg memvonis Honka bersalah atas pembunuhan empat pria itu. Kapasitasnya yang berkurang membuat pengadilan menahannya seumur hidup di rumah sakit jiwa forensik alih-alih penjara biasa. Vonis itu menutup selu",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 1998 — Dua puluh dua tahun ditahan.",
+   "dateLabel": "Rumah sakit jiwa",
+   "brief": "Fritz Honka wafat pada 1998 setelah menghabiskan lebih dari dua dekade ditahan di rumah sakit jiwa forensik. Ia berusia 63 tahun setelah vonis seumur hidupnya atas empat pembunuhan Golden Glove itu dijatuhkan. Kasusnya kemudian diabadikan d",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 4 vonis dari satu bar Hamburg.",
+   "dateLabel": "Hamburg 1976",
+   "brief": "Pengadilan Hamburg menahan seumur hidup Honka atas empat pembunuhan peminum Golden Glove pada 1976. Kapasitas berkurangnya membuat rumah sakit jiwa menjadi tempat hukumannya selamanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Golden Glove tetap dikenang Hamburg.",
+   "dateLabel": "Hamburg",
+   "brief": "Bar St. Pauli tempat Honka memikat korbannya kini abadi dalam sejarah kriminal Jerman Barat. Empat pria terlantar itu kini tercatat namanya dalam berkas vonis pengadilan Hamburg.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Fritz Honka",
+   "caption": "Buruh pelabuhan Hamburg terpidana empat pembunuhan peminum Golden Glove yang ditahan seumur hidup rumah sakit jiwa.",
+   "role": "4 KORBAN",
+   "wikiTitle": "Fritz Honka",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fritz_Honka",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/fritz-honka",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bar Golden Glove",
+   "caption": "Bar St. Pauli Hamburg tempat Honka memikat korban peminum terlantarnya antara 1970 dan 1974.",
+   "role": "TOKOH/KONTEKS",
+   "wikiTitle": "Fritz Honka",
+   "sourceUrl": "https://refresher.cz/66642-Seriovy-vrah-Fritz-Honka-Mastne-vlasy-zhnite-zuby-a-alkohol-vyparujuci-sa-zo-vsetkych-otvorov",
+   "imageUrl": "https://i.refresher.sk/public/francis/fritz/1.jpg",
+   "pageTitle": "SÃ©riovÃ½ vrah Fritz Honka: MastnÃ© vlasy, zhnitÃ© zuby a alkohol vyparujÃºci sa zo vÅ¡etkÃ½ch otvorov REFRESHER.cz",
+   "credit": "refresher.cz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bar-golden-glove",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bar-golden-glove.jpg",
+   "searchQuery": "Fritz Honka honka"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hamburg, Jerman Barat",
+   "caption": "Kota pelabuhan tempat Honka membunuh empat korbannya dan menyembunyikan mereka di loteng apartemennya.",
+   "role": null,
+   "wikiTitle": "Hamburg",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hamburg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Hamburg,_Landungsbr%C3%BCcken_--_2016_--_3131-7.jpg",
+   "pageTitle": "File:Hamburg, Landungsbrücken -- 2016 -- 3131-7.jpg",
+   "credit": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/hamburg-jerman-barat.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg,_Landungsbrücken_--_2016_--_3131-7.jpg?width=1400",
+   "existingFile": "photos/hamburg-jerman-barat.jpg",
+   "sizeBytes": 660626
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis Hamburg 1976",
+   "caption": "Putusan pengadilan Hamburg atas empat pembunuhan Honka dengan penahanan seumur hidup rumah sakit jiwa.",
+   "role": null,
+   "wikiTitle": "Fritz Honka",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fritz_Honka",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/vonis-hamburg-1976",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

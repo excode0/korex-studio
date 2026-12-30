@@ -1,0 +1,324 @@
+{
+ "slug": "breivik-utoya-2011",
+ "channel": "timenull",
+ "title": "Utøya — Pulau yang Dikenang Anak-Anak Norwegia",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 8,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 5,
+  "existingPhotoFiles": 5,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "22 Juli 2011: bom meledak di Oslo, lalu penembakan di Utøya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "2011 Norway attacks",
+    "title": "archive.org:youtube-jbq4m9kmCCk — Down The Rabbit Hole w/ Popeye (07-22-2011) Norway Attacks & Fear As a Weapon - PT 4 of 4",
+    "sourceUrl": "https://archive.org/download/youtube-jbq4m9kmCCk/jbq4m9kmCCk.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BOM OSLO — Ledakan di ibu kota.",
+   "dateLabel": "22 Juli 2011 · 15.25",
+   "brief": "22 Juli 2011 pukul 15.25, bom mobil meledak di kompleks pemerintah Oslo. Delapan orang tewas; gedung kantor Perdana Menteri rusak berat. Negara mengira itu serangan teroris dari luar negeri.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Anders Behring Breivik",
+    "title": "archive.org:breivik-handhilser-pa-dommerne — Anders Behring Breivik Håndhilser På Dommerne",
+    "sourceUrl": "https://archive.org/download/breivik-handhilser-pa-dommerne/breivik%20h%C3%A5ndhilser%20p%C3%A5%20dommerne.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UTOYA — Pulau musim panas berdarah.",
+   "dateLabel": "22 Juli 2011 · sore",
+   "brief": "Beberapa jam kemudian, pria berseragam polisi tiba di Pulau Utøya tempat kemah musim panas Partai Buruh. Ia memanggil peserta berkumpul — lalu menembaki mereka satu per satu. 69 remaja dan pendamping tewas; banyak yang melompat ke danau unt",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "2011 Norway attacks",
+    "title": "archive.org:video-output-E8D47F73-1218-49E8-8508-9516D913CA44-1 — george floyd caused the norway 2011 attacks",
+    "sourceUrl": "https://archive.org/download/video-output-E8D47F73-1218-49E8-8508-9516D913CA44-1/video-output-E8D47F73-1218-49E8-8508-9516D913CA44-1.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 21 TAHUN — Penahanan preventif.",
+   "dateLabel": "24 Agustus 2012",
+   "brief": "Pengadilan Oslo memvonis Breivik 21 tahun penjara dengan preventive detention. Artinya: ia dapat ditahan terus-menerus selama dinilai berbahaya. Hukuman terberat dalam sistem hukum Norwegia.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PAROLE DITOLAK — Tetap di dalam.",
+   "dateLabel": "Januari 2022",
+   "brief": "Breivik mengajukan pembebasan bersyarat pertamanya; pengadilan menolaknya pada Januari 2022. Ia tetap menjadi tahanan yang menurut pengadilan masih berbahaya bagi publik. Penahanan preventifnya dapat diperpanjang lagi di sidang mendatang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · 22 JULI — Norwegia mengingat.",
+   "dateLabel": "2011 – kini",
+   "brief": "Setiap 22 Juli, lonceng gereja di seluruh Norwegia dibunyikan untuk 77 korban. Di Utøya kini berdiri memorial ‘The Clearing’ dengan nama-nama korban. Anak-anak kemah itu menjadi alasan Norwegia menjaga demokrasi terbukanya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 21 tahun — dapat diperpanjang seumur hidup.",
+   "dateLabel": "",
+   "brief": "Anders Behring Breivik divonis 21 tahun dengan penahanan preventif (2012). Permohonan parole pertamanya ditolak pengadilan pada Januari 2022. Sebanyak 77 orang tewas dalam serangan Oslo dan Utøya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "2011 Norway attacks",
+    "title": "archive.org:youtube-sLMQUKYfGfE — Down The Rabbit Hole w/ Popeye (07-22-2011) Norway Attacks & Fear As a Weapon - PT 1 of 4",
+    "sourceUrl": "https://archive.org/download/youtube-sLMQUKYfGfE/sLMQUKYfGfE.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lonceng 22 Juli.",
+   "dateLabel": "",
+   "brief": "Memorial Utøya ‘The Clearing’ menuliskan nama setiap korban kemah tersebut. Norwegia merevisi kesiapsiagaan polisi dan keamanan pulau-tanpa-jalan itu. Putusan preventifnya menegaskan: hukuman terberat di Norwegia adalah pencegahan tanpa akh",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "2011 Norway attacks",
+    "title": "archive.org:youtube-V7uXbIFSQiw — Down The Rabbit Hole w/ Popeye (07-22-2011) Norway Attacks & Fear As a Weapon - PT 3 of 4",
+    "sourceUrl": "https://archive.org/download/youtube-V7uXbIFSQiw/V7uXbIFSQiw.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Anders Behring Breivik",
+   "caption": "Divonis 2012; penahanan dapat diperpanjang seumur hidup.",
+   "role": "TERPIDANA · 21 TAHUN PREVENTIF",
+   "wikiTitle": "Anders Behring Breivik",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnders_Behring_Breivik_-_Self-Portrait_in_%22Knights_Templar%22_Uniform_%28cropped%29.jpeg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Anders_Behring_Breivik_-_Self-Portrait_in_%22Knights_Templar%22_Uniform_(cropped).jpeg",
+   "pageTitle": "File:Anders Behring Breivik - Self-Portrait in \"Knights Templar\" Uniform (cropped).jpeg",
+   "credit": "Anders Behring Breivik",
+   "license": "Attribution",
+   "targetPath": "photos/anders-behring-breivik.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders_Behring_Breivik_-_Self-Portrait_in_\"Knights_Templar\"_Uniform_(cropped).jpeg?width=1400",
+   "existingFile": "photos/anders-behring-breivik.jpg",
+   "sizeBytes": 20785
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "69 korban Utøya",
+   "caption": "Peserta kemah Partai Buruh usia 14–45 yang dibunuh di pulau itu.",
+   "role": "KORBAN · REMAJA KEMAH",
+   "wikiTitle": "2011 Norway attacks",
+   "sourceUrl": "https://icct.nl/event/ten-year-anniversary-2011-norway-attacks-reflections-past-and-contemporary-right-wing",
+   "imageUrl": "https://icct.nl/sites/default/files/2022-12/10%20year%20anniversary%20norway%20attacks.jpg",
+   "pageTitle": "Ten Year Anniversary of the 2011 Norway Attacks: Reflections on the Past and Contemporary Right-Wing Extremism Landscape Recordi",
+   "credit": "icct.nl",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/69-korban-ut-ya.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Oslo_view_of_city_after_July_2011_bombing.jpg?width=1400",
+   "existingFile": "photos/69-korban-ut-ya.jpg",
+   "sizeBytes": 389826,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/69-korban-ut-ya.jpg",
+   "searchQuery": "2011 Norway attacks anders"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pulau Utøya, Norwegia",
+   "caption": "Lokasi kemah musim panas — 69 remaja dibunuh 22 Juli 2011.",
+   "role": null,
+   "wikiTitle": "Utøya",
+   "sourceUrl": "https://www.dailymail.co.uk/news/article-2019720/amp/Norway-shooting-Utoya-summer-camp-photos-Anders-Behring-Breivik-massacre.html?ico=amp_articleRelated",
+   "imageUrl": "https://i.dailymail.co.uk/i/pix/2011/07/28/article-2019720-0D2D6A9600000578-848_1024x615_large.jpg",
+   "pageTitle": "Norway shooting: Utoya summer camp photos before Anders Behring Breivik massacre",
+   "credit": "www.dailymail.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pulau-ut-ya-norwegia.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Utøya_from_Utstranda.jpg?width=1400",
+   "existingFile": "photos/pulau-ut-ya-norwegia.jpg",
+   "sizeBytes": 410975,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pulau-ut-ya-norwegia.jpg",
+   "searchQuery": "Utøya anders"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kompleks Pemerintah Oslo",
+   "caption": "Lokasi bom mobil yang menewaskan 8 orang.",
+   "role": null,
+   "wikiTitle": "Oslo",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANationaltheatret_evening.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Nationaltheatret_evening.jpg",
+   "pageTitle": "File:Nationaltheatret evening.jpg",
+   "credit": "Orjanarvola",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/kompleks-pemerintah-oslo.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Nationaltheatret_evening.jpg?width=1400",
+   "existingFile": "photos/kompleks-pemerintah-oslo.jpg",
+   "sizeBytes": 806833
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Manifesto 1.500 halaman",
+   "caption": "Tulisan ideologis Breivik yang disebar sebelum serangan (dilarang disebar di Norwegia).",
+   "role": null,
+   "wikiTitle": "2011 Norway attacks",
+   "sourceUrl": "https://wiki2.org/en/Utoya_mass_shooting",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Oslo_and_Ut%C3%B8ya_v2.jpg/500px-Oslo_and_Ut%C3%B8ya_v2.jpg",
+   "pageTitle": "2011 Norway attacks - Wikipedia Republished // WIKI 2",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/manifesto-1-500-halaman.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Oslo_view_of_city_after_July_2011_bombing.jpg?width=1400",
+   "existingFile": "photos/manifesto-1-500-halaman.jpg",
+   "sizeBytes": 389826,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/manifesto-1-500-halaman.jpg",
+   "searchQuery": "2011 Norway attacks anders"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Putusan preventif 21 tahun",
+   "caption": "Penahanan yang dapat diperpanjang tanpa batas menurut hukum Norwegia.",
+   "role": null,
+   "wikiTitle": "Anders Behring Breivik trial",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Anders_Behring_Breivik_trial",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/putusan-preventif-21-tahun",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

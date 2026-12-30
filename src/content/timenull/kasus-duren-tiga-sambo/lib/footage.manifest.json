@@ -1,0 +1,88 @@
+{
+ "slug": "kasus-duren-tiga-sambo",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Seorang polisi tewas di rumah dinas atasannya sendiri. Beberapa hari kemudian, publik mendapat penjelasan: katanya, terj...\"",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/prolog.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "KENALI ORANG-ORANGNYA — Kenali orang-orangnya.",
+   "description": "Footage bab: Kenali orang-orangnya. (7 Juli 2022 · Magelang). Narasi: Orang yang meninggal itu bernama Nofriansyah Yosua Hutabarat. Umurnya 27 tahun, dan dia bekerja sebagai ajudan keluarga Ferdy Sambo. Sehari sebelum kejadian, ro...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "MALAM DI DUREN TIGA — Malam di Duren Tiga.",
+   "description": "Footage bab: Malam di Duren Tiga. (8 Juli 2022 · Duren Tiga). Narasi: Pada 8 Juli 2022, Yosua berada di rumah dinas Sambo di kawasan Duren Tiga, Jakarta. Menurut dakwaan jaksa, Sambo memerintahkan Richard Eliezer untuk menembak Yo...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "VERSI RESMI MULAI DIPERTANYAKAN — Versi resmi mulai dipertanyakan.",
+   "description": "Footage bab: Versi resmi mulai dipertanyakan. (11 Juli 2022). Narasi: Pada 11 Juli, polisi menyampaikan versi awal: Yosua disebut melecehkan istri Sambo, menodongkan pistol, lalu Eliezer membalas tembakan. Itulah cerita yang perta...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "PENYELIDIKAN BERGERAK, KETERANGAN BERUBAH — Penyelidikan bergerak, keterangan berubah.",
+   "description": "Footage bab: Penyelidikan bergerak, keterangan berubah. (12 Juli – 9 Agustus 2022). Narasi: Tekanan agar kasus dibuka semakin besar. Pada 12 Juli, Kapolri membentuk tim khusus. Sambo dinonaktifkan dari jabatannya pada 18 Juli, dan Presiden meminta peny...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BUKTI DAN PERSIDANGAN — Bukti dan persidangan.",
+   "description": "Footage bab: Bukti dan persidangan. (22 Agustus 2022 – 13 Februari 2023). Narasi: Penyelidikan terus berjalan. Pada 22 Agustus, tim forensik gabungan mengumumkan temuan luka tembak: lima luka masuk, empat luka keluar, dan satu peluru bersaran...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Putusan akhir.",
+   "description": "Footage penutup jawaban: Namun, putusan itu berubah di tingkat kasasi. Pada 8 Agustus 2023, Mahkamah Agung mengubah hukuman Sambo menjadi penjara seumur hidup. Putri...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/vonis.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dan nama Yosua.",
+   "description": "Footage sesudahnya: Perkara ini juga menyeret enam mantan anak buah Sambo dalam kasus perintangan penyidikan. Pada akhirnya, di balik semua jabatan, persidangan...",
+   "expectedFile": "footage/kasus-duren-tiga-sambo/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/kasus-duren-tiga-sambo/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

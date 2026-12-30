@@ -1,0 +1,79 @@
+{
+ "slug": "larry-eyler-illinois",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"21 pemuda dibunuh jalan raya. Larry Eyler membunuh dua puluh satu pemuda Illinois dan Indiana antara 1982 dan 1984 sebel...\"",
+   "expectedFile": "footage/larry-eyler-illinois/prolog.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEMUDA HILANG PINGGIR JALAN — Illinois Indiana.",
+   "description": "Footage bab: Illinois Indiana. (1982–1984). Narasi: Anak laki-laki dan pemuda mulai hilang satu per satu dari jalanan Illinois dan Indiana antara Oktober 1982 dan Agustus 1984. Jasad-jasad mereka ditemukan di lok...",
+   "expectedFile": "footage/larry-eyler-illinois/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN LOLOS MELAPOR — Eyler ditangkap pertama.",
+   "description": "Footage bab: Eyler ditangkap pertama. (1983). Narasi: Seorang pemuda korban Eyler berhasil melarikan diri dari cengkeramannya dan melapor kepada polisi pada 1983. Laporannya mengarah pada penangkapan pertama Eyler ...",
+   "expectedFile": "footage/larry-eyler-illinois/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI SATU KORBAN — Steven Agan 16 tahun.",
+   "description": "Footage bab: Steven Agan 16 tahun. (Pengadilan Illinois 1986). Narasi: Pada 1986 pengadilan Illinois memvonis Eyler hukuman mati atas pembunuhan Steven Agan yang berusia 16 tahun. Vonis mati itu adalah satu-satunya vonis pembunuhan...",
+   "expectedFile": "footage/larry-eyler-illinois/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENGAKU PULUHAN WAFAT 1994 — AIDS merenggut 1994.",
+   "description": "Footage bab: AIDS merenggut 1994. (Pengakuan penjara terakhir). Narasi: Di penjara Eyler kemudian mengaku kepada penyidik atas puluhan pembunuhan pemuda lainnya menurut catatan kepolisian Illinois. Ia wafat di penjara Illinois pada ...",
+   "expectedFile": "footage/larry-eyler-illinois/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1 vonis mati, 21 atribusi korban.",
+   "description": "Footage penutup jawaban: Pengadilan Illinois memvonis hukuman mati atas pembunuhan Steven Agan yang berusia 16 tahun pada 1986. Atribusi total dua puluh satu pemuda ...",
+   "expectedFile": "footage/larry-eyler-illinois/vonis.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jalan raya Illinois mengingat Eyler.",
+   "description": "Footage sesudahnya: Kasus Eyler menjadi salah satu pembunuhan berantai pemuda terbesar dalam sejarah kriminal Amerika tengah. Satu vonis resmi dan dua puluh sat...",
+   "expectedFile": "footage/larry-eyler-illinois/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/larry-eyler-illinois/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "fred-rose-west-gloucester",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"12 korban di satu rumah. Fred dan Rose West membunuh di Gloucester antara 1967 dan 1987 — rumah Cromwell Street mereka d...\"",
+   "expectedFile": "footage/fred-rose-west-gloucester/prolog.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 20 TAHUN RAHASIA — Rumah di Cromwell Street.",
+   "description": "Footage bab: Rumah di Cromwell Street. (1967–1987). Narasi: Antara 1967 dan 1987 Fred dan Rose West membunuh sedikitnya 12 perempuan dan gadis. Putri mereka Heather hilang pada 1987 dan menjadi pemicu penyidikan bertahun...",
+   "expectedFile": "footage/fred-rose-west-gloucester/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIGALI 1994 — Sembilan di rumah itu.",
+   "description": "Footage bab: Sembilan di rumah itu. (Februari 1994). Narasi: Pada Februari 1994 polisi menggali rumah di 25 Cromwell Street, Gloucester. Sembilan jasad korban ditemukan terkubur di properti tersebut. Fred West ditangkap d...",
+   "expectedFile": "footage/fred-rose-west-gloucester/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · FRED WAFAT SEBELUM ADIL — Persidangan tak pernah terjadi untuknya.",
+   "description": "Footage bab: Persidangan tak pernah terjadi untuknya. (1 Januari 1995). Narasi: Fred West ditemukan wafat di penjara pada 1 Januari 1995. Ia wafat sebelum persidangannya dapat digelar. Dakwaan terhadapnya gugur bersama kematiannya....",
+   "expectedFile": "footage/fred-rose-west-gloucester/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ROSE DIVONIS 1995 — 10 hukuman seumur hidup.",
+   "description": "Footage bab: 10 hukuman seumur hidup. (November 1995). Narasi: Rose West diadili terpisah dan pada November 1995 divonis bersalah atas 10 pembunuhan. Pengadilan menjatuhkan 10 hukuman seumur hidup berurutan kepadanya. Ia te...",
+   "expectedFile": "footage/fred-rose-west-gloucester/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 12 korban, 10 vonis seumur hidup.",
+   "description": "Footage penutup jawaban: Penggalian Cromwell Street menemukan sembilan korban di satu rumah di Gloucester. Rose West menerima 10 hukuman seumur hidup pada November 1...",
+   "expectedFile": "footage/fred-rose-west-gloucester/vonis.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rumah itu dibongkar.",
+   "description": "Footage sesudahnya: 25 Cromwell Street kemudian dibongkar dan diubah menjadi jalan pejalan kaki pada akhir 1990-an. Kasus West menjadi rujukan reformasi pencata...",
+   "expectedFile": "footage/fred-rose-west-gloucester/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/fred-rose-west-gloucester/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

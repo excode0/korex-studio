@@ -1,0 +1,223 @@
+{
+ "slug": "peter-kurten-duesseldorf",
+ "channel": "timenull",
+ "title": "Peter Kürten — Vampir Düsseldorf",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "9 vonis di Düsseldorf. Peter Kürten membunuh sembilan orang pada 1929–30 — Jerman memenggalnya pada 1931.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DÜSSELDORF MENCEKAM — Kota dalam ketakutan.",
+   "dateLabel": "1929–1930",
+   "brief": "Rangkaian penyerangan mematikan mengguncang Düsseldorf dari awal 1929 hingga akhir 1930. Korban-korbannya terutama perempuan dan anak di jalanan serta rumah-rumah kota. Media Jerman menjulukinya Vampir dari Düsseldorf di tengah kepanikan pu",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN YANG SELAMAT — Laporan terakhir mematikan.",
+   "dateLabel": "Mei 1930",
+   "brief": "Pada Mei 1930 seorang perempuan korban selamat melaporkan penyerangan Kürten kepada polisi. Laporannya mengarah langsung pada penangkapan Kürten tak lama sesudahnya. Penyidikan kemudian mengaitkannya dengan rangkaian sembilan pembunuhan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEMBILAN VONIS — Vonis mati dijatuhkan.",
+   "dateLabel": "Pengadilan 1931",
+   "brief": "Pengadilan Jerman memvonis Kürten atas sembilan dakwaan pembunuhan pada 1931. Beberapa dakwaan percobaan pembunuhan menyertai vonis utamanya itu. Hukuman mati dijatuhkan tanpa keringanan yang berarti baginya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DIPENGGAL COLOGNE — Eksekusi dilaksanakan.",
+   "dateLabel": "2 Juli 1931",
+   "brief": "Peter Kürten dihukum penggal di Cologne pada 2 Juli 1931. Ia berusia 48 tahun setelah rangkaian vonis terbesar Düsseldorf. Kasusnya menjadi simbol kepanikan kejahatan Jerman Weimar.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 9 vonis, satu penggal.",
+   "dateLabel": "2 Juli 1931",
+   "brief": "Pengadilan Jerman membuktikan sembilan pembunuhan pada 1931. Eksekusi Cologne menutup rangkaian Düsseldorf itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Düsseldorf Weimar mengingatnya.",
+   "dateLabel": "Düsseldorf",
+   "brief": "Nama Kürten tetap menjadi rujukan teror jalanan Jerman antarperang. Vonis 1931 menjadi penanda akhir kepanikannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Peter Kürten",
+   "caption": "Terpidana sembilan pembunuhan Düsseldorf yang dieksekusi penggal 1931.",
+   "role": "EKSEKUSI 1931",
+   "wikiTitle": "Peter Kürten",
+   "sourceUrl": "https://allthatsinteresting.com/peter-kurten",
+   "imageUrl": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2017/12/peter-kurten-1014x1536.webp",
+   "pageTitle": "Peter KÃ¼rten, The Sadistic 'Vampire Of DÃ¼sseldorf'",
+   "credit": "allthatsinteresting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/peter-k-rten",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/peter-k-rten.webp",
+   "searchQuery": "Peter Kürten peter"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Maria Budlik",
+   "caption": "Korban selamat terakhir yang laporannya mengarah pada penangkapan Kürten 1930.",
+   "role": "SAKSI KUNCI 1930",
+   "wikiTitle": "Peter Kürten",
+   "sourceUrl": "https://www.wikidata.org/wiki/Q138863837",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Bundesarchiv_Bild_102-11502%2C_Polizeiaufnahme_eines_Massenm%C3%B6rders_%28face%29.jpg",
+   "pageTitle": "Peter KÃ¼rten - Wikidata",
+   "credit": "www.wikidata.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/maria-budlik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/maria-budlik.jpg",
+   "searchQuery": "Peter Kürten peter"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Düsseldorf, Jerman",
+   "caption": "Kota tempat rangkaian pembunuhan 1929–30 menggemparkan Republik Weimar.",
+   "role": null,
+   "wikiTitle": "Düsseldorf",
+   "sourceUrl": "https://de.wikipedia.org/wiki/St._Peter_%28D%C3%BCsseldorf%29",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/St._Peter_D%C3%BCsseldorf_Au%C3%9Fen.jpg/960px-St._Peter_D%C3%BCsseldorf_Au%C3%9Fen.jpg",
+   "pageTitle": "St. Peter (DÃ¼sseldorf) - Wikipedia",
+   "credit": "de.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/d-sseldorf-jerman",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/d-sseldorf-jerman.jpg",
+   "searchQuery": "Düsseldorf peter"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis 1931",
+   "caption": "Putusan pengadilan Jerman atas sembilan pembunuhan Kürten.",
+   "role": null,
+   "wikiTitle": "Peter Kürten",
+   "sourceUrl": "https://de.wikipedia.org/wiki/Der_Vampir_von_D%C3%BCsseldorf",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Peter_Kuerten_Full_Mugshot_%28Wearing_Hat%29.jpg/500px-Peter_Kuerten_Full_Mugshot_%28Wearing_Hat%29.jpg",
+   "pageTitle": "Peter KÃ¼rten - Wikipedia",
+   "credit": "de.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-1931",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-1931.jpg",
+   "searchQuery": "Peter Kürten peter"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

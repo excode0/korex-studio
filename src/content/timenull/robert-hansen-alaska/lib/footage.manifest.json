@@ -1,0 +1,79 @@
+{
+ "slug": "robert-hansen-alaska",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"461 tahun penjara. Robert Hansen memburu perempuan Alaska pada 1971–83 — pengakuannya, lalu vonis seumur hidup berlapis ...\"",
+   "expectedFile": "footage/robert-hansen-alaska/prolog.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TUKANG ROTI ANCHORAGE — Wajah tetangga yang tenang.",
+   "description": "Footage bab: Wajah tetangga yang tenang. (Alaska, 1970-an). Narasi: Robert Hansen menjalankan toko roti sukses di Anchorage selama perburuan manusianya. Ia membawa korban perempuan ke hutan dengan pesawat pribadinya. Selama 1971...",
+   "expectedFile": "footage/robert-hansen-alaska/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN YANG SELAMAT — Ia kabur dan melapor.",
+   "description": "Footage bab: Ia kabur dan melapor. (Oktober 1983). Narasi: Pada Oktober 1983 seorang korban berhasil melarikan diri dari Hansen dan mencapai keselamatan. Laporannya mengarah pada penangkapan Hansen tak lama kemudian. Ke...",
+   "expectedFile": "footage/robert-hansen-alaska/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 17 — 461 tahun penjara.",
+   "description": "Footage bab: 461 tahun penjara. (1984). Narasi: Pada Februari 1984 Hansen mengaku atas 17 pembunuhan dalam perjanjiannya dengan jaksa. Empat dakwaan utama menghasilkan vonis berurutan total 461 tahun penjara....",
+   "expectedFile": "footage/robert-hansen-alaska/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2014 — Di penjara Alaska.",
+   "description": "Footage bab: Di penjara Alaska. (21 Agustus 2014). Narasi: Robert Hansen wafat di penjara Alaska pada 21 Agustus 2014. Ia berusia 75 tahun saat wafat setelah 31 tahun menjalani vonisnya. Pesawat dan hutan belantara Alas...",
+   "expectedFile": "footage/robert-hansen-alaska/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 461 tahun untuk 17 nama.",
+   "description": "Footage penutup jawaban: Pengakuannya mencakup 17 korban; empat vonis utama menghasilkan 461 tahun penjara. Hansen wafat di penjara Alaska pada 2014 tanpa pernah beb...",
+   "expectedFile": "footage/robert-hansen-alaska/vonis.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hutan Alaska menyimpan arsip.",
+   "description": "Footage sesudahnya: Kasus Hansen menjadi rujukan penyidikan korban hilang di belantara Alaska. Pesawat pribadinya tetap menjadi simbol modus operandinya....",
+   "expectedFile": "footage/robert-hansen-alaska/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/robert-hansen-alaska/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

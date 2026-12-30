@@ -1,0 +1,220 @@
+{
+ "slug": "marie-besnard-loudun",
+ "channel": "timenull",
+ "title": "Marie Besnard — Peracik Loudun yang Dibebaskan Tiga Kali",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dibebaskan tiga kali persidangan. Marie Besnard peracik Loudun diadili atas keracunan keluarganya sebelum bebas penuh pada 1961.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KEMATIAN BERURUTAN DI LOUDUN — Keluarga dan kenalan.",
+   "dateLabel": "1927–1950",
+   "brief": "Suami, ibu, dan sejumlah kerabat serta kenalan Besnard meninggal berurutan di Loudun antara 1927 dan 1950. Kematian-kematian itu belakangan dikaitkan dengan keracunan arsenik berdasar penggalian makam-makamnya. Penyidik yang membuka kembali",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP 1949 — Arsenik ditemukan.",
+   "dateLabel": "Penggalian makam",
+   "brief": "Besnard ditangkap pada 1949 setelah penggalian makam-makam keluarganya menemukan arsenik dalam jasad-jasad itu. Ia didakwa atas pembunuhan belasan orang dengan racun arsenik sepanjang dua dekade tersebut. Persidangan pertamanya segera menja",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TIGA SIDANG BESAR — Ahli bertentangan.",
+   "dateLabel": "1949–1961",
+   "brief": "Besnard menjalani tiga persidangan besar selama lebih dari sepuluh tahun dengan ahli forensik yang saling bertentangan. Bukti arseniknya diperdebatkan para ahli Prancis dan asing dalam setiap persidangannya yang panjang itu. Setiap sidang b",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BEBAS PENUH 1961 — Pengadilan membebaskan.",
+   "dateLabel": "Februari 1961",
+   "brief": "Pada Februari 1961 pengadilan Prancis membebaskan Marie Besnard penuh dari seluruh dakwaan keracunan terhadapnya. Putusan bebas itu menjadi status hukum finalnya sebagai perempuan yang tidak terbukti bersalah. Ia hidup bebas hingga wafat pa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga sidang, nol vonis bersalah.",
+   "dateLabel": "Prancis 1961",
+   "brief": "Pengadilan Prancis membebaskan Besnard penuh dari seluruh dakwaan keracunan Loudun pada 1961. Bukti forensik yang diperdebatkan para ahli tidak pernah mencapai vonis bersalahnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Loudun mengingat peracik yang bebas.",
+   "dateLabel": "Loudun",
+   "brief": "Kasus Besnard menjadi salah satu perkara keracunan paling diperdebatkan dalam hukum Prancis. Status bebasnya wajib selalu menyertai setiap penyebutan dakwaan terhadapnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Marie Besnard",
+   "caption": "Perempuan Loudun yang dibebaskan penuh pengadilan Prancis pada 1961 dari dakwaan keracunan belasannya.",
+   "role": "BEBAS 1961",
+   "wikiTitle": "Marie Besnard",
+   "sourceUrl": "https://au.pinterest.com/pin/marie-besnard-charged-with-the-murders-of-13-relatives-with-arsenic-all-of-whom-had-besnard-as-their-sole-designated--369224869442584440/",
+   "imageUrl": "https://i.pinimg.com/736x/42/b6/c2/42b6c270e64ebd8150619ea5dab7c5b8.jpg",
+   "pageTitle": "Marie Besnard, l'empoisonneuse Crise de foie, Le docteur, Les Ã©trangers",
+   "credit": "au.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/marie-besnard",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/marie-besnard.jpg",
+   "searchQuery": "Marie Besnard marie"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Suaminya Léon Besnard",
+   "caption": "Suami Marie yang kematiannya oleh arsenik menjadi dakwaan keracunan pertamanya pada 1940.",
+   "role": "1940",
+   "wikiTitle": "Marie Besnard",
+   "sourceUrl": "https://murderpedia.org/female.B/b/besnard-marie-photos-2.htm",
+   "imageUrl": "https://murderpedia.org/female.B/images/besnard-marie/marie-besnard-30.jpg",
+   "pageTitle": "Marie Besnard Photos 2 Murderpedia, the encyclopedia of murderers",
+   "credit": "murderpedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/suaminya-l-on-besnard",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/suaminya-l-on-besnard.jpg",
+   "searchQuery": "Marie Besnard marie"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Loudun, Prancis",
+   "caption": "Kota kecil tempat keluarga Besnard tinggal dan belasan kematian keracunan yang didakwakan kepadanya terjadi.",
+   "role": null,
+   "wikiTitle": "Loudun",
+   "sourceUrl": "https://www.pinterest.ca/pin/267612402841871788/",
+   "imageUrl": "https://i.pinimg.com/736x/f8/53/54/f853540a2625241ec1cfe5913ed0d617.jpg",
+   "pageTitle": "The 'Bonne Dame De Loudun' At Home. Loudun - Juin 1956 --- Marie BESNARD, en libertÃ© provisoire depuis deux ans, chez elle, lisa",
+   "credit": "www.pinterest.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/loudun-prancis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/loudun-prancis.jpg",
+   "searchQuery": "Loudun marie"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis bebas 1961",
+   "caption": "Putusan pembebasan penuh pengadilan Prancis atas seluruh dakwaan keracunan Marie Besnard.",
+   "role": null,
+   "wikiTitle": "Marie Besnard",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Besnard",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/vonis-bebas-1961",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

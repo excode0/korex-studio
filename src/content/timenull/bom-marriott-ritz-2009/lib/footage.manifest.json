@@ -1,0 +1,88 @@
+{
+ "slug": "bom-marriott-ritz-2009",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di Jakarta, sarapan bisnis berubah jadi ledakan. 17 Juli 2009, dua hotel mewah meledak dalam 7 menit....\"",
+   "expectedFile": "footage/bom-marriott-ritz-2009/prolog.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · Tujuh MENIT — Dua hotel, dua ledakan.",
+   "description": "Footage bab: Dua hotel, dua ledakan. (17 Juli 2009 · 07.47). Narasi: Jumat 17 Juli 2009, pukul 07.47. Bom bunuh diri meledak di restoran JW Marriott Jakarta. Beberapa menit kemudian ledakan serupa mengguncang Ritz-Carlton di sebe...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KLAIM — Jaringan itu mengaku pola.",
+   "description": "Footage bab: Jaringan itu mengaku pola. (18 Juli 2009). Narasi: Polisi menyebut pola serangan identik dengan jaringan Noordin M Top. Presiden SBY mengecam serangan terhadap orang tak bersalah. Pemilik hotel menutup kedua pro...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TEMANGGUNG — Dalang tewas.",
+   "description": "Footage bab: Dalang tewas. (Agustus 2009). Narasi: Sebulan kemudian, Densus 88 menggerebek rumah persembunyian di Temanggung dan menewaskan Ibrohim — bukan Noordin. 17 September 2009, Noordin M Top tewas dalam p...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SIDANG — Kurirnya diadili.",
+   "description": "Footage bab: Kurirnya diadili. (2010 – 2011). Narasi: Sejumlah anggota jaringan diadili: pembuat bom, perantara uang, penyedia tempat. Mereka divonis penjara panjang oleh pengadilan terorisme. Jaksa membacakan moti...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · HOTEL HIDUP LAGI — Mega Kuningan bangkit.",
+   "description": "Footage bab: Mega Kuningan bangkit. (2009 – kini). Narasi: Kedua hotel beroperasi kembali dan menjadi contoh keamanan hotel Indonesia. Pengamanan tamu dan barang menjadi standar baru industri perhotelan. Para korban dir...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jaringan divonis. Dalang tewas.",
+   "description": "Footage penutup jawaban: Noordin M Top tewas dalam penggerebekan polisi di Solo pada 17 September 2009. Anggota jaringannya divonis penjara oleh pengadilan terorisme...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/vonis.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tujuh menit yang mengubah keamanan hotel.",
+   "description": "Footage sesudahnya: Korban dari berbagai kewarganegaraan dirawat dan dipulangkan oleh negaranya. Standar keamanan hotel bintang lima Indonesia berubah permanen ...",
+   "expectedFile": "footage/bom-marriott-ritz-2009/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/bom-marriott-ritz-2009/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

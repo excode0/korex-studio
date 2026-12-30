@@ -1,0 +1,97 @@
+{
+ "slug": "ted-bundy",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ia berpura-pura cedera memakai gips dan meminta tolong mengangkat buku. Perempuan yang menolong tidak pernah pulang....\"",
+   "expectedFile": "footage/ted-bundy/prolog.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SERANG PERTAMA — Karen Sparks diserang.",
+   "description": "Footage bab: Karen Sparks diserang. (4 Januari 1974). Narasi: 4 Januari 1974, mahasiswi Karen Sparks diserang di kamar asramanya di Seattle dan selamat dengan cedera otak. Musim dingin itu, perempuan-perempuan muda mulai h...",
+   "expectedFile": "footage/ted-bundy/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DANAU SAMMAMISH — Dua perempuan siang bolong.",
+   "description": "Footage bab: Dua perempuan siang bolong. (14 Juli 1974). Narasi: 14 Juli 1974 di Lake Sammamish, Janice Ott dan Denise Naslund dikenalkan pada ‘Ted’ bertopang kruk. Keduanya hilang hari yang sama; jasad mereka ditemukan bermi...",
+   "expectedFile": "footage/ted-bundy/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CAROL LOLOS — Satu yang selamat.",
+   "description": "Footage bab: Satu yang selamat. (15 November 1974). Narasi: 15 November 1974, Carol DaRonch lolos dari mobil Bundy setelah diborgol sebelah tangan. Ia menjadi saksi kunci yang selamat — dan ingatannya mengantar penangkap...",
+   "expectedFile": "footage/ted-bundy/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KABUR DUA KALI — Dari perpustakaan & langit-langit.",
+   "description": "Footage bab: Dari perpustakaan & langit-langit. (1977). Narasi: 1977 Bundy kabur dua kali dari tahanan Colorado: lewat jendela perpustakaan, lalu plafon sel. Kabur kedua membawanya ke Florida dengan identitas palsu. Ia tiba ...",
+   "expectedFile": "footage/ted-bundy/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · CHI OMEGA — Lima mahasiswi diserang.",
+   "description": "Footage bab: Lima mahasiswi diserang. (15 Januari 1978). Narasi: 15 Januari 1978 dini hari, Bundy menyerang Chi Omega di Florida State University. Dua tewas (Margaret Bowman & Lisa Levy), dua luka berat. Ia menyerang lagi di ...",
+   "expectedFile": "footage/ted-bundy/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · KURSI LISTRIK — Eksekusi Bundy.",
+   "description": "Footage bab: Eksekusi Bundy. (24 Januari 1989). Narasi: Setelah tiga vonis mati, Bundy dieksekusi di kursi listrik Florida, 24 Januari 1989. Pagi itu ia mengaku 30 pembunuhan di tujuh negara bagian. Angka sebenarnya ...",
+   "expectedFile": "footage/ted-bundy/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga hukuman mati. Satu eksekusi.",
+   "description": "Footage penutup jawaban: Bundy divonis mati tiga kali oleh pengadilan Florida (1979–1980). Ia dieksekusi di kursi listrik Florida State Prison pada 24 Januari 1989. ...",
+   "expectedFile": "footage/ted-bundy/vonis.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Profiling lahir dari sini.",
+   "description": "Footage sesudahnya: Profil kriminal FBI modern dibentuk sebagian dari wawancara akhir Bundy dengan agen Bill Hagmaier. Nama para korban kini dibacakan aktivis s...",
+   "expectedFile": "footage/ted-bundy/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/ted-bundy/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "paul-bernardo-kanada",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"2 remaja dibunuh. Paul Bernardo membunuh Leslie Mahaffy dan Kristen French Kanada pada 1991–92 sebelum vonis seumur hidu...\"",
+   "expectedFile": "footage/paul-bernardo-kanada/prolog.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SCARBOROUGH DITERORISIR — Serangkaian serangan.",
+   "description": "Footage bab: Serangkaian serangan. (Akhir 1980-an–1991). Narasi: Serangan-serangan seksual beruntun mengguncang Scarborough, Toronto, pada akhir 1980-an dan awal 1990-an. Polisi yang menyelidikinya kemudian mengaitkan pola se...",
+   "expectedFile": "footage/paul-bernardo-kanada/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA REMAJA DICULIK — Mahaffy dan French.",
+   "description": "Footage bab: Mahaffy dan French. (1991–1992). Narasi: Leslie Mahaffy yang berusia 14 tahun diculik dan dibunuh pada Juni 1991 di St. Catharines. Kristen French yang berusia 15 tahun diculik dan dibunuh pada April 1...",
+   "expectedFile": "footage/paul-bernardo-kanada/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DNA MENANGKAP BERNARDO — Sidang dimulai.",
+   "description": "Footage bab: Sidang dimulai. (1993). Narasi: Pada 1993 bukti DNA menghubungkan Bernardo dengan rangkaian serangan Scarborough yang lama itu. Ia ditangkap dan didakwa atas penculikan dan pembunuhan kedua re...",
+   "expectedFile": "footage/paul-bernardo-kanada/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DANGEROUS OFFENDER — Seumur hidup Kanada.",
+   "description": "Footage bab: Seumur hidup Kanada. (Vonis 1995). Narasi: Pada 1995 pengadilan Kanada memvonis Bernardo atas pembunuhan Mahaffy dan French. Status dangerous offender dan hukuman seumur hidup dengan kelayakan 25 tahun d...",
+   "expectedFile": "footage/paul-bernardo-kanada/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua vonis tingkat pertama terberat Kanada.",
+   "description": "Footage penutup jawaban: Pengadilan Kanada memvonis Bernardo atas dua pembunuhan remaja pada 1995. Status dangerous offender menguncinya tanpa kepastian bebas samase...",
+   "expectedFile": "footage/paul-bernardo-kanada/vonis.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ontario mengingat Mahaffy dan French.",
+   "description": "Footage sesudahnya: Kasus Bernardo mengubah perdebatan Kanada tentang pelaku berbahaya dan pembebasan bersyarat. Dua nama remaja itu tercatat permanen dalam ars...",
+   "expectedFile": "footage/paul-bernardo-kanada/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/paul-bernardo-kanada/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

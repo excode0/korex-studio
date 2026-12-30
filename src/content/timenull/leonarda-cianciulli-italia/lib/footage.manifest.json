@@ -1,0 +1,79 @@
+{
+ "slug": "leonarda-cianciulli-italia",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 perempuan dibunuh sabunnya. Leonarda Cianciulli membunuh tiga perempuan Correggio Italia pada 1939–40 dengan klaim pro...\"",
+   "expectedFile": "footage/leonarda-cianciulli-italia/prolog.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PERAMAL CORREGGIO — Iklan surat kabar.",
+   "description": "Footage bab: Iklan surat kabar. (1939–1940). Narasi: Cianciulli memasang iklan surat kabar menawarkan jasa peramalan dan bantuan gaib kepada perempuan-perempuan Italia. Korban-korbannya datang ke rumahnya di Corre...",
+   "expectedFile": "footage/leonarda-cianciulli-italia/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA PEREMPUAN HILANG — Pola sama berulang.",
+   "description": "Footage bab: Pola sama berulang. (1939–1940). Narasi: Tiga perempuan hilang secara berurutan setelah mengunjungi rumah Cianciulli untuk konsultasi gaib itu. Keluarga-keluarga mereka mulai melaporkan hilangnya orang...",
+   "expectedFile": "footage/leonarda-cianciulli-italia/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DAN MENGAKU — Klaim sabun muncul.",
+   "description": "Footage bab: Klaim sabun muncul. (1940). Narasi: Polisi menangkap Cianciulli pada 1940 dan ia membuat pengakuan yang menggemparkan Italia saat itu. Ia mengklaim mengolah korbannya menjadi sabun dan kue yang di...",
+   "expectedFile": "footage/leonarda-cianciulli-italia/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GILA SEumur HIDUP — Ditahan hingga wafat.",
+   "description": "Footage bab: Ditahan hingga wafat. (Vonis 1946). Narasi: Pada 1946 pengadilan Italia memvonis Cianciulli bersalah atas ketiga pembunuhan tersebut. Ia dinyatakan gila dan ditahan seumur hidup di fasilitas psikiatri Ita...",
+   "expectedFile": "footage/leonarda-cianciulli-italia/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 3 vonis, seumur hidup di rumah sakit jiwa.",
+   "description": "Footage penutup jawaban: Pengadilan Italia memvonis Cianciulli atas tiga pembunuhan Correggio pada 1946. Status kegilaan menahannya seumur hidup hingga wafat 1970....",
+   "expectedFile": "footage/leonarda-cianciulli-italia/vonis.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sabun Correggio tetap melegenda.",
+   "description": "Footage sesudahnya: Klaim pengolahan tubuh korbannya menjadi nama abadi dalam sejarah kriminal Italia. Tiga perempuan Correggio itu tetap menjadi pusat moral be...",
+   "expectedFile": "footage/leonarda-cianciulli-italia/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/leonarda-cianciulli-italia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

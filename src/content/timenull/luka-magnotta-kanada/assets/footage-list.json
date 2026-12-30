@@ -1,0 +1,223 @@
+{
+ "slug": "luka-magnotta-kanada",
+ "channel": "timenull",
+ "title": "Luka Magnotta — Pembunuh Internet yang Ditangkap Berlin",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "1 korban, seluruh benua mencarinya. Luka Magnotta membunuh Jun Lin di Montreal pada 2012 lalu ditangkap di Berlin beberapa hari kemudian.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PEMBUNUHAN DIREKAM SENDIRI — Montreal apartemen.",
+   "dateLabel": "25 Mei 2012",
+   "brief": "Magnotta membunuh Jun Lin di apartemennya di Montreal pada Mei 2012 dalam peristiwa yang direkam kamera sendiri. Video pembunuhan itu kemudian diunggah sang pembunuh ke internet untuk disaksikan publik luas. Kasus ini menjadi salah satu kej",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PAKET MENGHANTAM POS — Ottawa dan Vancouver.",
+   "dateLabel": "Potongan tubuh terkirim",
+   "brief": "Potongan tubuh Jun Lin dikirimkan melalui pos Kanada ke kantor-kantor penting di Ottawa dan sekolah di Vancouver. Paket-paket mengerikan itu menggemparkan Kanada dan memicu perburuan internasional besar-besaran. Publik kedua negara mengikut",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DI BERLIN — Kafe internet Berlin.",
+   "dateLabel": "Juni 2012",
+   "brief": "Magnotta melarikan diri ke Eropa setelah pembunuhan dan pengiriman paket-paket pos tersebut. Ia ditangkap di sebuah kafe internet di Berlin beberapa hari kemudian oleh polisi Jerman. Penangkapannya di Berlin menjadi klimaks perburuan intern",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SEumur HIDUP 2014 — Vonis tingkat pertama.",
+   "dateLabel": "Pengadilan Kanada",
+   "brief": "Pada 2014 pengadilan Kanada memvonis Magnotta bersalah atas pembunuhan tingkat pertama Jun Lin. Hukuman penjara seumur hidup dengan kelayakan pembebasan bersyarat setelah 25 tahun dijatuhkan kepadanya. Ia tetap dipenjara di Kanada menjalani",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu vonis seumur hidup dari satu video.",
+   "dateLabel": "Kanada 2014",
+   "brief": "Pengadilan Kanada memvonis pembunuhan tingkat pertama Jun Lin pada 2014. Penangkapan Berlin menutup pelarian internasional Magnotta pada 2012.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Era internet mengingat Jun Lin.",
+   "dateLabel": "Montreal–Berlin",
+   "brief": "Kasus Magnotta menjadi peringatan abadi tentang kejahatan era video dan pos internasional. Nama Jun Lin tetap menjadi pusat moral berkas yang menggemparkan Kanada itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Luka Rocco Magnotta",
+   "caption": "Terpidana seumur hidup Kanada atas pembunuhan Jun Lin 2012 yang ditangkap di Berlin.",
+   "role": "SEUMUR HIDUP",
+   "wikiTitle": "Luka Magnotta",
+   "sourceUrl": "https://www.rollingstone.com/culture/culture-news/animal-instinct-how-cat-loving-sleuths-found-an-accused-killer-sadist-111273/?ref=talk-murder-to-me&amp",
+   "imageUrl": "https://www.rollingstone.com/wp-content/uploads/2018/06/rs-20032-luka-computer-600-1395161074.jpg?resize=300",
+   "pageTitle": "How Online Animal Rights Activists Helped Catch Luka Magnotta",
+   "credit": "www.rollingstone.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/luka-rocco-magnotta",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/luka-rocco-magnotta.jpg",
+   "searchQuery": "Luka Magnotta magnotta"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jun Lin",
+   "caption": "Mahasiswa Tiongkok 33 tahun korban pembunuhan Magnotta di Montreal pada Mei 2012.",
+   "role": "KORBAN · 2012",
+   "wikiTitle": "Luka Magnotta",
+   "sourceUrl": "https://ru.pinterest.com/kerchsoldier/luka-magnotta/",
+   "imageUrl": "https://i.pinimg.com/originals/7a/46/9d/7a469da95c7cacf5c228d56ba646d54b.jpg",
+   "pageTitle": "ÐÐ´ÐµÐ¸ Ð½Ð° ÑÐµÐ¼Ñ \"Luka magnotta\" (55) Ð² 2025Â Ð³ Ð¼ÐµÐ¼Ñ, Ð»Ð¸ÑÐ½Ð¾ÑÑÐ¸, Ð´ÐµÑÐ¸",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jun-lin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jun-lin.jpg",
+   "searchQuery": "Luka Magnotta magnotta"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Montreal ke Berlin",
+   "caption": "Koridor pelarian internasional Magnotta dari apartemen Montreal hingga penangkapannya di kafe Berlin.",
+   "role": null,
+   "wikiTitle": "Montreal Berlin",
+   "sourceUrl": "https://www.pinterest.com/pin/pin-en-bizzarre--397653842077717912/",
+   "imageUrl": "https://i.pinimg.com/736x/ee/20/73/ee20733b42ca79b9187e3090025e1dc5.jpg",
+   "pageTitle": "Escrito con Sangre... *El Website de los Asesinos!: Luka Magnotta: \"El Descuartizador de Montreal\"",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/montreal-ke-berlin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/montreal-ke-berlin.jpg",
+   "searchQuery": "Montreal Berlin magnotta"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis seumur hidup 2014",
+   "caption": "Putusan pengadilan Kanada atas pembunuhan Jun Lin oleh Magnotta.",
+   "role": null,
+   "wikiTitle": "Luka Magnotta",
+   "sourceUrl": "https://ru.pinterest.com/pin/1000573242215490074/",
+   "imageUrl": "https://i.pinimg.com/736x/c9/35/32/c93532f0ecc2f9d315e0df30958ba17f.jpg?nii=t",
+   "pageTitle": "#lukamagnotta luka magnotta Historique",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-seumur-hidup-2014",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-seumur-hidup-2014.jpg",
+   "searchQuery": "Luka Magnotta magnotta"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

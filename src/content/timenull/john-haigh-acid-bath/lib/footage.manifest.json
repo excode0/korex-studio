@@ -1,0 +1,79 @@
+{
+ "slug": "john-haigh-acid-bath",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"6 korban demi keuntungan palsu. John Haigh melarutkan enam korbannya dalam asam di London sebelum digantung pada 1949....\"",
+   "expectedFile": "footage/john-haigh-acid-bath/prolog.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIPU MENJUAL RUMAH — Pasangan McSwan.",
+   "description": "Footage bab: Pasangan McSwan. (1941–1949). Narasi: Haigh menipu pasangan suami istri McSwan di London untuk menjual rumah mereka kepadanya dan menyerahkan harta mereka. Pasangan itu kemudian dibunuh Haigh dan ja...",
+   "expectedFile": "footage/john-haigh-acid-bath/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN MENOLAK PERGI — Haigh ditangkap.",
+   "description": "Footage bab: Haigh ditangkap. (Keluarga curiga 1949). Narasi: Keluarga korban terakhir Haigh curiga atas hilangnya kerabat mereka dan segera melapor kepada polisi London. Penyelidikan atas hilangnya korban itu mengarah pad...",
+   "expectedFile": "footage/john-haigh-acid-bath/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU SEMBILAN — Enam dakwaan terbukti.",
+   "description": "Footage bab: Enam dakwaan terbukti. (Interogasi polisi). Narasi: Dalam interogasi Haigh mengaku membunuh sembilan orang menurut catatan polisi Inggris pada masa itu. Pengadilan Inggris hanya memvonisnya atas enam dakwaan pemb...",
+   "expectedFile": "footage/john-haigh-acid-bath/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG 1949 — Wandsworth penjara.",
+   "description": "Footage bab: Wandsworth penjara. (10 Agustus 1949). Narasi: Pengadilan Inggris memvonis Haigh hukuman mati atas keenam pembunuhan yang terbukti terhadapnya itu. John Haigh digantung di Penjara Wandsworth pada Agustus 194...",
+   "expectedFile": "footage/john-haigh-acid-bath/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 6 terbukti, 9 diakui sendiri.",
+   "description": "Footage penutup jawaban: Pengadilan Inggris memvonis enam pembunuhan dengan hukuman gantung pada 1949. Pengakuan sembilan korban adalah klaim Haigh sendiri yang tak ...",
+   "expectedFile": "footage/john-haigh-acid-bath/vonis.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bak asam menjadi legenda Inggris.",
+   "description": "Footage sesudahnya: Kasus Haigh menjadi salah satu pembunuhan paling terkenal dalam sejarah hukum pidana Inggris modern. Enam korban London itu kini tercatat da...",
+   "expectedFile": "footage/john-haigh-acid-bath/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/john-haigh-acid-bath/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

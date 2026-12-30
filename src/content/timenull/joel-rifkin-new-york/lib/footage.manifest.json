@@ -1,0 +1,79 @@
+{
+ "slug": "joel-rifkin-new-york",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"17 perempuan diakui. Joel Rifkin membunuh perempuan New York antara 1989 dan 1993 sebelum tertangkap pada 1993....\"",
+   "expectedFile": "footage/joel-rifkin-new-york/prolog.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERBURU DI NEW YORK — Perempuan rentan jadi target.",
+   "description": "Footage bab: Perempuan rentan jadi target. (1989–1993). Narasi: Rifkin memburu perempuan-perempuan rentan di New York City dan Long Island selama empat tahun. Korban-korbannya dibunuh dan jasadnya ditinggalkan di lokasi-loka...",
+   "expectedFile": "footage/joel-rifkin-new-york/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERTANGKAP DI MOBILNYA — Jenazah di kendaraan.",
+   "description": "Footage bab: Jenazah di kendaraan. (Juni 1993). Narasi: Pada Juni 1993 pemeriksaan rutin menghentikan mobil Rifkin dan menemukan jenazah korban di dalamnya. Penangkapan itu menjadi pintu masuk seluruh rangkaian penyi...",
+   "expectedFile": "footage/joel-rifkin-new-york/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 17 — 9 diakui bersalah resmi.",
+   "description": "Footage bab: 9 diakui bersalah resmi. (Interogasi 1993–94). Narasi: Rifkin mengaku kepada penyidik atas total 17 pembunuhan sepanjang rangkaian itu. Ia kemudian mengaku bersalah secara resmi atas sembilan pembunuhan di New York....",
+   "expectedFile": "footage/joel-rifkin-new-york/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH DARI 200 TAHUN — Penjara New York.",
+   "description": "Footage bab: Penjara New York. (Vonis 1994). Narasi: Pengadilan New York menjatuhkan total hukuman lebih dari 200 tahun atas pengakuannya itu. Rifkin menjalani hukumannya di penjara negara bagian New York hingga k...",
+   "expectedFile": "footage/joel-rifkin-new-york/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 17 diakui, 9 resmi bersalah.",
+   "description": "Footage penutup jawaban: Pengadilan mencatat sembilan pengakuan bersalah New York pada 1994. Total hukumannya melampaui 200 tahun penjara....",
+   "expectedFile": "footage/joel-rifkin-new-york/vonis.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Patroli malam mengubah segalanya.",
+   "description": "Footage sesudahnya: Satu pemeriksaan rutin 1993 mengakhiri rangkaian empat tahunnya. Berkas Rifkin menjadi rujukan penghubungan pola korban antarwilayah....",
+   "expectedFile": "footage/joel-rifkin-new-york/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/joel-rifkin-new-york/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

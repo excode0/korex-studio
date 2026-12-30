@@ -1,0 +1,79 @@
+{
+ "slug": "francis-heaulme-prancis",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 vonis anak 12 tahun. Francis Heaulme divonis membunuh anak dua belas tahun Prancis pada 1992 sebelum tersangka rangkai...\"",
+   "expectedFile": "footage/francis-heaulme-prancis/prolog.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ANAK HILANG DI MONTIGNY — Cyrille dua belas tahun.",
+   "description": "Footage bab: Cyrille dua belas tahun. (September 1992). Narasi: Cyrille Bouchman yang berusia dua belas tahun hilang dari jalan-jalan Montigny-lès-Metz setelah bermain di luar pada September 1992. Pencariannya menjadi penyid...",
+   "expectedFile": "footage/francis-heaulme-prancis/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HEAULME DITANGKAP CEPAT — Bukti mengarah kepadanya.",
+   "description": "Footage bab: Bukti mengarah kepadanya. (Beberapa hari kemudian). Narasi: Heaulme ditangkap polisi Prancis beberapa hari setelah penemuan jasad Cyrille Bouchman yang berusia dua belas tahun itu. Bukti forensik dan kesaksiannya menghub...",
+   "expectedFile": "footage/francis-heaulme-prancis/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS SEumur HIDUP 1996 — Persidangan ulang menegakkan.",
+   "description": "Footage bab: Persidangan ulang menegakkan. (Pengadilan Prancis memvonis). Narasi: Pada 1996 pengadilan Prancis memvonis Heaulme penjara seumur hidup atas pembunuhan Cyrille Bouchman yang berusia dua belas tahun itu. Vonis seumur hidupnya itu ...",
+   "expectedFile": "footage/francis-heaulme-prancis/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TERSANGKA RANGKAIAN LAIN — Tak ada vonis tambahan.",
+   "description": "Footage bab: Tak ada vonis tambahan. (Penyidikan puluhan tahun). Narasi: Penyidik Prancis kemudian mengaitkan Heaulme dengan serangkaian kematian anak-anak lain sepanjang 1980-an dan 1990-an di Prancis. Atribusi rangkaian anak itu ti...",
+   "expectedFile": "footage/francis-heaulme-prancis/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1 vonis anak, puluhan tersangka tak tervonis.",
+   "description": "Footage penutup jawaban: Pengadilan Prancis memvonis seumur hidup atas pembunuhan Cyrille Bouchman berusia dua belas tahun pada 1996 yang ditegakkan persidangan ulan...",
+   "expectedFile": "footage/francis-heaulme-prancis/vonis.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Montigny mengingat Cyrille selamanya.",
+   "description": "Footage sesudahnya: Nama Cyrille Bouchman yang berusia dua belas tahun menjadi satu-satunya korban vonis resmi dalam seluruh berkas Heaulme yang kontroversial i...",
+   "expectedFile": "footage/francis-heaulme-prancis/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/francis-heaulme-prancis/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

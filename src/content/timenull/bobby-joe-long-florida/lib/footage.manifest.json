@@ -1,0 +1,79 @@
+{
+ "slug": "bobby-joe-long-florida",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"10 perempuan dibunuh 1984. Bobby Joe Long membunuh sepuluh perempuan Florida pada 1984 sebelum dieksekusi kursi listrik ...\"",
+   "expectedFile": "footage/bobby-joe-long-florida/prolog.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · IKLAN BARIS MEMATIKAN — Sepuluh perempuan.",
+   "description": "Footage bab: Sepuluh perempuan. (1984 Florida). Narasi: Long memikat perempuan-perempuan Florida melalui iklan baris surat kabar yang ia pasang sendiri selama 1984. Sepuluh korban dibunuh berurutan antara Maret dan N...",
+   "expectedFile": "footage/bobby-joe-long-florida/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KORBAN SELAMAT MELARIKAN DIRI — Laporan menjadi kunci.",
+   "description": "Footage bab: Laporan menjadi kunci. (November 1984). Narasi: Seorang perempuan korban Long berhasil melarikan diri dan melapor kepada polisi pada November 1984. Laporannya mengarah pada penangkapan Long dan penggeledahan ...",
+   "expectedFile": "footage/bobby-joe-long-florida/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI BERJENJANG — Banding puluhan tahun.",
+   "description": "Footage bab: Banding puluhan tahun. (Pengadilan Florida). Narasi: Pengadilan Florida memvonis Long hukuman mati atas pembunuhan salah satu korbannya pada 1985. Vonis mati tambahan menyusulnya atas dakwaan-dakwaan pembunuhan la...",
+   "expectedFile": "footage/bobby-joe-long-florida/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI KURSI LISTRIK — Florida melaksanakan.",
+   "description": "Footage bab: Florida melaksanakan. (23 Mei 2019). Narasi: Bobby Joe Long dieksekusi kursi listrik Florida pada Mei 2019 setelah tiga puluh lima tahun vonisnya. Ia berusia 65 tahun selagi banding-banding terakhirnya dit...",
+   "expectedFile": "footage/bobby-joe-long-florida/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 35 tahun menuju kursi listrik.",
+   "description": "Footage penutup jawaban: Pengadilan Florida memvonis mati pembunuh sepuluh perempuan iklan baris 1984 itu. Eksekusi 2019 mengakhiri banding puluhan tahunnya secara p...",
+   "expectedFile": "footage/bobby-joe-long-florida/vonis.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Florida menutup berkas iklan barisnya.",
+   "description": "Footage sesudahnya: Modus iklan baris Long mengubah kewaspadaan publik Florida terhadap tawaran surat kabar pada masanya. Sepuluh nama korban kini tercatat dala...",
+   "expectedFile": "footage/bobby-joe-long-florida/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/bobby-joe-long-florida/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "slug": "marsinah",
+ "channel": "timenull",
+ "title": "Marsinah — Buruh yang Ditemukan di Gubuk",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 9,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Seorang buruh berani menagih upah. Tiga hari kemudian ia ditemukan tewas. Siapa yang membayar upah terakhir itu?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MOGOK — Menagih upah.",
+   "dateLabel": "Awal Mei 1993",
+   "brief": "Awal Mei 1993. Ratusan buruh PT Catur Putra Surya di Porong mogok menuntut upah minimum yang belum dibayar penuh. Marsinah, 24 tahun, menjadi juru bicara yang berani bersuara ke media. Perusahaan menelan tuntutan itu sebagai ancaman.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HILANG — Tiga hari lenyap.",
+   "dateLabel": "3 – 8 Mei 1993",
+   "brief": "3 Mei, Marsinah menghilang. Keluarga dan serikat mencarinya tanpa hasil. 8 Mei, warga menemukan jasad perempuan di gubuk Wilangan, Nganjuk. Identitasnya: Marsinah. Dengan tanda kekerasan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PENANGKAPAN — Sembilan orang ditahan.",
+   "dateLabel": "Mei 1993",
+   "brief": "Polisi menahan sembilan pekerja pabrik yang sama — bukan orang luar. Sebagian mengaku dalam kondisi yang kemudian dipersoalkan. Komnas HAM turun tangan dan menyebut prosesnya tidak sah.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PENGADILAN — Hukuman tanpa jawaban.",
+   "dateLabel": "1993",
+   "brief": "Pengadilan menghukum sejumlah pekerja dengan pidana ringan hingga sedang. Tidak satu pun vonis itu menyebut aktor intelektual di balik pembunuhan. Publik mencatat: yang dihukum bukan yang merencanakan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · KOMNAS HAM — Rekayasa itu resmi.",
+   "dateLabel": "2001",
+   "brief": "Komnas HAM menerbitkan temuan: pelanggaran HAM berat dalam penanganan kasus Marsinah. Penyelidikan pro-justitia yang direkomendasikan tidak pernah melonjak menjadi vonis baru. Kasus berhenti sebagai arsip yang menyakitkan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-6",
+   "title": "BAB · PAHLAWAN — Negara mengingatnya.",
+   "dateLabel": "10 November 2023",
+   "brief": "Marsinah dikenang sebagai pahlawan buruh dan penerima Penghargaan Yap Thiam Hien. Tiga puluh tahun setelah kematiannya, negara menyebut namanya dengan hormat. Tapi pengadilan yang menghukum pembunuhnya tidak pernah duduk.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-6.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-6.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Vonis tanpa pelaku intelektual.",
+   "dateLabel": "",
+   "brief": "Sejumlah pekerja pabrik dihukum dalam proses yang dikritik Komnas HAM sebagai rekayasa. Tidak ada putusan yang menghukum perencana pembunuhan Marsinah. Status kasus ini historis: pelajaran tentang penyelidikan yang diarahkan ke sasaran yang",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Namanya tetap ditagih.",
+   "dateLabel": "",
+   "brief": "Serikat buruh dan aktivis HAM membaca nama Marsinah setiap peringatan buruh 1 Mei. Pengakuan sebagai pahlawan buruh adalah pengakuan publik, bukan putusan pidana. Tuntutan lama tetap sama: ungkap aktor intelektual, hentikan kriminalisasi mo",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Marsinah",
+   "caption": "Buruh & penggerak mogok PT Catur Putra Surya, usia 24 tahun.",
+   "role": "KORBAN · AKTIVIS BURUH",
+   "wikiTitle": "Marsinah",
+   "sourceUrl": "https://www.cnnindonesia.com/nasional/20260516084902-20-1359005/profil-singkat-marsinah-ikon-perjuangan-buruh-indonesia/amp",
+   "imageUrl": "https://akcdn.detik.net.id/visual/2025/11/10/gelar-pahlawan-nasional-untuk-soeharto-dan-tangis-keluarga-marsinah-1762756934606_169.jpeg?w=1200",
+   "pageTitle": "Profil Singkat Marsinah, Ikon Perjuangan Buruh Indonesia",
+   "credit": "www.cnnindonesia.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/marsinah.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Marsinah.jpg?width=1400",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/marsinah.jpg",
+   "searchQuery": "Marsinah"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "9 pekerja PT Catur Putra Surya",
+   "caption": "Ditahan dan sebagian dihukum dalam perkara yang dinilai direkayasa Komnas HAM.",
+   "role": "TERDAKWA (PROSES DIKRITIK)",
+   "wikiTitle": "Marsinah",
+   "sourceUrl": "https://www.idntimes.com/life/inspiration/profil-marsinah-q9t04-00-6sxgf-vmyvfk",
+   "imageUrl": "https://image.idntimes.com/post/20251110/upload_49f4089b0fec33b2fdd72108efa142c8_c023ced9-edd3-418d-85fe-d39c26268f35.jpg",
+   "pageTitle": "Profil Marsinah, Aktivis Buruh Bergelar Pahlawan Nasional IDN Times",
+   "credit": "www.idntimes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/9-pekerja-pt-catur-putra-surya",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/9-pekerja-pt-catur-putra-surya.jpg",
+   "searchQuery": "Marsinah"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Porong, Sidoarjo",
+   "caption": "Pabrik jam PT Catur Putra Surya tempat Marsinah bekerja & mogok.",
+   "role": null,
+   "wikiTitle": "Porong",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACandi_Pari_Sidoarjo.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Candi_Pari_Sidoarjo.jpg",
+   "pageTitle": "File:Candi Pari Sidoarjo.jpg",
+   "credit": "Government of Sidoarjo",
+   "license": "Public domain",
+   "targetPath": "photos/porong-sidoarjo.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Candi_Pari_Sidoarjo.jpg?width=1400",
+   "existingFile": "photos/porong-sidoarjo.jpg",
+   "sizeBytes": 124674
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Wilangan, Nganjuk",
+   "caption": "Gubuk tempat jasad Marsinah ditemukan, 8 Mei 1993.",
+   "role": null,
+   "wikiTitle": "Nganjuk Regency",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALahan_bawang_merah_menjelang_tanam_di_Nganjuk_Jawa_Timur.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Lahan_bawang_merah_menjelang_tanam_di_Nganjuk_Jawa_Timur.jpg",
+   "pageTitle": "File:Lahan bawang merah menjelang tanam di Nganjuk Jawa Timur.jpg",
+   "credit": "Helmi Ansori",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/wilangan-nganjuk.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Lahan_bawang_merah_menjelang_tanam_di_Nganjuk_Jawa_Timur.jpg?width=1400",
+   "existingFile": "photos/wilangan-nganjuk.jpg",
+   "sizeBytes": 582341
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Tuntutan upah mogok",
+   "caption": "Dokumen mogok 42 pekerja — konteks sebelum Marsinah hilang.",
+   "role": null,
+   "wikiTitle": "Marsinah",
+   "sourceUrl": "https://www.popbela.com/career/inspiration/fakta-marsinah-buruh-perempuan-pahlawan-nasional-00-6sk7r-0ynvxt",
+   "imageUrl": "https://image.popbela.com/post/20251111/upload_6de5099e58b10041ac06c5a4f19ed649_d599cf83-b120-4293-8b09-303826baf498.jpg",
+   "pageTitle": "Fakta tentang Marsinah, Buruh Perempuan yang Akhirnya Diakui Sebagai Pahlawan Nasional Popbela.com",
+   "credit": "www.popbela.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tuntutan-upah-mogok.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Marsinah.jpg?width=1400",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tuntutan-upah-mogok.jpg",
+   "searchQuery": "Marsinah"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Laporan Komnas HAM",
+   "caption": "Menilai penyidikan & penahanan pekerja sebagai rekayasa.",
+   "role": null,
+   "wikiTitle": "Marsinah",
+   "sourceUrl": "https://web.suaramuhammadiyah.id/2020/05/01/marsinah-pejuang-hak-buruh-lulusan-sekolah-muhammadiyah/amp/",
+   "imageUrl": "https://i0.wp.com/web.suaramuhammadiyah.id/wp-content/uploads/2020/05/Marsinah-Muhammadiyah-1.jpeg",
+   "pageTitle": "Marsinah, Pejuang Hak Buruh Lulusan Sekolah Muhammadiyah - Suara Muhammadiyah",
+   "credit": "web.suaramuhammadiyah.id",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laporan-komnas-ham.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Marsinah.jpg?width=1400",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laporan-komnas-ham.jpg",
+   "searchQuery": "Marsinah"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "charles-whitman-ut-tower",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"99 menit teror menara. Charles Whitman membunuh ibu dan istrinya lalu menembak dari menara UT Austin pada 1 Agustus 1966...\"",
+   "expectedFile": "footage/charles-whitman-ut-tower/prolog.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MEMBUNUH DI RUMAH DULU — Ibu dan istri.",
+   "description": "Footage bab: Ibu dan istri. (1 Agustus 1966 pagi). Narasi: Pada pagi 1 Agustus 1966 Whitman membunuh ibunya dan istrinya di rumah mereka di Austin. Ia lalu menulis catatan dan mengumpulkan senjata untuk aksinya di kampu...",
+   "expectedFile": "footage/charles-whitman-ut-tower/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · NAIK KE MENARA — Sembilan puluh menit.",
+   "description": "Footage bab: Sembilan puluh menit. (Dek observasi). Narasi: Whitman naik ke dek observasi menara utama Universitas Texas membawa beberapa senjata. Dari ketinggian itu ia menembaki siapa pun yang bergerak di kampus di baw...",
+   "expectedFile": "footage/charles-whitman-ut-tower/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITEMBAK DI DEK — Polisi mengakhiri.",
+   "description": "Footage bab: Polisi mengakhiri. (1 Agustus 1966). Narasi: Petugas polisi berhasil mencapai dek observasi dan menembak mati Whitman di tempat. Tiga belas orang telah tewas di kampus dan puluhan lainnya terluka dalam ser...",
+   "expectedFile": "footage/charles-whitman-ut-tower/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TUMOR DI OTAKNYA — Debat medis lama.",
+   "description": "Footage bab: Debat medis lama. (Autopsi kemudian). Narasi: Autopsi atas jasad Whitman menemukan tumor otak yang menekan jaringan di sekitarnya. Temuan itu memicu perdebatan lama tentang kemungkinan pengaruh medis atas a...",
+   "expectedFile": "footage/charles-whitman-ut-tower/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dek observasi menjadi kuburannya.",
+   "description": "Footage penutup jawaban: 99 menit penembakan menara berakhir dengan kematiannya oleh polisi. Tiga belas tewas di kampus pada hari itu....",
+   "expectedFile": "footage/charles-whitman-ut-tower/vonis.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kampus Amerika berubah selamanya.",
+   "description": "Footage sesudahnya: Penembakan menara 1966 menjadi titik balik keamanan kampus di Amerika Serikat. Dek observasi UT Austin tetap mengingat hari itu tanpa pernah...",
+   "expectedFile": "footage/charles-whitman-ut-tower/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/charles-whitman-ut-tower/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "gerald-stano-florida",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Diakui 41, divonis tiga. Gerald Stano mengaku membunuh empat puluh satu perempuan Florida sebelum dieksekusi pada 1998....\"",
+   "expectedFile": "footage/gerald-stano-florida/prolog.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENGAKU EMPAT PULUH SATU — Rangkaian raksasa diakui.",
+   "description": "Footage bab: Rangkaian raksasa diakui. (Interogasi Florida). Narasi: Dalam interogasi penyidik Florida, Stano mengaku membunuh 41 perempuan antara 1969 dan 1980. Pengakuan itu mencakup korban-korban di Florida dan Virginia dalam ...",
+   "expectedFile": "footage/gerald-stano-florida/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA DAKWAAN DIAJUKAN — Yurisdiksi membatasi vonis.",
+   "description": "Footage bab: Yurisdiksi membatasi vonis. (Bukti terbatas pengadilan). Narasi: Jaksa Florida hanya mengajukan tiga dakwaan pembunuhan yang buktinya paling kuat terhadap Stano. Sebagian besar pengakuannya yang lain tidak pernah mencapai rua...",
+   "expectedFile": "footage/gerald-stano-florida/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI FLORIDA — Kursi listrik menunggu.",
+   "description": "Footage bab: Kursi listrik menunggu. (Pengadilan 1981). Narasi: Pengadilan Florida memvonis Stano bersalah atas tiga pembunuhan tersebut dengan hukuman mati. Ia menjalani hampir dua dekade banding di death row Florida sesuda...",
+   "expectedFile": "footage/gerald-stano-florida/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIEKSEKUSI 1998 — Kursi listrik Florida.",
+   "description": "Footage bab: Kursi listrik Florida. (17 Maret 1998). Narasi: Gerald Stano dieksekusi kursi listrik Florida pada Maret 1998 setelah banding panjangnya berakhir. Ia berusia 46 tahun selagi pengakuan 41 korbannya tetap tidak...",
+   "expectedFile": "footage/gerald-stano-florida/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pengakuan 41, vonis hanya tiga.",
+   "description": "Footage penutup jawaban: Pengadilan Florida hanya memvonis tiga pembunuhan dengan hukuman mati pada 1981. Pengakuan 41 korban tetap berlabel pengakuan Stano sendiri ...",
+   "expectedFile": "footage/gerald-stano-florida/vonis.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka yang wajib dilabeli selalu.",
+   "description": "Footage sesudahnya: Kasus Stano mengajarkan membedakan pengakuan pelaku dari vonis pengadilan dalam setiap penyebutan. Tiga nama korban vonisnya tetap tercatat ...",
+   "expectedFile": "footage/gerald-stano-florida/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/gerald-stano-florida/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

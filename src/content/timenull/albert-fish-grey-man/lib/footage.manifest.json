@@ -1,0 +1,79 @@
+{
+ "slug": "albert-fish-grey-man",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Eksekusi 16 Januari 1936. Albert Fish divonis atas pembunuhan Grace Budd — pengakuannya yang lain tak pernah mencapai vo...\"",
+   "expectedFile": "footage/albert-fish-grey-man/prolog.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GREY MAN NEW YORK — Wajah kakek yang tenang.",
+   "description": "Footage bab: Wajah kakek yang tenang. (Awal abad ke-20). Narasi: Fish hidup sebagai buruh dan pelukis tanda yang tampak seperti kakek biasa di New York. Di baliknya ia menculik dan membunuh anak-anak dalam rentang puluhan tah...",
+   "expectedFile": "footage/albert-fish-grey-man/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GRACE BUDD 1928 — Surat menjadi petunjuk.",
+   "description": "Footage bab: Surat menjadi petunjuk. (Dakwaan utama). Narasi: Grace Budd diculik pada 1928 dan keluarga menerima surat mengerikan bertahun-tahun kemudian. Surat itulah yang mengembalikan penyidikan kepada Fish pada akhir 1...",
+   "expectedFile": "footage/albert-fish-grey-man/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIVONIS 1935 — Satu vonis pembunuhan.",
+   "description": "Footage bab: Satu vonis pembunuhan. (Pengadilan New York). Narasi: Pada 1935 juri memvonis Fish bersalah atas pembunuhan berencana Grace Budd. Hukuman mati dijatuhkan dan bandingnya tidak mengubah hasil akhir. Pengakuannya atas...",
+   "expectedFile": "footage/albert-fish-grey-man/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EKSEKUSI 1936 — Kursi listrik Sing Sing.",
+   "description": "Footage bab: Kursi listrik Sing Sing. (16 Januari 1936). Narasi: Albert Fish dieksekusi di Sing Sing pada 16 Januari 1936. Angka ratusan korban dalam pengakuannya tetap berstatus klaim tak terverifikasi. Hanya segelintir pemb...",
+   "expectedFile": "footage/albert-fish-grey-man/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu vonis, ratusan klaim.",
+   "description": "Footage penutup jawaban: Pengadilan hanya memvonis satu pembunuhan utama: Grace Budd. Pengakuan besarnya tidak pernah mencapai ruang sidang....",
+   "expectedFile": "footage/albert-fish-grey-man/vonis.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka yang wajib dilabeli.",
+   "description": "Footage sesudahnya: Nama Fish kini menjadi pelajaran membedakan pengakuan dari bukti vonis. Grace Budd tetap menjadi satu nama pasti dalam berkasnya....",
+   "expectedFile": "footage/albert-fish-grey-man/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/albert-fish-grey-man/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

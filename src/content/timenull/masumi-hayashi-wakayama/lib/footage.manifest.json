@@ -1,0 +1,79 @@
+{
+ "slug": "masumi-hayashi-wakayama",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Empat tewas dari kari festival. Masumi Hayashi meracuni kari Wakayama dengan arsenik pada 1998 sebelum digantung Jepang ...\"",
+   "expectedFile": "footage/masumi-hayashi-wakayama/prolog.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · FESTIVAL BERUBAH MUSIBAH — Kari musim panas.",
+   "description": "Footage bab: Kari musim panas. (25 Juli 1998). Narasi: Festival musim panas Wakayama menyajikan kari daging sapi kepada ratusan warga setempat malam itu. Dalam hitungan jam puluhan pemakan kari itu jatuh sakit kerac...",
+   "expectedFile": "footage/masumi-hayashi-wakayama/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ARSENIK DALAM KARI — Sumber teridentifikasi.",
+   "description": "Footage bab: Sumber teridentifikasi. (Penyidikan dimulai). Narasi: Penyidik menemukan arsenik dalam sisa kari festival dan dalam tubuh para korban yang meninggal itu. Jejak peracunan mengarah pada Masumi Hayashi yang mengolah k...",
+   "expectedFile": "footage/masumi-hayashi-wakayama/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI 2002 — Empat dakwaan terbukti.",
+   "description": "Footage bab: Empat dakwaan terbukti. (Pengadilan Jepang). Narasi: Pengadilan Jepang memvonis Hayashi bersalah atas empat pembunuhan peracunan itu pada 2002. Hukuman mati dijatuhkan kepadanya menurut putusan pengadilan distrik ...",
+   "expectedFile": "footage/masumi-hayashi-wakayama/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG 2008 — Eksekusi dilaksanakan.",
+   "description": "Footage bab: Eksekusi dilaksanakan. (28 Juli 2008). Narasi: Masumi Hayashi dieksekusi gantung oleh negara Jepang pada Juli 2008. Ia berusia 61 tahun setelah satu dekade menjalani proses hukuman matinya. Peracunan kari Wa...",
+   "expectedFile": "footage/masumi-hayashi-wakayama/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Empat vonis dari satu pot kari.",
+   "description": "Footage penutup jawaban: Pengadilan Jepang memvonis empat pembunuhan peracunan pada 2002. Eksekusi 2008 menutup proses banding sepuluh tahunnya....",
+   "expectedFile": "footage/masumi-hayashi-wakayama/vonis.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Festival yang tak terlupakan Jepang.",
+   "description": "Footage sesudahnya: Kari beracun Wakayama mengubah keamanan pangan festival Jepang selamanya. Empat nama korban tetap menjadi pusat moral berkasnya....",
+   "expectedFile": "footage/masumi-hayashi-wakayama/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/masumi-hayashi-wakayama/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

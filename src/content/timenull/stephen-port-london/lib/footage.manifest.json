@@ -1,0 +1,79 @@
+{
+ "slug": "stephen-port-london",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"4 pria lewat aplikasi kencan. Stephen Port membunuh empat pria London yang ia temui dari Grindr antara 2014 dan 2015....\"",
+   "expectedFile": "footage/stephen-port-london/prolog.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · EMPAT PRIA 2014–2015 — Lewat aplikasi kencan.",
+   "description": "Footage bab: Lewat aplikasi kencan. (Barking London). Narasi: Empat pria meninggal satu per satu setelah bertemu Stephen Port melalui aplikasi kencan Grindr di Barking. Kematian-kematian itu awalnya tampak sebagai overdosi...",
+   "expectedFile": "footage/stephen-port-london/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP DAN DISIDANG — Bukti rumah dan telepon.",
+   "description": "Footage bab: Bukti rumah dan telepon. (2015–2016). Narasi: Penangkapan Port pada 2015 membuka penyidikan atas rumah dan telepon genggamnya di Barking. Persidangannya atas keempat pembunuhan itu digelar pada 2016 dengan ...",
+   "expectedFile": "footage/stephen-port-london/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEumur HIDUP TANPA BEBAS — Whole life order.",
+   "description": "Footage bab: Whole life order. (Vonis November 2016). Narasi: Pada November 2016 pengadilan Inggris menjatuhkan whole life order kepada Port atas keempat pembunuhan itu. Whole life order berarti penjara seumur hidup tanpa ...",
+   "expectedFile": "footage/stephen-port-london/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · INKUISI MENGKRITIK POLISI — Kegagalan terhubung.",
+   "description": "Footage bab: Kegagalan terhubung. (Pemeriksaan 2021). Narasi: Inkuisi kematian para korban pada 2021 mengkritik keras kegagalan polisi menghubungkan kematian-kematian itu sejak awal. Keluarga korban menyatakan kritik itu s...",
+   "expectedFile": "footage/stephen-port-london/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 4 vonis tanpa satu hari bebas.",
+   "description": "Footage penutup jawaban: Pengadilan Inggris memvonis empat pembunuhan dengan whole life order pada 2016. Inkuisi 2021 mengkritik kegagalan polisi menghubungkan kemat...",
+   "expectedFile": "footage/stephen-port-london/vonis.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Barking mengingat empat nama itu.",
+   "description": "Footage sesudahnya: Kasus Port mengubah cara kepolisian London menangani kematian yang tampak terpisah sesamanya. Empat pria itu kini tercatat namanya dalam ber...",
+   "expectedFile": "footage/stephen-port-london/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/stephen-port-london/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

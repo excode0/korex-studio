@@ -1,0 +1,226 @@
+{
+ "slug": "juana-barraza-meksiko",
+ "channel": "timenull",
+ "title": "Juana Barraza — La Mataviejitas Pembunuh Lansia Meksiko",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "16 vonis untuk perempuan lansia. Juana Barraza membunuh perempuan lansia Mexico City — pengadilan Meksiko memvonis 16 pembunuhan pada 2006.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENYAMAR JADI PETUGAS — Pintu rumah dipercaya.",
+   "dateLabel": "Mexico City",
+   "brief": "Barraza mendatangi rumah perempuan lansia dengan menyamar sebagai pegawai layanan resmi. Korban yang membukakan pintu kemudian dipukul hingga tewas di dalam rumahnya. Pola penyamaran itulah yang melindunginya bertahun-tahun dari kecurigaan ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RANGKAIAN LANSIA HILANG — Kematian terhubung perlahan.",
+   "dateLabel": "Hingga 2006",
+   "brief": "Kematian-kematian lansia dengan luka kepala serupa mulai terhubung sebagai satu pola. Penyidik menelusuri pola waktu dan modus yang konsisten antar korban. Jejak itulah yang mengarah pada penangkapan Barraza pada Januari 2006.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 2006 — 16 dakwaan dibuktikan.",
+   "dateLabel": "Januari 2006",
+   "brief": "Barraza ditangkap pada Januari 2006 dan didakwa atas rangkaian pembunuhan lansia itu. Pengadilan Meksiko kemudian memvonisnya atas 16 pembunuhan. Total hukumannya sekitar 759 tahun menurut sistem pemidanaan Meksiko saat itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DUGAAN LEBIH BANYAK — Belum terhubung vonis.",
+   "dateLabel": "Penyidikan lanjutan",
+   "brief": "Penyidik menduga jumlah korbannya melampaui 16 vonis yang terbukti di pengadilan. Kematian-kematian serupa lain tetap berstatus dugaan tanpa putusan pengadilan. Publik Meksiko mengenalnya sebagai La Mataviejitas hingga kini.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 16 vonis, 759 tahun.",
+   "dateLabel": "Mexico City 2006",
+   "brief": "Pengadilan Meksiko membuktikan 16 pembunuhan lansia pada 2006. Dugaan korban lain tetap terpisah dari vonisnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ketukan pintu yang diingat kota.",
+   "dateLabel": "Mexico City",
+   "brief": "Kasus Barraza mengubah kewaspadaan lansia Mexico City terhadap orang tak dikenal. Vonis 2006 tetap menjadi penanda utamanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Juana Barraza Samperio",
+   "caption": "Terpidana 16 pembunuhan lansia Mexico City yang divonis 2006.",
+   "role": "759 TAHUN · 2006",
+   "wikiTitle": "Juana Barraza",
+   "sourceUrl": "https://www.goodto.com/entertainment/where-is-juana-barraza-now",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/68LAQwGFRqZLFpQrPUQ3Uh.jpg",
+   "pageTitle": "Where is Juana Barraza now? The Lady of Silence: The Mataviejitas Murders on Netflix GoodtoKnow",
+   "credit": "www.goodto.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/juana-barraza-samperio",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/juana-barraza-samperio.jpg",
+   "searchQuery": "Juana Barraza barraza"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Perempuan lansia Mexico City",
+   "caption": "Kelompok korban rentan yang menjadi target Barraza menyamar sebagai petugas.",
+   "role": "KORBAN LANSIA",
+   "wikiTitle": "Juana Barraza",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=MxtRszBL1MA",
+   "imageUrl": "https://i.ytimg.com/vi/MxtRszBL1MA/maxresdefault.jpg",
+   "pageTitle": "Juana Barraza // La mataviejitas ð² ð½ (19-1-21) - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perempuan-lansia-mexico-city",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perempuan-lansia-mexico-city.jpg",
+   "searchQuery": "Juana Barraza barraza"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Mexico City",
+   "caption": "Ibu kota tempat Barraza memburu korban lansianya selama bertahun-tahun sebelum 2006.",
+   "role": null,
+   "wikiTitle": "Mexico City",
+   "sourceUrl": "https://www.inmexico.com/mexico-city/top-5-museums-to-visit-in-mexico-city/",
+   "imageUrl": "https://images.inmexico.com/2022/04/Palacio_de_Bellas_Artes.jpeg",
+   "pageTitle": "Top 5 Museums to Visit in Mexico City - InMexico",
+   "credit": "www.inmexico.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mexico-city.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg?width=1400",
+   "existingFile": "photos/mexico-city.jpg",
+   "sizeBytes": 847030,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mexico-city.jpg",
+   "searchQuery": "Mexico City barraza"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Putusan 2006",
+   "caption": "Vonis 16 pembunuhan dengan total hukuman sekitar 759 tahun.",
+   "role": null,
+   "wikiTitle": "Juana Barraza",
+   "sourceUrl": "https://biographs.org/juana-barraza",
+   "imageUrl": "https://biographs.org/images/4/4822/juana-barraza-2.jpg",
+   "pageTitle": "Juana Barraza biography. Mexican professional wrestler and serial killer",
+   "credit": "biographs.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/putusan-2006",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/putusan-2006.webp",
+   "searchQuery": "Juana Barraza barraza"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

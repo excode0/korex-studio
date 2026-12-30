@@ -1,0 +1,79 @@
+{
+ "slug": "fritz-haarmann-hanover",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"24 vonis di Hannover. Fritz Haarmann membunuh pemuda-pemuda Hannover antara 1918 dan 1924 — pengadilan Jerman memenggaln...\"",
+   "expectedFile": "footage/fritz-haarmann-hanover/prolog.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERBURU DI STASIUN — Janji pekerjaan palsu.",
+   "description": "Footage bab: Janji pekerjaan palsu. (1918–1924). Narasi: Haarmann memikat pemuda dari stasiun Hannover dengan tawaran pekerjaan dan tempat tinggal. Korban-korbannya adalah remaja dan pemuda tunawisma yang rentan dan t...",
+   "expectedFile": "footage/fritz-haarmann-hanover/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIGELEDAH 1924 — Sisa korban ditemukan.",
+   "description": "Footage bab: Sisa korban ditemukan. (Rumah Haarmann). Narasi: Penggeledahan polisi atas rumah Haarmann pada 1924 menemukan sisa-sisa manusia korban-korbannya. Penemuan itu membuka rangkaian pembunuhan bertahun-tahun di Han...",
+   "expectedFile": "footage/fritz-haarmann-hanover/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 24 VONIS MATI — Pengadilan memvonis.",
+   "description": "Footage bab: Pengadilan memvonis. (Januari 1925). Narasi: Pada Januari 1925 pengadilan Jerman memvonis Haarmann atas 24 dakwaan pembunuhan. Hukuman mati dijatuhkan atas rangkaian vonis tersebut. Jumlah dakwaannya menja...",
+   "expectedFile": "footage/fritz-haarmann-hanover/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIPENGGAL 1925 — Eksekusi Hannover.",
+   "description": "Footage bab: Eksekusi Hannover. (15 April 1925). Narasi: Fritz Haarmann dipenggal pada 15 April 1925. Ia berusia 45 tahun setelah enam tahun rangkaian pembunuhannya. Kasusnya menjadi rujukan kriminologi awal tentang p...",
+   "expectedFile": "footage/fritz-haarmann-hanover/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 24 vonis dari satu rumah.",
+   "description": "Footage penutup jawaban: Pengadilan Jerman membuktikan 24 pembunuhan pada 1925. Eksekusi penggal menutup rangkaian Hannover itu....",
+   "expectedFile": "footage/fritz-haarmann-hanover/vonis.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hannover Weimar tak melupakannya.",
+   "description": "Footage sesudahnya: Stasiun kereta Hannover mengingat pola pemikatannya dalam sejarah kriminal Jerman. Vonis 24 menjadi penanda abadi kasusnya....",
+   "expectedFile": "footage/fritz-haarmann-hanover/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/fritz-haarmann-hanover/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

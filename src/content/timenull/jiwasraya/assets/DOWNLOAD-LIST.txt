@@ -1,0 +1,59 @@
+DOWNLOAD LIST — jiwasraya (channel timenull)
+Judul: Jiwasraya — Tabungan Pensiunan yang Dihisap Pasar Saham
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Heru Hidayat (fraudster), Benny Tjokrosaputro, Jiwasraya, Corruption Court (Indonesia), Jiwasraya
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Uang pensiunan-buruh negara diputar ke saham gorengan. Ketika pasar jatuh, Rp 16,8 triliun ikut jatuh — dan nama-nama di baliknya dihukum se
+     Isi narasi:  Jiwasraya — Tabungan Pensiunan yang Dihisap Pasar Saham
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dana pensiun jadi saham.
+     Isi narasi:  Mulai 2008, Jiwasraya menempatkan dana nasabah pada saham-saham kecil melalui manajer terkait. Return yang dijanjikan tinggi; risiko tidak dibuka ke nasabah. Sa
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Klaim berhenti dibayar.
+     Isi narasi:  2018: Jiwasraya gagal membayar klaim dan manfaat polis yang jatuh tempo. Nasabah pensiunan guru & buruh menunggu tanpa kepastian. Negara mulai menghitung lubang
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Heru & Benny dihukum tertinggi.
+     Isi narasi:  Pengadilan Tipikor memvonis Heru Hidayat dan Benny Tjokrosaputro seumur hidup. Mahkamah Agung menguatkan vonis itu di kasasi. Eks-direksi Jiwasraya menyusul dih
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Negara menambal.
+     Isi narasi:  Pemerintah menyuntik modal lewat holding IFG dan merestrukturisasi polis nasabah. Nasabah menerima sebagian haknya lewat skema baru. Lubang Rp 16,8 triliun teta
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Seumur hidup untuk dua nama.
+     Isi narasi:  Heru Hidayat divonis seumur hidup oleh PN Tipikor (2020), dikuatkan kasasi MA. Benny Tjokrosaputro juga divonis seumur hidup dalam perkara terkait. Mantan direk
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pensiunan menunggu.
+     Isi narasi:  Restrukturisasi IFG membayar sebagian hak nasabah lewat polis baru. OJK memperketat pengawasan asuransi BUMN pasca-Jiwasraya & Asabri. Nama ‘Jiwasraya’ kini men
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

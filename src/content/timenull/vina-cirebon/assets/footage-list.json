@@ -1,0 +1,315 @@
+{
+ "slug": "vina-cirebon",
+ "channel": "timenull",
+ "title": "Vina Cirebon — Delapan Terpidana, Satu Nama Diburu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 9,
+  "slotsWithVideoFile": 0,
+  "photosListed": 8,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dua anak muda ditemukan tewas di jalan Cirebon. Negara menghukum delapan nama. Satu nama lagi membantah dari balik jeruji.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JALAN ITU — Dua jasad ditemukan.",
+   "dateLabel": "27 Agustus 2016 · dini hari",
+   "brief": "27 Agustus 2016, warga menemukan Vina dan Eky tewas di Jalan Perjuangan, Cirebon. Polisi bergerak cepat: motif yang diumumkan adalah geng motor. Dalam hitungan jam, nama-nama tersangka mulai beredar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PENANGKAPAN — Delapan nama diamankan.",
+   "dateLabel": "September 2016",
+   "brief": "Delapan orang diamankan dan ditetapkan tersangka. Berita-berita awal menyebut pembunuhan disertai kekerasan seksual. Sebagian terdakwa kemudian mencabut pengakuan dan mengaku dipaksa — klaim yang hingga kini diperdebatkan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS — Seumur hidup.",
+   "dateLabel": "September 2017",
+   "brief": "Pengadilan Negeri Cirebon memvonis tujuh terdakwa dewasa seumur hidup dan satu anak 8 tahun. Banding dan kasasi menguatkan vonis itu: delapan nama inkrah. Di luar ruang sidang, keluarga korban kedua kubu terus menuntut kebenaran.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NAMA BARU — DPO yang lama hilang muncul.",
+   "dateLabel": "Mei 2024",
+   "brief": "Mei 2024, Polda Jabar menangkap Pegi Setiawan — nama yang disebut lama masuk daftar pencarian. Keluarga Pegi menyatakan ia tidak terlibat dan berada di Bandung saat kejadian. Penetapan tersangkanya langsung digugat ke praperadilan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · PRAPERADILAN — Tersangka dibebaskan.",
+   "dateLabel": "Juli 2024",
+   "brief": "Hakim praperadilan PN Bandung menyatakan penetapan tersangka Pegi tidak sah secara prosedural. Pegi bebas. Ia membantah pernah menjadi anggota geng motor maupun pelaku. Status hukumnya bukan terpidana — ia adalah warga yang dibebaskan penga",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-6",
+   "title": "BAB · MASIH BERDEBAT — Dua kebenaran bertabrakan.",
+   "dateLabel": "2024 – 2025",
+   "brief": "Keluarga Vina dan sebagian penyidik mempertahankan vonis 2017. Komisi III & aktivis menuntut audit bukti: visum, BAP, dan DPO yang hilang dari berkas. Hingga kini perdebatan itu belum ditutup putusan baru.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-6.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-6.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Delapan inkrah. Satu bebas prosedural.",
+   "dateLabel": "",
+   "brief": "Vonis seumur hidup 2017 terhadap tujuh terdakwa dewasa (dan satu anak) berkekuatan hukum tetap. Pegi Setiawan bukan terpidana: penetapan tersangkanya dibatalkan hakim praperadilan pada 2024. Perkara ini adalah contoh paling nyata perbedaan ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Belum ada kata akhir.",
+   "dateLabel": "",
+   "brief": "Keluarga dua korban tetap menuntut kepastian siapa pelaku sesungguhnya. Film dan dokumenter (2024) menghidupkan kembali perdebatan nasional soal bukti. Prinsipnya satu: siapa pun yang belum divonis inkrah berhak atas praduga tak bersalah.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Vina Dewi Arsita",
+   "caption": "Remaja 16 tahun asal Cirebon, korban kasus 2016.",
+   "role": "KORBAN",
+   "wikiTitle": "Vina Cirebon case",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vina_Cirebon_case",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/vina-dewi-arsita",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Muhammad Rizky Rudiana (Eky)",
+   "caption": "Pasangan Vina, 16 tahun, ditemukan bersama di lokasi yang sama.",
+   "role": "KORBAN",
+   "wikiTitle": "Vina Cirebon case",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vina_Cirebon_case",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/muhammad-rizky-rudiana-eky",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Delapan terpidana (2017)",
+   "caption": "Tujuh dewasa divonis seumur hidup; satu anak. Vonis berkekuatan hukum tetap.",
+   "role": "TERPIDANA INKRAH",
+   "wikiTitle": "Vina Cirebon case",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vina_Cirebon_case",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/delapan-terpidana-2017",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pegi Setiawan",
+   "caption": "Dinyatakan bebas setelah praperadilan 2024 memenangkan gugatannya atas penetapan tersangka.",
+   "role": "MANTAN TERSANGKA · BEBAS VIA PRAPERADILAN",
+   "wikiTitle": "Pegi Setiawan",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pegi_Setiawan",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/pegi-setiawan",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jalan Perjuangan, Cirebon",
+   "caption": "Lokasi penemuan jasad Vina & Eky, 27 Agustus 2016.",
+   "role": null,
+   "wikiTitle": "Cirebon",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASanctuary_of_Ong_Tien.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Ong_Tien.jpg",
+   "pageTitle": "File:Sanctuary of Ong Tien.jpg",
+   "credit": "Cahyo Ramadhani",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/jalan-perjuangan-cirebon.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanctuary_of_Ong_Tien.jpg?width=1400",
+   "existingFile": "photos/jalan-perjuangan-cirebon.jpg",
+   "sizeBytes": 619280
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pengadilan Negeri Cirebon",
+   "caption": "Tempat sidang para terdakwa 2017 & praperadilan Pegi 2024.",
+   "role": null,
+   "wikiTitle": "Cirebon",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASanctuary_of_Ong_Tien.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Ong_Tien.jpg",
+   "pageTitle": "File:Sanctuary of Ong Tien.jpg",
+   "credit": "Cahyo Ramadhani",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/pengadilan-negeri-cirebon.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanctuary_of_Ong_Tien.jpg?width=1400",
+   "existingFile": "photos/pengadilan-negeri-cirebon.jpg",
+   "sizeBytes": 619280
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Visum et repertum",
+   "caption": "Bukti medis yang menjadi tulang punggung dakwaan awal.",
+   "role": null,
+   "wikiTitle": "Vina Cirebon case",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vina_Cirebon_case",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/visum-et-repertum",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Putusan praperadilan Pegi (2024)",
+   "caption": "Menyatakan penetapan tersangka Pegi tidak sah secara prosedural.",
+   "role": null,
+   "wikiTitle": "Pegi Setiawan",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pegi_Setiawan",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/putusan-praperadilan-pegi-2024",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

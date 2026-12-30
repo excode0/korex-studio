@@ -1,0 +1,292 @@
+{
+ "slug": "zodiac-killer",
+ "channel": "timenull",
+ "title": "Zodiac — Surat yang Tak Pernah Tertangkap",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 9,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 5,
+  "existingPhotoFiles": 5,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "‘Ini Zodiac Berbicara.’ Surat-surat itu meneror California sepanjang 1969 — dan pembunuhnya tak pernah ditemukan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KORBAN PERTAMA — Lake Herman Road.",
+   "dateLabel": "20 Desember 1968",
+   "brief": "20 Desember 1968, David Faraday (17) dan Betty Lou Jensen (16) ditembak di mobil di Lake Herman Road. Media menyebut serangan misterius pertama di wilayah itu. Setengah tahun kemudian, surat pertama tiba.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SURAT PERTAMA — ‘Ini Zodiac Berbicara’.",
+   "dateLabel": "4 Juli 1969",
+   "brief": "Juli 1969, tiga surat kabar menerima surat bertanda tangan misterius: assassin menyebut dirinya ‘Zodiac’. Ia mengklaim membunuh pasangan lain di Blue Rock Springs (Darlene Ferrin tewas, Mike Mageau selamat). Surat-surat itu disertai sandi y",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DANAU BERRYESSA — Dua dipotong, satu selamat.",
+   "dateLabel": "September 1969",
+   "brief": "27 September 1969, Bryan Hartnell & Cecelia Shepard diserang di Lake Berryessa; Hartnell selamat, Shepard tewas dua hari kemudian. Pelaku memakai tudung dengan lambang lingkar-silang di dada. Untuk pertama kali, kru kabar menyebutnya pembun",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · STINE — Korban terakhir terkonfirmasi.",
+   "dateLabel": "11 Oktober 1969",
+   "brief": "11 Oktober 1969, sopir taksi Paul Stine ditembak di Washington Street, San Francisco. Saksi terakhir melihat pelaku meninggalkan taksi dengan santai. Itulah serangan Zodiac terakhir yang terkonfirmasi polisi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-5",
+   "title": "BAB · 340 TERPECAHKAN — Amatir memenangkan.",
+   "dateLabel": "2020",
+   "brief": "Desember 2020, tim pemecah amatir (David Oranchak dkk.) mengumumkan sandi 340 terpecahkan setelah 51 tahun. Isinya tidak menyebut nama — hanya ejekan dingin penulisnya. Sandi 13 & 32 milik Zodiac hingga kini belum terpecahkan menurut FBI.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-5.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-5.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-6",
+   "title": "BAB · BELUM TERTANGKAP — Nama yang hilang.",
+   "dateLabel": "Hingga kini",
+   "brief": "Arthur Leigh Allen, tersangka historis utama, tidak pernah didakwa dan wafat 1992. Tes DNA modern tidak mengonfirmasi identitas lain siapa pun di pengadilan. Zodiac resmi adalah kasus belum terpecahkan — hingga ada nama yang dibuktikan huku",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-6.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-6.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tidak ada vonis. Tidak ada nama resmi.",
+   "dateLabel": "",
+   "brief": "Zodiac tidak pernah ditangkap, diadili, atau diidentifikasi secara hukum siapa pun. Arthur Leigh Allen adalah tersangka historis yang tidak pernah didakwa. Lima korban tewas terkonfirmasi; klaim korban Zodiac yang lebih banyak tidak terveri",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sandi yang menunggu.",
+   "dateLabel": "",
+   "brief": "FBI masih menerima petunjuk Zodiac dan mengarsipkan sandi 13 & 32 sebagai belum terpecahkan. Keluarga korban menolak mitos: jurnalisme kini menyebut nama korban sebelum julukan pembunuh. 340 terpecahkan oleh amatir — pelajaran bahwa kasus d",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Arthur Leigh Allen",
+   "caption": "Subjek utama penyelidikan; wafat 1992 tanpa dakwaan.",
+   "role": "TERSANGKA HISTORIS · TIDAK DIDAKWA",
+   "wikiTitle": "Arthur Leigh Allen",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArthur_Leigh_Allen_Driver%27s_License_%28cropped%29.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Arthur_Leigh_Allen_Driver%27s_License_(cropped).jpg",
+   "pageTitle": "File:Arthur Leigh Allen Driver's License (cropped).jpg",
+   "credit": "State of California",
+   "license": "Public domain",
+   "targetPath": "photos/arthur-leigh-allen.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Leigh_Allen_Driver's_License_(cropped).jpg?width=1400",
+   "existingFile": "photos/arthur-leigh-allen.jpg",
+   "sizeBytes": 30449
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Korban terkonfirmasi (5 tewas)",
+   "caption": "David Faraday, Betty Lou Jensen, Darlene Ferrin, Bryan Hartnell (selamat), Paul Stine, Cecelia Shepard, Mike Mageau (selamat).",
+   "role": "KORBAN RESMI",
+   "wikiTitle": "Zodiac Killer",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZodiac-Killer.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Zodiac-Killer.jpg",
+   "pageTitle": "File:Zodiac-Killer.jpg",
+   "credit": "San Francisco Police Department",
+   "license": "Public domain",
+   "targetPath": "photos/korban-terkonfirmasi-5-tewas.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-Killer.jpg?width=1400",
+   "existingFile": "photos/korban-terkonfirmasi-5-tewas.jpg",
+   "sizeBytes": 29933
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Lake Herman Road, Benicia",
+   "caption": "TKP korban pertama, 20 Desember 1968.",
+   "role": null,
+   "wikiTitle": "Lake Herman Road",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Herman_Road",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/lake-herman-road-benicia",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Washington Street, San Francisco",
+   "caption": "TKP Paul Stine, 11 Oktober 1969 — terakhir terkonfirmasi.",
+   "role": null,
+   "wikiTitle": "Pacific Heights, San Francisco",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFillmore_Street%2C_between_Broadway_and_Vallejo%2C_looking_North%2C_San_Francisco.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Fillmore_Street,_between_Broadway_and_Vallejo,_looking_North,_San_Francisco.jpg",
+   "pageTitle": "File:Fillmore Street, between Broadway and Vallejo, looking North, San Francisco.jpg",
+   "credit": "Pavel Špindler",
+   "license": "CC BY 3.0",
+   "targetPath": "photos/washington-street-san-francisco.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Fillmore_Street,_between_Broadway_and_Vallejo,_looking_North,_San_Francisco.jpg?width=1400",
+   "existingFile": "photos/washington-street-san-francisco.jpg",
+   "sizeBytes": 601846
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sandi 408 & 340",
+   "caption": "Dua sandi Zodiac; 340 terpecahkan 2020 oleh pemecah amatir.",
+   "role": null,
+   "wikiTitle": "Zodiac Killer",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZodiac-Killer.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Zodiac-Killer.jpg",
+   "pageTitle": "File:Zodiac-Killer.jpg",
+   "credit": "San Francisco Police Department",
+   "license": "Public domain",
+   "targetPath": "photos/sandi-408-340.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-Killer.jpg?width=1400",
+   "existingFile": "photos/sandi-408-340.jpg",
+   "sizeBytes": 29933
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sandi 13 & 32 (belum terpecahkan)",
+   "caption": "Masih belum terpecahkan menurut FBI hingga kini.",
+   "role": null,
+   "wikiTitle": "Zodiac Killer",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZodiac-Killer.jpg",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Zodiac-Killer.jpg",
+   "pageTitle": "File:Zodiac-Killer.jpg",
+   "credit": "San Francisco Police Department",
+   "license": "Public domain",
+   "targetPath": "photos/sandi-13-32-belum-terpecahkan.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-Killer.jpg?width=1400",
+   "existingFile": "photos/sandi-13-32-belum-terpecahkan.jpg",
+   "sizeBytes": 29933
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

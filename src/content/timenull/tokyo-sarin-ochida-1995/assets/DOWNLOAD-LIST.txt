@@ -1,0 +1,64 @@
+DOWNLOAD LIST — tokyo-sarin-ochida-1995 (channel timenull)
+Judul: Tokyo Sarin — Gas Saraf di Kereta Bawah Tanah
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Shoko Asahara, Tokyo subway sarin attack, Tokyo Metro, Tokyo Detention Center, Tokyo Sarin
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pagi 20 Maret 1995, kantong plastik berisi cairan bening ditusuk payung di lima kereta Tokyo. Penumpang mulai sesak napas dalam perjalanan k
+     Isi narasi:  Tokyo Sarin — Gas Saraf di Kereta Bawah Tanah
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lima tusukan, lima kereta.
+     Isi narasi:  Pagi 20 Maret 1995, anggota Aum Shinrikyo menaiki lima kereta Tokyo Metro pada jam sibuk. Mereka menusuk kantong plastik berisi sarin di lantai kereta dan kabur
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Korban berjatuhan.
+     Isi narasi:  13 orang tewas pada hari serangan (12 saat itu, 1 kemudian); ribuan lainnya mencari perawatan rumah sakit. Pemerintah Jepang menyebutnya serangan kimia terbesar
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Guru sekte di dalam dinding.
+     Isi narasi:  Mei 1995 Shoko Asahara ditemukan bersembunyi di plafon markas Aum dan ditangkap. Ia didakwa memimpin serangan sarin dan pembunuhan lain termasuk Matsumoto (1994
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tujuh dieksekusi sehari.
+     Isi narasi:  6 Juli 2018 Asahara dan enam eksekutif senior Aum dieksekusi di penjara Tokyo & daerah lain. Jepang mengakhiri bab hukuman mati Aum setelah 23 tahun proses huku
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Stasiun yang mengingat.
+     Isi narasi:  Stasiun Kasumigaseki & jalur kereta yang diserang kini memasang penanda peringatan kecil. Setiap 20 Maret keluarga korban berziarah ke stasiun-stasiun itu. Jepa
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Asahara & senior Aum dieksekusi (2018).
+     Isi narasi:  Pemimpin Aum Shoko Asahara divonis mati atas serangan sarin Tokyo dan dieksekusi 6 Juli 2018. Enam pengikut senior dieksekusi pada hari yang sama di penjara-pen
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 23 tahun menutup bab Aum.
+     Isi narasi:  Jepang merevisi undang-undang pengawasan organisasi keagamaan pasca-Aum. Keluarga korban menolak narasi kemenangan eksekusi — mereka menuntut reformasi pencegah
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

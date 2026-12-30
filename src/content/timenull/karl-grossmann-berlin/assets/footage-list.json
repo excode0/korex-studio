@@ -1,0 +1,220 @@
+{
+ "slug": "karl-grossmann-berlin",
+ "channel": "timenull",
+ "title": "Karl Grossmann — Pembunuh Berlin yang Bunuh Diri Sebelum Eksekusi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "3 perempuan Berlin 1921. Karl Grossmann membunuh perempuan-perempuan Berlin sebelum bunuh diri di penjaranya pada 1922.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BERLIN PASCA-PERANG — Perempuan rentan hilang.",
+   "dateLabel": "1921 kejahatan",
+   "brief": "Perempuan-perempuan rentan mulai hilang di Berlin yang kacau pasca-Perang Dunia I pada 1921 itu. Penyidik mengaitkan hilangnya perempuan-perempuan itu pada Großmann yang dikenal memikat mereka ke apartemennya. Apartemen Gesundbrunnen-nya me",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BAU MEMBUKA APARTEMEN — Polisi menggeledah.",
+   "dateLabel": "Agustus 1921",
+   "brief": "Tetangga-tetangga melaporkan bau menyengat yang luar biasa dari apartemen Großmann pada Agustus 1921. Penggeledahan polisi menemukan potongan-potongan tubuh manusia di dalam apartemen tersebut. Penemuan itulah yang mengarah pada penangkapan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS MATI DIJATUHKAN — Tiga dakwaan terbukti.",
+   "dateLabel": "Pengadilan Berlin 1922",
+   "brief": "Pengadilan Berlin memvonis Großmann hukuman mati atas tiga pembunuhan perempuan yang terbukti terhadapnya. Vonis mati itu dijatuhkan menurut putusan pengadilan Berlin pada 1922 tersebut. Eksekusinya dijadwalkan segera sesudah vonis mati ter",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BUNUH DIRI SEBELUM EKSEKUSI — Malam terakhirnya.",
+   "dateLabel": "Plötzensee 1922",
+   "brief": "Karl Großmann menggantung dirinya di sel penjara Plötzensee pada malam sebelum eksekusinya dilaksanakan. Ia berusia 58 tahun setelah vonis mati atas tiga pembunuhan perempuannya itu dijatuhkan. Kasusnya tetap menjadi salah satu pembunuhan b",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 3 vonis mati tanpa eksekusi negara.",
+   "dateLabel": "Berlin 1922",
+   "brief": "Pengadilan Berlin memvonis tiga pembunuhan perempuan pada 1922 dengan hukuman mati. Bunuh diri di Plötzensee mencegah pelaksanaan eksekusi negara atasnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gesundbrunnen mengingat baunya.",
+   "dateLabel": "Berlin",
+   "brief": "Penemuan apartemen Großmann pada 1921 menjadi salah satu penyidikan paling mengerikan Berlin Weimar. Tiga perempuan itu kini tercatat namanya dalam arsip pengadilan Berlin.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Karl Grossmann",
+   "caption": "Pembunuh Berlin tiga perempuan 1921 yang bunuh diri di penjara sebelum eksekusinya pada 1922.",
+   "role": "BUNUH DIRI 1922",
+   "wikiTitle": "Karl Großmann",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Gro%C3%9Fmann",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/karl-grossmann",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Apartemen Gesundbrunnen",
+   "caption": "Apartemen Berlin tempat polisi menemukan sisa tubuh korbannya pada Agustus 1921 karena bau menyengat.",
+   "role": "TOKOH/KONTEKS",
+   "wikiTitle": "Karl Großmann",
+   "sourceUrl": "https://kulturmeister.com/notorious-serial-killers-en/karl-grossmann/?lang=en",
+   "imageUrl": "https://kulturmeister.com/wp-content/uploads/2020/01/F4-karlGrossmann-1024x772.jpg",
+   "pageTitle": "playing card F4: Karl GroÃmann (* 1863 - * 1922) - Kulturmeister Kartenspiele",
+   "credit": "kulturmeister.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/apartemen-gesundbrunnen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/apartemen-gesundbrunnen.jpg",
+   "searchQuery": "Karl Großmann mann"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Berlin, Jerman",
+   "caption": "Ibu kota Weimar tempat Großmann membunuh tiga perempuan korbannya pada 1921 di apartemennya.",
+   "role": null,
+   "wikiTitle": "Berlin",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Berlin",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
+   "pageTitle": "File:Museumsinsel Berlin Juli 2021 1 (cropped) b.jpg",
+   "credit": "File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg : Kasa Fue derivative work: Georgfotoart",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/berlin-jerman.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg?width=1400",
+   "existingFile": "photos/berlin-jerman.jpg",
+   "sizeBytes": 959360
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penemuan apartemen 1921",
+   "caption": "Penggeledahan polisi atas apartemen Großmann yang menemukan sisa-sisa tubuh manusia di dalamnya.",
+   "role": null,
+   "wikiTitle": "Karl Großmann",
+   "sourceUrl": "https://en.wikipedia.org/wiki/File:Karl_Gro%C3%9Fmann_and_signature.jpg",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Karl_Gro%C3%9Fmann_and_signature.jpg",
+   "pageTitle": "File:Karl GroÃmann and signature.jpg - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penemuan-apartemen-1921",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penemuan-apartemen-1921.jpg",
+   "searchQuery": "Karl Großmann mann"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

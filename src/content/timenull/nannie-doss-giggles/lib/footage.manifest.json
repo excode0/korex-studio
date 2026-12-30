@@ -1,0 +1,79 @@
+{
+ "slug": "nannie-doss-giggles",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"11 korban diakui. Nannie Doss membunuh keluarga dan suami-suaminya selama puluhan tahun — Oklahoma mengeksekusinya pada ...\"",
+   "expectedFile": "footage/nannie-doss-giggles/prolog.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PULUHAN TAHUN KERACUNAN — Keluarga yang mati berurutan.",
+   "description": "Footage bab: Keluarga yang mati berurutan. (1920-an–1953). Narasi: Suami, anak-anak, ibu, dan kerabat Doss meninggal berurutan selama puluhan tahun. Kematian-kematian itu awalnya diterima sebagai sebab alami oleh komunitasnya. ...",
+   "expectedFile": "footage/nannie-doss-giggles/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · OTOSI MEMBUKA — Suami terakhir diperiksa.",
+   "description": "Footage bab: Suami terakhir diperiksa. (Oktober 1953). Narasi: Kematian suami Doss pada 1953 memicu otopsi yang menemukan arsenik. Hasil itu mengarah pada penangkapannya pada Oktober 1953. Ia kemudian mengaku atas rangkaian...",
+   "expectedFile": "footage/nannie-doss-giggles/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU 11 KORBAN — Empat suami di antaranya.",
+   "description": "Footage bab: Empat suami di antaranya. (Pengakuan di penjara). Narasi: Dalam pengakuannya Doss menyebut 11 korban termasuk empat suaminya. Pengadilan hanya mengadili pembunuhan suami terakhirnya secara penuh. Vonis mati dijatuhkan ...",
+   "expectedFile": "footage/nannie-doss-giggles/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EKSEKUSI 1954 — Kursi listrik Oklahoma.",
+   "description": "Footage bab: Kursi listrik Oklahoma. (2 Juni 1954). Narasi: Nannie Doss dieksekusi pada 2 Juni 1954. Ia menjadi perempuan pertama yang dieksekusi di negara bagian Oklahoma. Kasusnya menjadi rujukan klasik kejahatan perac...",
+   "expectedFile": "footage/nannie-doss-giggles/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 11 pengakuan, 1 eksekusi.",
+   "description": "Footage penutup jawaban: Pengadilan menghukum mati Doss atas pembunuhan suami terakhirnya. Oklahoma mengeksekusinya pada 1954 — perempuan pertama di kursi listrik ne...",
+   "expectedFile": "footage/nannie-doss-giggles/vonis.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Julukan Giggles melekat.",
+   "description": "Footage sesudahnya: Media menjulukinya Giggling Granny karena ia tersenyum di pengadilan dan penjara. Berkas peracunannya kini menjadi studi klasik kriminologi ...",
+   "expectedFile": "footage/nannie-doss-giggles/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/nannie-doss-giggles/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

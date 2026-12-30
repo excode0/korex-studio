@@ -1,0 +1,79 @@
+{
+ "slug": "marcel-petiot-paris",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"26 vonis di Paris perang. Marcel Petiot membunuh orang-orang yang dijanjikan pelarian menuju Argentina sebelum dipenggal...\"",
+   "expectedFile": "footage/marcel-petiot-paris/prolog.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JANJI MELARIKAN DIRI — Argentina dijanjikan.",
+   "description": "Footage bab: Argentina dijanjikan. (Paris 1942–44). Narasi: Petiot menawarkan jasa pelarian rahasia dari Prancis yang diduduki Nazi menuju Argentina dengan kapal selam dan dokumen palsu. Orang-orang kaya yang putus asa m...",
+   "expectedFile": "footage/marcel-petiot-paris/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LUBANG KAPUR DITEMUKAN — Paris digemparkan.",
+   "description": "Footage bab: Paris digemparkan. (Maret 1944). Narasi: Pada Maret 1944 tetangga-tetangga melaporkan bau menyengat dan asap tak biasa dari rumah Petiot di Rue Le Sueur. Polisi menemukan jasad-jasad korban terbakar ka...",
+   "expectedFile": "footage/marcel-petiot-paris/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP DAN DISIDANG — 26 dakwaan diajukan.",
+   "description": "Footage bab: 26 dakwaan diajukan. (1944–1946). Narasi: Petiot ditangkap pada Oktober 1944 dan diadili di Paris atas pembunuhan orang-orang yang dijanjikan pelarian palsunya itu. Pada 1946 pengadilan Prancis memvonis...",
+   "expectedFile": "footage/marcel-petiot-paris/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIPENGGAL 1946 — Guillotine Paris.",
+   "description": "Footage bab: Guillotine Paris. (25 Mei 1946). Narasi: Marcel Petiot dipenggal guillotine oleh negara Prancis pada Mei 1946 setelah bandingnya berakhir. Ia berusia 49 tahun setelah vonis dua puluh enam pembunuhannya...",
+   "expectedFile": "footage/marcel-petiot-paris/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 26 vonis dari janji pelarian palsu.",
+   "description": "Footage penutup jawaban: Pengadilan Prancis memvonis dua puluh enam pembunuhan pelarian palsu pada 1946. Eksekusi guillotine Mei 1946 menutup kasus dokter Paris itu....",
+   "expectedFile": "footage/marcel-petiot-paris/vonis.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rue Le Sueur tetap dikenang Paris.",
+   "description": "Footage sesudahnya: Rumah Petiot di Paris menjadi salah satu alamat kejahatan paling terkenal dalam sejarah Prancis masa perang. Dua puluh enam nama korban kini...",
+   "expectedFile": "footage/marcel-petiot-paris/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/marcel-petiot-paris/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

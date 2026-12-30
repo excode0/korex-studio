@@ -1,0 +1,229 @@
+{
+ "slug": "fritz-haarmann-hanover",
+ "channel": "timenull",
+ "title": "Fritz Haarmann — Tukang Daging Hannover 24 Vonis",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "24 vonis di Hannover. Fritz Haarmann membunuh pemuda-pemuda Hannover antara 1918 dan 1924 — pengadilan Jerman memenggalnya pada 1925.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BERBURU DI STASIUN — Janji pekerjaan palsu.",
+   "dateLabel": "1918–1924",
+   "brief": "Haarmann memikat pemuda dari stasiun Hannover dengan tawaran pekerjaan dan tempat tinggal. Korban-korbannya adalah remaja dan pemuda tunawisma yang rentan dan terisolasi. Ia membunuh mereka di rumahnya selama enam tahun tanpa terdeteksi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIGELEDAH 1924 — Sisa korban ditemukan.",
+   "dateLabel": "Rumah Haarmann",
+   "brief": "Penggeledahan polisi atas rumah Haarmann pada 1924 menemukan sisa-sisa manusia korban-korbannya. Penemuan itu membuka rangkaian pembunuhan bertahun-tahun di Hannover. Haarmann ditangkap dan interogasi besar pun dimulai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 24 VONIS MATI — Pengadilan memvonis.",
+   "dateLabel": "Januari 1925",
+   "brief": "Pada Januari 1925 pengadilan Jerman memvonis Haarmann atas 24 dakwaan pembunuhan. Hukuman mati dijatuhkan atas rangkaian vonis tersebut. Jumlah dakwaannya menjadikannya salah satu vonis terbesar Jerman Weimar.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DIPENGGAL 1925 — Eksekusi Hannover.",
+   "dateLabel": "15 April 1925",
+   "brief": "Fritz Haarmann dipenggal pada 15 April 1925. Ia berusia 45 tahun setelah enam tahun rangkaian pembunuhannya. Kasusnya menjadi rujukan kriminologi awal tentang pembunuh berantai.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 24 vonis dari satu rumah.",
+   "dateLabel": "15 April 1925",
+   "brief": "Pengadilan Jerman membuktikan 24 pembunuhan pada 1925. Eksekusi penggal menutup rangkaian Hannover itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hannover Weimar tak melupakannya.",
+   "dateLabel": "Hannover",
+   "brief": "Stasiun kereta Hannover mengingat pola pemikatannya dalam sejarah kriminal Jerman. Vonis 24 menjadi penanda abadi kasusnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Fritz Haarmann",
+   "caption": "Terpidana 24 pembunuhan Hannover yang dieksekusi penggal 1925.",
+   "role": "EKSEKUSI 1925",
+   "wikiTitle": "Fritz Haarmann",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fritz_Haarmann",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Friedrich_Haarmann.jpg",
+   "pageTitle": "File:Friedrich Haarmann.jpg",
+   "credit": "zur Druckversion",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/fritz-haarmann.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Haarmann.jpg?width=1400",
+   "existingFile": "photos/fritz-haarmann.jpg",
+   "sizeBytes": 217335
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Polisi Hannover",
+   "caption": "Tim yang menggeledah rumah Haarmann pada 1924 dan menemukan sisa korban.",
+   "role": "PENGGELADAHAN 1924",
+   "wikiTitle": "Fritz Haarmann",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Fritz_Haarmann?uselang=ru",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fritz_Haarmann_%281879-1925%29.jpg",
+   "pageTitle": "Category:Fritz Haarmann - Wikimedia Commons",
+   "credit": "commons.wikimedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/polisi-hannover.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Haarmann.jpg?width=1400",
+   "existingFile": "photos/polisi-hannover.jpg",
+   "sizeBytes": 217335,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/polisi-hannover.jpg",
+   "searchQuery": "Fritz Haarmann haarmann"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hannover, Jerman",
+   "caption": "Kota tempat Haarmann memikat dan membunuh korbannya dari 1918 hingga 1924.",
+   "role": null,
+   "wikiTitle": "Hanover",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hanover",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Hannover_Blick_Neues_Rathaus_01.jpg",
+   "pageTitle": "File:Hannover Blick Neues Rathaus 01.jpg",
+   "credit": "H. Helmlechner",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/hannover-jerman.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannover_Blick_Neues_Rathaus_01.jpg?width=1400",
+   "existingFile": "photos/hannover-jerman.jpg",
+   "sizeBytes": 777936
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis 24 pembunuhan",
+   "caption": "Putusan pengadilan Jerman Januari 1925 atas dakwaan pembunuhan Haarmann.",
+   "role": null,
+   "wikiTitle": "Fritz Haarmann",
+   "sourceUrl": "https://allthatsinteresting.com/fritz-haarmann",
+   "imageUrl": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2020/07/fritz-haarmann-headshot.jpg",
+   "pageTitle": "Fritz Haarmann And The Grisly Story Behind The 'Vampire Of Hanover'",
+   "credit": "allthatsinteresting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-24-pembunuhan.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Haarmann.jpg?width=1400",
+   "existingFile": "photos/vonis-24-pembunuhan.jpg",
+   "sizeBytes": 217335,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-24-pembunuhan.jpg",
+   "searchQuery": "Fritz Haarmann haarmann"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

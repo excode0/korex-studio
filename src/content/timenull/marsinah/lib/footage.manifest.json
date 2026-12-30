@@ -1,0 +1,97 @@
+{
+ "slug": "marsinah",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Seorang buruh berani menagih upah. Tiga hari kemudian ia ditemukan tewas. Siapa yang membayar upah terakhir itu?...\"",
+   "expectedFile": "footage/marsinah/prolog.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MOGOK — Menagih upah.",
+   "description": "Footage bab: Menagih upah. (Awal Mei 1993). Narasi: Awal Mei 1993. Ratusan buruh PT Catur Putra Surya di Porong mogok menuntut upah minimum yang belum dibayar penuh. Marsinah, 24 tahun, menjadi juru bicara yang b...",
+   "expectedFile": "footage/marsinah/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HILANG — Tiga hari lenyap.",
+   "description": "Footage bab: Tiga hari lenyap. (3 – 8 Mei 1993). Narasi: 3 Mei, Marsinah menghilang. Keluarga dan serikat mencarinya tanpa hasil. 8 Mei, warga menemukan jasad perempuan di gubuk Wilangan, Nganjuk. Identitasnya: Marsin...",
+   "expectedFile": "footage/marsinah/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PENANGKAPAN — Sembilan orang ditahan.",
+   "description": "Footage bab: Sembilan orang ditahan. (Mei 1993). Narasi: Polisi menahan sembilan pekerja pabrik yang sama — bukan orang luar. Sebagian mengaku dalam kondisi yang kemudian dipersoalkan. Komnas HAM turun tangan dan meny...",
+   "expectedFile": "footage/marsinah/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENGADILAN — Hukuman tanpa jawaban.",
+   "description": "Footage bab: Hukuman tanpa jawaban. (1993). Narasi: Pengadilan menghukum sejumlah pekerja dengan pidana ringan hingga sedang. Tidak satu pun vonis itu menyebut aktor intelektual di balik pembunuhan. Publik mencat...",
+   "expectedFile": "footage/marsinah/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · KOMNAS HAM — Rekayasa itu resmi.",
+   "description": "Footage bab: Rekayasa itu resmi. (2001). Narasi: Komnas HAM menerbitkan temuan: pelanggaran HAM berat dalam penanganan kasus Marsinah. Penyelidikan pro-justitia yang direkomendasikan tidak pernah melonjak menj...",
+   "expectedFile": "footage/marsinah/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · PAHLAWAN — Negara mengingatnya.",
+   "description": "Footage bab: Negara mengingatnya. (10 November 2023). Narasi: Marsinah dikenang sebagai pahlawan buruh dan penerima Penghargaan Yap Thiam Hien. Tiga puluh tahun setelah kematiannya, negara menyebut namanya dengan hormat. T...",
+   "expectedFile": "footage/marsinah/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Vonis tanpa pelaku intelektual.",
+   "description": "Footage penutup jawaban: Sejumlah pekerja pabrik dihukum dalam proses yang dikritik Komnas HAM sebagai rekayasa. Tidak ada putusan yang menghukum perencana pembunuha...",
+   "expectedFile": "footage/marsinah/vonis.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Namanya tetap ditagih.",
+   "description": "Footage sesudahnya: Serikat buruh dan aktivis HAM membaca nama Marsinah setiap peringatan buruh 1 Mei. Pengakuan sebagai pahlawan buruh adalah pengakuan publik,...",
+   "expectedFile": "footage/marsinah/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/marsinah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

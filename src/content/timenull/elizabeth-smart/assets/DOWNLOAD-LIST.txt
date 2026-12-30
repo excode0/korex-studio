@@ -1,0 +1,64 @@
+DOWNLOAD LIST — elizabeth-smart (channel timenull)
+Judul: Elizabeth Smart — 9 Bulan yang Berakhir karena Dua Nama
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Elizabeth Smart, Brian David Mitchell, Wanda Barzee, Salt Lake City, Elizabeth Smart
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Malam 5 Juni 2002, penculik bertopeng masuk kamar Elizabeth Smart (14) di rumahnya di Salt Lake City. Sembilan bulan kemudian, ia ditemukan 
+     Isi narasi:  Elizabeth Smart — 9 Bulan yang Berakhir karena Dua Nama
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Masuk lewat jendela.
+     Isi narasi:  Dini hari 5 Juni 2002, pria bertopeng masuk rumah keluarga Smart di Salt Lake City dan menyandera Elizabeth (14) dengan pisau. Adiknya menyaksikan dari tempat t
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Amerika mencari Elizabeth.
+     Isi narasi:  Poster wajah Elizabeth tersebar nasional; program berita kriminal menjadikannya wajah anak hilang paling dikenal. Polisi menyisir jejak Mitchell — termasuk sket
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Televisi menyelamatkan.
+     Isi narasi:  12 Maret 2003, pasangan suami-istri di Sandy, Utah mengenali Mitchell & Barzee dari segmen America's Most Wanted. Mereka menelepon polisi; Elizabeth ditemukan h
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Seumur hidup Mitchell.
+     Isi narasi:  Wanda Barzee divonis 15 tahun penjara federal (2009). Brian Mitchell divonis seumur hidup (2011) atas penculikan & penyerangan federal. Elizabeth bersaksi di si
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Advokat global.
+     Isi narasi:  Elizabeth Smart mendirikan yayasan korban penculikan dan berpidato di kongres banyak negara. Ia menulis memoar ‘My Story’ (2013) yang diterjemahkan luas. Namany
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Mitchell seumur hidup federal.
+     Isi narasi:  Brian David Mitchell divonis seumur hidup penjara federal (2011) atas penculikan Elizabeth Smart. Wanda Barzee divonis 15 tahun federal (2009). Smart ditemukan 
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 9 bulan, seumur advokasi.
+     Isi narasi:  Elizabeth Smart menjadi advokat undang-undang anak hilang di banyak parlemen dunia. Nama Mitchell & Barzee hidup sebagai terpidana federal; Smart hidup sebagai 
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

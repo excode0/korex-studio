@@ -1,0 +1,79 @@
+{
+ "slug": "robert-durst-berman",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kekayaan tak membebaskannya pada akhirnya. Robert Durst pewaris properti New York divonis bersalah membunuh Susan Berman...\"",
+   "expectedFile": "footage/robert-durst-berman/prolog.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KATHIE HILANG 1982 — Tanpa dakwaan pidana.",
+   "description": "Footage bab: Tanpa dakwaan pidana. (New York kekayaan). Narasi: Kathie McCormick Durst menghilang dari rumah pasangan itu di South Salem, New York, pada 31 Januari 1982. Tidak ada dakwaan pidana apa pun yang pernah diajukan ...",
+   "expectedFile": "footage/robert-durst-berman/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SUSAN BERMAN DITEMBAK — Saksi lama dibungkam jaksa.",
+   "description": "Footage bab: Saksi lama dibungkam jaksa. (Los Angeles 2000). Narasi: Susan Berman ditemukan tewas ditembak di rumahnya di Los Angeles pada Desember 2000 beberapa hari sebelum dijadwalkan berbicara polisi. Jaksa kemudian mendakwak...",
+   "expectedFile": "footage/robert-durst-berman/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIBEBASKAN DI TEXAS 2003 — Galveston membebaskan.",
+   "description": "Footage bab: Galveston membebaskan. (Kasus Morris Black). Narasi: Durst membunuh tetangganya Morris Black di Galveston, Texas, pada 2001 dan memutilasi jasadnya yang kemudian ditemukan terapung di teluk. Pada 2003 juri Texas m...",
+   "expectedFile": "footage/robert-durst-berman/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIVONIS BERMAN 2021 — Wafat sebelum hukuman dijatuhkan.",
+   "description": "Footage bab: Wafat sebelum hukuman dijatuhkan. (Pengadilan Los Angeles). Narasi: Pada November 2021 juri Los Angeles memvonis Durst bersalah atas pembunuhan tingkat pertama Susan Berman seutuhnya. Ia juga divonis bersalah atas dakwaan kepemi...",
+   "expectedFile": "footage/robert-durst-berman/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu vonis dari tiga berkas perempuan.",
+   "description": "Footage penutup jawaban: Pengadilan Los Angeles memvonis pembunuhan Susan Berman pada 2021 setelah empat dekade sejak hilangnya Kathie. Vonis bebas Texas 2003 atas M...",
+   "expectedFile": "footage/robert-durst-berman/vonis.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kekayaan tak pernah menjadi vonis bebasnya.",
+   "description": "Footage sesudahnya: Tiga perempuan di sekeliling Durst berakhir pada satu vonis bersalah, satu vonis bebas, dan satu hilangnya tanpa dakwaan. Nama Kathie, Susan...",
+   "expectedFile": "footage/robert-durst-berman/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/robert-durst-berman/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "slug": "lindbergh-kidnapping",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 Maret 1932, bayi 20 bulan diculik dari kamarnya di Hopewell. Tebusan US$50.000 dibayar — bayinya tetap tidak pulang....\"",
+   "expectedFile": "footage/lindbergh-kidnapping/prolog.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KAMAR ITU — Bayi lenyap dari rumahnya.",
+   "description": "Footage bab: Bayi lenyap dari rumahnya. (1 Maret 1932 · 22.00). Narasi: Malam 1 Maret 1932, pengasuh menemukan kamar bayi Lindbergh kosong di lantai dua rumah Hopewell. Secarik surat di jendela menuntut tebusan US$50.000. Amerika me...",
+   "expectedFile": "footage/lindbergh-kidnapping/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TEBUSAN DIBAYAR — Uang diserahkan di kuburan.",
+   "description": "Footage bab: Uang diserahkan di kuburan. (2 April 1932). Narasi: 2 April, perantara menyerahkan US$50.000 di kuburan St. Raymond, Bronx. Penerima tebusan — kelak dikaitkan dengan Hauptmann — kabur. Keluarga menunggu telepon y...",
+   "expectedFile": "footage/lindbergh-kidnapping/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HUTAN ITU — Jasad bayi ditemukan.",
+   "description": "Footage bab: Jasad bayi ditemukan. (12 Mei 1932). Narasi: 12 Mei 1932, seorang sopir menemukan jasad bayi membusuk di hutan dekat Hopewell. Identitas dikonfirmasi: Charles Jr. — meninggal tak lama setelah diculik. Kasu...",
+   "expectedFile": "footage/lindbergh-kidnapping/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GARASI HAUPTMANN — Nomor seri yang bicara.",
+   "description": "Footage bab: Nomor seri yang bicara. (September 1934). Narasi: September 1934, Bruno Hauptmann membayar bensin dengan sertifikat emas tebusan. Polisi menemukan tumpukan uang tebusan di garasinya dan tulisan tangan yang coco...",
+   "expectedFile": "footage/lindbergh-kidnapping/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · VONIS MATI — Pengadilan Flemington.",
+   "description": "Footage bab: Pengadilan Flemington. (Februari 1935). Narasi: Sidang di Flemington, New Jersey, menjadi ‘trial of the century’ versi 1930-an. Juri memvonis Hauptmann bersalah penculikan & pembunuhan tingkat pertama. Hukuma...",
+   "expectedFile": "footage/lindbergh-kidnapping/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · EKSEKUSI — Hauptmann dieksekusi.",
+   "description": "Footage bab: Hauptmann dieksekusi. (3 April 1936). Narasi: 3 April 1936, Bruno Hauptmann dieksekusi di penjara negara bagian New Jersey. Hingga hari ini sejarawan masih memperdebatkan keraguan bukti circumstantial-nya. ...",
+   "expectedFile": "footage/lindbergh-kidnapping/bab-6.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hauptmann divonis mati.",
+   "description": "Footage penutup jawaban: Bruno Hauptmann divonis bersalah atas penculikan & pembunuhan bayi Lindbergh (1935). Ia dieksekusi di kursi listrik New Jersey pada 3 April ...",
+   "expectedFile": "footage/lindbergh-kidnapping/vonis.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hukum penculikan berubah.",
+   "description": "Footage sesudahnya: Kasus ini melahirkan Federal Kidnapping Act 1932 (‘Lindbergh Law’) di AS. Charles Lindbergh kemudian terseret kontroversi politik 1930-an; k...",
+   "expectedFile": "footage/lindbergh-kidnapping/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/lindbergh-kidnapping/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

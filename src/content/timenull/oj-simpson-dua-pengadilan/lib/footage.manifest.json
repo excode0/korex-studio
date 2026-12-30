@@ -1,0 +1,79 @@
+{
+ "slug": "oj-simpson-dua-pengadilan",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bebas di pengadilan pidana. O.J. Simpson dibebaskan juri pada 1995 atas kematian mantan istrinya dan dinyatakan bertangg...\"",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/prolog.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUA KORBAN BRENTWOOD — Malam berdarah terungkap.",
+   "description": "Footage bab: Malam berdarah terungkap. (12 Juni 1994). Narasi: Nicole Brown Simpson dan Ronald Goldman ditemukan tewas di luar kondominium Brentwood pada 12 Juni 1994. O.J. Simpson, mantan suami Nicole, segera menjadi tersa...",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KEJAR-KEJARAN BRONCO — Dunia menonton televisi.",
+   "description": "Footage bab: Dunia menonton televisi. (17 Juni 1994). Narasi: Simpson sempat melarikan diri dengan mobil Bronco putih yang dikejar puluhan kendaraan polisi. Ratusan juta penonton televisi Amerika menyaksikan pengejaran ren...",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BEBAS DARI PIDANA — Juri membebaskan.",
+   "description": "Footage bab: Juri membebaskan. (3 Oktober 1995). Narasi: Pengadilan pidana Los Angeles mengadili Simpson sepanjang 1995 dalam persidangan yang disiarkan luas. Pada 3 Oktober 1995 juri membebaskannya dari dakwaan pembu...",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERTANGGUNG JAWAB PERDATA — 33,5 juta dolar.",
+   "description": "Footage bab: 33,5 juta dolar. (Februari 1997). Narasi: Keluarga korban menggugat secara perdata dan juri perdata memutuskan terpisah dari pengadilan pidana. Pada Februari 1997 Simpson dinyatakan bertanggung jawab at...",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bebas pidana, bertanggung jawab perdata.",
+   "description": "Footage penutup jawaban: Juri pidana membebaskan Simpson pada 1995 atas dakwaan pembunuhan. Juri perdata menyatakannya bertanggung jawab pada 1997 dengan 33,5 juta d...",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/vonis.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dua pengadilan, dua jawaban.",
+   "description": "Footage sesudahnya: Kasus Simpson menjadi studi abadi perbedaan beban pembuktian pidana dan perdata. Ia wafat pada 2024 setelah penjara Las Vegas atas perkara m...",
+   "expectedFile": "footage/oj-simpson-dua-pengadilan/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/oj-simpson-dua-pengadilan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

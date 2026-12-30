@@ -1,0 +1,79 @@
+{
+ "slug": "jeffrey-macdonald-fort-bragg",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 vonis keluarga sendiri. Jeffrey MacDonald dokter militer divonis membunuh istri dan dua putrinya di Fort Bragg pada 19...\"",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/prolog.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RUMAH DINAS BERDARAH — Istri dan dua putri tewas.",
+   "description": "Footage bab: Istri dan dua putri tewas. (17 Februari 1970). Narasi: Colette MacDonald dan putri-putrinya Kimberly berusia lima tahun dan Kristen berusia dua tahun ditemukan tewas di rumah dinas mereka di Fort Bragg. Suami dan ay...",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENYIDIKAN MENYIMPULKAN SENDIRI — Penyerang tak ditemukan.",
+   "description": "Footage bab: Penyerang tak ditemukan. (Tahun-tahun penyelidikan). Narasi: Penyidik militer dan federal menyimpulkan setelah penyelidikan bertahun-tahun bahwa tidak ada penyerang luar yang pernah memasuki rumah dinas tersebut. Bukti fo...",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TIGA VONIS 1979 — Seumur hidup berurutan.",
+   "description": "Footage bab: Seumur hidup berurutan. (Pengadilan federal). Narasi: Pada 1979 juri federal memvonis MacDonald bersalah atas tiga dakwaan pembunuhan tingkat pertama keluarganya itu. Tiga hukuman penjara seumur hidup berurutan dij...",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KLAIM DITOLAK TERUS — Tetap dipenjara federal.",
+   "description": "Footage bab: Tetap dipenjara federal. (Banding puluhan tahun). Narasi: Upaya banding dan klaim penyerang tak dikenal MacDonald telah berulang kali ditolak pengadilan-pengadilan banding selama puluhan tahun. Ia tetap dipenjara feder...",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tetap tervonis setelah lima dekade klaim.",
+   "description": "Footage penutup jawaban: Pengadilan federal memvonis tiga pembunuhan tingkat pertama keluarga Fort Bragg pada 1979 dengan seumur hidup berurutan. Klaim penyerang tak...",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/vonis.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Fort Bragg mengingat Februari 1970.",
+   "description": "Footage sesudahnya: Kasus MacDonald menjadi salah satu vonis keluarga militer paling diperdebatkan dan paling lama dalam sejarah Amerika. Colette, Kimberly, dan...",
+   "expectedFile": "footage/jeffrey-macdonald-fort-bragg/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/jeffrey-macdonald-fort-bragg/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "juana-barraza-meksiko",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"16 vonis untuk perempuan lansia. Juana Barraza membunuh perempuan lansia Mexico City — pengadilan Meksiko memvonis 16 pe...\"",
+   "expectedFile": "footage/juana-barraza-meksiko/prolog.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENYAMAR JADI PETUGAS — Pintu rumah dipercaya.",
+   "description": "Footage bab: Pintu rumah dipercaya. (Mexico City). Narasi: Barraza mendatangi rumah perempuan lansia dengan menyamar sebagai pegawai layanan resmi. Korban yang membukakan pintu kemudian dipukul hingga tewas di dalam rum...",
+   "expectedFile": "footage/juana-barraza-meksiko/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RANGKAIAN LANSIA HILANG — Kematian terhubung perlahan.",
+   "description": "Footage bab: Kematian terhubung perlahan. (Hingga 2006). Narasi: Kematian-kematian lansia dengan luka kepala serupa mulai terhubung sebagai satu pola. Penyidik menelusuri pola waktu dan modus yang konsisten antar korban. Jeja...",
+   "expectedFile": "footage/juana-barraza-meksiko/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 2006 — 16 dakwaan dibuktikan.",
+   "description": "Footage bab: 16 dakwaan dibuktikan. (Januari 2006). Narasi: Barraza ditangkap pada Januari 2006 dan didakwa atas rangkaian pembunuhan lansia itu. Pengadilan Meksiko kemudian memvonisnya atas 16 pembunuhan. Total hukumann...",
+   "expectedFile": "footage/juana-barraza-meksiko/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUGAAN LEBIH BANYAK — Belum terhubung vonis.",
+   "description": "Footage bab: Belum terhubung vonis. (Penyidikan lanjutan). Narasi: Penyidik menduga jumlah korbannya melampaui 16 vonis yang terbukti di pengadilan. Kematian-kematian serupa lain tetap berstatus dugaan tanpa putusan pengadilan....",
+   "expectedFile": "footage/juana-barraza-meksiko/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 16 vonis, 759 tahun.",
+   "description": "Footage penutup jawaban: Pengadilan Meksiko membuktikan 16 pembunuhan lansia pada 2006. Dugaan korban lain tetap terpisah dari vonisnya....",
+   "expectedFile": "footage/juana-barraza-meksiko/vonis.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ketukan pintu yang diingat kota.",
+   "description": "Footage sesudahnya: Kasus Barraza mengubah kewaspadaan lansia Mexico City terhadap orang tak dikenal. Vonis 2006 tetap menjadi penanda utamanya....",
+   "expectedFile": "footage/juana-barraza-meksiko/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/juana-barraza-meksiko/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

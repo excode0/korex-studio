@@ -1,0 +1,226 @@
+{
+ "slug": "gilgo-beach-heuermann",
+ "channel": "timenull",
+ "title": "Gilgo Beach — Sepuluh Jasad dan Satu Dakwaan Berkelanjutan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Sepuluh set jasad. Pantai Gilgo Long Island menyimpan sisa manusia sejak 2010 — puluhan kematian yang satu per satu didakwa mulai 2023.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JASAD DI PINGGIR JALAN — Pencarian orang hilang berubah.",
+   "dateLabel": "Desember 2010",
+   "brief": "Pencarian Shannon Gilbert pada Desember 2010 justru membuka penemuan sisa manusia di Gilgo Beach. Penemuan berikutnya datang bergelombang sepanjang koridor pantai terpencil itu. Total sepuluh set jasad ditemukan selama penyidikan awal terse",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GILGO FOUR — Empat perempuan sejenis nasib.",
+   "dateLabel": "Pola terhubung",
+   "brief": "Empat korban perempuan ditemukan berdekatan dan dihubungkan sebagai pola tunggal oleh penyidik. Ketiganya berasal dari pencarian jaringan daring dengan pola serupa. Publik mengenal mereka sebagai Gilgo Four dalam pemberitaan bertahun-tahun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 2023 — Dakwaan pertama diumumkan.",
+   "dateLabel": "Juli 2023",
+   "brief": "Pada Juli 2023 Rex Heuermann ditangkap dan didakwa atas pembunuhan tiga dari Gilgo Four. Penyidik mengaitkannya melalui bukti telepon, kendaraan, dan dokumen yang dikumpulkan bertahun-tahun. Ia mengajukan tidak bersalah atas seluruh dakwaan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENUNGGU PERSIDANGAN — Belum ada vonis.",
+   "dateLabel": "Status hukum",
+   "brief": "Dakwaan diperluas pada 2024 mencakup korban tambahan dalam rangkaian yang sama. Perkara ini masih berada pada tahap praperadilan tanpa putusan bersalah. Praduga tak bersalah penuh berlaku hingga juri memutuskan nanti.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sepuluh jasad, dakwaan berkelanjutan.",
+   "dateLabel": "Suffolk County, NY",
+   "brief": "Penemuan 2010 membuka satu rangkaian terpanjang Long Island. Dakwaan 2023 belum menjadi vonis pengadilan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sidang akan menulis bab terakhirnya.",
+   "dateLabel": "Long Island",
+   "brief": "Keluarga korban menunggu persidangan sebagai jawaban resmi berikutnya. Sepuluh nama di Ocean Parkway masih menuntut putusan final pengadilan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rex A. Heuermann",
+   "caption": "Arsitek Long Island yang didakwa atas pembunuhan korban Gilgo; membantah bersalah.",
+   "role": "DIDAKWA 2023",
+   "wikiTitle": "Gilgo Beach serial killings",
+   "sourceUrl": "https://www.ctinsider.com/news/article/gilgo-beach-killings-asian-doe-heuermann-ct-19768091.php",
+   "imageUrl": "https://s.hdnux.com/photos/01/43/05/23/25973969/3/rawImage.jpg",
+   "pageTitle": "Gilgo Beach killings, starting with CT woman, may include 'Asian Doe'",
+   "credit": "www.ctinsider.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rex-a-heuermann.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ocean_Parkway_Road_on_Long_Island_2021.jpg?width=1400",
+   "existingFile": "photos/rex-a-heuermann.jpg",
+   "sizeBytes": 798998,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rex-a-heuermann.png",
+   "searchQuery": "Gilgo Beach serial killings beach"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Polisi Suffolk dan FBI",
+   "caption": "Tim gabungan yang menyidik penemuan jasad Gilgo sejak 2010 hingga penangkapan 2023.",
+   "role": "PENYIDIK GABUNGAN",
+   "wikiTitle": "Gilgo Beach serial killings",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gilgo_Beach_serial_killings",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Ocean_Parkway_Road_on_Long_Island_2021.jpg",
+   "pageTitle": "File:Ocean Parkway Road on Long Island 2021.jpg",
+   "credit": "jphillipobrien2006",
+   "license": "CC BY-SA 2.0",
+   "targetPath": "photos/polisi-suffolk-dan-fbi.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ocean_Parkway_Road_on_Long_Island_2021.jpg?width=1400",
+   "existingFile": "photos/polisi-suffolk-dan-fbi.jpg",
+   "sizeBytes": 798998
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ocean Parkway, Long Island",
+   "caption": "Koridor pantai tempat sisa manusia ditemukan sejak Desember 2010.",
+   "role": null,
+   "wikiTitle": "Gilgo Beach",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gilgo_Beach",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/ocean-parkway-long-island",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penangkapan Juli 2023",
+   "caption": "Penangkapan Heuermann atas bukti telepon dan kendaraan yang dikaitkan penyidik pada dakwaannya.",
+   "role": null,
+   "wikiTitle": "Gilgo Beach serial killings",
+   "sourceUrl": "https://www.independent.co.uk/news/world/americas/crime/rex-heuermann-guilty-plea-gilgo-beach-victims-b2954106.html",
+   "imageUrl": "https://static.independent.co.uk/2025/06/10/22/Gilgo_Beach-Serial_Killings_39177.jpg",
+   "pageTitle": "Victims say 'guilty plea brings solace' after Gilgo Beach serial killer Rex Heuermann admits to killing 8 women The Independent",
+   "credit": "www.independent.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penangkapan-juli-2023.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ocean_Parkway_Road_on_Long_Island_2021.jpg?width=1400",
+   "existingFile": "photos/penangkapan-juli-2023.jpg",
+   "sizeBytes": 798998,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penangkapan-juli-2023.jpg",
+   "searchQuery": "Gilgo Beach serial killings beach"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

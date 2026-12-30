@@ -1,0 +1,79 @@
+{
+ "slug": "boston-strangler-desalvo",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"13 perempuan dibunuh pada 1962–64. Albert DeSalvo mengakuinya — tanpa pernah diadili atas pembunuhan itu. Pada 2013, DNA...\"",
+   "expectedFile": "footage/boston-strangler-desalvo/prolog.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 13 PEREMPUAN, 1962–64 — Rangkaian tanpa pola tertutup.",
+   "description": "Footage bab: Rangkaian tanpa pola tertutup. (Boston dan sekitarnya). Narasi: Antara 1962 dan 1964, 13 perempuan dibunuh di wilayah Boston dan sekitarnya. Usia korban berkisar dari remaja sampai lansia, tanpa profil tunggal yang jelas. Me...",
+   "expectedFile": "footage/boston-strangler-desalvo/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENGAKUAN TANPA ADILAN — Mengaku, tak pernah disidang.",
+   "description": "Footage bab: Mengaku, tak pernah disidang. (DeSalvo 1964–65). Narasi: Albert DeSalvo ditangkap pada 1964 atas kejahatan perampokan dan penyerangan. Dari balik jeruji ia mengaku kepada psikiater dan pengacaranya sebagai Boston Stra...",
+   "expectedFile": "footage/boston-strangler-desalvo/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIBUNUH DI PENJARA — Rahasia ikut terkubur.",
+   "description": "Footage bab: Rahasia ikut terkubur. (25 November 1973). Narasi: DeSalvo dipenjara atas perampokan dan kejahatan lain di Walpole State Prison. Pada 25 November 1973 ia ditemukan tewas ditusuk sesama narapidana. Kematiannya me...",
+   "expectedFile": "footage/boston-strangler-desalvo/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DNA 2013: SATU KORBAN — Bukti parsial setengah abad.",
+   "description": "Footage bab: Bukti parsial setengah abad. (Mary Sullivan). Narasi: Pada 2013 pengujian DNA menghubungkan DeSalvo dengan Mary Sullivan, korban terakhir 1964. Kecocokan itu hanya berlaku pada satu dari 13 korban rangkaian tersebu...",
+   "expectedFile": "footage/boston-strangler-desalvo/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Nama tanpa vonis.",
+   "description": "Footage penutup jawaban: Pengakuan DeSalvo tidak pernah diuji pengadilan atas 13 pembunuhan itu. DNA 2013 hanya mengaitkannya pada satu korban — sisanya tanda tanya ...",
+   "expectedFile": "footage/boston-strangler-desalvo/vonis.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Misteri tetap terbuka.",
+   "description": "Footage sesudahnya: Berkas Boston Strangler terus diteliti sejarawan dengan bukti yang tersisa. Pengakuan tanpa vonis itu menjadi pelajaran batas bukti dalam se...",
+   "expectedFile": "footage/boston-strangler-desalvo/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/boston-strangler-desalvo/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

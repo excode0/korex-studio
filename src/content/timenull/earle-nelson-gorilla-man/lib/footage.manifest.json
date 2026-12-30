@@ -1,0 +1,79 @@
+{
+ "slug": "earle-nelson-gorilla-man",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"22 korban dalam 14 bulan. Earle Nelson membunuh perempuan di Amerika Serikat dan Kanada pada 1926–27 — Kanada mengekseku...\"",
+   "expectedFile": "footage/earle-nelson-gorilla-man/prolog.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 14 BULAN BERBURU — Pemilik kos perempuan.",
+   "description": "Footage bab: Pemilik kos perempuan. (1926–1927). Narasi: Earle Nelson mulai membunuh pada Februari 1926 dan korbannya bertambah selama 14 bulan. Sasarannya umumnya perempuan yang tinggal sendiri atau mengelola rumah k...",
+   "expectedFile": "footage/earle-nelson-gorilla-man/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · WINNIPEG 1927 — Korban terakhir pola ini.",
+   "description": "Footage bab: Korban terakhir pola ini. (Juni 1927). Narasi: Pada Juni 1927 Emily Patterson dibunuh di Winnipeg, Kanada. Nelson ditangkap di kota itu setelah pola pembunuhannya dikenali antarotoritas. Sidik dan barang buk...",
+   "expectedFile": "footage/earle-nelson-gorilla-man/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA NEGARA, SATU DAKWAAN — Dipindah untuk diadili.",
+   "description": "Footage bab: Dipindah untuk diadili. (Ekstradisi). Narasi: Nelson sempat ditahan di Amerika Serikat atas dakwaan lain. Ia kemudian diserahkan ke Kanada untuk diadili atas pembunuhan Patterson. Kerja sama kepolisian lint...",
+   "expectedFile": "footage/earle-nelson-gorilla-man/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GANTUNG 1931 — Vonis Kanada dijalankan.",
+   "description": "Footage bab: Vonis Kanada dijalankan. (13 Januari 1931). Narasi: Juri Kanada memvonis Nelson bersalah atas pembunuhan Emily Patterson. Ia digantung pada 13 Januari 1931 di penjara Manitoba. Total korban yang dikaitkan dengann...",
+   "expectedFile": "footage/earle-nelson-gorilla-man/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu vonis Kanada menutup 22 nama.",
+   "description": "Footage penutup jawaban: Pengadilan Kanada memvonis Nelson atas pembunuhan Patterson pada 1927. Eksekusi 13 Januari 1931 menutup perburuan Gorilla Man lintas negara....",
+   "expectedFile": "footage/earle-nelson-gorilla-man/vonis.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kerja sama lintas batas awal.",
+   "description": "Footage sesudahnya: Kasus Nelson menjadi contoh awal koordinasi polisi AS–Kanada atas kejahatan berantai. Nama Gorilla Man bertahan dalam arsip kriminologi Amer...",
+   "expectedFile": "footage/earle-nelson-gorilla-man/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/earle-nelson-gorilla-man/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

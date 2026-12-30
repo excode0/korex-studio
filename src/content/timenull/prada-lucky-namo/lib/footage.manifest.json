@@ -1,0 +1,79 @@
+{
+ "slug": "prada-lucky-namo",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"17 terdakwa. Satu prajurit tewas setelah pembinaan keras di baraknya. Pada 31 Desember 2025, Pengadilan Militer Kupang m...\"",
+   "expectedFile": "footage/prada-lucky-namo/prolog.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENINGGAL 6 AGUSTUS 2025 — Pembinaan yang berakhir kematian.",
+   "description": "Footage bab: Pembinaan yang berakhir kematian. (Nagekeo, NTT). Narasi: Prada Lucky Namo dianiaya seniornya di Batalyon 834/Wakanga Mere, Nagekeo, dengan dalih pembinaan. Ia sempat dirawat di puskesmas lalu dirujuk ke rumah sakit. P...",
+   "expectedFile": "footage/prada-lucky-namo/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 17 ORANG DIDAKWA — Dari perwira sampai tamtama.",
+   "description": "Footage bab: Dari perwira sampai tamtama. (Perkara 41-K). Narasi: Sebanyak 17 terdakwa disidangkan di Pengadilan Militer III-15 Kupang. Dakwaannya: dengan sengaja memukul bawahan dan menyakitinya hingga mati secara bersama-sam...",
+   "expectedFile": "footage/prada-lucky-namo/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · VONIS 31 DESEMBER 2025 — 9 tahun dan 6 tahun, plus pecat.",
+   "description": "Footage bab: 9 tahun dan 6 tahun, plus pecat. (Pengadilan Militer Kupang). Narasi: Majelis memvonis dua perwira masing-masing 9 tahun penjara. Lima belas bintara dan tamtama divonis masing-masing 6 tahun. Seluruhnya dikenai pidana tambahan pem...",
+   "expectedFile": "footage/prada-lucky-namo/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RESTITUSI DAN PIKIR-PIKIR — 14 hari menentukan langkah.",
+   "description": "Footage bab: 14 hari menentukan langkah. (Putusan dibacakan). Narasi: Setiap terdakwa dibebani restitusi Rp32.036.768 kepada keluarga korban. Bila tidak dibayar 30 hari setelah inkrah, harta disita atau diganti kurungan satu bulan...",
+   "expectedFile": "footage/prada-lucky-namo/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 17 vonis, satu putusan institusi.",
+   "description": "Footage penutup jawaban: Pengadilan Militer Kupang memvonis 17 terdakwa: 9 dan 6 tahun plus pemecatan seragam. Restitusi keluarga korban menjadi kewajiban yang menye...",
+   "expectedFile": "footage/prada-lucky-namo/vonis.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menunggu tenggang 14 hari.",
+   "description": "Footage sesudahnya: Banding atau penerimaan putusan menentukan status final perkara ini. Kasus ini menjadi ujian pembinaan di satuan teritorial pembangunan....",
+   "expectedFile": "footage/prada-lucky-namo/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/prada-lucky-namo/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

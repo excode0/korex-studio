@@ -1,0 +1,79 @@
+{
+ "slug": "bela-kiss-cinkota",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"23 jasad dalam tong spiritus. Béla Kiss Cinkota Hongaria meninggalkan dua puluh tiga jasad perempuan dalam tongnya pada ...\"",
+   "expectedFile": "footage/bela-kiss-cinkota/prolog.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RUMAH SEWA MENUNGGAK — Tong-tong misterius.",
+   "description": "Footage bab: Tong-tong misterius. (Cinkota 1916). Narasi: Kiss gagal membayar sewa rumahnya di Cinkota selama Perang Dunia I dan menghilang dari desa itu pada 1916. Pemilik rumah yang memasuki propertinya menemukan der...",
+   "expectedFile": "footage/bela-kiss-cinkota/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 23 JASAD DITEMUKAN — Tong demi tong.",
+   "description": "Footage bab: Tong demi tong. (Polisi Budapest membuka). Narasi: Polisi membuka tong-tong spiritus di properti Kiss dan menemukan jasad-jasad dua puluh tiga perempuan di dalamnya. Setiap jasad perempuan itu telah diawetkan da...",
+   "expectedFile": "footage/bela-kiss-cinkota/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KISS TELAH MELARIKAN DIRI — Tak pernah ditangkap.",
+   "description": "Footage bab: Tak pernah ditangkap. (Beberapa minggu sebelumnya). Narasi: Penyidik menemukan Kiss telah meninggalkan Cinkota beberapa minggu sebelum jasad-jasad itu ditemukan polisi Budapest. Ia tidak pernah ditangkap hidup-hidup oleh...",
+   "expectedFile": "footage/bela-kiss-cinkota/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NASIB AKHIR TAK DIKETAHUI — Tong tetap berbicara.",
+   "description": "Footage bab: Tong tetap berbicara. (Satu abad misteri). Narasi: Hingga hari ini nasib akhir Béla Kiss setelah pelariannya dari Cinkota tidak pernah terkonfirmasi oleh sejarawan mana pun. Tong-tong spiritus berisi dua puluh t...",
+   "expectedFile": "footage/bela-kiss-cinkota/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 23 jasad ditemukan, pelakunya hilang.",
+   "description": "Footage penutup jawaban: Polisi Budapest menemukan dua puluh tiga jasad perempuan dalam tong spiritus Kiss pada 1916. Nasib Kiss setelah pelariannya tidak pernah ter...",
+   "expectedFile": "footage/bela-kiss-cinkota/vonis.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cinkota menyimpan tong misteriusnya.",
+   "description": "Footage sesudahnya: Tong-tong spiritus Kiss adalah bukti abadi misteri kriminal paling terkenal Hongaria hingga hari ini. Dua puluh tiga perempuan itu tercatat ...",
+   "expectedFile": "footage/bela-kiss-cinkota/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/bela-kiss-cinkota/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

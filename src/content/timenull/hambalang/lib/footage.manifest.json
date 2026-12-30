@@ -1,0 +1,88 @@
+{
+ "slug": "hambalang",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Proyek stadion Rp 2,5 triliun berhenti di tengah jalan. Uangnya mengalir ke partai — dan politik Indonesia berubah selam...\"",
+   "expectedFile": "footage/hambalang/prolog.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PROYEK BESAR — Stadion impian nasional.",
+   "description": "Footage bab: Stadion impian nasional. (2010). Narasi: Pemerintah memulai sport centre Hambalang senilai sekitar Rp 2,5 triliun. Tujuannya: pusat pelatihan atlet kelas dunia. Yang terbangun kemudian justru skandal n...",
+   "expectedFile": "footage/hambalang/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KPK MASUK — Bendahara partai ditahan.",
+   "description": "Footage bab: Bendahara partai ditahan. (2012). Narasi: KPK menahan M Nazaruddin, bendahara Partai Demokrat, terkait proyek Kemenpora. Ia kabur & tertangkap di Kolombia. Pintu menuju nama puncak partai terbuka....",
+   "expectedFile": "footage/hambalang/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KETUA UMUM — Anas jadi tersangka.",
+   "description": "Footage bab: Anas jadi tersangka. (2013). Narasi: Februari 2013, KPK menetapkan Anas Urbaningrum sebagai tersangka suap Hambalang. Anas mundur dari Ketum Demokrat dan membantah. Kepala partai penguasa jadi terd...",
+   "expectedFile": "footage/hambalang/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 14 TAHUN — Anas divonis.",
+   "description": "Footage bab: Anas divonis. (2014). Narasi: PN Tipikor memvonis Anas 14 tahun penjara. Angelina Sondakh divonis 12 tahun dalam suap penganggaran terkait. Stadion Hambalang berhenti dibangun selamanya....",
+   "expectedFile": "footage/hambalang/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · BEBAS — Anas keluar penjara.",
+   "description": "Footage bab: Anas keluar penjara. (2023). Narasi: Setelah menjalani pidana dan memperoleh remisi, Anas bebas pada 2023. Hambalang tetap berupa tanah kosong tak jauh dari Sentul. Politik uang proyek olahraga men...",
+   "expectedFile": "footage/hambalang/bab-5.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Anas 14 tahun. Angelina 12.",
+   "description": "Footage penutup jawaban: Anas Urbaningrum divonis 14 tahun penjara oleh PN Tipikor (2014). Angelina Sondakh divonis 12 tahun dalam perkara suap penganggaran terkait....",
+   "expectedFile": "footage/hambalang/vonis.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Stadion tak jadi.",
+   "description": "Footage sesudahnya: Hambalang tidak pernah rampung menjadi sport centre nasional. Anas bebas 2023 setelah pidana & remisi; Angelina juga telah bebas lebih dulu....",
+   "expectedFile": "footage/hambalang/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/hambalang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

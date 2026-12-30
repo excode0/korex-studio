@@ -1,0 +1,223 @@
+{
+ "slug": "mikhail-popkov-angarsk",
+ "channel": "timenull",
+ "title": "Mikhail Popkov — Serigala Angarsk 78 Vonis",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "78 vonis dua sidang. Mikhail Popkov polisi Angarsk membunuh perempuan selama delapan belas tahun sebelum vonis seumur hidup ganda.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · POLISI YANG MENAWARKAN TUMPANGAN — Kepercayaan disalahgunakan.",
+   "dateLabel": "1992–2010",
+   "brief": "Sebagai polisi patroli Popkov mendekati perempuan yang mabuk atau berjalan malam dan menawarkan tumpangan. Korban-korbannya dibunuh dan jasadnya ditinggalkan di hutan sekitar Angarsk selama delapan belas tahun. Seragam polisinya membuat per",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DNA MENGHUBUNGKAN LAMA — Kasus dingin hidup.",
+   "dateLabel": "Penangkapan 2012",
+   "brief": "Pada 2012 bukti DNA menghubungkan Popkov dengan kasus-kasus pembunuhan lama yang belum terpecahkan. Ia ditangkap dan didakwa atas rangkaian pembunuhan delapan belas tahun itu. Penyidikan kemudian membongkar puluhan korban yang semula tampak",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 22 VONIS PERTAMA — Seumur hidup pertama.",
+   "dateLabel": "Januari 2015",
+   "brief": "Pada 2015 pengadilan Rusia memvonis Popkov atas 22 dakwaan pembunuhan. Hukuman penjara seumur hidup dijatuhkan atas rangkaian dakwaan pertamanya itu. Penyidikan atas korban-korban lain masih terus berjalan sesudahnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · 56 LAGI DAN SEumur LAGI — Total 78 dakwaan.",
+   "dateLabel": "Desember 2018",
+   "brief": "Pada 2018 pengadilan Rusia memvonis Popkov lagi atas 56 pembunuhan tambahan. Hukuman seumur hidup kedua dijatuhkan kepadanya atas dakwaan tambahan itu. Total dakwaan yang dibuktikan pengadilan menjadi 78 pembunuhan perempuan Angarsk.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua sidang, 78 nama terbukti.",
+   "dateLabel": "Rusia 2018",
+   "brief": "Pengadilan Rusia memvonis 22 pembunuhan pada 2015 dan 56 lagi pada 2018. Dua hukuman seumur hidup berjalan bersamaan atas totalnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angarsk masih menghitung korbannya.",
+   "dateLabel": "Siberia",
+   "brief": "Penyidik Rusia terus mencocokkan pengakuan Popkov dengan kasus-kasus lama Angarsk. Nama-nama korban kini tercatat dalam dua berkas vonis pengadilan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Mikhail Popkov",
+   "caption": "Polisi Angarsk terpidana dua seumur hidup atas total 78 pembunuhan perempuan.",
+   "role": "78 VONIS",
+   "wikiTitle": "Mikhail Popkov",
+   "sourceUrl": "https://www.pinterest.com/pin/551268810634802643/",
+   "imageUrl": "https://i.pinimg.com/736x/89/c3/cc/89c3cc712bfe89f823f79a5315015379.jpg",
+   "pageTitle": "MoOn :: popkov-works Concept car sketch, Car design, Car design sketch",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mikhail-popkov",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mikhail-popkov.jpg",
+   "searchQuery": "Mikhail Popkov popkov"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Korban perempuan Angarsk",
+   "caption": "Perempuan-perempuan yang ditumpangi lalu dibunuh Popkov antara 1992 dan 2010.",
+   "role": "1992–2010",
+   "wikiTitle": "Mikhail Popkov",
+   "sourceUrl": "https://tr.pinterest.com/pin/538954280427350427/",
+   "imageUrl": "https://i.pinimg.com/736x/65/12/d1/6512d15f218a299c00e77f84a4f5344a.jpg",
+   "pageTitle": "ÐÐ¸Ð½ Ð¾Ñ Ð¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÐµÐ»Ñ Ricardo IsÃ¡bal Ð½Ð° Ð´Ð¾ÑÐºÐµ V. Popkov Ð² 2025Â Ð³ ÐÐ½ÑÐ¸ Ð¼Ð°ÑÐ¸ÑÑ, Ð¥ÑÐ´Ð¾Ð¶Ð½Ð¸ÐºÐ¸, ÐÐ°ÑÐ¸ÑÑ",
+   "credit": "tr.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/korban-perempuan-angarsk",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/korban-perempuan-angarsk.jpg",
+   "searchQuery": "Mikhail Popkov popkov"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Angarsk, Siberia Rusia",
+   "caption": "Kota tempat Popkov memburu korban-korbannya sebagai polisi patroli selama delapan belas tahun.",
+   "role": null,
+   "wikiTitle": "Angarsk",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Angarsk",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Angarsk_car_Volga_GAZ-21_(25720495842).jpg",
+   "pageTitle": "File:Angarsk car Volga GAZ-21 (25720495842).jpg",
+   "credit": "Artem Svetlov from Moscow, Russia",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/angarsk-siberia-rusia.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Angarsk_car_Volga_GAZ-21_(25720495842).jpg?width=1400",
+   "existingFile": "photos/angarsk-siberia-rusia.jpg",
+   "sizeBytes": 472173
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Vonis ganda 2015–2018",
+   "caption": "Dua putusan seumur hidup Rusia atas total 78 dakwaan pembunuhan Popkov.",
+   "role": null,
+   "wikiTitle": "Mikhail Popkov",
+   "sourceUrl": "https://volleybox.net/ru/mikhail-bobkov-p92690/indoor_tournaments",
+   "imageUrl": "https://volleybox.net/media/upload/players/big_1714732862WGk6B.png",
+   "pageTitle": "Mikhail Bobkov - ÑÑÑÐ½Ð¸ÑÑ Ð² ÐºÐ»Ð°ÑÑÐ¸ÑÐµÑÐºÐ¾Ð¼ Ð²Ð¾Ð»ÐµÐ¹Ð±Ð¾Ð»Ðµ ÐÐ¾Ð»ÐµÐ¹Ð±Ð¾ÐºÑ",
+   "credit": "volleybox.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vonis-ganda-2015-2018",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vonis-ganda-2015-2018.png",
+   "searchQuery": "Mikhail Popkov popkov"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

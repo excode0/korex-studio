@@ -1,0 +1,64 @@
+DOWNLOAD LIST — bom-marriott-ritz-2009 (channel timenull)
+Judul: Bom Marriott & Ritz — Sarapan yang Tak Selesai
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Noordin M Top, 2009 Jakarta bombings, JW Marriott Jakarta, The Ritz-Carlton Jakarta, Bom Marriott & Ritz
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di Jakarta, sarapan bisnis berubah jadi ledakan. 17 Juli 2009, dua hotel mewah meledak dalam 7 menit.
+     Isi narasi:  Bom Marriott & Ritz — Sarapan yang Tak Selesai
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua hotel, dua ledakan.
+     Isi narasi:  Jumat 17 Juli 2009, pukul 07.47. Bom bunuh diri meledak di restoran JW Marriott Jakarta. Beberapa menit kemudian ledakan serupa mengguncang Ritz-Carlton di sebe
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Jaringan itu mengaku pola.
+     Isi narasi:  Polisi menyebut pola serangan identik dengan jaringan Noordin M Top. Presiden SBY mengecam serangan terhadap orang tak bersalah. Pemilik hotel menutup kedua pro
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dalang tewas.
+     Isi narasi:  Sebulan kemudian, Densus 88 menggerebek rumah persembunyian di Temanggung dan menewaskan Ibrohim — bukan Noordin. 17 September 2009, Noordin M Top tewas dalam p
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kurirnya diadili.
+     Isi narasi:  Sejumlah anggota jaringan diadili: pembuat bom, perantara uang, penyedia tempat. Mereka divonis penjara panjang oleh pengadilan terorisme. Jaksa membacakan moti
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Mega Kuningan bangkit.
+     Isi narasi:  Kedua hotel beroperasi kembali dan menjadi contoh keamanan hotel Indonesia. Pengamanan tamu dan barang menjadi standar baru industri perhotelan. Para korban dir
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Jaringan divonis. Dalang tewas.
+     Isi narasi:  Noordin M Top tewas dalam penggerebekan polisi di Solo pada 17 September 2009. Anggota jaringannya divonis penjara oleh pengadilan terorisme Indonesia. Motif se
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tujuh menit yang mengubah keamanan hotel.
+     Isi narasi:  Korban dari berbagai kewarganegaraan dirawat dan dipulangkan oleh negaranya. Standar keamanan hotel bintang lima Indonesia berubah permanen sejak 2009. Penginga
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

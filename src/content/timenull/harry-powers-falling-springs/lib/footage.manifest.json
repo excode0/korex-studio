@@ -1,0 +1,79 @@
+{
+ "slug": "harry-powers-falling-springs",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1 janda, 3 anak di garasi. Harry Powers pertapa Falling Springs membunuh Dorothy Lemke dan tiga anaknya sebelum digantun...\"",
+   "expectedFile": "footage/harry-powers-falling-springs/prolog.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · IKLAN MENCARI ISTRI — Janda menjawab.",
+   "description": "Footage bab: Janda menjawab. (1931 surat kabar). Narasi: Powers memasang iklan surat kabar mencari istri yang akan berbagi pertapaannya di Falling Springs, Virginia Barat. Dorothy Lemke, janda dari Illinois, menjawab ...",
+   "expectedFile": "footage/harry-powers-falling-springs/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA ANAK HILANG — Bukti dari garasi.",
+   "description": "Footage bab: Bukti dari garasi. (Keluarga Buhrer). Narasi: Beberapa hari sebelum Lemke tiba, tiga anak keluarga Buhrer diculik Powers dari rumah mereka dan dibunuh. Jasad ketiga anak itu dikubur di garasi bengkel Powers...",
+   "expectedFile": "footage/harry-powers-falling-springs/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JASAD DI GARASI DITEMUKAN — Powers ditangkap.",
+   "description": "Footage bab: Powers ditangkap. (Agustus 1931). Narasi: Pada Agustus 1931 jasad Dorothy Lemke dan tiga anak Buhrer ditemukan terkubur di garasi bengkel Powers. Penemuan itu mengarah pada penangkapan Powers dan dakwaa...",
+   "expectedFile": "footage/harry-powers-falling-springs/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIGANTUNG 1932 — Virginia Barat mengeksekusi.",
+   "description": "Footage bab: Virginia Barat mengeksekusi. (18 Maret 1932). Narasi: Pengadilan Virginia Barat memvonis Powers bersalah atas pembunuhan Dorothy Lemke dengan hukuman mati. Harry Powers digantung di penjara Virginia Barat pada Mare...",
+   "expectedFile": "footage/harry-powers-falling-springs/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 1 vonis utama, 4 jasad ditemukan.",
+   "description": "Footage penutup jawaban: Pengadilan Virginia Barat memvonis pembunuhan Dorothy Lemke dengan hukuman mati pada 1931. Eksekusi gantung 1932 menutup kasus pertapa Falli...",
+   "expectedFile": "footage/harry-powers-falling-springs/vonis.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Falling Springs mengingat garasinya.",
+   "description": "Footage sesudahnya: Bengkel Powers di Falling Springs menjadi sinonim kejahatan iklan pernikahan era Depresi Amerika. Dorothy Lemke dan tiga anak Buhrer kini te...",
+   "expectedFile": "footage/harry-powers-falling-springs/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/harry-powers-falling-springs/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

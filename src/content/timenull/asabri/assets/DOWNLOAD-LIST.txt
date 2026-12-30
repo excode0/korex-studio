@@ -1,0 +1,64 @@
+DOWNLOAD LIST — asabri (channel timenull)
+Judul: Asabri — Dana Prajurit yang Berubah Jadi Saham
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Adam Rachmat Damiri, Sonny Widjaja, Bachtiar Effendi, Hari Setianto, Asabri
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dana pensiun prajurit dan polisi diputar ke saham berisiko tinggi. Kerugian negara: Rp22,78 triliun. Dua belas terpidana sudah inkrah — teta
+     Isi narasi:  Asabri — Dana Prajurit yang Berubah Jadi Saham
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Iuran prajurit, portofolio berisiko.
+     Isi narasi:  PT Asabri mengelola Tabungan Hari Tua dan Akumulasi Iuran Pensiun peserta TNI, Polri, dan ASN Kemhan. Iuran itu dipotong dari gaji pokok: pensiun dan tunjangan 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kerugian dihitung, delapan didakwa.
+     Isi narasi:  Kejaksaan Agung meminta BPK menghitung kerugian negara pada 15 Januari 2021. Kerugian 2012–2019 menurut BPK: Rp22.788.566.482.083, dibulatkan Rp22,78 triliun. S
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dua puluh tahun untuk dua eks direktur utama.
+     Isi narasi:  4 Januari 2022, Adam Rachmat Damiri dan Sonny Widjaja divonis 20 tahun. Bachtiar Effendi dan Hari Setianto mendapat 15 tahun. 5 Januari 2022, Lukman Purnomosidi
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Banding memotong—dan menambah.
+     Isi narasi:  PT DKI mengubah vonis enam terdakwa: Adam Damiri 20→15 tahun; Sonny Widjaja 20→18 tahun. Hari Setianto dan Bachtiar Effendi turun 15→12 tahun. Lukman Purnomosid
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] bab-5.mp4  —  tambahan
+     Subjek bab: Nihil, lalu inkrah.
+     Isi narasi:  12 Januari 2023, Benny Tjokrosaputro divonis nihil karena sudah seumur hidup di Jiwasraya, tetapi wajib membayar Rp5,733 triliun. PT DKI menguatkan vonis nihil 
+     Taruh sebagai: assets/bab-5.mp4
+
+[07] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dua belas inkrah. Uang belum pulih.
+     Isi narasi:  Dua belas orang dinyatakan terbukti. Seluruh proses hukum mereka sudah inkrah. Adam Damiri 15 tahun, Sonny Widjaja 18 tahun, Bachtiar Effendi 12 tahun, Hari Set
+     Taruh sebagai: assets/vonis.mp4
+
+[08] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Uang yang belum kembali.
+     Isi narasi:  1 Juli 2025, Dirut Asabri Jeffry Manullang memaparkan pemulihan di Komisi VI DPR. Dari Rp19,97 triliun uang pengganti yang ditetapkan, laporan Bisnis menyebut r
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "henri-landru-gambais",
+ "channel": "timenull",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"11 perempuan dipikat iklan. Henri Landru Bluebeard Gambais membunuh sebelas perempuan masa Perang Dunia I sebelum dipeng...\"",
+   "expectedFile": "footage/henri-landru-gambais/prolog.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · IKLAN DUDA PERANG KAYA — Perempuan menjawab.",
+   "description": "Footage bab: Perempuan menjawab. (1915–1919). Narasi: Landru memasang iklan surat kabar menyatakan diri sebagai duda perang kaya yang mencari istri pendamping hidupnya. Perempuan-perempuan kesepian masa perang menj...",
+   "expectedFile": "footage/henri-landru-gambais/bab-1.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEBELAS HILANG BERURUTAN — Villa Gambais.",
+   "description": "Footage bab: Villa Gambais. (1915–1919). Narasi: Sebelas perempuan hilang secara berurutan setelah mengunjungi villa Landru di Gambais selama perang berlangsung. Keluarga-keluarga mereka melaporkan hilangnya p...",
+   "expectedFile": "footage/henri-landru-gambais/bab-2.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP 1919 — Bukti villa berbicara.",
+   "description": "Footage bab: Bukti villa berbicara. (April 1919). Narasi: Pada April 1919 polisi menangkap Landru dan menemukan bukti-bukti di villa Gambais yang mengaitkannya dengan para korban. Ia didakwa atas kesebelas pembunuhan p...",
+   "expectedFile": "footage/henri-landru-gambais/bab-3.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIPENGGAL 1922 — Guillotine Versailles.",
+   "description": "Footage bab: Guillotine Versailles. (25 Februari 1922). Narasi: Pada 1921 pengadilan Versailles memvonis Landru bersalah atas kesebelas pembunuhan itu dengan hukuman mati. Henri Landru dipenggal guillotine di Versailles pada...",
+   "expectedFile": "footage/henri-landru-gambais/bab-4.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 11 vonis dari satu villa.",
+   "description": "Footage penutup jawaban: Pengadilan Versailles memvonis kesebelas pembunuhan perempuan iklan pernikahan pada 1921. Eksekusi guillotine 1922 menutup kasus Bluebeard G...",
+   "expectedFile": "footage/henri-landru-gambais/vonis.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gambais mengingat villanya.",
+   "description": "Footage sesudahnya: Villa Landru di Gambais menjadi salah satu lokasi kejahatan paling terkenal dalam sejarah Prancis. Sebelas nama korban kini tercatat dalam b...",
+   "expectedFile": "footage/henri-landru-gambais/sesudahnya.mp4",
+   "sourceAsset": "src/content/timenull/henri-landru-gambais/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}
