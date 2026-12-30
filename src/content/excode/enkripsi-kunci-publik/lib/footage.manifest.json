@@ -1,0 +1,79 @@
+{
+ "slug": "enkripsi-kunci-publik",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ada jenis brankas yang siapa pun bisa menguncinya, tapi hanya pemiliknya yang bisa membuka. Itulah kunci publik: kotak s...\"",
+   "expectedFile": "footage/enkripsi-kunci-publik/prolog.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KOTAK SURAT TERTUTUP — Hanya pemilik membuka.",
+   "description": "Footage bab: Hanya pemilik membuka. (Siapa pun bisa mengunci). Narasi: Bayangkan kotak surat logam dengan slot di depan rumah. Siapa pun bisa memasukkan amplop terkunci lewat slot itu. Hanya pemilik dengan kunci yang bisa mengambil...",
+   "expectedFile": "footage/enkripsi-kunci-publik/bab-1.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 1976 KONSEP, 1977 WUJUD — Berbagi tanpa berbagi rahasia.",
+   "description": "Footage bab: Berbagi tanpa berbagi rahasia. (Diffie–Hellman dan RSA). Narasi: Pada 1976 Diffie dan Hellman menguraikan gagasan kunci publik. Setahun kemudian RSA mewujudkan sistem praktis pertamanya. Untuk pertama kalinya, orang asing bis...",
+   "expectedFile": "footage/enkripsi-kunci-publik/bab-2.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA KEGUNAAN SATU PASANGAN — Kunci privat juga bisa menandatangani.",
+   "description": "Footage bab: Kunci privat juga bisa menandatangani. (Enkripsi dan tanda tangan). Narasi: Kunci publik mengenkripsi, kunci privat mendekripsi pesan rahasia. Dibalik, kunci privat menandatangani dan semua orang bisa memverifikasi dengan kunci publik. ...",
+   "expectedFile": "footage/enkripsi-kunci-publik/bab-3.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KERJA TAK TERLIHAT TIAP HARI — Di balik gembokmu.",
+   "description": "Footage bab: Di balik gembokmu. (Browser dan sertifikat). Narasi: Setiap koneksi HTTPS memakai pertukaran kunci publik di awal handshake. Email, VPN, dan tanda tangan digital memakai pasangan yang sama. Kotak surat 1977 itu ki...",
+   "expectedFile": "footage/enkripsi-kunci-publik/bab-4.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Berbagi kunci tanpa membocorkan rahasia.",
+   "description": "Footage penutup jawaban: Kunci publik mengunci untuk semua, kunci privat membuka hanya untuk pemilik. Pasangan asimetris 1977 ini adalah fondasi kepercayaan digital ...",
+   "expectedFile": "footage/enkripsi-kunci-publik/vonis.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kuantum mengancam, kriptografi pasca-kuantum lahir.",
+   "description": "Footage sesudahnya: Komputer kuantum cukup besar dapat mengancam RSA di masa depan. Standar kriptografi pasca-kuantum kini disiapkan sebelum hari itu tiba....",
+   "expectedFile": "footage/enkripsi-kunci-publik/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-kunci-publik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

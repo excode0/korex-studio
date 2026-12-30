@@ -1,0 +1,79 @@
+{
+ "slug": "pompa-dispenser-galon-elektrik",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Air naik tanpa keran kota. Pompa galon elektrik baterai kecilnya menghisap air galon naik ke keran dispensermu....\"",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/prolog.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · POMPA MASUK KE MULUT GALON — Selang terendam air.",
+   "description": "Footage bab: Selang terendam air. (Submersibel mini baterai). Narasi: Pompa galon elektrik adalah unit pompa submersibel kecil bertenaga baterai yang dimasukkan langsung ke dalam mulut galon air kemasan besarnya. Selang intake fle...",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/bab-1.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MOTOR MENGHISAP NAIK — Air mengalir naik.",
+   "description": "Footage bab: Air mengalir naik. (Tekan tombol keran). Narasi: Saat tombol pada keran dispenser plastik di atas galon ditekan pengguna, motor pompa baterai kecil itu seketika menyala menghisap air. Air galon yang terhisap i...",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/bab-2.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERHENTI SAAT TOMBOL LEPAS — Tanpa sensor otomatis.",
+   "description": "Footage bab: Tanpa sensor otomatis. (Kontrol pengguna langsung). Narasi: Melepaskan tekanan jari dari tombol keran dispenser galon elektrik itu seketika mematikan motor pompa baterai kecilnya. Aliran air berhenti mengalir naik tepat ...",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/bab-3.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA INSTALASI PIPA KOTA — Baterai isi ulang USB.",
+   "description": "Footage bab: Baterai isi ulang USB. (Seluruhnya mandiri galon). Narasi: Seluruh sistem dispenser galon elektrik itu mandiri total tanpa instalasi pipa kota, stopkontak listrik, maupun keran tembok sama sekali. Baterai internalnya di...",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/bab-4.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Baterai kecil mengangkat air galonmu.",
+   "description": "Footage penutup jawaban: Pompa submersibel baterai galon elektrik menghisap air kemasan melalui selang intake-nya lalu memompanya naik ke keran dispenser atasnya set...",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/vonis.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Galon yang menyajikan airnya sendiri.",
+   "description": "Footage sesudahnya: Pompa galon elektrik adalah dispenser air meja yang seluruh tenaganya berasal dari baterai mininya sendiri di dalam galon kemasan itu. Tekan...",
+   "expectedFile": "footage/pompa-dispenser-galon-elektrik/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/pompa-dispenser-galon-elektrik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

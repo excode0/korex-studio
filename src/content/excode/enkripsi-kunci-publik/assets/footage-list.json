@@ -1,0 +1,223 @@
+{
+ "slug": "enkripsi-kunci-publik",
+ "channel": "excode",
+ "title": "Kunci Publik — Kotak Surat yang Hanya Pemiliknya Bisa Buka",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ada jenis brankas yang siapa pun bisa menguncinya, tapi hanya pemiliknya yang bisa membuka. Itulah kunci publik: kotak surat tertutup yang menggantung di depan rumahmu. Siapa pun bisa mengirim surat terkunci ke dalamnya — hanya kuncinya yan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KOTAK SURAT TERTUTUP — Hanya pemilik membuka.",
+   "dateLabel": "Siapa pun bisa mengunci",
+   "brief": "Bayangkan kotak surat logam dengan slot di depan rumah. Siapa pun bisa memasukkan amplop terkunci lewat slot itu. Hanya pemilik dengan kunci yang bisa mengambil dan membacanya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1976 KONSEP, 1977 WUJUD — Berbagi tanpa berbagi rahasia.",
+   "dateLabel": "Diffie–Hellman dan RSA",
+   "brief": "Pada 1976 Diffie dan Hellman menguraikan gagasan kunci publik. Setahun kemudian RSA mewujudkan sistem praktis pertamanya. Untuk pertama kalinya, orang asing bisa berkomunikasi aman tanpa pernah bertemu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DUA KEGUNAAN SATU PASANGAN — Kunci privat juga bisa menandatangani.",
+   "dateLabel": "Enkripsi dan tanda tangan",
+   "brief": "Kunci publik mengenkripsi, kunci privat mendekripsi pesan rahasia. Dibalik, kunci privat menandatangani dan semua orang bisa memverifikasi dengan kunci publik. Satu pasangan matematis melayani kerahasiaan dan keaslian sekaligus.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KERJA TAK TERLIHAT TIAP HARI — Di balik gembokmu.",
+   "dateLabel": "Browser dan sertifikat",
+   "brief": "Setiap koneksi HTTPS memakai pertukaran kunci publik di awal handshake. Email, VPN, dan tanda tangan digital memakai pasangan yang sama. Kotak surat 1977 itu kini mengunci seluruh internet publik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Berbagi kunci tanpa membocorkan rahasia.",
+   "dateLabel": "Kriptografi",
+   "brief": "Kunci publik mengunci untuk semua, kunci privat membuka hanya untuk pemilik. Pasangan asimetris 1977 ini adalah fondasi kepercayaan digital modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kuantum mengancam, kriptografi pasca-kuantum lahir.",
+   "dateLabel": "Kriptografi Masa Depan",
+   "brief": "Komputer kuantum cukup besar dapat mengancam RSA di masa depan. Standar kriptografi pasca-kuantum kini disiapkan sebelum hari itu tiba.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kunci publik",
+   "caption": "Kunci terbuka yang dipakai siapa pun untuk mengenkripsi pesan ke pemiliknya.",
+   "role": "BOLEH DISIARKAN",
+   "wikiTitle": "Public-key cryptography",
+   "sourceUrl": "https://en.m.wikipedia.org/wiki/Public-key_cryptography",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Private_key_signing.svg/500px-Private_key_signing.svg.png",
+   "pageTitle": "Public-key cryptography - Wikipedia",
+   "credit": "en.m.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kunci-publik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kunci-publik.png",
+   "searchQuery": "Public-key cryptography cryptography"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "RSA 1977",
+   "caption": "Sistem kunci publik pertama yang dipublikasikan Rivest, Shamir, dan Adleman.",
+   "role": "1977",
+   "wikiTitle": "RSA (cryptosystem)",
+   "sourceUrl": "https://www.simplilearn.com/tutorials/cryptography-tutorial/rsa-algorithm",
+   "imageUrl": "https://www.simplilearn.com/ice9/free_resources_article_thumb/rsa-RSA_Algorithm.PNG",
+   "pageTitle": "RSA Algorithm: Secure Your Data with Public-Key Encryption",
+   "credit": "www.simplilearn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rsa-1977",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rsa-1977.png",
+   "searchQuery": "RSA (cryptosystem) cryptography"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Browser dan email aman",
+   "caption": "Tempat kriptografi kunci publik bekerja setiap hari tanpa terlihat.",
+   "role": null,
+   "wikiTitle": "Public-key cryptography",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Asymmetric_key_algorithm",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Public_key_shared_secret.svg/500px-Public_key_shared_secret.svg.png",
+   "pageTitle": "Public-key cryptography - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/browser-dan-email-aman",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/browser-dan-email-aman.png",
+   "searchQuery": "Public-key cryptography cryptography"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pasangan kunci matematis",
+   "caption": "Hubungan satu arah antara kunci publik untuk enkripsi dan kunci privat untuk dekripsi.",
+   "role": null,
+   "wikiTitle": "Public-key cryptography",
+   "sourceUrl": "https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/what-is-public-key-cryptography?tag=studio",
+   "imageUrl": "https://www.twilio.com/content/dam/twilio-com/global/en/blog/legacy/2018/what-is-public-key-cryptography/19DfiKodi3T25Xz7g9EDTyvF9di2SzvJo6JebRJaCN-1P_c1fMqGtrAyZzxGGucG0bcmR8UwNes-gS.png",
+   "pageTitle": "What is Public Key Cryptography? Twilio",
+   "credit": "www.twilio.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pasangan-kunci-matematis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pasangan-kunci-matematis.png",
+   "searchQuery": "Public-key cryptography cryptography"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

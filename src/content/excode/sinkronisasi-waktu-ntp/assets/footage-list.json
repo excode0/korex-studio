@@ -1,0 +1,223 @@
+{
+ "slug": "sinkronisasi-waktu-ntp",
+ "channel": "excode",
+ "title": "Sinkronisasi Waktu NTP — Semua Jam Menyerah pada Satu Jam Atom",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Jam di semua perangkat sama. NTP menyelaraskan miliaran jam perangkat ke rujukan jam atom yang tak pernah meleset jauh.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JAM Ponsel BOHONG PELAN — Kristal meleset tiap hari.",
+   "dateLabel": "Drift alami",
+   "brief": "Jam kuarsa di ponsel dan server meleset detik hingga menit seiring waktu karena presisi kristalnya terbatas. Tanpa koreksi, log dan transaksi dari perangkat berbeda akan tercatat pada waktu yang saling bertentangan. NTP lahir untuk membuat ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BERTINGKAT DARI ATOM — Rantai kepercayaan.",
+   "dateLabel": "Strata waktu",
+   "brief": "Jam atom adalah sumber strata 1 yang menjadi induk rujukan waktu jaringan. Server strata 2 menyelaraskan diri kepadanya, lalu strata 3 menyelaraskan ke strata 2. Rantai berjenjang ini menyebar ke miliaran perangkat tanpa membebani jam atomn",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENGUKUR BOLAK-BALIK — Perjalanan pulang-pergi.",
+   "dateLabel": "Offset paket",
+   "brief": "NTP mengirim paket bertanda waktu dan mencatat waktu kirim, tiba, balas, dan kembali. Dari empat cap waktu itu protokol mengestimasi offset jam lokal dan keterlambatan jaringan. Koreksi diterapkan bertahap agar jam tidak melompat kasar di t",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA DIA, SEMUA KACAU — Sertifikat sampai log.",
+   "dateLabel": "Taruhan global",
+   "brief": "Sertifikat TLS memeriksa tanggal berlaku sehingga jam meleset bisa menolak koneksi yang sah. Log server dari banyak negara hanya bisa diurutkan bermakna bila jamnya sepakat. NTP adalah infrastruktur diam-diam yang menopang hampir semua sist",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet sepakat soal sekarang.",
+   "dateLabel": "Protokol NTP",
+   "brief": "Rantai strata membawa waktu jam atom ke setiap perangkat. Koreksi bertahap menjaga jam tetap jujur tanpa lompatan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Waktu adalah layanan publik tak terlihat.",
+   "dateLabel": "Internet",
+   "brief": "Setiap koneksi aman dan log yang rapi berutang pada NTP. Jam yang diam-diam diluruskan adalah fondasi kepercayaan digital.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jam atom strata 1",
+   "caption": "Sumber waktu acuan paling akurat yang menjadi induk semua lapisan NTP di bawahnya.",
+   "role": "ACUAN UTAMA",
+   "wikiTitle": "NTP",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Network_Time_Protocol?ref=allthingsauth.com",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Network_Time_Protocol_servers_and_clients.svg/1280px-Network_Time_Protocol_servers_and_clients.svg.png",
+   "pageTitle": "Network Time Protocol - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jam-atom-strata-1",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jam-atom-strata-1.png",
+   "searchQuery": "NTP network"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Perangkat pengguna",
+   "caption": "Komputer dan ponsel yang jam lokalnya dikoreksi bertahap oleh protokol NTP.",
+   "role": "JAM DIKOREKSI",
+   "wikiTitle": "Network Time Protocol",
+   "sourceUrl": "https://eureka.patsnap.com/blog/telecommunications/ntp-network-time-protocol-guide/",
+   "imageUrl": "https://eureka.patsnap.com/blog/wp-content/uploads/2025/02/7-1.png",
+   "pageTitle": "What Is NTP? A Beginnerâs Guide to Network Time Protocol",
+   "credit": "eureka.patsnap.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perangkat-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perangkat-pengguna.png",
+   "searchQuery": "Network Time Protocol network"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Internet global",
+   "caption": "Jaringan tempat rantai strata waktu menyebar dari jam atom ke miliaran perangkat.",
+   "role": null,
+   "wikiTitle": "Internet",
+   "sourceUrl": "https://www.youtube.com/watch?v=AwS2JF0sJgw",
+   "imageUrl": "https://i.ytimg.com/vi/AwS2JF0sJgw/maxresdefault.jpg",
+   "pageTitle": "How Internet works - computer networks - networking - modem - IP address - what is IP - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/internet-global",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/internet-global.jpg",
+   "searchQuery": "Internet network"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Strata NTP",
+   "caption": "Jenjang lapisan sumber waktu dari strata 1 di dekat jam atom sampai strata klien pengguna.",
+   "role": null,
+   "wikiTitle": "Stratum (NTP)",
+   "sourceUrl": "https://www.cbtnuggets.com/blog/technology/networking/what-is-ntp-stratum",
+   "imageUrl": "https://images.ctfassets.net/aoyx73g9h2pg/5OLBtLLtrToSNpEkwG6CVa/fa113bc1f3b53df55903aed8fe9cd2be/NTP-Stratum-Diagram.jpg",
+   "pageTitle": "What is NTP Stratum?",
+   "credit": "www.cbtnuggets.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/strata-ntp",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/strata-ntp.jpg",
+   "searchQuery": "Stratum (NTP) network"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

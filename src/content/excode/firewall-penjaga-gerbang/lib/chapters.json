@@ -1,0 +1,102 @@
+{
+ "slug": "firewall-penjaga-gerbang",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1990-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall. Aturannya kejam tapi aman: mulai dari menolak semua, baru membuka yang perlu — misalnya port 443 untuk HTTPS. Kenapa yang ditolak justru yang menyelamatkanmu?",
+ "hookHeadline": "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang b",
+ "statusNote": "Istilah firewall jaringan bermula akhir 1980-an–awal 1990-an; kemampuannya bervariasi besar antarjenis (host, network, NGFW).",
+ "summary": "Firewall adalah sistem yang menegakkan kebijakan keamanan dengan menyaring lalu lintas jaringan berdasarkan aturan (alamat IP, port, protokol, dan pada firewall stateful juga status koneksi). Firewall generasi awal 1990-an memakai packet filtering; generasi berikutnya menambahkan inspeksi stateful dan aplikasi. Prinsip default-nya adalah default-deny: hanya yang diizinkan aturan yang lewat.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · PERIKSA SETIAP PAKET",
+   "dateLabel": "Di gerbang jaringan",
+   "headline": "Tak ada yang lewat tak diperiksa.",
+   "art": "evidence",
+   "highlight": [
+    "IP + PORT",
+    "PROTOKOL"
+   ],
+   "lines": [
+    "Setiap paket yang mencoba masuk atau keluar diperiksa firewall.",
+    "Ia membaca alamat asal, tujuan, port, dan jenis protokolnya.",
+    "Paket yang cocok aturan boleh jalan; sisanya ditolak."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · DEFAULT-NYA MENOLAK",
+   "dateLabel": "Default-deny",
+   "headline": "Yang tak diizinkan, ditolak.",
+   "art": "archive",
+   "highlight": [
+    "DEFAULT-DENY",
+    "IZIN EKSPLISIT"
+   ],
+   "lines": [
+    "Firewall yang aman mulai dari menolak semuanya.",
+    "Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan.",
+    "Keamanan dimulai dari daftar larangan total, bukan daftar izin panjang."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · INGAT KONEKSI SEBELUMNYA",
+   "dateLabel": "Stateful inspection",
+   "headline": "Balasan sah boleh pulang.",
+   "art": "archive",
+   "highlight": [
+    "STATEFUL",
+    "INGAT KONEKSI"
+   ],
+   "lines": [
+    "Firewall stateful mengingat koneksi keluar yang kamu mulai.",
+    "Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus.",
+    "Konsernya yang tanpa izin akan ditolak di pintu yang sama."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · LEBIH DARI PAKET",
+   "dateLabel": "NGFW aplikasi",
+   "headline": "Memeriksa isi percakapan.",
+   "art": "street",
+   "highlight": [
+    "NGFW",
+    "INSPEKSI APLIKASI"
+   ],
+   "lines": [
+    "Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya.",
+    "Ia menandai perilaku mencurigakan, bukan hanya alamat dan port.",
+    "Penjaga gerbang itu kini juga membaca isi surat yang lewat."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Penjaga yang kejam demi aman.",
+  "lines": [
+   "Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat.",
+   "Firewall adalah undang-undang tertulis bagi lalu lintas jaringanmu."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Jaringan",
+  "highlight": [
+   "DENY",
+   "STATEFUL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Dipakai di host dan cloud.",
+  "lines": [
+   "Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus.",
+   "Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Modern",
+  "highlight": [
+   "BERLAPIS"
+  ]
+ }
+}

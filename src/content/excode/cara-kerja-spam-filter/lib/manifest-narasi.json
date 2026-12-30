@@ -1,0 +1,262 @@
+{
+ "slug": "cara-kerja-spam-filter",
+ "title": "Cara Kerja Spam Filter — Bayes di Kotak Masukmu",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3190,
+ "totalSeconds": 106.3,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Email Filtering",
+   "headline": "Probabilitas kata memilah sampahmu.",
+   "lines": [
+    "Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata di email dan menimbangnya — kata yang terlalu sering muncul di spam menurunkan nilainya."
+   ],
+   "audioSec": 10.78,
+   "startFrame": 0,
+   "durationFrames": 323,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata"
+    },
+    {
+     "index": 1,
+     "text": "di email dan menimbangnya — kata"
+    },
+    {
+     "index": 2,
+     "text": "yang terlalu sering muncul di spam menurunkan nilainya."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · KATA PUNYA BOBOT",
+   "day": 0,
+   "dateLabel": "Naive Bayes",
+   "headline": "Mayat kata di korpus.",
+   "lines": [
+    "Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah.",
+    "Kata hadiah besar kini dan klik di sini menaikkan skor spam pesan itu.",
+    "Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan."
+   ],
+   "audioSec": 16.12,
+   "startFrame": 323,
+   "durationFrames": 484,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap kata dalam emailmu diberi bobot"
+    },
+    {
+     "index": 1,
+     "text": "dari seberapa sering ia muncul di spam dibanding pesan sah."
+    },
+    {
+     "index": 2,
+     "text": "Kata hadiah besar kini dan klik"
+    },
+    {
+     "index": 3,
+     "text": "di sini menaikkan skor spam pesan itu."
+    },
+    {
+     "index": 4,
+     "text": "Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · ASAL PENGIRIM DIPERIKSA",
+   "day": 30,
+   "dateLabel": "SPF DKIM DMARC",
+   "headline": "Sidik asal resmi.",
+   "lines": [
+    "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya.",
+    "Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal.",
+    "Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca."
+   ],
+   "audioSec": 16.953,
+   "startFrame": 807,
+   "durationFrames": 509,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya."
+    },
+    {
+     "index": 1,
+     "text": "Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal."
+    },
+    {
+     "index": 2,
+     "text": "Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · TAUTAN DAN LAMPIRAN",
+   "day": 60,
+   "dateLabel": "Pola berbahaya",
+   "headline": "Bentuk pesan ikut dinilai.",
+   "lines": [
+    "URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko.",
+    "Struktur pesan dan perilaku pengirim massal ikut masuk hitungan.",
+    "Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya."
+   ],
+   "audioSec": 14.735,
+   "startFrame": 1316,
+   "durationFrames": 442,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "URL yang baru dibuat dan lampiran"
+    },
+    {
+     "index": 1,
+     "text": "yang tak biasa menaikkan skor risiko."
+    },
+    {
+     "index": 2,
+     "text": "Struktur pesan dan perilaku pengirim massal ikut masuk hitungan."
+    },
+    {
+     "index": 3,
+     "text": "Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · MODEL BELAJAR DARI LABELMU",
+   "day": 90,
+   "dateLabel": "Ham dan spam tertandai",
+   "headline": "Korpus yang bernapas.",
+   "lines": [
+    "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru.",
+    "Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari.",
+    "Kotak masukmu adalah kelas latih yang tidak pernah libur."
+   ],
+   "audioSec": 14.413,
+   "startFrame": 1758,
+   "durationFrames": 432,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru."
+    },
+    {
+     "index": 1,
+     "text": "Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari."
+    },
+    {
+     "index": 2,
+     "text": "Kotak masukmu adalah kelas latih yang tidak pernah libur."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Keamanan Email",
+   "headline": "Spam adalah skor, bukan vonis satu kata.",
+   "lines": [
+    "Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya.",
+    "Model yang belajar dari label pengguna itulah penjaga kotak masuk modern."
+   ],
+   "audioSec": 11.521,
+   "startFrame": 2190,
+   "durationFrames": 346,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya."
+    },
+    {
+     "index": 1,
+     "text": "Model yang belajar dari label pengguna itulah penjaga kotak masuk modern."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Email Modern",
+   "headline": "Autentikasi jadi syarat tak terlihat.",
+   "lines": [
+    "Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam.",
+    "Label yang kamu berikan hari ini melatih filter esok hari."
+   ],
+   "audioSec": 8.303,
+   "startFrame": 2536,
+   "durationFrames": 249,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam."
+    },
+    {
+     "index": 1,
+     "text": "Label yang kamu berikan hari ini melatih filter esok hari."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Spam filtering.",
+    "Wikipedia EN — Naive Bayes spam filtering.",
+    "MDN Web Docs — Email authentication — MDN glossary.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2785,
+   "durationFrames": 405,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Spam filtering."
+    },
+    {
+     "index": 2,
+     "text": "Wikipedia EN — Naive Bayes spam filtering."
+    },
+    {
+     "index": 3,
+     "text": "MDN Web Docs — Email authentication — MDN glossary."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+DOWNLOAD LIST — transistor-sakelar-abadi (channel excode)
+Judul: Transistor — Sakelar yang Mengubah Dunia
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Transistor, Bell Labs, Transistor
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu transistor pada dasarnya sakelar listrik kecil yang bisa menyala, mati, atau memperkuat sinyal. Pada Desember 1947 tiga ilmuwan Bell La
+     Isi narasi:  Transistor — Sakelar yang Mengubah Dunia
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sakelar yang bisa berpikir kolektif.
+     Isi narasi:  Pada 23 Desember 1947 tim Bell Labs mendemonstrasikan transistor yang berfungsi. Ia bisa menyalakan dan mematikan arus dengan sinyal kecil, dan memperkuatnya. T
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Logika dan suara lahir darinya.
+     Isi narasi:  Sebagai sakelar, transistor mewujudkan logika 1 dan 0 dalam komputer. Sebagai penguat, ia membesarkan sinyal radio, audio, dan sensor. Satu keluarga perangkat m
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Tersembunyi di perangko silikon.
+     Isi narasi:  Prosesor modern memuat puluhan miliar transistor dalam kepingan seukuran perangko. Setiap transistor kini berukuran puluhan nanometer. Kepadatan itu dicapai den
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tidak ada elektronik modern tanpanya.
+     Isi narasi:  Radio transistor pertama membuka elektronika portabel pada 1950-an. Komputer, ponsel, dan satelit semuanya berdiri di atas sakelar yang sama. Penemuan satu ruan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sakelar terkecil, dampak terbesar.
+     Isi narasi:  Dari prototipe 1947 menjadi puluhan miliar per chip, transistor adalah sel dasar dunia digital. Tanpa sakelar mungil ini, tidak ada komputer di sakumu.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Batas fisik terus dikejar.
+     Isi narasi:  Ukuran transistor mendekati batas atom dan riset material baru bermunculan. Sakelar 1947 itu masih menunggu penerusnya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

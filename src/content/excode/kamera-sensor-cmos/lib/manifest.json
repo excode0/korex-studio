@@ -1,0 +1,241 @@
+{
+ "slug": "kamera-sensor-cmos",
+ "title": "Kamera Digital — Sensor yang Menghitung Cahaya",
+ "subtitle": "CMOS mengubah foton menjadi angka, Bayer memilah warna",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "CMOS Modern",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Prinsip CMOS dan Bayer adalah teknologi standar kamera modern; ukuran dan kinerja tiap sensor bervariasi antarprodusen.",
+ "contentWarning": "Konten edukasi pencitraan digital. Sensor kamera dijelaskan sebagai pengubah cahaya menjadi data.",
+ "hook": "Kamera ponselmu tidak melihat gambar — ia menghitung foton. Jutaan sumur kecil di sensor CMOS mengubah cahaya menjadi tegangan, lalu angka. Warna dipilah filter Bayer: hanya 1 warna per piksel, sisanya ditebak algoritma. Jadi foto yang kamu lihat itu hitungan, atau tebakan?",
+ "summary": "Sensor gambar CMOS modern mengubah cahaya menjadi muatan listrik di fotodioda tiap piksel, dibaca sebagai tegangan lalu didigitalkan (ADC). Filter warna Bayer (merah, hijau, biru) di atas piksel membuat tiap lokasi hanya merekam satu warna, dan proses demosaicing merekonstruksi warna penuh di tiap piksel. Ukuran piksel dan sensor sama pentingnya dengan jumlah megapiksel.",
+ "cast": [
+  {
+   "label": "Sensor CMOS",
+   "caption": "Chip yang mengubah foton menjadi tegangan di jutaan piksel.",
+   "role": "JUTAAN PIKSEL",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Image_sensor",
+   "wikiTitle": "Image sensor",
+   "imageUrl": "/assets/photos/kamera-sensor-cmos/sensor-cmos.jpg",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Filter Bayer",
+   "caption": "Susunan filter R-G-B di atas piksel untuk merekam warna.",
+   "role": "RGGB",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bayer_filter",
+   "wikiTitle": "Bayer filter",
+   "imageUrl": "/assets/photos/kamera-sensor-cmos/filter-bayer.png",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Ponsel dan kamera mirrorless",
+   "caption": "Perangkat yang memakai sensor CMOS sebagai matanya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Image_sensor",
+   "wikiTitle": "Image sensor",
+   "imageUrl": "/assets/photos/kamera-sensor-cmos/ponsel-dan-kamera-mirrorless.jpg",
+   "credit": "www.forbes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Demosaicing piksel",
+   "caption": "Proses merekonstruksi warna penuh dari data satu warna per piksel.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Image_sensor",
+   "wikiTitle": "Image sensor",
+   "imageUrl": "/assets/photos/kamera-sensor-cmos/demosaicing-piksel.jpg",
+   "credit": "www.hamamatsu.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · FOTON JADI ANGKA",
+   "day": 0,
+   "dateLabel": "Sumur fotodioda",
+   "headline": "Menghitung cahaya.",
+   "lines": [
+    "Setiap piksel sensor adalah sumur kecil penangkap foton.",
+    "Semakin banyak foton terkumpul, semakin besar tegangan yang terbaca.",
+    "Kamera pertama-tama adalah mesin hitung cahaya yang sangat teliti."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "FOTODIODA",
+    "ADC"
+   ]
+  },
+  {
+   "chapter": "BAB · WARNA DIPILAH DULU",
+   "day": 30,
+   "dateLabel": "Filter Bayer RGGB",
+   "headline": "Satu warna per piksel.",
+   "lines": [
+    "Di atas tiap piksel duduk filter merah, hijau, atau biru dalam pola Bayer.",
+    "Sensor hanya merekam satu warna pada tiap lokasi piksel.",
+    "Warna lengkap di piksel tetangga harus ditebak dari data sekitarnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "RGGB",
+    "DEMOSAIC"
+   ]
+  },
+  {
+   "chapter": "BAB · ANGKA MENJADI GAMBAR",
+   "day": 60,
+   "dateLabel": "Pembacaan chip",
+   "headline": "Tegangan ke nilai.",
+   "lines": [
+    "Chip pembacaan mengubah tegangan tiap piksel menjadi angka digital.",
+    "Prosesor kamera lalu menyusun angka itu menjadi gambar utuh.",
+    "Foto yang kamu lihat adalah hasil hitung, bukan tangkapan langsung."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ADC",
+    "PROSESOR GAMBAR"
+   ]
+  },
+  {
+   "chapter": "BAB · MEGAPIKSEL BUKAN SEGALANYA",
+   "day": 90,
+   "dateLabel": "Ukuran piksel penting",
+   "headline": "Lebih besar lebih banyak cahaya.",
+   "lines": [
+    "Piksel yang lebih besar menangkap lebih banyak foton per piksel.",
+    "Itu sebabnya kamera bersensor besar unggul di cahaya redup.",
+    "Jumlah piksel hanyalah satu angka dari banyak penentu kualitas."
+   ],
+   "art": "street",
+   "highlight": [
+    "UKURAN PIKSEL",
+    "CAHAYA REDUP"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Mata yang menghitung, bukan melihat.",
+  "lines": [
+   "CMOS mengubah foton menjadi angka; Bayer memilah warna; algoritma menyatukannya.",
+   "Fotomu adalah aritmetika cahaya yang berhasil menyamar sebagai gambar."
+  ],
+  "art": "archive",
+  "dateLabel": "Pencitraan Digital",
+  "highlight": [
+   "CMOS",
+   "RGGB"
+  ]
+ },
+ "aftermath": {
+  "headline": "Komputasi mengambil alih.",
+  "lines": [
+   "Kamera modern menggabungkan banyak bingkai dan menebak detail dengan AI.",
+   "Sensornya tetap menghitung — sisanya makin banyak tebakan cerdas."
+  ],
+  "art": "archive",
+  "dateLabel": "Komputasi Citra",
+  "highlight": [
+   "MULTI-FRAME"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Image sensor",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Image_sensor",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Bayer filter",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Bayer_filter",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "CMOS — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · FOTON JADI ANGKA",
+   "day": 0,
+   "dateLabel": "Sumur fotodioda",
+   "headline": "Menghitung cahaya.",
+   "lines": [
+    "Setiap piksel sensor adalah sumur kecil penangkap foton.",
+    "Semakin banyak foton terkumpul, semakin besar tegangan yang terbaca.",
+    "Kamera pertama-tama adalah mesin hitung cahaya yang sangat teliti."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "FOTODIODA",
+    "ADC"
+   ]
+  },
+  {
+   "chapter": "BAB · WARNA DIPILAH DULU",
+   "day": 30,
+   "dateLabel": "Filter Bayer RGGB",
+   "headline": "Satu warna per piksel.",
+   "lines": [
+    "Di atas tiap piksel duduk filter merah, hijau, atau biru dalam pola Bayer.",
+    "Sensor hanya merekam satu warna pada tiap lokasi piksel.",
+    "Warna lengkap di piksel tetangga harus ditebak dari data sekitarnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "RGGB",
+    "DEMOSAIC"
+   ]
+  },
+  {
+   "chapter": "BAB · ANGKA MENJADI GAMBAR",
+   "day": 60,
+   "dateLabel": "Pembacaan chip",
+   "headline": "Tegangan ke nilai.",
+   "lines": [
+    "Chip pembacaan mengubah tegangan tiap piksel menjadi angka digital.",
+    "Prosesor kamera lalu menyusun angka itu menjadi gambar utuh.",
+    "Foto yang kamu lihat adalah hasil hitung, bukan tangkapan langsung."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ADC",
+    "PROSESOR GAMBAR"
+   ]
+  },
+  {
+   "chapter": "BAB · MEGAPIKSEL BUKAN SEGALANYA",
+   "day": 90,
+   "dateLabel": "Ukuran piksel penting",
+   "headline": "Lebih besar lebih banyak cahaya.",
+   "lines": [
+    "Piksel yang lebih besar menangkap lebih banyak foton per piksel.",
+    "Itu sebabnya kamera bersensor besar unggul di cahaya redup.",
+    "Jumlah piksel hanyalah satu angka dari banyak penentu kualitas."
+   ],
+   "art": "street",
+   "highlight": [
+    "UKURAN PIKSEL",
+    "CAHAYA REDUP"
+   ]
+  }
+ ]
+}

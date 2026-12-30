@@ -1,0 +1,79 @@
+{
+ "slug": "kabel-thunderbolt-satu-colokan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu colokan melakukan semuanya. Thunderbolt menyalurkan daya, data, dan video bersama melalui satu konektor USB-C-nya....\"",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/prolog.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BOLAK-BALIK TANPA ORIENTASI — Colok dari arah mana pun.",
+   "description": "Footage bab: Colok dari arah mana pun. (USB-C simetris). Narasi: Konektor Thunderbolt berbentuk oval simetris yang dapat dicolokkan ke port laptop dari kedua orientasinya sama sekali. Tidak ada sisi atas atau bawah yang benar...",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DATA VIDEO DAYA BERSAMA — Gigabit dan watt sekaligus.",
+   "description": "Footage bab: Gigabit dan watt sekaligus. (Tiga fungsi satu kabel). Narasi: Melalui satu kabel Thunderbolt saja laptop penggunanya dapat mentransfer data berkecepatan puluhan gigabit per detik ke penyimpan eksternal cepatnya. Pada kabel...",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CdiNEGO CHIP KABEL — Kemampuan dinegosiasikan.",
+   "description": "Footage bab: Kemampuan dinegosiasikan. (Chip e-marker kabel). Narasi: Kabel Thunderbolt bersertifikat membawa chip elektronik kecil yang memberi tahu kedua perangkat kemampuan kecepatan data dan daya amannya masing-masing. Negosia...",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DOCKING SATU KABEL MEJA — Semua terhubung sekaligus.",
+   "description": "Footage bab: Semua terhubung sekaligus. (Monitor keyboard daya). Narasi: Satu colokan Thunderbolt pada docking station dapat menghubungkan laptop pengguna ke monitor, keyboard, mouse, jaringan, dan dayanya serentak. Meja kerja yang s...",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu colokan, tiga aliran sekaligus.",
+   "description": "Footage penutup jawaban: Thunderbolt USB-C menyalurkan data berkecepatan puluhan gigabit, sinyal video monitor, dan daya pengisian hingga seratus watt melalui satu k...",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/vonis.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Colokan simetris penguasa meja kerja modern.",
+   "description": "Footage sesudahnya: Satu kabel Thunderbolt menggantikan puluhan kabel terpisah antara laptop, monitor, periferal, dan adaptor dayanya di meja kerja modern. Bola...",
+   "expectedFile": "footage/kabel-thunderbolt-satu-colokan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kabel-thunderbolt-satu-colokan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

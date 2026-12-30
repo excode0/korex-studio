@@ -1,0 +1,223 @@
+{
+ "slug": "mengapa-game-lag-ping",
+ "channel": "excode",
+ "title": "Kenapa Game Online Lag — Soal Ping, Bukan Grafik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "10 milidetik terasa. 100 milidetik merusak gim kompetitifmu. Lag bukan soal grafik jelek — ia soal berapa lama paketmu bepergian pulang-pergi ke server.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PAKETMU BEPERGIAN — Waktu adalah jarak.",
+   "dateLabel": "Pulang-pergi ke server",
+   "brief": "Setiap gerakan karaktermu dikirim sebagai paket ke server gim di kejauhan. Server menghitungnya lalu membalas keadaan dunia terbaru kepadamu. Seluruh perjalanan pulang-pergi itu diukur sebagai ping dalam milidetik.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 30 BAGUS, 100 RUSAK — Genre kompetitif sensitif.",
+   "dateLabel": "Ambang terasa",
+   "brief": "Ping di bawah sekitar 20 sampai 30 milidetik umumnya terasa responsif dan tajam. Di atas 100 milidetik tembakan dan gerakanmu terasa tertinggal dari lawan. Sepersepuluh detik adalah perbedaan antara menang dan mati di gim cepat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · JITTER MENIPU RITME — Tak stabil lebih buruk dari lambat.",
+   "dateLabel": "Variasi latensi",
+   "brief": "Jitter adalah naik-turunnya latensi dari paket ke paket. Ping rata-rata rendah pun terasa patah-patah bila jitternya liar. Kestabilan sering lebih berarti daripada angka ping terendah.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · WI-FI PENUH ANTREAN — Packet loss di udara.",
+   "dateLabel": "Router rumah",
+   "brief": "Router WiFi yang padat dan jauh menambah antrean paket sebelum ke ISP. Kabel ethernet menghilangkan satu lapisan tabrakan nirkabel itu. Sebagian lag rumahan adalah masalah lima meter terakhir, bukan servernya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lag adalah jarak yang diukur waktu.",
+   "dateLabel": "Jaringan Gim",
+   "brief": "Ping pulang-pergi menentukan respons gim, bukan ketajaman grafiknya. 10 ms terasa, 100 ms menghancurkan — paketmu butuh jalan yang pendek dan stabil.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Server tepi mempersingkat jalan.",
+   "dateLabel": "Infrastruktur Game",
+   "brief": "Penyedia gim menaruh server lebih dekat ke pemain untuk memotong milidetik. Geografi kembali menjadi faktor performa, seperti CDN.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ping (latensi)",
+   "caption": "Waktu tempuh pulang-pergi paket data ke server dalam milidetik.",
+   "role": "MS",
+   "wikiTitle": "Latency (engineering)",
+   "sourceUrl": "https://thecustomizewindows.com/2024/07/understanding-interrupt-latency-and-response-time-interrupt-speed-in-arduino/",
+   "imageUrl": "https://thecustomizewindows.cachefly.net/wp-content/uploads/2024/07/Understanding-Interrupt-Latency-and-Response-Time-Interrupt-Speed-in-Arduino.png",
+   "pageTitle": "Understanding Interrupt Latency and Response Time (Interrupt Speed) in Arduino",
+   "credit": "thecustomizewindows.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ping-latensi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ping-latensi.png",
+   "searchQuery": "Latency (engineering) latency"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server gim",
+   "caption": "Komputer pusat yang mensimulasikan dunia bersama para pemain.",
+   "role": "SIMULASI BERSAMA",
+   "wikiTitle": "Game server",
+   "sourceUrl": "https://egcodclan.blogspot.com/2016/04/ingame-performance-ping-guide-call-of-duty.html",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgojJsrxnPjudS-_7WK3AFRS9pDuPgdVEBE9zirUDnoHZsAUC3lMyNtlfY6bCSEu9FFWnDHTKIbzQjLeyLR3L6Q9ug48FyKVb1hLMciPVNwe_vpurZPcxFhZTzt2qwej7Ptzjr57VVNMSo/s1600/Server-latency-BlackOps3.jpg",
+   "pageTitle": "Ingame Performance, Lag and Server Latency Guide - Call of Duty Black Ops III",
+   "credit": "egcodclan.blogspot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-gim",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-gim.jpg",
+   "searchQuery": "Game server latency"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Router WiFi rumah",
+   "caption": "Titik padat tempat paket gimmu antre sebelum ke internet.",
+   "role": null,
+   "wikiTitle": "Latency (engineering)",
+   "sourceUrl": "https://www.pynetlabs.com/what-is-latency/",
+   "imageUrl": "https://www.pynetlabs.com/wp-content/uploads/What-is-Latency.jpg",
+   "pageTitle": "What Is Latency? Why It Matters, and How to Reduce It?",
+   "credit": "www.pynetlabs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/router-wifi-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/router-wifi-rumah.jpg",
+   "searchQuery": "Latency (engineering) latency"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pengukuran ping ms",
+   "caption": "Nilai waktu tempuh pulang-pergi yang ditampilkan utilitas jaringan dan gim.",
+   "role": null,
+   "wikiTitle": "Latency (engineering)",
+   "sourceUrl": "https://www.ookla.com/articles/latency-the-next-frontier-of-consumer-experience",
+   "imageUrl": "https://www.ookla.com/s/media/2023/02/measures-of-latency.png",
+   "pageTitle": "Latency is the Next Frontier of Consumer Experience. Are You Ready? Ookla Â®",
+   "credit": "www.ookla.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengukuran-ping-ms",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengukuran-ping-ms.png",
+   "searchQuery": "Latency (engineering) latency"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

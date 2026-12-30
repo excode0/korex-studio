@@ -1,0 +1,223 @@
+{
+ "slug": "arpanet-paket-pertama",
+ "channel": "excode",
+ "title": "ARPANET — Paket Pertama Internet",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "29 Oktober 1969: huruf pertama login terkirim — lalu sistem crash. Sistemnya crash setelah dua huruf. Itu adalah transmisi jaringan paket pertama dalam sejarah — dan ia pun tidak berjalan mulus sejak awal.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ‘LO’ SEBELUM CRASH — Login yang gagal di huruf ketiga.",
+   "dateLabel": "29 Oktober 1969",
+   "brief": "Operator UCLA mengetik L, lalu O, ke komputer Stanford. Sistem penerima crash saat huruf G berikutnya dikirim. Dua huruf itu adalah transmisi jaringan paket pertama yang tercatat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · EMPAT NODE PERTAMA — UCLA, SRI, UCSB, Utah.",
+   "dateLabel": "Akhir 1969",
+   "brief": "Pada akhir 1969 empat node terhubung: UCLA, SRI, UC Santa Barbara, dan Universitas Utah. Setiap node adalah komputer riset yang sangat berbeda jenisnya. Mereka berbicara lewat IMP (Interface Message Processor) perantara.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PAKET, BUKAN SAMBUNGAN TELEPON — Potongan bebas merambat.",
+   "dateLabel": "Packet switching",
+   "brief": "Berbeda dengan sambungan telepon khusus, ARPANET memecah data menjadi paket-paket. Paket-paket itu merambat lewat jalur yang tersedia lalu disusun ulang di tujuan. Prinsip sederhana itulah yang kemudian menjadi internet.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · RISET YANG MENJADI INFRASTRUKTUR — Jaringan riset menjadi jaringan dunia.",
+   "dateLabel": "1969 ke TCP/IP",
+   "brief": "ARPANET berkembang puluhan tahun sebagai jaringan riset terbuka antaruniversitas. Protokol TCP/IP-nya kelak diadopsi sebagai fondasi internet. Dua huruf yang crash itu adalah bayi dari raksasa modern.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet dimulai dengan crash.",
+   "dateLabel": "Sejarah Jaringan",
+   "brief": "Dua huruf ‘LO’ pada 1969 adalah transmisi paket pertama yang tercatat. Empat node riset itulah akar dari jaringan yang kini menopang planet.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dihentikan resmi 1990.",
+   "dateLabel": "Sejarah Internet",
+   "brief": "ARPANET resmi ditutup pada 1990 setelah penerusnya mengambil alih. Node pertamanya kini monumen museum sejarah internet.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Node pertama ARPANET",
+   "caption": "Empat komputer universitas yang terhubung pada akhir 1969.",
+   "role": "UCLA · SRI · UCSB · UTAH",
+   "wikiTitle": "ARPANET",
+   "sourceUrl": "https://habr.com/ru/companies/1cloud/articles/479452/?amp",
+   "imageUrl": "https://habrastorage.org/r/w1560/webt/es/4-/6j/es4-6jsgrymy5gueqbdribw3a4k.png",
+   "pageTitle": "ÐÐ°Ðº ÑÐ°Ð·Ð²Ð¸Ð²Ð°Ð»Ð°ÑÑ ÑÐ¸ÑÑÐµÐ¼Ð° Ð´Ð¾Ð¼ÐµÐ½Ð½ÑÑ Ð¸Ð¼ÐµÐ½: ÑÑÐ° ARPANET / Ð¥Ð°Ð±Ñ",
+   "credit": "habr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/node-pertama-arpanet",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/node-pertama-arpanet.png",
+   "searchQuery": "ARPANET"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Percobaan ‘LO’ 1969",
+   "caption": "Dua huruf pertama kata LOGIN sebelum sistem penerima crash.",
+   "role": "29 OKT 1969",
+   "wikiTitle": "ARPANET",
+   "sourceUrl": "https://pikabu.ru/story/arpanet__predok_internet_rozhdenie_pervyie_godyi_19691977_4098794",
+   "imageUrl": "https://cs8.pikabu.ru/post_img/2016/03/29/10/og_og_145927236921028193.jpg",
+   "pageTitle": "ARPANET - Ð¿ÑÐµÐ´Ð¾Ðº ÐÐ½ÑÐµÑÐ½ÐµÑ. Ð Ð¾Ð¶Ð´ÐµÐ½Ð¸Ðµ. ÐÐµÑÐ²ÑÐµ Ð³Ð¾Ð´Ñ (1969-1977) ÐÐ¸ÐºÐ°Ð±Ñ",
+   "credit": "pikabu.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/percobaan-lo-1969",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/percobaan-lo-1969.jpg",
+   "searchQuery": "ARPANET"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kampus California dan Utah",
+   "caption": "Lokasi empat node pertama jaringan ARPANET.",
+   "role": null,
+   "wikiTitle": "ARPANET",
+   "sourceUrl": "https://lenta.ru/articles/2022/11/01/arpanet/",
+   "imageUrl": "https://icdn.lenta.ru/images/2022/10/21/18/20221021181126980/owl_pic_620_4575d44734b08d47c0df7dc046be6c59.jpg",
+   "pageTitle": "50 Ð»ÐµÑ Ð½Ð°Ð·Ð°Ð´ Ð² ÐÐ¸Ð½Ð¾Ð±Ð¾ÑÐ¾Ð½Ñ Ð¡Ð¨Ð Ð¸Ð·Ð¾Ð±ÑÐµÐ»Ð¸ Ð¿ÐµÑÐ²ÑÐ¹ Ð² Ð¼Ð¸ÑÐµ Ð¸Ð½ÑÐµÑÐ½ÐµÑ. ÐÐ¾ÑÐµÐ¼Ñ Ð¿ÑÐ¾ÐµÐºÑ Ð³Ð»Ð¾Ð±Ð°Ð»ÑÐ½Ð¾Ð¹ ÑÐµÑÐ¸ Ð½Ðµ Ð²ÑÐ¶Ð¸Ð»?: ÐÐ½ÑÐµÑÐ½ÐµÑ: ÐÐ½ÑÐµÑÐ½ÐµÑ Ð¸ Ð¡ÐÐ",
+   "credit": "lenta.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kampus-california-dan-utah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kampus-california-dan-utah.jpg",
+   "searchQuery": "ARPANET"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Packet switching",
+   "caption": "Teknik memecah data menjadi paket-paket yang merambat bebas lalu disusun ulang.",
+   "role": null,
+   "wikiTitle": "Packet switching",
+   "sourceUrl": "https://www.britannica.com/topic/ARPANET/A-packet-of-data",
+   "imageUrl": "https://cdn.britannica.com/83/192883-050-CF2D9B6D/diagram-Arpanet-September-1974.jpg",
+   "pageTitle": "ARPANET - Packet Data, Networking, Internet Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/packet-switching",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/packet-switching.jpg",
+   "searchQuery": "Packet switching arpanet"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

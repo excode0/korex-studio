@@ -1,0 +1,238 @@
+{
+ "slug": "cdn-konten-dekat",
+ "title": "CDN — Konten yang Tinggal di Sebelah Rumahmu",
+ "subtitle": "Server tepi di ratusan kota menyajikan salinan konten terdekat",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Edge Network",
+ "eraStart": "1998-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1998",
+ "status": "historis",
+ "statusNote": "Akamai didirikan 1998 dan menjadi pelopor CDN komersial; topologi CDN modern melibatkan anycast dan optimasi rute.",
+ "contentWarning": "Konten edukasi infrastruktur web. CDN dijelaskan sebagai jaringan salinan terdistribusi.",
+ "hook": "Saat kamu membuka video dari server di benua lain, datanya mungkin tidak pernah menyeberang samudra. CDN menyalin konten populer ke server tepi di kota terdekatmu, lalu menyajikannya dari sana. Akamai yang didirikan 1998 adalah pelopor jaringan semacam ini.",
+ "summary": "Content Delivery Network adalah jaringan server tepi terdistribusi yang menyalin dan menyajikan konten statis (serta semakin banyak konten dinamis) dari lokasi geografis terdekat ke pengunjung, mengurangi latensi dan beban server asal. DNS/anycast mengarahkan pengguna ke tepi terdekat, dan cache di tepi melayani sebagian besar permintaan tanpa menyentuh origin.",
+ "cast": [
+  {
+   "label": "Server tepi (edge)",
+   "caption": "Salinan konten di kota terdekat pengguna yang disajikan cepat.",
+   "role": "RATUSAN KOTA",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Content_delivery_network",
+   "wikiTitle": "Content delivery network",
+   "imageUrl": "/assets/photos/cdn-konten-dekat/server-tepi-edge.png",
+   "credit": "directiveconsulting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Akamai 1998",
+   "caption": "Perusahaan CDN komersial pionir yang didirikan pada 1998.",
+   "role": "1998",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Akamai",
+   "wikiTitle": "Akamai"
+  }
+ ],
+ "places": [
+  {
+   "label": "Ratusan kota dunia",
+   "caption": "Lokasi point-of-presence CDN yang melayani konten paling dekat.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Content_delivery_network",
+   "wikiTitle": "Content delivery network",
+   "imageUrl": "/assets/photos/cdn-konten-dekat/ratusan-kota-dunia.jpg",
+   "credit": "skillbox.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Pengarahan anycast",
+   "caption": "Mekanisme routing yang mengirim permintaan pengguna ke tepi terdekat secara otomatis.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Content_delivery_network",
+   "wikiTitle": "Content delivery network",
+   "imageUrl": "/assets/photos/cdn-konten-dekat/pengarahan-anycast.webp",
+   "credit": "www.hostwinds.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SALINAN TINGGAL DI SEBELAH",
+   "day": 0,
+   "dateLabel": "Edge terdekat",
+   "headline": "Tidak perlu menyeberang samudra.",
+   "lines": [
+    "Konten populer disalin CDN ke server-server tepi di banyak kota.",
+    "Browser-mu diarahkan ke salinan terdekat secara geografis.",
+    "Video yang kamu tonton mungkin lahir dari gedung beberapa kilometer jauhnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "ANYCAST",
+    "TERDEKAT"
+   ]
+  },
+  {
+   "chapter": "BAB · 1998 AKAMAI DIMULAI",
+   "day": 30,
+   "dateLabel": "CDN komersial pertama",
+   "headline": "Ide salinan terdistribusi.",
+   "lines": [
+    "Akamai didirikan pada 1998 untuk memecahkan masalah konten web yang lambat dari satu server.",
+    "Jaringannya menyalin konten ke puluhan ribu server di seluruh dunia sejak awal.",
+    "CDN menjadi tulang punggung halaman web dan streaming modern."
+   ],
+   "art": "archive",
+   "highlight": [
+    "1998",
+    "AKAMAI"
+   ]
+  },
+  {
+   "chapter": "BAB · ORIGIN JARANG DISENTUH",
+   "day": 60,
+   "dateLabel": "Cache tepi melayani",
+   "headline": "Server asal bernapas.",
+   "lines": [
+    "Sebagian besar permintaan berhenti dan dijawab cache tepi.",
+    "Server asal hanya mengisi ulang cache yang kedaluwarsa atau konten baru.",
+    "Lonjakan trafik viral diserap tepi, bukan melumpuhkan asal."
+   ],
+   "art": "street",
+   "highlight": [
+    "CACHE TEPI",
+    "ORIGIN TENANG"
+   ]
+  },
+  {
+   "chapter": "BAB · LATENSI ADALAH JARINGAN",
+   "day": 90,
+   "dateLabel": "Kecepatan cahaya terbatas",
+   "headline": "Geografi adalah performa.",
+   "lines": [
+    "Sinyal tidak bisa lebih cepat dari cahaya dalam serat.",
+    "Satu-satunya cara mengurangi latensi adalah mendekatkan kontennya.",
+    "CDN adalah jawaban fisik atas batas kecepatan cahaya itu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CAHAYA",
+    "GEOGRAFI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Konten yang tinggal di sebelah rumahmu.",
+  "lines": [
+   "CDN menyalin konten ke ratusan kota dan menyajikannya dari tepi terdekatmu.",
+   "Origin jarang disentuh — tepi yang bekerja untuk dunia."
+  ],
+  "art": "archive",
+  "dateLabel": "Infrastruktur Web",
+  "highlight": [
+   "ANYCAST",
+   "EDGE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Komputasi ikut ke tepi.",
+  "lines": [
+   "Fungsi serverless kini berjalan di tepi CDN juga.",
+   "Salinan di sebelah rumah itu kini ikut menghitung."
+  ],
+  "art": "archive",
+  "dateLabel": "Edge Computing",
+  "highlight": [
+   "EDGE FUNC"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Content delivery network",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Akamai Technologies",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Akamai_Technologies",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "What is a CDN — Cloudflare",
+   "publisher": "Cloudflare",
+   "url": "https://www.cloudflare.com/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SALINAN TINGGAL DI SEBELAH",
+   "day": 0,
+   "dateLabel": "Edge terdekat",
+   "headline": "Tidak perlu menyeberang samudra.",
+   "lines": [
+    "Konten populer disalin CDN ke server-server tepi di banyak kota.",
+    "Browser-mu diarahkan ke salinan terdekat secara geografis.",
+    "Video yang kamu tonton mungkin lahir dari gedung beberapa kilometer jauhnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "ANYCAST",
+    "TERDEKAT"
+   ]
+  },
+  {
+   "chapter": "BAB · 1998 AKAMAI DIMULAI",
+   "day": 30,
+   "dateLabel": "CDN komersial pertama",
+   "headline": "Ide salinan terdistribusi.",
+   "lines": [
+    "Akamai didirikan pada 1998 untuk memecahkan masalah konten web yang lambat dari satu server.",
+    "Jaringannya menyalin konten ke puluhan ribu server di seluruh dunia sejak awal.",
+    "CDN menjadi tulang punggung halaman web dan streaming modern."
+   ],
+   "art": "archive",
+   "highlight": [
+    "1998",
+    "AKAMAI"
+   ]
+  },
+  {
+   "chapter": "BAB · ORIGIN JARANG DISENTUH",
+   "day": 60,
+   "dateLabel": "Cache tepi melayani",
+   "headline": "Server asal bernapas.",
+   "lines": [
+    "Sebagian besar permintaan berhenti dan dijawab cache tepi.",
+    "Server asal hanya mengisi ulang cache yang kedaluwarsa atau konten baru.",
+    "Lonjakan trafik viral diserap tepi, bukan melumpuhkan asal."
+   ],
+   "art": "street",
+   "highlight": [
+    "CACHE TEPI",
+    "ORIGIN TENANG"
+   ]
+  },
+  {
+   "chapter": "BAB · LATENSI ADALAH JARINGAN",
+   "day": 90,
+   "dateLabel": "Kecepatan cahaya terbatas",
+   "headline": "Geografi adalah performa.",
+   "lines": [
+    "Sinyal tidak bisa lebih cepat dari cahaya dalam serat.",
+    "Satu-satunya cara mengurangi latensi adalah mendekatkan kontennya.",
+    "CDN adalah jawaban fisik atas batas kecepatan cahaya itu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CAHAYA",
+    "GEOGRAFI"
+   ]
+  }
+ ]
+}

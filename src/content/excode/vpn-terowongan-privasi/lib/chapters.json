@@ -1,0 +1,102 @@
+{
+ "slug": "vpn-terowongan-privasi",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2000-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "VPN bekerja seperti terowongan tertutup yang menggali menembus internet publik. Lalu lintasmu dibungkus enkripsi, dilempar ke server VPN, dan baru dari sanalah ia muncul seolah-olah berangkat dari kota server itu. Penyedia WiFi dan ISP hanya melihat terowongannya, bukan isinya.",
+ "hookHeadline": "VPN bekerja seperti terowongan tertutup yang menggali menembus interne",
+ "statusNote": "Sifat pemindahan kepercayaan VPN adalah fakta arsitektur yangmapan; kualitas enkripsi dan kebijakan log bervariasi antarpenyedia VPN.",
+ "summary": "Virtual Private Network membuat jaringan privat virtual di atas infrastruktur publik: perangkat mengenkripsi lalu lintas dan mengirimkannya melalui tunnel ke server VPN, yang kemudian meneruskannya ke tujuan dengan alamat IP server itu. Akibatnya penyedia jaringan lokal tidak dapat membaca isi dan tujuan langsungmu, meskipun penyedia VPN itu sendiri dapat melihatnya — VPN memindahkan kepercayaan, bukan menghapusnya.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · DIBUNGKUS DULU BARU DIKIRIM",
+   "dateLabel": "Enkripsi tunnel",
+   "headline": "Isi tak terbaca di jalan.",
+   "art": "evidence",
+   "highlight": [
+    "TERENKRIPSI",
+    "AMPLOP"
+   ],
+   "lines": [
+    "Perangkatmu mengenkripsi seluruh lalu lintas sebelum masuk internet publik.",
+    "Paket terenkripsi itu hanya bermakna bagi server VPN di ujung terowongannya.",
+    "Pengintip di jaringan lokal hanya melihat amplop tertutup rapat."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · MUNCUL DARI KOTA LAIN",
+   "dateLabel": "IP server VPN",
+   "headline": "Alamat siluman geografis.",
+   "art": "archive",
+   "highlight": [
+    "IP SERVER",
+    "LOKASI SEMU"
+   ],
+   "lines": [
+    "Dari server VPN, lalu lintasmu diteruskan ke situs tujuan.",
+    "Situs itu melihat alamat IP server VPN, bukan alamat rumahmu.",
+    "Kamu tampak berangkat dari kota tempat server itu berada."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · KEPERCAYAAN BERPINDAH",
+   "dateLabel": "VPN melihatmu",
+   "headline": "Bukan anonim mutlak.",
+   "art": "street",
+   "highlight": [
+    "PINDAH PERCAYA",
+    "BUKAN ANONIM PENUH"
+   ],
+   "lines": [
+    "Penyedia VPN berada di posisi melihat lalu lintas yang keluar darimu.",
+    "VPN memindahkan titik percaya dari ISP ke penyedia VPN, tidak menghapusnya.",
+    "Memilih VPN adalah memilih siapa yang kamu percayai."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · BUKAN PERISAI SEGALANYA",
+   "dateLabel": "Batas VPN",
+   "headline": "Cookie dan akun tetap mengenalimu.",
+   "art": "archive",
+   "highlight": [
+    "COOKIE",
+    "LOGIN"
+   ],
+   "lines": [
+    "Situs tetap dapat mengenalimu dari cookie, login, dan sidik browser.",
+    "VPN tidak menyembunyikan siapa dirimu dari layanan yang kamu masuki sendiri.",
+    "Terowongannya melindungi jalan, bukan identitas di ujung jalan."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Terowongan, bukan jubah gaib.",
+  "lines": [
+   "VPN mengenkripsi jalanmu dan memindahkan titik percayamu ke penyedia VPN.",
+   "Ia melindungi perjalanan — bukan menyamarkan siapa yang tiba."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi Jaringan",
+  "highlight": [
+   "TUNNEL",
+   "IP SERVER"
+  ]
+ },
+ "aftermath": {
+  "headline": "Protokol makin cepat.",
+  "lines": [
+   "WireGuard dan protokol modern memangkas overhead terowongan lama.",
+   "Terowongan privat itu kini lebih ringan dari sebelumnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Protokol VPN",
+  "highlight": [
+   "WIREGUARD"
+  ]
+ }
+}

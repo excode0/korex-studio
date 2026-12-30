@@ -1,0 +1,244 @@
+{
+ "slug": "lidar-melihat-jarak",
+ "title": "LiDAR — Mengukur Dunia dengan Denyut Cahaya",
+ "subtitle": "Waktu tempuh laser menjadi peta tiga dimensi real-time",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Penginderaan Jarak",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Prinsip time-of-flight adalah fisika standar; resolusi dan jangkauannya bervariasi besar antar-model sensor.",
+ "contentWarning": "Konten edukasi penginderaan. LiDAR dijelaskan sebagai pengukur jarak laser yang umum dan aman dalam pemakaian normal.",
+ "hook": "LiDAR tidak benar-benar ‘melihat’. Ia menembakkan denyut laser, mengukur berapa lama denyut itu pulang, dan dari waktu tempuh itu menghitung jarak dengan presisi sentimeter. Jutaan denyut per detik kemudian menyusun awan titik tiga dimensi sekitarmu — peta yang dibangun dari gema cahaya.",
+ "summary": "LiDAR (Light Detection and Ranging) mengukur jarak dengan time-of-flight: pulsa laser dipancarkan, dipantulkan objek, dan waktu tempuh pulang-pergi dikali setengah kecepatan cahaya menghasilkan jarak. Pemindaian cepat menghasilkan point cloud tiga dimensi yang dipakai pemetaan, arkeologi udara, dan persepsi kendaraan otonom.",
+ "cast": [
+  {
+   "label": "LiDAR scanner",
+   "caption": "Sensor yang memancarkan pulsa laser dan menghitung jarak dari waktu tempuhnya.",
+   "role": "TIME-OF-FLIGHT",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lidar",
+   "wikiTitle": "Lidar",
+   "imageUrl": "/assets/photos/lidar-melihat-jarak/lidar-scanner.webp",
+   "pageTitle": "File:Starfire Optical Range - sodium laser.jpg",
+   "credit": "topodrone.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Point cloud",
+   "caption": "Awan jutaan titik tiga dimensi hasil pemindaian LiDAR.",
+   "role": "AWAN TITIK",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Point_cloud",
+   "wikiTitle": "Point cloud",
+   "imageUrl": "/assets/photos/lidar-melihat-jarak/point-cloud.jpg",
+   "credit": "altigator.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Jalan dan medan udara",
+   "caption": "Ruang tempat LiDAR memetakan jarak dalam tiga dimensi.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lidar",
+   "wikiTitle": "Lidar",
+   "imageUrl": "/assets/photos/lidar-melihat-jarak/jalan-dan-medan-udara.jpg",
+   "pageTitle": "File:Starfire Optical Range - sodium laser.jpg",
+   "credit": "Wikimedia Commons",
+   "license": "Public domain"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Pulsa laser pulang-pergi",
+   "caption": "Mekanisme pengukuran jarak dari lama perjalanan cahaya pulsa.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lidar",
+   "wikiTitle": "Lidar",
+   "imageUrl": "/assets/photos/lidar-melihat-jarak/pulsa-laser-pulang-pergi.jpg",
+   "pageTitle": "File:Starfire Optical Range - sodium laser.jpg",
+   "credit": "www.slashgear.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · MENGUKUR DENGAN WAKTU CAHAYA",
+   "day": 0,
+   "dateLabel": "Time-of-flight",
+   "headline": "Jarak adalah waktu tempuh.",
+   "lines": [
+    "LiDAR menembakkan pulsa laser singkat ke arah yang ditargetkan.",
+    "Cahaya pulsa memantul dari objek dan kembali ke detektor.",
+    "Waktu pulang-pergi itu dikali setengah kecepatan cahaya menjadi jarak persis."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PULSA LASER",
+    "½c × t"
+   ]
+  },
+  {
+   "chapter": "BAB · JUTAAN TITIK MENJADI PETA",
+   "day": 30,
+   "dateLabel": "Point cloud",
+   "headline": "Awan alih-alih foto.",
+   "lines": [
+    "Ribuan sampai jutaan denyut per detik menyambar ke berbagai arah.",
+    "Tiap denyut menghasilkan satu titik berkoordinat tiga dimensi.",
+    "Bersama-sama mereka membentuk awan titik yang adalah peta padat real-time."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POINT CLOUD",
+    "3D"
+   ]
+  },
+  {
+   "chapter": "BAB · TERBANG MEMETAKAN BUMI",
+   "day": 60,
+   "dateLabel": "LiDAR udara arkeologi",
+   "headline": "Menembus sela kanopi hutan.",
+   "lines": [
+    "Pesawat membawa LiDAR memindai medan dari udara dengan denyut ke bawah.",
+    "Di hutan lebat, sebagian pulsa menyusup celah pohon hingga ke tanah.",
+    "Arkeolog menemukan struktur kuno tersembunyi yang tak terlihat dari foto udara."
+   ],
+   "art": "street",
+   "highlight": [
+    "UDARA",
+    "ARSITEKTUR HILANG"
+   ]
+  },
+  {
+   "chapter": "BAB · MATA MOBIL OTONOM",
+   "day": 90,
+   "dateLabel": "Persepsi kendaraan",
+   "headline": "Melihat tanpa lampu pun bisa.",
+   "lines": [
+    "Mobil otonom memakai LiDAR memetakan jalan, pejalan, dan kendaraan sekitar dalam milidetik.",
+    "Data jaraknya melengkapi kamera yang bergantung pada cahaya dan warna.",
+    "Sensor yang bekerja dalam gelap total itulah yang membuatnya berharga."
+   ],
+   "art": "archive",
+   "highlight": [
+    "OTONOM",
+    "GELAP TOTAL"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Peta dari gema, bukan dari gambar.",
+  "lines": [
+   "Waktu tempuh pulsa laser menjadi jarak; jutaan titik menjadi dunia tiga dimensi.",
+   "LiDAR mengukur dengan cahaya apa yang kamera hanya bisa tebak."
+  ],
+  "art": "archive",
+  "dateLabel": "Penginderaan Jarak",
+  "highlight": [
+   "TOF",
+   "POINT CLOUD"
+  ]
+ },
+ "aftermath": {
+  "headline": "Makin kecil masuk ponsel.",
+  "lines": [
+   "LiDAR mini kini tertanam di ponsel dan tablet kelas atas untuk fokus dan pengukuran.",
+   "Pengukur cahaya itu berpindah dari pesawat survei ke sakumu."
+  ],
+  "art": "archive",
+  "dateLabel": "LiDAR Konsumer",
+  "highlight": [
+   "PONSEL"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Lidar",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Lidar",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Lidar — NOAA",
+   "publisher": "NOAA Ocean Service",
+   "url": "https://oceanservice.noaa.gov/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Time-of-flight camera",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Time-of-flight_camera",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · MENGUKUR DENGAN WAKTU CAHAYA",
+   "day": 0,
+   "dateLabel": "Time-of-flight",
+   "headline": "Jarak adalah waktu tempuh.",
+   "lines": [
+    "LiDAR menembakkan pulsa laser singkat ke arah yang ditargetkan.",
+    "Cahaya pulsa memantul dari objek dan kembali ke detektor.",
+    "Waktu pulang-pergi itu dikali setengah kecepatan cahaya menjadi jarak persis."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PULSA LASER",
+    "½c × t"
+   ]
+  },
+  {
+   "chapter": "BAB · JUTAAN TITIK MENJADI PETA",
+   "day": 30,
+   "dateLabel": "Point cloud",
+   "headline": "Awan alih-alih foto.",
+   "lines": [
+    "Ribuan sampai jutaan denyut per detik menyambar ke berbagai arah.",
+    "Tiap denyut menghasilkan satu titik berkoordinat tiga dimensi.",
+    "Bersama-sama mereka membentuk awan titik yang adalah peta padat real-time."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POINT CLOUD",
+    "3D"
+   ]
+  },
+  {
+   "chapter": "BAB · TERBANG MEMETAKAN BUMI",
+   "day": 60,
+   "dateLabel": "LiDAR udara arkeologi",
+   "headline": "Menembus sela kanopi hutan.",
+   "lines": [
+    "Pesawat membawa LiDAR memindai medan dari udara dengan denyut ke bawah.",
+    "Di hutan lebat, sebagian pulsa menyusup celah pohon hingga ke tanah.",
+    "Arkeolog menemukan struktur kuno tersembunyi yang tak terlihat dari foto udara."
+   ],
+   "art": "street",
+   "highlight": [
+    "UDARA",
+    "ARSITEKTUR HILANG"
+   ]
+  },
+  {
+   "chapter": "BAB · MATA MOBIL OTONOM",
+   "day": 90,
+   "dateLabel": "Persepsi kendaraan",
+   "headline": "Melihat tanpa lampu pun bisa.",
+   "lines": [
+    "Mobil otonom memakai LiDAR memetakan jalan, pejalan, dan kendaraan sekitar dalam milidetik.",
+    "Data jaraknya melengkapi kamera yang bergantung pada cahaya dan warna.",
+    "Sensor yang bekerja dalam gelap total itulah yang membuatnya berharga."
+   ],
+   "art": "archive",
+   "highlight": [
+    "OTONOM",
+    "GELAP TOTAL"
+   ]
+  }
+ ]
+}

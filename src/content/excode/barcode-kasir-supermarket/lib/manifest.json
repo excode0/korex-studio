@@ -1,0 +1,241 @@
+{
+ "slug": "barcode-kasir-supermarket",
+ "title": "Barcode Supermarket — Garis Hitam yang Menyimpan Angka",
+ "subtitle": "Pola lebar garis dan spasi kode UPC dibaca pemindai laser dan diperiksa digit ceknya sebelum harga muncul",
+ "subGenre": "teknologi-ritel",
+ "channel": "excode",
+ "region": "Supermarket",
+ "yearLabel": "Format UPC",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan struktur UPC umum; sistem pembayaran toko di belakangnya bervariasi per jaringan ritel.",
+ "contentWarning": "Pembahasan teknologi ritel umum; contoh jumlah digit merujuk format UPC-A yang dominan.",
+ "hook": "Garis hitam menyimpan angka. Barcode kasir adalah pola garis yang diubah pemindai menjadi nomor harga barang belanjaanmu.",
+ "summary": "Barcode UPC pada kemasan supermarket adalah representasi angka produk dalam pola perbedaan lebar garis hitam dan celah putihnya. Pemindai kasir menyinari pola itu dengan laser dan mengukur pantulan cahaya dari garis dan celah untuk menerjemahkannya kembali menjadi dua belas digit angka, termasuk satu digit cek pengaman yang memvalidasi pembacaan. Basis data toko kemudian mencocokkan nomor itu dengan nama produk dan harganya sehingga belanjaanmu terdaftar dalam sekejap di kasir.",
+ "cast": [
+  {
+   "label": "Pemindai laser kasir",
+   "caption": "Perangkat penyinar pola barcode yang mengukur pantulan garis hitam dan celah putihnya.",
+   "role": "BACA LASER",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Barcode_reader",
+   "wikiTitle": "Barcode reader",
+   "imageUrl": "/assets/photos/barcode-kasir-supermarket/pemindai-laser-kasir.jpg",
+   "credit": "bigamart.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Digit cek UPC",
+   "caption": "Angka pengaman terakhir yang memvalidasi keabsahan dua belas digit kode produk.",
+   "role": "VALIDASI CEPAT",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Product_Code",
+   "wikiTitle": "Universal Product Code",
+   "imageUrl": "/assets/photos/barcode-kasir-supermarket/digit-cek-upc.webp",
+   "credit": "www.encstore.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Kasir supermarket",
+   "caption": "Tempat setiap produk dipindai sesaat sebelum total belanjaan dihitung pembeli.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Supermarket_checkout",
+   "wikiTitle": "Supermarket checkout",
+   "imageUrl": "/assets/photos/barcode-kasir-supermarket/kasir-supermarket.jpg",
+   "pageTitle": "File:Supermarket checkout Tegut Tauberbischofsheim 6.jpg",
+   "credit": "Triplec85",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Basis data harga toko",
+   "caption": "Daftar nomor produk beserta nama dan harga yang dicocokkan dari hasil pindai barcode.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Store_pricing_database",
+   "wikiTitle": "Store pricing database",
+   "imageUrl": "/assets/photos/barcode-kasir-supermarket/basis-data-harga-toko.png",
+   "credit": "subscription.packtpub.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · LEBAR GARIS BERARTI ANGKA",
+   "day": 0,
+   "dateLabel": "Pola UPC",
+   "headline": "Hitam putih berbicara.",
+   "lines": [
+    "Barcode UPC adalah deretan garis hitam dan celah putih dengan lebar-lebar berbeda yang teratur.",
+    "Setiap digit produk diterjemahkan menjadi pola empat garis dan celah di dalam bloknya.",
+    "Lebar pola inilah seluruh pesan yang disimpan kemasan produk sejak dari pabriknya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LEBAR BERARTI",
+    "DUA BELAS DIGIT"
+   ]
+  },
+  {
+   "chapter": "BAB · LASER MENGUKUR PANTULAN",
+   "day": 30,
+   "dateLabel": "Pemindaian kasir",
+   "headline": "Cahaya bercerita lebar.",
+   "lines": [
+    "Pemindai kasir menyapu permukaan barcode dengan sinar laser yang bergerak cepat melintasinya.",
+    "Garis hitam memantulkan sedikit cahaya sementara celah putih memantulkan banyak ke sensornya.",
+    "Perbedaan pantulan itulah yang diubah pemindai menjadi urutan digit produknya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "LASER MENYAPU",
+    "PANTUL DIUKUR"
+   ]
+  },
+  {
+   "chapter": "BAB · DIGIT TERAKHIR MENJAGA",
+   "day": 60,
+   "dateLabel": "Checksum UPC",
+   "headline": "Salah baca ketahuan.",
+   "lines": [
+    "Digit kedua belas dari UPC adalah angka cek yang dihitung dari sebelas digit sebelumnya.",
+    "Pemindai memverifikasi hasil hitungan itu sebelum menerima pembacaan sebagai sah.",
+    "Satu garis meleset saja membuat digit cek gagal dan pemindaian diulang otomatis."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "DIGIT CEK",
+    "GAGAL DIULANG"
+   ]
+  },
+  {
+   "chapter": "BAB · NOMOR MENJADI HARGA",
+   "day": 90,
+   "dateLabel": "Basis data toko",
+   "headline": "Dari pindai ke total.",
+   "lines": [
+    "Nomor produk hasil pindai dicocokkan seketika dengan basis data nama dan harga toko itu.",
+    "Nama barang dan harganya muncul di layar kasir dalam sepersekian detik saja.",
+    "Seluruh deretan belanjaanmu menjadi total yang siap dibayar pada akhir antrean."
+   ],
+   "art": "archive",
+   "highlight": [
+    "COCOK CEPAT",
+    "TOTAL BELANJA"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Garis hitam adalah nomor produk.",
+  "lines": [
+   "Lebar garis dan celah diterjemahkan laser menjadi dua belas digit.",
+   "Digit cek menjaga setiap pindaian dari salah baca."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi ritel",
+  "highlight": [
+   "UPC"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kasir membaca tanpa mengetik.",
+  "lines": [
+   "Nomor di kemasan membawa nama dan harga dari basis data toko.",
+   "Sepersekian detik pindaian menggantikan pengetikan manual."
+  ],
+  "art": "archive",
+  "dateLabel": "Supermarket",
+  "highlight": [
+   "PINDAI CEPAT"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Universal Product Code",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Universal_Product_Code",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Barcode reader",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Barcode_reader",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "GS1 barcode standards",
+   "publisher": "GS1",
+   "url": "https://www.gs1.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · LEBAR GARIS BERARTI ANGKA",
+   "day": 0,
+   "dateLabel": "Pola UPC",
+   "headline": "Hitam putih berbicara.",
+   "lines": [
+    "Barcode UPC adalah deretan garis hitam dan celah putih dengan lebar-lebar berbeda yang teratur.",
+    "Setiap digit produk diterjemahkan menjadi pola empat garis dan celah di dalam bloknya.",
+    "Lebar pola inilah seluruh pesan yang disimpan kemasan produk sejak dari pabriknya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LEBAR BERARTI",
+    "DUA BELAS DIGIT"
+   ]
+  },
+  {
+   "chapter": "BAB · LASER MENGUKUR PANTULAN",
+   "day": 30,
+   "dateLabel": "Pemindaian kasir",
+   "headline": "Cahaya bercerita lebar.",
+   "lines": [
+    "Pemindai kasir menyapu permukaan barcode dengan sinar laser yang bergerak cepat melintasinya.",
+    "Garis hitam memantulkan sedikit cahaya sementara celah putih memantulkan banyak ke sensornya.",
+    "Perbedaan pantulan itulah yang diubah pemindai menjadi urutan digit produknya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "LASER MENYAPU",
+    "PANTUL DIUKUR"
+   ]
+  },
+  {
+   "chapter": "BAB · DIGIT TERAKHIR MENJAGA",
+   "day": 60,
+   "dateLabel": "Checksum UPC",
+   "headline": "Salah baca ketahuan.",
+   "lines": [
+    "Digit kedua belas dari UPC adalah angka cek yang dihitung dari sebelas digit sebelumnya.",
+    "Pemindai memverifikasi hasil hitungan itu sebelum menerima pembacaan sebagai sah.",
+    "Satu garis meleset saja membuat digit cek gagal dan pemindaian diulang otomatis."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "DIGIT CEK",
+    "GAGAL DIULANG"
+   ]
+  },
+  {
+   "chapter": "BAB · NOMOR MENJADI HARGA",
+   "day": 90,
+   "dateLabel": "Basis data toko",
+   "headline": "Dari pindai ke total.",
+   "lines": [
+    "Nomor produk hasil pindai dicocokkan seketika dengan basis data nama dan harga toko itu.",
+    "Nama barang dan harganya muncul di layar kasir dalam sepersekian detik saja.",
+    "Seluruh deretan belanjaanmu menjadi total yang siap dibayar pada akhir antrean."
+   ],
+   "art": "archive",
+   "highlight": [
+    "COCOK CEPAT",
+    "TOTAL BELANJA"
+   ]
+  }
+ ]
+}

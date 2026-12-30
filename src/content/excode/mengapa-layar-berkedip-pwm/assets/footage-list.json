@@ -1,0 +1,217 @@
+{
+ "slug": "mengapa-layar-berkedip-pwm",
+ "channel": "excode",
+ "title": "Kenapa Layar Berkedip — PWM di Balik Terangnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Layar yang tampak menyala stabil ternyata berkedip ribuan kali per detik. Tekniknya PWM — menyalakan-mematikan lampu ribuan kali demi mengatur terang. Sebagian mata merasakannya sebagai lelah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TERANG DARI KEDIPAN — Mata merata-ratakan.",
+   "dateLabel": "Menyala–mati bergantian",
+   "brief": "Layar LED tidak selalu menyala penuh untuk mengatur terangnya. Ia berkedip ribuan kali per detik dan matamu merata-ratakan kedipan itu menjadi terang stabil. Semakin lama proporsi menyala, semakin terang layar terasa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · REDUP MAKIN TERASA — Di kecerahan rendah.",
+   "dateLabel": "Proporsi menyala kecil",
+   "brief": "Pada kecerahan rendah, LED menyala hanya sebagian kecil waktu. Kedipan yang jarang itu lebih mudah ditangkap mata yang sensitif. Mode malam dengan terang rendah justru memperparah kedipan relatifnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · FREKUENSI BERBEDA-BEDA — Tiap perangkat berbeda.",
+   "dateLabel": "Ratusan sampai ribuan Hz",
+   "brief": "Frekuensi PWM tiap produk berbeda, dari ratusan hertz sampai ribuan hertz pada model modern. Kamera gerak lambat dapat memperlihatkan kedipan yang tak terlihat mata telanjang. Angka hertz itulah spesifikasi tak terlihat di balik layar yang ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ALTERNATIF DC DIMMING — Arus dikurangi langsung.",
+   "dateLabel": "Redup tanpa kedip",
+   "brief": "Sebagian produsen meredupkan dengan menurunkan arus secara konstan (DC dimming). Tanpa kedipan, mata sensitif umumnya lebih nyaman pada metode itu. Dua filsafat mengatur terang kini bersaing di layar premium.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terang adalah rata-rata kedipan.",
+   "dateLabel": "Teknologi Layar",
+   "brief": "PWM menyalakan-mematikan LED ribuan kali per detik; matamu yang merata-ratakannya. Redup justru paling terasa — dan DC dimming adalah jawabannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Frekuensi naik tiap generasi.",
+   "dateLabel": "Layar Modern",
+   "brief": "Produsen menaikkan frekuensi PWM dan opsi bebas kedip pada layar baru. Kedipan tak terlihat itu kini menjadi angka pemasaran layar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "PWM (pulse-width modulation)",
+   "caption": "Teknik mengatur terang layar dengan menyalakan-mematikan LED bergantian.",
+   "role": "RIBUAN HZ",
+   "wikiTitle": "Pulse-width modulation",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pulse-width_modulation",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/pwm-pulse-width-modulation",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kecerahan rendah",
+   "caption": "Kondisi proporsi menyala kecil sehingga kedipan relatif lebih terasa.",
+   "role": "TERASA DI MATA SENSITIF",
+   "wikiTitle": "Pulse-width modulation",
+   "sourceUrl": "https://www.engineeringbyte.com/analyze-pulse-width-modulation-pwm-technique",
+   "imageUrl": "https://www.engineeringbyte.com/images/digital-communication/experiment-4/pulse-width-modulation(a)signl(b)pwm.jpg",
+   "pageTitle": "Analyze Pulse Width Modulation (PWM)",
+   "credit": "www.engineeringbyte.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kecerahan-rendah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kecerahan-rendah.jpg",
+   "searchQuery": "Pulse-width modulation pulse"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Layar ponsel dan monitor",
+   "caption": "Panel yang mengatur terang dengan kedipan PWM di baliknya.",
+   "role": null,
+   "wikiTitle": "Pulse-width modulation",
+   "sourceUrl": "https://thecustomizewindows.com/2023/06/what-is-pulse-width-modulation-pwm/",
+   "imageUrl": "https://thecustomizewindows.cachefly.net/wp-content/uploads/2023/06/Pulse-Width-Modulation-PWM.jpg",
+   "pageTitle": "What is Pulse Width Modulation (PWM)?",
+   "credit": "thecustomizewindows.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/layar-ponsel-dan-monitor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/layar-ponsel-dan-monitor.jpg",
+   "searchQuery": "Pulse-width modulation pulse"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Video gerak lambat layar",
+   "caption": "Rekaman kamera gerak lambat yang memperlihatkan kedipan layar LED.",
+   "role": null,
+   "wikiTitle": "Pulse-width modulation",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pulse-width_modulation",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/video-gerak-lambat-layar",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

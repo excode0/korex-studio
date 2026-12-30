@@ -1,0 +1,63 @@
+DOWNLOAD LIST — bluetooth-gelombang-pendek (channel excode)
+Judul: Bluetooth — Gelombang Pendek untuk Gadget Terdekat
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Bluetooth, Harald Bluetooth, Bluetooth
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Headphone nirkabelmu tidak terhubung lewat kabel dan tidak lewat WiFi rumah. Ia memakai Bluetooth: radio pita 2,4 GHz yang melompat frekuens
+     Isi narasi:  Bluetooth — Gelombang Pendek untuk Gadget Terdekat
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-HBmLOHilRm8 — How To: Comment connecter ma barre de son à mon téléviseur via Bluetooth ? | Samsung
+       -> https://archive.org/download/youtube-HBmLOHilRm8/HBmLOHilRm8.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Menghindari tabrakan.
+     Isi narasi:  Radio Bluetooth klasik berpindah kanal 79 kali dalam pita 2,4 GHz. Ia melompat hingga 1.600 kali per detik mengikuti pola yang disepakati bersama. Tabrakan deng
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-ijh2M88pneU — Parlante Bluetooth LG XBOOM Go PM1 | Conoce a tu nuevo compañero para oír música
+       -> https://archive.org/download/youtube-ijh2M88pneU/ijh2M88pneU.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu standar untuk semua merek.
+     Isi narasi:  Ericsson mengusulkan teknologi ini pada pertengahan 1990-an. Pada 1998 lima perusahaan membentuk Bluetooth SIG untuk menstandardisasikannya. Nama Harald Bluetoo
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Sensor bertahun-tahun baterai.
+     Isi narasi:  Bluetooth Low Energy muncul pada Bluetooth 4.0 pada 2010 untuk perangkat berkala pendek. Sensor kesehatan dan beacon kini berjalan setahun lebih dari baterai ka
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Bukan untuk jarak jauh.
+     Isi narasi:  Bluetooth dirancang untuk personal area puluhan meter, bukan kota. Jangkauannya yang pendek justru fitur privasi dan efisiensi dayanya. Headphone, keyboard, dan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Raja Viking untuk jarak dekat.
+     Isi narasi:  Lompatan frekuensi 2,4 GHz dan hemat daya BLE membuat gadget terdekat saling bicara. Nama raja abad ke-10 itu kini terpatri di miliaran chip.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Audio dan IoT makin padat.
+     Isi narasi:  Bluetooth audio dan mesh memperluas perannya ke rumah pintar. Gelombang pendek itu kini menghidupi rumah pintar.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

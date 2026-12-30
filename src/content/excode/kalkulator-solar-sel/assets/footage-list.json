@@ -1,0 +1,223 @@
+{
+ "slug": "kalkulator-solar-sel",
+ "channel": "excode",
+ "title": "Kalkulator Solar — Listrik dari Cahaya Layarnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Cahaya menyalakan hitungannya. Sel surya kalkulator mengubah cahaya ruangan menjadi listrik layar dan sirkuit hitungnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · CAHAYA JADI TEGANGAN — Foton membebaskan elektron.",
+   "dateLabel": "Sambungan p-n silikon",
+   "brief": "Panel sel surya kalkulator terdiri atas sambungan p-n semikonduktor silikon yang terpapar cahaya langsung di permukaan atasnya. Foton cahaya ruangan atau Matahari yang menghantam silikon itu membebaskan elektron-elektron menjadi arus listri",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MIKROVOLT MENYALAKAN LAYAR — LCD dan logika hitung.",
+   "dateLabel": "Sirkuit hemat daya",
+   "brief": "Tegangan mikro hasil sel surya itu dialirkan ke sirkuit kalkulator dan layar kristal cairnya yang sangat hemat konsumsi dayanya. Setiap tekanan tombol hitung pengguna mengubah tegangan mikro itu menjadi sinyal logika yang ditampilkan angkan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BATERAI KECIL TAK PERLU — Cahaya adalah baterainya.",
+   "dateLabel": "Model dasar surya murni",
+   "brief": "Banyak kalkulator surya dasar sama sekali tidak memiliki baterai internal yang perlu diganti sepanjang umur pakainya. Selama cahaya ruangan atau Matahari cukup menimpa panel suryanya, kalkulator itu selalu siap dipakai menghitung penggunany",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · GELAP MEMATIKAN HITUNGAN — Redup berhenti bekerja.",
+   "dateLabel": "Tanpa cahaya cukup",
+   "brief": "Di kegelapan total kalkulator surya tanpa baterai cadangan tidak memiliki sumber daya apa pun untuk menyalakan layarnya. Beberapa model menambahkan kapasitor kecil penyimpan daya singkat agar hitungan terakhirnya tetap terbaca sesaat di gel",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Foton menjadi angka di layar kalkulatormu.",
+   "dateLabel": "Elektronik surya",
+   "brief": "Sel fotovoltaik silikon mengubah cahaya ruangan menjadi tegangan mikro yang menyalakan sirkuit dan layar kristal cair kalkulator surya penggunanya. Tanpa baterai sama sekali kalkulator itu bekerja selama cahaya cukup menimpa panel suryanya ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tanpa baterai, cahayalah baterainya.",
+   "dateLabel": "Meja hitung",
+   "brief": "Kalkulator surya adalah contoh fotovoltaik paling familiar yang hidup di atas meja belajar dan kasir setiap orang. Foton cahaya ruangan menjadi angka hitungan yang tampil tepat di depan mata penggunanya seketika.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sel surya kalkulator",
+   "caption": "Panel silikon fotovoltaik kecil di permukaan kalkulator pengubah cahaya ruangan menjadi listrik mikro sirkuit hitungnya.",
+   "role": "LISTRIK CAHAYA",
+   "wikiTitle": "Solar calculator",
+   "sourceUrl": "https://www.energysage.com/solar/calculator/?rc=ngdny_edu",
+   "imageUrl": "https://www.energysage.com/static/img/social-og/calculator-social.jpg",
+   "pageTitle": "Solar Calculator: Estimate 2026 Solar Savings EnergySage",
+   "credit": "www.energysage.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sel-surya-kalkulator",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sel-surya-kalkulator.jpg",
+   "searchQuery": "Solar calculator calculator"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Efek fotovoltaik silikon",
+   "caption": "Fenomena sambungan semikonduktor yang mengubah foton cahaya menjadi tegangan listrik mikro pada sel suryanya.",
+   "role": "FOTON JADI VOLT",
+   "wikiTitle": "Photovoltaic effect",
+   "sourceUrl": "https://www.electrical4u.com/what-is-photovoltaic-effect/",
+   "imageUrl": "https://www.electrical4u.com/wp-content/uploads/What-is-Photovoltaic-Effect.png",
+   "pageTitle": "What is Photovoltaic Effect? Electrical4U",
+   "credit": "www.electrical4u.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/efek-fotovoltaik-silikon",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/efek-fotovoltaik-silikon.webp",
+   "searchQuery": "Photovoltaic effect calculator"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Meja belajar dan kasir",
+   "caption": "Tempat kalkulator surya menghitung di bawah lampu ruangan dan cahaya Matahari setiap hari tanpa baterai cadangannya.",
+   "role": null,
+   "wikiTitle": "Desks cashiers",
+   "sourceUrl": "https://shunhongmetal.en.made-in-china.com/product/PFzTgbwoAqcm/China-Cashier-Desks-for-Shops-Simple-Design-Store-Shopping-Mall-Checkout-Counter.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00cnPiqabFAukW/Cashier-Desks-for-Shops-Simple-Design-Store-Shopping-Mall-Checkout-Counter.webp",
+   "pageTitle": "Cashier Desks for Shops Simple Design Store Shopping Mall Checkout Counter - Checkout Desk and Checkout Counter Desk",
+   "credit": "shunhongmetal.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/meja-belajar-dan-kasir",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/meja-belajar-dan-kasir.webp",
+   "searchQuery": "Desks cashiers"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Layar kristal cair kalkulator",
+   "caption": "Tampilan LCD hemat daya yang menyala oleh tegangan mikro sel surya kalkulator di bawah cahaya ruangan cukup.",
+   "role": null,
+   "wikiTitle": "LCD calculator display",
+   "sourceUrl": "https://www.webstaurantstore.com/canon-cnm0633c001-tx-220tsii-12-digit-lcd-portable-display-calculator/328CNM0633C0.html",
+   "imageUrl": "https://www.webstaurantstore.com/images/products/large/538859/1964288.jpg",
+   "pageTitle": "Canon 0633C001 TX-220TSII 12-Digit LCD Portable Display Calculator",
+   "credit": "www.webstaurantstore.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/layar-kristal-cair-kalkulator",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/layar-kristal-cair-kalkulator.jpg",
+   "searchQuery": "LCD calculator display calculator"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

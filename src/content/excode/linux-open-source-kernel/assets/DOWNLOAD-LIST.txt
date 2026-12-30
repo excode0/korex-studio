@@ -1,0 +1,59 @@
+DOWNLOAD LIST — linux-open-source-kernel (channel excode)
+Judul: Linux — Kernel Terbuka untuk Semua Perangkat
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Linus Torvalds, Linux kernel, Linux, Linux
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pada Agustus 1991 mahasiswa Finlandia Linus Torvalds mengumumkan proyek hobi kecilnya: sistem operasi mirip Unix yang bebas. Tiga dekade kem
+     Isi narasi:  Linux — Kernel Terbuka untuk Semua Perangkat
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Proyek hobi yang tidak kecil akibatnya.
+     Isi narasi:  Pada 25 Agustus 1991 Linus Torvalds mengumumkan proyek hobinya di grup diskusi comp.os.minix. Ia menulisnya sebagai sistem mirip Unix yang bebas untuk komputer 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Boleh pakai asal tetap terbuka.
+     Isi narasi:  Kernel Linux dirilis di bawah GNU General Public License. Siapa pun boleh memakai dan memodifikasinya selama turunannya tetap terbuka. Model itu menarik ribuan 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Ubuntu, Debian, Android.
+     Isi narasi:  Linux pada ketat adalah kernelnya saja, bukan sistem operasi lengkapnya. Distribusi seperti Ubuntu dan Debian membungkusnya dengan aplikasi dan alat. Android me
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Mayoritas internet bersandar padanya.
+     Isi narasi:  Hampir semua superkomputer, mayoritas server web, dan miliaran ponsel berjalan beragam Linux. Kebanyakan penggunanya bahkan tidak pernah tahu. Kernel hobi 1991 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Proyek hobi yang menopang planet.
+     Isi narasi:  Kernel GPL 1991 itu kini menjalankan server, ponsel, dan superkomputer dunia. Linux membuktikan perangkat lunak terbuka dapat mengungguli yang tertutup.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kontribusi global tak henti.
+     Isi narasi:  Ribuan pengembang perusahaan dan komunitas memperbarui kernel setiap rilis. Hobi Agustus itu kini adalah proyek kolaborasi terbesar umat manusia di perangkat lu
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

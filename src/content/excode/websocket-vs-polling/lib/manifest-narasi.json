@@ -1,0 +1,258 @@
+{
+ "slug": "websocket-vs-polling",
+ "title": "WebSocket vs Polling — Dua Cara Ponsel Mendengar Kabar",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3101,
+ "totalSeconds": 103.4,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "RFC 6455",
+   "headline": "Server menunggumu bertanya terus.",
+   "lines": [
+    "Server menunggumu bertanya terus. Polling membuat klien bertanya berulang, WebSocket membuka satu jalur dua arah yang terus terjaga."
+   ],
+   "audioSec": 9.103,
+   "startFrame": 0,
+   "durationFrames": 273,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server menunggumu bertanya terus. Polling membuat klien bertanya berulang,"
+    },
+    {
+     "index": 1,
+     "text": "WebSocket membuka satu jalur dua arah yang terus terjaga."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · BERTANYA TAK HENTI",
+   "day": 0,
+   "dateLabel": "Polling klasik",
+   "headline": "Sudah ada yang baru?",
+   "lines": [
+    "Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu.",
+    "Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel percuma.",
+    "Pola ini sederhana dan menembus semua firewall karena berbentuk permintaan web biasa."
+   ],
+   "audioSec": 17.294,
+   "startFrame": 273,
+   "durationFrames": 519,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu."
+    },
+    {
+     "index": 1,
+     "text": "Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel percuma."
+    },
+    {
+     "index": 2,
+     "text": "Pola ini sederhana dan menembus semua firewall karena berbentuk permintaan web biasa."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · SATU SALURAN DUA ARAH",
+   "day": 30,
+   "dateLabel": "WebSocket",
+   "headline": "Server bisa menyapa duluan.",
+   "lines": [
+    "WebSocket membuka satu koneksi TCP persisten yang kedua ujungnya bisa mengirim kapan pun.",
+    "Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ada kabar.",
+    "Satu jabat tangan awal di HTTP kemudian berubah menjadi jalur permanen gesit."
+   ],
+   "audioSec": 16.612,
+   "startFrame": 792,
+   "durationFrames": 498,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "WebSocket membuka satu koneksi TCP persisten"
+    },
+    {
+     "index": 1,
+     "text": "yang kedua ujungnya bisa mengirim kapan pun."
+    },
+    {
+     "index": 2,
+     "text": "Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ada kabar."
+    },
+    {
+     "index": 3,
+     "text": "Satu jabat tangan awal di HTTP kemudian berubah menjadi jalur permanen gesit."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · MENJAGA JALUR TETAP HIDUP",
+   "day": 60,
+   "dateLabel": "Ping dan reconnect",
+   "headline": "Biaya persisten.",
+   "lines": [
+    "Koneksi persisten butuh pesan ping berkala agar tidak diputus diam-diam oleh perantara jaringan.",
+    "Klien harus menangani putus sambung dan menyambung ulang dengan cerdas.",
+    "Infrastruktur server juga harus memegang banyak koneksi terbuka sekaligus."
+   ],
+   "audioSec": 15.758,
+   "startFrame": 1290,
+   "durationFrames": 473,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Koneksi persisten butuh pesan ping berkala"
+    },
+    {
+     "index": 1,
+     "text": "agar tidak diputus diam-diam oleh perantara jaringan."
+    },
+    {
+     "index": 2,
+     "text": "Klien harus menangani putus sambung dan menyambung ulang dengan cerdas."
+    },
+    {
+     "index": 3,
+     "text": "Infrastruktur server juga harus memegang banyak koneksi terbuka sekaligus."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · KAPAN MEMILIH MANA",
+   "day": 90,
+   "dateLabel": "Keputusan arsitek",
+   "headline": "Sederhana vs seketika.",
+   "lines": [
+    "Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala.",
+    "WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus seketika.",
+    "Banyak sistem nyata memakai polling untuk data lambat dan WebSocket untuk data hidup."
+   ],
+   "audioSec": 17.294,
+   "startFrame": 1763,
+   "durationFrames": 519,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala."
+    },
+    {
+     "index": 1,
+     "text": "WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus seketika."
+    },
+    {
+     "index": 2,
+     "text": "Banyak sistem nyata memakai polling untuk data"
+    },
+    {
+     "index": 3,
+     "text": "lambat dan WebSocket untuk data hidup."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Arsitektur web",
+   "headline": "Bertanya terus atau dijaga terhubung.",
+   "lines": [
+    "Polling menawar kesederhanaan dengan biaya pertanyaan kosong.",
+    "WebSocket menawar keseketikaan dengan biaya koneksi persisten."
+   ],
+   "audioSec": 9.132,
+   "startFrame": 2282,
+   "durationFrames": 274,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Polling menawar kesederhanaan dengan biaya pertanyaan kosong."
+    },
+    {
+     "index": 1,
+     "text": "WebSocket menawar keseketikaan dengan biaya koneksi persisten."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Jaringan web",
+   "headline": "Keduanya masih hidup berdampingan.",
+   "lines": [
+    "Web bukan medan satu pemenang.",
+    "Kebutuhan data menentukan pola yang dipilih arsitek."
+   ],
+   "audioSec": 5.572,
+   "startFrame": 2556,
+   "durationFrames": 167,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Web bukan medan satu pemenang."
+    },
+    {
+     "index": 1,
+     "text": "Kebutuhan data menentukan pola yang dipilih arsitek."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — WebSocket.",
+    "Wikipedia EN — Polling — computer science.",
+    "IETF — RFC 6455 — WebSocket Protocol.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2723,
+   "durationFrames": 378,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — WebSocket."
+    },
+    {
+     "index": 2,
+     "text": "Wikipedia EN — Polling — computer science."
+    },
+    {
+     "index": 3,
+     "text": "IETF — RFC 6455 — WebSocket Protocol."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

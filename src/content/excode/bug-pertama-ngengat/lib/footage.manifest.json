@@ -1,0 +1,79 @@
+{
+ "slug": "bug-pertama-ngengat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 September 1947: ngengat sungguhan terjebak di relai Mark II. Mereka menempelkannya di buku catatan dengan tulisan ‘fir...\"",
+   "expectedFile": "footage/bug-pertama-ngengat/prolog.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 9 SEPTEMBER 1947 — Serangga sungguhan masuk buku log.",
+   "description": "Footage bab: Serangga sungguhan masuk buku log. (Relai No. 70). Narasi: Teknisi memeriksa relai komputer Harvard Mark II yang mogok. Di dalamnya tersangkut ngengat sungguhan sebesar sekitar lima sentimeter. Mereka menempelkannya di ...",
+   "expectedFile": "footage/bug-pertama-ngengat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ‘FIRST ACTUAL CASE’ — Bug yang sebenarnya bug.",
+   "description": "Footage bab: Bug yang sebenarnya bug. (Tulisan di log). Narasi: Di sebelah ngengat itu tertulis ‘first actual case of bug being found’. Lelucon teknisi itulah yang menjadikan foto ini abadi dalam sejarah komputasi. Halaman l...",
+   "expectedFile": "footage/bug-pertama-ngengat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KATA BUG LEBIH TUA — Teknik elektro sudah memakainya.",
+   "description": "Footage bab: Teknik elektro sudah memakainya. (Bukan ciptaan 1947). Narasi: Insinyur elektro sudah menyebut kerusakan teknis sebagai bug jauh sebelum komputer elektronik. Ngengat Harvard bukan asal-usul kata itu secara historis. Ia adal...",
+   "expectedFile": "footage/bug-pertama-ngengat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HOPPER DAN DEBUGGING — Memperbaiki dengan humor dan catatan rapi.",
+   "description": "Footage bab: Memperbaiki dengan humor dan catatan rapi. (Grace Hopper). Narasi: Grace Hopper termasuk operator awal Mark II yang kemudian menjadi laksamana dan pionir compiler. Kisah ngengat itu sering dikaitkan dengannya dalam budaya popul...",
+   "expectedFile": "footage/bug-pertama-ngengat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bug pertama yang berfoto.",
+   "description": "Footage penutup jawaban: Ngengat sungguhan 1947 itu membuktikan kata bug punya bukti visual paling awal yang ikonik. Istilahnya lebih tua — serangganya yang membuat ...",
+   "expectedFile": "footage/bug-pertama-ngengat/vonis.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Log aslinya dipamerkan.",
+   "description": "Footage sesudahnya: Halaman log dengan ngengat kini adalah koleksi museum Smithsonian. Serangga kecil itu mengawasi setiap debug yang dilakukan dunia....",
+   "expectedFile": "footage/bug-pertama-ngengat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/bug-pertama-ngengat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

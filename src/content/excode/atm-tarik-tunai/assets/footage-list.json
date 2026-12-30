@@ -1,0 +1,220 @@
+{
+ "slug": "atm-tarik-tunai",
+ "channel": "excode",
+ "title": "ATM Tarik Tunai — Uang yang Dikeluarkan Mesin",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Mesin mengeluarkan uangmu. ATM memverifikasi PIN dan saldo lalu dispensernya menyerahkan rupiah melalui slot depannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KARTU DAN PIN DIVERIFIKASI — Saldo diperiksa.",
+   "dateLabel": "Jaringan bank penerbit",
+   "brief": "Kartu dimasukkan dan PIN dimasukkan pengguna untuk memulai setiap transaksi tarik tunai di mesin ATM. Mesin menghubungi bank penerbit kartu secara jaringan real time memeriksa saldo dan keabsahan PIN itu. Tanpa persetujuan bank penerbit, di",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DISPENSER MEMILIH LEMBARAN — Hitung pecahan tepat.",
+   "dateLabel": "Kaset denominasi",
+   "brief": "Dispenser internal memilih lembaran-lembaran uang dari kaset denominasinya sesuai jumlah yang diminta pengguna. Lembaran terpilih itu dihitung, ditumpuk, dan diperiksa sensornya sebelum dikeluarkan ke slot depan mesin. Mekanisme mekanis pre",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SLOT DIBUKA SESAAT — Ambil segera uangnya.",
+   "dateLabel": "Jendela pengambilan",
+   "brief": "Slot shutter depan terbuka dan tumpukan uang didorong keluar untuk diambil pengguna dengan cepat. Bila uang tidak diambil dalam jendela waktu singkat, mesin menariknya kembali secara otomatis demi keamanan. Jendela pengambilan singkat itula",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · CATATAN TRANSAKSI TERCETAK — Bukti di tangan.",
+   "dateLabel": "Jejak saldo berkurang",
+   "brief": "Transaksi yang berhasil mengurangi saldo rekening pengguna pada bank penerbitnya secara real time tercatat. Struk atau layar konfirmasi menjadi bukti jumlah yang berhasil ditarik dari mesin ATM tersebut. Seluruh proses mekanis dan jaringan ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — PIN membuka, dispenser menyerahkan.",
+   "dateLabel": "Perbankan ritel",
+   "brief": "Verifikasi jaringan real time mendahului pilihan lembaran dispenser internal. Uang keluar slot hanya dalam jendela pengambilan singkat yang aman.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Uang kertas berjalan atas perintah jaringan.",
+   "dateLabel": "Anjungan publik",
+   "brief": "Kaset denominasi dan dispenser mengubah persetujuan bank menjadi rupiah fisik. Slot singkatnya menjaga tunai dari tangan yang salah berikutnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Dispenser uang ATM",
+   "caption": "Mekanisme internal pemilih dan penghitung lembaran yang menyerahkan uang tunai melalui slot depan mesin.",
+   "role": "SERAHKAN TUNAI",
+   "wikiTitle": "Automated teller machine",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Automated_teller_machine",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/dispenser-uang-atm",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "PIN pengguna ATM",
+   "caption": "Kode rahasia verifikasi yang memvalidasi identitas pemegang kartu ke bank penerbitnya.",
+   "role": "VERIFIKASI AKSES",
+   "wikiTitle": "Personal identification number",
+   "sourceUrl": "https://www.cardrates.com/advice/what-is-a-personal-identification-number/",
+   "imageUrl": "https://www.cardrates.com/wp-content/uploads/2024/11/PIN-FI.jpg",
+   "pageTitle": "What is a Personal Identification Number? How PINs Add Security to Select Card Transactions",
+   "credit": "www.cardrates.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pin-pengguna-atm",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pin-pengguna-atm.jpg",
+   "searchQuery": "Personal identification number teller"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Anjungan ATM publik",
+   "caption": "Tempat mesin menyerahkan tunai setelah verifikasi PIN dan saldo bank penerbit secara jaringan.",
+   "role": null,
+   "wikiTitle": "ATM booths",
+   "sourceUrl": "https://mertgroup.com/en/ATM-booths/",
+   "imageUrl": "https://mertgroup.com/wp-content/uploads/2019/06/atm-kabinleri.jpg",
+   "pageTitle": "ATM Cabinets - Mert Group",
+   "credit": "mertgroup.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/anjungan-atm-publik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/anjungan-atm-publik.jpg",
+   "searchQuery": "ATM booths teller"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kaset denominasi ATM",
+   "caption": "Wadah uang internal berisi lembaran berbagai pecahan yang dipilih dispenser sesuai permintaan tarik.",
+   "role": null,
+   "wikiTitle": "Cash cassettes",
+   "sourceUrl": "https://www.youtube.com/watch?v=hG09NWTSAxg",
+   "imageUrl": "https://i.ytimg.com/vi/hG09NWTSAxg/maxresdefault.jpg",
+   "pageTitle": "Hyosung 500A Teller Cash Recycler - Transit Cassette by NuSource Financial - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kaset-denominasi-atm",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kaset-denominasi-atm.jpg",
+   "searchQuery": "Cash cassettes teller"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

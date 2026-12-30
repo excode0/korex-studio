@@ -1,0 +1,263 @@
+{
+ "slug": "kode-biner-nol-satu",
+ "channel": "excode",
+ "title": "Kode Biner — Bahasa Nol dan Satu Segala Perangkat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Foto kucingmu dan novel ini pada akhirnya adalah deretan 0 dan 1. Dua simbol itu cukup karena perangkat elektronik hidup dalam dua keadaan: menyala dan mati, tegangan tinggi dan rendah. Dari dua jari itu, seluruh dunia digital dibangun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Binary code",
+    "title": "archive.org:BinaryCodeBackground — Binary Code Background",
+    "sourceUrl": "https://archive.org/download/BinaryCodeBackground/Binary%20Code%20Background.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DUA KEADAAN CUKUP — Nyala–mati, tinggi–rendah.",
+   "dateLabel": "0 dan 1",
+   "brief": "Perangkat digital hanya mengenal dua keadaan stabil yang dapat dibedakan andal. Keadaan itu dilabeli 0 untuk rendah dan 1 untuk tinggi. Dua simbol itu saja sudah cukup untuk membangun logika apa pun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Binary code",
+    "title": "archive.org:youtube-91mlHPHZlZA — He Sent Me Binary Code to Test If I Was Human | Listen wherever you get your podcasts 🎧",
+    "sourceUrl": "https://archive.org/download/youtube-91mlHPHZlZA/91mlHPHZlZA.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1948 SHANNON MENGHUBUNGKAN — Matematika menjadi sakelar.",
+   "dateLabel": "Aljabar Boolean jadi sirkuit",
+   "brief": "Claude Shannon menunjukkan operasi logika Boolean dapat diwujudkan sakelar listrik. Ger bang AND, OR, dan NOT dibangun dari kesepakatan dua keadaan itu. Seluruh desain digital sejak itu berpijak pada makalah 1948 itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "ASCII",
+    "title": "archive.org:twitch-clips-PlayfulInexpensiveDogOSfrog-XyedFtcFpuPrtvEy — WE (Mainly Ascii) DONT LOSE THESE.",
+    "sourceUrl": "https://archive.org/download/twitch-clips-PlayfulInexpensiveDogOSfrog-XyedFtcFpuPrtvEy/4191854791.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DELAPAN BIT JADI HURUF — 256 kemungkinan karakter.",
+   "dateLabel": "Byte dan ASCII",
+   "brief": "Delapan bit (satu byte) dapat mewakili 256 kombinasi berbeda. ASCII 1963 memetakan kombinasi itu menjadi huruf, angka, dan simbol. Huruf ‘A’ menjadi 01000001 — foto menjadi jutaan bait seperti itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SEGALANYA MENJADI ANGKA — Gambar, musik, teks sama saja.",
+   "dateLabel": "Representasi universal",
+   "brief": "Foto, lagu, dan film pada akhirnya adalah urutan bait yang sama bentuknya. Perbedaannya hanya pada cara menafsirkan angka-angka itu kembali. Dua simbol itu adalah alfabet tunggal seluruh komputasi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua jari menulis seluruh dunia digital.",
+   "dateLabel": "Logika Digital",
+   "brief": "Keadaan 0–1 di sirkuit, aljabar Boolean 1948, dan bait ASCII mengubah apa pun menjadi angka. Biner adalah bahasa ibu segala perangkat pintar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "ASCII",
+    "title": "archive.org:lbry-8f7a8d09580784cc44481c501bce7e28aeba91ce — ASCII",
+    "sourceUrl": "https://archive.org/download/lbry-8f7a8d09580784cc44481c501bce7e28aeba91ce/8f7a8d09580784cc44481c501bce7e28aeba91ce.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — UTF-8 menampung semua aksara.",
+   "dateLabel": "Teknologi Teks",
+   "brief": "Pengodean UTF-8 kini menjadi standar de facto teks web sedunia. Huruf dari semua bahasa kini berbagi bait yang sama.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "ASCII",
+    "title": "archive.org:twitch-clips-FlaccidBrightLeopardKAPOW-dsbWos9w3VsBseAE — fraggin' w da catboy ascii !collab // !socials !twitter !discord",
+    "sourceUrl": "https://archive.org/download/twitch-clips-FlaccidBrightLeopardKAPOW-dsbWos9w3VsBseAE/1136958889.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Claude Shannon 1948",
+   "caption": "Matematikawan yang menghubungkan aljabar Boolean dengan sirkuit sakelar.",
+   "role": "1948",
+   "wikiTitle": "Binary code",
+   "sourceUrl": "https://www.instructables.com/How-to-understand-binary-code/?commentId=CPZ72ZKJJLN0D2P",
+   "imageUrl": "https://content.instructables.com/FH8/LKK7/I71QD48H/FH8LKK7I71QD48H.jpg?auto=webp&amp;fit=bounds&amp;frame=1&amp;height=620&amp;width=620",
+   "pageTitle": "How to Understand Binary Code - Instructables",
+   "credit": "www.instructables.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/claude-shannon-1948",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/claude-shannon-1948.jpg",
+   "searchQuery": "Binary code binary"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "ASCII 1963",
+   "caption": "Kode karakter yang memetakan huruf dan simbol menjadi angka biner.",
+   "role": "7 BIT",
+   "wikiTitle": "ASCII",
+   "sourceUrl": "https://ru.pinterest.com/pin/ascii-code-character-to-binary--290693350967485581/",
+   "imageUrl": "https://i.pinimg.com/736x/09/c1/28/09c128954245f33247f8187769a98d93.jpg",
+   "pageTitle": "ASCII Code: Character to Binary Ascii binary alphabet, Binary code with readable symbols, Alphabet code",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ascii-1963",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ascii-1963.jpg",
+   "searchQuery": "ASCII binary"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sirkuit digital",
+   "caption": "Ger bang logika yang bekerja hanya dengan dua keadaan tegangan.",
+   "role": null,
+   "wikiTitle": "Binary code",
+   "sourceUrl": "https://brainkart.com/article/Binary-codes_6746/",
+   "imageUrl": "https://img.brainkart.com/imagebk7/5bGV0y7.jpg",
+   "pageTitle": "Binary codes",
+   "credit": "brainkart.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sirkuit-digital",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sirkuit-digital.jpg",
+   "searchQuery": "Binary code binary"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Byte delapan bit",
+   "caption": "Kelompokan dasar delapan bit yang mewakili 256 nilai berbeda.",
+   "role": null,
+   "wikiTitle": "Binary code",
+   "sourceUrl": "https://ru.pinterest.com/pin/binary-code-alphabet-and-numbers-chart--135530270029546762/",
+   "imageUrl": "https://i.pinimg.com/originals/87/41/01/874101cf1bf8304ac94369d541af083e.jpg",
+   "pageTitle": "Binary Code Alphabet and Numbers Chart Binary code reference guide, How to read binary code, Binary code words",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/byte-delapan-bit",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/byte-delapan-bit.jpg",
+   "searchQuery": "Binary code binary"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

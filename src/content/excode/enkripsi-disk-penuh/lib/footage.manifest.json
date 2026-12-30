@@ -1,0 +1,79 @@
+{
+ "slug": "enkripsi-disk-penuh",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Seluruh ponselmu terkunci sekali. Enkripsi disk penuh mengkodekan semua data perangkat di balik satu kata sandi masukmu....\"",
+   "expectedFile": "footage/enkripsi-disk-penuh/prolog.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · CHIP DICURI, DATA BISU — Tanpa sandi tak terbaca.",
+   "description": "Footage bab: Tanpa sandi tak terbaca. (Pencurian perangkat). Narasi: Laptop yang dicuri beserta seluruh penyimpanannya sama sekali tidak berguna bagi pencurinya bila terkunci penuh. Data mentah yang diambil langsung dari chip pen...",
+   "expectedFile": "footage/enkripsi-disk-penuh/bab-1.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEMUA BIT TERKUNCI — Termasuk ruang kosong.",
+   "description": "Footage bab: Termasuk ruang kosong. (Seluruh penyimpanan). Narasi: Enkripsi disk penuh mengkodekan sistem, aplikasi, dokumen, dan ruang kosong penyimpanan sekaligus tanpa kecuali. Tidak ada satu berkas pun yang tertinggal terbu...",
+   "expectedFile": "footage/enkripsi-disk-penuh/bab-2.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TRANSPARAN SAAT TERBUKA — Pengguna tak merasakan.",
+   "description": "Footage bab: Pengguna tak merasakan. (Dekripsi memori). Narasi: Setelah pemilik membuka perangkat dengan kata sandinya, sistem mendekripsi data secara transparan di memori saja. Pengguna bekerja seperti biasa tanpa pernah me...",
+   "expectedFile": "footage/enkripsi-disk-penuh/bab-3.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HILANG KUNCI HILANG SEMUA — Sandi jangan lupa.",
+   "description": "Footage bab: Sandi jangan lupa. (Risiko pemulihan). Narasi: Kunci pemulihan yang hilang berarti seluruh penyimpanan yang terenkripsi hilang permanen bagi pemiliknya sendiri. Tidak ada jalan belakang universal yang dapat ...",
+   "expectedFile": "footage/enkripsi-disk-penuh/bab-4.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu sandi mengunci seluruh perangkat.",
+   "description": "Footage penutup jawaban: Enkripsi disk penuh mengkodekan semua bit penyimpanan termasuk ruang kosong sekalipun. Tanpa kata sandi pemilik, chip curian hanyalah cipher...",
+   "expectedFile": "footage/enkripsi-disk-penuh/vonis.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dekripsi transparan, proteksi total.",
+   "description": "Footage sesudahnya: Pengguna merasakan kecepatan biasa sementara seluruh disk tetap terkunci rapat. Kunci yang hilang tak dapat ditolong siapa pun di dunia ini....",
+   "expectedFile": "footage/enkripsi-disk-penuh/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-disk-penuh/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "ransomware-ancaman-tebus",
+ "channel": "excode",
+ "title": "Ransomware — Bandit yang Mengunci Datamu Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ransomware tidak mencuri laptopmu. Ia mengenkripsi isi laptopmu dengan kunci yang hanya dimiliki penyerang, lalu menuntut tebusan untuk membuka kembali. Korbannya bukan barangnya yang hilang — melainkan aksesnya sendiri, disandera oleh mate",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MASUK LEWAT PINTU BIASA — Biasanya bukan sihir.",
+   "dateLabel": "Phishing dan kredensial",
+   "brief": "Serangan sering bermula dari lampiran phishing atau kredensial yang dicuri. Penyerang lalu bergerak pelan di dalam jaringan mencuri sebelum mengenkripsi. Enkripsi massal adalah babak terakhir, bukan yang pertama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · FILE DISANDERA MATEMATIKA — Tanpa kunci, data angka acak.",
+   "dateLabel": "Kunci hanya di penyerang",
+   "brief": "Ransomware mengenkripsi file dengan kunci acak per korban. Kunci dekripsinya hanya dimiliki penyerang yang menuntut tebusan. Bagi pemilik data, file sah menjadi blok-blok tak terbaca.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TEBUSAN BUKAN JAMINAN — Risiko berlapis.",
+   "dateLabel": "Bayar pun belum pulih",
+   "brief": "Tidak ada jaminan penyerang benar-benar membuka data setelah dibayar. Otoritas keamanan umumnya tidak menganjurkan membayar tebusan. Ia dapat mendanai serangan berikutnya atas korban yang sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · JALAN PULANG NYATA — Pertahanan yang bekerja.",
+   "dateLabel": "Cadangan offline teruji",
+   "brief": "Cadangan yang terpisah dari jaringan dan rutin diuji adalah jalan pulih utama. Patching, MFA, dan segmentasi mempersulit masuk dan menyebar. Pencegahan membosankan mengalahkan tebusan dramatis.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Disandera oleh kunci sendiri.",
+   "dateLabel": "Keamanan Siber",
+   "brief": "Ransomware mengenkripsi aksesmu dan menjual kuncinya kembali — tanpa jaminan. Cadangan offline dan tambal-menetambal adalah pertahanan yang sebenarnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menjadi industri kejahatan.",
+   "dateLabel": "Keamanan Modern",
+   "brief": "Ransomware kini dioperasikan sebagai layanan dengan afiliasi dan negosiator. Bandit digital itu punya rantai pasok sendiri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ransomware",
+   "caption": "Malware penyandera yang mengenkripsi file dan menuntut tebusan.",
+   "role": "ENKRIPSI + TEBUSAN",
+   "wikiTitle": "Ransomware",
+   "sourceUrl": "https://www.itpro.com/security/ransomware/28070/best-ransomware-removal-tools",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/3mUMFwCvQx59DXbzPVdfRK.jpg",
+   "pageTitle": "Best ransomware protection tools IT Pro",
+   "credit": "www.itpro.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ransomware.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ransomware-pic.jpg?width=1400",
+   "existingFile": "photos/ransomware.jpg",
+   "sizeBytes": 257415,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ransomware.jpg",
+   "searchQuery": "Ransomware"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Cadangan offline",
+   "caption": "Salinan data terpisah yang menjadi jalan pemulihan tanpa membayar.",
+   "role": "PERTAHANAN INTI",
+   "wikiTitle": "Ransomware",
+   "sourceUrl": "https://blog.infra-tech.ru/ransomware/",
+   "imageUrl": "https://blog.infra-tech.ru/wp-content/uploads/2025/08/Scenarij-Ransomware-ataki.webp",
+   "pageTitle": "Ransomware - Ð·Ð°ÑÐ¸ÑÐ° Ð¾Ñ ÑÐ¸ÑÑÐ¾Ð²Ð°Ð»ÑÑÐ¸ÐºÐ¾Ð² Ð¸ ÐºÐ¸Ð±ÐµÑÐ²ÑÐ¼Ð¾Ð³Ð°ÑÐµÐ»ÑÑÑÐ²Ð° - ÐÐ¾ÑÐ¿Ð¾ÑÐ°ÑÐ¸Ð²Ð½ÑÐ¹ Ð±Ð»Ð¾Ð³ ÐÐ½ÑÑÐ°ÑÐµÑ",
+   "credit": "blog.infra-tech.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cadangan-offline.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ransomware-pic.jpg?width=1400",
+   "existingFile": "photos/cadangan-offline.jpg",
+   "sizeBytes": 257415,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cadangan-offline.webp",
+   "searchQuery": "Ransomware"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jaringan perusahaan dan rumah sakit",
+   "caption": "Target bernilai tinggi yang paling sering disandera ransomware.",
+   "role": null,
+   "wikiTitle": "Ransomware",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ransomware",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Ransomware-pic.jpg",
+   "pageTitle": "File:Ransomware-pic.jpg",
+   "credit": "screenshot of Motormille2",
+   "license": "Public domain",
+   "targetPath": "photos/jaringan-perusahaan-dan-rumah-sakit.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ransomware-pic.jpg?width=1400",
+   "existingFile": "photos/jaringan-perusahaan-dan-rumah-sakit.jpg",
+   "sizeBytes": 257415
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Catatan tebusan",
+   "caption": "Pesan tuntutan digital yang ditinggalkan ransomware di layar korban.",
+   "role": null,
+   "wikiTitle": "Ransomware",
+   "sourceUrl": "https://www.dnssense.com/post/what-is-ransomware",
+   "imageUrl": "https://cdn.prod.website-files.com/6208b9b7b3a3551c72cfc1c9/654b45ae3851b795e678e563_ransomware.png",
+   "pageTitle": "What is Ransomware? Defined, Explained and Explored DNSSense",
+   "credit": "www.dnssense.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/catatan-tebusan.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ransomware-pic.jpg?width=1400",
+   "existingFile": "photos/catatan-tebusan.jpg",
+   "sizeBytes": 257415,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/catatan-tebusan.png",
+   "searchQuery": "Ransomware"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

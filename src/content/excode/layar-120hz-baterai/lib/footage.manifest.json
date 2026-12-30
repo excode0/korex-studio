@@ -1,0 +1,79 @@
+{
+ "slug": "layar-120hz-baterai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Gerak mulus menguras baterai. Layar 120Hz menggambar ulang dua kali lebih sering dan daya ponselmu membayarnya....\"",
+   "expectedFile": "footage/layar-120hz-baterai/prolog.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 60 KALI CUKUP UNTUK TEKS — Gambar ulang per detik.",
+   "description": "Footage bab: Gambar ulang per detik. (Standar lama). Narasi: Layar 60Hz menggambar ulang isinya enam puluh kali setiap detik secara konstan selama menyala. Untuk teks diam dan video film standar kecepatan itu lebih dari c...",
+   "expectedFile": "footage/layar-120hz-baterai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 120 KALI TERASA MULUS — Guliran dua kali mulus.",
+   "description": "Footage bab: Guliran dua kali mulus. (Gerakan indah). Narasi: Panel 120Hz menggambar ulang dua kali lebih sering sehingga guliran dan animasi mengalir sangat mulus. Perbedaan kehalusan itu langsung terasa saat menggulir ha...",
+   "expectedFile": "footage/layar-120hz-baterai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MULUS ADA HARGANYA — GPU bekerja ekstra.",
+   "description": "Footage bab: GPU bekerja ekstra. (Daya layar naik). Narasi: Menggambar ulang dua kali lebih sering berarti GPU dan panel bekerja jauh lebih keras setiap detiknya. Layar adalah komponen ponsel paling haus daya sehingga pe...",
+   "expectedFile": "footage/layar-120hz-baterai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ADAPTIF MENYELAMATKAN — Turun saat diam.",
+   "description": "Footage bab: Turun saat diam. (LTPO 1 sampai 120Hz). Narasi: Panel LTPO modern menurunkan refresh hingga 1Hz saat gambar diam seperti membaca halaman tetap. Laju naik kembali otomatis ke 120Hz hanya saat gerakan atau guli...",
+   "expectedFile": "footage/layar-120hz-baterai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mulus dibayar, diam dihematkan.",
+   "description": "Footage penutup jawaban: 120Hz menggandakan gambar untuk gerak yang mulus bagi mata. LTPO adaptif menurunkan refresh saat layar diam menghemat baterai....",
+   "expectedFile": "footage/layar-120hz-baterai/vonis.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kecepatan kini tahu kapan berhenti.",
+   "description": "Footage sesudahnya: Panel pintar menggambar cepat hanya saat konten benar-benar bergerak. Membaca teks diam tak lagi membayar harga 120 frame penuh....",
+   "expectedFile": "footage/layar-120hz-baterai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/layar-120hz-baterai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

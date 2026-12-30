@@ -1,0 +1,63 @@
+DOWNLOAD LIST — dns-buku-telepon-internet (channel excode)
+Judul: DNS — Buku Telepon Internet
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Domain Name System, DNS
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pernah kepikiran bagaimana browser tahu harus membuka server yang mana saat kamu mengetik google.com? Komputer sebenarnya tidak paham nama s
+     Isi narasi:  DNS — Buku Telepon Internet
+     Sumber ditemukan sebelumnya (authentic): archive.org:22-db-hun-y-dns-minta-ebbol-9-egyezik-az-arpadokeval — 22 db Hun Y Dns Minta Ebből 9 Egyezik Az Árpádokéval
+       -> https://archive.org/download/22-db-hun-y-dns-minta-ebbol-9-egyezik-az-arpadokeval/22%20db%20hun%20y-dns%20minta-%20ebb%C5%91l%209%20egyezik%20az%20%C3%81rp%C3%A1dok%C3%A9val.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Browser butuh nomor.
+     Isi narasi:  Server di internet sebenarnya ditemukan lewat alamat IP numerik. Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka. DNS menjembat
+     Sumber ditemukan sebelumnya (authentic): archive.org:4CreacinDeLaMquinaDnsDhcp — 4 Creación De La Máquina Dns Dhcp
+       -> https://archive.org/download/4CreacinDeLaMquinaDnsDhcp/4%20Creaci%C3%B3n%20de%20la%20m%C3%A1quina%20dns-dhcp.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bertanya ke atasan.
+     Isi narasi:  Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id. Ia lalu diarahkan ke server TLD, yang tahu server otoritatif do
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Jawaban disimpan sementara.
+     Isi narasi:  Setiap catatan DNS punya TTL, masa berlaku cache-nya. Resolver dan browser menyimpan jawaban sampai TTL habis. Sebagian besar kunjunganmu tidak perlu menelusuri
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Desain yang awet.
+     Isi narasi:  Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035. Desain hierarki terdistribusi itu masih menopang internet hari ini. Setiap ketik
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Nama adalah alamat sahabat, IP adalah alamat mesin.
+     Isi narasi:  Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa. DNS adalah buku telepon terdistribusi terbesar yang pernah dibua
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: DNS‑over‑HTTPS mengubah jalur.
+     Isi narasi:  DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver. Buku teleponnya sama, amplopnya kini tersegel.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

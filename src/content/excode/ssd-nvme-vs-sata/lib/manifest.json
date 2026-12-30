@@ -1,0 +1,240 @@
+{
+ "slug": "ssd-nvme-vs-sata",
+ "title": "SSD NVMe vs SATA — Rel Cepat vs Jalan Lama Penyimpanan",
+ "subtitle": "NVMe SSD mengakses penyimpanan kilat melalui jalur PCIe paralel ribuan antrian dibanding SATA yang mewarisi batas cakram keras magnetik kuno",
+ "subGenre": "penyimpanan-komputer",
+ "channel": "excode",
+ "region": "Komputer modern",
+ "yearLabel": "NVMe PCIe vs SATA",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan NVMe PCIe vs SATA umum; kecepatan maksimum bervariasi generasi PCIe motherboard dan kontroler SSD penggunanya.",
+ "contentWarning": "Pembahasan penyimpanan komputer umum; sistem operasi modern mendukung NVMe secara native untuk drive bootnya.",
+ "hook": "Rel PCIe melawan jalan lama SATA. SSD NVMe mengakses kilatnya melalui ribuan antrian paralel jauh melampaui batas SATA lama.",
+ "summary": "Antarmuka SATA yang mewarisi teknologi cakram keras magnetik puluhan tahun lalu membatasi SSD SATA pada satu antrian perintah dengan kecepatan maksimum teoretis sekitar enam ratus megabyte per detik. NVMe sebaliknya dirancang khusus untuk penyimpanan kilat dengan mengaksesnya melalui jalur PCIe komputer yang memiliki hingga enam puluh empat ribu antrian perintah paralel, masing-masing menangani ribuan perintah secara serentak. Hasilnya SSD NVMe modern mencapai kecepatan baca tulis beberapa gigabita per detik dan latensi yang jauh lebih rendah daripada SSD SATA mana pun untuk beban kerja berat komputer penggunanya sehari-hari.",
+ "cast": [
+  {
+   "label": "Antrian NVMe PCIe paralel",
+   "caption": "Jalur PCIe berantrian ribuan perintah paralel SSD NVMe yang mengakses kilatnya jauh melampaui batas antarmuka SATA kuno penggunanya.",
+   "role": "64K ANTRIAN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/NVMe",
+   "wikiTitle": "NVMe",
+   "imageUrl": "/assets/photos/ssd-nvme-vs-sata/antrian-nvme-pcie-paralel.webp",
+   "credit": "www.pcworld.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Antarmuka SATA lama",
+   "caption": "Standar cakram keras magnetik warisan yang membatasi SSD SATA pada satu antrian perintah dan kecepatan maksimumnya.",
+   "role": "SATU ANTRIAN",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/SATA",
+   "wikiTitle": "SATA",
+   "imageUrl": "/assets/photos/ssd-nvme-vs-sata/antarmuka-sata-lama.jpg",
+   "credit": "ozon.kz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Komputer desktop laptop modern",
+   "caption": "Perangkat yang SSD NVMe PCIe-nya memuat sistem operasi dan aplikasi dalam hitungan detik penggunanya setiap hari.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Modern_computers",
+   "wikiTitle": "Modern computers",
+   "imageUrl": "/assets/photos/ssd-nvme-vs-sata/komputer-desktop-laptop-modern.jpg",
+   "credit": "au.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Jalur PCIe SSD NVMe",
+   "caption": "Lintasan bus serial komputer berkecepatan tinggi yang menjadi jalan raya data SSD NVMe ke prosesor penggunanya.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/PCIe_lane",
+   "wikiTitle": "PCIe lane",
+   "imageUrl": "/assets/photos/ssd-nvme-vs-sata/jalur-pcie-ssd-nvme.jpg",
+   "credit": "sabrent.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SATA WARISAN CAKRAM MAGNETIK",
+   "day": 0,
+   "dateLabel": "Satu antrian lama",
+   "headline": "Enam ratus megabyte batas.",
+   "lines": [
+    "Antarmuka SATA lahir untuk cakram keras magnetik berputar yang hanya memiliki satu aktuator kepala baca tulis di dalamnya.",
+    "Warisan satu antrian itu membatasi SSD SATA modern pada kecepatan maksimum teoretis sekitar enam ratus megabyte per detik saja.",
+    "Batas warisan cakram berputar itulah langit-langit kecepatan yang tidak dapat ditembus SSD SATA mana pun hingga hari ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "WARISAN SATA",
+    "600 MB/DETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · NVME JALUR PCIe LEBAR",
+   "day": 30,
+   "dateLabel": "Jalur khusus kilat",
+   "headline": "Jalan raya data komputer.",
+   "lines": [
+    "Protokol NVMe mengakses kilat melalui jalur PCIe komputer yang lebar dengan ribuan antrian perintah paralelnya.",
+    "Setiap jalur PCIe membawa perintah baca tulis secara serentak ke kontroler SSD NVMe penggunanya tanpa antrean tunggal SATA lama.",
+    "Lebar jalur PCIe itulah jalan raya data yang menggantikan jalan setapak SATA warisan cakram magnetiknya itu."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "JALUR PCIe",
+    "LEBAR TINGGI"
+   ]
+  },
+  {
+   "chapter": "BAB · NVME RIBUAN ANTRIAN PARALEL",
+   "day": 60,
+   "dateLabel": "64 ribu antrian perintah",
+   "headline": "PCIe khusus kilat.",
+   "lines": [
+    "Protokol NVMe dirancang dari awal khusus untuk penyimpanan kilat dengan membagi aksesnya ke hingga enam puluh empat ribu antrian perintah paralel.",
+    "Setiap antrian itu dapat menangani ribuan perintah baca tulis secara serentak melalui jalur PCIe komputer penggunanya yang lebar itu.",
+    "Paralelisme ribuan antrian itulah yang membuat SSD NVMe mencapai kecepatan beberapa gigabita per detik yang mustahil bagi SATA lama."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "64K ANTRIAN",
+    "PARALEL PENUH"
+   ]
+  },
+  {
+   "chapter": "BAB · BOOT DETIKAN TERASA NYATA",
+   "day": 90,
+   "dateLabel": "Sistem operasi kilat NVMe",
+   "headline": "Aplikasi membuka sekejap.",
+   "lines": [
+    "Komputer dengan SSD NVMe memuat sistem operasi dan membuka aplikasi berat dalam hitungan detik saja bagi penggunanya setiap pagi.",
+    "Perbedaan kecepatan boot itu terasa sangat nyata dibanding SSD SATA yang masih terasa lambat pada komputer lama penggunanya itu.",
+    "Kecepatan NVMe itulah pengalaman komputer modern yang membuat SSD SATA terasa seperti masa kini yang telah berlalu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BOOT DETIKAN",
+    "TERASA NYATA"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Ribuan antrian melawan satu antrian warisan.",
+  "lines": [
+   "SSD NVMe mengakses penyimpanan kilat melalui hingga enam puluh empat ribu antrian perintah paralel PCIe mencapai kecepatan beberapa gigabita per detik jauh melampaui batas SATA satu antrian warisan cakram magnetiknya.",
+   "Pembagian paralel khusus kilat itulah yang membuat boot sistem operasi dan aplikasi berat komputer penggunanya terbuka dalam hitungan detik saja."
+  ],
+  "art": "archive",
+  "dateLabel": "Penyimpanan komputer",
+  "highlight": [
+   "NVME"
+  ]
+ },
+ "aftermath": {
+  "headline": "PCIe adalah jalan raya, SATA jalan setapak lama.",
+  "lines": [
+   "Meng-upgrade dari SATA ke NVMe adalah berpindah dari jalur cakram berputar warisan ke jalan raya kilat paralel ribuan antriannya.",
+   "Kecepatan boot detikannya adalah bukti paling nyata perbedaan dua generasi antarmuka penyimpanan komputer modern itu."
+  ],
+  "art": "archive",
+  "dateLabel": "Komputer modern",
+  "highlight": [
+   "PCIe"
+  ]
+ },
+ "sources": [
+  {
+   "label": "NVMe",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/NVM_Express",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "SATA",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/SATA",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Solid-state drive — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SATA WARISAN CAKRAM MAGNETIK",
+   "day": 0,
+   "dateLabel": "Satu antrian lama",
+   "headline": "Enam ratus megabyte batas.",
+   "lines": [
+    "Antarmuka SATA lahir untuk cakram keras magnetik berputar yang hanya memiliki satu aktuator kepala baca tulis di dalamnya.",
+    "Warisan satu antrian itu membatasi SSD SATA modern pada kecepatan maksimum teoretis sekitar enam ratus megabyte per detik saja.",
+    "Batas warisan cakram berputar itulah langit-langit kecepatan yang tidak dapat ditembus SSD SATA mana pun hingga hari ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "WARISAN SATA",
+    "600 MB/DETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · NVME JALUR PCIe LEBAR",
+   "day": 30,
+   "dateLabel": "Jalur khusus kilat",
+   "headline": "Jalan raya data komputer.",
+   "lines": [
+    "Protokol NVMe mengakses kilat melalui jalur PCIe komputer yang lebar dengan ribuan antrian perintah paralelnya.",
+    "Setiap jalur PCIe membawa perintah baca tulis secara serentak ke kontroler SSD NVMe penggunanya tanpa antrean tunggal SATA lama.",
+    "Lebar jalur PCIe itulah jalan raya data yang menggantikan jalan setapak SATA warisan cakram magnetiknya itu."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "JALUR PCIe",
+    "LEBAR TINGGI"
+   ]
+  },
+  {
+   "chapter": "BAB · NVME RIBUAN ANTRIAN PARALEL",
+   "day": 60,
+   "dateLabel": "64 ribu antrian perintah",
+   "headline": "PCIe khusus kilat.",
+   "lines": [
+    "Protokol NVMe dirancang dari awal khusus untuk penyimpanan kilat dengan membagi aksesnya ke hingga enam puluh empat ribu antrian perintah paralel.",
+    "Setiap antrian itu dapat menangani ribuan perintah baca tulis secara serentak melalui jalur PCIe komputer penggunanya yang lebar itu.",
+    "Paralelisme ribuan antrian itulah yang membuat SSD NVMe mencapai kecepatan beberapa gigabita per detik yang mustahil bagi SATA lama."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "64K ANTRIAN",
+    "PARALEL PENUH"
+   ]
+  },
+  {
+   "chapter": "BAB · BOOT DETIKAN TERASA NYATA",
+   "day": 90,
+   "dateLabel": "Sistem operasi kilat NVMe",
+   "headline": "Aplikasi membuka sekejap.",
+   "lines": [
+    "Komputer dengan SSD NVMe memuat sistem operasi dan membuka aplikasi berat dalam hitungan detik saja bagi penggunanya setiap pagi.",
+    "Perbedaan kecepatan boot itu terasa sangat nyata dibanding SSD SATA yang masih terasa lambat pada komputer lama penggunanya itu.",
+    "Kecepatan NVMe itulah pengalaman komputer modern yang membuat SSD SATA terasa seperti masa kini yang telah berlalu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BOOT DETIKAN",
+    "TERASA NYATA"
+   ]
+  }
+ ]
+}

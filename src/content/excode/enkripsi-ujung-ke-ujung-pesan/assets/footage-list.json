@@ -1,0 +1,220 @@
+{
+ "slug": "enkripsi-ujung-ke-ujung-pesan",
+ "channel": "excode",
+ "title": "Enkripsi Ujung-ke-Ujung Pesan — Hanya Dua Ujung yang Bisa Membaca",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Hanya pengirim dan penerima bisa membaca. Enkripsi ujung-ke-ujung mengunci pesan di perangkatmu sebelum server menyentuhnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AMPLOP TERTUTUP — Pengantar buta.",
+   "dateLabel": "Peran server",
+   "brief": "Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya. Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima. Walau operator server jahat, isi percakapan tetap bukan miliknya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KUNCI BERTUKAR AMAN — Tanpa pernah bertemu fisik.",
+   "dateLabel": "Diffie-Hellman",
+   "brief": "Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik. Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslinya. Penyerang yang menyadap seluruh negosiasi tetap tidak dapat menurunkannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KUNCI BARU TIAP PESAN — Bocor satu, lain aman.",
+   "dateLabel": "Forward secrecy",
+   "brief": "Protokol modern seperti Signal mengganti kunci sesi pada setiap pesan atau sesi singkat. Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat percakapan. Inilah makna forward secrecy: masa lalu tetap terkunci walau kunci ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BATASNYA DI UJUNG — E2EE bukan jimat.",
+   "dateLabel": "Keamanan gawai",
+   "brief": "Enkripsi melindungi isi dalam perjalanan, bukan layar yang sudah disadap perangkat lunak jahat. Tangkapan layar penerima dan cadangan cloud yang tak terenkripsi adalah jalur baca lain. Keamanantotal selalu ditentukan ujung terlemahnya: gawa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua ujung memegang kunci.",
+   "dateLabel": "Aplikasi pesan",
+   "brief": "Server hanya mengantar amplop tertutup selamanya. Forward secrecy menjaga masa lalu tetap terkunci.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Privasi adalah arsitektur, bukan janji.",
+   "dateLabel": "Kriptografi pesan",
+   "brief": "Tanpa kunci di server, tidak ada yang bisa diserahkan secara paksa di sana. Titik lemah selalu berpindah ke gawai penggunanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kunci privat pengguna",
+   "caption": "Kunci rahasia di perangkat penerima yang tidak pernah meninggalkan gawai pemiliknya.",
+   "role": "HANYA DI GADGET",
+   "wikiTitle": "End-to-end encryption",
+   "sourceUrl": "https://www.geeksforgeeks.org/computer-networks/what-is-e2eeend-to-end-encryption/",
+   "imageUrl": "https://media.geeksforgeeks.org/wp-content/uploads/20200506230523/pik33.png",
+   "pageTitle": "What is E2EE(End to End Encryption)? - GeeksforGeeks",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kunci-privat-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kunci-privat-pengguna.png",
+   "searchQuery": "End-to-end encryption signal"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server pesan",
+   "caption": "Pengantar ciphertext yang meneruskan pesan tanpa kemampuan membacanya.",
+   "role": "AMPLOP TERTUTUP",
+   "wikiTitle": "Signal Protocol",
+   "sourceUrl": "https://signal.org/docs/specifications/doubleratchet/",
+   "imageUrl": "https://signal.org/docs/specifications/doubleratchet/Set2_0.png",
+   "pageTitle": "Signal Specifications The Double Ratchet Algorithm",
+   "credit": "signal.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-pesan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-pesan.png",
+   "searchQuery": "Signal Protocol signal"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Gawai pengirim menuju penerima",
+   "caption": "Dua ujung tempat pesan dikunci dan dibuka, tanpa titik baca di tengahnya.",
+   "role": null,
+   "wikiTitle": "Pengirim ke penerima",
+   "sourceUrl": "https://usa-m.banggood.com/id/ASK-Wireless-Receiving-Module-With-Decoding-EV1527-Encoding-Transmitter-p-1405047.html",
+   "imageUrl": "https://imgaz.staticbg.com/thumb/large/oaupload/banggood/images/25/06/2262c028-f183-4cd8-9bca-f294117c82bc.JPG.webp",
+   "pageTitle": "Modul Penerima Nirkabel ASK dengan Pencocokan EV1527 Pengodean Pengirim Dijual - Banggood USA Mobile-arrival notice",
+   "credit": "usa-m.banggood.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gawai-pengirim-menuju-penerima",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gawai-pengirim-menuju-penerima.webp",
+   "searchQuery": "Pengirim ke penerima signal"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pertukaran kunci Signal",
+   "caption": "Skema Diffie-Hellman berlapis yang menegosiasikan kunci sesi baru tiap pesan.",
+   "role": null,
+   "wikiTitle": "Signal Protocol",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Signal_Protocol",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/pertukaran-kunci-signal",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

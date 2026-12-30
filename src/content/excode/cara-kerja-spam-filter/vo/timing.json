@@ -1,0 +1,1503 @@
+{
+ "slug": "cara-kerja-spam-filter",
+ "voiceId": "senja",
+ "model": "simba-3.5",
+ "language": "id-ID",
+ "generatedAt": "2026-12-28T07:13:16.245Z",
+ "pausePolicyMs": {
+  "prolog": 600,
+  "chronology": 800,
+  "verdict": 1000,
+  "aftermath": 800
+ },
+ "totalDurationMs": 92825,
+ "totalSeconds": 92.8,
+ "withinLimit180s": true,
+ "billableCharactersThisRun": 0,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "prolog",
+   "text": "Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata di email dan menimbangnya — kata yang terlalu sering muncul di spam menurunkan nilainya.",
+   "audioFile": "prolog.mp3",
+   "marksFile": "prolog.marks.json",
+   "durationMs": 10180,
+   "pauseAfterMs": 600,
+   "chapterDurationMs": 10780,
+   "wordCount": 23,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Probabilitas",
+     "startMs": 0,
+     "endMs": 751,
+     "startChar": 0,
+     "endChar": 12
+    },
+    {
+     "text": "kata",
+     "startMs": 751,
+     "endMs": 1092,
+     "startChar": 13,
+     "endChar": 17
+    },
+    {
+     "text": "memilah",
+     "startMs": 1092,
+     "endMs": 1519,
+     "startChar": 18,
+     "endChar": 25
+    },
+    {
+     "text": "sampahmu.",
+     "startMs": 1519,
+     "endMs": 2799,
+     "startChar": 26,
+     "endChar": 35
+    },
+    {
+     "text": "Filter",
+     "startMs": 2799,
+     "endMs": 3268,
+     "startChar": 36,
+     "endChar": 42
+    },
+    {
+     "text": "spam",
+     "startMs": 3268,
+     "endMs": 3439,
+     "startChar": 43,
+     "endChar": 47
+    },
+    {
+     "text": "membaca",
+     "startMs": 3439,
+     "endMs": 3908,
+     "startChar": 48,
+     "endChar": 55
+    },
+    {
+     "text": "setiap",
+     "startMs": 3908,
+     "endMs": 4292,
+     "startChar": 56,
+     "endChar": 62
+    },
+    {
+     "text": "kata",
+     "startMs": 4292,
+     "endMs": 4591,
+     "startChar": 63,
+     "endChar": 67
+    },
+    {
+     "text": "di",
+     "startMs": 4591,
+     "endMs": 4847,
+     "startChar": 68,
+     "endChar": 70
+    },
+    {
+     "text": "email",
+     "startMs": 4847,
+     "endMs": 5103,
+     "startChar": 71,
+     "endChar": 76
+    },
+    {
+     "text": "dan",
+     "startMs": 5103,
+     "endMs": 5273,
+     "startChar": 77,
+     "endChar": 80
+    },
+    {
+     "text": "menimbangnya",
+     "startMs": 5273,
+     "endMs": 6383,
+     "startChar": 81,
+     "endChar": 93
+    },
+    {
+     "text": "—",
+     "startMs": 6383,
+     "endMs": 6468,
+     "startChar": 94,
+     "endChar": 95
+    },
+    {
+     "text": "kata",
+     "startMs": 6468,
+     "endMs": 6767,
+     "startChar": 96,
+     "endChar": 100
+    },
+    {
+     "text": "yang",
+     "startMs": 6767,
+     "endMs": 6980,
+     "startChar": 101,
+     "endChar": 105
+    },
+    {
+     "text": "terlalu",
+     "startMs": 6980,
+     "endMs": 7364,
+     "startChar": 106,
+     "endChar": 113
+    },
+    {
+     "text": "sering",
+     "startMs": 7364,
+     "endMs": 7620,
+     "startChar": 114,
+     "endChar": 120
+    },
+    {
+     "text": "muncul",
+     "startMs": 7620,
+     "endMs": 7961,
+     "startChar": 121,
+     "endChar": 127
+    },
+    {
+     "text": "di",
+     "startMs": 7961,
+     "endMs": 8217,
+     "startChar": 128,
+     "endChar": 130
+    },
+    {
+     "text": "spam",
+     "startMs": 8217,
+     "endMs": 8516,
+     "startChar": 131,
+     "endChar": 135
+    },
+    {
+     "text": "menurunkan",
+     "startMs": 8516,
+     "endMs": 9028,
+     "startChar": 136,
+     "endChar": 146
+    },
+    {
+     "text": "nilainya.",
+     "startMs": 9028,
+     "endMs": 10180,
+     "startChar": 147,
+     "endChar": 156
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "text": "Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah. Kata hadiah besar kini dan klik di sini menaikkan skor spam pesan itu. Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan.",
+   "audioFile": "bab-1.mp3",
+   "marksFile": "bab-1.marks.json",
+   "durationMs": 15320,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 16120,
+   "wordCount": 39,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Setiap",
+     "startMs": 0,
+     "endMs": 387,
+     "startChar": 0,
+     "endChar": 6
+    },
+    {
+     "text": "kata",
+     "startMs": 387,
+     "endMs": 685,
+     "startChar": 7,
+     "endChar": 11
+    },
+    {
+     "text": "dalam",
+     "startMs": 685,
+     "endMs": 1069,
+     "startChar": 12,
+     "endChar": 17
+    },
+    {
+     "text": "emailmu",
+     "startMs": 1069,
+     "endMs": 1496,
+     "startChar": 18,
+     "endChar": 25
+    },
+    {
+     "text": "diberi",
+     "startMs": 1496,
+     "endMs": 1837,
+     "startChar": 26,
+     "endChar": 32
+    },
+    {
+     "text": "bobot",
+     "startMs": 1837,
+     "endMs": 2221,
+     "startChar": 33,
+     "endChar": 38
+    },
+    {
+     "text": "dari",
+     "startMs": 2221,
+     "endMs": 2435,
+     "startChar": 39,
+     "endChar": 43
+    },
+    {
+     "text": "seberapa",
+     "startMs": 2435,
+     "endMs": 2904,
+     "startChar": 44,
+     "endChar": 52
+    },
+    {
+     "text": "sering",
+     "startMs": 2904,
+     "endMs": 3245,
+     "startChar": 53,
+     "endChar": 59
+    },
+    {
+     "text": "ia",
+     "startMs": 3245,
+     "endMs": 3416,
+     "startChar": 60,
+     "endChar": 62
+    },
+    {
+     "text": "muncul",
+     "startMs": 3416,
+     "endMs": 3800,
+     "startChar": 63,
+     "endChar": 69
+    },
+    {
+     "text": "di",
+     "startMs": 3800,
+     "endMs": 4056,
+     "startChar": 70,
+     "endChar": 72
+    },
+    {
+     "text": "spam",
+     "startMs": 4056,
+     "endMs": 4312,
+     "startChar": 73,
+     "endChar": 77
+    },
+    {
+     "text": "dibanding",
+     "startMs": 4312,
+     "endMs": 4781,
+     "startChar": 78,
+     "endChar": 87
+    },
+    {
+     "text": "pesan",
+     "startMs": 4781,
+     "endMs": 5165,
+     "startChar": 88,
+     "endChar": 93
+    },
+    {
+     "text": "sah.",
+     "startMs": 5165,
+     "endMs": 6232,
+     "startChar": 94,
+     "endChar": 98
+    },
+    {
+     "text": "Kata",
+     "startMs": 6232,
+     "endMs": 6488,
+     "startChar": 99,
+     "endChar": 103
+    },
+    {
+     "text": "hadiah",
+     "startMs": 6488,
+     "endMs": 6872,
+     "startChar": 104,
+     "endChar": 110
+    },
+    {
+     "text": "besar",
+     "startMs": 6872,
+     "endMs": 7213,
+     "startChar": 111,
+     "endChar": 116
+    },
+    {
+     "text": "kini",
+     "startMs": 7213,
+     "endMs": 7640,
+     "startChar": 117,
+     "endChar": 121
+    },
+    {
+     "text": "dan",
+     "startMs": 7640,
+     "endMs": 7811,
+     "startChar": 122,
+     "endChar": 125
+    },
+    {
+     "text": "klik",
+     "startMs": 7811,
+     "endMs": 8109,
+     "startChar": 126,
+     "endChar": 130
+    },
+    {
+     "text": "di",
+     "startMs": 8109,
+     "endMs": 8237,
+     "startChar": 131,
+     "endChar": 133
+    },
+    {
+     "text": "sini",
+     "startMs": 8237,
+     "endMs": 8536,
+     "startChar": 134,
+     "endChar": 138
+    },
+    {
+     "text": "menaikkan",
+     "startMs": 8536,
+     "endMs": 9133,
+     "startChar": 139,
+     "endChar": 148
+    },
+    {
+     "text": "skor",
+     "startMs": 9133,
+     "endMs": 9475,
+     "startChar": 149,
+     "endChar": 153
+    },
+    {
+     "text": "spam",
+     "startMs": 9475,
+     "endMs": 9688,
+     "startChar": 154,
+     "endChar": 158
+    },
+    {
+     "text": "pesan",
+     "startMs": 9688,
+     "endMs": 10115,
+     "startChar": 159,
+     "endChar": 164
+    },
+    {
+     "text": "itu.",
+     "startMs": 10115,
+     "endMs": 11053,
+     "startChar": 165,
+     "endChar": 169
+    },
+    {
+     "text": "Satu",
+     "startMs": 11053,
+     "endMs": 11309,
+     "startChar": 170,
+     "endChar": 174
+    },
+    {
+     "text": "kata",
+     "startMs": 11309,
+     "endMs": 11608,
+     "startChar": 175,
+     "endChar": 179
+    },
+    {
+     "text": "saja",
+     "startMs": 11608,
+     "endMs": 11907,
+     "startChar": 180,
+     "endChar": 184
+    },
+    {
+     "text": "tidak",
+     "startMs": 11907,
+     "endMs": 12163,
+     "startChar": 185,
+     "endChar": 190
+    },
+    {
+     "text": "menghukum",
+     "startMs": 12163,
+     "endMs": 13016,
+     "startChar": 191,
+     "endChar": 200
+    },
+    {
+     "text": "—",
+     "startMs": 13016,
+     "endMs": 13101,
+     "startChar": 201,
+     "endChar": 202
+    },
+    {
+     "text": "akumulasi",
+     "startMs": 13101,
+     "endMs": 13656,
+     "startChar": 203,
+     "endChar": 212
+    },
+    {
+     "text": "bobotlah",
+     "startMs": 13656,
+     "endMs": 14083,
+     "startChar": 213,
+     "endChar": 221
+    },
+    {
+     "text": "yang",
+     "startMs": 14083,
+     "endMs": 14253,
+     "startChar": 222,
+     "endChar": 226
+    },
+    {
+     "text": "memutuskan.",
+     "startMs": 14253,
+     "endMs": 15320,
+     "startChar": 227,
+     "endChar": 238
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "text": "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya. Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal. Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca.",
+   "audioFile": "bab-2.mp3",
+   "marksFile": "bab-2.marks.json",
+   "durationMs": 16153,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 16953,
+   "wordCount": 33,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Filter",
+     "startMs": 0,
+     "endMs": 367,
+     "startChar": 0,
+     "endChar": 6
+    },
+    {
+     "text": "juga",
+     "startMs": 367,
+     "endMs": 623,
+     "startChar": 7,
+     "endChar": 11
+    },
+    {
+     "text": "memeriksa",
+     "startMs": 623,
+     "endMs": 1220,
+     "startChar": 12,
+     "endChar": 21
+    },
+    {
+     "text": "apakah",
+     "startMs": 1220,
+     "endMs": 1689,
+     "startChar": 22,
+     "endChar": 28
+    },
+    {
+     "text": "pengirim",
+     "startMs": 1689,
+     "endMs": 2116,
+     "startChar": 29,
+     "endChar": 37
+    },
+    {
+     "text": "benar",
+     "startMs": 2116,
+     "endMs": 2543,
+     "startChar": 38,
+     "endChar": 43
+    },
+    {
+     "text": "berhak",
+     "startMs": 2543,
+     "endMs": 3012,
+     "startChar": 44,
+     "endChar": 50
+    },
+    {
+     "text": "mengirim",
+     "startMs": 3012,
+     "endMs": 3439,
+     "startChar": 51,
+     "endChar": 59
+    },
+    {
+     "text": "atas",
+     "startMs": 3439,
+     "endMs": 3823,
+     "startChar": 60,
+     "endChar": 64
+    },
+    {
+     "text": "nama",
+     "startMs": 3823,
+     "endMs": 4121,
+     "startChar": 65,
+     "endChar": 69
+    },
+    {
+     "text": "domainnya.",
+     "startMs": 4121,
+     "endMs": 5401,
+     "startChar": 70,
+     "endChar": 80
+    },
+    {
+     "text": "Catatan",
+     "startMs": 5401,
+     "endMs": 6169,
+     "startChar": 81,
+     "endChar": 88
+    },
+    {
+     "text": "SPF,",
+     "startMs": 6169,
+     "endMs": 6895,
+     "startChar": 89,
+     "endChar": 93
+    },
+    {
+     "text": "tanda",
+     "startMs": 6895,
+     "endMs": 7279,
+     "startChar": 94,
+     "endChar": 99
+    },
+    {
+     "text": "DKIM,",
+     "startMs": 7279,
+     "endMs": 8089,
+     "startChar": 100,
+     "endChar": 105
+    },
+    {
+     "text": "dan",
+     "startMs": 8089,
+     "endMs": 8260,
+     "startChar": 106,
+     "endChar": 109
+    },
+    {
+     "text": "kebijakan",
+     "startMs": 8260,
+     "endMs": 8857,
+     "startChar": 110,
+     "endChar": 119
+    },
+    {
+     "text": "DMARC",
+     "startMs": 8857,
+     "endMs": 9540,
+     "startChar": 120,
+     "endChar": 125
+    },
+    {
+     "text": "di",
+     "startMs": 9540,
+     "endMs": 9625,
+     "startChar": 126,
+     "endChar": 128
+    },
+    {
+     "text": "DNS",
+     "startMs": 9625,
+     "endMs": 10180,
+     "startChar": 129,
+     "endChar": 132
+    },
+    {
+     "text": "menjadi",
+     "startMs": 10180,
+     "endMs": 10564,
+     "startChar": 133,
+     "endChar": 140
+    },
+    {
+     "text": "bukti",
+     "startMs": 10564,
+     "endMs": 10863,
+     "startChar": 141,
+     "endChar": 146
+    },
+    {
+     "text": "asal.",
+     "startMs": 10863,
+     "endMs": 12015,
+     "startChar": 147,
+     "endChar": 152
+    },
+    {
+     "text": "Email",
+     "startMs": 12015,
+     "endMs": 12185,
+     "startChar": 153,
+     "endChar": 158
+    },
+    {
+     "text": "dengan",
+     "startMs": 12185,
+     "endMs": 12441,
+     "startChar": 159,
+     "endChar": 165
+    },
+    {
+     "text": "asal",
+     "startMs": 12441,
+     "endMs": 12783,
+     "startChar": 166,
+     "endChar": 170
+    },
+    {
+     "text": "mencurigakan",
+     "startMs": 12783,
+     "endMs": 13508,
+     "startChar": 171,
+     "endChar": 183
+    },
+    {
+     "text": "turun",
+     "startMs": 13508,
+     "endMs": 13679,
+     "startChar": 184,
+     "endChar": 189
+    },
+    {
+     "text": "nilainya",
+     "startMs": 13679,
+     "endMs": 14233,
+     "startChar": 190,
+     "endChar": 198
+    },
+    {
+     "text": "bahkan",
+     "startMs": 14233,
+     "endMs": 14575,
+     "startChar": 199,
+     "endChar": 205
+    },
+    {
+     "text": "sebelum",
+     "startMs": 14575,
+     "endMs": 14959,
+     "startChar": 206,
+     "endChar": 213
+    },
+    {
+     "text": "isinya",
+     "startMs": 14959,
+     "endMs": 15343,
+     "startChar": 214,
+     "endChar": 220
+    },
+    {
+     "text": "dibaca.",
+     "startMs": 15343,
+     "endMs": 16153,
+     "startChar": 221,
+     "endChar": 228
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "text": "URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko. Struktur pesan dan perilaku pengirim massal ikut masuk hitungan. Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya.",
+   "audioFile": "bab-3.mp3",
+   "marksFile": "bab-3.marks.json",
+   "durationMs": 13935,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 14735,
+   "wordCount": 32,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "URL",
+     "startMs": 0,
+     "endMs": 495,
+     "startChar": 0,
+     "endChar": 3
+    },
+    {
+     "text": "yang",
+     "startMs": 495,
+     "endMs": 665,
+     "startChar": 4,
+     "endChar": 8
+    },
+    {
+     "text": "baru",
+     "startMs": 665,
+     "endMs": 964,
+     "startChar": 9,
+     "endChar": 13
+    },
+    {
+     "text": "dibuat",
+     "startMs": 964,
+     "endMs": 1775,
+     "startChar": 14,
+     "endChar": 20
+    },
+    {
+     "text": "dan",
+     "startMs": 1775,
+     "endMs": 1988,
+     "startChar": 21,
+     "endChar": 24
+    },
+    {
+     "text": "lampiran",
+     "startMs": 1988,
+     "endMs": 2457,
+     "startChar": 25,
+     "endChar": 33
+    },
+    {
+     "text": "yang",
+     "startMs": 2457,
+     "endMs": 2713,
+     "startChar": 34,
+     "endChar": 38
+    },
+    {
+     "text": "tak",
+     "startMs": 2713,
+     "endMs": 2884,
+     "startChar": 39,
+     "endChar": 42
+    },
+    {
+     "text": "biasa",
+     "startMs": 2884,
+     "endMs": 3311,
+     "startChar": 43,
+     "endChar": 48
+    },
+    {
+     "text": "menaikkan",
+     "startMs": 3311,
+     "endMs": 3951,
+     "startChar": 49,
+     "endChar": 58
+    },
+    {
+     "text": "skor",
+     "startMs": 3951,
+     "endMs": 4121,
+     "startChar": 59,
+     "endChar": 63
+    },
+    {
+     "text": "risiko.",
+     "startMs": 4121,
+     "endMs": 5487,
+     "startChar": 64,
+     "endChar": 71
+    },
+    {
+     "text": "Struktur",
+     "startMs": 5487,
+     "endMs": 5871,
+     "startChar": 72,
+     "endChar": 80
+    },
+    {
+     "text": "pesan",
+     "startMs": 5871,
+     "endMs": 6212,
+     "startChar": 81,
+     "endChar": 86
+    },
+    {
+     "text": "dan",
+     "startMs": 6212,
+     "endMs": 6425,
+     "startChar": 87,
+     "endChar": 90
+    },
+    {
+     "text": "perilaku",
+     "startMs": 6425,
+     "endMs": 6895,
+     "startChar": 91,
+     "endChar": 99
+    },
+    {
+     "text": "pengirim",
+     "startMs": 6895,
+     "endMs": 7279,
+     "startChar": 100,
+     "endChar": 108
+    },
+    {
+     "text": "massal",
+     "startMs": 7279,
+     "endMs": 7748,
+     "startChar": 109,
+     "endChar": 115
+    },
+    {
+     "text": "ikut",
+     "startMs": 7748,
+     "endMs": 8047,
+     "startChar": 116,
+     "endChar": 120
+    },
+    {
+     "text": "masuk",
+     "startMs": 8047,
+     "endMs": 8303,
+     "startChar": 121,
+     "endChar": 126
+    },
+    {
+     "text": "hitungan.",
+     "startMs": 8303,
+     "endMs": 9412,
+     "startChar": 127,
+     "endChar": 136
+    },
+    {
+     "text": "Filter",
+     "startMs": 9412,
+     "endMs": 9796,
+     "startChar": 137,
+     "endChar": 143
+    },
+    {
+     "text": "membaca",
+     "startMs": 9796,
+     "endMs": 10223,
+     "startChar": 144,
+     "endChar": 151
+    },
+    {
+     "text": "surat",
+     "startMs": 10223,
+     "endMs": 10649,
+     "startChar": 152,
+     "endChar": 157
+    },
+    {
+     "text": "itu",
+     "startMs": 10649,
+     "endMs": 10863,
+     "startChar": 158,
+     "endChar": 161
+    },
+    {
+     "text": "sebagai",
+     "startMs": 10863,
+     "endMs": 11247,
+     "startChar": 162,
+     "endChar": 169
+    },
+    {
+     "text": "sidik",
+     "startMs": 11247,
+     "endMs": 11588,
+     "startChar": 170,
+     "endChar": 175
+    },
+    {
+     "text": "jari",
+     "startMs": 11588,
+     "endMs": 11844,
+     "startChar": 176,
+     "endChar": 180
+    },
+    {
+     "text": "utuh,",
+     "startMs": 11844,
+     "endMs": 12612,
+     "startChar": 181,
+     "endChar": 186
+    },
+    {
+     "text": "bukan",
+     "startMs": 12612,
+     "endMs": 12911,
+     "startChar": 187,
+     "endChar": 192
+    },
+    {
+     "text": "hanya",
+     "startMs": 12911,
+     "endMs": 13167,
+     "startChar": 193,
+     "endChar": 198
+    },
+    {
+     "text": "isinya.",
+     "startMs": 13167,
+     "endMs": 13935,
+     "startChar": 199,
+     "endChar": 206
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "text": "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru. Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari. Kotak masukmu adalah kelas latih yang tidak pernah libur.",
+   "audioFile": "bab-4.mp3",
+   "marksFile": "bab-4.marks.json",
+   "durationMs": 13613,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 14413,
+   "wordCount": 31,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Setiap",
+     "startMs": 0,
+     "endMs": 387,
+     "startChar": 0,
+     "endChar": 6
+    },
+    {
+     "text": "penandaanmu",
+     "startMs": 387,
+     "endMs": 1069,
+     "startChar": 7,
+     "endChar": 18
+    },
+    {
+     "text": "sebagai",
+     "startMs": 1069,
+     "endMs": 1667,
+     "startChar": 19,
+     "endChar": 26
+    },
+    {
+     "text": "spam",
+     "startMs": 1667,
+     "endMs": 1923,
+     "startChar": 27,
+     "endChar": 31
+    },
+    {
+     "text": "atau",
+     "startMs": 1923,
+     "endMs": 2179,
+     "startChar": 32,
+     "endChar": 36
+    },
+    {
+     "text": "bukan",
+     "startMs": 2179,
+     "endMs": 2691,
+     "startChar": 37,
+     "endChar": 42
+    },
+    {
+     "text": "spam",
+     "startMs": 2691,
+     "endMs": 3245,
+     "startChar": 43,
+     "endChar": 47
+    },
+    {
+     "text": "memberi",
+     "startMs": 3245,
+     "endMs": 3501,
+     "startChar": 48,
+     "endChar": 55
+    },
+    {
+     "text": "label",
+     "startMs": 3501,
+     "endMs": 3800,
+     "startChar": 56,
+     "endChar": 61
+    },
+    {
+     "text": "latih",
+     "startMs": 3800,
+     "endMs": 4141,
+     "startChar": 62,
+     "endChar": 67
+    },
+    {
+     "text": "baru.",
+     "startMs": 4141,
+     "endMs": 5208,
+     "startChar": 68,
+     "endChar": 73
+    },
+    {
+     "text": "Model",
+     "startMs": 5208,
+     "endMs": 5549,
+     "startChar": 74,
+     "endChar": 79
+    },
+    {
+     "text": "penyedia",
+     "startMs": 5549,
+     "endMs": 6019,
+     "startChar": 80,
+     "endChar": 88
+    },
+    {
+     "text": "memperbarui",
+     "startMs": 6019,
+     "endMs": 6659,
+     "startChar": 89,
+     "endChar": 100
+    },
+    {
+     "text": "bobotnya",
+     "startMs": 6659,
+     "endMs": 7171,
+     "startChar": 101,
+     "endChar": 109
+    },
+    {
+     "text": "dari",
+     "startMs": 7171,
+     "endMs": 7427,
+     "startChar": 110,
+     "endChar": 114
+    },
+    {
+     "text": "jutaan",
+     "startMs": 7427,
+     "endMs": 7896,
+     "startChar": 115,
+     "endChar": 121
+    },
+    {
+     "text": "label",
+     "startMs": 7896,
+     "endMs": 8280,
+     "startChar": 122,
+     "endChar": 127
+    },
+    {
+     "text": "semacam",
+     "startMs": 8280,
+     "endMs": 8877,
+     "startChar": 128,
+     "endChar": 135
+    },
+    {
+     "text": "itu",
+     "startMs": 8877,
+     "endMs": 9048,
+     "startChar": 136,
+     "endChar": 139
+    },
+    {
+     "text": "setiap",
+     "startMs": 9048,
+     "endMs": 9432,
+     "startChar": 140,
+     "endChar": 146
+    },
+    {
+     "text": "hari.",
+     "startMs": 9432,
+     "endMs": 10285,
+     "startChar": 147,
+     "endChar": 152
+    },
+    {
+     "text": "Kotak",
+     "startMs": 10285,
+     "endMs": 10627,
+     "startChar": 153,
+     "endChar": 158
+    },
+    {
+     "text": "masukmu",
+     "startMs": 10627,
+     "endMs": 11053,
+     "startChar": 159,
+     "endChar": 166
+    },
+    {
+     "text": "adalah",
+     "startMs": 11053,
+     "endMs": 11437,
+     "startChar": 167,
+     "endChar": 173
+    },
+    {
+     "text": "kelas",
+     "startMs": 11437,
+     "endMs": 11736,
+     "startChar": 174,
+     "endChar": 179
+    },
+    {
+     "text": "latih",
+     "startMs": 11736,
+     "endMs": 12077,
+     "startChar": 180,
+     "endChar": 185
+    },
+    {
+     "text": "yang",
+     "startMs": 12077,
+     "endMs": 12248,
+     "startChar": 186,
+     "endChar": 190
+    },
+    {
+     "text": "tidak",
+     "startMs": 12248,
+     "endMs": 12547,
+     "startChar": 191,
+     "endChar": 196
+    },
+    {
+     "text": "pernah",
+     "startMs": 12547,
+     "endMs": 12803,
+     "startChar": 197,
+     "endChar": 203
+    },
+    {
+     "text": "libur.",
+     "startMs": 12803,
+     "endMs": 13613,
+     "startChar": 204,
+     "endChar": 210
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "text": "Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya. Model yang belajar dari label pengguna itulah penjaga kotak masuk modern.",
+   "audioFile": "vonis.mp3",
+   "marksFile": "vonis.marks.json",
+   "durationMs": 10521,
+   "pauseAfterMs": 1000,
+   "chapterDurationMs": 11521,
+   "wordCount": 21,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Bayes",
+     "startMs": 0,
+     "endMs": 324,
+     "startChar": 0,
+     "endChar": 5
+    },
+    {
+     "text": "menimbang",
+     "startMs": 324,
+     "endMs": 751,
+     "startChar": 6,
+     "endChar": 15
+    },
+    {
+     "text": "kata,",
+     "startMs": 751,
+     "endMs": 1647,
+     "startChar": 16,
+     "endChar": 21
+    },
+    {
+     "text": "autentikasi",
+     "startMs": 1647,
+     "endMs": 2415,
+     "startChar": 22,
+     "endChar": 33
+    },
+    {
+     "text": "memeriksa",
+     "startMs": 2415,
+     "endMs": 2927,
+     "startChar": 34,
+     "endChar": 43
+    },
+    {
+     "text": "asal,",
+     "startMs": 2927,
+     "endMs": 3780,
+     "startChar": 44,
+     "endChar": 49
+    },
+    {
+     "text": "pola",
+     "startMs": 3780,
+     "endMs": 4121,
+     "startChar": 50,
+     "endChar": 54
+    },
+    {
+     "text": "menilai",
+     "startMs": 4121,
+     "endMs": 4548,
+     "startChar": 55,
+     "endChar": 62
+    },
+    {
+     "text": "bentuk",
+     "startMs": 4548,
+     "endMs": 4889,
+     "startChar": 63,
+     "endChar": 69
+    },
+    {
+     "text": "pesannya.",
+     "startMs": 4889,
+     "endMs": 5999,
+     "startChar": 70,
+     "endChar": 79
+    },
+    {
+     "text": "Model",
+     "startMs": 5999,
+     "endMs": 6340,
+     "startChar": 80,
+     "endChar": 85
+    },
+    {
+     "text": "yang",
+     "startMs": 6340,
+     "endMs": 6511,
+     "startChar": 86,
+     "endChar": 90
+    },
+    {
+     "text": "belajar",
+     "startMs": 6511,
+     "endMs": 6980,
+     "startChar": 91,
+     "endChar": 98
+    },
+    {
+     "text": "dari",
+     "startMs": 6980,
+     "endMs": 7193,
+     "startChar": 99,
+     "endChar": 103
+    },
+    {
+     "text": "label",
+     "startMs": 7193,
+     "endMs": 7535,
+     "startChar": 104,
+     "endChar": 109
+    },
+    {
+     "text": "pengguna",
+     "startMs": 7535,
+     "endMs": 8217,
+     "startChar": 110,
+     "endChar": 118
+    },
+    {
+     "text": "itulah",
+     "startMs": 8217,
+     "endMs": 8516,
+     "startChar": 119,
+     "endChar": 125
+    },
+    {
+     "text": "penjaga",
+     "startMs": 8516,
+     "endMs": 8985,
+     "startChar": 126,
+     "endChar": 133
+    },
+    {
+     "text": "kotak",
+     "startMs": 8985,
+     "endMs": 9284,
+     "startChar": 134,
+     "endChar": 139
+    },
+    {
+     "text": "masuk",
+     "startMs": 9284,
+     "endMs": 9625,
+     "startChar": 140,
+     "endChar": 145
+    },
+    {
+     "text": "modern.",
+     "startMs": 9625,
+     "endMs": 10521,
+     "startChar": 146,
+     "endChar": 153
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "text": "Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam. Label yang kamu berikan hari ini melatih filter esok hari.",
+   "audioFile": "sesudahnya.mp3",
+   "marksFile": "sesudahnya.marks.json",
+   "durationMs": 8303,
+   "pauseAfterMs": 0,
+   "chapterDurationMs": 8303,
+   "wordCount": 19,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Domain",
+     "startMs": 0,
+     "endMs": 409,
+     "startChar": 0,
+     "endChar": 6
+    },
+    {
+     "text": "tanpa",
+     "startMs": 409,
+     "endMs": 751,
+     "startChar": 7,
+     "endChar": 12
+    },
+    {
+     "text": "pengaturan",
+     "startMs": 751,
+     "endMs": 1391,
+     "startChar": 13,
+     "endChar": 23
+    },
+    {
+     "text": "autentikasi",
+     "startMs": 1391,
+     "endMs": 2159,
+     "startChar": 24,
+     "endChar": 35
+    },
+    {
+     "text": "makin",
+     "startMs": 2159,
+     "endMs": 2457,
+     "startChar": 36,
+     "endChar": 41
+    },
+    {
+     "text": "mudah",
+     "startMs": 2457,
+     "endMs": 2799,
+     "startChar": 42,
+     "endChar": 47
+    },
+    {
+     "text": "tersisih",
+     "startMs": 2799,
+     "endMs": 3268,
+     "startChar": 48,
+     "endChar": 56
+    },
+    {
+     "text": "ke",
+     "startMs": 3268,
+     "endMs": 3524,
+     "startChar": 57,
+     "endChar": 59
+    },
+    {
+     "text": "spam.",
+     "startMs": 3524,
+     "endMs": 4591,
+     "startChar": 60,
+     "endChar": 65
+    },
+    {
+     "text": "Label",
+     "startMs": 4591,
+     "endMs": 4932,
+     "startChar": 66,
+     "endChar": 71
+    },
+    {
+     "text": "yang",
+     "startMs": 4932,
+     "endMs": 5103,
+     "startChar": 72,
+     "endChar": 76
+    },
+    {
+     "text": "kamu",
+     "startMs": 5103,
+     "endMs": 5359,
+     "startChar": 77,
+     "endChar": 81
+    },
+    {
+     "text": "berikan",
+     "startMs": 5359,
+     "endMs": 5743,
+     "startChar": 82,
+     "endChar": 89
+    },
+    {
+     "text": "hari",
+     "startMs": 5743,
+     "endMs": 6127,
+     "startChar": 90,
+     "endChar": 94
+    },
+    {
+     "text": "ini",
+     "startMs": 6127,
+     "endMs": 6596,
+     "startChar": 95,
+     "endChar": 98
+    },
+    {
+     "text": "melatih",
+     "startMs": 6596,
+     "endMs": 7023,
+     "startChar": 99,
+     "endChar": 106
+    },
+    {
+     "text": "filter",
+     "startMs": 7023,
+     "endMs": 7407,
+     "startChar": 107,
+     "endChar": 113
+    },
+    {
+     "text": "esok",
+     "startMs": 7407,
+     "endMs": 7705,
+     "startChar": 114,
+     "endChar": 118
+    },
+    {
+     "text": "hari.",
+     "startMs": 7705,
+     "endMs": 8303,
+     "startChar": 119,
+     "endChar": 124
+    }
+   ]
+  }
+ ]
+}

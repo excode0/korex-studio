@@ -1,0 +1,67 @@
+DOWNLOAD LIST — cookie-browser-ingatan-web (channel excode)
+Judul: Cookie — Ingatan Kecil Perambanmu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): HTTP cookie, Cookie
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kenapa situs ingat kamu sudah login, bahasa pilihanmu, dan isi keranjang belanjamu? Jawabannya adalah cookie: berkas teks mungil berisi nama
+     Isi narasi:  Cookie — Ingatan Kecil Perambanmu
+     Sumber ditemukan sebelumnya (authentic): File:How To Make A Cookie Cutter.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/b/b3/How_To_Make_A_Cookie_Cutter.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Browser menyimpan, bukan server.
+     Isi narasi:  Saat kamu login, server mengirim cookie sesi lewat header Set-Cookie. Browser menyimpannya dan mengirimkannya balik di setiap permintaan ke situs itu. Server me
+     Sumber ditemukan sebelumnya (authentic): File:Mrs. Claus' WinterFest Sugar Cookie Recipe.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/4/4b/Mrs._Claus%27_WinterFest_Sugar_Cookie_Recipe.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ingatan web pertama.
+     Isi narasi:  Netscape memperkenalkan cookie pada 1994 untuk keranjang belanja yang persisten. Tanpa itu, setiap klik halaman akan terlihat seperti pengunjung baru. Cookie ad
+     Sumber ditemukan sebelumnya (authentic): File:Pacific Update - Yokota Cookie Crunch - No Graphics (994834).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/0/0d/Pacific_Update_-_Yokota_Cookie_Crunch_-_No_Graphics_%28994834%29.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Catatan lintas situs.
+     Isi narasi:  Iklan dari domain lain dapat menitipkan cookie pihak ketiga di halaman yang kamu kunjungi. Cookie itu memetakan kebiasaanmu melintasi banyak situs milik jaringa
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tidak merusak internet.
+     Isi narasi:  Menghapus cookie biasanya hanya membuatmu keluar dari sesi dan mengatur ulang preferensi. Situs akan menitipkannya lagi saat kamu kembali dan menyetujui. Kontro
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Internet ingat karena catatan kecilmu.
+     Isi narasi:  Cookie menitipkan nama-nilai di browser dan dikembalikan di setiap kunjungan. Tanpanya, web yang stateless akan melupakanmu di setiap halaman.
+     Sumber ditemukan sebelumnya (authentic): File:Cookie Crunch 2025 (991072).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/0/0e/Cookie_Crunch_2025_%28991072%29.webm
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Era pasca-cookie pihak ketiga.
+     Isi narasi:  Browser besar membatasi cookie pelacakan lintas situs secara default. Ingatan web kini sedang dirundingkan ulang antara kenyamanan dan privasi.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

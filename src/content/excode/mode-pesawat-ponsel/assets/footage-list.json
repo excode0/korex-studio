@@ -1,0 +1,223 @@
+{
+ "slug": "mode-pesawat-ponsel",
+ "channel": "excode",
+ "title": "Mode Pesawat — Satu Tombol Mematikan Semua Radio",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Satu tombol mematikan semua radio. Mode pesawat menonaktifkan transmisi ponselmu agar tidak mengganggu penerbangan di atas sana.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · RADIO DI PERANGKATMU — Selalu mencari sinyal.",
+   "dateLabel": "Pemancar terus-menerus",
+   "brief": "Ponsel menyala normal terus memancarkan dan mencari sinyal seluler, WiFi, dan Bluetooth di sekelilingnya. Di ketinggian, ponsel bekerja keras melompat antar menara jauh dengan daya pancar meningkat. Kerja keras itulah yang membuat ponsel di",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DILARANG DI FASE KRITIS — Navigasi dilindungi.",
+   "dateLabel": "Lepas landas pendaratan",
+   "brief": "Regulator penerbangan mewajibkan mode pesawat terutama selama lepas landas dan pendaratan yang kritis. Sinyal ponsel berdaya tinggi dapat mengganggu sistem navigasi dan komunikasi kokpit pada saat itu. Awak kabin menegakkan aturan ini lewat",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEMUA RADIO, SEKALI SAKELAR — Seluler WiFi Bluetooth.",
+   "dateLabel": "Satu tombol",
+   "brief": "Satu sakelar mode pesawat mematikan seluruh pemancar radio ponsel secara serentak dalam sekejap. Seluler, WiFi, dan Bluetooth berhenti memancar bersama tanpa perlu dimatikan satu per satu. Ponsel tetap menyala penuh untuk foto, musik, dan h",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BOLEH NYALA SEBAGIAN — WiFi kabin maskapai.",
+   "dateLabel": "Kebijakan baru",
+   "brief": "Maskapai yang mengizinkan kini membolehkan penumpang menyalakan kembali WiFi atau Bluetooth setelah mode pesawat aktif. Aturan ini berbeda antar maskapai dan zona penerbangan sehingga pengumuman awak tetap tertinggi. Prinsipnya tetap sama: ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Diam di udara adalah aturan main.",
+   "dateLabel": "Keselamatan penerbangan",
+   "brief": "Satu sakelar mematikan semua radio ponsel demi keselamatan penerbangan. Kebijakan WiFi kabin tetap mengikuti maskapai masing-masing.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Senyi di ketinggian adalah sopan santun teknologi.",
+   "dateLabel": "Kabin pesawat",
+   "brief": "Ponsel yang diam melindungi kokpit dan sesama penumpang di kabin. Matikan pemancar, nikmati penerbangan dengan tenang.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pemancar ponsel aktif",
+   "caption": "Radio seluler, WiFi, dan Bluetooth yang memancar terus-menerus saat ponsel menyala normal.",
+   "role": "DIMATIKAN SERENTAK",
+   "wikiTitle": "Airplane mode",
+   "sourceUrl": "https://www.forbes.com/sites/darreonnadavis/2023/09/17/what-is-airplane-mode/?sh=332331a47aa2",
+   "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/65049bf9bcccf7914c28ff0c/0x0.jpg?format=jpg&amp;crop=3543,1992,x0,y183,safe&amp;height=600&amp;width=1200&amp;fit=bounds",
+   "pageTitle": "What Is Airplane Mode?",
+   "credit": "www.forbes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemancar-ponsel-aktif",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemancar-ponsel-aktif.jpg",
+   "searchQuery": "Airplane mode mode"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sistem navigasi pesawat",
+   "caption": "Peralatan kokpit yang dilindungi dari interferensi sinyal ponsel selama fase kritis penerbangan.",
+   "role": "DILINDUNGI",
+   "wikiTitle": "Avionics",
+   "sourceUrl": "https://www.airpowerinc.com/what-is-avionics",
+   "imageUrl": "https://www.airpowerinc.com/images/uploaded/News%20&%20Blog%20Images/supporting-what-is-avionics.jpeg",
+   "pageTitle": "What Is Avionics? Blending Aviation & Electronics",
+   "credit": "www.airpowerinc.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sistem-navigasi-pesawat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sistem-navigasi-pesawat.jpg",
+   "searchQuery": "Avionics mode"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kabin pesawat",
+   "caption": "Ruang terbatas tempat aturan mode pesawat ditegakkan awak dan regulator penerbangan.",
+   "role": null,
+   "wikiTitle": "Aircraft cabin",
+   "sourceUrl": "https://uk.pinterest.com/pin/aircraft-cabin-design--773985885931854773/",
+   "imageUrl": "https://i.pinimg.com/originals/4e/2a/45/4e2a4558b2c430abc2168c6cec62bac2.jpg",
+   "pageTitle": "Aircraft cabin design Modern jet cabin design, Modern jet cabin features, Aircraft interior layout",
+   "credit": "uk.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kabin-pesawat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kabin-pesawat.jpg",
+   "searchQuery": "Aircraft cabin mode"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pengumuman awak kabin",
+   "caption": "Instruksi resmi pramugari yang mewajibkan mode pesawat pada fase lepas landas dan pendaratan.",
+   "role": null,
+   "wikiTitle": "Inflight announcement",
+   "sourceUrl": "https://www.youtube.com/watch?v=EVzqKVZ5dZQ",
+   "imageUrl": "https://i.ytimg.com/vi/EVzqKVZ5dZQ/maxresdefault.jpg",
+   "pageTitle": "Turbulence Pilot's Announcement Inflight Passenger Announcement Flight Attendants - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengumuman-awak-kabin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengumuman-awak-kabin.jpg",
+   "searchQuery": "Inflight announcement mode"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

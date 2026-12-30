@@ -1,0 +1,223 @@
+{
+ "slug": "mesin-jahit-jarum-motor",
+ "channel": "excode",
+ "title": "Mesin Jahit — Jarum yang Menari Bolak-Balik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Jarum menari bolak-balik. Mesin jahit memutar rodanya menggerakkan jarum menusuk kain beratus-ratus kali semenitnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · RODA TANGAN BERPUTAR — Engkol mengubah gerak.",
+   "dateLabel": "Motor penggerak mesin",
+   "brief": "Motor listrik mesin jahit memutar roda tangan besar di sisi kanan mesin dengan kecepatan yang diatur pedal kakinya. Roda tangan yang berputar itu menggerakkan poros utama mesin jahit melalui sabuk atau sambungan langsung motornya. Putaran r",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · JARUM NAIK TURUN CEPAT — Tusukan beratus kali.",
+   "dateLabel": "Engkol jarum bekerja",
+   "brief": "Mekanisme engkol mengubah putaran roda tangan yang melingkar itu menjadi gerakan jarum yang naik turun vertikal sangat cepat. Setiap satu putaran roda tangan menghasilkan satu tusukan jarum menembus kain yang sedang dijahit penggunanya di b",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KAIT MENGUNCI SETIAP TUSUKAN — Loop benang tertangkap.",
+   "dateLabel": "Sekoci di bawah jarum",
+   "brief": "Saat jarum naik setelah menusuk kain, loop benang atasnya membuka sesaat di bawah permukaan bahan yang dijahit penggunanya. Kait berputar pada sekoci di bawah jarum menangkap loop benang atas itu dan menarik benang bawah melaluinya. Pengunc",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KAIN BERGERAK SENDIRI — Jahitan maju otomatis.",
+   "dateLabel": "Pengumpan gigi mesin",
+   "brief": "Gigi pengumpan di bawah jarum bergerak maju mundur menggeser kain selangkah setiap jarum menyelesaikan satu tusukannya. Pengguna cukup memandu kain mengikuti garis jahitan yang diinginkan sementara mesin melakukan seluruh pekerjaan tusuk-ku",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Putaran menjadi tusukan menjadi jahitan.",
+   "dateLabel": "Teknik jahit",
+   "brief": "Roda tangan motor menggerakkan engkol jarum yang menusuk kain beratus-ratus kali semenit dan kait sekoci mengunci setiap loop benangnya. Gigi pengumpan menggeser kain selangkah setiap tusukan sehingga jahitan maju otomatis mengikuti panduan",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jarum menari lebih cepat dari tangan manusia.",
+   "dateLabel": "Bengkel jahit",
+   "brief": "Mesin jahit adalah roda tangan, engkol, dan kait kecil yang bekerja serempak membentuk pakaian dari kain datar penggunanya. Seribu tusukan semenit adalah kecepatan yang tak akan pernah dicapai jahitan tangan manual mana pun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Roda tangan mesin jahit",
+   "caption": "Roda penggerak utama mesin jahit yang putarannya diubah engkol menjadi gerak jarum naik turun menusuk kain.",
+   "role": "PUTAR JARUM",
+   "wikiTitle": "Sewing machine",
+   "sourceUrl": "https://www.nytimes.com/wirecutter/reviews/best-sewing-machine/?utm_campaign=tw_wirecutter&utm_source=twitter&utm_medium=social",
+   "imageUrl": "https://cdn.thewirecutter.com/wp-content/media/2025/01/BEST-SEWING-MACHINES-2048px-1185.jpg?auto=webp&quality=75&width=1024",
+   "pageTitle": "The 4 Best Sewing Machines of 2025 Reviews by Wirecutter",
+   "credit": "www.nytimes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/roda-tangan-mesin-jahit",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/roda-tangan-mesin-jahit.jpg",
+   "searchQuery": "Sewing machine machine"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kait sekoci bawah",
+   "caption": "Pengait berputar di bawah jarum yang menangkap loop benang atas mengunci jahitan kain penggunanya.",
+   "role": "KUNCI JAHITAN",
+   "wikiTitle": "Sewing machine hook",
+   "sourceUrl": "https://www.kingmaxsew.com/products/large-shuttle-hook-pattern-sewing-machine-for-sale.html",
+   "imageUrl": "https://inrorwxhqkmnlr5p.ldycdn.com/cloud/lrBplKpqlnSRljrkokkiiq/electronically-controlled-pattern-sewing-machine-640-640.png",
+   "pageTitle": "China large shuttle hook pattern sewing machine for sale manufacturers, large shuttle hook pattern sewing machine for sale suppl",
+   "credit": "www.kingmaxsew.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kait-sekoci-bawah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kait-sekoci-bawah.png",
+   "searchQuery": "Sewing machine hook machine"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Meja penjahit rumah industri",
+   "caption": "Tempat mesin jahit menusuk kain beratus-ratus kali semenitnya membentuk pakaian dan produk tekstil penggunanya.",
+   "role": null,
+   "wikiTitle": "Tailor workshops",
+   "sourceUrl": "https://in.pinterest.com/pin/vintage-sewing-machine-in-tailors-workshop--533043305914864943/",
+   "imageUrl": "https://i.pinimg.com/736x/8e/9c/79/8e9c79bca71a37d53c901e76cf7d92f2.jpg",
+   "pageTitle": "Image of a tailor's workplace with a sewing machine at a sewing workshop. Sewing workshop, Sewing, Sewing machine",
+   "credit": "in.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/meja-penjahit-rumah-industri",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/meja-penjahit-rumah-industri.jpg",
+   "searchQuery": "Tailor workshops machine"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Mekanisme engkol jarum",
+   "caption": "Sistem engkol pengubah putaran roda tangan menjadi gerak vertikal jarum mesin jahit yang menusuk kainnya.",
+   "role": null,
+   "wikiTitle": "Crank mechanism",
+   "sourceUrl": "https://www.youtube.com/watch?v=lLHMoRemmMg",
+   "imageUrl": "https://i.ytimg.com/vi/lLHMoRemmMg/maxresdefault.jpg",
+   "pageTitle": "Animation Of Single Slider Crank Mechanism - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mekanisme-engkol-jarum",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mekanisme-engkol-jarum.jpg",
+   "searchQuery": "Crank mechanism machine"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "e-passport-chip",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Paspor menyimpan data di chip. Chip e-passport menyimpan identitasmu yang ditandatangani digital oleh negara penerbitnya...\"",
+   "expectedFile": "footage/e-passport-chip/prolog.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LEMBAR BISA DIPALSUKAN — Tinta tak cukup bukti.",
+   "description": "Footage bab: Tinta tak cukup bukti. (Masalah kertas). Narasi: Paspor kertas murni bergantung pada tinta, hologram, dan keahlian pemeriksa manusia di loket. Pemalsuan yang rapi dapat lolos dari mata tanpa bantuan mesin veri...",
+   "expectedFile": "footage/e-passport-chip/bab-1.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CHIP TANPA BATERAI — Menyala oleh pembaca.",
+   "description": "Footage bab: Menyala oleh pembaca. (RFID pasif). Narasi: Chip di sampul paspor tidak memiliki baterai maupun sumber daya sendiri. Ia hanya aktif sesaat ketika medan magnet pembaca NFC berada sangat dekat dengannya. Ka...",
+   "expectedFile": "footage/e-passport-chip/bab-2.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANDATANGANI NEGARA — Asli atau berubah ketahuan.",
+   "description": "Footage bab: Asli atau berubah ketahuan. (Tanda tangan digital). Narasi: Data biodata di chip ditandatangani secara kriptografis oleh otoritas penerbit paspor itu. Petugas memverifikasi tanda tangan tersebut terhadap sertifikat negar...",
+   "expectedFile": "footage/e-passport-chip/bab-3.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIBACA TANPA SENTUH — Detik, bukan menit.",
+   "description": "Footage bab: Detik, bukan menit. (Perlintasan otomatis). Narasi: Gerbang otomatis membaca chip, memotret wajah, dan mencocokkannya dalam hitungan detik. Pemeriksaan manual tetap tersedia untuk dokumen yang gagal verifikasi ot...",
+   "expectedFile": "footage/e-passport-chip/bab-4.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Paspor kini membawa buktinya sendiri.",
+   "description": "Footage penutup jawaban: Chip pasif menyimpan data biodata bertanda tangan negara. Verifikasi kriptografis menggantikan tebakan mata manusia....",
+   "expectedFile": "footage/e-passport-chip/vonis.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Identitas yang terverifikasi mesin.",
+   "description": "Footage sesudahnya: Setiap perlintasan adalah pemeriksaan tanda tangan digital lintas negara. Kertas tetap ada, kini didukung bukti elektronik....",
+   "expectedFile": "footage/e-passport-chip/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/e-passport-chip/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

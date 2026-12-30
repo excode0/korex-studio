@@ -1,0 +1,240 @@
+{
+ "slug": "e-passport-chip",
+ "title": "Chip E-Passport — Paspor yang Berbicara Tanpa Suara",
+ "subtitle": "Chip NFC di paspor menyimpan data pemilik dan tanda tangan digital penerbit yang diverifikasi petugas perlintasan",
+ "subGenre": "dokumen-digital",
+ "channel": "excode",
+ "region": "Perlintasan dunia",
+ "yearLabel": "Standar ICAO",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan ICAO Doc 9303 umum; fitur keamanan lanjutan seperti BAC atau EAC bervariasi per negara penerbit.",
+ "contentWarning": "Pembahasan dokumen perjalanan resmi; contoh verifikasi bersifat edukasi umum tentang dokumen sah milik sendiri.",
+ "hook": "Paspor menyimpan data di chip. Chip e-passport menyimpan identitasmu yang ditandatangani digital oleh negara penerbitnya.",
+ "summary": "E-passport atau paspor elektronik menyematkan chip RFID pasif di sampulnya yang menyimpan data halaman biodata pemilik — nama, foto wajah digital, dan nomor dokumen — beserta tanda tangan kriptografis negara penerbit. Petugas perlintasan membaca chip tanpa kontak melalui pembaca NFC dan memverifikasi tanda tangan itu terhadap sertifikat negara penerbit dalam infrastruktur ICAO PKD, sehingga perubahan data chip dapat dideteksi. Chip bersifat pasif tanpa baterai dan hanya aktif dipicu medan pembaca jarak dekat.",
+ "cast": [
+  {
+   "label": "Chip RFID pasif",
+   "caption": "Chip tanpa baterai di sampul paspor yang aktif oleh medan magnet pembaca jarak dekat.",
+   "role": "TANPA BATERAI",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Electronic_passport",
+   "wikiTitle": "Electronic passport",
+   "imageUrl": "/assets/photos/e-passport-chip/chip-rfid-pasif.jpg",
+   "credit": "www.us-passport-service-guide.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Infrastruktur PKD ICAO",
+   "caption": "Sistem pertukaran sertifikat antarnegara untuk memverifikasi tanda tangan chip paspor.",
+   "role": "VERIFIKASI GLOBAL",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ICAO_Public_Key_Directory",
+   "wikiTitle": "ICAO Public Key Directory",
+   "imageUrl": "/assets/photos/e-passport-chip/infrastruktur-pkd-icao.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Pos pemeriksaan imigrasi",
+   "caption": "Tempat chip paspor dibaca dan tanda tangan digitalnya diverifikasi petugas.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Immigration_checkpoint",
+   "wikiTitle": "Immigration checkpoint",
+   "imageUrl": "/assets/photos/e-passport-chip/pos-pemeriksaan-imigrasi.webp",
+   "credit": "nclawyersforyou.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Dokumen ICAO 9303",
+   "caption": "Spesifikasi internasional dokumen perjalanan terbaca mesin termasuk e-passport.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ICAO_Doc_9303",
+   "wikiTitle": "ICAO Doc 9303",
+   "imageUrl": "/assets/photos/e-passport-chip/dokumen-icao-9303.png",
+   "credit": "studylib.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · LEMBAR BISA DIPALSUKAN",
+   "day": 0,
+   "dateLabel": "Masalah kertas",
+   "headline": "Tinta tak cukup bukti.",
+   "lines": [
+    "Paspor kertas murni bergantung pada tinta, hologram, dan keahlian pemeriksa manusia di loket.",
+    "Pemalsuan yang rapi dapat lolos dari mata tanpa bantuan mesin verifikasi.",
+    "Chip elektronik lahir untuk memberi paspor bukti kriptografis yang tidak bisa ditiru tinta."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KERTAS TERBATAS",
+    "BUTUH BUKTI"
+   ]
+  },
+  {
+   "chapter": "BAB · CHIP TANPA BATERAI",
+   "day": 30,
+   "dateLabel": "RFID pasif",
+   "headline": "Menyala oleh pembaca.",
+   "lines": [
+    "Chip di sampul paspor tidak memiliki baterai maupun sumber daya sendiri.",
+    "Ia hanya aktif sesaat ketika medan magnet pembaca NFC berada sangat dekat dengannya.",
+    "Karena pasif, data di dalamnya tidak terus-menerus disiarkan ke sekeliling pemegangnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PASIF",
+    "DEKAT NFC SAJA"
+   ]
+  },
+  {
+   "chapter": "BAB · DITANDATANGANI NEGARA",
+   "day": 60,
+   "dateLabel": "Tanda tangan digital",
+   "headline": "Asli atau berubah ketahuan.",
+   "lines": [
+    "Data biodata di chip ditandatangani secara kriptografis oleh otoritas penerbit paspor itu.",
+    "Petugas memverifikasi tanda tangan tersebut terhadap sertifikat negara penerbit lewat infrastruktur ICAO.",
+    "Satu perubahan data pun membuat tanda tangan gagal dan pemalsuan terdeteksi."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TANDA TANGAN",
+    "TERDETEKSI UBAH"
+   ]
+  },
+  {
+   "chapter": "BAB · DIBACA TANPA SENTUH",
+   "day": 90,
+   "dateLabel": "Perlintasan otomatis",
+   "headline": "Detik, bukan menit.",
+   "lines": [
+    "Gerbang otomatis membaca chip, memotret wajah, dan mencocokkannya dalam hitungan detik.",
+    "Pemeriksaan manual tetap tersedia untuk dokumen yang gagal verifikasi otomatis.",
+    "Kecepatan gerbang modern berutang pada kecepatan pembacaan chip tanpa kontak itu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "GERBANG OTOMATIS",
+    "HITUNGAN DETIK"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Paspor kini membawa buktinya sendiri.",
+  "lines": [
+   "Chip pasif menyimpan data biodata bertanda tangan negara.",
+   "Verifikasi kriptografis menggantikan tebakan mata manusia."
+  ],
+  "art": "archive",
+  "dateLabel": "Dokumen ICAO",
+  "highlight": [
+   "E-PASSPORT"
+  ]
+ },
+ "aftermath": {
+  "headline": "Identitas yang terverifikasi mesin.",
+  "lines": [
+   "Setiap perlintasan adalah pemeriksaan tanda tangan digital lintas negara.",
+   "Kertas tetap ada, kini didukung bukti elektronik."
+  ],
+  "art": "archive",
+  "dateLabel": "Perlintasan dunia",
+  "highlight": [
+   "PKD ICAO"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Electronic passport",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Electronic_passport",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "ICAO Doc 9303",
+   "publisher": "ICAO",
+   "url": "https://www.icao.int/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Passport — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · LEMBAR BISA DIPALSUKAN",
+   "day": 0,
+   "dateLabel": "Masalah kertas",
+   "headline": "Tinta tak cukup bukti.",
+   "lines": [
+    "Paspor kertas murni bergantung pada tinta, hologram, dan keahlian pemeriksa manusia di loket.",
+    "Pemalsuan yang rapi dapat lolos dari mata tanpa bantuan mesin verifikasi.",
+    "Chip elektronik lahir untuk memberi paspor bukti kriptografis yang tidak bisa ditiru tinta."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KERTAS TERBATAS",
+    "BUTUH BUKTI"
+   ]
+  },
+  {
+   "chapter": "BAB · CHIP TANPA BATERAI",
+   "day": 30,
+   "dateLabel": "RFID pasif",
+   "headline": "Menyala oleh pembaca.",
+   "lines": [
+    "Chip di sampul paspor tidak memiliki baterai maupun sumber daya sendiri.",
+    "Ia hanya aktif sesaat ketika medan magnet pembaca NFC berada sangat dekat dengannya.",
+    "Karena pasif, data di dalamnya tidak terus-menerus disiarkan ke sekeliling pemegangnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PASIF",
+    "DEKAT NFC SAJA"
+   ]
+  },
+  {
+   "chapter": "BAB · DITANDATANGANI NEGARA",
+   "day": 60,
+   "dateLabel": "Tanda tangan digital",
+   "headline": "Asli atau berubah ketahuan.",
+   "lines": [
+    "Data biodata di chip ditandatangani secara kriptografis oleh otoritas penerbit paspor itu.",
+    "Petugas memverifikasi tanda tangan tersebut terhadap sertifikat negara penerbit lewat infrastruktur ICAO.",
+    "Satu perubahan data pun membuat tanda tangan gagal dan pemalsuan terdeteksi."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TANDA TANGAN",
+    "TERDETEKSI UBAH"
+   ]
+  },
+  {
+   "chapter": "BAB · DIBACA TANPA SENTUH",
+   "day": 90,
+   "dateLabel": "Perlintasan otomatis",
+   "headline": "Detik, bukan menit.",
+   "lines": [
+    "Gerbang otomatis membaca chip, memotret wajah, dan mencocokkannya dalam hitungan detik.",
+    "Pemeriksaan manual tetap tersedia untuk dokumen yang gagal verifikasi otomatis.",
+    "Kecepatan gerbang modern berutang pada kecepatan pembacaan chip tanpa kontak itu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "GERBANG OTOMATIS",
+    "HITUNGAN DETIK"
+   ]
+  }
+ ]
+}

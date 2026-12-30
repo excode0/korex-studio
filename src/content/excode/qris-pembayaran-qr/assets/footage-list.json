@@ -1,0 +1,214 @@
+{
+ "slug": "qris-pembayaran-qr",
+ "channel": "excode",
+ "title": "QRIS Pembayaran QR — Satu Kode untuk Semua Dompet",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Satu kode untuk semua dompet. QRIS menyatukan pembayaran Indonesia agar satu kode QR bekerja di semua aplikasi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DULU PULUHAN STIKER KASIR — Meja penuh kode.",
+   "dateLabel": "Era dompet terpisah",
+   "brief": "Sebelum standar tunggal, setiap dompet digital Indonesia menerbitkan kode QR pembayaran sendiri-sendiri. Merchant kecil harus menempelkan deretan stiker berbeda di mejanya untuk setiap aplikasi pelanggan. Pelanggan pun harus mengingat aplik",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SATU STANDAR NASIONAL — Bank Indonesia menyatukan.",
+   "dateLabel": "QRIS 2019",
+   "brief": "Bank Indonesia meluncurkan QRIS pada Agustus 2019 sebagai standar kode QR pembayaran nasional tunggal. Satu kode merchant kini dapat dipindai aplikasi bank dan dompet digital mana pun yang berpartisipasi. Interoperabilitas nasional itulah y",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PINDAI LANGSUNG DARI APLIKASI MANA PUN — Rel sama untuk semua.",
+   "dateLabel": "Interoperabilitas",
+   "brief": "Pembeli memindai stiker yang sama dari aplikasi perbankan atau dompet digital apa pun yang dimilikinya. Sistem di belakangnya menyelaraskan penyelesaian dana antarpenyedia melalui rel pembayaran nasional yang sama. Uang berpindah antaraplik",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MERCHANT KECIL JADI DIGITAL — Warung ikut modern.",
+   "dateLabel": "Inklusi pembayaran",
+   "brief": "Warung kaki lima hingga pedagang pasar kini menerima pembayaran nontunai hanya dengan satu stiker QRIS di lapaknya. QRIS memperluas pembayaran digital jauh melampaui mal dan ritel besar kota-kota Indonesia. Satu kode kecil di meja warung me",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu stiker mengakhiri perang kode.",
+   "dateLabel": "Pembayaran Indonesia",
+   "brief": "QRIS 2019 menyatukan semua dompet Indonesia dalam satu standar kode QR nasional. Interoperabilitasnya membuat satu stiker merchant diterima semua aplikasi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari puluhan stiker menjadi satu.",
+   "dateLabel": "Warung Indonesia",
+   "brief": "Meja kasir Indonesia kini cukup satu kode untuk seluruh dompet digital. Warung kaki lima pun berdampingan dengan mal dalam rel yang sama.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kode QRIS merchant",
+   "caption": "Satu stiker kode QR standar nasional yang dapat dipindai semua aplikasi pembayaran pengguna Indonesia.",
+   "role": "SATU UNTUK SEMUA",
+   "wikiTitle": "QRIS",
+   "sourceUrl": "https://en.wikipedia.org/wiki/QRIS",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/kode-qris-merchant",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bank Indonesia QRIS",
+   "caption": "Standar pembayaran QR nasional yang diluncurkan Bank Indonesia pada Agustus 2019 secara resmi.",
+   "role": "STANDAR NASIONAL",
+   "wikiTitle": "Quick Response Indonesian Standard",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quick_Response_Indonesian_Standard",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/bank-indonesia-qris",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Warung dan toko Indonesia",
+   "caption": "Tempat stiker tunggal QRIS kini menggantikan puluhan stiker kode dompet berbeda di meja kasirnya.",
+   "role": null,
+   "wikiTitle": "Indonesian merchants",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Indonesian_merchants",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/warung-dan-toko-indonesia",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Peluncuran QRIS 2019",
+   "caption": "Peresmian standar QR pembayaran nasional oleh Bank Indonesia pada 17 Agustus 2019.",
+   "role": null,
+   "wikiTitle": "QRIS launch 2019",
+   "sourceUrl": "https://www.harmony.co.id/blog/qris-adalah-sistem-pembayaran-masa-kini/",
+   "imageUrl": "https://www.harmony.co.id/wp-content/uploads/2021/07/Apa-Yang-Dimaksud-QRIS-Adalah.jpg",
+   "pageTitle": "QRIS Adalah Sistem Pembayaran Masa Kini",
+   "credit": "www.harmony.co.id",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/peluncuran-qris-2019",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/peluncuran-qris-2019.jpg",
+   "searchQuery": "QRIS Pembayaran QR"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

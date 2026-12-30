@@ -1,0 +1,241 @@
+{
+ "slug": "firewall-penjaga-gerbang",
+ "title": "Firewall — Penjaga Gerbang Jaringanmu",
+ "subtitle": "Aturan allow/deny yang memutuskan paket mana boleh lewat",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Keamanan Jaringan",
+ "eraStart": "1990-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1990",
+ "status": "historis",
+ "statusNote": "Istilah firewall jaringan bermula akhir 1980-an–awal 1990-an; kemampuannya bervariasi besar antarjenis (host, network, NGFW).",
+ "contentWarning": "Konten edukasi keamanan jaringan defensif. Firewall dijelaskan sebagai mekanisme penyaringan yang sah.",
+ "hook": "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall. Aturannya kejam tapi aman: mulai dari menolak semua, baru membuka yang perlu — misalnya port 443 untuk HTTPS. Kenapa yang ditolak justru yang menyelamatkanmu?",
+ "summary": "Firewall adalah sistem yang menegakkan kebijakan keamanan dengan menyaring lalu lintas jaringan berdasarkan aturan (alamat IP, port, protokol, dan pada firewall stateful juga status koneksi). Firewall generasi awal 1990-an memakai packet filtering; generasi berikutnya menambahkan inspeksi stateful dan aplikasi. Prinsip default-nya adalah default-deny: hanya yang diizinkan aturan yang lewat.",
+ "cast": [
+  {
+   "label": "Firewall stateful",
+   "caption": "Firewall yang melacak status koneksi sehingga balasan koneksi sah boleh lewat.",
+   "role": "STATEFUL",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Firewall_%28computing%29",
+   "wikiTitle": "Firewall (computing)",
+   "imageUrl": "/assets/photos/firewall-penjaga-gerbang/firewall-stateful.png",
+   "credit": "blog.skillfactory.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Aturan default-deny",
+   "caption": "Prinsip menolak semua yang tidak diizinkan eksplisit daftar aturan.",
+   "role": "AMAN SECARA DEFAULT",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Firewall_%28computing%29",
+   "wikiTitle": "Firewall (computing)",
+   "imageUrl": "/assets/photos/firewall-penjaga-gerbang/aturan-default-deny.png",
+   "credit": "www.paloaltonetworks.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Perbatasan jaringan",
+   "caption": "Garis tempat firewall memutuskan nasib setiap paket yang lewat.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Firewall_%28computing%29",
+   "wikiTitle": "Firewall (computing)",
+   "imageUrl": "/assets/photos/firewall-penjaga-gerbang/perbatasan-jaringan.jpg",
+   "credit": "ms.codes",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Daftar aturan allow/deny",
+   "caption": "Kebijakan tertulis yang menjadi undang-undang lalu lintas jaringan.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Firewall_%28computing%29",
+   "wikiTitle": "Firewall (computing)",
+   "imageUrl": "/assets/photos/firewall-penjaga-gerbang/daftar-aturan-allow-deny.png",
+   "credit": "www.zenarmor.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · PERIKSA SETIAP PAKET",
+   "day": 0,
+   "dateLabel": "Di gerbang jaringan",
+   "headline": "Tak ada yang lewat tak diperiksa.",
+   "lines": [
+    "Setiap paket yang mencoba masuk atau keluar diperiksa firewall.",
+    "Ia membaca alamat asal, tujuan, port, dan jenis protokolnya.",
+    "Paket yang cocok aturan boleh jalan; sisanya ditolak."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "IP + PORT",
+    "PROTOKOL"
+   ]
+  },
+  {
+   "chapter": "BAB · DEFAULT-NYA MENOLAK",
+   "day": 30,
+   "dateLabel": "Default-deny",
+   "headline": "Yang tak diizinkan, ditolak.",
+   "lines": [
+    "Firewall yang aman mulai dari menolak semuanya.",
+    "Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan.",
+    "Keamanan dimulai dari daftar larangan total, bukan daftar izin panjang."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DEFAULT-DENY",
+    "IZIN EKSPLISIT"
+   ]
+  },
+  {
+   "chapter": "BAB · INGAT KONEKSI SEBELUMNYA",
+   "day": 60,
+   "dateLabel": "Stateful inspection",
+   "headline": "Balasan sah boleh pulang.",
+   "lines": [
+    "Firewall stateful mengingat koneksi keluar yang kamu mulai.",
+    "Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus.",
+    "Konsernya yang tanpa izin akan ditolak di pintu yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "STATEFUL",
+    "INGAT KONEKSI"
+   ]
+  },
+  {
+   "chapter": "BAB · LEBIH DARI PAKET",
+   "day": 90,
+   "dateLabel": "NGFW aplikasi",
+   "headline": "Memeriksa isi percakapan.",
+   "lines": [
+    "Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya.",
+    "Ia menandai perilaku mencurigakan, bukan hanya alamat dan port.",
+    "Penjaga gerbang itu kini juga membaca isi surat yang lewat."
+   ],
+   "art": "street",
+   "highlight": [
+    "NGFW",
+    "INSPEKSI APLIKASI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Penjaga yang kejam demi aman.",
+  "lines": [
+   "Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat.",
+   "Firewall adalah undang-undang tertulis bagi lalu lintas jaringanmu."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Jaringan",
+  "highlight": [
+   "DENY",
+   "STATEFUL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Dipakai di host dan cloud.",
+  "lines": [
+   "Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus.",
+   "Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Modern",
+  "highlight": [
+   "BERLAPIS"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Firewall (computing)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Firewall_(computing)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "What is a firewall — Cisco",
+   "publisher": "Cisco",
+   "url": "https://www.cisco.com/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Firewall — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · PERIKSA SETIAP PAKET",
+   "day": 0,
+   "dateLabel": "Di gerbang jaringan",
+   "headline": "Tak ada yang lewat tak diperiksa.",
+   "lines": [
+    "Setiap paket yang mencoba masuk atau keluar diperiksa firewall.",
+    "Ia membaca alamat asal, tujuan, port, dan jenis protokolnya.",
+    "Paket yang cocok aturan boleh jalan; sisanya ditolak."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "IP + PORT",
+    "PROTOKOL"
+   ]
+  },
+  {
+   "chapter": "BAB · DEFAULT-NYA MENOLAK",
+   "day": 30,
+   "dateLabel": "Default-deny",
+   "headline": "Yang tak diizinkan, ditolak.",
+   "lines": [
+    "Firewall yang aman mulai dari menolak semuanya.",
+    "Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan.",
+    "Keamanan dimulai dari daftar larangan total, bukan daftar izin panjang."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DEFAULT-DENY",
+    "IZIN EKSPLISIT"
+   ]
+  },
+  {
+   "chapter": "BAB · INGAT KONEKSI SEBELUMNYA",
+   "day": 60,
+   "dateLabel": "Stateful inspection",
+   "headline": "Balasan sah boleh pulang.",
+   "lines": [
+    "Firewall stateful mengingat koneksi keluar yang kamu mulai.",
+    "Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus.",
+    "Konsernya yang tanpa izin akan ditolak di pintu yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "STATEFUL",
+    "INGAT KONEKSI"
+   ]
+  },
+  {
+   "chapter": "BAB · LEBIH DARI PAKET",
+   "day": 90,
+   "dateLabel": "NGFW aplikasi",
+   "headline": "Memeriksa isi percakapan.",
+   "lines": [
+    "Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya.",
+    "Ia menandai perilaku mencurigakan, bukan hanya alamat dan port.",
+    "Penjaga gerbang itu kini juga membaca isi surat yang lewat."
+   ],
+   "art": "street",
+   "highlight": [
+    "NGFW",
+    "INSPEKSI APLIKASI"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "cara-kerja-spam-filter",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2000-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata di email dan menimbangnya — kata yang terlalu sering muncul di spam menurunkan nilainya.",
+ "hookHeadline": "Probabilitas kata memilah sampahmu",
+ "statusNote": "Arsitektur filter spam (konten, reputasi, autentikasi) adalah praktik standar penyedia email modern; bobot tiap sinyal bervariasi antarpenyedia.",
+ "summary": "Filter spam modern menggabungkan klasifikasi statistik (sering berbasis Naive Bayes atas frekuensi kata pada korpus spam vs ham yang ditandai pengguna), reputasi pengirim dan domain, autentikasi email (SPF/DKIM/DMARC), serta pola tautan dan lampiran. Model dilatih dari jutaan pesan berlabel dan diperbarui terus-menerus, sehingga keputusan spam/ham adalah skor probabilitas gabungan — bukan aturan tunggal pada satu kata.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · KATA PUNYA BOBOT",
+   "dateLabel": "Naive Bayes",
+   "headline": "Mayat kata di korpus.",
+   "art": "evidence",
+   "highlight": [
+    "BOBOT KATA",
+    "KORPUS LABEL"
+   ],
+   "lines": [
+    "Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah.",
+    "Kata hadiah besar kini dan klik di sini menaikkan skor spam pesan itu.",
+    "Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · ASAL PENGIRIM DIPERIKSA",
+   "dateLabel": "SPF DKIM DMARC",
+   "headline": "Sidik asal resmi.",
+   "art": "archive",
+   "highlight": [
+    "SPF",
+    "DKIM",
+    "DMARC"
+   ],
+   "lines": [
+    "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya.",
+    "Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal.",
+    "Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TAUTAN DAN LAMPIRAN",
+   "dateLabel": "Pola berbahaya",
+   "headline": "Bentuk pesan ikut dinilai.",
+   "art": "street",
+   "highlight": [
+    "TAUTAN",
+    "LAMPIRAN"
+   ],
+   "lines": [
+    "URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko.",
+    "Struktur pesan dan perilaku pengirim massal ikut masuk hitungan.",
+    "Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · MODEL BELAJAR DARI LABELMU",
+   "dateLabel": "Ham dan spam tertandai",
+   "headline": "Korpus yang bernapas.",
+   "art": "archive",
+   "highlight": [
+    "LABEL PENGGUNA",
+    "TERUPDATE"
+   ],
+   "lines": [
+    "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru.",
+    "Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari.",
+    "Kotak masukmu adalah kelas latih yang tidak pernah libur."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Spam adalah skor, bukan vonis satu kata.",
+  "lines": [
+   "Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya.",
+   "Model yang belajar dari label pengguna itulah penjaga kotak masuk modern."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Email",
+  "highlight": [
+   "BAYES",
+   "SPF DKIM"
+  ]
+ },
+ "aftermath": {
+  "headline": "Autentikasi jadi syarat tak terlihat.",
+  "lines": [
+   "Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam.",
+   "Label yang kamu berikan hari ini melatih filter esok hari."
+  ],
+  "art": "archive",
+  "dateLabel": "Email Modern",
+  "highlight": [
+   "TERLATIH"
+  ]
+ }
+}

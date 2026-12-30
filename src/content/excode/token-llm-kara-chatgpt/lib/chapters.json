@@ -1,0 +1,102 @@
+{
+ "slug": "token-llm-kara-chatgpt",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2017-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai kata utuh. Ia dipotong menjadi token — kepingan kata, suku kata, bahkan potongan huruf. Model besar seperti GPT lalu menebak token berikutnya satu per satu, jutaan kali, sampai kalimatmu selesai dari tebakan beruntun itu.",
+ "hookHeadline": "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai kata utuh",
+ "statusNote": "Tokenisasi BPE dan transformer 2017 adalah fondasi LLM modern yangmapan; perkiraan empat karakter per token adalah pedoman kasar bahasa Inggris.",
+ "summary": "Model bahasa besar modern memproses teks sebagai urutan token yang dihasilkan tokenizer, umumnya dengan algoritma subword (mis. byte-pair encoding): kata umum menjadi satu-dua token, kata langka terpotong lebih kecil, dan sebagai perkiraan kasar satu token bahasa Inggris sekitar empat karakter. Arsitektur transformer (2017, ‘Attention Is All You Need’) membaca seluruh urutan token sekaligus lewat attention, dan generasi teks dilakukan dengan memprediksi token berikutnya secara autoregresif berulang kali.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · KATAMU DIPOTONG-POTONG",
+   "dateLabel": "Token subword",
+   "headline": "Keping, bukan kata.",
+   "art": "evidence",
+   "highlight": [
+    "BPE",
+    "SUBWORD"
+   ],
+   "lines": [
+    "Teks masuk dipotong tokenizer menjadi kepingan-kepingan token.",
+    "Kata populer sering satu token; kata asing terbelah lebih kecil.",
+    "Model tidak pernah melihat huruf-hurufmu secara utuh sejak titik ini."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · TRANSFORMER MEMBACA SEKALIAN",
+   "dateLabel": "Attention 2017",
+   "headline": "Seluruh konteks sekaligus.",
+   "art": "archive",
+   "highlight": [
+    "2017",
+    "ATTENTION"
+   ],
+   "lines": [
+    "Arsitektur transformer membaca semua token dalam konteks sekaligus lewat attention.",
+    "Setiap token menimbang relevansi token-token lain di sekitarnya.",
+    "Makalah 2017 ‘Attention Is All You Need’ meletakkan fondasinya."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · MENEBak SATU DEMI SATU",
+   "dateLabel": "Autoregresif",
+   "headline": "Satu token, hasilkan berikutnya.",
+   "art": "archive",
+   "highlight": [
+    "NEXT TOKEN",
+    "BERULANG"
+   ],
+   "lines": [
+    "Model memprediksi probabilitas token berikutnya dari konteks sejauh ini.",
+    "Token terpilih ditambahkan, lalu proses diulang dari awal dengan token baru itu.",
+    "Kalimat panjang adalah ribuan tebakan beruntun yang saling mengunci."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · JENDELA ITU TERBATAS",
+   "dateLabel": "Context window",
+   "headline": "Memori percakapan dibatasi token.",
+   "art": "street",
+   "highlight": [
+    "CONTEXT WINDOW",
+    "TERBATAS"
+   ],
+   "lines": [
+    "Model hanya dapat membaca sejumlah token dalam satu jendela konteks.",
+    "Percakapan panjang akhirnya memaksa potongan awal terbuang atau diringkas.",
+    "Keterbatasan jumlah token adalah batas keras fisiknya."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Bahasa diubah jadi kepingan tebakan.",
+  "lines": [
+   "Tokenizer memotong teks menjadi token; transformer membaca konteksnya; model menebak berikutnya berulang.",
+   "ChatGPT berbicara dengan aritmetika probabilitas, token demi token."
+  ],
+  "art": "archive",
+  "dateLabel": "Model Bahasa",
+  "highlight": [
+   "BPE",
+   "2017"
+  ]
+ },
+ "aftermath": {
+  "headline": "Anggaran token menentukan harga.",
+  "lines": [
+   "Biaya dan batas model modern kini dihitung per token.",
+   "Kepingan kecil 2017 itu kini adalah satuan ekonomi AI."
+  ],
+  "art": "archive",
+  "dateLabel": "AI Modern",
+  "highlight": [
+   "PER TOKEN"
+  ]
+ }
+}

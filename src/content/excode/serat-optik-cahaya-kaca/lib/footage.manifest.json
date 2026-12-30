@@ -1,0 +1,79 @@
+{
+ "slug": "serat-optik-cahaya-kaca",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Cahaya berlari dalam rambut kaca. Pulsa serat optik memantul total di inti kaca hingga melintasi benua tanpa kabel temba...\"",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/prolog.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEHELAI RAMBUT KACA — Dua lapis kaca.",
+   "description": "Footage bab: Dua lapis kaca. (Inti dan pelindung). Narasi: Serat optik adalah helai kaca murni setipis rambut manusia yang terbuat dari inti pusat dan lapisan pelindung luarnya. Inti kaca pusatnya memiliki indeks bias l...",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/bab-1.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PANTUL TOTAL DI BATAS — Cahaya tak keluar inti.",
+   "description": "Footage bab: Cahaya tak keluar inti. (Pemantulan internal). Narasi: Pulsa cahaya yang memasuki ujung serat pada sudut yang tepat memantul sempurna di batas inti-pelindungnya. Pemantulan internal total itu berulang berkali-kali s...",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/bab-2.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RIBUAN KILOMETER CAHAYA — Internet antarbenua.",
+   "description": "Footage bab: Internet antarbenua. (Tanpa penguat sering). Narasi: Pulsa cahaya itu merambat ribuan kilometer melalui serat optik dengan kehilangan sinyal yang sangat kecil sepanjang jalannya. Kabel serat optik dasar laut membe...",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/bab-3.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KUAT TAPI RAPUH — Disambung lebur ujung.",
+   "description": "Footage bab: Disambung lebur ujung. (Penanganan presisi). Narasi: Serat optik kaca sangat kuat menahan tarikan tetapi rapuh terhadap tekukan tajam dan goresan permukaan intinya. Teknisi menyambung ujung-ujung serat dengan pele...",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/bab-4.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya terkurung dalam rambut kaca.",
+   "description": "Footage penutup jawaban: Pemantulan internal total memandu pulsa cahaya melalui inti serat optik hingga ribuan kilometer antarbenua. Perbedaan indeks bias inti-pelin...",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/vonis.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Internet global berlari dalam gelas.",
+   "description": "Footage sesudahnya: Kabel dasar laut antarbenua adalah sungai cahaya dalam helai-helai kaca sehelai rambut. Setiap pesan antarkota benua memantul total di inti ...",
+   "expectedFile": "footage/serat-optik-cahaya-kaca/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/serat-optik-cahaya-kaca/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

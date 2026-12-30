@@ -1,0 +1,79 @@
+{
+ "slug": "jam-pintar-deteksi-jantung",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lampu hijau membaca denyutmu. Jam pintar menyinari pergelanganmu dan mengukur pantulan darah dari denyut jantungmu....\"",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/prolog.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · CAHAYA HIJAU MENEMBUS KULIT — Darah menyerap hijau.",
+   "description": "Footage bab: Darah menyerap hijau. (LED di pergelangan). Narasi: Jam pintar menyalakan deretan LED hijau mungil yang menembus kulit pergelangan pengguna. Hemoglobin darah menyerap cahaya hijau jauh lebih kuat daripada jaringa...",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/bab-1.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DARAH BERDENYUT MEMANTULKAN — Irama jadi angka.",
+   "description": "Footage bab: Irama jadi angka. (Fotodioda membaca). Narasi: Setiap denyut jantung mendorong gelombang darah yang mengubah volume di bawah kulit pergelangan. Perubahan volume itu mengubah jumlah cahaya hijau yang dipantul...",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/bab-2.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · GERAKAN MENJADI NOISE — Berlari vs beristirahat.",
+   "description": "Footage bab: Berlari vs beristirahat. (Saringan algoritma). Narasi: Gerakan pergelangan saat berlari menciptakan noise besar yang mengganggu pembacaan pantulan cahaya itu. Algoritma modern memakai akselerometer untuk menyaring n...",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/bab-3.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEPANJANG HARI TERUS MEMANTAU — Pola terbentuk total.",
+   "description": "Footage bab: Pola terbentuk total. (Tidur dan aktivitas). Narasi: Jam pintar mengukur denyut terus-menerus sepanjang hari dan malam dari pergelangan pengguna. Data itu membentuk pola tidur, istirahat, dan aktivitas yang dibaca...",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/bab-4.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya hijau membaca darahmu.",
+   "description": "Footage penutup jawaban: LED dan fotodioda mengubah pantulan denyut menjadi angka per menit. Algoritma menyaring noise gerakan dari sinyal murninya....",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/vonis.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pergelangan menjadi rumah sakit mini.",
+   "description": "Footage sesudahnya: Jam pintar memantau denyutmu dari subuh hingga tidur setiap hari. Pantulan cahaya hijau adalah stetoskop abad ini di pergelangan....",
+   "expectedFile": "footage/jam-pintar-deteksi-jantung/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/jam-pintar-deteksi-jantung/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

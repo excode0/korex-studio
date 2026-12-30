@@ -1,0 +1,223 @@
+{
+ "slug": "edit-gambar-berlapis-ai",
+ "channel": "excode",
+ "title": "Edit Gambar Berlapis — Satu Foto Menjadi Banyak Lapisan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Satu foto, banyak lapisan. Model gambar Nano Banana 3 memecah gambar datar menjadi latar, objek, dan teks yang bisa disunting sendiri-sendiri — Desember 2026.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 8 DESEMBER 2026 — Lapisan jadi fitur utama.",
+   "dateLabel": "Google merilis",
+   "brief": "Google merilis model gambar Nano Banana 3 pada 8 Desember 2026. Fitur utamanya adalah menyunting satu objek secara presisi tanpa mengubah komposisi gambar lain. Prompt, sketsa, dan mask menjadi tiga cara menunjuk objek yang ingin diubah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · FOTO MENJADI TUMPUKAN — Satu gambar, banyak lembar.",
+   "dateLabel": "Layer editable",
+   "brief": "Model ini memecah gambar datar menjadi lapisan latar, grafis, objek, dan teks. Tiap lapisan dapat disunting, dipindah, atau dihapus sendiri-sendiri. Foto yang dulunya piksel menyatu kini menjadi tumpukan lembar transparan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PNG TRANSPARAN — Objek dicabut utuh.",
+   "dateLabel": "Mask presisi",
+   "brief": "Objek dapat diisolasi menghasilkan PNG berlatar transparan yang siap tempel di karya lain. Warna dapat diganti memakai kode hex langsung pada objek terpilih. Komposisi lain dalam gambar tetap tidak berubah sama sekali.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KELUAR SEBAGAI VEKTOR — Teks tetap bisa disunting.",
+   "dateLabel": "SVG berlapis",
+   "brief": "Model ini mengekspor berkas vektor SVG berlapis sebagai keluaran lain. Teks di dalamnya tetap dapat disunting langsung sebagai teks, bukan piksel mati. Gambar AI pun menjadi dokumen yang dapat diedit ulang manusianya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu gambar, banyak lembar kerja.",
+   "dateLabel": "AI Generatif 2026",
+   "brief": "Nano Banana 3 memecah foto menjadi lapisan yang bisa disunting terpisah sejak Desember 2026. Ekspor SVG-nya bahkan menjaga teks tetap hidup untuk disunting ulang.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Editor gambar berubah paradigma.",
+   "dateLabel": "Desain AI",
+   "brief": "Alur kerja desain kini dimulai dari pemecahan lapisan otomatis oleh model. Keterampilan memisah objek menjadi standar baru editor gambar AI.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Nano Banana 3",
+   "caption": "Model gambar Google Desember 2026 yang menyunting per objek dan per lapisan.",
+   "role": "8 DES 2026",
+   "wikiTitle": "Nano Banana",
+   "sourceUrl": "https://medium.com/@priyansu011/googles-nano-banana-the-tiny-giant-of-ai-4f8572736fe2",
+   "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/0*DFBhcH2zHcvvlADr.jpeg",
+   "pageTitle": "ð Googleâs Nano Banana: The Tiny Giant of AI by Priyanshu Rajput Medium",
+   "credit": "medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/nano-banana-3",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/nano-banana-3.jpg",
+   "searchQuery": "Nano Banana nano"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lapisan gambar",
+   "caption": "Pemisahan latar, grafis, objek, dan teks dari satu gambar datar.",
+   "role": "LAYER EDITABLE",
+   "wikiTitle": "Image editing",
+   "sourceUrl": "https://www.geeky-gadgets.com/gemini-2-5-ai-image-creation-tool/",
+   "imageUrl": "https://www.geeky-gadgets.com/wp-content/uploads/2025/08/nano-banana-ai-visual-innovation.webp",
+   "pageTitle": "New Gemini 2.5 Nano Banana AI Image Editing and Design Tool - Geeky Gadgets",
+   "credit": "www.geeky-gadgets.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lapisan-gambar",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lapisan-gambar.webp",
+   "searchQuery": "Image editing nano"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Editor gambar AI cloud",
+   "caption": "Ruang kerja tempat gambar dipecah menjadi lapisan yang disunting terpisah.",
+   "role": null,
+   "wikiTitle": "Nano Banana",
+   "sourceUrl": "https://habr.com/ru/companies/bothub/articles/948844/",
+   "imageUrl": "https://habrastorage.org/getpro/habr/upload_files/d23/2bd/0fe/d232bd0fe678f5af6fc7cdf6472d9e1b.png",
+   "pageTitle": "Nano Banana: ÑÐµÐ´Ð°ÐºÑÐ¸ÑÐ¾Ð²Ð°Ð½Ð¸Ðµ Ð¸Ð·Ð¾Ð±ÑÐ°Ð¶ÐµÐ½Ð¸Ð¹ ÑÐµÑÐµÐ· Ð½ÐµÐ¹ÑÐ¾ÑÐµÑÑ / Ð¥Ð°Ð±Ñ",
+   "credit": "habr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/editor-gambar-ai-cloud",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/editor-gambar-ai-cloud.png",
+   "searchQuery": "Nano Banana nano"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Ekspor SVG berlapis",
+   "caption": "Keluaran vektor berlapis yang teksnya tetap dapat disunting langsung.",
+   "role": null,
+   "wikiTitle": "Nano Banana 3",
+   "sourceUrl": "https://devby.io/news/google-urezala-dostup-k-pro-versiyam-gemini-3-i-nano-banana-alibaba-delit-klientov-po-prioritetu-kompanii-stradaut-ot-populyarnosti",
+   "imageUrl": "https://devby.io/storage/images/13/12/59/95/derived/7bf419b8571b81b71b1c7b1ee68233b7.jpg",
+   "pageTitle": "Google ÑÑÐµÐ·Ð°Ð»Ð° Ð´Ð¾ÑÑÑÐ¿ Ðº Pro-Ð²ÐµÑÑÐ¸ÑÐ¼ Gemini 3 Ð¸ Nano Banana, Alibaba Ð´ÐµÐ»Ð¸Ñ ÐºÐ»Ð¸ÐµÐ½ÑÐ¾Ð² Ð¿Ð¾ Ð¿ÑÐ¸Ð¾ÑÐ¸ÑÐµÑÑ - ÐºÐ¾Ð¼Ð¿Ð°Ð½Ð¸Ð¸ ÑÑÑÐ°Ð´Ð°ÑÑ Ð¾Ñ Ð¿Ð¾Ð¿ÑÐ»ÑÑÐ½",
+   "credit": "devby.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ekspor-svg-berlapis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ekspor-svg-berlapis.jpg",
+   "searchQuery": "Nano Banana 3 nano"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

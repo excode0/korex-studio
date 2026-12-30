@@ -1,0 +1,79 @@
+{
+ "slug": "autentikasi-dua-faktor-2fa",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kata sandi saja tidak cukup. Autentikasi dua faktor menambah bukti kedua yang berbeda jenis dari kata sandi....\"",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/prolog.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATU KUNCI MUDAH DICURI — Bocor bukan soal waktu.",
+   "description": "Footage bab: Bocor bukan soal waktu. (Masalah kata sandi). Narasi: Kata sandi dipakai ulang dan dicuri dari kebocoran basis data setiap tahun dalam skala besar. Penyerang yang memegang kata sandimu dapat masuk dari mana pun tan...",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/bab-1.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JENIS BUKTI BERBEDA — Tahu, milik, diri.",
+   "description": "Footage bab: Tahu, milik, diri. (Dua faktor). Narasi: Faktor pertama adalah yang kau tahu: kata sandi atau PIN hafalanmu selama ini. Faktor kedua adalah yang kau miliki: ponsel, kode authenticator, atau kunci keama...",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/bab-2.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TIDAK SEMUA KODE SAMA — Nomor bisa dibajak.",
+   "description": "Footage bab: Nomor bisa dibajak. (SMS vs authenticator). Narasi: Kode melalui SMS dapat dicegat lewat pembajakan nomor ponsel yang dikenal sebagai SIM swap. Aplikasi authenticator menghasilkan kode TOTP lokal yang berganti ti...",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/bab-3.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENYALAKAN DI MANA BISA — Email dan bank dulu.",
+   "description": "Footage bab: Email dan bank dulu. (Kebiasaan akun). Narasi: Layanan email dan perbankan adalah titik awal paling penting untuk mengaktifkan dua faktor. Authenticator lebih baik daripada SMS bila pilihan itu tersedia di a...",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/bab-4.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kata sandi adalah faktor pertama.",
+   "description": "Footage penutup jawaban: Bukti kedua dari jenis berbeda menutup celah kata sandi bocor. Authenticator dan kunci fisik mengalahkan kode SMS....",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/vonis.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satu kunci hilang, dua kunci selamat.",
+   "description": "Footage sesudahnya: Akun terpentingmu pantas mendapat gerbang kedua yang berbeda jenis. Menyalakan 2FA adalah perbaikan keamanan tercepat bagi pengguna....",
+   "expectedFile": "footage/autentikasi-dua-faktor-2fa/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/autentikasi-dua-faktor-2fa/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

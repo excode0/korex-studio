@@ -1,0 +1,79 @@
+{
+ "slug": "wifi-lemot-banyak-perangkat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Wifi melambat saat ramai. Puluhan perangkat bergantian bicara pada udara yang sama dan router membagi giliran mereka....\"",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/prolog.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HANYA SATU BOLEH BICARA — Antrean di udara.",
+   "description": "Footage bab: Antrean di udara. (Medium bersama). Narasi: Perangkat WiFi mendengarkan dulu sebelum bicara agar tidak bertabrakan dengan transmisi lain di kanalnya. Satu bicara berlangsung, semua perangkat lain pada kan...",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PULUHAN REBUT GILIRAN — Lawnmower antrean panjang.",
+   "description": "Footage bab: Lawnmower antrean panjang. (Rumah modern). Narasi: Rumah modern menyambungkan puluhan perangkat: ponsel, televisi, lampu, kamera, hingga jam tangan. Semua antrean itu dibagi router bergiliran sehingga tiap peran...",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TETANGGA IKUT BICARA — Boros udara bersama.",
+   "description": "Footage bab: Boros udara bersama. (Interferensi kanal). Narasi: Router tetangga pada kanal yang sama ikut menghabiskan udara yang sama di sekeliling rumahmu. Perangkatmu harus menunggu kanal kosong dari interferensi asing it...",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · YANG MENANG ADALAH YANG DEKAT — Sinyal lemah diulang.",
+   "description": "Footage bab: Sinyal lemah diulang. (Jarak router). Narasi: Perangkat jauh dari router mengirim dengan kecepatan rendah dan sering mengulang paket yang gagal. Pengulangan itu menyita udara lebih lama dan memperlambat ant...",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Udara adalah sumber daya antrean.",
+   "description": "Footage penutup jawaban: Satu kanal hanya melayani satu pembicara pada satu saat. Puluhan perangkat dan tetangga membagi giliran yang sama....",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/vonis.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cepat adalah soal giliran.",
+   "description": "Footage sesudahnya: Router tengah dan kanal sepi mengembalikan kecepatan rumahmu. Semakin sedikit rebutan udara, semakin lapang setiap perangkat....",
+   "expectedFile": "footage/wifi-lemot-banyak-perangkat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/wifi-lemot-banyak-perangkat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

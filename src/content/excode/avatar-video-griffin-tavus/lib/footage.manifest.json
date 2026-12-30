@@ -1,0 +1,79 @@
+{
+ "slug": "avatar-video-griffin-tavus",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"48% tertipu dalam satu menit. Griffin dari Tavus diklaim membuat hampir separuh peserta mengira sedang video call dengan...\"",
+   "expectedFile": "footage/avatar-video-griffin-tavus/prolog.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATU MENIT CALL — Separuh tertipu.",
+   "description": "Footage bab: Separuh tertipu. (Uji video Turing). Narasi: Dalam pengujian Tavus, peserta melakukan panggilan video satu menit dengan Griffin. Sebanyak 48% peserta mengira mereka berbicara dengan manusia asli. Hampir se...",
+   "expectedFile": "footage/avatar-video-griffin-tavus/bab-1.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BICARA DUA ARAH SEKALIGUS — Tanpa giliran kaku.",
+   "description": "Footage bab: Tanpa giliran kaku. (Full-duplex). Narasi: Griffin dirancang memahami dan menghasilkan percakapan video secara real-time. Teknologi full-duplex memungkinkannya mendengar, berbicara, dan merespons bersama...",
+   "expectedFile": "footage/avatar-video-griffin-tavus/bab-2.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PERINGKAT PERTAMA NVIDIA — Versi perusahaan melaporkan.",
+   "description": "Footage bab: Versi perusahaan melaporkan. (Benchmark video AI). Narasi: Griffin dilaporkan memperoleh peringkat pertama dalam benchmark full-duplex AI video milik NVIDIA. Hasil itu adalah klaim pengukuran pada tolok ukur internal te...",
+   "expectedFile": "footage/avatar-video-griffin-tavus/bab-3.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAJAH JADI ANTARMUKA — Layar muka baru AI.",
+   "description": "Footage bab: Layar muka baru AI. (Avatar kini default). Narasi: Avatar video kini menjadi wajah default banyak layanan AI pelanggan. Teknologi full-duplex menekan jeda yang dulu membocorkan iktiknya mesin. Pertanyaan bergese...",
+   "expectedFile": "footage/avatar-video-griffin-tavus/bab-4.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Separuh tertipu dalam semenit.",
+   "description": "Footage penutup jawaban: Griffin diklaim membuat 48% peserta uji mengira lawannya manusia setelah satu menit call. Full-duplex menghapus jeda yang dulu membocorkan s...",
+   "expectedFile": "footage/avatar-video-griffin-tavus/vonis.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pengungkapan menjadi norma.",
+   "description": "Footage sesudahnya: Layanan avatar kini dituntut menandai lawan bicara AI secara jelas. Uji Turing video menjadi tolok ukur pemasaran baru industri....",
+   "expectedFile": "footage/avatar-video-griffin-tavus/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/avatar-video-griffin-tavus/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

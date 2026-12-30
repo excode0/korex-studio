@@ -1,0 +1,102 @@
+{
+ "slug": "neural-network-belajar",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2012-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Neural network tidak belajar seperti manusia membaca buku. Ia menebak, diukur seberapa salah tebakannya, lalu menyesuaikan jutaan tombol kecil bernama bobot ke arah yang mengurangi kesalahan — berulang jutaan kali. Kesalahan yang dibenahi itulah guru satu-satunya.",
+ "hookHeadline": "Neural network tidak belajar seperti manusia membaca buku",
+ "statusNote": "Mekanisme bobot, backpropagation, dan gradient descent adalah fondasi deep learning modern yangmapan sejak 2010-an.",
+ "summary": "Jaringan saraf tiruan adalah fungsi matematika berlapis neuron buatan yang setiap koneksinya memiliki bobot yang dapat disesuaikan. Pelatihan (training) memberi contoh masukan dan jawaban benar, menghitung kesalahan prediksi, dan memperbarui bobot dengan backpropagation dan gradient descent agar kesalahan berikutnya lebih kecil. Model yang dilatih cukup besar dan data cukup banyak kemudian menggeneralisasi pola pada data baru, tanpa menjadi tiruan biologis otak.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · TEBAK, UKUR SALAH, SESUAIKAN",
+   "dateLabel": "Loop belajar",
+   "headline": "Kesalahan adalah guru.",
+   "art": "evidence",
+   "highlight": [
+    "LOSS",
+    "GRADIENT"
+   ],
+   "lines": [
+    "Model diberi contoh dan diminta menebak jawabannya.",
+    "Selisih tebakannya dengan jawaban benar dihitung sebagai loss.",
+    "Bobot-bobotnya lalu digeser sedikit ke arah yang mengurangi loss itu."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · JUTAAN TOMBOL KECIL",
+   "dateLabel": "Bobot koneksi",
+   "headline": "Setiap sambungan punya angka.",
+   "art": "archive",
+   "highlight": [
+    "BOBOT",
+    "BERLAPIS"
+   ],
+   "lines": [
+    "Neuron buatan saling terhubung lewat koneksi berbobot.",
+    "Menyesuaikan satu bobot saja tidak mengubah keluaran banyak.",
+    "Kekuatan jaringan lahir dari penyesuaian serentak jutaan bobotnya."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · BACKPROPAGATION MENJALANKAN",
+   "dateLabel": "Rantai kesalahan",
+   "headline": "Siapa bersalah berapa.",
+   "art": "archive",
+   "highlight": [
+    "BACKPROP",
+    "DESCENT"
+   ],
+   "lines": [
+    "Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total.",
+    "Gradient descent menggerakkannya menuruni lereng loss.",
+    "Iterasi kecil yang diulang itulah pelatihan sebenarnya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · BUKAN OTAK, TAPI BERGUNA",
+   "dateLabel": "Generalisasi pola",
+   "headline": "Model, bukan makhluk.",
+   "art": "street",
+   "highlight": [
+    "GENERALISASI",
+    "STATISTIK"
+   ],
+   "lines": [
+    "Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat.",
+    "Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia.",
+    "Ia meniru pencapaian belajar tanpa meniru biologinya."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Salah yang dibenahi jutaan kali adalah belajar.",
+  "lines": [
+   "Bobot disesuaikan dari kesalahan lewat backpropagation sampai pola mengkristal.",
+   "Neural network adalah fungsi yang belajar bentuknya dari contoh — bukan otak tiruan."
+  ],
+  "art": "archive",
+  "dateLabel": "Machine Learning",
+  "highlight": [
+   "BACKPROP",
+   "GRADIENT"
+  ]
+ },
+ "aftermath": {
+  "headline": "Skala model meledak.",
+  "lines": [
+   "Model modern mencapai ratusan miliar sampai triliunan parameter.",
+   "Tombol kecil 2012 itu kini menjadi mesin terbesar di pusat data."
+  ],
+  "art": "archive",
+  "dateLabel": "AI Modern",
+  "highlight": [
+   "SKALA BESAR"
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "deteksi-liveness-biometrik",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Wajahmu harus hidup untuk lolos. Deteksi liveness menguji tanda kehidupan agar foto dan video rekaman gagal menipunya....\"",
+   "expectedFile": "footage/deteksi-liveness-biometrik/prolog.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · FOTO BISA MENIPU KAMERA — Gambar diam berbohong.",
+   "description": "Footage bab: Gambar diam berbohong. (Serangan presentasi). Narasi: Pengenalan wajah awal hanya mencocokkan pola gambar dan bisa ditipu foto cetak pemiliknya. Video rekaman menambahkan gerakan sehingga tiruan dan foto hidup tamp...",
+   "expectedFile": "footage/deteksi-liveness-biometrik/bab-1.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TANTANGAN GERAKAN — Ikuti instruksi acak.",
+   "description": "Footage bab: Ikuti instruksi acak. (Uji interaktif). Narasi: Sistem meminta pengguna menoleh, tersenyum, atau berkedip sesuai urutan acak saat itu. Urutan yang selalu berubah membuat rekaman lama gagal mengikuti tantangan...",
+   "expectedFile": "footage/deteksi-liveness-biometrik/bab-2.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · FISIKA KULIT ASLI — Tekstur dan kedalaman.",
+   "description": "Footage bab: Tekstur dan kedalaman. (Analisis sensor). Narasi: Sistem lanjutan menganalisis tekstur kulit, pantulan inframerah, dan kedalaman tiga dimensi wajah. Foto datar gagal pada kedalaman, layar gagal pada pantulan, t...",
+   "expectedFile": "footage/deteksi-liveness-biometrik/bab-3.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LOMBA SENJATA TERUS — Standar terus diuji.",
+   "description": "Footage bab: Standar terus diuji. (Keamanan berlapis). Narasi: Pembuat serangan terus menaikkan kualitas topeng dan video sintetisnya. Pengujian standar seperti ISO/IEC 30107 mengukur seberapa tahan sistem terhadap serangan...",
+   "expectedFile": "footage/deteksi-liveness-biometrik/bab-4.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hidup adalah bukti yang tak bisa difoto.",
+   "description": "Footage penutup jawaban: Liveness memeriksa gerak, kedalaman, dan fisiologi sekaligus. Foto diam berhenti bekerja sebagai kunci....",
+   "expectedFile": "footage/deteksi-liveness-biometrik/vonis.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wajah menjadi sandi yang bergerak.",
+   "description": "Footage sesudahnya: Identitas kini termasuk membuktikan diri sedang hidup saat itu. Lomba dengan tiruan sintetis tidak pernah benar-benar selesai....",
+   "expectedFile": "footage/deteksi-liveness-biometrik/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/deteksi-liveness-biometrik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

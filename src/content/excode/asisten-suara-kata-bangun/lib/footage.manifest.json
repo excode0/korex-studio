@@ -1,0 +1,79 @@
+{
+ "slug": "asisten-suara-kata-bangun",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Asisten menunggu namanya disebut. Chip hemat daya di ponselmu terus mendengarkan kata bangun tanpa merekam setiap percak...\"",
+   "expectedFile": "footage/asisten-suara-kata-bangun/prolog.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SELALU MENDENGARKAN NAMA — Sebuah kata kunci.",
+   "description": "Footage bab: Sebuah kata kunci. (Chip hemat daya). Narasi: Chip prosesor sinyal berdaya sangat rendah terus mendengarkan audio di sekeliling ponsel penggunanya. Ia mencocokkan setiap potongan bunyi dengan pola frasa ban...",
+   "expectedFile": "footage/asisten-suara-kata-bangun/bab-1.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HANYA COCOK YANG BANGUN — Asisten terbangun.",
+   "description": "Footage bab: Asisten terbangun. (Pengenalan pola). Narasi: Begitu pola frasa bangun cocok dikenali chip lokal, asisten suara penuh segera dibangunkan. Perintah yang kau ucapkan sesudah frasa pemicu itulah yang kemudian ...",
+   "expectedFile": "footage/asisten-suara-kata-bangun/bab-2.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · AUDIO SEBELUMNYA DIBUANG — Dibuang tanpa jejak.",
+   "description": "Footage bab: Dibuang tanpa jejak. (Hanya sesudah nama). Narasi: Audio ruangan sebelum frasa bangun dikenali hanya diolah chip lokal dan langsung dibuang tanpa jejak. Audio itu tidak disimpan dan tidak dikirim ke server mana ...",
+   "expectedFile": "footage/asisten-suara-kata-bangun/bab-3.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NAMA LAIN SALAH DENGAAR — Televisi bisa memanggilnya.",
+   "description": "Footage bab: Televisi bisa memanggilnya. (Pemicu palsu sesekali). Narasi: Kata-kata mirip frasa bangun dari televisi atau percakapan dapat sesekali memicu bangun palsu sesaat. Asisten yang terbangun keliru itu segera kembali tidur beg...",
+   "expectedFile": "footage/asisten-suara-kata-bangun/bab-4.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Namamu adalah sakelarnya.",
+   "description": "Footage penutup jawaban: Chip hemat daya hanya mendengarkan frasa bangun pendek secara lokal. Audio sebelum nama dibuang tanpa pernah meninggalkan ponsel....",
+   "expectedFile": "footage/asisten-suara-kata-bangun/vonis.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Asisten yang tidur dengan sopan.",
+   "description": "Footage sesudahnya: Ia menunggu dipanggil namanya sebelum mulai mendengarkan sungguhan. Percakapanmu tetap milikmu sampai kata bangun diucapkan....",
+   "expectedFile": "footage/asisten-suara-kata-bangun/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/asisten-suara-kata-bangun/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "smtp-email-perjalanan",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1982-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan. Ia diserahkan ke server suratmu, yang bertanya DNS menemukan server penerima, lalu meneruskannya dari server ke server — seperti surat pos yang berganti tangan di tiap kota.",
+ "hookHeadline": "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tuju",
+ "statusNote": "Port 25 untuk relay antar-server dan 587 untuk submission klien adalah penggunaan standar; detailnya diatur RFC 5321 dan 6409.",
+ "summary": "SMTP (Simple Mail Transfer Protocol, spesifikasi awal 1982 dan kini RFC 5321) adalah protokol store-and-forward untuk pengiriman email antarserver. Server pengirim menanyakan catatan MX domain penerima lewat DNS, membuka koneksi (tradisional port 25 untuk antar-server, 587 untuk submission dari klien), dan menyerahkan pesan yang kemudian disimpan server penerima hingga dibaca melalui IMAP/POP3.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · SURAT TIDAK TERBANG LANGSUNG",
+   "dateLabel": "Store-and-forward",
+   "headline": "Berhenti di tiap kota.",
+   "art": "evidence",
+   "highlight": [
+    "SERVER KE SERVER",
+    "HEADER"
+   ],
+   "lines": [
+    "Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima.",
+    "Server itu lalu meneruskannya ke server penerima tujuan.",
+    "Setiap lompatan dicatat sidik waktunya di header pesan."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · DNS MENUNJUKKAN KANTOR POS TUJUAN",
+   "dateLabel": "Catatan MX",
+   "headline": "Peta server surat domain.",
+   "art": "archive",
+   "highlight": [
+    "MX RECORD",
+    "DNS"
+   ],
+   "lines": [
+    "Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan?",
+    "Jawabannya adalah catatan MX yang menunjuk hostname server penerima.",
+    "Tanpa catatan itu, suratmu tidak tahu kantor pos mana yang harus dituju."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · DITERIMA BARU DIBACA",
+   "dateLabel": "IMAP/POP3",
+   "headline": "SMTP hanya mengantar.",
+   "art": "archive",
+   "highlight": [
+    "IMAP",
+    "POP3"
+   ],
+   "lines": [
+    "Setelah tiba, pesan disimpan di mailbox server penerima.",
+    "Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman.",
+    "SMTP adalah truk posnya; mailbox adalah laci rumahnya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · 1982 DISTANDARKAN",
+   "dateLabel": "RFC 821 lalu 5321",
+   "headline": "Bahasa surat yang awet.",
+   "art": "street",
+   "highlight": [
+    "1982",
+    "RFC 5321"
+   ],
+   "lines": [
+    "SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini.",
+    "Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama bentuknya.",
+    "Surat digital tertua yang kita pakai setiap hari itu berumur empat dekade lebih."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Email adalah surat berantai yang sopan.",
+  "lines": [
+   "Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS.",
+   "SMTP yang berumur 1982 itu masih mengantar suratmu hari ini."
+  ],
+  "art": "archive",
+  "dateLabel": "Protokol Email",
+  "highlight": [
+   "MX",
+   "1982"
+  ]
+ },
+ "aftermath": {
+  "headline": "Submission kini terpisah rapi.",
+  "lines": [
+   "Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi.",
+   "Truk posnya kini memakai gerbang terpisah untuk warga."
+  ],
+  "art": "archive",
+  "dateLabel": "Email Modern",
+  "highlight": [
+   "587"
+  ]
+ }
+}

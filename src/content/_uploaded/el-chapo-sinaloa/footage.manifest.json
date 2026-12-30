@@ -1,0 +1,70 @@
+{
+ "slug": "el-chapo-sinaloa",
+ "version": "footage-1.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri lalu menaruhnya di expectedFile dan menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik atau rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI peristiwa yang dibahas pada slot ini — bukan stok generik, bukan rekonstruksi.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 akan di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis seperti expectedFile (huruf kecil, .mp4).",
+  "Suara asli footage dibisukan di render (VO adalah audio utama) — ubah di src/remotion/premium/primitives.tsx bila perlu."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — pembuka",
+   "description": "Footage asli pembuka untuk hook: \"Ia kabur dari penjara supermax Meksiko lewat terowongan berventilasi dan keranjang cucian. Amerika menangkapny…\"",
+   "expectedFile": "footage/el-chapo-sinaloa/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KERANJANG CUCIAN — 19 Januari 2001",
+   "description": "Footage asli peristiwa bab ini: Kabur pertama. (19 Januari 2001). Narasi: 19 Januari 2001, El Chapo kabur dari penjara La Palma, Meksiko — disembunyikan di keranjang cucian kotor menurut penyidikan. Ia menjadi buro…",
+   "expectedFile": "footage/el-chapo-sinaloa/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TEROWONGAN ITU — 11 Juli 2015",
+   "description": "Footage asli peristiwa bab ini: Kabur dari supermax. (11 Juli 2015). Narasi: 11 Juli 2015 Guzmán kabur lagi — lewat terowongan 1,5 kilometer dari selnya ke rumah kosong di Almoloya. Terowongan itu berventilasi, berrel…",
+   "expectedFile": "footage/el-chapo-sinaloa/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITANGKAP LAGI — 8 Januari 2016",
+   "description": "Footage asli peristiwa bab ini: Los Mochis. (8 Januari 2016). Narasi: 8 Januari 2016, marinir Meksiko menangkapnya kembali di Los Mochis, Sinaloa, setelah baku tembak. Ia ditempatkan di penjara Cefereso No. 1 —…",
+   "expectedFile": "footage/el-chapo-sinaloa/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BROOKLYN — Februari – Juli 2019",
+   "description": "Footage asli peristiwa bab ini: Seumur hidup tanpa parole. (Februari – Juli 2019). Narasi: Sidang di Brooklyn berlangsung berbulan-bulan dengan saksi-saksi kartel yang membongkar operasinya. Juli 2019 hakim menjatuhkan seumur hidup…",
+   "expectedFile": "footage/el-chapo-sinaloa/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "PUTUSAN — ",
+   "description": "Footage asli persidangan/putusan: Seumur hidup tanpa parole (AS).",
+   "expectedFile": "footage/el-chapo-sinaloa/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — ",
+   "description": "Footage asli sesudahnya: Kartel tidak mati bersamanya.",
+   "expectedFile": "footage/el-chapo-sinaloa/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

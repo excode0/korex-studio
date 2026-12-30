@@ -1,0 +1,79 @@
+{
+ "slug": "jaringan-5g-lebih-dari-cepat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Iklan menjual 5G sebagai ‘lebih cepat’. Standar aslinya lebih ambisius: Ultra-Reliable Low Latency untuk kontrol waktu-n...\"",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/prolog.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA JANJI, BUKAN SATU — Kecepatan hanyalah sepertiga.",
+   "description": "Footage bab: Kecepatan hanyalah sepertiga. (IMT-2020). Narasi: Standar 5G menjanjikan tiga keluarga pemakaian sekaligus. Enhanced broadband untuk data besar, low-latency untuk kontrol presisi, dan massive IoT untuk jutaan s...",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ARAH BUKAN SEBAR — Sinyal kini menunjuk.",
+   "description": "Footage bab: Sinyal kini menunjuk. (Beamforming masif). Narasi: Antena 5G modern memakai banyak elemen untuk mengarahkan berkas sinyal ke perangkatmu. Alih-alih berteriak ke segala arah, BTS berbisik tepat ke arahmu. Efisien...",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · FREKUENSI MENENTUKAN WATAK — Cepat dekat, jauh tapi terbatas.",
+   "description": "Footage bab: Cepat dekat, jauh tapi terbatas. (Sub-6 vs milimeter wave). Narasi: Pita rendah menjangkau jauh tetapi lambat; pita milimeter sangat cepat namun jarak pendek dan mudah terhalang. Penyebaran nyata mencampur ketiganya sesuai kebut...",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LATENSI MENJADI FITUR — Kontrol waktu-nyata.",
+   "description": "Footage bab: Kontrol waktu-nyata. (URLLC milidetik). Narasi: Untuk robot pabrik dan kendaraan otonom, keterlambatan milidetik dapat berarti bahaya. URLLC 5G dirancang menekan latensi dan keandalan pada level itu. Jaringan...",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lebih dari sekadar cepat.",
+   "description": "Footage penutup jawaban: eMBB, URLLC, dan mMTC adalah tiga janji standar 5G — kecepatan hanya salah satunya. Jaringan 5G adalah infrastruktur kontrol, bukan hanya hi...",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/vonis.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — 6G mulai dibayangkan.",
+   "description": "Footage sesudahnya: Riset 6G sudah berjalan sementara 5G masih menyebar di banyak negara. Generasi seluler kini berlari lebih cepat dari pergantian dekadenya se...",
+   "expectedFile": "footage/jaringan-5g-lebih-dari-cepat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/jaringan-5g-lebih-dari-cepat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

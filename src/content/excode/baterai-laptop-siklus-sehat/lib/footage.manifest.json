@@ -1,0 +1,79 @@
+{
+ "slug": "baterai-laptop-siklus-sehat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Siklus baterai menentukan umur laptopmu. Kesehatan baterai dihitung dalam siklus pengosongan penuh ekuivalennya....\"",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/prolog.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SIKLUS BUKAN COLOK CABUT — Tiga kali sepertiga.",
+   "description": "Footage bab: Tiga kali sepertiga. (Ekuivalen penuh). Narasi: Penghitungan siklus baterai laptop tidak bertambah setiap kali charger dicolokkan dan dicabut dari laptop. Sistem mengakumulasi energi yang dikeluarkan hingga s...",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 80 PERSEN SETELAH RATUSAN — Kimia menua perlahan.",
+   "description": "Footage bab: Kimia menua perlahan. (Kapasitas menyusut). Narasi: Baterai lithium laptop umumnya dinilai masih sehat bila mempertahankan sekitar delapan puluh persen kapasitas awalnya. Angka itu tercapai setelah ratusan siklus...",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS MEMPERCEPAT PENUAAN — Suhu tinggi memakan umur.",
+   "description": "Footage bab: Suhu tinggi memakan umur. (Musuh kimia sel). Narasi: Suhu baterai yang terus tinggi selama pengisian dan pemakaian berat mempercepat penuaan kimiawi selnya. Laptop yang selalu tercolok listrik dengan baterai penuh...",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PERSEN DIATURAN SISTEM — Tebakan tegangan sel.",
+   "description": "Footage bab: Tebakan tegangan sel. (Estimasi sisa kapasitas). Narasi: Persentase kesehatan baterai yang kau lihat di pengaturan adalah estimasi kapasitas sisa berdasarkan siklus dan tegangan selnya. Sistem operasi terus mengkalibr...",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Umur baterai adalah hitungan energi.",
+   "description": "Footage penutup jawaban: Siklus ekuivalen mengakumulasi pengosongan penuh bukan hitungan colok charger. Kesehatan delapan puluh persen setelah ratusan siklus adalah ...",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/vonis.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Panas adalah pencuri umur laptopmu.",
+   "description": "Footage sesudahnya: Setiap siklus penuh dan setiap jam panas memakan kapasitas baterai selamanya. Persentase kesehatan di pengaturan adalah rapor kimia sel yang...",
+   "expectedFile": "footage/baterai-laptop-siklus-sehat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/baterai-laptop-siklus-sehat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

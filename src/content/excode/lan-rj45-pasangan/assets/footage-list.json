@@ -1,0 +1,223 @@
+{
+ "slug": "lan-rj45-pasangan",
+ "channel": "excode",
+ "title": "Kabel LAN RJ45 — Pasangan Terpilin Pencegah Bising",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Pilinan pasangannya meniadakan bisingnya. Empat pasang terpilin kabel LAN RJ45 membawa sinyal diferensialnya yang saling meniadakan bising.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · EMPAT PASANGAN DIPILIN RAPAT — Pilinan sepanjang kabel.",
+   "dateLabel": "Kawat tembaga berpasangan",
+   "brief": "Di dalam jaket kabel LAN RJ45 terdapat empat pasang kawat tembaga yang masing-masing dipilin erat satu sama lain sepanjang seluruh panjang kabelnya itu. Setiap pasangan kawat yang terpilin itu membawa satu jalur sinyal data komputer penggun",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIFERENSIAL MENIADAKAN BISING — Interferensi saling hapus.",
+   "dateLabel": "Dua tegangan berlawanan",
+   "brief": "Setiap pasangan kawat LAN membawa sinyal diferensial yang terdiri atas dua tegangan berlawanan polaritasnya dalam waktu yang sama persis. Interferensi elektromagnetik luar seperti dari kabel listrik di sekitarnya mengenai kedua kawat pasang",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KONEKTOR RJ45 MENGUNCI KLIK — Klip pengaman port.",
+   "dateLabel": "Ujung kabel jaringan komputer",
+   "brief": "Di ujung-ujung kabel LAN terpasang konektor RJ45 plastik berklip pengunci yang menancap pada port jaringan komputer dan switch penggunanya. Bunyi klik klip pengunci itulah tanda kabel LAN telah terhubung sempurna dan jalur-jalur data pilina",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KATEGORI MENENTUKAN KECEPATAN — Frekuensi makin tinggi.",
+   "dateLabel": "Cat5e Cat6 Cat7 Cat8",
+   "brief": "Kabel LAN dikategorikan dari Cat5e hingga Cat8 dengan frekuensi dan kecepatan data maksimum yang semakin tinggi bertingkat-tingkat kategorinya. Kategori yang lebih tinggi memiliki pilinan yang lebih rapat dan perisai yang lebih baik untuk m",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pilinan pasangannya meniadakan bising luar.",
+   "dateLabel": "Jaringan LAN",
+   "brief": "Kabel LAN RJ45 membawa sinyal data diferensial melalui empat pasang kawat terpilinnya yang pembacaan selisih tegangannya di penerima saling meniadakan interferensi elektromagnetik luar dari kabel listrik dan peralatan elektronik di sekitar ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pilinan rapat peniadaan bising jaringanmu.",
+   "dateLabel": "Rumah kantor jaringan",
+   "brief": "Setiap pasangan kawat kabel LAN dipilin erat sepanjang kabelnya agar bising luar saling meniadakan dalam pembacaan diferensial di ujung penerimanya. Klik konektor RJ45-nya adalah gerbang fisik tempat data gigabit penggunanya mengalir bersih",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pasangan terpilin kabel LAN",
+   "caption": "Empat pasang kawat terpilin bersama kabel Ethernet RJ45 pembawa sinyal diferensial anti bising jaringan komputer penggunanya.",
+   "role": "PILIN ANTI BISING",
+   "wikiTitle": "Twisted pair",
+   "sourceUrl": "https://blog.solidsignal.com/tutorials/twisted-pair-cable-important/",
+   "imageUrl": "https://blog.solidsignal.com/wp-content/uploads/2018/02/FTP_cable3.jpg",
+   "pageTitle": "What is \"twisted pair\" cable and why is it important? - The Solid Signal Blog",
+   "credit": "blog.solidsignal.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pasangan-terpilin-kabel-lan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pasangan-terpilin-kabel-lan.jpg",
+   "searchQuery": "Twisted pair pair"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sinyal diferensial berpasangan",
+   "caption": "Tegangan berlawanan polaritas setiap pasangan kawat yang pembacaannya saling meniadakan interferensi luarnya di penerima jaringan.",
+   "role": "DUA BERLAWANAN",
+   "wikiTitle": "Differential signaling",
+   "sourceUrl": "https://wiki2.org/en/Low-voltage_differential_signaling",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Basic_LVDS_circuit_operation.png",
+   "pageTitle": "Low-voltage differential signaling - Wikipedia Republished // WIKI 2",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sinyal-diferensial-berpasangan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sinyal-diferensial-berpasangan.png",
+   "searchQuery": "Differential signaling pair"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jaringan kabel rumah kantor",
+   "caption": "Instalasi kabel LAN RJ45 yang menghubungkan komputer-komputer jaringan rumah dan kantor penggunanya setiap hari.",
+   "role": null,
+   "wikiTitle": "Home office networks",
+   "sourceUrl": "https://www.wiringdigital.com/wiring-home-networks-pdf/",
+   "imageUrl": "https://media.karousell.com/media/photos/products/2022/12/28/data_cablingcomputer_networkin_1672212892_58e5d763.jpg",
+   "pageTitle": "Wiring Home Networks Pdf - Wiring Digital and Schematic",
+   "credit": "www.wiringdigital.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jaringan-kabel-rumah-kantor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jaringan-kabel-rumah-kantor.jpg",
+   "searchQuery": "Home office networks pair"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Konektor RJ45 klip pengunci",
+   "caption": "Konektor ujung kabel LAN berklip pengunci yang menancap pada port jaringan komputer dan switch penggunanya dengan bunyi kliknya.",
+   "role": null,
+   "wikiTitle": "KLIK KUNCI",
+   "sourceUrl": "https://www.adafruit.com/product/2912",
+   "imageUrl": "https://cdn-shop.adafruit.com/970x728/2912-01.jpg",
+   "pageTitle": "Ethernet RJ45 Female Socket Push-Terminal Block : Adafruit Industries, Unique & ",
+   "credit": "www.adafruit.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konektor-rj45-klip-pengunci",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konektor-rj45-klip-pengunci.jpg",
+   "searchQuery": "ethernet RJ45 plug clip"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "vpn-terowongan-privasi",
+ "channel": "excode",
+ "title": "VPN — Terowongan Terenkripsi di Internet Terbuka",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "VPN bekerja seperti terowongan tertutup yang menggali menembus internet publik. Lalu lintasmu dibungkus enkripsi, dilempar ke server VPN, dan baru dari sanalah ia muncul seolah-olah berangkat dari kota server itu. Penyedia WiFi dan ISP hany",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DIBUNGKUS DULU BARU DIKIRIM — Isi tak terbaca di jalan.",
+   "dateLabel": "Enkripsi tunnel",
+   "brief": "Perangkatmu mengenkripsi seluruh lalu lintas sebelum masuk internet publik. Paket terenkripsi itu hanya bermakna bagi server VPN di ujung terowongannya. Pengintip di jaringan lokal hanya melihat amplop tertutup rapat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MUNCUL DARI KOTA LAIN — Alamat siluman geografis.",
+   "dateLabel": "IP server VPN",
+   "brief": "Dari server VPN, lalu lintasmu diteruskan ke situs tujuan. Situs itu melihat alamat IP server VPN, bukan alamat rumahmu. Kamu tampak berangkat dari kota tempat server itu berada.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KEPERCAYAAN BERPINDAH — Bukan anonim mutlak.",
+   "dateLabel": "VPN melihatmu",
+   "brief": "Penyedia VPN berada di posisi melihat lalu lintas yang keluar darimu. VPN memindahkan titik percaya dari ISP ke penyedia VPN, tidak menghapusnya. Memilih VPN adalah memilih siapa yang kamu percayai.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN PERISAI SEGALANYA — Cookie dan akun tetap mengenalimu.",
+   "dateLabel": "Batas VPN",
+   "brief": "Situs tetap dapat mengenalimu dari cookie, login, dan sidik browser. VPN tidak menyembunyikan siapa dirimu dari layanan yang kamu masuki sendiri. Terowongannya melindungi jalan, bukan identitas di ujung jalan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terowongan, bukan jubah gaib.",
+   "dateLabel": "Privasi Jaringan",
+   "brief": "VPN mengenkripsi jalanmu dan memindahkan titik percayamu ke penyedia VPN. Ia melindungi perjalanan — bukan menyamarkan siapa yang tiba.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Protokol makin cepat.",
+   "dateLabel": "Protokol VPN",
+   "brief": "WireGuard dan protokol modern memangkas overhead terowongan lama. Terowongan privat itu kini lebih ringan dari sebelumnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tunnel VPN",
+   "caption": "Saluran terenkripsi antara perangkatmu dan server VPN di atas internet publik.",
+   "role": "TEROWONGAN",
+   "wikiTitle": "Virtual private network",
+   "sourceUrl": "https://www.engineeringa2z.com/virtual-private-network-vpn/",
+   "imageUrl": "https://www.engineeringa2z.com/wp-content/uploads/2024/09/data-link-layer1.png",
+   "pageTitle": "Virtual Private Network (VPN) Types, Working and Uses - Engineeringa2z",
+   "credit": "www.engineeringa2z.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tunnel-vpn",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tunnel-vpn.png",
+   "searchQuery": "Virtual private network network"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server VPN",
+   "caption": "Perantara yang menerima lalu lintas terenkripsi dan meneruskannya ke tujuan.",
+   "role": "IP SERVER",
+   "wikiTitle": "Virtual private network",
+   "sourceUrl": "https://letstechiteasy.com/blog/virtual-private-network/",
+   "imageUrl": "https://letstechiteasy.com/wp-content/uploads/2020/10/Picture7.png",
+   "pageTitle": "VIRTUAL PRIVATE NETWORK - Let's Tech It Easy",
+   "credit": "letstechiteasy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-vpn",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-vpn.png",
+   "searchQuery": "Virtual private network network"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Internet publik",
+   "caption": "Medan terbuka tempat terowongan VPN menggali jalur privatnya.",
+   "role": null,
+   "wikiTitle": "Virtual private network",
+   "sourceUrl": "https://ipwithease.com/virtual-private-routed-networkvprn/",
+   "imageUrl": "https://ipwithease.com/wp-content/uploads/2019/01/img_5c364752d1b13.png",
+   "pageTitle": "VPRN Guide - VIRTUAL PRIVATE ROUTED NETWORK - IP With Ease",
+   "credit": "ipwithease.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/internet-publik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/internet-publik.png",
+   "searchQuery": "Virtual private network network"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "IP publik berubah",
+   "caption": "Alamat IP yang terlihat situs tujuan adalah milik server VPN, bukan milikmu.",
+   "role": null,
+   "wikiTitle": "Virtual private network",
+   "sourceUrl": "https://www.my-private-network.co.uk/how-it-works/",
+   "imageUrl": "https://www.my-private-network.co.uk/wp-content/uploads/2018/06/how-it-works-3.jpg",
+   "pageTitle": "How VPN Works? My Private Network VPN",
+   "credit": "www.my-private-network.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ip-publik-berubah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ip-publik-berubah.jpg",
+   "searchQuery": "Virtual private network network"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

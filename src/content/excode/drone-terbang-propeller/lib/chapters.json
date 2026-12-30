@@ -1,0 +1,102 @@
+{
+ "slug": "drone-terbang-propeller",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2010-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Drone tidak punya sayap dan tidak mengepak — ia miring untuk terbang. Keempat propellernya diperdagangkan kecepatannya: 2 depan diputar lebih cepat, 2 belakang dilambatkan, sementara komputer imbangnya membetulkan guncangan ribuan kali per detik. Bagaimana miring bisa menjadi kemudi?",
+ "hookHeadline": "Drone tidak punya sayap dan tidak mengepak — ia miring untuk terbang",
+ "statusNote": "Prinsip diferensial thrust dan kontrol PID adalah fondasi multirotor modern yangmapan; regulasi penerbangan drone bervariasi menurut yurisdiksi.",
+ "summary": "Drone multirotor (umumnya quadcopter) terbang dengan memvariasikan kecepatan empat motor brushless: selisih kecepatan antar-motor menghasilkan gaya angkat, torsi yaw, dan kemiringan (pitch/roll) untuk bergerak horizontal. Pengendali penerbangan membaca giroskop, akselerometer, dan GPS ratusan sampai ribuan kali per detik dan menjalankan loop PID untuk menjaga sikap stabil di udara.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MIRING ADALAH KEMUDI",
+   "dateLabel": "Pitch dan roll",
+   "headline": "Miring untuk maju.",
+   "art": "evidence",
+   "highlight": [
+    "PITCH",
+    "ROLL"
+   ],
+   "lines": [
+    "Untuk bergerak maju, drone memiringkan badan ke depan.",
+    "Komponen gaya angkat yang miring itu kini punya arah horizontal.",
+    "Kemiringan kecil menentukan kecepatan dan arahnya."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · EMPAT MOTOR BERDAGANG KECEPATAN",
+   "dateLabel": "Diferensial thrust",
+   "headline": "Cepat di satu sisi, lambat di lawannya.",
+   "art": "archive",
+   "highlight": [
+    "THRUST",
+    "YAW"
+   ],
+   "lines": [
+    "Memutar lebih cepat motor depan dan melambatkan belakang membuat drone maju.",
+    "Membedakan putaran diagonal mengendalikan yaw tanpa ekor vertikal.",
+    "Seluruh manuvernya adalah pasar kecepatan empat motor."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · IMU MENARI, PID MENJAWAB",
+   "dateLabel": "Ribuan koreksi per detik",
+   "headline": "Guncangan dibetulkan instan.",
+   "art": "archive",
+   "highlight": [
+    "IMU",
+    "PID"
+   ],
+   "lines": [
+    "Giroskop dan akselerometer membaca kemiringan dan guncangan terus-menerus.",
+    "Algoritma PID memerintahkan koreksi motor sebelum manusia sempat bereaksi.",
+    "Drone yang terlihat diam sebenarnya sedang bertarung ribuan kali per detik."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · TANPA SAYAP, TANPA EKOR",
+   "dateLabel": "Stabilitas aktif",
+   "headline": "Komputer adalah stabilisatornya.",
+   "art": "street",
+   "highlight": [
+    "TIDAK STABIL ALAMIAH",
+    "AKTIF"
+   ],
+   "lines": [
+    "Berbeda pesawat bersayap, multirotor secara alami tidak stabil di udara.",
+    "Stabilitasnya murni aktif: tanpa komputer, ia langsung jungkir.",
+    "Drone adalah software yang kebetulan punya propeller."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Terbang dengan miring yang dihitung.",
+  "lines": [
+   "Empat motor memperdagangkan kecepatan untuk miring, maju, dan berputar.",
+   "Komputer imbanglah yang membuat miring menjadi terbang."
+  ],
+  "art": "archive",
+  "dateLabel": "Robotika Udara",
+  "highlight": [
+   "PID",
+   "QUADCOPTER"
+  ]
+ },
+ "aftermath": {
+  "headline": "Pengiriman dan survei nyata.",
+  "lines": [
+   "Drone kini mengantar paket kecil, memetakan lahan, dan memeriksa infrastruktur.",
+   "Miring terhitung itu menjadi kendaraan kerja harian."
+  ],
+  "art": "archive",
+  "dateLabel": "Drone Komersial",
+  "highlight": [
+   "SURVEI"
+  ]
+ }
+}

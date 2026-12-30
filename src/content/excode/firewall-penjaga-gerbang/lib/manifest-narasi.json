@@ -1,0 +1,254 @@
+{
+ "slug": "firewall-penjaga-gerbang",
+ "title": "Firewall — Penjaga Gerbang Jaringanmu",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3067,
+ "totalSeconds": 102.2,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Keamanan Jaringan",
+   "headline": "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall.",
+   "lines": [
+    "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall. Aturannya kejam tapi aman: mulai dari menolak semua, baru membuka yang perlu — misalnya port 443 untuk HTTPS. Kenapa yang ditolak justru yang menyelamatkanmu?"
+   ],
+   "audioSec": 17.637,
+   "startFrame": 0,
+   "durationFrames": 529,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall."
+    },
+    {
+     "index": 1,
+     "text": "Aturannya kejam tapi aman: mulai dari menolak semua,"
+    },
+    {
+     "index": 2,
+     "text": "baru membuka yang perlu — misalnya port 443"
+    },
+    {
+     "index": 3,
+     "text": "untuk HTTPS. Kenapa yang ditolak justru yang menyelamatkanmu?"
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · PERIKSA SETIAP PAKET",
+   "day": 0,
+   "dateLabel": "Di gerbang jaringan",
+   "headline": "Tak ada yang lewat tak diperiksa.",
+   "lines": [
+    "Setiap paket yang mencoba masuk atau keluar diperiksa firewall.",
+    "Ia membaca alamat asal, tujuan, port, dan jenis protokolnya.",
+    "Paket yang cocok aturan boleh jalan; sisanya ditolak."
+   ],
+   "audioSec": 13.229,
+   "startFrame": 529,
+   "durationFrames": 397,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap paket yang mencoba masuk atau keluar diperiksa firewall."
+    },
+    {
+     "index": 1,
+     "text": "Ia membaca alamat asal, tujuan, port, dan jenis protokolnya."
+    },
+    {
+     "index": 2,
+     "text": "Paket yang cocok aturan boleh jalan; sisanya ditolak."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · DEFAULT-NYA MENOLAK",
+   "day": 30,
+   "dateLabel": "Default-deny",
+   "headline": "Yang tak diizinkan, ditolak.",
+   "lines": [
+    "Firewall yang aman mulai dari menolak semuanya.",
+    "Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan.",
+    "Keamanan dimulai dari daftar larangan total, bukan daftar izin panjang."
+   ],
+   "audioSec": 12.355,
+   "startFrame": 926,
+   "durationFrames": 371,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Firewall yang aman mulai dari menolak semuanya."
+    },
+    {
+     "index": 1,
+     "text": "Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan."
+    },
+    {
+     "index": 2,
+     "text": "Keamanan dimulai dari daftar larangan total, bukan daftar izin panjang."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · INGAT KONEKSI SEBELUMNYA",
+   "day": 60,
+   "dateLabel": "Stateful inspection",
+   "headline": "Balasan sah boleh pulang.",
+   "lines": [
+    "Firewall stateful mengingat koneksi keluar yang kamu mulai.",
+    "Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus.",
+    "Konsernya yang tanpa izin akan ditolak di pintu yang sama."
+   ],
+   "audioSec": 12.516,
+   "startFrame": 1297,
+   "durationFrames": 375,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Firewall stateful mengingat koneksi keluar yang kamu mulai."
+    },
+    {
+     "index": 1,
+     "text": "Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus."
+    },
+    {
+     "index": 2,
+     "text": "Konsernya yang tanpa izin akan ditolak di pintu yang sama."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · LEBIH DARI PAKET",
+   "day": 90,
+   "dateLabel": "NGFW aplikasi",
+   "headline": "Memeriksa isi percakapan.",
+   "lines": [
+    "Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya.",
+    "Ia menandai perilaku mencurigakan, bukan hanya alamat dan port.",
+    "Penjaga gerbang itu kini juga membaca isi surat yang lewat."
+   ],
+   "audioSec": 14.223,
+   "startFrame": 1672,
+   "durationFrames": 427,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya."
+    },
+    {
+     "index": 1,
+     "text": "Ia menandai perilaku mencurigakan, bukan hanya alamat dan port."
+    },
+    {
+     "index": 2,
+     "text": "Penjaga gerbang itu kini juga membaca isi surat yang lewat."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Keamanan Jaringan",
+   "headline": "Penjaga yang kejam demi aman.",
+   "lines": [
+    "Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat.",
+    "Firewall adalah undang-undang tertulis bagi lalu lintas jaringanmu."
+   ],
+   "audioSec": 10.497,
+   "startFrame": 2099,
+   "durationFrames": 315,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat."
+    },
+    {
+     "index": 1,
+     "text": "Firewall adalah undang-undang tertulis bagi lalu lintas jaringanmu."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Keamanan Modern",
+   "headline": "Dipakai di host dan cloud.",
+   "lines": [
+    "Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus.",
+    "Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan."
+   ],
+   "audioSec": 9.156,
+   "startFrame": 2414,
+   "durationFrames": 275,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus."
+    },
+    {
+     "index": 1,
+     "text": "Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Firewall (computing).",
+    "Cisco — What is a firewall — Cisco.",
+    "Britannica — Firewall — Britannica.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2689,
+   "durationFrames": 378,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Firewall (computing)."
+    },
+    {
+     "index": 2,
+     "text": "Cisco — What is a firewall — Cisco."
+    },
+    {
+     "index": 3,
+     "text": "Britannica — Firewall — Britannica."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

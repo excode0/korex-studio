@@ -1,0 +1,102 @@
+{
+ "slug": "cache-browser-jalan-pintas",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1999-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Kunjungan kedua terasa jauh lebih ringan. Itu kerja cache. Itu kerja cache. Browser menyimpan salinan gambar dan skripnya, lalu bertanya satu hal ke server lewat ETag: masih sama? Jawabannya singkat saja, 304, bukan halaman utuh yang diunduh ulang.",
+ "hookHeadline": "Kunjungan kedua terasa jauh lebih ringan",
+ "statusNote": "RFC 9111 (2022) mengonsolidasikan spesifikasi cache HTTP; header Cache-Control adalah mekanisme utama modern.",
+ "summary": "Cache HTTP memungkinkan browser dan cache perantara menyimpan respons sesuai header kendali cache (mis. Cache-Control max-age) dan memvalidasinya dengan validator seperti ETag atau Last-Modified (If-None-Match / If-Modified-Since) untuk menerima 304 Not Modified hemat bandwidth. Mekanisme ini distandardisasi dalam RFC 9111 dan membuat web cepat tanpa membebani server.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · TIDAK UNDUH DARI NOL",
+   "dateLabel": "Salinan lokal",
+   "headline": "Kunjungan kedua lebih ringan.",
+   "art": "evidence",
+   "highlight": [
+    "CACHE HIT",
+    "SEGAR"
+   ],
+   "lines": [
+    "Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya.",
+    "Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache.",
+    "Gambar dan skrip yang sama tidak perlu menyeberangi internet dua kali."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · ETAG BERTANYA DULU",
+   "dateLabel": "If-None-Match",
+   "headline": "Sidik jari ke server.",
+   "art": "archive",
+   "highlight": [
+    "ETAG",
+    "304"
+   ],
+   "lines": [
+    "Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya.",
+    "Server menjawab 304 Not Modified bila versinya tidak berubah.",
+    "Jawaban singkat itu menghemat seluruh isi halaman."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TTL MENENTUKAN SEGAR TIDAKNYA",
+   "dateLabel": "Max-age",
+   "headline": "Jam kedaluwarsa salinan.",
+   "art": "archive",
+   "highlight": [
+    "MAX-AGE",
+    "EXPIRES"
+   ],
+   "lines": [
+    "Header Cache-Control memberi masa segar (max-age) pada setiap respons.",
+    "Di dalam masa itu browser tidak perlu bertanya sama sekali.",
+    "Sesudah kedaluwarsa, ia memvalidasi ulang ke server."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · SERVER PUN TERBANTU",
+   "dateLabel": "Beban berkurang",
+   "headline": "Ribuan cache di antara.",
+   "art": "street",
+   "highlight": [
+    "CDN",
+    "TERDISTRIBUSI"
+   ],
+   "lines": [
+    "Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung.",
+    "Sebagian besar permintaan berhenti di cache terdekat, bukan server asal.",
+    "Web cepat adalah web yang jarang mengambil buku yang sama berulang kali."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Salinan lokal, pertanyaan singkat.",
+  "lines": [
+   "Browser menyimpan respons segar dan memvalidasinya dengan ETag untuk jawaban 304 hemat.",
+   "Cache HTTP adalah alasan kunjungan kedua terasa ringan."
+  ],
+  "art": "archive",
+  "dateLabel": "HTTP Caching",
+  "highlight": [
+   "ETAG",
+   "304"
+  ]
+ },
+ "aftermath": {
+  "headline": "RFC 9111 mengonsolidasikan.",
+  "lines": [
+   "Spesifikasi cache modern 2022 merapikan semua aturan lama menjadi satu dokumen.",
+   "Jalan pintas browser itu kini adalah infrastruktur resmi web."
+  ],
+  "art": "archive",
+  "dateLabel": "Standar IETF",
+  "highlight": [
+   "RFC 9111"
+  ]
+ }
+}

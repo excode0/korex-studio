@@ -1,0 +1,220 @@
+{
+ "slug": "weker-lonceng-pegas",
+ "channel": "excode",
+ "title": "Weker Lonceng Pegas — Palu yang Memukul Danganya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Jam weker memukul loncengnya sendiri bangun. Pegas utama weker mekanik menggerakkan palunya memukul lonceng logam darurat pagimu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PEGAS DIPUTAR MANUAL MALAM — Energi disimpan spiral.",
+   "dateLabel": "Kunci weker diputar pengguna",
+   "brief": "Setiap malam pengguna memutar kunci weker mekaniknya di belakang badan jam menyalurkan energi spiral ke pegas utamanya yang tegang. Energi putaran manual itulah satu-satunya sumber tenaga seluruh weker mekanik yang bekerja semalaman tanpa l",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RODA GIGI MENJAGA WAKTU — Jarum bergerak teratur.",
+   "dateLabel": "Pelepasan perlahan presisi",
+   "brief": "Rangkaian roda gigi waktu weker melepaskan energi pegas utamanya secara perlahan-lahan dan sangat teratur sepanjang malam yang panjang itu. Pelepasan teratur itulah yang menggerakkan jarum jam dan menit wekernya mengelilingi dial angka deng",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ALARM MELEPAS PALU CEPAT — Lonceng dipukul berulang.",
+   "dateLabel": "Waktu diatur tercapai",
+   "brief": "Saat jarum kecil alarm mencapai jam bangun yang telah diatur penggunanya semalam sebelumnya, roda gigi alarm melepaskan tuas palu loncengnya. Palu baja kecil itu kemudian bergerak bolak-balik sangat cepat memukul dua lonceng logam di atas b",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA LISTRIK SEMALAMAN — Bangun pagi mekanis murni.",
+   "dateLabel": "Pegas semata tenaga",
+   "brief": "Seluruh kerja weker mekanik semalaman itu berasal semata-mata dari energi pegas spiral yang diputar manual malam sebelumnya oleh penggunanya. Tidak ada baterai, colokan listrik, maupun sirkuit elektronik apa pun yang terlibat dalam seluruh ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pegas semalam menjadi dering pagi harimu.",
+   "dateLabel": "Weker mekanik",
+   "brief": "Pegas utama weker mekanik yang diputar manual malam hari dilepaskan perlahan melalui roda gigi waktu teratur menggerakkan jarumnya semalaman. Saat jarum alarm mencapai waktu yang diatur palu kecilnya bergerak cepat memukul dua lonceng logam",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lonceng pagi yang diputar manual semalam.",
+   "dateLabel": "Meja tidur",
+   "brief": "Weker lonceng klasik adalah jam pegas yang seluruh hidupnya semalam berasal dari putaran tangan pemiliknya sebelum tidur. Palu dan lonceng logamnya adalah alarm pagi paling jujur yang tidak pernah padam oleh baterai habis sama sekali.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pegas utama weker mekanik",
+   "caption": "Pegas spiral penyimpan energi putaran weker yang diputar manual malam hari dilepaskan perlahan melalui roda gigi waktu sepanjang malamnya.",
+   "role": "SIMPAN ENERGI",
+   "wikiTitle": "Mainspring",
+   "sourceUrl": "https://www.bloomberg.com/news/articles/2020-02-20/what-is-a-watch-mainspring-and-how-does-it-work",
+   "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/insYwDn1SR4M/v0/-1x-1.webp",
+   "pageTitle": "What Is a Watch Mainspring and How Does It Work? - Bloomberg",
+   "credit": "www.bloomberg.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pegas-utama-weker-mekanik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pegas-utama-weker-mekanik.webp",
+   "searchQuery": "Mainspring"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Palu lonceng weker",
+   "caption": "Palu baja kecil berputar cepat memukul dua lonceng logam atas weker mekanik setiap alarm paginya berbunyi keras.",
+   "role": "PUKUL LONCENG",
+   "wikiTitle": "Alarm hammer",
+   "sourceUrl": "https://en.wiktionary.org/wiki/File:Alarm_clock_mainspring.JPG",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Alarm_clock_mainspring.JPG",
+   "pageTitle": "File:Alarm clock mainspring.JPG - Wiktionary, the free dictionary",
+   "credit": "en.wiktionary.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/palu-lonceng-weker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/palu-lonceng-weker.jpg",
+   "searchQuery": "Alarm hammer mainspring"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Meja tidur pengguna weker",
+   "caption": "Meja samping tempat weker mekanik berputar sepanjang malam dan berdering keras membangunkan pemiliknya pagi harinya.",
+   "role": null,
+   "wikiTitle": "Bedside tables",
+   "sourceUrl": "https://www.pinterest.com/pin/zara-bedside-table-bedroom-furniture--8303580552937709/",
+   "imageUrl": "https://i.pinimg.com/736x/fd/85/f6/fd85f614cedd98cf48aee37ed5399d5a.jpg",
+   "pageTitle": "Zara Bedside Table - Bedroom Furniture Mocka AU Side tables bedroom, Modern bedside table, Furniture",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/meja-tidur-pengguna-weker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/meja-tidur-pengguna-weker.jpg",
+   "searchQuery": "Bedside tables mainspring"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Roda gigi waktu weker",
+   "caption": "Sistem roda gigi pengatur putaran jarum jam weker dari energi pegas utamanya yang dilepaskan perlahan sepanjang malam.",
+   "role": null,
+   "wikiTitle": "Gear train",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gear_train",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/roda-gigi-waktu-weker",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

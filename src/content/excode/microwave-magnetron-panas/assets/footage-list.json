@@ -1,0 +1,220 @@
+{
+ "slug": "microwave-magnetron-panas",
+ "channel": "excode",
+ "title": "Microwave Magnetron — Gelombang yang Mengguncang Air",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Air di makananmu bergetar panas. Microwave menembakkan gelombang yang mengguncang molekul air hingga makanan matang cepat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LISTRIK JADI GELOMBANG — Bukan panas langsung.",
+   "dateLabel": "Magnetron bekerja",
+   "brief": "Magnetron di dalam microwave mengubah energi listrik rumah menjadi gelombang elektromagnetik mikro. Gelombang itu disalurkan melalui pandu gelombang ke ruang memasak berisi makanan pengguna. Oven ini tidak memiliki elemen pemanas merah memb",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · AIR MENYERAP GELOMBANG — Molekul polar berputar.",
+   "dateLabel": "2,45 gigahertz",
+   "brief": "Gelombang 2,45 GHz diserap kuat oleh molekul air di dalam makanan yang dipanaskan di ruang oven. Medan listrik bolak-balik gelombang itu memaksa molekul air polar berputar sangat cepat bergantian. Putaran molekuler itulah sumber kalor gesek",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DARI DALAM, BUKAN LAPISAN — Pemanas volume cepat.",
+   "dateLabel": "Pan-mikro internal",
+   "brief": "Karena gelombang menembus volume makanan, pemanasan terjadi di seluruh bagian makanan secara serentak. Cara dari-dalam ini jauh lebih cepat daripada oven yang merambatkan panas perlahan dari permukaan luarnya. Sisa makanan dingin menjadi pa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · FREKUENSI KHUSUS GLOBAL — Dialokasikan dunia.",
+   "dateLabel": "Pita ISM 2,45 GHz",
+   "brief": "Frekuensi 2,45 GHz dipilih secara global dalam pita ISM khusus untuk pemanasan gelombang mikro. Pita yang sama juga dipakai WiFi dan Bluetooth sehingga oven dan jaringan nirkabel berbagi spektrum itu. Kesepakatan spektrum global inilah yang",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Air berputar, makanan memanas.",
+   "dateLabel": "Teknologi dapur",
+   "brief": "Magnetron mengubah listrik menjadi gelombang 2,45 GHz yang mengguncang molekul air. Kalor gesek molekuler memanaskan makanan dari dalam secara cepat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gelombang tak terlihat memasak dari dalam.",
+   "dateLabel": "Dapur modern",
+   "brief": "Microwave adalah oven gelombang yang memanaskan volume makanan langsung. Putaran molekul air adalah api tak terlihat di balik pintu kaca ovenmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Magnetron microwave",
+   "caption": "Komponen penghasil gelombang mikro yang mengubah listrik menjadi radiasi pemanas makanan.",
+   "role": "SUMBER GELOMBANG",
+   "wikiTitle": "Magnetron",
+   "sourceUrl": "https://detalest.ru/blog/chto-takoe-magnetron",
+   "imageUrl": "https://detalest.ru/files/uploads/stati/_microwave-oven-magnetron-1622295.jpg",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Ð¼Ð°Ð³Ð½ÐµÑÑÐ¾Ð½",
+   "credit": "detalest.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/magnetron-microwave",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/magnetron-microwave.jpg",
+   "searchQuery": "Magnetron"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Molekul air makanan",
+   "caption": "Molekul polar yang diserap gelombang dan berputar menghasilkan kalor gesek molekulernya.",
+   "role": "PENYERAP PANAS",
+   "wikiTitle": "Microwave heating",
+   "sourceUrl": "https://sg966.com/product/microwave-oven-heating-coil-magnetron-4/",
+   "imageUrl": "https://sg966.com/wp-content/uploads/2024/05/9MT10058-1.jpg",
+   "pageTitle": "Microwave Oven Heating Coil Magnetron - Scientific Gate",
+   "credit": "sg966.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/molekul-air-makanan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/molekul-air-makanan.jpg",
+   "searchQuery": "Microwave heating magnetron"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dapur rumah modern",
+   "caption": "Tempat microwave memanaskan sisa makanan dalam hitungan menit setiap hari.",
+   "role": null,
+   "wikiTitle": "Home kitchen",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Home_kitchen",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/dapur-rumah-modern",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pita ISM 2,45 GHz",
+   "caption": "Frekuensi khusus yang dialokasikan global untuk pemanasan microwave rumah tangga dan industri.",
+   "role": null,
+   "wikiTitle": "ISM band 2.45 GHz",
+   "sourceUrl": "http://www.gbppr.net/mil/emp3/index.html",
+   "imageUrl": "http://www.gbppr.net/mil/emp3/Magnetron-to-Coax.png",
+   "pageTitle": "GBPPR 2.45 GHz Magnetron to Coax Assembly",
+   "credit": "www.gbppr.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pita-ism-2-45-ghz",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pita-ism-2-45-ghz.png",
+   "searchQuery": "ISM band 2.45 GHz magnetron"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

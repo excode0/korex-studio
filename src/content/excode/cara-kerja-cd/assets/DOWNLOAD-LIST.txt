@@ -1,0 +1,61 @@
+DOWNLOAD LIST — cara-kerja-cd (channel excode)
+Judul: Cara Kerja CD — Musik dari Cahaya
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): CDs, Seitenansicht -- 2017 -- 2212, Cara Kerja CD
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sebuah laser mungil di dalam pemutar CD membaca musik dari cekungan yang jauh lebih kecil dari sehelai rambut. Kalau spiral di dalam satu ke
+     Isi narasi:  Cara Kerja CD — Musik dari Cahaya
+     Sumber ditemukan sebelumnya (thematic): File:AFN Rota Social Media- CDS (1024738).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/5/5b/AFN_Rota_Social_Media-_CDS_%281024738%29.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Data ditulis dalam satu spiral panjang.
+     Isi narasi:  Permukaan CD menyimpan data dalam satu spiral tunggal yang sangat panjang. Kalau ditarik lurus, panjangnya bisa mencapai sekitar lima kilometer. Di sepanjang sp
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pantulan berbeda jadi satu dan nol.
+     Isi narasi:  Pemutar CD menembakkan laser inframerah ke permukaan kepingan. Titik laser itu sangat kecil, lebarnya kurang dari satu mikrometer, jauh lebih tipis dari rambut.
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Cepat di tengah, pelan di tepi.
+     Isi narasi:  Agar data terbaca dengan laju yang konstan, putaran CD harus berubah. Saat laser berada di dekat tengah, kepingan berputar sekitar lima ratus putaran per menit.
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Pit bukan kerusakan.
+     Isi narasi:  Pit bukan lecetan atau cacat. Pit adalah tulisan itu sendiri. Musik, foto, dan program disimpan sebagai pola panjang-pendek cekungan di plastik. Laser membacany
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Cahaya yang membaca pola.
+     Isi narasi:  Jadi CD adalah buku yang ditulis dengan cekungan. Laser tidak melihat gambar. Ia hanya merasakan perbedaan permukaan, lalu mengubahnya kembali menjadi data.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dari plastik ke awan.
+     Isi narasi:  Hari ini musik mengalir dari cloud, tapi prinsipnya tetap sama: data adalah pola. Bedanya, dulu polanya digores permanen ke dalam plastik dan dibaca dengan caha
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

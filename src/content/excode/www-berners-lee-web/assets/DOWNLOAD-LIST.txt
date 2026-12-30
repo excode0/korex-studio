@@ -1,0 +1,59 @@
+DOWNLOAD LIST — www-berners-lee-web (channel excode)
+Judul: Tim Berners-Lee — Mengarang Web di CERN
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Tim Berners-Lee, World Wide Web, CERN, Tim Berners-Lee
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pada Maret 1989 seorang ilmuwan komputer di CERN menulis proposal bertajuk ‘Information Management: A Proposal’. Sembilan belas kata judul i
+     Isi narasi:  Tim Berners-Lee — Mengarang Web di CERN
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Judul sederhana, akibat raksasa.
+     Isi narasi:  Pada Maret 1989 Berners-Lee menulis proposal pengelolaan informasi di CERN. Atasannya Corning mencoretnya: ‘vague but exciting’ — samar tapi menggairahkan. Prop
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Alamat, pengiriman, bahasa halaman.
+     Isi narasi:  URL memberi setiap dokumen alamat unik di jaringan. HTTP adalah cara browser meminta dan menerima dokumen itu. HTML adalah bahasa yang menandai isi dan tautanny
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: info.cern.ch berisi tutorial web.
+     Isi narasi:  Situs pertama yang online pada 1991 berisi penjelasan tentang apa itu web dan cara membuatnya. Tidak ada foto kucing, tidak ada toko — hanya petunjuk memakai si
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Milik publik selamanya.
+     Isi narasi:  Pada 1993 CERN menempatkan teknologi web ke domain publik tanpa royalti. Keputusan itu meledakkan pertumbuhan web ke seluruh dunia dalam beberapa tahun. Berners
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Web lahir dari proposal yang samar.
+     Isi narasi:  URL, HTTP, dan HTML 1989–1991 plus pelepasan domain publik 1993 membuat web milik dunia. Situs pertamanya menjelaskan dirinya — dan kita masih tinggal di dalamn
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Berners-Lee menjaga keterbukaan web.
+     Isi narasi:  Tim Berners-Lee kini memimpin upaya web yang menghormati privasi dan interoperabilitas. Web yang samar tapi menggairahkan itu kini adalah medium peradaban.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

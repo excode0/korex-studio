@@ -1,0 +1,79 @@
+{
+ "slug": "pendingin-cpu-heatsink",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Prosesormu dipanggang dayanya sendiri. Heatsink dan pasta termal membuang panas CPU ratusan watt ke udara bebasmu....\"",
+   "expectedFile": "footage/pendingin-cpu-heatsink/prolog.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SILIKON SEBESAR KUKU BERAPI — Ratusan watt ruang kecil.",
+   "description": "Footage bab: Ratusan watt ruang kecil. (Panas prosesor ekstrem). Narasi: Prosesor komputer modern mengubah ratusan watt daya listrik menjadi kerja komputasi dan panas dalam ruang sekecil kuku manusia. Tanpa pendinginan aktif yang mem...",
+   "expectedFile": "footage/pendingin-cpu-heatsink/bab-1.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PASTA MENGISI CELAH MIKRO — Udara celah dihilangkan.",
+   "description": "Footage bab: Udara celah dihilangkan. (Penghantar termal). Narasi: Permukaan prosesor dan dasar heatsink yang tampak rata sebenarnya penuh celah udara mikroskopis yang menghambat aliran panas di antaranya. Pasta termal penghant...",
+   "expectedFile": "footage/pendingin-cpu-heatsink/bab-2.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIRIP MEMPERLUAS PERMUKAAN — Udara melewati banyak bilah.",
+   "description": "Footage bab: Udara melewati banyak bilah. (Aluminium bersirip luas). Narasi: Heatsink aluminium atau tembaga memperluas permukaan buang panasnya berlipat-lipat melalui deretan sirip logam tipisnya yang berjajar luas. Kipas pendingin meni...",
+   "expectedFile": "footage/pendingin-cpu-heatsink/bab-3.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DEBU MENYUMBAT SIRIP — Musim demi musim terabaikan.",
+   "description": "Footage bab: Musim demi musim terabaikan. (Musuh pendinginan). Narasi: Debu yang menumpuk di antara sirip heatsink secara bertahap menyumbat aliran udara pendingin prosesor komputer penggunanya. Aliran udara yang tersumbat itu memb...",
+   "expectedFile": "footage/pendingin-cpu-heatsink/bab-4.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ratusan watt dibuang lewat sirip tipis.",
+   "description": "Footage penutup jawaban: Pasta termal menghantarkan panas prosesor ke heatsink aluminium bersirip luas yang kipasnya meniup kalornya jauh ke udara ruangan. Debu yang...",
+   "expectedFile": "footage/pendingin-cpu-heatsink/vonis.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Silikon sekuku membuang panas sekota.",
+   "description": "Footage sesudahnya: Pendingin CPU adalah sistem pembuangan panas rekayasa yang bekerja diam-diam di dalam setiap komputer desktop penggunanya. Membersihkan siri...",
+   "expectedFile": "footage/pendingin-cpu-heatsink/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/pendingin-cpu-heatsink/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "slug": "algoritma-pencarian-google",
+ "title": "Cara Kerja Algoritma Pencarian — Mesin yang Membaca Web",
+ "subtitle": "Perayapan, pengindeksan, dan pemeringkatan menyusun jawaban dari miliaran halaman dalam sepersekian detik",
+ "subGenre": "pencarian",
+ "channel": "excode",
+ "region": "Web global",
+ "yearLabel": "Arsitektur pencarian",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan tahap pencarian publik Google dan mesin sejenis; sinyal dan bobot pemeringkatan adalah ranah internal yang selalu berubah.",
+ "contentWarning": "Pembahasan teknologi pencarian umum; detail sinyal pemeringkatan bersifat rahasia dagang dan berubah berkala.",
+ "hook": "Mesin pencari membaca seluruh web. Algoritmanya merayapi, mengindeks, dan memeringkat miliaran halaman sebelum kau mengetik.",
+ "summary": "Mesin pencari bekerja dalam tiga tahap: perayapan (crawling) oleh bot yang mengikuti tautan antarhalaman, pengindeksan yang menyimpan isi dan konteks setiap halaman dalam basis data raksasa, dan pemeringkatan yang memilih urutan hasil terbaik untuk kueri pengguna dalam sepersekian detik. Pemeringkatan modern memakai ratusan sinyal — relevansi kata, kualitas tautan, kecepatan halaman, dan konteks pengguna — termasuk keturunan PageRank yang menilai otoritas melalui jaringan tautan web.",
+ "cast": [
+  {
+   "label": "Bot perayap mesin pencari",
+   "caption": "Program otomatis yang mengikuti tautan antar halaman web untuk mengindeks isinya.",
+   "role": "CRAWLING",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_crawler",
+   "wikiTitle": "Web crawler",
+   "imageUrl": "/assets/photos/algoritma-pencarian-google/bot-perayap-mesin-pencari.png",
+   "credit": "techcult.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Indeks raksasa",
+   "caption": "Basis data isi dan konteks miliaran halaman yang dicari dalam sepersekian detik.",
+   "role": "INDEKS",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Search_index",
+   "wikiTitle": "Search index",
+   "imageUrl": "/assets/photos/algoritma-pencarian-google/indeks-raksasa.png",
+   "credit": "www.doofinder.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Web publik global",
+   "caption": "Seluruh halaman yang dapat dirayapi bot dan menjadi bahan baku jawaban pencarian.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/World_Wide_Web",
+   "wikiTitle": "World Wide Web",
+   "imageUrl": "/assets/photos/algoritma-pencarian-google/web-publik-global.jpg",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Dokumen cara kerja pencarian Google",
+   "caption": "Penjelasan resmi tiga tahap pencarian: perayapan, pengindeksan, penyajian.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Google_Search_works",
+   "wikiTitle": "Google Search works",
+   "imageUrl": "/assets/photos/algoritma-pencarian-google/dokumen-cara-kerja-pencarian-google.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · BOT MEMBACA TANPA HENTI",
+   "day": 0,
+   "dateLabel": "Perayapan web",
+   "headline": "Mengikuti setiap tautan.",
+   "lines": [
+    "Bot mesin pencari mengikuti tautan dari halaman ke halaman untuk menemukan isi baru di web.",
+    "Setiap halaman yang dikunjungi disimpan salinan dan konteks isinya ke dalam indeks.",
+    "Basis data indeks itulah yang dicari seketika saat pengguna mengetik kuerinya nanti."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CRAWLING",
+    "TAUTAN KE TAUTAN"
+   ]
+  },
+  {
+   "chapter": "BAB · INDEKS RAKSASA BAHASA",
+   "day": 30,
+   "dateLabel": "Pengindeksan",
+   "headline": "Kata demi konteks.",
+   "lines": [
+    "Pengindeks memecah isi halaman menjadi kata, judul, tautan, dan konteks semantiknya.",
+    "Satu kueri kemudian dicocokkan terhadap struktur indeks itu dalam milidetik.",
+    "Tanpa indeks raksasa, pencarian harus merayapi web langsung dan memakan waktu berjam-jam."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "INDEKS RAKSASA",
+    "MILIDETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · MEMERINGKAT DALAM DETIK",
+   "day": 60,
+   "dateLabel": "Ratusan sinyal",
+   "headline": "Relevansi dan kualitas.",
+   "lines": [
+    "Saat kueri masuk, algoritma menilai kandidat halaman berdasar relevansi kata dan ratusan sinyal lain.",
+    "Sinyal kualitas seperti tautan masuk, kecepatan muat, dan keamanan halaman ikut menentukan urutan.",
+    "Hasil akhirnya disusun dalam sepersekian detik seolah tanpa jeda sama sekali."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "RATUSAN SINYAL",
+    "DETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · PAGerank HIDUP TERUS",
+   "day": 90,
+   "dateLabel": "Keturunan tautan",
+   "headline": "Otoritas jaringan.",
+   "lines": [
+    "PageRank menilai halaman berdasarkan tautan masuk berbobot dari halaman-halaman penting lainnya.",
+    "Prinsip tautan sebagai suara kepercayaan itu hidup terus di algoritma modern dengan banyak tambahan.",
+    "Web yang saling menaut adalah jaringan suara yang terus dihitung mesinnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "PAGERANK",
+    "WARISAN TAUTAN"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Tiga tahap dalam sepersekian detik.",
+  "lines": [
+   "Perayapan, pengindeksan, dan pemeringkatan adalah rangka pencarian modern.",
+   "Ratusan sinyal memutuskan urutan jawabanmu."
+  ],
+  "art": "archive",
+  "dateLabel": "Mesin pencari",
+  "highlight": [
+   "3 TAHAP"
+  ]
+ },
+ "aftermath": {
+  "headline": "Web terbaca sebelum kau bertanya.",
+  "lines": [
+   "Indeks raksasa menunggu kuerimu dalam milidetik setiap saat.",
+   "Jawaban cepat adalah hasil bacaan sangat lama sebelumnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Web global",
+  "highlight": [
+   "INDEKS BESAR"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Search engine",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Search_engine",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "PageRank",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/PageRank",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "How Search works — Google",
+   "publisher": "Google",
+   "url": "https://www.google.com/search/howsearchworks/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · BOT MEMBACA TANPA HENTI",
+   "day": 0,
+   "dateLabel": "Perayapan web",
+   "headline": "Mengikuti setiap tautan.",
+   "lines": [
+    "Bot mesin pencari mengikuti tautan dari halaman ke halaman untuk menemukan isi baru di web.",
+    "Setiap halaman yang dikunjungi disimpan salinan dan konteks isinya ke dalam indeks.",
+    "Basis data indeks itulah yang dicari seketika saat pengguna mengetik kuerinya nanti."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CRAWLING",
+    "TAUTAN KE TAUTAN"
+   ]
+  },
+  {
+   "chapter": "BAB · INDEKS RAKSASA BAHASA",
+   "day": 30,
+   "dateLabel": "Pengindeksan",
+   "headline": "Kata demi konteks.",
+   "lines": [
+    "Pengindeks memecah isi halaman menjadi kata, judul, tautan, dan konteks semantiknya.",
+    "Satu kueri kemudian dicocokkan terhadap struktur indeks itu dalam milidetik.",
+    "Tanpa indeks raksasa, pencarian harus merayapi web langsung dan memakan waktu berjam-jam."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "INDEKS RAKSASA",
+    "MILIDETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · MEMERINGKAT DALAM DETIK",
+   "day": 60,
+   "dateLabel": "Ratusan sinyal",
+   "headline": "Relevansi dan kualitas.",
+   "lines": [
+    "Saat kueri masuk, algoritma menilai kandidat halaman berdasar relevansi kata dan ratusan sinyal lain.",
+    "Sinyal kualitas seperti tautan masuk, kecepatan muat, dan keamanan halaman ikut menentukan urutan.",
+    "Hasil akhirnya disusun dalam sepersekian detik seolah tanpa jeda sama sekali."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "RATUSAN SINYAL",
+    "DETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · PAGerank HIDUP TERUS",
+   "day": 90,
+   "dateLabel": "Keturunan tautan",
+   "headline": "Otoritas jaringan.",
+   "lines": [
+    "PageRank menilai halaman berdasarkan tautan masuk berbobot dari halaman-halaman penting lainnya.",
+    "Prinsip tautan sebagai suara kepercayaan itu hidup terus di algoritma modern dengan banyak tambahan.",
+    "Web yang saling menaut adalah jaringan suara yang terus dihitung mesinnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "PAGERANK",
+    "WARISAN TAUTAN"
+   ]
+  }
+ ]
+}

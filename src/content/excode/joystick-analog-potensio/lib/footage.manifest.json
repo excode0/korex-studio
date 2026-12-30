@@ -1,0 +1,79 @@
+{
+ "slug": "joystick-analog-potensio",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tuismu menggeser resistansi listrik. Potensiometer joystick analog mengubah kemiringan tuasmu menjadi sinyal arah gim....\"",
+   "expectedFile": "footage/joystick-analog-potensio/prolog.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TUAS MEMUTAR POROSNYA — Putaran kecil tuas.",
+   "description": "Footage bab: Putaran kecil tuas. (Potensiometer terhubung). Narasi: Poros potensiometer joystick terhubung mekanis langsung ke batang tuas yang dipegang pemain gim di tangannya. Setiap kemiringan tuas ke arah mana pun memutar po...",
+   "expectedFile": "footage/joystick-analog-potensio/bab-1.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENYAPU BERGESER RESISTANSI — Nilai berubah proporsional.",
+   "description": "Footage bab: Nilai berubah proporsional. (Kontak geser bergerak). Narasi: Penyapu kontak di dalam potensiometer bergerak sepanjang elemen resistif karbon mengikuti putaran poros tuasnya. Pergerakan penyapu itu mengubah resistansi tota...",
+   "expectedFile": "footage/joystick-analog-potensio/bab-2.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TENGAH NETRAL DUA ARAH — Tidak ada arah dipilih.",
+   "description": "Footage bab: Tidak ada arah dipilih. (Titik nol stik). Narasi: Potensiometer ganda di kedua sumbu joystick masing-masing memiliki titik tengah resistansi netralnya sendiri. Pada titik tengah itulah karakter gim tetap diam t...",
+   "expectedFile": "footage/joystick-analog-potensio/bab-3.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · AUS PENYEBAB DRIFT STIK — Karakter bergerak sendiri.",
+   "description": "Footage bab: Karakter bergerak sendiri. (Kontak aus lama). Narasi: Elemen resistif dan penyapu kontak potensiometer joystick aus seiring ribuan gerakan tuas pemain gim bertahun-tahun. Keausan itu membuat titik tengahnya bergese...",
+   "expectedFile": "footage/joystick-analog-potensio/bab-4.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kemiringan tuas menjadi resistansi.",
+   "description": "Footage penutup jawaban: Potensiometer putar joystick mengubah sudut kemiringan tuas menjadi nilai resistansi kontinu yang dibaca sirkuit gim. Titik tengah netral ke...",
+   "expectedFile": "footage/joystick-analog-potensio/vonis.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Stik analog yang aus menari sendiri.",
+   "description": "Footage sesudahnya: Penyapu aus membuat karakter gim bergerak tanpa disentuh tuasnya sama sekali oleh pemain. Resistansi tuas yang berubah itulah bahasa arah ya...",
+   "expectedFile": "footage/joystick-analog-potensio/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/joystick-analog-potensio/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+DOWNLOAD LIST — bug-pertama-ngengat (channel excode)
+Judul: Bug Pertama — Ngengat di Komputer Harvard
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Harvard Mark II, Grace Hopper, Bug Pertama
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pada 9 September 1947 para teknisi menemukan ngengat sungguhan terjebak di relai komputer Harvard Mark II. Mereka menempelkannya di buku cat
+     Isi narasi:  Bug Pertama — Ngengat di Komputer Harvard
+     Sumber ditemukan sebelumnya (authentic): archive.org:aetvva-Apply_to_the_Grace_Hopper_Center_2026-27 — Apply to the Grace Hopper Center 2026-27
+       -> https://archive.org/download/aetvva-Apply_to_the_Grace_Hopper_Center_2026-27/Apply_to_the_Grace_Hopper_Center_2026-27.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Serangga sungguhan masuk buku log.
+     Isi narasi:  Teknisi memeriksa relai komputer Harvard Mark II yang mogok. Di dalamnya tersangkut ngengat sungguhan sebesar sekitar lima sentimeter. Mereka menempelkannya di 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bug yang sebenarnya bug.
+     Isi narasi:  Di sebelah ngengat itu tertulis ‘first actual case of bug being found’. Lelucon teknisi itulah yang menjadikan foto ini abadi dalam sejarah komputasi. Halaman l
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Teknik elektro sudah memakainya.
+     Isi narasi:  Insinyur elektro sudah menyebut kerusakan teknis sebagai bug jauh sebelum komputer elektronik. Ngengat Harvard bukan asal-usul kata itu secara historis. Ia adal
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Memperbaiki dengan humor dan catatan rapi.
+     Isi narasi:  Grace Hopper termasuk operator awal Mark II yang kemudian menjadi laksamana dan pionir compiler. Kisah ngengat itu sering dikaitkan dengannya dalam budaya popul
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bug pertama yang berfoto.
+     Isi narasi:  Ngengat sungguhan 1947 itu membuktikan kata bug punya bukti visual paling awal yang ikonik. Istilahnya lebih tua — serangganya yang membuat kita terus mengingat
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Log aslinya dipamerkan.
+     Isi narasi:  Halaman log dengan ngengat kini adalah koleksi museum Smithsonian. Serangga kecil itu mengawasi setiap debug yang dilakukan dunia.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

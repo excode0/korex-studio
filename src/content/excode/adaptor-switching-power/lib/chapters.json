@@ -1,0 +1,101 @@
+{
+ "slug": "adaptor-switching-power",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Dipotong ribuan kali semenit. Adaptor switching mengubah tegangan jaringanmu menjadi DC stabil laptop dengan pemotongan frekuensinya.",
+ "hookHeadline": "Dipotong ribuan kali semenit",
+ "statusNote": "Penjelasan SMPS adaptor umum; frekuensi switching dan efisiensi bervariasi desain adaptor laptop dan pengisi cepatnya.",
+ "summary": "Adaptor laptop modern adalah catu daya mode sakelar yang tidak memakai transformator baja berat seperti adaptor linear jadul. Sirkuitnya pertama menyearahkan tegangan AC jaringan yang tinggi menjadi DC bertegangan tinggi, kemudian transistor sakelarnya memotong-motongnya ribuan hingga ratusan ribu kali per detik melalui transformator ferit kecil yang efisien. Pemotongan frekuensi tinggi itulah yang memungkinkan transformatornya berukuran mungil dan ringan sekaligus menghasilkan tegangan DC rendah yang diatur presisi untuk baterai dan sistem laptop penggunanya setiap hari dengan efisiensi yang jauh lebih tinggi daripada adaptor linear lama yang panas dan berat.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · AC DISEARAHTKAN DULU TINGGI",
+   "dateLabel": "Penyearah jembatan dioda",
+   "headline": "DC kasar bertegangan tinggi.",
+   "art": "archive",
+   "highlight": [
+    "SEARAHTKAN DULU",
+    "DC TINGGI KASAR"
+   ],
+   "lines": [
+    "Di gerbang adaptor switching laptop, tegangan arus bolak-balik jaringan listrik rumah pertama disearahkan jembatan diodanya menjadi DC kasar bertegangan tinggi.",
+    "DC berdenyut bertegangan tinggi itulah bahan mentah yang akan dipotong-potong transistor sakelarnya menjadi energi yang dapat diturunkan.",
+    "Penyearahan awal itulah tahap pertama seluruh rantai konversi switching adaptor laptop modern penggunanya yang mungil itu."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · DIPOTONG RIBUAN KALI SEDETIK",
+   "dateLabel": "Transistor sakelar bekerja",
+   "headline": "Ferit mungil menerima potongan.",
+   "art": "evidence",
+   "highlight": [
+    "POTONG CEPAT",
+    "FERIT MUNGIL"
+   ],
+   "lines": [
+    "Transistor sakelar adaptor itu kemudian memotong-motong DC bertegangan tinggi tersebut ribuan hingga ratusan ribu kali setiap detiknya secara elektronik.",
+    "Pemotongan frekuensi tinggi itulah yang memungkinkan transformator ferit mungilnya menurunkan tegangan secara efisien tanpa bobot baja raksasa adaptor linear lama.",
+    "Transformator ferit mungil itulah alasan adaptor switching laptop jauh lebih ringan dan kecil daripada adaptor linear pendahulunya yang panas."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · DISEARAHKAN LAGI RENDAH STABIL",
+   "dateLabel": "Tegangan laptop tepat",
+   "headline": "Umpan balik menjaga terus.",
+   "art": "evidence",
+   "highlight": [
+    "ATUR BALIK",
+    "STABIL NOMINAL"
+   ],
+   "lines": [
+    "Setelah diturunkan transformator feritnya, tegangan potongan itu disearahkan kembali menjadi DC rendah yang diatur presisi untuk laptop penggunanya.",
+    "Sirkuit umpan balik adaptor terus memantau tegangan keluarnya itu menyesuaikan lebar denyutnya agar tetap stabil pada nilai nominal laptopnya.",
+    "Pengaturan umpan balik itulah yang membuat adaptor switching menghasilkan DC bersih yang aman bagi baterai dan sistem laptop penggunanya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · RINGAN DINGIN EFISIEN TINGGI",
+   "dateLabel": "Kelebihan mode sakelar",
+   "headline": "Linear lama panas berat.",
+   "art": "archive",
+   "highlight": [
+    "RINGAN DINGIN",
+    "EFISIEN TINGGI"
+   ],
+   "lines": [
+    "Efisiensi pemotongan frekuensi tinggi membuat adaptor switching hanya membuang sedikit energi sebagai panas dibandingkan adaptor linear jadul yang berat dan panas.",
+    "Dingin dan ringannya adaptor switching laptop modern itulah hasil langsung dari arsitektur pemotongan ribuan kali per detiknya itu di batu bata hitam pengisinya.",
+    "Adaptor switching yang ringan dan dingin itu menjadi sumber tenaga andal seluruh laptop modern penggunanya di mana pun ia bekerja."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Dipotong ribuan kali menjadi ringan dan efisien.",
+  "lines": [
+   "Adaptor switching pertama menyearahkan tegangan jaringan menjadi DC tinggi kemudian transistornya memotongnya ribuan hingga ratusan ribu kali per detik ke transformator ferit mungil yang menurunkannya menjadi DC rendah diatur stabil untuk laptop penggunanya.",
+   "Efisiensi pemotongan frekuensi tinggi itulah yang membuat adaptor laptop modern ringan, dingin, dan kecil dibandingkan adaptor linear lama yang panas dan berat."
+  ],
+  "art": "archive",
+  "dateLabel": "Catu daya switching",
+  "highlight": [
+   "SMPS"
+  ]
+ },
+ "aftermath": {
+  "headline": "Batu bata hitam pemotong listrik jaringanmu.",
+  "lines": [
+   "Adaptor laptopmu adalah mesin pemotong tegangan ribuan kali per detik yang mengubah listrik jaringan rumah menjadi DC bersih untuk baterai laptop penggunanya.",
+   "Transformator ferit mungilnya adalah alasan ia ringan di tasmu dibandingkan batu bata adaptor linear pendahulunya yang berat."
+  ],
+  "art": "archive",
+  "dateLabel": "Laptop harian",
+  "highlight": [
+   "FERIT"
+  ]
+ }
+}

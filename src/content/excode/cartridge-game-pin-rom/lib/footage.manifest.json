@@ -1,0 +1,79 @@
+{
+ "slug": "cartridge-game-pin-rom",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pin emasnya membaca permainanmu. Kontak cartridge game menyambung chip ROM ke konsol terbaca seketika oleh sirkuit gimmu...\"",
+   "expectedFile": "footage/cartridge-game-pin-rom/prolog.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PROGRAM DI DALAM CANGKANG — Permainan utuh tersimpan.",
+   "description": "Footage bab: Permainan utuh tersimpan. (Chip ROM permanen). Narasi: Seluruh program permainan tersimpan permanen di dalam chip ROM yang tertutup rapat di dalam cangkang plastik cartridge gimnya. Tidak ada bagian permainan yang p...",
+   "expectedFile": "footage/cartridge-game-pin-rom/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PIN EMAS MENANCAP KE SLOT — Sirkuit konsol terhubung.",
+   "description": "Footage bab: Sirkuit konsol terhubung. (Kontak jalur data). Narasi: Deretan kontak pin berlapis emas di ujung cartridge menancap ke slot konsol menghubungkan setiap jalur data chip ROM ke prosesornya. Emas dipilih sebagai bahan ...",
+   "expectedFile": "footage/cartridge-game-pin-rom/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LANGSUNG TERBACA SEBAGAI DETIK. — Tanpa muat kaset disk.",
+   "description": "Footage bab: Tanpa muat kaset disk. (Konsol membaca ROM). Narasi: Begitu pin cartridge terhubung sempurna, sirkuit konsol langsung membaca program permainan dari chip ROM tanpa menunggu muatan apa pun. Tidak ada kaset pita, di...",
+   "expectedFile": "footage/cartridge-game-pin-rom/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KOTOR PIN BERKEDIP LAYAR — Gim gagal dimuat kadang.",
+   "description": "Footage bab: Gim gagal dimuat kadang. (Oksidasi kontak emas). Narasi: Debu dan oksidasi pada kontak pin emas cartridge lama dapat mengganggu sambungan data antara chip ROM dan konsol gimnya. Gangguan kontak itulah yang membuat lay...",
+   "expectedFile": "footage/cartridge-game-pin-rom/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Emas menghubungkan ingatan permainan.",
+   "description": "Footage penutup jawaban: Chip ROM cartridge menyimpan seluruh program permainan permanen dan kontak pin emasnya menyambungkan data itu langsung ke sirkuit prosesor k...",
+   "expectedFile": "footage/cartridge-game-pin-rom/vonis.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Program permanen di ujung connected emasnya.",
+   "description": "Footage sesudahnya: Cartridge game adalah ingatan permanen berpin emas yang langsung terbaca konsol begitu ditancapkan ke slotnya. Debu pada pin emasnya adalah ...",
+   "expectedFile": "footage/cartridge-game-pin-rom/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cartridge-game-pin-rom/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

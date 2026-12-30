@@ -1,0 +1,223 @@
+{
+ "slug": "pagerank-google-ranking",
+ "channel": "excode",
+ "title": "PageRank — Suara dari Seluruh Web",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bagaimana Google tahu halaman mana yang paling penting dari miliaran laman? Jawaban awalnya elegan: tautan adalah suara. Halaman yang ditaut banyak halaman penting lain mendapat suara lebih besar — itulah PageRank, algoritma 1990-an yang me",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TAUTAN ADALAH SUARA — Dua mahasiswa dan satu ide.",
+   "dateLabel": "1996–1998 Stanford",
+   "brief": "Larry Page dan Sergey Brin bertanya: bagaimana jika tautan adalah suara kepercayaan? Halaman yang ditaut banyak halaman penting mendapat skor lebih tinggi. Suara dari halaman penting berbobot lebih besar dari suara halaman acak.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 0,85 DI MAKALAH ASLI — Peselancar acak yang sabar.",
+   "dateLabel": "Faktor damping",
+   "brief": "Model aslinya memakai faktor damping sekitar 0,85 agar peselancar sesekali melompat acak. Matematika itu membuat skor semua halaman saling terkait dan seimbang. Angka 0,85 itu menjadi angka paling terkenal dalam sejarah pencarian.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DARI RISET KE GOOGLE — Algoritma menjadi perusahaan.",
+   "dateLabel": "1998 pendirian",
+   "brief": "PageRank menjadi jantung mesin pencari BackRub di Stanford. Sistem itu berevolusi menjadi Google yang diluncurkan sebagai perusahaan pada 1998. Satu rumus tautan mengubah cara manusia menemukan informasi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KINI JAUH LEBIH BESAR — PageRank hanyalah fondasi.",
+   "dateLabel": "Ratusan sinyal modern",
+   "brief": "Ranking Google hari ini memakai ratusan sinyal relevansi, kualitas, dan konteks. PageRank murni sudah lama bukan satu-satunya penentu. Namun ide suara tautannya bertahan di dalam setiap pembaruan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Suara tautan memilih pemenang web.",
+   "dateLabel": "Algoritma Pencarian",
+   "brief": "PageRank mengubah tautan menjadi suara berbobot dengan damping 0,85. Dari makalah Stanford 1998 lahir cara dunia mencari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ditinggalkan sebagai angka publik.",
+   "dateLabel": "Pencarian Web",
+   "brief": "Google berhenti memublikasikan PageRank publik pada 2016. Skornya tetap bekerja di dalam, hanya tak lagi dipamerkan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "PageRank",
+   "caption": "Skor kepentingan halaman berdasarkan tautan masuk berbobot.",
+   "role": "0,85 DAMPING (ASLI)",
+   "wikiTitle": "PageRank",
+   "sourceUrl": "https://www.iseo.ru/glossary/pagerank/",
+   "imageUrl": "https://www.iseo.ru/wp-content/uploads/2022/08/pagerank.webp",
+   "pageTitle": "PageRank: ÑÑÐ¾ ÑÑÐ¾ Ð¸ ÐºÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Ð¿ÐµÐ¹Ð´Ð¶ ÑÐ°Ð½Ðº",
+   "credit": "www.iseo.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pagerank",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pagerank.webp",
+   "searchQuery": "PageRank"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Larry Page & Sergey Brin",
+   "caption": "Duo Stanford pencipta PageRank dan pendiri Google.",
+   "role": "1996–1998",
+   "wikiTitle": "Larry Page",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Larry_Page",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Larry_Page_in_the_European_Parliament,_17.06.2009_(cropped_2).jpg",
+   "pageTitle": "File:Larry Page in the European Parliament, 17.06.2009 (cropped 2).jpg",
+   "credit": "Stansfield PL",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/larry-page-sergey-brin.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry_Page_in_the_European_Parliament,_17.06.2009_(cropped_2).jpg?width=1400",
+   "existingFile": "photos/larry-page-sergey-brin.jpg",
+   "sizeBytes": 980938
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Indeks web Google",
+   "caption": "Basis data halaman yang diberi peringkat oleh PageRank dan penerusnya.",
+   "role": null,
+   "wikiTitle": "PageRank",
+   "sourceUrl": "https://www.rush-analytics.ru/blog/chto-takoe-pagerank",
+   "imageUrl": "https://www.rush-analytics.ru/wp-content/uploads/2021/12/pic_3_rasschet_pagerank.webp",
+   "pageTitle": "Pagerank Google - ÑÑÐ¾ ÑÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Ð¸Ð½Ð´ÐµÐºÑ PR ÑÐ°Ð¹ÑÐ°, ÐºÐ°Ðº Ð¿ÑÐ¾Ð²ÐµÑÐ¸ÑÑ Ð¸ ÑÐ·Ð½Ð°ÑÑ ÐºÐ°ÐºÐ¾Ð¹ Ð¿Ð¾ÐºÐ°Ð·Ð°ÑÐµÐ»Ñ ÑÑÑÐ°Ð½Ð¸ÑÑ",
+   "credit": "www.rush-analytics.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/indeks-web-google",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/indeks-web-google.webp",
+   "searchQuery": "PageRank"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Makalah PageRank 1998",
+   "caption": "Paper ‘The Anatomy of a Large-Scale Hypertextual Web Search Engine’.",
+   "role": null,
+   "wikiTitle": "PageRank",
+   "sourceUrl": "https://seranking.com/ru/blog/pagerank/",
+   "imageUrl": "https://seranking.com/ru/blog/wp-content/uploads/sites/31/2022/03/1-min.png",
+   "pageTitle": "ÐÐ»Ð³Ð¾ÑÐ¸ÑÐ¼ Google PageRank Ð¸ Ð°Ð½Ð°Ð»Ð¸Ð· Ð°Ð²ÑÐ¾ÑÐ¸ÑÐµÑÐ½Ð¾ÑÑÐ¸ ÑÐ°Ð¹ÑÐ¾Ð²",
+   "credit": "seranking.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/makalah-pagerank-1998",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/makalah-pagerank-1998.png",
+   "searchQuery": "PageRank"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

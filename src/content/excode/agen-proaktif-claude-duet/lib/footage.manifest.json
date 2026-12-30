@@ -1,0 +1,79 @@
+{
+ "slug": "agen-proaktif-claude-duet",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"150 negara. Agen AI baru Anthropic ini membuka general availability pada 10 Desember 2026 — dan meminta konfirmasi seper...\"",
+   "expectedFile": "footage/agen-proaktif-claude-duet/prolog.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 10 DESEMBER 2026 — Keluar dari preview.",
+   "description": "Footage bab: Keluar dari preview. (150 negara). Narasi: Anthropic melepas Claude Duet dari research preview menjadi umum pada 10 Desember 2026. Akses dibuka untuk langganan Pro, Max, Ultra, dan Team di lebih dari 150...",
+   "expectedFile": "footage/agen-proaktif-claude-duet/bab-1.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BEKERJA SEBELUM DISURUH — Asisten yang membuka hari.",
+   "description": "Footage bab: Asisten yang membuka hari. (Proaktif, bukan reaktif). Narasi: Berbeda dari chat biasa, Duet memantau email dan kalender yang terhubung. Setiap pagi ia mengirim ringkasan prioritas dan menyusun draf balasan atau presentasi....",
+   "expectedFile": "footage/agen-proaktif-claude-duet/bab-2.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LEBIH JARANG MINTA IZIN — Kepercayaan yang bertumbuh.",
+   "description": "Footage bab: Kepercayaan yang bertumbuh. (Konfirmasi sepertiga lebih jarang). Narasi: Anthropic mencatat Duet meminta persetujuan sekitar sepertiga lebih jarang daripada pratinjau. Pengguna tetap dimintai konfirmasi sebelum aksi berisiko seperti ...",
+   "expectedFile": "footage/agen-proaktif-claude-duet/bab-3.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KOMPUTER AWAN SENDIRI — Di atas Opus 5.5.",
+   "description": "Footage bab: Di atas Opus 5.5. (Infrastruktur agen). Narasi: Duet berjalan dengan komputer awan dan peramban sendiri. Di atasnya bekerja model Claude Opus 5.5 sebagai mesin penalarannya. Asisten itu kini adalah tim kecil ...",
+   "expectedFile": "footage/agen-proaktif-claude-duet/bab-4.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Asisten yang membuka hari untukmu.",
+   "description": "Footage penutup jawaban: Rilis 10 Desember 2026 membawa agen proaktif ke 150 negara. Konfirmasi yang berkurang adalah ukuran kepercayaan yang sedang dirakit....",
+   "expectedFile": "footage/agen-proaktif-claude-duet/vonis.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Izin permanen jadi norma baru.",
+   "description": "Footage sesudahnya: Pengguna kini dapat menstandarkan izin untuk tugas rutin agennya. Batas antara asisten dan rekan kerja digital terus menipis....",
+   "expectedFile": "footage/agen-proaktif-claude-duet/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/agen-proaktif-claude-duet/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

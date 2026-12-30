@@ -1,0 +1,223 @@
+{
+ "slug": "kompas-ponsel-kalibrasi",
+ "channel": "excode",
+ "title": "Kompas Ponsel Kalibrasi — Gerakan Delapan Memperbaiki Utara",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kompas ponsel perlu digoyang angka delapan. Gerakan delapan mengkalibrasi magnetometernya dari distorsi logam di sekitarmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JARUM BUKAN LAGI FISIK — Tiga sumbu elektronik.",
+   "dateLabel": "Magnetometer digital",
+   "brief": "Kompas ponsel tidak memiliki jarum fisik yang mengambang bebas seperti kompas analog tradisional sama sekali. Ia adalah sensor magnetometer elektronik yang mengukur medan magnet Bumi dalam tiga sumbu arah sekaligus. Bacaan elektronik itulah",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LOGAM DI SEKITARMU MENIPU — Casing ikut medan.",
+   "dateLabel": "Distorsi lokal",
+   "brief": "Logam di casing ponsel, magnet speaker, dan benda feromagnetik di sekitarmu ikut membelokkan medan magnet terukur sensornya. Distorsi lokal itulah yang membuat panah utara kompas ponsel sering menunjuk arah yang keliru menyesatkan. Tanpa ko",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DELAPAN MEMETAKAN GANGGUAN — Putaran berbagai orientasi.",
+   "dateLabel": "Gerakan kalibrasi",
+   "brief": "Aplikasi peta meminta pengguna memutar ponselnya berbentuk angka delapan di udara beberapa kali penuh. Gerakan berbagai orientasi itu memetakan distorsi magnetik lokal untuk dikoreksi algoritma kompasnya. Setelah kalibrasi selesai, panah ut",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ULANGI SAAT BERUBAH LINGKUNGAN — Logam baru mengganggu lagi.",
+   "dateLabel": "Kalibrasi berkala",
+   "brief": "Kalibrasi kompas perlu diulang bila pengguna memasang casing magnetik baru atau berpindah lingkungan logam kuat. Medan magnet lokal yang berubah selalu membutuhkan pemetaan ulang oleh gerakan delapan itu sendiri. Kompas ponsel adalah alat e",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Delapan memperbaiki utaramu.",
+   "dateLabel": "Sensor ponsel",
+   "brief": "Magnetometer ponsel mengukur medan Bumi dalam tiga sumbu elektronik tanpa jarum fisik. Kalibrasi gerakan delapan memetakan dan mengoreksi distorsi logam lokal di sekitarmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Utara yang perlu diajak menari.",
+   "dateLabel": "Navigasi harian",
+   "brief": "Kompas digitalmu hanya akurat setelah diajak berputar angka delapan oleh pemiliknya. Jarum tak terlihat di dalam ponsel itu menunjuk utara berdasar kalibrasi terkininya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Magnetometer ponsel",
+   "caption": "Sensor tiga sumbu yang mengukur medan magnet Bumi untuk menentukan arah utara ponsel penggunanya.",
+   "role": "UKUR MEDAN MAGNET",
+   "wikiTitle": "Magnetometer",
+   "sourceUrl": "https://www.britannica.com/technology/magnetometer",
+   "imageUrl": "https://cdn.britannica.com/41/148041-050-6C9DEB7F/Cesium-vapor-marine-magnetometer.jpg",
+   "pageTitle": "Magnetometer Geomagnetic, Magnetic Field, Measurement Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/magnetometer-ponsel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/magnetometer-ponsel.jpg",
+   "searchQuery": "Magnetometer"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Distorsi magnetik lokal",
+   "caption": "Gangguan medan Bumi oleh logam dan magnet casing ponsel yang dikoreksi kalibrasi gerakan delapan.",
+   "role": "GANGGUAN LOKAL",
+   "wikiTitle": "Magnetic interference",
+   "sourceUrl": "https://infim.ro/facilities/superconducting-quantum-interference-magnetometer-squid-quantum-design/",
+   "imageUrl": "https://infim.ro/wp-content/uploads/2019/04/squid-scaled.jpg",
+   "pageTitle": "SUPERCONDUCTING QUANTUM INTERFERENCE MAGNETOMETER SQUID (QUANTUM DESIGN) - NIMP",
+   "credit": "infim.ro",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/distorsi-magnetik-lokal",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/distorsi-magnetik-lokal.jpg",
+   "searchQuery": "Magnetic interference magnetometer"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Saku pengguna bergerak",
+   "caption": "Tempat ponsel mengukur medan magnet sambil bergerak dan terkalibrasi berkala oleh penggunanya.",
+   "role": null,
+   "wikiTitle": "Pocket navigation",
+   "sourceUrl": "https://hackaday.com/2020/01/24/feel-the-force-with-a-pocket-magnetometer/",
+   "imageUrl": "https://hackaday.com/wp-content/uploads/2020/01/portable-magnetometer-800.png",
+   "pageTitle": "Feel The Force With A Pocket Magnetometer Hackaday",
+   "credit": "hackaday.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/saku-pengguna-bergerak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/saku-pengguna-bergerak.png",
+   "searchQuery": "Pocket navigation magnetometer"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kalibrasi gerakan delapan",
+   "caption": "Prosedur memutar ponsel berbentuk delapan yang diminta aplikasi peta untuk mengoreksi kompas digitalnya.",
+   "role": null,
+   "wikiTitle": "Figure-eight calibration",
+   "sourceUrl": "https://www.mdpi.com/1424-8220/18/3/748/xml",
+   "imageUrl": "https://www.mdpi.com/sensors/sensors-18-00748/article_deploy/html/images/sensors-18-00748-g012.png",
+   "pageTitle": "Magnetometer and Gyroscope Calibration Method with Level Rotation",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kalibrasi-gerakan-delapan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kalibrasi-gerakan-delapan.png",
+   "searchQuery": "Figure-eight calibration magnetometer"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

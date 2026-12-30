@@ -1,0 +1,223 @@
+{
+ "slug": "mengapa-aplikasi-minta-izin-lokasi",
+ "channel": "excode",
+ "title": "Mengapa Aplikasi Meminta Izin Lokasi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Aplikasi cuaca tahu kotamu. Izin lokasi adalah gerbang yang menentukan seberapa banyak posisi ponselmu boleh dibagikan ke aplikasi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LAYANAN MEMANG BUTUH — Cuaca sampai ojek.",
+   "dateLabel": "Alasan sah",
+   "brief": "Aplikasi cuaca butuh kotamu, peta butuh posisimu, dan ojek daring butuh titik jemput yang tepat. Kamera menambahkan koordinat pada foto agar album kenangan tertata menurut tempat. Sebagian izin lokasi memang fungsional, bukan sekadar rasa i",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DUA TINGKAT AKURASI — Pilih seperlunya.",
+   "dateLabel": "Presisi dan perkiraan",
+   "brief": "Android dan iOS kini menawarkan lokasi presisi berupa titik GPS akurat hingga hitungan meter. Ada pula lokasi perkiraan berupa area kasar beberapa kilometer yang cukup untuk cuaca dan berita lokal. Banyak aplikasi tetap berfungsi baik denga",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · HANYA SAAT DIPAKAI — Latar belakang dibatasi.",
+   "dateLabel": "Kontrol waktu",
+   "brief": "Sistem modern membedakan izin saat aplikasi dipakai dan izin selalu di latar belakang. Izin latar belakang yang luas adalah yang paling berisiko karena posisi terus terkirim diam-diam. Indikator sistem kini menunjukkan kapan aplikasi benar-",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TINJAU SECARA BERKALA — Cabut yang tak perlu.",
+   "dateLabel": "Kebiasaan pengguna",
+   "brief": "Daftar aplikasi berizin lokasi dapat ditinjau di pengaturan privasi kapan saja. Cabut akses aplikasi yang tidak lagi terpakai atau hanya butuh perkiraan kota. Perubahan kecil ini memutus banyak aliran data posisi diam-diam dari ponselmu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Izin lokasi adalah keran, bukan saklar.",
+   "dateLabel": "Privasi ponsel",
+   "brief": "Presisi dan waktu akses adalah dua tuas utama yang bisa diatur pengguna. Perkiraan kota cukup untuk banyak layanan sehari-hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Posisimu adalah data yang hidup.",
+   "dateLabel": "Pengaturan privasi",
+   "brief": "Setiap aplikasi berizin lokasi dapat mencatat riwayat pergerakanmu. Kontrol berkala adalah kebersihan digital paling sederhana.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sistem izin Android dan iOS",
+   "caption": "Dua platform yang membagi lokasi menjadi presisi GPS dan perkiraan area kasar untuk aplikasi.",
+   "role": "PRESISI VS PERKIRAAN",
+   "wikiTitle": "Location permission",
+   "sourceUrl": "https://checkbuster.com/en/knowledge-base/manage-location-permission-samsung-internet/",
+   "imageUrl": "https://images.samsung.com/is/image/samsung/assets/test/support/mobile-devices/how-to-activate-my-location-and-change-settings-for-location-permissions/gps-location-app-permissions.png?$ORIGIN_PNG$",
+   "pageTitle": "Manage Location Permission Samsung Internet - Checkbuster",
+   "credit": "checkbuster.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sistem-izin-android-dan-ios",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sistem-izin-android-dan-ios.png",
+   "searchQuery": "Location permission settings"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pengguna ponsel",
+   "caption": "Pemilik keputusan yang menentukan seberapa akurat lokasi boleh dibagikan.",
+   "role": "KEPUTUSAN PENGGUNA",
+   "wikiTitle": "Mobile app",
+   "sourceUrl": "https://www.youtube.com/watch?v=kRus5GcrNWY",
+   "imageUrl": "https://i.ytimg.com/vi/kRus5GcrNWY/maxresdefault.jpg",
+   "pageTitle": "How To Change Default App Settings in Android - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengguna-ponsel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengguna-ponsel.jpg",
+   "searchQuery": "Mobile app settings"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pengaturan ponsel",
+   "caption": "Tempat izin lokasi tiap aplikasi dapat ditinjau dan dicabut kapan saja.",
+   "role": null,
+   "wikiTitle": "Settings privacy",
+   "sourceUrl": "https://www.aura.com/learn/privacy-settings-on-iphone",
+   "imageUrl": "https://cdn.prod.website-files.com/607724b2ae76e535db9552ff/65ef8ad68a5242145f217f97_iOS%20privacy%20and%20security%20settings.webp",
+   "pageTitle": "How To Properly Set Up Your Privacy Settings on iPhones",
+   "credit": "www.aura.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengaturan-ponsel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengaturan-ponsel.webp",
+   "searchQuery": "Settings privacy settings"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Panel izin per aplikasi",
+   "caption": "Daftar aplikasi yang memiliki akses lokasi pada pengaturan privasi ponsel.",
+   "role": null,
+   "wikiTitle": "App permissions settings",
+   "sourceUrl": "https://www.airdroid.com/mdm/samsung-app-permissions/",
+   "imageUrl": "https://images.airdroid.com/2023/09/change-app-permission-3.png",
+   "pageTitle": "Tutorials How to Manage App Permission Settings on Android",
+   "credit": "www.airdroid.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/panel-izin-per-aplikasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/panel-izin-per-aplikasi.png",
+   "searchQuery": "App permissions settings settings"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

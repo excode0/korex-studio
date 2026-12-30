@@ -1,0 +1,223 @@
+{
+ "slug": "smtp-email-perjalanan",
+ "channel": "excode",
+ "title": "SMTP — Suratmu Melompat dari Server ke Server",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan. Ia diserahkan ke server suratmu, yang bertanya DNS menemukan server penerima, lalu meneruskannya dari server ke server — seperti surat pos yang berganti tangan di tia",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SURAT TIDAK TERBANG LANGSUNG — Berhenti di tiap kota.",
+   "dateLabel": "Store-and-forward",
+   "brief": "Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima. Server itu lalu meneruskannya ke server penerima tujuan. Setiap lompatan dicatat sidik waktunya di header pesan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DNS MENUNJUKKAN KANTOR POS TUJUAN — Peta server surat domain.",
+   "dateLabel": "Catatan MX",
+   "brief": "Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan? Jawabannya adalah catatan MX yang menunjuk hostname server penerima. Tanpa catatan itu, suratmu tidak tahu kantor pos mana yang harus dituju.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DITERIMA BARU DIBACA — SMTP hanya mengantar.",
+   "dateLabel": "IMAP/POP3",
+   "brief": "Setelah tiba, pesan disimpan di mailbox server penerima. Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman. SMTP adalah truk posnya; mailbox adalah laci rumahnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · 1982 DISTANDARKAN — Bahasa surat yang awet.",
+   "dateLabel": "RFC 821 lalu 5321",
+   "brief": "SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini. Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama bentuknya. Surat digital tertua yang kita pakai setiap hari itu berumur empat de",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Email adalah surat berantai yang sopan.",
+   "dateLabel": "Protokol Email",
+   "brief": "Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS. SMTP yang berumur 1982 itu masih mengantar suratmu hari ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Submission kini terpisah rapi.",
+   "dateLabel": "Email Modern",
+   "brief": "Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi. Truk posnya kini memakai gerbang terpisah untuk warga.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server SMTP",
+   "caption": "Perantara yang menerima, meneruskan, dan menyimpan email antarserver.",
+   "role": "STORE-AND-FORWARD",
+   "wikiTitle": "Simple Mail Transfer Protocol",
+   "sourceUrl": "https://www.educba.com/simple-mail-transfer-protocol/",
+   "imageUrl": "https://cdn.educba.com/academy/wp-content/uploads/2019/09/Simple-Mail-Transfer-Protocol-1.1.png",
+   "pageTitle": "Simple Mail Transfer Protocol Learn How does the SMTP Work?",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-smtp",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-smtp.png",
+   "searchQuery": "Simple Mail Transfer Protocol protocol"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Catatan MX",
+   "caption": "Catatan DNS yang menunjukkan server surat resmi sebuah domain.",
+   "role": "DNS MX",
+   "wikiTitle": "MX record",
+   "sourceUrl": "https://www.nu11secur1ty.com/2016/10/mx-record.html?showComment=1614081184215",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVya12R4RDv2l5wyBLI3JjdueDqhqqFPqSTVTSuSUZkX52wfqIBL0x2DVu-Az-1AGuEP_y_tyzT0zSJe3Fwom0QCxZW7uxrJHqFmPZiWaZ9xGn9HeZRVaKRfeew1FffL_dCWsmj_BpO94/s1600/ispmail-jessie-bigpicture-mx.png",
+   "pageTitle": "MX record",
+   "credit": "www.nu11secur1ty.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/catatan-mx",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/catatan-mx.png",
+   "searchQuery": "MX record protocol"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Mailbox server penerima",
+   "caption": "Tempat pesan singgah dan menunggu dibaca pemiliknya.",
+   "role": null,
+   "wikiTitle": "Simple Mail Transfer Protocol",
+   "sourceUrl": "https://www.educba.com/smtp-protocol/",
+   "imageUrl": "https://cdn.educba.com/academy/wp-content/uploads/2019/07/smtp-protocol.png",
+   "pageTitle": "SMTP Protocol Three Phases Used In Simple Mail Transfer Protocol",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mailbox-server-penerima",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mailbox-server-penerima.png",
+   "searchQuery": "Simple Mail Transfer Protocol protocol"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Koneksi port 25/587",
+   "caption": "Gerbang standar pengiriman surat antar-server dan dari klien.",
+   "role": null,
+   "wikiTitle": "Simple Mail Transfer Protocol",
+   "sourceUrl": "https://www.educba.com/simple-mail-transfer-protocol/",
+   "imageUrl": "https://cdn.educba.com/academy/wp-content/uploads/2019/09/Simple-Mail-Transfer-Protocol.png",
+   "pageTitle": "Simple Mail Transfer Protocol Learn How does the SMTP Work?",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/koneksi-port-25-587",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/koneksi-port-25-587.png",
+   "searchQuery": "Simple Mail Transfer Protocol protocol"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

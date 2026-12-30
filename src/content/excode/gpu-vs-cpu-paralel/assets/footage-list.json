@@ -1,0 +1,220 @@
+{
+ "slug": "gpu-vs-cpu-paralel",
+ "channel": "excode",
+ "title": "GPU vs CPU — Seribu Kaki di Satu Kepala",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "CPU itu pelari cepat dengan sedikit kaki yang sangat kuat. GPU sebaliknya: ribuan tangan kecil yang masing-masing sederhana, tapi mengerjakan jutaan tugas gambar sekaligus. Itulah sebabnya kartu grafis yang sama kini juga melatih kecerdasan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SEDIKIT KAKI, SANGAT KUAT — Untuk keputusan bercabang.",
+   "dateLabel": "CPU inti cepat",
+   "brief": "CPU punya sedikit inti yang sangat cepat dan cerdas menghadapi cabang logika. Ia unggul menjalankan sistem operasi dan program dengan langkah tak terduga. Satu pelari cepat ini tidak pernah tergantikan posisinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RIBUAN TANGAN KECIL — Jutaan piksel sekaligus.",
+   "dateLabel": "GPU paralel massal",
+   "brief": "Setiap piksel di layarmu adalah tugas kecil yang bisa dikerjakan tetangganya. GPU membagi pekerjaan itu ke ribuan inti sederhana yang bekerja serentak. Hasilnya gambar bergerak mulus yang tidak sanggup ditarik satu inti pun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DARI GAMBAR KE AI — Kelerengnya berputar.",
+   "dateLabel": "CUDA 2007",
+   "brief": "Pada 2007 CUDA membuka GPU untuk komputasi non-grafis. Para peneliti menyadari operasi matriks AI sangat cocok untuk ribuan inti itu. Kartu gambar pun menjadi mesin latih kecerdasan buatan dunia.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN SATU LAWAN SATU — Tim, bukan duel.",
+   "dateLabel": "Dua spesialis",
+   "brief": "Komputer modern membagi pekerjaan: CPU memimpin dan memutuskan, GPU mengerjakan hitungan masal. Menghapus salah satu akan melumpuhkan separuh kemampuannya. Mereka adalah duo, bukan rival.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pelari cepat dan tentara semut.",
+   "dateLabel": "Komputasi Modern",
+   "brief": "CPU menangani logika kompleks, GPU menangani paralel massal. AI modern hidup di atas pundak ribuan tangan kecil GPU.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — GPU jadi komoditas strategis.",
+   "dateLabel": "Industri AI",
+   "brief": "Permintaan GPU untuk AI melampaui pasar game dan membentuk geopolitik chip. Ribuan tangan kecil itu kini menentukan kurikulum riset dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "GPU",
+   "caption": "Prosesor paralel ribuan inti untuk grafis dan komputasi massal.",
+   "role": "RIBUAN INTI",
+   "wikiTitle": "Graphics processing unit",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Graphics_processing_unit",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/gpu",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "CUDA",
+   "caption": "Platform komputasi paralel Nvidia sejak 2007 yang membuka GPU untuk AI.",
+   "role": "2007",
+   "wikiTitle": "CUDA",
+   "sourceUrl": "https://novita.hashnode.dev/cuda-12-optimizing-performance-for-gpu-computing",
+   "imageUrl": "https://cdn.hashnode.com/res/hashnode/image/upload/v1719913956092/032e45ab-730a-4e87-a1e0-38d7df829286.png",
+   "pageTitle": "CUDA 12: Optimizing Performance for GPU Computing",
+   "credit": "novita.hashnode.dev",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cuda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cuda.png",
+   "searchQuery": "CUDA"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Slot PCIe kartu grafis",
+   "caption": "Rumah GPU yang berdampingan dengan CPU di motherboard.",
+   "role": null,
+   "wikiTitle": "Graphics processing unit",
+   "sourceUrl": "https://letstechiteasy.com/blog/graphics-processing-unit/",
+   "imageUrl": "https://letstechiteasy.com/wp-content/uploads/2021/10/Screenshot-13.png",
+   "pageTitle": "Graphics Processing Unit - Let's Tech It Easy",
+   "credit": "letstechiteasy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/slot-pcie-kartu-grafis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/slot-pcie-kartu-grafis.png",
+   "searchQuery": "Graphics processing unit graphics"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Operasi matriks AI",
+   "caption": "Jenis hitung yang membuat GPU jauh unggul untuk pelatihan deep learning.",
+   "role": null,
+   "wikiTitle": "Graphics processing unit",
+   "sourceUrl": "https://www.testingdocs.com/graphics-processing-unit-gpu/",
+   "imageUrl": "https://www.testingdocs.com/wp-content/uploads/Graphics-Processing-Unit.png",
+   "pageTitle": "Graphics Processing Unit ( GPU ) TestingDocs",
+   "credit": "www.testingdocs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/operasi-matriks-ai",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/operasi-matriks-ai.png",
+   "searchQuery": "Graphics processing unit graphics"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

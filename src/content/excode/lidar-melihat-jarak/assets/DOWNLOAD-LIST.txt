@@ -1,0 +1,59 @@
+DOWNLOAD LIST — lidar-melihat-jarak (channel excode)
+Judul: LiDAR — Mengukur Dunia dengan Denyut Cahaya
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Lidar, Point cloud, LiDAR
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: LiDAR tidak benar-benar ‘melihat’. Ia menembakkan denyut laser, mengukur berapa lama denyut itu pulang, dan dari waktu tempuh itu menghitung
+     Isi narasi:  LiDAR — Mengukur Dunia dengan Denyut Cahaya
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Jarak adalah waktu tempuh.
+     Isi narasi:  LiDAR menembakkan pulsa laser singkat ke arah yang ditargetkan. Cahaya pulsa memantul dari objek dan kembali ke detektor. Waktu pulang-pergi itu dikali setengah
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Awan alih-alih foto.
+     Isi narasi:  Ribuan sampai jutaan denyut per detik menyambar ke berbagai arah. Tiap denyut menghasilkan satu titik berkoordinat tiga dimensi. Bersama-sama mereka membentuk a
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Menembus sela kanopi hutan.
+     Isi narasi:  Pesawat membawa LiDAR memindai medan dari udara dengan denyut ke bawah. Di hutan lebat, sebagian pulsa menyusup celah pohon hingga ke tanah. Arkeolog menemukan 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Melihat tanpa lampu pun bisa.
+     Isi narasi:  Mobil otonom memakai LiDAR memetakan jalan, pejalan, dan kendaraan sekitar dalam milidetik. Data jaraknya melengkapi kamera yang bergantung pada cahaya dan warn
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Peta dari gema, bukan dari gambar.
+     Isi narasi:  Waktu tempuh pulsa laser menjadi jarak; jutaan titik menjadi dunia tiga dimensi. LiDAR mengukur dengan cahaya apa yang kamera hanya bisa tebak.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Makin kecil masuk ponsel.
+     Isi narasi:  LiDAR mini kini tertanam di ponsel dan tablet kelas atas untuk fokus dan pengukuran. Pengukur cahaya itu berpindah dari pesawat survei ke sakumu.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

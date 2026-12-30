@@ -1,0 +1,79 @@
+{
+ "slug": "timbangan-digital-loadcell",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Logam melengkung membaca beratmu. Strain gauge timbangan digital mengubah lengkungan mikro menjadi angka kilogram di lay...\"",
+   "expectedFile": "footage/timbangan-digital-loadcell/prolog.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LOGAM MELENGKUNG TAK TERLIHAT — Mikron di bawah beban.",
+   "description": "Footage bab: Mikron di bawah beban. (Load cell elastis). Narasi: Load cell timbangan digital adalah balok logam khusus yang dirancang melengkung secara elastis sangat kecil oleh beban di atasnya. Kelengkungan mikroskopisnya j...",
+   "expectedFile": "footage/timbangan-digital-loadcell/bab-1.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KAWAT MENEMPEL MEREGANG — Resistansi berubah.",
+   "description": "Footage bab: Resistansi berubah. (Strain gauge permukaan). Narasi: Di permukaan load cell ditempelkan strain gauge berupa kawat resistif ultra tipis yang ikut meregang mengikuti kelengkungan logamnya. Perenggangan kawat itu men...",
+   "expectedFile": "footage/timbangan-digital-loadcell/bab-2.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JEMBATAN MENGUBAH MIKRO JADI ANGKA — Gram demi gram terbaca.",
+   "description": "Footage bab: Gram demi gram terbaca. (Wheatstone presisi). Narasi: Sirkuit jembatan Wheatstone mengukur perubahan resistansi strain gauge yang sangat kecil itu dengan presisi elektronik yang tinggi. Perubahan mikro itu diubah s...",
+   "expectedFile": "footage/timbangan-digital-loadcell/bab-3.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KALIBRASI MENJAGA KEJUJURAN — Nol dan rentang dijaga.",
+   "description": "Footage bab: Nol dan rentang dijaga. (Anak timbang standar). Narasi: Produsen mengkalibrasi load cell dan sirkuit timbangan digitalnya dengan anak timbang standar pabrik sebelum dijual ke pasaran. Pengguna yang menaruh timbangan ...",
+   "expectedFile": "footage/timbangan-digital-loadcell/bab-4.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lengkungan mikro menjadi angka gram.",
+   "description": "Footage penutup jawaban: Load cell timbangan melengkung elastis mikroskopis oleh beban dan strain gauge di permukaannya mengubah regangan itu menjadi perubahan resis...",
+   "expectedFile": "footage/timbangan-digital-loadcell/vonis.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Logam yang membaca berat tanpa jarum.",
+   "description": "Footage sesudahnya: Timbangan digital tidak memiliki pegas atau jarum mekanis sama sekali di dalam tubuhnya yang datar itu. Kelengkungan logam tak terlihatnya a...",
+   "expectedFile": "footage/timbangan-digital-loadcell/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/timbangan-digital-loadcell/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

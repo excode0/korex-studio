@@ -1,0 +1,79 @@
+{
+ "slug": "touchpad-kapasitif",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jarimu menggerakkan kursor tanpa klik fisiknya. Grid kapasitif touchpad laptopmu mendeteksi jarimu menggeser gestur mult...\"",
+   "expectedFile": "footage/touchpad-kapasitif/prolog.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GRID ELEKTRODA DI BAWAH PERMUKAAN — Plastik halus di atasnya.",
+   "description": "Footage bab: Plastik halus di atasnya. (Sensor kapasitif laptop). Narasi: Di bawah permukaan plastik touchpad laptop yang halus terdapat grid elektroda logam mikroskopis yang tersusun rapat berjajar di seluruh areanya. Permukaan plast...",
+   "expectedFile": "footage/touchpad-kapasitif/bab-1.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JARI MENGUBAH KAPASITANSI — Medan listrik terganggu.",
+   "description": "Footage bab: Medan listrik terganggu. (Konduktif tubuh manusia). Narasi: Tubuh manusia adalah konduktor listrik yang mengubah kapasitansi lokal grid elektroda touchpad setiap kali jarinya menyentuh permukaannya dari atas. Perubahan k...",
+   "expectedFile": "footage/touchpad-kapasitif/bab-2.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU JARI MENGGERAKKAN KURSOR — Titik demi titik diikuti.",
+   "description": "Footage bab: Titik demi titik diikuti. (Geser sederhana penggunanya). Narasi: Menggeser satu jari melintasi permukaan touchpad laptop menggerakkan kursor di layar mengikuti gerakan jarinya itu secara presisi. Sirkuit kapasitif melacak per...",
+   "expectedFile": "footage/touchpad-kapasitif/bab-3.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUA JARI GESTUR CANGGIH — Multi-sentuh dikenali.",
+   "description": "Footage bab: Multi-sentuh dikenali. (Cubit dan gulir bersamaan). Narasi: Mengenali dua jari sekaligus touchpad kapasitif laptop menjalankan gestur multi-sentuh seperti gulir dua jari dan cubit memperbesar gambar penggunanya. Sirkuitn...",
+   "expectedFile": "footage/touchpad-kapasitif/bab-4.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kapasitansi jarimu menjadi gerakan kursor.",
+   "description": "Footage penutup jawaban: Grid elektroda touchpad laptop mendeteksi perubahan kapasitansi lokal oleh jari konduktif penggunanya melacak posisinya menggerakkan kursor ...",
+   "expectedFile": "footage/touchpad-kapasitif/vonis.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jari yang menggerakkan layar tanpa menyentuhnya.",
+   "description": "Footage sesudahnya: Touchpad laptop adalah grid listrik tersembunyi yang membaca jarimu dari perubahan kapasitansi di bawah permukaan plastik halusnya itu. Seti...",
+   "expectedFile": "footage/touchpad-kapasitif/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/touchpad-kapasitif/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

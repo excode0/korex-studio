@@ -1,0 +1,78 @@
+{
+ "slug": "golden-state-killer",
+ "version": "footage-1.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri lalu menaruhnya di expectedFile dan menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik atau rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI peristiwa yang dibahas pada slot ini — bukan stok generik, bukan rekonstruksi.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 akan di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis seperti expectedFile (huruf kecil, .mp4).",
+  "Suara asli footage dibisukan di render (VO adalah audio utama) — ubah di src/remotion/premium/primitives.tsx bila perlu."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — pembuka",
+   "description": "Footage asli pembuka untuk hook: \"Selama 44 tahun California diburu bayangan berbalaclava. Pelakunya adalah mantan polisi. Ia ditangkap bukan ol…\"",
+   "expectedFile": "footage/golden-state-killer/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SERANGAN PERTAMA — 18 Juni 1976",
+   "description": "Footage asli peristiwa bab ini: Sacramento dalam ketakutan. (18 Juni 1976). Narasi: 18 Juni 1976, perempuan Sacramento mulai diserang pemerkosa bertopeng ski di rumahnya sendiri. Ia dikenal sebagai East Area Rapist — menelep…",
+   "expectedFile": "footage/golden-state-killer/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JADI PEMBUNUH — 1979 – 1986",
+   "description": "Footage asli peristiwa bab ini: Original Night Stalker. (1979 – 1986). Narasi: 1979–1986 kejahatan berubah: pasangan dibunuh di rumahnya — Goleta, Ventura, Orange County. Modus memakai balaclava, sepatu besar, dan ranse…",
+   "expectedFile": "footage/golden-state-killer/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DINGIN 32 TAHUN — 1986 – 2018",
+   "description": "Footage asli peristiwa bab ini: Kasus membeku. (1986 – 2018). Narasi: 1986 kejahatan berhenti tiba-tiba. Kasus menjadi ‘dingin’ selama 32 tahun. DeAngelo hidup sebagai pensiunan mekanik truk di Citrus Heights. …",
+   "expectedFile": "footage/golden-state-killer/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DNA KELUARGA — 24 April 2018",
+   "description": "Footage asli peristiwa bab ini: Kerabat jauh menyerahkan nama. (24 April 2018). Narasi: Penyidik mengunggah DNA TKP ke basis data genealogi publik GEDmatch. Cocokan kerabat jauh membuka silsilah keluarga — mengarah ke satu pohon…",
+   "expectedFile": "footage/golden-state-killer/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · MENGAKU — Juni 2020",
+   "description": "Footage asli peristiwa bab ini: 11 seumur hidup. (Juni 2020). Narasi: DeAngelo mengaku bersalah atas 13 pembunuhan dalam plea 2020. Hakim menjatuhkan 11 seumur hidup berturut-turut di California tanpa parole (p…",
+   "expectedFile": "footage/golden-state-killer/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "PUTUSAN — ",
+   "description": "Footage asli persidangan/putusan: 11 seumur hidup tanpa parole.",
+   "expectedFile": "footage/golden-state-killer/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — ",
+   "description": "Footage asli sesudahnya: DNA tidak lupa.",
+   "expectedFile": "footage/golden-state-killer/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

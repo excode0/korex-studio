@@ -1,0 +1,79 @@
+{
+ "slug": "fungsi-hash-satu-arah",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dari satu huruf sampai novel, hash selalu menghasilkan sidik jari tetap. Ubah satu bit saja pada input, sidik jarinya be...\"",
+   "expectedFile": "footage/fungsi-hash-satu-arah/prolog.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · APAPUN MASUK, TETAP PENDEK KELUAR — Novel dan huruf sama panjang.",
+   "description": "Footage bab: Novel dan huruf sama panjang. (Ukuran tetap). Narasi: Masukkan satu karakter atau seluruh novel ke SHA-256. Keluaran keduanya tetap 256 bit — tepatnya 64 karakter heksadesimal. Sidik jari digital itu ukurannya tida...",
+   "expectedFile": "footage/fungsi-hash-satu-arah/bab-1.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UBAH SATU BIT, BERUBAH TOTAL — Efek salju kriptografis.",
+   "description": "Footage bab: Efek salju kriptografis. (Avalanche effect). Narasi: Ubah satu huruf pada data dan sidik jarinya berubah hampir seluruhnya. Tidak ada jejak kemiripan yang tersisa untuk ditebak. Karakteristik inilah yang membuat h...",
+   "expectedFile": "footage/fungsi-hash-satu-arah/bab-2.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MUDAH MAJU, MUSTAHIL MUNDUR — Sidik jari tanpa jari.",
+   "description": "Footage bab: Sidik jari tanpa jari. (Satu arah komputasi). Narasi: Menghitung hash dari data adalah operasi cepat. Mencari data asal dari hash-nya adalah pekerjaan komputasi raksasa. Asimetri itulah inti keamanan yang dibangun ...",
+   "expectedFile": "footage/fungsi-hash-satu-arah/bab-3.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DI MANA-MANA TANPA TERLIHAT — Di balik layar verifikasi.",
+   "description": "Footage bab: Di balik layar verifikasi. (Integritas dan kata sandi). Narasi: Pengunduhan memeriksa hash untuk memastikan file utuh dan asli. Sistem menyimpan hash kata sandi, bukan kata sandi itu sendiri. Blockchain merantai blok-bloknya...",
+   "expectedFile": "footage/fungsi-hash-satu-arah/bab-4.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sidik jari yang tidak bisa dibuat jarinya.",
+   "description": "Footage penutup jawaban: Hash mengubah apa pun menjadi sidik tetap 256 bit yang sensitif total dan satu arah. Integritas digital modern bertumpu pada ketidakmampuan ...",
+   "expectedFile": "footage/fungsi-hash-satu-arah/vonis.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Algoritma lama diteliti terus.",
+   "description": "Footage sesudahnya: SHA-1 yang lebih tua perlahan ditinggalkan karena kelemahannya ditemukan. Sidik jari digital pun punya masa pensiun....",
+   "expectedFile": "footage/fungsi-hash-satu-arah/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/fungsi-hash-satu-arah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

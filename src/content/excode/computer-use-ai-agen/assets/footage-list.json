@@ -1,0 +1,220 @@
+{
+ "slug": "computer-use-ai-agen",
+ "channel": "excode",
+ "title": "Computer Use — AI yang Menggerakkan Komputernya Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "AI kini mengklik sendiri. Computer-use Anthropic diluncurkan Maret 2026 dengan 78 juta tayangan — model bekerja di aplikasi dan browser seperti manusia.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 23 MARET 2026 — Dari chat ke aksi.",
+   "dateLabel": "Anthropic meluncurkan",
+   "brief": "Anthropic meluncurkan computer use untuk Claude pada 23 Maret 2026. Model kini dapat bekerja mengoperasikan aplikasi dan browser pengguna. Posting peluncurannya tercatat sekitar 78 juta tayangan dalam direktori 2026.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MENGERJAKAN, BUKAN MENJAWAB — Klik dan ketik sendiri.",
+   "dateLabel": "Tugas multi-langkah",
+   "brief": "Agen computer-use membuka aplikasi, menavigasi halaman, dan mengetik isian formulir. Ia menyelesaikan tugas multi-langkah secara visual seperti operator manusia. Hasilnya bukan teks jawaban, melainkan pekerjaan yang sudah selesai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · IZIN ADALAH REMOTE CONTROL — Tombol berhenti ada di manusia.",
+   "dateLabel": "Persetujuan pengguna",
+   "brief": "Computer use berjalan dengan izin dan batasan yang ditetapkan pengguna. Aksi berisiko tetap memerlukan konfirmasi sebelum dieksekusi agen. Remote control manusia itulah yang membedakannya dari otonomi liar.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ANTARMUKA ADALAH PROGRAMNYA — Layar menjadi API baru.",
+   "dateLabel": "GUI sebagai kendali",
+   "brief": "Agen ini memperlakukan antarmuka grafis itu sendiri sebagai cara mengendalikan aplikasi. Tidak perlu API khusus — klik dan ketikan manusialah bahasanya. Komputer lama pun menjadi dapat diatur agen tanpa ditulis ulang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — AI yang mengklik untukmu.",
+   "dateLabel": "Agen AI 2026",
+   "brief": "Computer use Anthropic mengubah model dari penjawab menjadi operator aplikasi pada Maret 2026. Izin pengguna tetap menjadi remote control atas setiap aksinya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — GUI menjadi bahasa agen.",
+   "dateLabel": "Antarmuka AI",
+   "brief": "Agen masa depan akan dinilai dari pekerjaan selesai di layar, bukan jawaban teksnya. Antarmuka yang dirancang untuk manusia kini juga dibaca mesin.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Computer use (Anthropic)",
+   "caption": "Kemampuan agen Claude mengoperasikan komputer pada Maret 2026.",
+   "role": "23 MAR 2026",
+   "wikiTitle": "Computer use",
+   "sourceUrl": "https://classnotes.ng/lesson/computer-jss1/?amp=1",
+   "imageUrl": "https://classnotes.ng/wp-content/uploads/2020/04/uses-of-computer-in-our-daily-life-new-copy-1024x493.jpg",
+   "pageTitle": "computer: the uses and application of computer. ICT.",
+   "credit": "classnotes.ng",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/computer-use-anthropic",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/computer-use-anthropic.jpg",
+   "searchQuery": "Computer use computer"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Direktori peluncuran 2026",
+   "caption": "Indikator popularitas peluncuran computer use dengan 78 juta tayangan.",
+   "role": "78 JT TAYANGAN",
+   "wikiTitle": "Doomers AI",
+   "sourceUrl": "https://uk.pinterest.com/pin/doomer--592434526005959431/",
+   "imageUrl": "https://i.pinimg.com/originals/fe/80/fa/fe80fa9c437f65b4346be021fa308894.jpg",
+   "pageTitle": "Doomer Wojak banner, Wojak on computer, Task force doomer",
+   "credit": "uk.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/direktori-peluncuran-2026",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/direktori-peluncuran-2026.jpg",
+   "searchQuery": "Doomers AI computer"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Aplikasi dan browser pengguna",
+   "caption": "Antarmuka tempat agen computer-use bekerja dan mengklik sendiri.",
+   "role": null,
+   "wikiTitle": "Computer use",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Computer_use",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/aplikasi-dan-browser-pengguna",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "78 juta tayangan peluncuran",
+   "caption": "Angka tayangan posting computer use Anthropic pada direktori Doomers AI 2026.",
+   "role": null,
+   "wikiTitle": "Computer use agent",
+   "sourceUrl": "https://www.labellerr.com/blog/computer-use-agent-guide-to-functionality-benefits/amp/",
+   "imageUrl": "https://www.labellerr.com/blog/content/images/2025/03/computer-using-agent.webp",
+   "pageTitle": "Computer Use Agent: Everything You Need to Know About It",
+   "credit": "www.labellerr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/78-juta-tayangan-peluncuran",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/78-juta-tayangan-peluncuran.webp",
+   "searchQuery": "Computer use agent computer"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

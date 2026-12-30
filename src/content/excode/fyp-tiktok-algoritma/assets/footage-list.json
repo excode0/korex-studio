@@ -1,0 +1,228 @@
+{
+ "slug": "fyp-tiktok-algoritma",
+ "channel": "excode",
+ "title": "FYP TikTok — Cara Mesin Menebak Seleramu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dua detik. Itulah waktu jempolmu untuk memberi tahu TikTok: bukan ini. Menonton sampai selesai, membagikan, melewatkan dalam 2 detik — semua sinyal kecil itu dibaca sistem dan disusun menjadi For You Page-mu. Seberapa cepat ia mengenalimu d",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JEMPOLMU BUKAN NOI — Melewat pun bicara.",
+   "dateLabel": "Tonton selesai adalah sinyal",
+   "brief": "Menonton sampai selesai memberi sinyal kuat bahwa konten itu cocok. Melewatkan dalam dua detik juga sinyal — tapi sinyal penolakan. Sistem membaca setiap gerakan jempolmu sebagai kosakata selera.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SELERA KAMU DIPELAJARI CEPAT — Akun baru pun langsung diarahkan.",
+   "dateLabel": "Cold start singkat",
+   "brief": "Video pertama yang kamu tonton habis membentuk tebakan awal sistem. Eksperimen akun baru menunjukkan preferensi terbentuk hanya dalam belasan interaksi. Mesinnya tidak menunggu lama untuk mulai menebak dirimu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "For You Page",
+    "title": "File:At what point would you assume you had consent?.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/At_what_point_would_you_assume_you_had_consent%3F.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KREATOR KECIL PUNYA KESEMPATAN — Tes audiens kecil dulu.",
+   "dateLabel": "Konten baru diuji",
+   "brief": "Video baru diuji ke audiens kecil yang modelnya mengira akan cocok. Jika sinyalnya kuat, distribusinya diperluas bertahap. Viral bukan sulap — ia adalah hasil ujian bertahap yang lolos.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BOBOTNYA TERSEMBUNYI — Rahasia perusahaan.",
+   "dateLabel": "Model internal",
+   "brief": "Sinyal mana yang paling berat tidak pernah diumumkan presisi. Penjelasan resmi hanya menyebut kategori-kategorinya. FYP adalah kotak hitam yang transparan kategori, gelap bobot.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jempolmu adalah kurikulumnya.",
+   "dateLabel": "Sistem Rekomendasi",
+   "brief": "Selesai menonton, berbagi, dan melewatkan adalah kosakata yang dibaca FYP. Mesin itu tidak tahu siapa kamu — ia hanya sangat baik menebak dari sinyalmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Platform lain meniru pola yang sama.",
+   "dateLabel": "Media Sosial",
+   "brief": "Umpan video vertikal pendek kini menjadi standar industri. Mesin penebak selera itu adalah salah satu sistem paling berpengaruh di dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "For You Page",
+   "caption": "Umpan rekomendasi personal TikTok yang disusun dari sinyal interaksi.",
+   "role": "PERSONAL",
+   "wikiTitle": "TikTok",
+   "sourceUrl": "https://newsroom.tiktok.com/tiktok-glossary-part-2?lang=en-GB",
+   "imageUrl": "https://sf-tk-sg.ibytedtos.com/obj/tiktok-web-sg/tt-sg-article-cover-addc5c12527fc885dbd2b4c2f416e1d4.png",
+   "pageTitle": "TikTok Glossary Part 2 - Newsroom TikTok",
+   "credit": "newsroom.tiktok.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/for-you-page",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/for-you-page.png",
+   "searchQuery": "TikTok"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sinyal tontonan",
+   "caption": "Data seperti selesai menonton, melewatkan, suka, dan berbagi yang dibaca sistem.",
+   "role": "SINYAL",
+   "wikiTitle": "TikTok",
+   "sourceUrl": "https://ru.pinterest.com/pin/995788167625345004/",
+   "imageUrl": "https://i.pinimg.com/originals/1f/eb/a0/1feba0caa1a0d24bac1579358bfd1bd9.jpg",
+   "pageTitle": "How TikTok Became the Entertainment Industryâs Most Unpredictable Trendsetter How to get rid of tiktok from your phone, How to c",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sinyal-tontonan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sinyal-tontonan.jpg",
+   "searchQuery": "TikTok"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Umpan For You",
+   "caption": "Layar tempat mesin rekomendasi menayangkan tebakannya.",
+   "role": null,
+   "wikiTitle": "For You Page",
+   "sourceUrl": "https://neilpatel.com/blog/tiktok-fyp/?ref=hackernoon.com",
+   "imageUrl": "https://neilpatel.com/wp-content/uploads/2022/08/to-get-your-TikTok-on-the-fyp-8.png",
+   "pageTitle": "How to Get on TikTok's For You Page (FYP) - Neil Patel",
+   "credit": "neilpatel.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/umpan-for-you",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/umpan-for-you.png",
+   "searchQuery": "For You Page tiktok"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Eksperimen penonton baru",
+   "caption": "Akun baru yang cepat terbentuk seleranya dari interaksi awal pengguna.",
+   "role": null,
+   "wikiTitle": "TikTok",
+   "sourceUrl": "https://en.wikipedia.org/wiki/TikTok",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/eksperimen-penonton-baru",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

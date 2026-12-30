@@ -1,0 +1,79 @@
+{
+ "slug": "wifi-gelombang-router",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Router di sudut ruangan terus-menerus meneriakkan data ke udara dengan gelombang radio. Laptop dan ponselmu menangkap te...\"",
+   "expectedFile": "footage/wifi-gelombang-router/prolog.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · UDARA SEBAGAI KABEL — Medium tak terlihat.",
+   "description": "Footage bab: Medium tak terlihat. (Gelombang radio). Narasi: Router mengubah data menjadi gelombang radio dan memancarkannya ke ruangan. Antena ponsel menangkap gelombang itu dan mengubahnya kembali menjadi bit. Udara di ...",
+   "expectedFile": "footage/wifi-gelombang-router/bab-1.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GILIRAN BERBICARA — Mencegah tabrakan.",
+   "description": "Footage bab: Mencegah tabrakan. (CSMA/CA). Narasi: Semua perangkat berbagi kanal radio yang sama. Mereka mendengarkan dulu, lalu berbicara bergiliran agar tidak bertabrakan. WiFi adalah percakapan sopan dalam sa...",
+   "expectedFile": "footage/wifi-gelombang-router/bab-2.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 1997 STANDAR LAHIR — Awal WiFi publik.",
+   "description": "Footage bab: Awal WiFi publik. (IEEE 802.11). Narasi: Keluarga standar 802.11 pertama terbit pada 1997. Kecepatan awalnya hanya sekitar 2 Mbps — terasa ajaib saat itu. Generasi berikutnya melipatgandakannya berulan...",
+   "expectedFile": "footage/wifi-gelombang-router/bab-3.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · FREKUENSI BARU 6 GHZ — Lahan lebih lapang.",
+   "description": "Footage bab: Lahan lebih lapang. (Wi-Fi 6E). Narasi: Pita 2,4 dan 5 GHz makin padat di kota-kota besar. Kini sebagian perangkat memakai pita 6 GHz yang lebih lapang. Sama seperti tol baru di udara untuk lalu linta...",
+   "expectedFile": "footage/wifi-gelombang-router/bab-4.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kabel yang tak terlihat.",
+   "description": "Footage penutup jawaban: Router dan perangkat bergiliran berbicara lewat gelombang radio standar 802.11. Udara ruanganmu adalah jaringan — hanya saja mediumnya tak t...",
+   "expectedFile": "footage/wifi-gelombang-router/vonis.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Generasi terus naik.",
+   "description": "Footage sesudahnya: Wi-Fi 7 dan seterusnya memperluas kanal dan efisiensi spektral. Teriakan router itu kini membawa gigabit tanpa kabel satu pun....",
+   "expectedFile": "footage/wifi-gelombang-router/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/wifi-gelombang-router/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

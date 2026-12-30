@@ -1,0 +1,223 @@
+{
+ "slug": "compiler-bahasa-mesin",
+ "channel": "excode",
+ "title": "Compiler — Penerjemah dari Bahasamu ke Bahasa Mesin",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "CPU tidak paham Python atau Java. Ia hanya paham instruksi mesin dalam angka biner. Compilerlah penerjemahnya: ia membaca kode manusia, memahami struktur kalimatnya, mengoptimalkannya, lalu menulisnya ulang sebagai instruksi mesin yang siap",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · CPU TIDAK PAHAM BAHASAMU — Angka biner untuk sakelar.",
+   "dateLabel": "Bahasa mesin saja",
+   "brief": "Prosesor hanya menjalankan instruksi dalam kode mesin biner. Kode Python atau C adalah bahasa manusia yang jauh lebih tinggi tingkatannya. Di tengahnya berdiri compiler sebagai penerjemah resmi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DARI KALIMAT KE POHON — Makna sebelum mesin.",
+   "dateLabel": "Parsing dan IR",
+   "brief": "Compiler mengurai teks sumber menjadi token dan pohon sintaks yang bermakna. Pohon abstrak itu diubah menjadi intermediate representation yang netral. Baru dari bentuk netral inilah instruksi mesin yang optimal ditulis.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 1957 FORTRAN MENYALA — Bahasa tingkat tinggi lahir.",
+   "dateLabel": "Compiler praktis pertama",
+   "brief": "Tim IBM merilis compiler FORTRAN pada 1957 yang sukses komersial luas. Untuk pertama kalinya ilmuwan menulis rumus dalam bahasa dekat manusia. Era bahasa pemrograman modern resmi dimulai dari situ.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DITERJEMAHKAN ATAU DITAFSIRKAN — Dua strategi penerjemahan.",
+   "dateLabel": "Compile vs interpret",
+   "brief": "Compiler menerjemahkan seluruh program sebelum dijalankan menjadi executable. Interpreter menjalankan dan menerjemahkan baris demi baris saat runtime. Sebagian bahasa modern mencampur keduanya lewat JIT.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Penerjemah resmi antara dua bahasa.",
+   "dateLabel": "Pemrograman",
+   "brief": "Compiler mengurai sumbermu, mengoptimalkannya, dan menulis instruksi mesin sekaligus. Setiap aplikasi yang dibuka adalah hasil terjemahan senyap itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — JIT mencampur keduanya.",
+   "dateLabel": "Runtime Modern",
+   "brief": "Kompilasi just-in-time menerjemahkan saat program berjalan dengan optimasi runtime. Batas compile vs interpret kini adalah spektrum, bukan tembok.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Compiler FORTRAN IBM",
+   "caption": "Implementasi komersial awal penerjemah bahasa tingkat tinggi pada 1957.",
+   "role": "1957",
+   "wikiTitle": "Compiler",
+   "sourceUrl": "https://codedamn.com/online-compiler/cpp",
+   "imageUrl": "https://codedamn-website-assets.s3.amazonaws.com/uploads/0UbqTbmOSde-dzPh7vRHk/cpp.png",
+   "pageTitle": "Online C++ Compiler And Playground (IDE) - codedamn",
+   "credit": "codedamn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/compiler-fortran-ibm",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/compiler-fortran-ibm.png",
+   "searchQuery": "Compiler"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Intermediate representation",
+   "caption": "Bentuk antara kode sumber dan mesin yang dioptimasi compiler.",
+   "role": "IR",
+   "wikiTitle": "Compiler",
+   "sourceUrl": "https://www.guru99.com/execute-python-online.html?ref=driverlayer.com",
+   "imageUrl": "https://www.guru99.com/images/online-python-compiler.png",
+   "pageTitle": "Online Python Compiler (Editor / Interpreter / IDE) to Run Code",
+   "credit": "www.guru99.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/intermediate-representation",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/intermediate-representation.png",
+   "searchQuery": "Compiler"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Bahasa pemrograman",
+   "caption": "Kode sumber manusia yang diterjemahkan compiler ke mesin.",
+   "role": null,
+   "wikiTitle": "Compiler",
+   "sourceUrl": "https://newtum.com/compiler/online-compiler-cpp",
+   "imageUrl": "https://newtum.com/assets/compiler-assets/images/feature-image/online-compiler-cpp.webp",
+   "pageTitle": "C++ Online Compiler - Worlds First AI-Powered Compiler",
+   "credit": "newtum.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bahasa-pemrograman",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bahasa-pemrograman.webp",
+   "searchQuery": "Compiler"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Executable hasil kompilasi",
+   "caption": "Berkas instruksi mesin yang dihasilkan compiler untuk dijalankan CPU.",
+   "role": null,
+   "wikiTitle": "Compiler",
+   "sourceUrl": "https://usemynotes.com/online-python-compiler/",
+   "imageUrl": "https://usemynotes.com/wp-content/uploads/2025/08/Python-Online-Compiler.webp",
+   "pageTitle": "Online Python Compiler with AI Assistant - UseMyNotes",
+   "credit": "usemynotes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/executable-hasil-kompilasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/executable-hasil-kompilasi.webp",
+   "searchQuery": "Compiler"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

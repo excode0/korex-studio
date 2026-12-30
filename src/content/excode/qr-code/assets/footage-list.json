@@ -1,0 +1,214 @@
+{
+ "slug": "qr-code",
+ "channel": "excode",
+ "title": "QR Code — Tiga Kotak yang Mengubah Segalanya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Coba lihat kode QR di layar ponselmu. Tiga kotak besar di sudutnya bukan hiasan. Tiga kotak itulah yang membuat kamera langsung tahu posisi kode, bahkan saat miring atau terbalik. Bagaimana caranya?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LAHIR DI PABRIK — Dari pelacak komponen jadi kode universal.",
+   "dateLabel": "1994 · Denso Wave",
+   "brief": "QR Code diciptakan Masahiro Hara di Denso Wave, Jepang, pada 1994. Tugas awalnya sederhana: melacak suku cadang mobil di lini perakitan. Barcode lama hanya bisa menyimpan sedikit angka. QR menyimpan jauh lebih banyak data dalam kotak dua di",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA KOTAK PENEMU — Kamera mencari tiga titik dulu.",
+   "dateLabel": "Finder Pattern",
+   "brief": "Sebelum membaca isinya, kamera mencari tiga kotak besar di sudut kode. Namanya finder pattern. Dari tiga titik itu, kamera tahu di mana posisi kode dan ke mana arah orientasinya. Itu sebabnya QR tetap bisa dipindai meski kameramu miring, te",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TAHAN RUSAK — Sebagian rusak, tetap terbaca.",
+   "dateLabel": "Koreksi Kesalahan",
+   "brief": "Data di dalam QR dilindungi mekanisme koreksi kesalahan. Pada level koreksi tertinggi, kode masih bisa dibaca walau sekitar tiga puluh persen areanya rusak atau tertutup. Itulah alasan logo di tengah QR besar masih aman. Kamera bisa memulih",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KENAPA BERTAHAN — Murah, cepat, dan sulit dikalahkan.",
+   "dateLabel": "1994 – Kini",
+   "brief": "QR bertahan lebih dari tiga dekade karena tiga hal: murah dibuat, bisa dipindai dari banyak sudut, dan tetap terbaca saat kotor. Satu kotak kecil bisa membawa tautan, nomor meja, tiket, sampai instruksi pembayaran. Dari pabrik mobil Jepang,",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Penemu plus pengoreksi.",
+   "dateLabel": "Tiga Sudut",
+   "brief": "Jadi tiga kotak di sudut dan koreksi kesalahan bekerja sebagai satu tim. Finder pattern memastikan kamera menemukan kodenya. Koreksi kesalahan memastikan isinya tetap hidup meski kodenya rusak.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari kertas ke ponsel.",
+   "dateLabel": "1994 – Kini",
+   "brief": "Hari ini QR membuka pembayaran, menu restoran, dan tiket di seluruh dunia. Kode dari pabrik tahun 1994 itu kini menjadi jembatan antara benda fisik dan layar di tanganmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Masahiro Hara",
+   "caption": "Insinyur Denso Wave yang menciptakan QR Code pada 1994.",
+   "role": "Pencipta",
+   "wikiTitle": null,
+   "sourceUrl": "https://en.wikipedia.org/wiki/QR_code",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/masahiro-hara",
+   "folder": "photos",
+   "status": "missing-source"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Denso Wave",
+   "caption": "Perusahaan Jepang yang mengembangkan QR Code untuk pelacakan suku cadang.",
+   "role": "Perusahaan",
+   "wikiTitle": null,
+   "sourceUrl": "https://www.impinj.com/partners/denso-wave",
+   "imageUrl": "https://www.impinj.com/getContentAsset/cac59c7f-b608-4b62-a8c1-5b4aa47f1a94/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/denso-wave_2022-03-29-19-31-07.png?language=en-US",
+   "pageTitle": "DENSO WAVE",
+   "credit": "www.impinj.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/denso-wave",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/denso-wave.png",
+   "searchQuery": "Denso Wave"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jepang",
+   "caption": "Negara asal QR Code, dikembangkan di Denso Wave pada 1994.",
+   "role": null,
+   "wikiTitle": null,
+   "sourceUrl": "https://en.wikipedia.org/wiki/QR_code",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/jepang",
+   "folder": "photos",
+   "status": "missing-source"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kode QR contoh",
+   "caption": "Foto contoh kode QR. Footage asli menyusul setelah approve visual; slotnya sudah disiapkan sebagai placeholder berukuran sama.",
+   "role": null,
+   "wikiTitle": "Qr Code Free",
+   "sourceUrl": "https://en.wikipedia.org/wiki/QR_code",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": "Superplural (Wikimedia Commons)",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/kode-qr-contoh",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

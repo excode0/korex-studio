@@ -1,0 +1,79 @@
+{
+ "slug": "pagerank-google-ranking",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bagaimana Google tahu halaman mana yang paling penting dari miliaran laman? Jawaban awalnya elegan: tautan adalah suara....\"",
+   "expectedFile": "footage/pagerank-google-ranking/prolog.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TAUTAN ADALAH SUARA — Dua mahasiswa dan satu ide.",
+   "description": "Footage bab: Dua mahasiswa dan satu ide. (1996–1998 Stanford). Narasi: Larry Page dan Sergey Brin bertanya: bagaimana jika tautan adalah suara kepercayaan? Halaman yang ditaut banyak halaman penting mendapat skor lebih tinggi. Suar...",
+   "expectedFile": "footage/pagerank-google-ranking/bab-1.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 0,85 DI MAKALAH ASLI — Peselancar acak yang sabar.",
+   "description": "Footage bab: Peselancar acak yang sabar. (Faktor damping). Narasi: Model aslinya memakai faktor damping sekitar 0,85 agar peselancar sesekali melompat acak. Matematika itu membuat skor semua halaman saling terkait dan seimbang....",
+   "expectedFile": "footage/pagerank-google-ranking/bab-2.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DARI RISET KE GOOGLE — Algoritma menjadi perusahaan.",
+   "description": "Footage bab: Algoritma menjadi perusahaan. (1998 pendirian). Narasi: PageRank menjadi jantung mesin pencari BackRub di Stanford. Sistem itu berevolusi menjadi Google yang diluncurkan sebagai perusahaan pada 1998. Satu rumus tauta...",
+   "expectedFile": "footage/pagerank-google-ranking/bab-3.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KINI JAUH LEBIH BESAR — PageRank hanyalah fondasi.",
+   "description": "Footage bab: PageRank hanyalah fondasi. (Ratusan sinyal modern). Narasi: Ranking Google hari ini memakai ratusan sinyal relevansi, kualitas, dan konteks. PageRank murni sudah lama bukan satu-satunya penentu. Namun ide suara tautannya...",
+   "expectedFile": "footage/pagerank-google-ranking/bab-4.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Suara tautan memilih pemenang web.",
+   "description": "Footage penutup jawaban: PageRank mengubah tautan menjadi suara berbobot dengan damping 0,85. Dari makalah Stanford 1998 lahir cara dunia mencari....",
+   "expectedFile": "footage/pagerank-google-ranking/vonis.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ditinggalkan sebagai angka publik.",
+   "description": "Footage sesudahnya: Google berhenti memublikasikan PageRank publik pada 2016. Skornya tetap bekerja di dalam, hanya tak lagi dipamerkan....",
+   "expectedFile": "footage/pagerank-google-ranking/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/pagerank-google-ranking/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "mode-samaran-browser-privasi",
+ "channel": "excode",
+ "title": "Mode Samaran Browser — Privat dari Siapa Sebenarnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Samaran bukan jubah gaib. Mode penyamaran browser hanya menghapus jejak lokal bukan menyembunyikanmu dari internet.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HAPUS JEJAK DI PERANGKAT SENDIRI — Sesi berakhir bersih.",
+   "dateLabel": "Riwayat lokal dibuang",
+   "brief": "Mode samaran memerintahkan peramban tidak mencatat riwayat kunjungan, cookie, dan data formulir selama sesinya berjalan. Begitu jendela samaran ditutup, semua jejak lokal sesi tersebut lenyap dari perangkatmu seketika. Kegunaan utamanya ada",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · ISP TETAP MELIHAT SEMUANYA — Alamat IP tercatat.",
+   "dateLabel": "Jaringan luar browser",
+   "brief": "Penyedia layanan internetmu tetap dapat melihat setiap situs yang kau kunjungi selama mode samaran aktif sekalipun. Jaringan kantor, sekolah, dan WiFi publik juga mencatat aktivitas kunjunganmu seperti biasa tanpa terkecuali. Mode samaran h",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SITUS JUGA MELIHATMU — Alamat dan waktu tercatat.",
+   "dateLabel": "Tujuan kunjungan tahu",
+   "brief": "Situs web yang kau kunjungi tetap mencatat kedatanganmu, alamat IP-mu, dan halaman yang kau buka di servernya. Mode samaran tidak mengubah apa pun yang dilihat pemilik situs dari kunjunganku di sisinya sana. Cookie sesi samaran masih bekerj",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · VPN ADALAH CERITA LAIN — Teknologi terpisah total.",
+   "dateLabel": "Anonimitas sesungguhnya",
+   "brief": "Anonimitas jaringan yang sesungguhnya memerlukan teknologi terpisah seperti VPN atau jaringan Tor yang mengenkripsi lalu lintas. VPN menyembunyikan aktivitasmu dari ISP dengan meneruskannya melalui server terenkripsi pihak ketiga. Mode sama",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Samaran hanya untuk perangkatmu sendiri.",
+   "dateLabel": "Privasi browser",
+   "brief": "Riwayat lokal dihapus peramban tetapi ISP, jaringan, dan situs tetap melihat aktivitasmu. Anonimitas jaringan memerlukan VPN atau Tor sebagai teknologi terpisah.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hantu lokal bukan hantu jaringan.",
+   "dateLabel": "Browser harian",
+   "brief": "Mode samaran menghapus bayanganmu di komputer sendiri bukan di internet luas. Siapa pun di jalur jaringan tetap dapat melacak kunjunganmu seperti biasa.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Mode samaran browser",
+   "caption": "Mode peramban yang tidak menyimpan riwayat lokal setelah sesi berakhir di perangkat penggunanya sendiri.",
+   "role": "HAPUS LOKAL",
+   "wikiTitle": "Incognito mode",
+   "sourceUrl": "https://techcult.com/how-to-enable-incognito-mode-in-chrome/?cache_bust=1676555401",
+   "imageUrl": "https://techcult.com/wp-content/uploads/2021/12/incognito-mode-1-1024x672.png",
+   "pageTitle": "How to Enable Incognito Mode in Chrome - TechCult",
+   "credit": "techcult.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mode-samaran-browser",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mode-samaran-browser.png",
+   "searchQuery": "Incognito mode incognito"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Penyedia layanan internet",
+   "caption": "Penyedia jaringan yang tetap dapat melihat aktivitas kunjungan penggunanya apa pun mode peramban yang dipakai.",
+   "role": "TETAP MELIHAT",
+   "wikiTitle": "Internet service provider",
+   "sourceUrl": "https://www.educba.com/internet-service-provider/",
+   "imageUrl": "https://cdn.educba.com/academy/wp-content/uploads/2023/11/Internet-service-provider.jpg",
+   "pageTitle": "Internet Service Provider: Types, Online & Top-Rated ISPs",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penyedia-layanan-internet",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penyedia-layanan-internet.jpg",
+   "searchQuery": "Internet service provider incognito"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Komputer bersama di rumah",
+   "caption": "Perangkat bersama tempat mode samaran benar-benar berguna menyembunyikan sesi dari pengguna berikutnya.",
+   "role": null,
+   "wikiTitle": "Shared computers",
+   "sourceUrl": "https://askleo.com/how-to-keep-information-on-a-shared-computer-private/?utm_source=newsletter&utm_campaign=20190813&utm_medium=email&utm_content=featured",
+   "imageUrl": "https://bcdn.askleo.com/wp-content/uploads/2007/03/library-computers.jpg",
+   "pageTitle": "How to Keep Information on a Shared Computer Private - Ask Leo!",
+   "credit": "askleo.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/komputer-bersama-di-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/komputer-bersama-di-rumah.jpg",
+   "searchQuery": "Shared computers"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Dokumentasi mode samaran Chrome",
+   "caption": "Penjelasan resmi Google bahwa mode samaran tidak menyembunyikan aktivitas dari ISP dan situs yang dikunjungi.",
+   "role": null,
+   "wikiTitle": "Chrome Incognito help",
+   "sourceUrl": "https://techtimewithtimmy.com/incognito-mode-in-google-chrome/",
+   "imageUrl": "https://techtimewithtimmy.com/wp-content/uploads/2020/08/Incognito-Mode-In-Google-Chrome.png",
+   "pageTitle": "Incognito Mode In Google Chrome - What Does It Do And How Do You Use It?",
+   "credit": "techtimewithtimmy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dokumentasi-mode-samaran-chrome",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dokumentasi-mode-samaran-chrome.png",
+   "searchQuery": "Chrome Incognito help incognito"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

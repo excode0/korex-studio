@@ -1,0 +1,79 @@
+{
+ "slug": "barcode-kasir-supermarket",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Garis hitam menyimpan angka. Barcode kasir adalah pola garis yang diubah pemindai menjadi nomor harga barang belanjaanmu...\"",
+   "expectedFile": "footage/barcode-kasir-supermarket/prolog.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LEBAR GARIS BERARTI ANGKA — Hitam putih berbicara.",
+   "description": "Footage bab: Hitam putih berbicara. (Pola UPC). Narasi: Barcode UPC adalah deretan garis hitam dan celah putih dengan lebar-lebar berbeda yang teratur. Setiap digit produk diterjemahkan menjadi pola empat garis dan c...",
+   "expectedFile": "footage/barcode-kasir-supermarket/bab-1.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LASER MENGUKUR PANTULAN — Cahaya bercerita lebar.",
+   "description": "Footage bab: Cahaya bercerita lebar. (Pemindaian kasir). Narasi: Pemindai kasir menyapu permukaan barcode dengan sinar laser yang bergerak cepat melintasinya. Garis hitam memantulkan sedikit cahaya sementara celah putih meman...",
+   "expectedFile": "footage/barcode-kasir-supermarket/bab-2.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIGIT TERAKHIR MENJAGA — Salah baca ketahuan.",
+   "description": "Footage bab: Salah baca ketahuan. (Checksum UPC). Narasi: Digit kedua belas dari UPC adalah angka cek yang dihitung dari sebelas digit sebelumnya. Pemindai memverifikasi hasil hitungan itu sebelum menerima pembacaan se...",
+   "expectedFile": "footage/barcode-kasir-supermarket/bab-3.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NOMOR MENJADI HARGA — Dari pindai ke total.",
+   "description": "Footage bab: Dari pindai ke total. (Basis data toko). Narasi: Nomor produk hasil pindai dicocokkan seketika dengan basis data nama dan harga toko itu. Nama barang dan harganya muncul di layar kasir dalam sepersekian detik ...",
+   "expectedFile": "footage/barcode-kasir-supermarket/bab-4.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Garis hitam adalah nomor produk.",
+   "description": "Footage penutup jawaban: Lebar garis dan celah diterjemahkan laser menjadi dua belas digit. Digit cek menjaga setiap pindaian dari salah baca....",
+   "expectedFile": "footage/barcode-kasir-supermarket/vonis.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kasir membaca tanpa mengetik.",
+   "description": "Footage sesudahnya: Nomor di kemasan membawa nama dan harga dari basis data toko. Sepersekian detik pindaian menggantikan pengetikan manual....",
+   "expectedFile": "footage/barcode-kasir-supermarket/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/barcode-kasir-supermarket/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

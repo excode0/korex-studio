@@ -1,0 +1,59 @@
+DOWNLOAD LIST — printer-3d-lapis (channel excode)
+Judul: Printer 3D — Membangun Benda selapis demi Lapis
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Chuck Hull, Fused deposition modeling, 3D printing, Printer 3D
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Printer 3D tidak mencetak seperti printer kertas. Ia membangun benda dari bawah ke atas, selapis demi selapis garis plastik cair yang menger
+     Isi narasi:  Printer 3D — Membangun Benda selapis demi Lapis
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bukan diukir, ditambahkan.
+     Isi narasi:  Printer 3D membaca model digital yang telah diiris menjadi ratusan lapis tipis. Setiap lapis dicetak di atas lapis sebelumnya yang sudah mengeras. Benda tumbuh 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Cahaya mengeras resin.
+     Isi narasi:  Chuck Hull mengajukan paten stereolithography pada Agustus 1984. Metodenya mengeraskan resin cair lapis demi lapis dengan sinar ultraviolet. Ia mendirikan 3D Sy
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Plastik cair digariskan nosel.
+     Isi narasi:  Printer rumahan melelehkan filamen plastik lewat nosel panas. Nosel menggambar tiap lapis sambil bergerak dalam koordinat yang dihitung komputer. Prototipe sema
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Bahan dan kekuatan menentukan.
+     Isi narasi:  Tidak semua bentuk dapat dicetak tanpa penyangga atau jatuh runtuh. Plastik hasil cetak umumnya lebih lemah daripada hasil cetakan pabrik. Printer 3D unggul pad
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Membangun dengan menambahkan, bukan mengurangi.
+     Isi narasi:  Model diiris menjadi lapis; filamen atau resin mengerasnya satu per satu sejak 1984. Benda nyata kini bisa lahir langsung dari berkas digital di mejamu.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dari prototipe ke implan medis.
+     Isi narasi:  Printer 3D kini membuat panduan bedah, implan, dan perkakas produksi. Lapis demi lapis itu merambah rumah sakit dan pabrik.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

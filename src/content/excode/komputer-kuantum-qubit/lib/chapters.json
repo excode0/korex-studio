@@ -1,0 +1,102 @@
+{
+ "slug": "komputer-kuantum-qubit",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1981-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Qubit bisa berada di antara 0 dan 1 sekaligus — bukan nol, bukan satu. Dengan 50 qubit yang terikat, ruang keadaannya mencapai lebih dari 1 kuadriliun kemungkinan. Tapi komputer kuantum bukan mencoba semua jawaban sekaligus. Lalu bagaimana ia menemukan jawaban benar?",
+ "hookHeadline": "Qubit bisa berada di antara 0 dan 1 sekaligus — bukan nol, bukan satu",
+ "statusNote": "Prinsip superposisi, entanglement, dan pengukuran adalah mekanika kuantum standar; keunggulan praktis terbukti baru untuk masalah spesifik tertentu.",
+ "summary": "Komputer kuantum memanipulasi qubit yang dapat berada dalam superposisi keadaan basis serta terkait (entangled) satu sama lain, memungkinkan ruang keadaan bersama yang tumbuh eksponensial dengan jumlah qubit. Gate kuantum memutar keadaan ini dan interferensi membuat amplitudo jawaban salah saling meniadakan dalam algoritma tertentu (mis. algoritma Shor untuk faktorisasi dan Grover untuk pencarian), bukan mencoba semua jawaban dan membaca semuanya — pengukuran selalu runtuh menjadi satu hasil klasik.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · BUKAN NOL ATAU SATU",
+   "dateLabel": "Superposisi qubit",
+   "headline": "Campuran keduanya sekaligus.",
+   "art": "evidence",
+   "highlight": [
+    "SUPERPOSISI",
+    "0 DAN 1"
+   ],
+   "lines": [
+    "Bit klasik selalu tepat 0 atau 1 dalam satu waktu.",
+    "Qubit dapat berada dalam campuran terukur keduanya — superposisi.",
+    "Satu qubit membawa kemungkinan, bukan kepastian."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · TERIKAT MENJADI SATU SISTEM",
+   "dateLabel": "Entanglement",
+   "headline": "Korelasi lebih dari sekadar kebetulan.",
+   "art": "archive",
+   "highlight": [
+    "ENTANGLEMENT",
+    "EKSPONENSIAL"
+   ],
+   "lines": [
+    "Qubit-qubit yang terikat tidak dapat dideskripsikan sendiri-sendiri.",
+    "Keadaan bersamanya tumbuh eksponensial seiring jumlah qubit.",
+    "Keterikatan itulah bahan bakar ruang hitung kuantum."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · INTERFERENSI, BUKAN SULAP",
+   "dateLabel": "Batalkan yang salah",
+   "headline": "Kuatkan yang benar.",
+   "art": "archive",
+   "highlight": [
+    "INTERFERENSI",
+    "SHOR 1994"
+   ],
+   "lines": [
+    "Gate kuantum memutar amplitudo keadaan sehingga jawaban salah saling meniadakan.",
+    "Algoritma Shor (1994) memanfaatkannya untuk memfaktorkan bilangan besar.",
+    "Komputer kuantum bukan mencoba semuanya — ia mengatur interferensinya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · PENGUKURAN SELALU RUNTUH",
+   "dateLabel": "Satu hasil klasik",
+   "headline": "Kemungkinan menjadi kepastian.",
+   "art": "street",
+   "highlight": [
+    "RUNTUH",
+    "PROBABILISTIK"
+   ],
+   "lines": [
+    "Saat diukur, superposisi runtuh menjadi satu hasil 0 atau 1 yang probabilistik.",
+    "Karena itu algoritma kuantum diulang untuk memperkuat jawaban benar.",
+    "Sihirnya bukan membaca semua jawaban — melainkan mengarahkan probabilitasnya."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Kemungkinan yang dikendalikan, bukan dicoba semua.",
+  "lines": [
+   "Qubit dalam superposisi dan terikat, diatur interferensi, dibaca sebagai satu hasil probabilistik.",
+   "Komputer kuantum adalah mesin probabilitas yang sangat terkontrol."
+  ],
+  "art": "archive",
+  "dateLabel": "Komputasi Kuantum",
+  "highlight": [
+   "QUBIT",
+   "EKSPONENSIAL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Skala masih rapuh.",
+  "lines": [
+   "Qubit rentan derau dan decoherence sehingga koreksi kesalahan kuantum menjadi tantangan utama.",
+   "Raksasa probabilitas itu masih perlu pendinginan ekstrem untuk stabil."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi Kuantum",
+  "highlight": [
+   "DEKOHERENSI"
+  ]
+ }
+}

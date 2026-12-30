@@ -1,0 +1,223 @@
+{
+ "slug": "kabel-thunderbolt-satu-colokan",
+ "channel": "excode",
+ "title": "Thunderbolt Satu Colokan — Daya Data Video dalam Satu Konektor",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Satu colokan melakukan semuanya. Thunderbolt menyalurkan daya, data, dan video bersama melalui satu konektor USB-C-nya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BOLAK-BALIK TANPA ORIENTASI — Colok dari arah mana pun.",
+   "dateLabel": "USB-C simetris",
+   "brief": "Konektor Thunderbolt berbentuk oval simetris yang dapat dicolokkan ke port laptop dari kedua orientasinya sama sekali. Tidak ada sisi atas atau bawah yang benar pada colokan USB-C Thunderbolt modern penggunanya sehari-hari. Kesimetrisan ori",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DATA VIDEO DAYA BERSAMA — Gigabit dan watt sekaligus.",
+   "dateLabel": "Tiga fungsi satu kabel",
+   "brief": "Melalui satu kabel Thunderbolt saja laptop penggunanya dapat mentransfer data berkecepatan puluhan gigabit per detik ke penyimpan eksternal cepatnya. Pada kabel yang sama sinyal video beresolusi tinggi mengalir ke monitor eksternal tertanca",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · CdiNEGO CHIP KABEL — Kemampuan dinegosiasikan.",
+   "dateLabel": "Chip e-marker kabel",
+   "brief": "Kabel Thunderbolt bersertifikat membawa chip elektronik kecil yang memberi tahu kedua perangkat kemampuan kecepatan data dan daya amannya masing-masing. Negosiasi chip kabel itulah yang memastikan hanya daya dan kecepatan tertinggi yang dis",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DOCKING SATU KABEL MEJA — Semua terhubung sekaligus.",
+   "dateLabel": "Monitor keyboard daya",
+   "brief": "Satu colokan Thunderbolt pada docking station dapat menghubungkan laptop pengguna ke monitor, keyboard, mouse, jaringan, dan dayanya serentak. Meja kerja yang semula dipenuhi banyak kabel kini dirapikan menjadi satu kabel Thunderbolt tungga",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu colokan, tiga aliran sekaligus.",
+   "dateLabel": "Standar antarmuka",
+   "brief": "Thunderbolt USB-C menyalurkan data berkecepatan puluhan gigabit, sinyal video monitor, dan daya pengisian hingga seratus watt melalui satu kabel simetris bolak-balik ke laptop penggunanya. Chip kabel bersertifikat menegosiasikan kecepatan d",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Colokan simetris penguasa meja kerja modern.",
+   "dateLabel": "Laptop docking",
+   "brief": "Satu kabel Thunderbolt menggantikan puluhan kabel terpisah antara laptop, monitor, periferal, dan adaptor dayanya di meja kerja modern. Bolak-baliknya colokan simetris membuat docking laptop penggunanya hanya urusan satu colokan cepat saja.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Konektor USB-C Thunderbolt",
+   "caption": "Colokan simetris bolak-balik yang menyatukan daya, data berkecepatan tinggi, dan sinyal video dalam satu kabel penggunanya.",
+   "role": "SATU COLOKAN",
+   "wikiTitle": "Thunderbolt (interface)",
+   "sourceUrl": "https://ru.ruwiki.ru/wiki/Thunderbolt",
+   "imageUrl": "https://cdn.ruwiki.ru/commonswiki/files/thumb/8/8d/Thunderbolt_3_interface_USB-C_ports.jpg/800px-Thunderbolt_3_interface_USB-C_ports.jpg",
+   "pageTitle": "Thunderbolt - Ð ÑÐ²Ð¸ÐºÐ¸: ÐÐ½ÑÐµÑÐ½ÐµÑ-ÑÐ½ÑÐ¸ÐºÐ»Ð¾Ð¿ÐµÐ´Ð¸Ñ",
+   "credit": "ru.ruwiki.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konektor-usb-c-thunderbolt",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konektor-usb-c-thunderbolt.jpg",
+   "searchQuery": "Thunderbolt (interface) thunderbolt"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kabel Thunderbolt bersertifikat",
+   "caption": "Kabel berchip elektronik yang menegosiasikan kecepatan data dan daya aman dengan kedua perangkat ujungnya yang terhubung.",
+   "role": "NEGO KABEL",
+   "wikiTitle": "Thunderbolt cable",
+   "sourceUrl": "https://www.thunderbolttechnology.net/product/sonnettech-thunderbolt-5-cable-33ft-1m",
+   "imageUrl": "https://www.thunderbolttechnology.net/sites/default/files/tb5-cable-prod-hero_1024x1024.jpg",
+   "pageTitle": "Sonnettech Thunderbolt 5 Cable - 3.3ft (1m) Thunderbolt Technology Community",
+   "credit": "www.thunderbolttechnology.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kabel-thunderbolt-bersertifikat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kabel-thunderbolt-bersertifikat.jpg",
+   "searchQuery": "Thunderbolt cable thunderbolt"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laptop docking meja kerja",
+   "caption": "Komputer jinjing yang satu colokan Thunderbolt-nya menghubungkan monitor keyboard dan dayanya secara serentak di mejanya.",
+   "role": null,
+   "wikiTitle": "Laptop docks",
+   "sourceUrl": "https://www.startech.com/en-au/universal-laptop-docking-stations/tb3dk2dppd",
+   "imageUrl": "https://media.startech.com/cms/products/gallery_large/tb3dk2dppd.c.jpg",
+   "pageTitle": "Thunderbolt 3 Dock - Dual 4K, Power Delivery Laptop Docking Stations",
+   "credit": "www.startech.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laptop-docking-meja-kerja",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laptop-docking-meja-kerja.jpg",
+   "searchQuery": "Laptop docks thunderbolt"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Tunnel PCIe Thunderbolt",
+   "caption": "Terowongan data periferal berkecepatan tinggi di dalam Thunderbolt yang membawa sinyal kartu eksternal dan penyimpanannya.",
+   "role": null,
+   "wikiTitle": "PCIe tunneling",
+   "sourceUrl": "https://www.startech.com/en-fr/cards-adapters/bndtbusb3142",
+   "imageUrl": "https://media.startech.com/cms/products/gallery_large/bndtbusb3142.main.jpg",
+   "pageTitle": "Thunderbolt 3 to PCIe USB 3.1 Adapter - Chassis + 4-Port Card",
+   "credit": "www.startech.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tunnel-pcie-thunderbolt",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tunnel-pcie-thunderbolt.jpg",
+   "searchQuery": "PCIe tunneling thunderbolt"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

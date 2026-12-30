@@ -1,0 +1,79 @@
+{
+ "slug": "computer-use-ai-agen",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"AI kini mengklik sendiri. Computer-use Anthropic diluncurkan Maret 2026 dengan 78 juta tayangan — model bekerja di aplik...\"",
+   "expectedFile": "footage/computer-use-ai-agen/prolog.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 23 MARET 2026 — Dari chat ke aksi.",
+   "description": "Footage bab: Dari chat ke aksi. (Anthropic meluncurkan). Narasi: Anthropic meluncurkan computer use untuk Claude pada 23 Maret 2026. Model kini dapat bekerja mengoperasikan aplikasi dan browser pengguna. Posting peluncurannya...",
+   "expectedFile": "footage/computer-use-ai-agen/bab-1.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENGERJAKAN, BUKAN MENJAWAB — Klik dan ketik sendiri.",
+   "description": "Footage bab: Klik dan ketik sendiri. (Tugas multi-langkah). Narasi: Agen computer-use membuka aplikasi, menavigasi halaman, dan mengetik isian formulir. Ia menyelesaikan tugas multi-langkah secara visual seperti operator manusia...",
+   "expectedFile": "footage/computer-use-ai-agen/bab-2.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · IZIN ADALAH REMOTE CONTROL — Tombol berhenti ada di manusia.",
+   "description": "Footage bab: Tombol berhenti ada di manusia. (Persetujuan pengguna). Narasi: Computer use berjalan dengan izin dan batasan yang ditetapkan pengguna. Aksi berisiko tetap memerlukan konfirmasi sebelum dieksekusi agen. Remote control manusi...",
+   "expectedFile": "footage/computer-use-ai-agen/bab-3.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ANTARMUKA ADALAH PROGRAMNYA — Layar menjadi API baru.",
+   "description": "Footage bab: Layar menjadi API baru. (GUI sebagai kendali). Narasi: Agen ini memperlakukan antarmuka grafis itu sendiri sebagai cara mengendalikan aplikasi. Tidak perlu API khusus — klik dan ketikan manusialah bahasanya. Kompute...",
+   "expectedFile": "footage/computer-use-ai-agen/bab-4.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — AI yang mengklik untukmu.",
+   "description": "Footage penutup jawaban: Computer use Anthropic mengubah model dari penjawab menjadi operator aplikasi pada Maret 2026. Izin pengguna tetap menjadi remote control at...",
+   "expectedFile": "footage/computer-use-ai-agen/vonis.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — GUI menjadi bahasa agen.",
+   "description": "Footage sesudahnya: Agen masa depan akan dinilai dari pekerjaan selesai di layar, bukan jawaban teksnya. Antarmuka yang dirancang untuk manusia kini juga dibaca...",
+   "expectedFile": "footage/computer-use-ai-agen/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/computer-use-ai-agen/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

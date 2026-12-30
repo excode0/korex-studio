@@ -1,0 +1,1447 @@
+{
+ "slug": "algoritma-pencarian-google",
+ "voiceId": "senja",
+ "model": "simba-3.5",
+ "language": "id-ID",
+ "generatedAt": "2026-12-28T07:13:15.488Z",
+ "pausePolicyMs": {
+  "prolog": 600,
+  "chronology": 800,
+  "verdict": 1000,
+  "aftermath": 800
+ },
+ "totalDurationMs": 96879,
+ "totalSeconds": 96.9,
+ "withinLimit180s": true,
+ "billableCharactersThisRun": 0,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "prolog",
+   "text": "Mesin pencari membaca seluruh web. Algoritmanya merayapi, mengindeks, dan memeringkat miliaran halaman sebelum kau mengetik.",
+   "audioFile": "prolog.mp3",
+   "marksFile": "prolog.marks.json",
+   "durationMs": 8814,
+   "pauseAfterMs": 600,
+   "chapterDurationMs": 9414,
+   "wordCount": 15,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Mesin",
+     "startMs": 0,
+     "endMs": 367,
+     "startChar": 0,
+     "endChar": 5
+    },
+    {
+     "text": "pencari",
+     "startMs": 367,
+     "endMs": 836,
+     "startChar": 6,
+     "endChar": 13
+    },
+    {
+     "text": "membaca",
+     "startMs": 836,
+     "endMs": 1305,
+     "startChar": 14,
+     "endChar": 21
+    },
+    {
+     "text": "seluruh",
+     "startMs": 1305,
+     "endMs": 1732,
+     "startChar": 22,
+     "endChar": 29
+    },
+    {
+     "text": "web.",
+     "startMs": 1732,
+     "endMs": 2799,
+     "startChar": 30,
+     "endChar": 34
+    },
+    {
+     "text": "Algoritmanya",
+     "startMs": 2799,
+     "endMs": 3481,
+     "startChar": 35,
+     "endChar": 47
+    },
+    {
+     "text": "merayapi,",
+     "startMs": 3481,
+     "endMs": 4463,
+     "startChar": 48,
+     "endChar": 57
+    },
+    {
+     "text": "mengindeks,",
+     "startMs": 4463,
+     "endMs": 5487,
+     "startChar": 58,
+     "endChar": 69
+    },
+    {
+     "text": "dan",
+     "startMs": 5487,
+     "endMs": 5700,
+     "startChar": 70,
+     "endChar": 73
+    },
+    {
+     "text": "memeringkat",
+     "startMs": 5700,
+     "endMs": 6297,
+     "startChar": 74,
+     "endChar": 85
+    },
+    {
+     "text": "miliaran",
+     "startMs": 6297,
+     "endMs": 6767,
+     "startChar": 86,
+     "endChar": 94
+    },
+    {
+     "text": "halaman",
+     "startMs": 6767,
+     "endMs": 7279,
+     "startChar": 95,
+     "endChar": 102
+    },
+    {
+     "text": "sebelum",
+     "startMs": 7279,
+     "endMs": 7663,
+     "startChar": 103,
+     "endChar": 110
+    },
+    {
+     "text": "kau",
+     "startMs": 7663,
+     "endMs": 7833,
+     "startChar": 111,
+     "endChar": 114
+    },
+    {
+     "text": "mengetik.",
+     "startMs": 7833,
+     "endMs": 8814,
+     "startChar": 115,
+     "endChar": 124
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "text": "Bot mesin pencari mengikuti tautan dari halaman ke halaman untuk menemukan isi baru di web. Setiap halaman yang dikunjungi disimpan salinan dan konteks isinya ke dalam indeks. Basis data indeks itulah yang dicari seketika saat pengguna mengetik kuerinya nanti.",
+   "audioFile": "bab-1.mp3",
+   "marksFile": "bab-1.marks.json",
+   "durationMs": 15812,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 16612,
+   "wordCount": 39,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Bot",
+     "startMs": 0,
+     "endMs": 239,
+     "startChar": 0,
+     "endChar": 3
+    },
+    {
+     "text": "mesin",
+     "startMs": 239,
+     "endMs": 537,
+     "startChar": 4,
+     "endChar": 9
+    },
+    {
+     "text": "pencari",
+     "startMs": 537,
+     "endMs": 1049,
+     "startChar": 10,
+     "endChar": 17
+    },
+    {
+     "text": "mengikuti",
+     "startMs": 1049,
+     "endMs": 1561,
+     "startChar": 18,
+     "endChar": 27
+    },
+    {
+     "text": "tautan",
+     "startMs": 1561,
+     "endMs": 1988,
+     "startChar": 28,
+     "endChar": 34
+    },
+    {
+     "text": "dari",
+     "startMs": 1988,
+     "endMs": 2201,
+     "startChar": 35,
+     "endChar": 39
+    },
+    {
+     "text": "halaman",
+     "startMs": 2201,
+     "endMs": 2671,
+     "startChar": 40,
+     "endChar": 47
+    },
+    {
+     "text": "ke",
+     "startMs": 2671,
+     "endMs": 2756,
+     "startChar": 48,
+     "endChar": 50
+    },
+    {
+     "text": "halaman",
+     "startMs": 2756,
+     "endMs": 3353,
+     "startChar": 51,
+     "endChar": 58
+    },
+    {
+     "text": "untuk",
+     "startMs": 3353,
+     "endMs": 3652,
+     "startChar": 59,
+     "endChar": 64
+    },
+    {
+     "text": "menemukan",
+     "startMs": 3652,
+     "endMs": 4292,
+     "startChar": 65,
+     "endChar": 74
+    },
+    {
+     "text": "isi",
+     "startMs": 4292,
+     "endMs": 4420,
+     "startChar": 75,
+     "endChar": 78
+    },
+    {
+     "text": "baru",
+     "startMs": 4420,
+     "endMs": 4676,
+     "startChar": 79,
+     "endChar": 83
+    },
+    {
+     "text": "di",
+     "startMs": 4676,
+     "endMs": 4804,
+     "startChar": 84,
+     "endChar": 86
+    },
+    {
+     "text": "web.",
+     "startMs": 4804,
+     "endMs": 5785,
+     "startChar": 87,
+     "endChar": 91
+    },
+    {
+     "text": "Setiap",
+     "startMs": 5785,
+     "endMs": 6127,
+     "startChar": 92,
+     "endChar": 98
+    },
+    {
+     "text": "halaman",
+     "startMs": 6127,
+     "endMs": 6553,
+     "startChar": 99,
+     "endChar": 106
+    },
+    {
+     "text": "yang",
+     "startMs": 6553,
+     "endMs": 6724,
+     "startChar": 107,
+     "endChar": 111
+    },
+    {
+     "text": "dikunjungi",
+     "startMs": 6724,
+     "endMs": 7407,
+     "startChar": 112,
+     "endChar": 122
+    },
+    {
+     "text": "disimpan",
+     "startMs": 7407,
+     "endMs": 7919,
+     "startChar": 123,
+     "endChar": 131
+    },
+    {
+     "text": "salinan",
+     "startMs": 7919,
+     "endMs": 8388,
+     "startChar": 132,
+     "endChar": 139
+    },
+    {
+     "text": "dan",
+     "startMs": 8388,
+     "endMs": 8601,
+     "startChar": 140,
+     "endChar": 143
+    },
+    {
+     "text": "konteks",
+     "startMs": 8601,
+     "endMs": 8985,
+     "startChar": 144,
+     "endChar": 151
+    },
+    {
+     "text": "isinya",
+     "startMs": 8985,
+     "endMs": 9412,
+     "startChar": 152,
+     "endChar": 158
+    },
+    {
+     "text": "ke",
+     "startMs": 9412,
+     "endMs": 9497,
+     "startChar": 159,
+     "endChar": 161
+    },
+    {
+     "text": "dalam",
+     "startMs": 9497,
+     "endMs": 9924,
+     "startChar": 162,
+     "endChar": 167
+    },
+    {
+     "text": "indeks.",
+     "startMs": 9924,
+     "endMs": 10820,
+     "startChar": 168,
+     "endChar": 175
+    },
+    {
+     "text": "Basis",
+     "startMs": 10820,
+     "endMs": 11161,
+     "startChar": 176,
+     "endChar": 181
+    },
+    {
+     "text": "data",
+     "startMs": 11161,
+     "endMs": 11588,
+     "startChar": 182,
+     "endChar": 186
+    },
+    {
+     "text": "indeks",
+     "startMs": 11588,
+     "endMs": 11972,
+     "startChar": 187,
+     "endChar": 193
+    },
+    {
+     "text": "itulah",
+     "startMs": 11972,
+     "endMs": 12271,
+     "startChar": 194,
+     "endChar": 200
+    },
+    {
+     "text": "yang",
+     "startMs": 12271,
+     "endMs": 12441,
+     "startChar": 201,
+     "endChar": 205
+    },
+    {
+     "text": "dicari",
+     "startMs": 12441,
+     "endMs": 12825,
+     "startChar": 206,
+     "endChar": 212
+    },
+    {
+     "text": "seketika",
+     "startMs": 12825,
+     "endMs": 13380,
+     "startChar": 213,
+     "endChar": 221
+    },
+    {
+     "text": "saat",
+     "startMs": 13380,
+     "endMs": 13679,
+     "startChar": 222,
+     "endChar": 226
+    },
+    {
+     "text": "pengguna",
+     "startMs": 13679,
+     "endMs": 14105,
+     "startChar": 227,
+     "endChar": 235
+    },
+    {
+     "text": "mengetik",
+     "startMs": 14105,
+     "endMs": 14489,
+     "startChar": 236,
+     "endChar": 244
+    },
+    {
+     "text": "kuerinya",
+     "startMs": 14489,
+     "endMs": 14916,
+     "startChar": 245,
+     "endChar": 253
+    },
+    {
+     "text": "nanti.",
+     "startMs": 14916,
+     "endMs": 15812,
+     "startChar": 254,
+     "endChar": 260
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "text": "Pengindeks memecah isi halaman menjadi kata, judul, tautan, dan konteks semantiknya. Satu kueri kemudian dicocokkan terhadap struktur indeks itu dalam milidetik. Tanpa indeks raksasa, pencarian harus merayapi web langsung dan memakan waktu berjam-jam.",
+   "audioFile": "bab-2.mp3",
+   "marksFile": "bab-2.marks.json",
+   "durationMs": 16836,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 17636,
+   "wordCount": 33,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Pengindeks",
+     "startMs": 0,
+     "endMs": 495,
+     "startChar": 0,
+     "endChar": 10
+    },
+    {
+     "text": "memecah",
+     "startMs": 495,
+     "endMs": 1049,
+     "startChar": 11,
+     "endChar": 18
+    },
+    {
+     "text": "isi",
+     "startMs": 1049,
+     "endMs": 1177,
+     "startChar": 19,
+     "endChar": 22
+    },
+    {
+     "text": "halaman",
+     "startMs": 1177,
+     "endMs": 1647,
+     "startChar": 23,
+     "endChar": 30
+    },
+    {
+     "text": "menjadi",
+     "startMs": 1647,
+     "endMs": 2031,
+     "startChar": 31,
+     "endChar": 38
+    },
+    {
+     "text": "kata,",
+     "startMs": 2031,
+     "endMs": 3012,
+     "startChar": 39,
+     "endChar": 44
+    },
+    {
+     "text": "judul,",
+     "startMs": 3012,
+     "endMs": 3823,
+     "startChar": 45,
+     "endChar": 51
+    },
+    {
+     "text": "tautan,",
+     "startMs": 3823,
+     "endMs": 4591,
+     "startChar": 52,
+     "endChar": 59
+    },
+    {
+     "text": "dan",
+     "startMs": 4591,
+     "endMs": 4804,
+     "startChar": 60,
+     "endChar": 63
+    },
+    {
+     "text": "konteks",
+     "startMs": 4804,
+     "endMs": 5231,
+     "startChar": 64,
+     "endChar": 71
+    },
+    {
+     "text": "semantiknya.",
+     "startMs": 5231,
+     "endMs": 6511,
+     "startChar": 72,
+     "endChar": 84
+    },
+    {
+     "text": "Satu",
+     "startMs": 6511,
+     "endMs": 6809,
+     "startChar": 85,
+     "endChar": 89
+    },
+    {
+     "text": "kueri",
+     "startMs": 6809,
+     "endMs": 7151,
+     "startChar": 90,
+     "endChar": 95
+    },
+    {
+     "text": "kemudian",
+     "startMs": 7151,
+     "endMs": 7577,
+     "startChar": 96,
+     "endChar": 104
+    },
+    {
+     "text": "dicocokkan",
+     "startMs": 7577,
+     "endMs": 8260,
+     "startChar": 105,
+     "endChar": 115
+    },
+    {
+     "text": "terhadap",
+     "startMs": 8260,
+     "endMs": 8687,
+     "startChar": 116,
+     "endChar": 124
+    },
+    {
+     "text": "struktur",
+     "startMs": 8687,
+     "endMs": 9241,
+     "startChar": 125,
+     "endChar": 133
+    },
+    {
+     "text": "indeks",
+     "startMs": 9241,
+     "endMs": 9625,
+     "startChar": 134,
+     "endChar": 140
+    },
+    {
+     "text": "itu",
+     "startMs": 9625,
+     "endMs": 9839,
+     "startChar": 141,
+     "endChar": 144
+    },
+    {
+     "text": "dalam",
+     "startMs": 9839,
+     "endMs": 10095,
+     "startChar": 145,
+     "endChar": 150
+    },
+    {
+     "text": "milidetik.",
+     "startMs": 10095,
+     "endMs": 11247,
+     "startChar": 151,
+     "endChar": 161
+    },
+    {
+     "text": "Tanpa",
+     "startMs": 11247,
+     "endMs": 11716,
+     "startChar": 162,
+     "endChar": 167
+    },
+    {
+     "text": "indeks",
+     "startMs": 11716,
+     "endMs": 11887,
+     "startChar": 168,
+     "endChar": 174
+    },
+    {
+     "text": "raksasa,",
+     "startMs": 11887,
+     "endMs": 12996,
+     "startChar": 175,
+     "endChar": 183
+    },
+    {
+     "text": "pencarian",
+     "startMs": 12996,
+     "endMs": 13465,
+     "startChar": 184,
+     "endChar": 193
+    },
+    {
+     "text": "harus",
+     "startMs": 13465,
+     "endMs": 13807,
+     "startChar": 194,
+     "endChar": 199
+    },
+    {
+     "text": "merayapi",
+     "startMs": 13807,
+     "endMs": 14319,
+     "startChar": 200,
+     "endChar": 208
+    },
+    {
+     "text": "web",
+     "startMs": 14319,
+     "endMs": 14489,
+     "startChar": 209,
+     "endChar": 212
+    },
+    {
+     "text": "langsung",
+     "startMs": 14489,
+     "endMs": 15044,
+     "startChar": 213,
+     "endChar": 221
+    },
+    {
+     "text": "dan",
+     "startMs": 15044,
+     "endMs": 15172,
+     "startChar": 222,
+     "endChar": 225
+    },
+    {
+     "text": "memakan",
+     "startMs": 15172,
+     "endMs": 15641,
+     "startChar": 226,
+     "endChar": 233
+    },
+    {
+     "text": "waktu",
+     "startMs": 15641,
+     "endMs": 15940,
+     "startChar": 234,
+     "endChar": 239
+    },
+    {
+     "text": "berjam-jam.",
+     "startMs": 15940,
+     "endMs": 16836,
+     "startChar": 240,
+     "endChar": 251
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "text": "Saat kueri masuk, algoritma menilai kandidat halaman berdasar relevansi kata dan ratusan sinyal lain. Sinyal kualitas seperti tautan masuk, kecepatan muat, dan keamanan halaman ikut menentukan urutan. Hasil akhirnya disusun dalam sepersekian detik seolah tanpa jeda sama sekali.",
+   "audioFile": "bab-3.mp3",
+   "marksFile": "bab-3.marks.json",
+   "durationMs": 18201,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 19001,
+   "wordCount": 38,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Saat",
+     "startMs": 0,
+     "endMs": 281,
+     "startChar": 0,
+     "endChar": 4
+    },
+    {
+     "text": "kueri",
+     "startMs": 281,
+     "endMs": 623,
+     "startChar": 5,
+     "endChar": 10
+    },
+    {
+     "text": "masuk,",
+     "startMs": 623,
+     "endMs": 1348,
+     "startChar": 11,
+     "endChar": 17
+    },
+    {
+     "text": "algoritma",
+     "startMs": 1348,
+     "endMs": 1817,
+     "startChar": 18,
+     "endChar": 27
+    },
+    {
+     "text": "menilai",
+     "startMs": 1817,
+     "endMs": 2244,
+     "startChar": 28,
+     "endChar": 35
+    },
+    {
+     "text": "kandidat",
+     "startMs": 2244,
+     "endMs": 2628,
+     "startChar": 36,
+     "endChar": 44
+    },
+    {
+     "text": "halaman",
+     "startMs": 2628,
+     "endMs": 3140,
+     "startChar": 45,
+     "endChar": 52
+    },
+    {
+     "text": "berdasar",
+     "startMs": 3140,
+     "endMs": 3737,
+     "startChar": 53,
+     "endChar": 61
+    },
+    {
+     "text": "relevansi",
+     "startMs": 3737,
+     "endMs": 4164,
+     "startChar": 62,
+     "endChar": 71
+    },
+    {
+     "text": "kata",
+     "startMs": 4164,
+     "endMs": 4975,
+     "startChar": 72,
+     "endChar": 76
+    },
+    {
+     "text": "dan",
+     "startMs": 4975,
+     "endMs": 5145,
+     "startChar": 77,
+     "endChar": 80
+    },
+    {
+     "text": "ratusan",
+     "startMs": 5145,
+     "endMs": 5743,
+     "startChar": 81,
+     "endChar": 88
+    },
+    {
+     "text": "sinyal",
+     "startMs": 5743,
+     "endMs": 6041,
+     "startChar": 89,
+     "endChar": 95
+    },
+    {
+     "text": "lain.",
+     "startMs": 6041,
+     "endMs": 7151,
+     "startChar": 96,
+     "endChar": 101
+    },
+    {
+     "text": "Sinyal",
+     "startMs": 7151,
+     "endMs": 7449,
+     "startChar": 102,
+     "endChar": 108
+    },
+    {
+     "text": "kualitas",
+     "startMs": 7449,
+     "endMs": 7961,
+     "startChar": 109,
+     "endChar": 117
+    },
+    {
+     "text": "seperti",
+     "startMs": 7961,
+     "endMs": 8388,
+     "startChar": 118,
+     "endChar": 125
+    },
+    {
+     "text": "tautan",
+     "startMs": 8388,
+     "endMs": 8772,
+     "startChar": 126,
+     "endChar": 132
+    },
+    {
+     "text": "masuk,",
+     "startMs": 8772,
+     "endMs": 9455,
+     "startChar": 133,
+     "endChar": 139
+    },
+    {
+     "text": "kecepatan",
+     "startMs": 9455,
+     "endMs": 10095,
+     "startChar": 140,
+     "endChar": 149
+    },
+    {
+     "text": "muat,",
+     "startMs": 10095,
+     "endMs": 10777,
+     "startChar": 150,
+     "endChar": 155
+    },
+    {
+     "text": "dan",
+     "startMs": 10777,
+     "endMs": 10991,
+     "startChar": 156,
+     "endChar": 159
+    },
+    {
+     "text": "keamanan",
+     "startMs": 10991,
+     "endMs": 11503,
+     "startChar": 160,
+     "endChar": 168
+    },
+    {
+     "text": "halaman",
+     "startMs": 11503,
+     "endMs": 11972,
+     "startChar": 169,
+     "endChar": 176
+    },
+    {
+     "text": "ikut",
+     "startMs": 11972,
+     "endMs": 12271,
+     "startChar": 177,
+     "endChar": 181
+    },
+    {
+     "text": "menentukan",
+     "startMs": 12271,
+     "endMs": 12868,
+     "startChar": 182,
+     "endChar": 192
+    },
+    {
+     "text": "urutan.",
+     "startMs": 12868,
+     "endMs": 13935,
+     "startChar": 193,
+     "endChar": 200
+    },
+    {
+     "text": "Hasil",
+     "startMs": 13935,
+     "endMs": 14191,
+     "startChar": 201,
+     "endChar": 206
+    },
+    {
+     "text": "akhirnya",
+     "startMs": 14191,
+     "endMs": 14660,
+     "startChar": 207,
+     "endChar": 215
+    },
+    {
+     "text": "disusun",
+     "startMs": 14660,
+     "endMs": 15087,
+     "startChar": 216,
+     "endChar": 223
+    },
+    {
+     "text": "dalam",
+     "startMs": 15087,
+     "endMs": 15385,
+     "startChar": 224,
+     "endChar": 229
+    },
+    {
+     "text": "sepersekian",
+     "startMs": 15385,
+     "endMs": 15983,
+     "startChar": 230,
+     "endChar": 241
+    },
+    {
+     "text": "detik",
+     "startMs": 15983,
+     "endMs": 16324,
+     "startChar": 242,
+     "endChar": 247
+    },
+    {
+     "text": "seolah",
+     "startMs": 16324,
+     "endMs": 16708,
+     "startChar": 248,
+     "endChar": 254
+    },
+    {
+     "text": "tanpa",
+     "startMs": 16708,
+     "endMs": 17135,
+     "startChar": 255,
+     "endChar": 260
+    },
+    {
+     "text": "jeda",
+     "startMs": 17135,
+     "endMs": 17348,
+     "startChar": 261,
+     "endChar": 265
+    },
+    {
+     "text": "sama",
+     "startMs": 17348,
+     "endMs": 17561,
+     "startChar": 266,
+     "endChar": 270
+    },
+    {
+     "text": "sekali.",
+     "startMs": 17561,
+     "endMs": 18201,
+     "startChar": 271,
+     "endChar": 278
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "text": "PageRank menilai halaman berdasarkan tautan masuk berbobot dari halaman-halaman penting lainnya. Prinsip tautan sebagai suara kepercayaan itu hidup terus di algoritma modern dengan banyak tambahan. Web yang saling menaut adalah jaringan suara yang terus dihitung mesinnya.",
+   "audioFile": "bab-4.mp3",
+   "marksFile": "bab-4.marks.json",
+   "durationMs": 16494,
+   "pauseAfterMs": 800,
+   "chapterDurationMs": 17294,
+   "wordCount": 36,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "PageRank",
+     "startMs": 0,
+     "endMs": 452,
+     "startChar": 0,
+     "endChar": 8
+    },
+    {
+     "text": "menilai",
+     "startMs": 452,
+     "endMs": 921,
+     "startChar": 9,
+     "endChar": 16
+    },
+    {
+     "text": "halaman",
+     "startMs": 921,
+     "endMs": 1391,
+     "startChar": 17,
+     "endChar": 24
+    },
+    {
+     "text": "berdasarkan",
+     "startMs": 1391,
+     "endMs": 2073,
+     "startChar": 25,
+     "endChar": 36
+    },
+    {
+     "text": "tautan",
+     "startMs": 2073,
+     "endMs": 2457,
+     "startChar": 37,
+     "endChar": 43
+    },
+    {
+     "text": "masuk",
+     "startMs": 2457,
+     "endMs": 2799,
+     "startChar": 44,
+     "endChar": 49
+    },
+    {
+     "text": "berbobot",
+     "startMs": 2799,
+     "endMs": 3481,
+     "startChar": 50,
+     "endChar": 58
+    },
+    {
+     "text": "dari",
+     "startMs": 3481,
+     "endMs": 3737,
+     "startChar": 59,
+     "endChar": 63
+    },
+    {
+     "text": "halaman-halaman",
+     "startMs": 3737,
+     "endMs": 4591,
+     "startChar": 64,
+     "endChar": 79
+    },
+    {
+     "text": "penting",
+     "startMs": 4591,
+     "endMs": 4975,
+     "startChar": 80,
+     "endChar": 87
+    },
+    {
+     "text": "lainnya.",
+     "startMs": 4975,
+     "endMs": 6212,
+     "startChar": 88,
+     "endChar": 96
+    },
+    {
+     "text": "Prinsip",
+     "startMs": 6212,
+     "endMs": 6596,
+     "startChar": 97,
+     "endChar": 104
+    },
+    {
+     "text": "tautan",
+     "startMs": 6596,
+     "endMs": 7023,
+     "startChar": 105,
+     "endChar": 111
+    },
+    {
+     "text": "sebagai",
+     "startMs": 7023,
+     "endMs": 7449,
+     "startChar": 112,
+     "endChar": 119
+    },
+    {
+     "text": "suara",
+     "startMs": 7449,
+     "endMs": 7748,
+     "startChar": 120,
+     "endChar": 125
+    },
+    {
+     "text": "kepercayaan",
+     "startMs": 7748,
+     "endMs": 8601,
+     "startChar": 126,
+     "endChar": 137
+    },
+    {
+     "text": "itu",
+     "startMs": 8601,
+     "endMs": 8772,
+     "startChar": 138,
+     "endChar": 141
+    },
+    {
+     "text": "hidup",
+     "startMs": 8772,
+     "endMs": 9156,
+     "startChar": 142,
+     "endChar": 147
+    },
+    {
+     "text": "terus",
+     "startMs": 9156,
+     "endMs": 9455,
+     "startChar": 148,
+     "endChar": 153
+    },
+    {
+     "text": "di",
+     "startMs": 9455,
+     "endMs": 9711,
+     "startChar": 154,
+     "endChar": 156
+    },
+    {
+     "text": "algoritma",
+     "startMs": 9711,
+     "endMs": 10180,
+     "startChar": 157,
+     "endChar": 166
+    },
+    {
+     "text": "modern",
+     "startMs": 10180,
+     "endMs": 10820,
+     "startChar": 167,
+     "endChar": 173
+    },
+    {
+     "text": "dengan",
+     "startMs": 10820,
+     "endMs": 11119,
+     "startChar": 174,
+     "endChar": 180
+    },
+    {
+     "text": "banyak",
+     "startMs": 11119,
+     "endMs": 11417,
+     "startChar": 181,
+     "endChar": 187
+    },
+    {
+     "text": "tambahan.",
+     "startMs": 11417,
+     "endMs": 12484,
+     "startChar": 188,
+     "endChar": 197
+    },
+    {
+     "text": "Web",
+     "startMs": 12484,
+     "endMs": 12655,
+     "startChar": 198,
+     "endChar": 201
+    },
+    {
+     "text": "yang",
+     "startMs": 12655,
+     "endMs": 12911,
+     "startChar": 202,
+     "endChar": 206
+    },
+    {
+     "text": "saling",
+     "startMs": 12911,
+     "endMs": 13167,
+     "startChar": 207,
+     "endChar": 213
+    },
+    {
+     "text": "menaut",
+     "startMs": 13167,
+     "endMs": 13593,
+     "startChar": 214,
+     "endChar": 220
+    },
+    {
+     "text": "adalah",
+     "startMs": 13593,
+     "endMs": 13977,
+     "startChar": 221,
+     "endChar": 227
+    },
+    {
+     "text": "jaringan",
+     "startMs": 13977,
+     "endMs": 14404,
+     "startChar": 228,
+     "endChar": 236
+    },
+    {
+     "text": "suara",
+     "startMs": 14404,
+     "endMs": 14745,
+     "startChar": 237,
+     "endChar": 242
+    },
+    {
+     "text": "yang",
+     "startMs": 14745,
+     "endMs": 14959,
+     "startChar": 243,
+     "endChar": 247
+    },
+    {
+     "text": "terus",
+     "startMs": 14959,
+     "endMs": 15215,
+     "startChar": 248,
+     "endChar": 253
+    },
+    {
+     "text": "dihitung",
+     "startMs": 15215,
+     "endMs": 15599,
+     "startChar": 254,
+     "endChar": 262
+    },
+    {
+     "text": "mesinnya.",
+     "startMs": 15599,
+     "endMs": 16494,
+     "startChar": 263,
+     "endChar": 272
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "text": "Perayapan, pengindeksan, dan pemeringkatan adalah rangka pencarian modern. Ratusan sinyal memutuskan urutan jawabanmu.",
+   "audioFile": "vonis.mp3",
+   "marksFile": "vonis.marks.json",
+   "durationMs": 8132,
+   "pauseAfterMs": 1000,
+   "chapterDurationMs": 9132,
+   "wordCount": 13,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Perayapan,",
+     "startMs": 0,
+     "endMs": 623,
+     "startChar": 0,
+     "endChar": 10
+    },
+    {
+     "text": "pengindeksan,",
+     "startMs": 623,
+     "endMs": 1732,
+     "startChar": 11,
+     "endChar": 24
+    },
+    {
+     "text": "dan",
+     "startMs": 1732,
+     "endMs": 1945,
+     "startChar": 25,
+     "endChar": 28
+    },
+    {
+     "text": "pemeringkatan",
+     "startMs": 1945,
+     "endMs": 2671,
+     "startChar": 29,
+     "endChar": 42
+    },
+    {
+     "text": "adalah",
+     "startMs": 2671,
+     "endMs": 3012,
+     "startChar": 43,
+     "endChar": 49
+    },
+    {
+     "text": "rangka",
+     "startMs": 3012,
+     "endMs": 3353,
+     "startChar": 50,
+     "endChar": 56
+    },
+    {
+     "text": "pencarian",
+     "startMs": 3353,
+     "endMs": 3908,
+     "startChar": 57,
+     "endChar": 66
+    },
+    {
+     "text": "modern.",
+     "startMs": 3908,
+     "endMs": 4975,
+     "startChar": 67,
+     "endChar": 74
+    },
+    {
+     "text": "Ratusan",
+     "startMs": 4975,
+     "endMs": 5529,
+     "startChar": 75,
+     "endChar": 82
+    },
+    {
+     "text": "sinyal",
+     "startMs": 5529,
+     "endMs": 5999,
+     "startChar": 83,
+     "endChar": 89
+    },
+    {
+     "text": "memutuskan",
+     "startMs": 5999,
+     "endMs": 6596,
+     "startChar": 90,
+     "endChar": 100
+    },
+    {
+     "text": "urutan",
+     "startMs": 6596,
+     "endMs": 6980,
+     "startChar": 101,
+     "endChar": 107
+    },
+    {
+     "text": "jawabanmu.",
+     "startMs": 6980,
+     "endMs": 8132,
+     "startChar": 108,
+     "endChar": 118
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "text": "Indeks raksasa menunggu kuerimu dalam milidetik setiap saat. Jawaban cepat adalah hasil bacaan sangat lama sebelumnya.",
+   "audioFile": "sesudahnya.mp3",
+   "marksFile": "sesudahnya.marks.json",
+   "durationMs": 7790,
+   "pauseAfterMs": 0,
+   "chapterDurationMs": 7790,
+   "wordCount": 16,
+   "billableCharacters": 0,
+   "words": [
+    {
+     "text": "Indeks",
+     "startMs": 0,
+     "endMs": 324,
+     "startChar": 0,
+     "endChar": 6
+    },
+    {
+     "text": "raksasa",
+     "startMs": 324,
+     "endMs": 921,
+     "startChar": 7,
+     "endChar": 14
+    },
+    {
+     "text": "menunggu",
+     "startMs": 921,
+     "endMs": 1348,
+     "startChar": 15,
+     "endChar": 23
+    },
+    {
+     "text": "kuerimu",
+     "startMs": 1348,
+     "endMs": 1817,
+     "startChar": 24,
+     "endChar": 31
+    },
+    {
+     "text": "dalam",
+     "startMs": 1817,
+     "endMs": 2116,
+     "startChar": 32,
+     "endChar": 37
+    },
+    {
+     "text": "milidetik",
+     "startMs": 2116,
+     "endMs": 2713,
+     "startChar": 38,
+     "endChar": 47
+    },
+    {
+     "text": "setiap",
+     "startMs": 2713,
+     "endMs": 3140,
+     "startChar": 48,
+     "endChar": 54
+    },
+    {
+     "text": "saat.",
+     "startMs": 3140,
+     "endMs": 4079,
+     "startChar": 55,
+     "endChar": 60
+    },
+    {
+     "text": "Jawaban",
+     "startMs": 4079,
+     "endMs": 4548,
+     "startChar": 61,
+     "endChar": 68
+    },
+    {
+     "text": "cepat",
+     "startMs": 4548,
+     "endMs": 4889,
+     "startChar": 69,
+     "endChar": 74
+    },
+    {
+     "text": "adalah",
+     "startMs": 4889,
+     "endMs": 5231,
+     "startChar": 75,
+     "endChar": 81
+    },
+    {
+     "text": "hasil",
+     "startMs": 5231,
+     "endMs": 5615,
+     "startChar": 82,
+     "endChar": 87
+    },
+    {
+     "text": "bacaan",
+     "startMs": 5615,
+     "endMs": 6084,
+     "startChar": 88,
+     "endChar": 94
+    },
+    {
+     "text": "sangat",
+     "startMs": 6084,
+     "endMs": 6425,
+     "startChar": 95,
+     "endChar": 101
+    },
+    {
+     "text": "lama",
+     "startMs": 6425,
+     "endMs": 6724,
+     "startChar": 102,
+     "endChar": 106
+    },
+    {
+     "text": "sebelumnya.",
+     "startMs": 6724,
+     "endMs": 7790,
+     "startChar": 107,
+     "endChar": 118
+    }
+   ]
+  }
+ ]
+}

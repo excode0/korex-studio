@@ -1,0 +1,245 @@
+{
+ "slug": "bluetooth-gelombang-pendek",
+ "channel": "excode",
+ "title": "Bluetooth — Gelombang Pendek untuk Gadget Terdekat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Headphone nirkabelmu tidak terhubung lewat kabel dan tidak lewat WiFi rumah. Ia memakai Bluetooth: radio pita 2,4 GHz yang melompat frekuensi 1.600 kali per detik untuk menghindari interferensi. Standar ini lahir dari konsorsium perusahaan ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Bluetooth",
+    "title": "archive.org:youtube-HBmLOHilRm8 — How To: Comment connecter ma barre de son à mon téléviseur via Bluetooth ? | Samsung",
+    "sourceUrl": "https://archive.org/download/youtube-HBmLOHilRm8/HBmLOHilRm8.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MELOMPAT 1.600 KALI SEDETIK — Menghindari tabrakan.",
+   "dateLabel": "Frequency hopping",
+   "brief": "Radio Bluetooth klasik berpindah kanal 79 kali dalam pita 2,4 GHz. Ia melompat hingga 1.600 kali per detik mengikuti pola yang disepakati bersama. Tabrakan dengan WiFi dan microwave menjadi jarang dan singkat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Bluetooth",
+    "title": "archive.org:youtube-ijh2M88pneU — Parlante Bluetooth LG XBOOM Go PM1 | Conoce a tu nuevo compañero para oír música",
+    "sourceUrl": "https://archive.org/download/youtube-ijh2M88pneU/ijh2M88pneU.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1998 KONSORSIUM LAHIR — Satu standar untuk semua merek.",
+   "dateLabel": "Ericsson dkk.",
+   "brief": "Ericsson mengusulkan teknologi ini pada pertengahan 1990-an. Pada 1998 lima perusahaan membentuk Bluetooth SIG untuk menstandardisasikannya. Nama Harald Bluetooth dipilih sebagai pemersatu Viking teknologi Skandinavia.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BLE MENGHEMAT DAYA — Sensor bertahun-tahun baterai.",
+   "dateLabel": "Bluetooth 4.0 2010",
+   "brief": "Bluetooth Low Energy muncul pada Bluetooth 4.0 pada 2010 untuk perangkat berkala pendek. Sensor kesehatan dan beacon kini berjalan setahun lebih dari baterai kancing. Dua rasa Bluetooth itu melayani dua dunia daya yang berbeda.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DEKAT ADALAH SENJATANYA — Bukan untuk jarak jauh.",
+   "dateLabel": "Puluhan meter saja",
+   "brief": "Bluetooth dirancang untuk personal area puluhan meter, bukan kota. Jangkauannya yang pendek justru fitur privasi dan efisiensi dayanya. Headphone, keyboard, dan sensor adalah kaliber tempurnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Raja Viking untuk jarak dekat.",
+   "dateLabel": "Radio Personal",
+   "brief": "Lompatan frekuensi 2,4 GHz dan hemat daya BLE membuat gadget terdekat saling bicara. Nama raja abad ke-10 itu kini terpatri di miliaran chip.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Audio dan IoT makin padat.",
+   "dateLabel": "Bluetooth Modern",
+   "brief": "Bluetooth audio dan mesh memperluas perannya ke rumah pintar. Gelombang pendek itu kini menghidupi rumah pintar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bluetooth SIG 1998",
+   "caption": "Konsorsium perusahaan yang menstandardisasi radio personal Bluetooth.",
+   "role": "1998",
+   "wikiTitle": "Bluetooth",
+   "sourceUrl": "https://abimedia.ru/chto-takoe-bluetooth/",
+   "imageUrl": "https://abimedia.ru/wp-content/uploads/black-white-image-black-symbol-with-icon-that-says-no-turn-it_1275330-272.jpg",
+   "pageTitle": "Bluetooth - Ð¿ÑÐ¸Ð½ÑÐ¸Ð¿ ÑÐ°Ð±Ð¾ÑÑ Ð¸ Ð¿ÑÐ¸Ð¼ÐµÐ½ÐµÐ½Ð¸Ðµ ÑÐµÑÐ½Ð¾Ð»Ð¾Ð³Ð¸Ð¸",
+   "credit": "abimedia.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bluetooth-sig-1998.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantronics_Voyager_Legend.JPG?width=1400",
+   "existingFile": "photos/bluetooth-sig-1998.jpg",
+   "sizeBytes": 363384,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bluetooth-sig-1998.jpg",
+   "searchQuery": "Bluetooth"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Harald Bluetooth",
+   "caption": "Raja Denmark abad ke-10 yang namanya dipinjam standar ini.",
+   "role": "±960 MASEHI",
+   "wikiTitle": "Harald Bluetooth",
+   "sourceUrl": "https://www.thecollector.com/harald-bluetooth-viking-technology/?",
+   "imageUrl": "https://cdn.thecollector.com/wp-content/uploads/2023/03/harald-bluetooth-viking-technology.jpg?width=2560&height=1440&quality=100&dpr=2",
+   "pageTitle": "Harald Bluetooth: The Viking Who Gave His Name to Wireless Technology TheCollector",
+   "credit": "www.thecollector.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/harald-bluetooth",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/harald-bluetooth.jpg",
+   "searchQuery": "Harald Bluetooth bluetooth"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Radius puluhan meter",
+   "caption": "Lingkungan dalam ruangan tempat Bluetooth dirancang mendominasi.",
+   "role": null,
+   "wikiTitle": "Bluetooth",
+   "sourceUrl": "https://hi-news.ru/eto-interesno/kak-eto-rabotaet-bluetooth.html",
+   "imageUrl": "https://hi-news.ru/wp-content/uploads/2017/12/aid1807823-v4-728px-Use-Bluetooth-Technology-Step-1-Version-5.jpg",
+   "pageTitle": "ÐÐ°Ðº ÑÑÐ¾ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ? Bluetooth",
+   "credit": "hi-news.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/radius-puluhan-meter.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantronics_Voyager_Legend.JPG?width=1400",
+   "existingFile": "photos/radius-puluhan-meter.jpg",
+   "sizeBytes": 363384,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/radius-puluhan-meter.jpg",
+   "searchQuery": "Bluetooth"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Frequency hopping 2,4 GHz",
+   "caption": "Lompatan frekuensi cepat yang menghindari interferensi pita padat.",
+   "role": null,
+   "wikiTitle": "Bluetooth",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bluetooth",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Plantronics_Voyager_Legend.JPG",
+   "pageTitle": "File:Plantronics Voyager Legend.JPG",
+   "credit": "CIA MAN275",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/frequency-hopping-2-4-ghz.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantronics_Voyager_Legend.JPG?width=1400",
+   "existingFile": "photos/frequency-hopping-2-4-ghz.jpg",
+   "sizeBytes": 363384
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

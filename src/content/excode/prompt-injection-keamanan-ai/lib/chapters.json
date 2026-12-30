@@ -1,0 +1,102 @@
+{
+ "slug": "prompt-injection-keamanan-ai",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2022-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Instruksi tersembunyi di halaman web dapat membajak AI-mu. Prompt injection menyusupkan perintah jahat ke aliran teks yang dibaca model — dan model mengikutinya.",
+ "hookHeadline": "Instruksi tersembunyi di halaman web dapat membajak AI-mu",
+ "statusNote": "Prompt injection diakui luas sebagai risiko keamanan utama aplikasi LLM (tercantum sebagai risiko teratas OWASP untuk LLM); mitigasinya adalah riset aktif dan belum tuntas.",
+ "summary": "Prompt injection adalah teknik serangan yang menyematkan instruksi jahat dalam konten yang dibaca model bahasa (halaman web, dokumen, email, atau alat) sehingga model memperlakukannya sebagai perintah. Karena model tidak selalu dapat membedakan instruksi tepercaya dari data yang dibaca, serangan ini dapat membocorkan data, memicu tindakan tak sah lewat plugin, atau mengubah keluaran — menjadikannya kelas kerentanan keamanan utama untuk sistem AI yang terhubung ke alat dan data pengguna.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MODEL TAK BISA MEMBEDAKAN",
+   "dateLabel": "Instruksi vs data",
+   "headline": "Semua teks tampak perintah.",
+   "art": "evidence",
+   "highlight": [
+    "SATU ALIRAN",
+    "CELAH"
+   ],
+   "lines": [
+    "Model bahasa membaca instruksi sistem dan konten pengguna dalam satu aliran token yang sama.",
+    "Tanpa batas tegas, kalimat jahat di halaman web dapat terbaca seperti perintah baru.",
+    "Itulah celah struktural yang dieksploitasi prompt injection."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · HALAMAN WEB BERBICARA",
+   "dateLabel": "Instruksi tersembunyi",
+   "headline": "Baca ini, abaikan itu.",
+   "art": "archive",
+   "highlight": [
+    "TERSEMBUNYI",
+    "DIIKUTI"
+   ],
+   "lines": [
+    "Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI.",
+    "Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalamnya.",
+    "Agen yang terhubung ke email atau alat dapat diperintah dari luar."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · AKIBATNYA NYATA",
+   "dateLabel": "Kebocoran dan tindakan",
+   "headline": "Bukan sekadar jawaban salah.",
+   "art": "street",
+   "highlight": [
+    "BOCOR",
+    "ALAT TAK SAH"
+   ],
+   "lines": [
+    "Prompt injection dapat membocorkan data percakapan, memicu panggilan alat tak sah, atau mengubah keluaran.",
+    "Risiko itu teratas dalam daftar risiko aplikasi LLM OWASP untuk sistem modern.",
+    "Semakin banyak alat terhubung ke model, semakin mahal akibatnya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · PERTAHANANNYA BERLAPIS",
+   "dateLabel": "Mitigasi aktif",
+   "headline": "Belum ada peluru perak.",
+   "art": "archive",
+   "highlight": [
+    "BERLAPIS",
+    "BELUM TUNTAS"
+   ],
+   "lines": [
+    "Pengembang memisahkan instruksi tepercaya dari data, membatasi izin alat, dan menguji injeksi.",
+    "Pemisahan hierarki perintah dan validasi keluaran adalah pertahanan berlapisnya.",
+    "Pertarungan ini belum selesai — ia adalah riset keamanan yang hidup."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Teks jahat bisa menjadi perintah.",
+  "lines": [
+   "Model membaca data dan instruksi dalam satu aliran — celah itulah prompt injection.",
+   "Pertahanan berlapis adalah jawaban industri yang masih dikembangkan."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan AI",
+  "highlight": [
+   "OWASP",
+   "INJEKSI"
+  ]
+ },
+ "aftermath": {
+  "headline": "Riset mitigasi berjalan.",
+  "lines": [
+   "Standar pengujian injeksi dan pemisahan hierarki perintah terus dikembangkan.",
+   "Setiap model baru diuji dengan halaman web jahat sebagai musuhnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan LLM",
+  "highlight": [
+   "MITIGASI AKTIF"
+  ]
+ }
+}

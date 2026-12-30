@@ -1,0 +1,223 @@
+{
+ "slug": "cara-kerja-ssh-terminal-aman",
+ "channel": "excode",
+ "title": "Cara Kerja SSH — Terowongan Terenkripsi ke Server Jauhmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Terminal jarak jauh tanpa pengintai. SSH mengenkripsi seluruh sesi loginmu ke server — kata sandi dan perintahmu bepergian dalam terowongan terkunci.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TELNET MEMBIARKAN SEMUA TERBACA — Kata sandi berjalan telanjang.",
+   "dateLabel": "Era teks terbuka",
+   "brief": "Sebelum SSH, protokol seperti Telnet mengirim kata sandi dan perintah sebagai teks terbuka. Siapa pun di jalur jaringan yang sama dapat membaca sesi administrasimu. Kelemahan warisan itulah yang hendak dibunuh SSH sejak pertengahan 1990-an.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KENALAN DENGAN FINGERPRINT — Sidik kunci server.",
+   "dateLabel": "Verifikasi host",
+   "brief": "Pada awal sesi server menunjukkan kunci host publiknya kepada klien. Klien memeriksa sidik kunci itu terhadap catatan yang dipercayai sebelumnya. Bila cocok, sesi dilanjutkan dalam keyakinan berbicara dengan server yang benar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KUNCI DINEGOSIASIKAN — Rahasia tanpa pernah berbagi rahasia.",
+   "dateLabel": "Pertukaran kunci",
+   "brief": "Klien dan server menyepakati kunci sesi simetris lewat pertukaran kunci publik. Seluruh isi sesi — perintah dan keluarannya — terenkripsi sejak titik itu. Pengintip di tengah hanya melihat byte acak yang tak bermakna.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · STANDAR 2006 — Resmi dan awet.",
+   "dateLabel": "RFC 4251 SSH-2",
+   "brief": "Spesifikasi SSH-2 diterbitkan sebagai RFC 4251 pada Januari 2006. Format paket dan pertukaran kuncinya menjadi standar yang diimplementasikan luas. Hampir semua administrasi server modern berjalan di rel yang sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terowongan untuk terminal jauh.",
+   "dateLabel": "Administrasi Sistem",
+   "brief": "Verifikasi kunci host dan negosiasi kunci sesi mengenkripsi seluruh sesi SSH. RFC 4251 tahun 2006 membuat Telnet menjadi fosil administrasi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kunci publik menggantikan sandi.",
+   "dateLabel": "DevOps Modern",
+   "brief": "Autentikasi kunci publik SSH kini menjadi praktik standar menggantikan kata sandi. Setiap sesi baru mewarisi verifikasi yang sama.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kunci host server",
+   "caption": "Kunci publik server yang diverifikasi klien pada awal sesi SSH.",
+   "role": "IDENTITAS SERVER",
+   "wikiTitle": "Secure Shell",
+   "sourceUrl": "https://blog.sucuri.net/2023/09/what-is-secure-shell-ssh-how-to-use-it-security-best-practices.html",
+   "imageUrl": "https://blog.sucuri.net/wp-content/uploads/2023/09/Blog-Post-What-is-Secure-Shell-SSH-How-to-Use-It_-Security-Best-Practices.png",
+   "pageTitle": "What is Secure Shell (SSH) & How to Use It: Security & Best Practices",
+   "credit": "blog.sucuri.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kunci-host-server",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kunci-host-server.png",
+   "searchQuery": "Secure Shell shell"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kunci sesi SSH",
+   "caption": "Kunci simetris sekali pakai hasil pertukaran awal untuk enkripsi sesi.",
+   "role": "SESI TERENKRIPSI",
+   "wikiTitle": "Secure Shell",
+   "sourceUrl": "https://www.securitylab.ru/analytics/544191.php",
+   "imageUrl": "https://cdn.securitylab.ru/upload/medialibrary/d27/6rlpv1jn20yazbq0rcd2rdtpny9dfdta.png",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Secure Shell (SSH) Ð¸ ÐºÐ°Ðº ÐµÐ³Ð¾ Ð¿ÑÐ°Ð²Ð¸Ð»ÑÐ½Ð¾ Ð¸ÑÐ¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÑ",
+   "credit": "www.securitylab.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kunci-sesi-ssh",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kunci-sesi-ssh.png",
+   "searchQuery": "Secure Shell shell"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Terminal jarak jauh",
+   "caption": "Sesi interaksi administrasi yang diamankan SSH dari ujung ke ujung.",
+   "role": null,
+   "wikiTitle": "Secure Shell",
+   "sourceUrl": "https://blog.sucuri.net/2023/09/what-is-secure-shell-ssh-how-to-use-it-security-best-practices.html",
+   "imageUrl": "https://blog.sucuri.net/wp-content/uploads/2023/09/Phase-3-Begin-Transfer-1-1180x480.png",
+   "pageTitle": "What is Secure Shell (SSH) & How to Use It: Security & Best Practices",
+   "credit": "blog.sucuri.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/terminal-jarak-jauh",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/terminal-jarak-jauh.png",
+   "searchQuery": "Secure Shell shell"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Verifikasi host key",
+   "caption": "Pemeriksaan sidik kunci host server oleh klien sebelum sesi berjalan.",
+   "role": null,
+   "wikiTitle": "Secure Shell",
+   "sourceUrl": "https://helenix.com/blog/ssh-secure-shell-protocol/",
+   "imageUrl": "https://helenix.com/wp-content/uploads/2023/03/Group-2399.jpg",
+   "pageTitle": "What Is SSH (Secure Shell) and How Does It Work?Â - Helenix",
+   "credit": "helenix.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/verifikasi-host-key",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/verifikasi-host-key.jpg",
+   "searchQuery": "Secure Shell shell"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

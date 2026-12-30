@@ -1,0 +1,223 @@
+{
+ "slug": "sensor-parkir-ultrasonik",
+ "channel": "excode",
+ "title": "Sensor Parkir Ultrasonik — Dengung yang Mengukur Jarak",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dengungnya mengukur jarak. Sensor parkir ultrasonik menghitung pantulan suaramu untuk memperingatkan benturan belakang mobil.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · GELOMBANG TAK TERDENGAR — Bunyi terlalu tinggi.",
+   "dateLabel": "40 kilohertz dipancarkan",
+   "brief": "Sensor parkir memancarkan denyutan gelombang suara berfrekuensi sekitar empat puluh kilohertz dari bemper belakang mobil penggunanya. Frekuensi ultrasonik itu jauh melampau jangkauan pendengaran manusia mana pun yang berada di sekitar mobil",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PANTUL KEMBALI DIHITUNG — Jarak dalam sentimeter.",
+   "dateLabel": "Waktu tempuh gema",
+   "brief": "Denyutan ultrasonik itu merambat keluar memantul pada tembok atau kendaraan di belakang mobil lalu kembali ke sensor penerimanya. Sirkuit mobil mengukur waktu tempuh bolak balik gema suara itu dan menghitung jarak objeknya dalam sentimeter ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BEEP MERAPAT DEKAT — Bunyi jadi rapat.",
+   "dateLabel": "Peringatan jarak",
+   "brief": "Sistem mengubah jarak yang dihitung itu menjadi bunyi bip peringatan yang mengikuti kedekatan objek di belakang mobil. Jarak jauh menghasilkan bip perlahan terputus-putus yang berubah menjadi nada kontinu rapat saat objek sangat dekat. Buny",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TITIK BUTANYA TETAP ADA — Sensor bukan mata penuh.",
+   "dateLabel": "Sudut dan permukaan",
+   "brief": "Sensor parkir ultrasonik memiliki titik buta pada sudut tajam dan permukaan penyerap suara seperti busa tebal di belakang mobil. Objek tipis seperti tiang kecil atau permukaan miring dapat luput dari deteksi denyutan ultrasoniknya sama seka",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dengung tak terdengar mengukur ruang belakangmu.",
+   "dateLabel": "Keselamatan parkir",
+   "brief": "Denyutan ultrasonik 40kHz memantul dari objek belakang dan waktu tempuhnya diubah menjadi jarak sentimeteran oleh sirkuit mobil. Bip yang merapat menjadi kontinu memperingatkan pengemudi bahwa benturan sudah sangat dekat di belakangnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bip yang menghitung benturan sebelum terjadi.",
+   "dateLabel": "Mobil mundur",
+   "brief": "Sensor parkir mendengarkan gemanya sendiri dari tembok dan kendaraan di belakang mobilmu setiap saat mundur. Semakin rapat bipnya semakin dekat mobilmu dengan bahaya benturan di belakangnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Transduser ultrasonik parkir",
+   "caption": "Pemancar penerima gelombang suara 40kHz di bemper mobil yang mengukur jarak objek dari pantulan denyutannya.",
+   "role": "UKUR PANTULAN",
+   "wikiTitle": "Ultrasonic sensor",
+   "sourceUrl": "https://www.migatron.com/ultrasonic-sensor-applications/",
+   "imageUrl": "https://www.migatron.com/wp-content/uploads/2016/11/RPS-409A_A.jpg",
+   "pageTitle": "10 Real-World Applications of Ultrasonic Sensors",
+   "credit": "www.migatron.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/transduser-ultrasonik-parkir",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/transduser-ultrasonik-parkir.jpg",
+   "searchQuery": "Ultrasonic sensor sensor"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Denyutan 40 kilohertz",
+   "caption": "Gelombang suara tak terdengar yang dipancarkan sensor parkir memantul kembali dari objek di belakang mobil.",
+   "role": "TAK TERDENGAR",
+   "wikiTitle": "Ultrasonics",
+   "sourceUrl": "https://www.bjultrasonic.com/ru/what-is-an-ultrasonic-sensor/",
+   "imageUrl": "https://www.bjultrasonic.com/wp-content/uploads/2013/04/Ultrasonic-transducers-or-ultrasonic-sensors.jpg",
+   "pageTitle": "Ð£Ð»ÑÑÑÐ°Ð·Ð²ÑÐºÐ¾Ð²ÑÐµ Ð´Ð°ÑÑÐ¸ÐºÐ¸: Ð¿ÑÐ¸Ð½ÑÐ¸Ð¿ ÑÐ°Ð±Ð¾ÑÑ Ð¸ Ð¿ÑÐ¸Ð¼ÐµÐ½ÐµÐ½Ð¸Ðµ",
+   "credit": "www.bjultrasonic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/denyutan-40-kilohertz",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/denyutan-40-kilohertz.jpg",
+   "searchQuery": "Ultrasonics sensor"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Bumper belakang mobil",
+   "caption": "Tempat sensor parkir ultrasonik tertanam mengukur jarak objek belakang mobil penggunanya saat mundur.",
+   "role": null,
+   "wikiTitle": "Car bumpers",
+   "sourceUrl": "https://dpperfumumcy.com/Xigeapg-Pcs-Car-Bumper-PDC-Parking-Sensor-Parking-Brake-Components-68498/",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51qAgRysbPL._AC_SL1024_.jpg",
+   "pageTitle": "Xigeapg 4Pcs Car Bumper PDC Parking Sensor Detector Reverse Sensor for I40 2008-2015 Automotive dpperfumumcy Brake System",
+   "credit": "dpperfumumcy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bumper-belakang-mobil",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bumper-belakang-mobil.jpg",
+   "searchQuery": "Car bumpers sensor"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Waktu tempuh pantulan suara",
+   "caption": "Pengukuran bolak balik denyutan ultrasonik yang diubah sirkuit mobil menjadi jarak objek dalam sentimeternya.",
+   "role": null,
+   "wikiTitle": "Echo time-of-flight",
+   "sourceUrl": "https://mobygeek.com/mobile/time-of-flight-sensors-will-level-up-your-smartphone-capability-what-is-it-7582",
+   "imageUrl": "https://img.mobygeek.com/resize/730x-/2019/08/05/1-750x750-ae57.jpg",
+   "pageTitle": "Time-Of-Flight Sensors Will Level Up Your Smartphone Capability - MobyGeek.com",
+   "credit": "mobygeek.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/waktu-tempuh-pantulan-suara",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/waktu-tempuh-pantulan-suara.jpg",
+   "searchQuery": "Echo time-of-flight sensor"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

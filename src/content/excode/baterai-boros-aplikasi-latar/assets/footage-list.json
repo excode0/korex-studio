@@ -1,0 +1,223 @@
+{
+ "slug": "baterai-boros-aplikasi-latar",
+ "channel": "excode",
+ "title": "Baterai Boros Aplikasi Latar — Ponsel yang Tak Pernah Benar-Benar Tidur",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Aplikasi diam menguras bateraimu. Ponsel yang tampak tidur sebenarnya dibangunkan terus oleh aplikasi latar yang haus daya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LAYAR MATI BUKAN TIDUR — Ponsel tetap bekerja.",
+   "dateLabel": "Aplikasi latar",
+   "brief": "Saat layar padam, ponsel tidak serta-merta berhenti bekerja di dalam tubuhnya sama sekali. Aplikasi latar terus menyinkronkan data, memeriksa pesan, dan melacak lokasi secara berkala. Pengguna mengira ponsel beristirahat padahal di dalamnya",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · WAKELOCK MENAHAN BANGUN — Tak boleh tidur.",
+   "dateLabel": "Kunci prosesor",
+   "brief": "Aplikasi dapat meminta wakelock yang menahan prosesor ponsel tetap terjaga penuh tanpa layar menyala. Satu wakelock yang macet dapat membuat prosesor terjaga berjam-jam tanpa henti sama sekali. Pengurasan seperti inilah yang membuat baterai",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TERBANGUN BERKALI-KALI KECIL — Tetesan jadi banjir.",
+   "dateLabel": "Sinkronisasi diam",
+   "brief": "Sinkronisasi pesan, email, dan pembaruan aplikasi membangunkan ponsel berkali-kali dalam semalam seperlunya. Setiap terbangun kecil hanya sebentar tetapi ratusan kali jumlahnya menumpuk menjadi pengurasan nyata. Analogi tetesan air yang men",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SISTEM KINI MEMBATASI — Latar dijinakkan.",
+   "dateLabel": "Doze dan standby",
+   "brief": "Android modern membatasi aplikasi latar agresif melalui Doze dan App Standby sejak bertahun-tahun refining. Aplikasi yang jarang dipakai ditidurkan lebih dalam oleh sistem seiring waktu berlalunya. Statistik baterai di pengaturan menjadi pe",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Semalaman diam, pagi hari kritis.",
+   "dateLabel": "Manajemen baterai",
+   "brief": "Wakelock dan sinkronisasi latar menguras baterai tanpa layar menyala. Pembatasan sistem modern menjinakkan pengurasan itu sebagian.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ponselmu bekerja saat kau tidur.",
+   "dateLabel": "Pengaturan ponsel",
+   "brief": "Statistik baterai menunjukkan siapa yang tidak membiarkan perangkatmu beristirahat. Membatasi latar aplikasi tak penting adalah penghematan tercepat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Wakelock aplikasi",
+   "caption": "Kunci prosesor yang menahan ponsel tetap terjaga oleh aplikasi latar tanpa layar menyala.",
+   "role": "TAHAN TERJAGA",
+   "wikiTitle": "Wakelock (Android)",
+   "sourceUrl": "https://ru.joecomp.com/gt-explains-android-wakelocks",
+   "imageUrl": "https://i.joecomp.com/img/android-apps/175/gt-explains-android-wakelocks-how-to-detect-and-fix-them_4.jpg",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Android WakeLock Ð¸ ÐºÐ°Ðº Ð¸Ñ Ð¸ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ - Android 2026",
+   "credit": "ru.joecomp.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wakelock-aplikasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wakelock-aplikasi.png",
+   "searchQuery": "Wakelock (Android) wakelock"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Prosesor terjaga",
+   "caption": "Unit utama ponsel yang seharusnya tidur nyenyak saat layar padam berkepanjangan semalaman.",
+   "role": "SEHARUSNYA TIDUR",
+   "wikiTitle": "Processor",
+   "sourceUrl": "https://ru.joecomp.com/gt-explains-android-wakelocks",
+   "imageUrl": "https://i.joecomp.com/img/android-apps/175/gt-explains-android-wakelocks-how-to-detect-and-fix-them_2.jpg",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Android WakeLock Ð¸ ÐºÐ°Ðº Ð¸Ñ Ð¸ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ - Android 2026",
+   "credit": "ru.joecomp.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/prosesor-terjaga",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/prosesor-terjaga.png",
+   "searchQuery": "Processor wakelock"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ponsel semalaman",
+   "caption": "Periode layar mati berjam-jam saat pengurasan latar diam-diam terakumulasi paling besar.",
+   "role": null,
+   "wikiTitle": "Overnight phone",
+   "sourceUrl": "https://blog.easyacc.com/2017/03/03/should-you-charge-your-phone-overnight/",
+   "imageUrl": "https://blog.easyacc.com/wp-content/uploads/2020/12/4efc3-01-2.jpg?w=700&h=525",
+   "pageTitle": "Should You Charge Your Phone Overnight",
+   "credit": "blog.easyacc.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ponsel-semalaman",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ponsel-semalaman.jpg",
+   "searchQuery": "Overnight phone"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Statistik penggunaan baterai",
+   "caption": "Rincian sistem yang menunjukkan aplikasi penguras daya saat layar menyala dan padam.",
+   "role": null,
+   "wikiTitle": "Battery usage settings",
+   "sourceUrl": "https://www.groovypost.com/howto/wakelock-detector-battery-standby/",
+   "imageUrl": "https://www.groovypost.com/wp-content/uploads/2013/05/Screen-wakelock.png",
+   "pageTitle": "Find Out Whatâs Eating Your Android Deviceâs Battery When in Standby",
+   "credit": "www.groovypost.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/statistik-penggunaan-baterai",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/statistik-penggunaan-baterai.png",
+   "searchQuery": "Battery usage settings wakelock"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

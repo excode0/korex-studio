@@ -1,0 +1,262 @@
+{
+ "slug": "enkripsi-ujung-ke-ujung-pesan",
+ "title": "Enkripsi Ujung-ke-Ujung Pesan — Hanya Dua Ujung yang Bisa Membaca",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3030,
+ "totalSeconds": 101,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Protokol Signal",
+   "headline": "Hanya pengirim dan penerima bisa membaca.",
+   "lines": [
+    "Hanya pengirim dan penerima bisa membaca. Enkripsi ujung-ke-ujung mengunci pesan di perangkatmu sebelum server menyentuhnya."
+   ],
+   "audioSec": 8.561,
+   "startFrame": 0,
+   "durationFrames": 257,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Hanya pengirim dan penerima bisa membaca."
+    },
+    {
+     "index": 1,
+     "text": "Enkripsi ujung-ke-ujung mengunci pesan di perangkatmu sebelum server menyentuhnya."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · AMPLOP TERTUTUP",
+   "day": 0,
+   "dateLabel": "Peran server",
+   "headline": "Pengantar buta.",
+   "lines": [
+    "Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya.",
+    "Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima.",
+    "Walau operator server jahat, isi percakapan tetap bukan miliknya."
+   ],
+   "audioSec": 15.076,
+   "startFrame": 257,
+   "durationFrames": 452,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya."
+    },
+    {
+     "index": 1,
+     "text": "Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima."
+    },
+    {
+     "index": 2,
+     "text": "Walau operator server jahat, isi percakapan tetap bukan miliknya."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · KUNCI BERTUKAR AMAN",
+   "day": 30,
+   "dateLabel": "Diffie-Hellman",
+   "headline": "Tanpa pernah bertemu fisik.",
+   "lines": [
+    "Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik.",
+    "Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslinya.",
+    "Penyerang yang menyadap seluruh negosiasi tetap tidak dapat menurunkannya."
+   ],
+   "audioSec": 15.759,
+   "startFrame": 709,
+   "durationFrames": 473,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik."
+    },
+    {
+     "index": 1,
+     "text": "Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslinya."
+    },
+    {
+     "index": 2,
+     "text": "Penyerang yang menyadap seluruh negosiasi tetap tidak dapat menurunkannya."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · KUNCI BARU TIAP PESAN",
+   "day": 60,
+   "dateLabel": "Forward secrecy",
+   "headline": "Bocor satu, lain aman.",
+   "lines": [
+    "Protokol modern seperti Signal mengganti kunci sesi pada setiap pesan atau sesi singkat.",
+    "Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat percakapan.",
+    "Inilah makna forward secrecy: masa lalu tetap terkunci walau kunci kini jatuh."
+   ],
+   "audioSec": 17.294,
+   "startFrame": 1182,
+   "durationFrames": 519,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Protokol modern seperti Signal mengganti kunci sesi"
+    },
+    {
+     "index": 1,
+     "text": "pada setiap pesan atau sesi singkat."
+    },
+    {
+     "index": 2,
+     "text": "Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat percakapan."
+    },
+    {
+     "index": 3,
+     "text": "Inilah makna forward secrecy: masa lalu tetap terkunci walau kunci kini jatuh."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · BATASNYA DI UJUNG",
+   "day": 90,
+   "dateLabel": "Keamanan gawai",
+   "headline": "E2EE bukan jimat.",
+   "lines": [
+    "Enkripsi melindungi isi dalam perjalanan, bukan layar yang sudah disadap perangkat lunak jahat.",
+    "Tangkapan layar penerima dan cadangan cloud yang tak terenkripsi adalah jalur baca lain.",
+    "Keamanantotal selalu ditentukan ujung terlemahnya: gawai manusia dan perangkatnya."
+   ],
+   "audioSec": 17.124,
+   "startFrame": 1701,
+   "durationFrames": 514,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Enkripsi melindungi isi dalam perjalanan, bukan layar"
+    },
+    {
+     "index": 1,
+     "text": "yang sudah disadap perangkat lunak jahat."
+    },
+    {
+     "index": 2,
+     "text": "Tangkapan layar penerima dan cadangan cloud"
+    },
+    {
+     "index": 3,
+     "text": "yang tak terenkripsi adalah jalur baca lain."
+    },
+    {
+     "index": 4,
+     "text": "Keamanantotal selalu ditentukan ujung terlemahnya: gawai manusia dan perangkatnya."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Aplikasi pesan",
+   "headline": "Dua ujung memegang kunci.",
+   "lines": [
+    "Server hanya mengantar amplop tertutup selamanya.",
+    "Forward secrecy menjaga masa lalu tetap terkunci."
+   ],
+   "audioSec": 7.455,
+   "startFrame": 2215,
+   "durationFrames": 224,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server hanya mengantar amplop tertutup selamanya."
+    },
+    {
+     "index": 1,
+     "text": "Forward secrecy menjaga masa lalu tetap terkunci."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Kriptografi pesan",
+   "headline": "Privasi adalah arsitektur, bukan janji.",
+   "lines": [
+    "Tanpa kunci di server, tidak ada yang bisa diserahkan secara paksa di sana.",
+    "Titik lemah selalu berpindah ke gawai penggunanya."
+   ],
+   "audioSec": 7.961,
+   "startFrame": 2439,
+   "durationFrames": 239,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Tanpa kunci di server, tidak ada"
+    },
+    {
+     "index": 1,
+     "text": "yang bisa diserahkan secara paksa di sana."
+    },
+    {
+     "index": 2,
+     "text": "Titik lemah selalu berpindah ke gawai penggunanya."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — End-to-end encryption.",
+    "Wikipedia EN — Signal Protocol.",
+    "Signal — Signal — resmi.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2678,
+   "durationFrames": 352,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — End-to-end encryption."
+    },
+    {
+     "index": 2,
+     "text": "Wikipedia EN — Signal Protocol."
+    },
+    {
+     "index": 3,
+     "text": "Signal — Signal — resmi."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

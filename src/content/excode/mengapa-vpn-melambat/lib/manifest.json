@@ -1,0 +1,240 @@
+{
+ "slug": "mengapa-vpn-melambat",
+ "title": "Mengapa VPN Memperlambat Internetmu",
+ "subtitle": "Tunel enkripsi menambah beban, jarak server menambah latensi, dan protokol lama menambah overhead di setiap paket",
+ "subGenre": "jaringan-privasi",
+ "channel": "excode",
+ "region": "Internet",
+ "yearLabel": "Teknologi VPN",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan faktor teknis umum; besar perlambatan nyata berbeda per penyedia, server, dan jaringan pengguna.",
+ "contentWarning": "Pembahasan jaringan umum; VPN sah untuk privasi dan kerja jarak jauh, bukan alat menghindari hukum.",
+ "hook": "VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi, jarak server, dan protokol tunel yang berat.",
+ "summary": "VPN memperlambat koneksi melalui tiga mekanisme utama: enkripsi dan dekripsi di setiap paket menambah kerja prosesor; lalu lintas diputar melalui server VPN yang sering lebih jauh daripada tujuan asli; dan protokol lama seperti OpenVPN dapat menambah overhead dan fragmentasi paket. Pemilihan server terdekat yang kosong, protokol modern WireGuard yang ramping, dan perangkat keras bertenaga dapat meminimalkan perlambatan hingga nyaris tak terasa untuk sebagian besar pemakaian.",
+ "cast": [
+  {
+   "label": "Server VPN jauh",
+   "caption": "Titik putar lalu lintas yang sering berada lebih jauh daripada tujuan asli pengguna.",
+   "role": "RUTE MEMUTAR",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "wikiTitle": "Virtual private network",
+   "imageUrl": "/assets/photos/mengapa-vpn-melambat/server-vpn-jauh.jpg",
+   "credit": "www.mbaknol.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Protokol WireGuard",
+   "caption": "Protokol VPN modern ramping dengan overhead kecil dibanding protokol pendahulunya.",
+   "role": "RINGAN MODERN",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/WireGuard",
+   "wikiTitle": "WireGuard",
+   "imageUrl": "/assets/photos/mengapa-vpn-melambat/protokol-wireguard.png",
+   "credit": "habr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Jaringan rumah pengguna",
+   "caption": "Garis awal internet yang ikut menentukan seberapa terasa tambahan beban VPN.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Home_network",
+   "wikiTitle": "Home network",
+   "imageUrl": "/assets/photos/mengapa-vpn-melambat/jaringan-rumah-pengguna.jpg",
+   "credit": "hackaday.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Uji kecepatan sebelum-sesudah",
+   "caption": "Perbandingan throughput dan latensi yang menunjukkan besar perlambatan VPN pada jaringan tertentu.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/VPN_speed_test",
+   "wikiTitle": "VPN speed test",
+   "imageUrl": "/assets/photos/mengapa-vpn-melambat/uji-kecepatan-sebelum-sesudah.png",
+   "credit": "www.expressvpn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · ENKRIPSI BUKAN GRATIS",
+   "day": 0,
+   "dateLabel": "Kerja prosesor",
+   "headline": "Setiap paket diproses.",
+   "lines": [
+    "Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima.",
+    "Perangkat lemah seperti router murah terasa paling berat menanggung kerja kriptografi ekstra ini.",
+    "CPU yang bekerja lebih keras berarti waktu tempuh tiap paket ikut bertambah."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI BERBIAYA",
+    "CPU KERJA"
+   ]
+  },
+  {
+   "chapter": "BAB · RUTE MEMUTAR JAUH",
+   "day": 30,
+   "dateLabel": "Geografi server",
+   "headline": "Semakin jauh semakin lambat.",
+   "lines": [
+    "Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet.",
+    "Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang nyata.",
+    "Server terdekat biasanya memberi perlambatan paling kecil dibanding server jauh."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SERVER JAUH",
+    "LATENSI NAIK"
+   ]
+  },
+  {
+   "chapter": "BAB · PROTOKOL MEMBUAT BEDA",
+   "day": 60,
+   "dateLabel": "WireGuard vs OpenVPN",
+   "headline": "Ramping menang.",
+   "lines": [
+    "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut.",
+    "WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil.",
+    "Memilih protokol yang tepat sering lebih berdampak daripada mengganti penyedia."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "WireGuard RINGAN",
+    "OVERHEAD KECIL"
+   ]
+  },
+  {
+   "chapter": "BAB · SERVER PENUH PENUH SESAK",
+   "day": 90,
+   "dateLabel": "Kapasitas bersama",
+   "headline": "Jam sibuk terasa.",
+   "lines": [
+    "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk.",
+    "Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata.",
+    "Server kosong di luar jam ramai dapat terasa jauh lebih cepat pada penyedia yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "JAM SIBUK",
+    "SERVER PENUH"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Perlambatan adalah harga rute aman.",
+  "lines": [
+   "Enkripsi, jarak, dan protokol adalah tiga pajak utamanya.",
+   "Server dekat plus WireGuard meminimalkan ketiganya."
+  ],
+  "art": "archive",
+  "dateLabel": "Jaringan pribadi",
+  "highlight": [
+   "3 PENYEBAB"
+  ]
+ },
+ "aftermath": {
+  "headline": "Cepat atau aman adalah spesifikasi.",
+  "lines": [
+   "VPN yang baik mengecilkan pajaknya hingga tak terasa.",
+   "Pilihan server dan protokol menentukan pengalaman harianmu."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi jaringan",
+  "highlight": [
+   "PILIH TEPAT"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Virtual private network",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "WireGuard",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/WireGuard",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "VPN performance — research",
+   "publisher": "IEEE",
+   "url": "https://ieeexplore.ieee.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · ENKRIPSI BUKAN GRATIS",
+   "day": 0,
+   "dateLabel": "Kerja prosesor",
+   "headline": "Setiap paket diproses.",
+   "lines": [
+    "Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima.",
+    "Perangkat lemah seperti router murah terasa paling berat menanggung kerja kriptografi ekstra ini.",
+    "CPU yang bekerja lebih keras berarti waktu tempuh tiap paket ikut bertambah."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI BERBIAYA",
+    "CPU KERJA"
+   ]
+  },
+  {
+   "chapter": "BAB · RUTE MEMUTAR JAUH",
+   "day": 30,
+   "dateLabel": "Geografi server",
+   "headline": "Semakin jauh semakin lambat.",
+   "lines": [
+    "Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet.",
+    "Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang nyata.",
+    "Server terdekat biasanya memberi perlambatan paling kecil dibanding server jauh."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SERVER JAUH",
+    "LATENSI NAIK"
+   ]
+  },
+  {
+   "chapter": "BAB · PROTOKOL MEMBUAT BEDA",
+   "day": 60,
+   "dateLabel": "WireGuard vs OpenVPN",
+   "headline": "Ramping menang.",
+   "lines": [
+    "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut.",
+    "WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil.",
+    "Memilih protokol yang tepat sering lebih berdampak daripada mengganti penyedia."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "WireGuard RINGAN",
+    "OVERHEAD KECIL"
+   ]
+  },
+  {
+   "chapter": "BAB · SERVER PENUH PENUH SESAK",
+   "day": 90,
+   "dateLabel": "Kapasitas bersama",
+   "headline": "Jam sibuk terasa.",
+   "lines": [
+    "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk.",
+    "Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata.",
+    "Server kosong di luar jam ramai dapat terasa jauh lebih cepat pada penyedia yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "JAM SIBUK",
+    "SERVER PENUH"
+   ]
+  }
+ ]
+}

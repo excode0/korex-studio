@@ -1,0 +1,220 @@
+{
+ "slug": "cartridge-game-pin-rom",
+ "channel": "excode",
+ "title": "Cartridge Game Pin ROM — Pita Emas Penyelamat Memori",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Pin emasnya membaca permainanmu. Kontak cartridge game menyambung chip ROM ke konsol terbaca seketika oleh sirkuit gimmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PROGRAM DI DALAM CANGKANG — Permainan utuh tersimpan.",
+   "dateLabel": "Chip ROM permanen",
+   "brief": "Seluruh program permainan tersimpan permanen di dalam chip ROM yang tertutup rapat di dalam cangkang plastik cartridge gimnya. Tidak ada bagian permainan yang perlu dimuat dari sumber lain setelah cartridge itu dibuat di pabriknya. Penyimpa",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PIN EMAS MENANCAP KE SLOT — Sirkuit konsol terhubung.",
+   "dateLabel": "Kontak jalur data",
+   "brief": "Deretan kontak pin berlapis emas di ujung cartridge menancap ke slot konsol menghubungkan setiap jalur data chip ROM ke prosesornya. Emas dipilih sebagai bahan kontak karena tidak mudah terkorosi sehingga sambungan datanya tetap andal berta",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LANGSUNG TERBACA SEBAGAI DETIK. — Tanpa muat kaset disk.",
+   "dateLabel": "Konsol membaca ROM",
+   "brief": "Begitu pin cartridge terhubung sempurna, sirkuit konsol langsung membaca program permainan dari chip ROM tanpa menunggu muatan apa pun. Tidak ada kaset pita, disk, atau unduhan yang diperlukan sama sekali untuk memulai permainan cartridge k",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KOTOR PIN BERKEDIP LAYAR — Gim gagal dimuat kadang.",
+   "dateLabel": "Oksidasi kontak emas",
+   "brief": "Debu dan oksidasi pada kontak pin emas cartridge lama dapat mengganggu sambungan data antara chip ROM dan konsol gimnya. Gangguan kontak itulah yang membuat layar gim berkedip, macet, atau gagal dimuat sama sekali pada konsol klasik penggun",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Emas menghubungkan ingatan permainan.",
+   "dateLabel": "Konsol klasik",
+   "brief": "Chip ROM cartridge menyimpan seluruh program permainan permanen dan kontak pin emasnya menyambungkan data itu langsung ke sirkuit prosesor konsol penggunanya. Kontak pin yang kotor atau teroksidasi mengganggu sambungan itu membuat layar gim",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Program permanen di ujung connected emasnya.",
+   "dateLabel": "Game klasik",
+   "brief": "Cartridge game adalah ingatan permanen berpin emas yang langsung terbaca konsol begitu ditancapkan ke slotnya. Debu pada pin emasnya adalah satu-satunya penghalang antara chip ROM dan layar gim yang siap dimainkan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pin emas cartridge game",
+   "caption": "Deretan kontak berlapis emas ujung cartridge yang menyambung chip ROM internalnya langsung ke sirkuit prosesor konsol gim penggunanya.",
+   "role": "SAMBUNG ROM",
+   "wikiTitle": "Game cartridge",
+   "sourceUrl": "https://es.pinterest.com/pin/subterranea-atari-2600-game-cartridge-rare-vintage-gaming-item--31947478587687230/",
+   "imageUrl": "https://i.pinimg.com/originals/23/18/72/2318726d926c1d47d4721d2f56bbaf2c.jpg",
+   "pageTitle": "Subterranea Atari 2600 Game Cartridge - Rare Vintage Gaming Item Atari 2600 game cartridges, Atari 2600 subterranea, Retrogames",
+   "credit": "es.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pin-emas-cartridge-game",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pin-emas-cartridge-game.jpg",
+   "searchQuery": "Game cartridge cartridge"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip ROM cartridge",
+   "caption": "Chip memori baca saja berisi seluruh program permainan yang tersimpan permanen di dalam cangkang cartridge gimnya.",
+   "role": "PROGRAM PERMANEN",
+   "wikiTitle": "ROM cartridge",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ROM_cartridge",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/chip-rom-cartridge",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Konsol game klasik rumahan",
+   "caption": "Perangkat konsol tempat cartridge berpin emas ditancapkan langsung dimainkan gamenya oleh penggunanya.",
+   "role": null,
+   "wikiTitle": "Retro consoles",
+   "sourceUrl": "https://www.pinterest.com/ideas/original-consoles-cartridges-retro-gaming/909515090830/",
+   "imageUrl": "https://i.pinimg.com/originals/16/d4/22/16d422448e7eae22a2a7c4caf4683f38.jpg?nii=t",
+   "pageTitle": "Original Consoles Cartridges Retro Gaming",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konsol-game-klasik-rumahan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konsol-game-klasik-rumahan.jpg",
+   "searchQuery": "Retro consoles cartridge"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kotoran kontak pin cartridge",
+   "caption": "Oksidasi dan debu pada kontak pin emas yang mengganggu sambungan data chip ROM ke konsol gim penggunanya.",
+   "role": null,
+   "wikiTitle": "Contact corrosion",
+   "sourceUrl": "https://www.seaviewprogress.com/en/webstore/tef-gel-electrolytic-protection/cartridge/",
+   "imageUrl": "https://8b8a3614.delivery.rocketcdn.me/wp-content/uploads/2017/01/TEF-GEL-Lubrifiant-anticorrosion-cartouche.png",
+   "pageTitle": "Tef-Gel Galvanic Anti-Corrosion Cartridge - Seaview Progress",
+   "credit": "www.seaviewprogress.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kotoran-kontak-pin-cartridge",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kotoran-kontak-pin-cartridge.png",
+   "searchQuery": "Contact corrosion cartridge"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "asisten-suara-kata-bangun",
+ "channel": "excode",
+ "title": "Kata Bangun Asisten Suara — Mendesah Mendengar Namanya Disebut",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Asisten menunggu namanya disebut. Chip hemat daya di ponselmu terus mendengarkan kata bangun tanpa merekam setiap percakapanmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SELALU MENDENGARKAN NAMA — Sebuah kata kunci.",
+   "dateLabel": "Chip hemat daya",
+   "brief": "Chip prosesor sinyal berdaya sangat rendah terus mendengarkan audio di sekeliling ponsel penggunanya. Ia mencocokkan setiap potongan bunyi dengan pola frasa bangun pendek yang ditentukan saja. Selama kata bangun belum tercocokkan, tidak ada",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HANYA COCOK YANG BANGUN — Asisten terbangun.",
+   "dateLabel": "Pengenalan pola",
+   "brief": "Begitu pola frasa bangun cocok dikenali chip lokal, asisten suara penuh segera dibangunkan. Perintah yang kau ucapkan sesudah frasa pemicu itulah yang kemudian dikirim untuk diproses lebih lanjut. Tanpa kata bangun yang tepat, asisten tetap",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · AUDIO SEBELUMNYA DIBUANG — Dibuang tanpa jejak.",
+   "dateLabel": "Hanya sesudah nama",
+   "brief": "Audio ruangan sebelum frasa bangun dikenali hanya diolah chip lokal dan langsung dibuang tanpa jejak. Audio itu tidak disimpan dan tidak dikirim ke server mana pun selama proses pencocokan lokalnya. Privasi percakapan keseharianmu dijaga ol",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NAMA LAIN SALAH DENGAAR — Televisi bisa memanggilnya.",
+   "dateLabel": "Pemicu palsu sesekali",
+   "brief": "Kata-kata mirip frasa bangun dari televisi atau percakapan dapat sesekali memicu bangun palsu sesaat. Asisten yang terbangun keliru itu segera kembali tidur begitu menyadari tidak ada perintah nyata. Kejadian langka itulah yang menunjukkan ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Namamu adalah sakelarnya.",
+   "dateLabel": "Privasi suara",
+   "brief": "Chip hemat daya hanya mendengarkan frasa bangun pendek secara lokal. Audio sebelum nama dibuang tanpa pernah meninggalkan ponsel.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Asisten yang tidur dengan sopan.",
+   "dateLabel": "Asisten suara",
+   "brief": "Ia menunggu dipanggil namanya sebelum mulai mendengarkan sungguhan. Percakapanmu tetap milikmu sampai kata bangun diucapkan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip DSP kata bangun",
+   "caption": "Prosesor sinyal hemat daya yang terus mencocokkan audio dengan frasa pemicu secara lokal di ponsel.",
+   "role": "DENGAR LOKAL",
+   "wikiTitle": "Wake word",
+   "sourceUrl": "https://www.youtube.com/watch?v=fCcE9TOrHLk",
+   "imageUrl": "https://i.ytimg.com/vi/fCcE9TOrHLk/maxresdefault.jpg",
+   "pageTitle": "Wake Meaning of wake - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chip-dsp-kata-bangun",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chip-dsp-kata-bangun.jpg",
+   "searchQuery": "Wake word wake"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Frasa pemicu asisten",
+   "caption": "Pola kata pendek seperti Hai Siri yang membangungkan asisten penuh setelah cocok di chip lokal.",
+   "role": "NAMA PANGGILAN",
+   "wikiTitle": "Wake word",
+   "sourceUrl": "https://onlymyenglish.com/wake-past-tense/",
+   "imageUrl": "https://onlymyenglish.com/wp-content/uploads/wake-verb-forms-v1-v2-v3-past-tense-and-past-participle.png",
+   "pageTitle": "Wake Verb Forms - Past Tense, Past Participle & V1V2V3",
+   "credit": "onlymyenglish.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/frasa-pemicu-asisten",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/frasa-pemicu-asisten.png",
+   "searchQuery": "Wake word wake"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang bersama pengguna",
+   "caption": "Lingkungan tempat chip kata bangun terus mendengarkan frasa pemicu tanpa merekam percakapan utuh.",
+   "role": null,
+   "wikiTitle": "Living room",
+   "sourceUrl": "https://cl.pinterest.com/pin/140806233524309/",
+   "imageUrl": "https://i.pinimg.com/originals/d8/84/77/d8847770402276267270644f834e838c.jpg",
+   "pageTitle": "Design the Perfect Sunken Living Room: Key Products & Ideas - Living Bright Interiors Retro futuristic house design, Sunken livi",
+   "credit": "cl.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-bersama-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-bersama-pengguna.jpg",
+   "searchQuery": "Living room wake"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Audio perintah setelah bangun",
+   "caption": "Bagian suara sesudah frasa pemicu yang dikirim ke server setelah chip lokal mengenali namanya.",
+   "role": null,
+   "wikiTitle": "Voice command audio",
+   "sourceUrl": "https://www.youtube.com/watch?v=3XbnzfBjmZk",
+   "imageUrl": "https://i.ytimg.com/vi/3XbnzfBjmZk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGE8gVyhlMA8=&amp;rs=AOn4CLBq-3Rpz8YoQHQSy1Y5m47EqqzZAQ",
+   "pageTitle": "We can create a voice command system! - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/audio-perintah-setelah-bangun",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/audio-perintah-setelah-bangun.jpg",
+   "searchQuery": "Voice command audio wake"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

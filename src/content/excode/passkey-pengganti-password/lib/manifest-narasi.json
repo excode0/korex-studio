@@ -1,0 +1,258 @@
+{
+ "slug": "passkey-pengganti-password",
+ "title": "Passkey — Kata Sandi yang Tak Bisa Dicuri dari Server",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3042,
+ "totalSeconds": 101.4,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "WebAuthn / FIDO2",
+   "headline": "Tidak ada kata sandi untuk dicuri.",
+   "lines": [
+    "Tidak ada kata sandi untuk dicuri. Passkey menyimpan kunci privat di perangkatmu; server hanya menyimpan kunci publik yang tak berguna tanpa sidik jarimu."
+   ],
+   "audioSec": 10.439,
+   "startFrame": 0,
+   "durationFrames": 313,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Tidak ada kata sandi untuk dicuri."
+    },
+    {
+     "index": 1,
+     "text": "Passkey menyimpan kunci privat di perangkatmu;"
+    },
+    {
+     "index": 2,
+     "text": "server hanya menyimpan kunci publik yang tak berguna tanpa sidik jarimu."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · TIDAK ADA YANG DICURI SERVER",
+   "day": 0,
+   "dateLabel": "Kunci publik saja",
+   "headline": "Rahasia tinggal di rumah.",
+   "lines": [
+    "Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu.",
+    "Kunci privat tetap di perangkat dan hanya terbuka dengan sidik jari atau wajahmu.",
+    "Server hanya menyimpan kunci publik — yang tidak berguna dicuri orang lain."
+   ],
+   "audioSec": 15.779,
+   "startFrame": 313,
+   "durationFrames": 473,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu."
+    },
+    {
+     "index": 1,
+     "text": "Kunci privat tetap di perangkat dan hanya"
+    },
+    {
+     "index": 2,
+     "text": "terbuka dengan sidik jari atau wajahmu."
+    },
+    {
+     "index": 3,
+     "text": "Server hanya menyimpan kunci publik —"
+    },
+    {
+     "index": 4,
+     "text": "yang tidak berguna dicuri orang lain."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · PHISHING GAGAL STRUKTUR",
+   "day": 30,
+   "dateLabel": "Terikat origin",
+   "headline": "Situs palsu ditolak.",
+   "lines": [
+    "Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat.",
+    "Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah.",
+    "Karena itu trik halaman login palsu runtuh secara matematika."
+   ],
+   "audioSec": 14.222,
+   "startFrame": 786,
+   "durationFrames": 427,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat."
+    },
+    {
+     "index": 1,
+     "text": "Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah."
+    },
+    {
+     "index": 2,
+     "text": "Karena itu trik halaman login palsu runtuh secara matematika."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · 2019 STANDAR, 2022 MASSAL",
+   "day": 60,
+   "dateLabel": "WebAuthn ke passkey",
+   "headline": "Dari spesifikasi ke saku.",
+   "lines": [
+    "WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey.",
+    "Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum.",
+    "Kredensial tanpa kata sandi pun menjadi fitur bawaan ponsel modern."
+   ],
+   "audioSec": 16.612,
+   "startFrame": 1213,
+   "durationFrames": 498,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey."
+    },
+    {
+     "index": 1,
+     "text": "Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum."
+    },
+    {
+     "index": 2,
+     "text": "Kredensial tanpa kata sandi pun menjadi fitur bawaan ponsel modern."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · SIDIK JARI TIDAK PERNAH KELUAR",
+   "day": 90,
+   "dateLabel": "Biometrik lokal",
+   "headline": "Membuka kunci, bukan dikirim.",
+   "lines": [
+    "Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal.",
+    "Data biometrik itu tidak pernah dikirim ke server situs.",
+    "Yang menyeberang jaringan hanyalah bukti kriptografis sesaat."
+   ],
+   "audioSec": 13.048,
+   "startFrame": 1711,
+   "durationFrames": 391,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal."
+    },
+    {
+     "index": 1,
+     "text": "Data biometrik itu tidak pernah dikirim ke server situs."
+    },
+    {
+     "index": 2,
+     "text": "Yang menyeberang jaringan hanyalah bukti kriptografis sesaat."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Autentikasi Modern",
+   "headline": "Server tidak punya rahasiamu untuk dicuri.",
+   "lines": [
+    "Passkey menyimpan kunci publik di server dan kunci privat di perangkatmu.",
+    "Phishing runtuh karena respons terikat origin situs yang sebenarnya."
+   ],
+   "audioSec": 9.985,
+   "startFrame": 2102,
+   "durationFrames": 300,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Passkey menyimpan kunci publik di server dan kunci privat di perangkatmu."
+    },
+    {
+     "index": 1,
+     "text": "Phishing runtuh karena respons terikat origin situs yang sebenarnya."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Keamanan Akun",
+   "headline": "Kata sandi perlahan mundur.",
+   "lines": [
+    "Layanan besar kini menawarkan passkey sebagai metode utama masuk akun.",
+    "Kebocoran basis data kehilangan bahan bakarnya yang paling berharga."
+   ],
+   "audioSec": 8.985,
+   "startFrame": 2402,
+   "durationFrames": 270,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Layanan besar kini menawarkan passkey sebagai metode utama masuk akun."
+    },
+    {
+     "index": 1,
+     "text": "Kebocoran basis data kehilangan bahan bakarnya yang paling berharga."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Passkey.",
+    "W3C — WebAuthn — W3C Recommendation.",
+    "FIDO Alliance — FIDO Alliance — Passkeys.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2672,
+   "durationFrames": 370,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Passkey."
+    },
+    {
+     "index": 2,
+     "text": "W3C — WebAuthn — W3C Recommendation."
+    },
+    {
+     "index": 3,
+     "text": "FIDO Alliance — FIDO Alliance — Passkeys."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

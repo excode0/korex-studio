@@ -1,0 +1,223 @@
+{
+ "slug": "esim-vs-sim-fisik",
+ "channel": "excode",
+ "title": "eSIM vs SIM Fisik — Nomor yang Tertanam di Ponsel",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kartu SIM menghilang dari laci. eSIM tertanam di ponselmu dan dapat diprogram ulang nomornya dari jarak jauh.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KARTU KECIL BERKUASA — Lepas pasang tray.",
+   "dateLabel": "Era SIM fisik",
+   "brief": "Selama puluhan tahun identitas pelanggan seluler dibawa chip kecil di kartu plastik SIM fisik. Berpindah ponsel semudah melepaskan tray kecil itu dan memindahkannya ke perangkat baru. Tray dan alat cungkil mungilnya menjadi ritual universal",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · CHIP TERTANAM PERMANEN — Tak bisa dilepas.",
+   "dateLabel": "eSIM lahir",
+   "brief": "eSIM adalah chip yang disolder permanen di dalam papan sirkuit ponsel tanpa tray sama sekali. Ruang yang dihemat dari slot fisik itu dipakai komponen lain oleh perancang perangkat. Nomor pelanggan bukan lagi benda fisik yang dapat hilang at",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PROFIL DIUNDUH JARAK JAUH — Operator digital masuk.",
+   "dateLabel": "Provisioning QR",
+   "brief": "Profil operator eSIM diunduh melalui kode QR provisioning atau aplikasi operator pengguna. Pengguna dapat beralih operator dan paket tanpa menunggu kartu plastik dikirimkan melalui pos. Peralihan nomor menjadi proses perangkat lunak beberap",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PINDAH PERANGKAT BERUBAH — Bukan pindah kartu.",
+   "dateLabel": "Transfer digital",
+   "brief": "Berpindah ke ponsel baru kini berarti mentransfer profil eSIM secara digital antar perangkat kompatibel. Kebijakan transfer dan dukungan operator berbeda-beda di tiap negara dan penyedia layanannya. Fleksibilitas perangkat lunak itu dibayar",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Nomor bukan lagi benda fisik.",
+   "dateLabel": "Teknologi seluler",
+   "brief": "eSIM tertanam memuat profil operator yang dapat diubah jarak jauh. SIM fisik tetap sederhana dengan tray yang dapat ditukar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tray cungkil menuju pensiun.",
+   "dateLabel": "Ponsel modern",
+   "brief": "Ponsel flagship modern makin hanya mengandalkan profil tertanam eSIM-nya. Berpindah operator kini adalah unduhan, bukan kunjungan konter.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "eSIM tertanam",
+   "caption": "Chip SIM permanen di dalam ponsel yang profil operatornya dapat diubah jarak jauh.",
+   "role": "TERTANAM PERMANEN",
+   "wikiTitle": "ESIM",
+   "sourceUrl": "https://spb.beeline.ru/shop/review/preimushchestva-esim-po-sravneniyu-s-klassicheskoy-sim-kartoy/",
+   "imageUrl": "https://static.beeline.ru/upload/images/obzory/esim-1.png",
+   "pageTitle": "ÐÑÐµÐ¸Ð¼ÑÑÐµÑÑÐ²Ð° eSIM: ÑÐµÐ¼ ÑÐ¸ÑÑÐ¾Ð²Ð°Ñ ÑÐ¸Ð¼-ÐºÐ°ÑÑÐ° Ð¿ÑÐµÐ²Ð¾ÑÑÐ¾Ð´Ð¸Ñ Ð¾Ð±ÑÑÐ½ÑÑ?",
+   "credit": "spb.beeline.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/esim-tertanam",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/esim-tertanam.png",
+   "searchQuery": "ESIM"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "SIM fisik plastik",
+   "caption": "Kartu kecil dapat dilepas yang identitas pelanggannya tertukar antarperangkat secara fisik.",
+   "role": "DAPAT DITUKAR",
+   "wikiTitle": "Subscriber identity module",
+   "sourceUrl": "https://www.youtube.com/watch?v=1ZTsQb1NBOs",
+   "imageUrl": "https://i.ytimg.com/vi/1ZTsQb1NBOs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYACzgWKAgwIABABGEkgWShlMA8=&amp;rs=AOn4CLBua4j233brqI45YB6TVlxKOpD6dg",
+   "pageTitle": "e-SIM Card vs Micro & Mini SIM Cards Embedded Subscriber Identity Module - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sim-fisik-plastik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sim-fisik-plastik.jpg",
+   "searchQuery": "Subscriber identity module esim"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ponsel flagship modern",
+   "caption": "Perangkat yang kini banyak hanya mendukung eSIM dual tanpa slot kartu fisik sama sekali.",
+   "role": null,
+   "wikiTitle": "Modern smartphones",
+   "sourceUrl": "https://kazandigital.ru/shop/goods/Blackview_OSCAL_Modern_8_8_256Gb-2758561",
+   "imageUrl": "https://kazandigital.ru/uploaded/files/35htfnf.jpg",
+   "pageTitle": "Blackview OSCAL Modern 8 8/256Gb - ÐºÑÐ¿Ð¸ÑÑ Ð² Ð³Ð¾ÑÐ¾Ð´Ðµ ÐÐ°Ð·Ð°Ð½Ñ, ÑÐµÐ½Ð°, ÑÐ¾ÑÐ¾ - Kazandigital",
+   "credit": "kazandigital.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ponsel-flagship-modern",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ponsel-flagship-modern.jpg",
+   "searchQuery": "Modern smartphones"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kode QR provisioning eSIM",
+   "caption": "Kode aktivasi yang dipindai pengguna untuk mengunduh profil operator ke eSIM tertanamnya.",
+   "role": null,
+   "wikiTitle": "QR provisioning",
+   "sourceUrl": "https://community.home-assistant.io/t/zigbee-device-secure-provisioning-by-scanning-qr-code-on-product-using-native-qr-scanner-via-camera-from-zhas-ui-config-and-home-assistant-companion-app-s-to-include-new-zigbee-3-0-devices-to-the-zha-integration/231185",
+   "imageUrl": "https://community-assets.home-assistant.io/original/3X/8/b/8b608bf3964cc90ca7d3ebb4338aa8b3a94ea57b.png",
+   "pageTitle": "Zigbee device secure provisioning by scanning QR Code on product using native QR scanner via camera from ZHA's UI config and Hom",
+   "credit": "community.home-assistant.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kode-qr-provisioning-esim",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kode-qr-provisioning-esim.png",
+   "searchQuery": "QR provisioning"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

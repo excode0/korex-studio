@@ -1,0 +1,79 @@
+{
+ "slug": "edge-computing",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Komputer di dekatmu bekerja. Edge computing memindahkan sebagian kerja aplikasi ke server yang dekat dengan penggunamu d...\"",
+   "expectedFile": "footage/edge-computing/prolog.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JAUH ITU LAMBAT — Cahaya pun butuh waktu.",
+   "description": "Footage bab: Cahaya pun butuh waktu. (Masalah jarak). Narasi: Permintaan ke pusat data di benua lain menempuh perjalanan bolak-balik yang memakan waktu terasa. Untuk aplikasi interaktif, jeda jarak itu berubah menjadi hala...",
+   "expectedFile": "footage/edge-computing/bab-1.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RATUSAN TITIK TEpi — Dekat hampir di mana saja.",
+   "description": "Footage bab: Dekat hampir di mana saja. (Jaringan global). Narasi: Penyedia awan kini menjalankan fungsi di ratusan kota di seluruh dunia sekaligus. Permintaan pengguna dirutekan otomatis ke titik tepi terdekat yang tersedia. K...",
+   "expectedFile": "footage/edge-computing/bab-2.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BEDA DENGAN CDN — Dinamis, bukan sekadar salinan.",
+   "description": "Footage bab: Dinamis, bukan sekadar salinan. (Eksekusi vs cache). Narasi: CDN menyimpan salinan konten statis agar gambar dan video cepat tiba dari tepi. Edge mengeksekusi kode dinamis per pengguna: personalisasi, autentikasi, dan log...",
+   "expectedFile": "footage/edge-computing/bab-3.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RINGAN DI TEPI, BERAT DI PUSAT — Arsitektur hibrida.",
+   "description": "Footage bab: Arsitektur hibrida. (Pembagian kerja). Narasi: Tugas ringan dan sensitif latensi tinggal di tepi dekat pengguna. Basis data besar dan komputasi berat tetap berada di pusat data utama. Kombinasi keduanya adal...",
+   "expectedFile": "footage/edge-computing/bab-4.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dekat adalah fitur arsitektur.",
+   "description": "Footage penutup jawaban: Edge memindahkan kode ke arah pengguna, bukan menunggu pengguna datang. CDN meng-cache benda mati; edge menjalankan logika hidup....",
+   "expectedFile": "footage/edge-computing/vonis.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pusatnya kini di mana-mana.",
+   "description": "Footage sesudahnya: Ratusan titik tepi membuat jawaban terasa lokal di setiap kota. Fisika cahaya tetap menjadi batas akhir kecepatan....",
+   "expectedFile": "footage/edge-computing/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/edge-computing/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

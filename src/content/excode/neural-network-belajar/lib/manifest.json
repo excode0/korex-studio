@@ -1,0 +1,241 @@
+{
+ "slug": "neural-network-belajar",
+ "title": "Neural Network — Belajar dengan Salah yang Dibenahi",
+ "subtitle": "Bukan meniru otak, melainkan menyesuaikan jutaan bobot dari kesalahan",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Deep Learning Modern",
+ "eraStart": "2012-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2012",
+ "status": "historis",
+ "statusNote": "Mekanisme bobot, backpropagation, dan gradient descent adalah fondasi deep learning modern yangmapan sejak 2010-an.",
+ "contentWarning": "Konten edukasi machine learning. Neural network dijelaskan sebagai fungsi matematika, bukan klaim kesadaran mesin.",
+ "hook": "Neural network tidak belajar seperti manusia membaca buku. Ia menebak, diukur seberapa salah tebakannya, lalu menyesuaikan jutaan tombol kecil bernama bobot ke arah yang mengurangi kesalahan — berulang jutaan kali. Kesalahan yang dibenahi itulah guru satu-satunya.",
+ "summary": "Jaringan saraf tiruan adalah fungsi matematika berlapis neuron buatan yang setiap koneksinya memiliki bobot yang dapat disesuaikan. Pelatihan (training) memberi contoh masukan dan jawaban benar, menghitung kesalahan prediksi, dan memperbarui bobot dengan backpropagation dan gradient descent agar kesalahan berikutnya lebih kecil. Model yang dilatih cukup besar dan data cukup banyak kemudian menggeneralisasi pola pada data baru, tanpa menjadi tiruan biologis otak.",
+ "cast": [
+  {
+   "label": "Bobot jaringan",
+   "caption": "Angka pengatur setiap koneksi yang disesuaikan dari kesalahan prediksi.",
+   "role": "JUTAAN–TRILIUNAN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Neural_network",
+   "wikiTitle": "Neural network",
+   "imageUrl": "/assets/photos/neural-network-belajar/bobot-jaringan.png",
+   "credit": "www.ibm.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Backpropagation",
+   "caption": "Algoritma yang menghitung kontribusi tiap bobot terhadap kesalahan keseluruhan.",
+   "role": "GRADIENT DESCENT",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Backpropagation",
+   "wikiTitle": "Backpropagation",
+   "imageUrl": "/assets/photos/neural-network-belajar/backpropagation.jpg",
+   "credit": "serokell.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "GPU pusat data",
+   "caption": "Arena pelatihan model besar yang mengulang penyesuaian bobot jutaan kali.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Neural_network",
+   "wikiTitle": "Neural network",
+   "imageUrl": "/assets/photos/neural-network-belajar/gpu-pusat-data.png",
+   "credit": "heimdalsecurity.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Penurunan kesalahan latih",
+   "caption": "Kurva loss yang menurun seiring iterasi pelatihan menunjukkan bobot membaik.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Neural_network",
+   "wikiTitle": "Neural network",
+   "imageUrl": "/assets/photos/neural-network-belajar/penurunan-kesalahan-latih.jpg",
+   "credit": "techvidvan.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · TEBAK, UKUR SALAH, SESUAIKAN",
+   "day": 0,
+   "dateLabel": "Loop belajar",
+   "headline": "Kesalahan adalah guru.",
+   "lines": [
+    "Model diberi contoh dan diminta menebak jawabannya.",
+    "Selisih tebakannya dengan jawaban benar dihitung sebagai loss.",
+    "Bobot-bobotnya lalu digeser sedikit ke arah yang mengurangi loss itu."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "LOSS",
+    "GRADIENT"
+   ]
+  },
+  {
+   "chapter": "BAB · JUTAAN TOMBOL KECIL",
+   "day": 30,
+   "dateLabel": "Bobot koneksi",
+   "headline": "Setiap sambungan punya angka.",
+   "lines": [
+    "Neuron buatan saling terhubung lewat koneksi berbobot.",
+    "Menyesuaikan satu bobot saja tidak mengubah keluaran banyak.",
+    "Kekuatan jaringan lahir dari penyesuaian serentak jutaan bobotnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BOBOT",
+    "BERLAPIS"
+   ]
+  },
+  {
+   "chapter": "BAB · BACKPROPAGATION MENJALANKAN",
+   "day": 60,
+   "dateLabel": "Rantai kesalahan",
+   "headline": "Siapa bersalah berapa.",
+   "lines": [
+    "Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total.",
+    "Gradient descent menggerakkannya menuruni lereng loss.",
+    "Iterasi kecil yang diulang itulah pelatihan sebenarnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BACKPROP",
+    "DESCENT"
+   ]
+  },
+  {
+   "chapter": "BAB · BUKAN OTAK, TAPI BERGUNA",
+   "day": 90,
+   "dateLabel": "Generalisasi pola",
+   "headline": "Model, bukan makhluk.",
+   "lines": [
+    "Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat.",
+    "Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia.",
+    "Ia meniru pencapaian belajar tanpa meniru biologinya."
+   ],
+   "art": "street",
+   "highlight": [
+    "GENERALISASI",
+    "STATISTIK"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Salah yang dibenahi jutaan kali adalah belajar.",
+  "lines": [
+   "Bobot disesuaikan dari kesalahan lewat backpropagation sampai pola mengkristal.",
+   "Neural network adalah fungsi yang belajar bentuknya dari contoh — bukan otak tiruan."
+  ],
+  "art": "archive",
+  "dateLabel": "Machine Learning",
+  "highlight": [
+   "BACKPROP",
+   "GRADIENT"
+  ]
+ },
+ "aftermath": {
+  "headline": "Skala model meledak.",
+  "lines": [
+   "Model modern mencapai ratusan miliar sampai triliunan parameter.",
+   "Tombol kecil 2012 itu kini menjadi mesin terbesar di pusat data."
+  ],
+  "art": "archive",
+  "dateLabel": "AI Modern",
+  "highlight": [
+   "SKALA BESAR"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Neural network",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Neural_network",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Backpropagation",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Backpropagation",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Deep learning — Nature 2015",
+   "publisher": "Nature",
+   "url": "https://www.nature.com/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · TEBAK, UKUR SALAH, SESUAIKAN",
+   "day": 0,
+   "dateLabel": "Loop belajar",
+   "headline": "Kesalahan adalah guru.",
+   "lines": [
+    "Model diberi contoh dan diminta menebak jawabannya.",
+    "Selisih tebakannya dengan jawaban benar dihitung sebagai loss.",
+    "Bobot-bobotnya lalu digeser sedikit ke arah yang mengurangi loss itu."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "LOSS",
+    "GRADIENT"
+   ]
+  },
+  {
+   "chapter": "BAB · JUTAAN TOMBOL KECIL",
+   "day": 30,
+   "dateLabel": "Bobot koneksi",
+   "headline": "Setiap sambungan punya angka.",
+   "lines": [
+    "Neuron buatan saling terhubung lewat koneksi berbobot.",
+    "Menyesuaikan satu bobot saja tidak mengubah keluaran banyak.",
+    "Kekuatan jaringan lahir dari penyesuaian serentak jutaan bobotnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BOBOT",
+    "BERLAPIS"
+   ]
+  },
+  {
+   "chapter": "BAB · BACKPROPAGATION MENJALANKAN",
+   "day": 60,
+   "dateLabel": "Rantai kesalahan",
+   "headline": "Siapa bersalah berapa.",
+   "lines": [
+    "Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total.",
+    "Gradient descent menggerakkannya menuruni lereng loss.",
+    "Iterasi kecil yang diulang itulah pelatihan sebenarnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BACKPROP",
+    "DESCENT"
+   ]
+  },
+  {
+   "chapter": "BAB · BUKAN OTAK, TAPI BERGUNA",
+   "day": 90,
+   "dateLabel": "Generalisasi pola",
+   "headline": "Model, bukan makhluk.",
+   "lines": [
+    "Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat.",
+    "Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia.",
+    "Ia meniru pencapaian belajar tanpa meniru biologinya."
+   ],
+   "art": "street",
+   "highlight": [
+    "GENERALISASI",
+    "STATISTIK"
+   ]
+  }
+ ]
+}

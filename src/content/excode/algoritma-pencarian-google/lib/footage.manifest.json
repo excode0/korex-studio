@@ -1,0 +1,79 @@
+{
+ "slug": "algoritma-pencarian-google",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Mesin pencari membaca seluruh web. Algoritmanya merayapi, mengindeks, dan memeringkat miliaran halaman sebelum kau menge...\"",
+   "expectedFile": "footage/algoritma-pencarian-google/prolog.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BOT MEMBACA TANPA HENTI — Mengikuti setiap tautan.",
+   "description": "Footage bab: Mengikuti setiap tautan. (Perayapan web). Narasi: Bot mesin pencari mengikuti tautan dari halaman ke halaman untuk menemukan isi baru di web. Setiap halaman yang dikunjungi disimpan salinan dan konteks isinya k...",
+   "expectedFile": "footage/algoritma-pencarian-google/bab-1.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · INDEKS RAKSASA BAHASA — Kata demi konteks.",
+   "description": "Footage bab: Kata demi konteks. (Pengindeksan). Narasi: Pengindeks memecah isi halaman menjadi kata, judul, tautan, dan konteks semantiknya. Satu kueri kemudian dicocokkan terhadap struktur indeks itu dalam milidetik...",
+   "expectedFile": "footage/algoritma-pencarian-google/bab-2.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MEMERINGKAT DALAM DETIK — Relevansi dan kualitas.",
+   "description": "Footage bab: Relevansi dan kualitas. (Ratusan sinyal). Narasi: Saat kueri masuk, algoritma menilai kandidat halaman berdasar relevansi kata dan ratusan sinyal lain. Sinyal kualitas seperti tautan masuk, kecepatan muat, dan ...",
+   "expectedFile": "footage/algoritma-pencarian-google/bab-3.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PAGerank HIDUP TERUS — Otoritas jaringan.",
+   "description": "Footage bab: Otoritas jaringan. (Keturunan tautan). Narasi: PageRank menilai halaman berdasarkan tautan masuk berbobot dari halaman-halaman penting lainnya. Prinsip tautan sebagai suara kepercayaan itu hidup terus di alg...",
+   "expectedFile": "footage/algoritma-pencarian-google/bab-4.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga tahap dalam sepersekian detik.",
+   "description": "Footage penutup jawaban: Perayapan, pengindeksan, dan pemeringkatan adalah rangka pencarian modern. Ratusan sinyal memutuskan urutan jawabanmu....",
+   "expectedFile": "footage/algoritma-pencarian-google/vonis.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Web terbaca sebelum kau bertanya.",
+   "description": "Footage sesudahnya: Indeks raksasa menunggu kuerimu dalam milidetik setiap saat. Jawaban cepat adalah hasil bacaan sangat lama sebelumnya....",
+   "expectedFile": "footage/algoritma-pencarian-google/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/algoritma-pencarian-google/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

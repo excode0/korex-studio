@@ -1,0 +1,63 @@
+DOWNLOAD LIST — jaringan-5g-lebih-dari-cepat (channel excode)
+Judul: 5G — Bukan Sekadar Lebih Cepat
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): 5G, 5G
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Iklan menjual 5G sebagai ‘lebih cepat’. Standar aslinya lebih ambisius: Ultra-Reliable Low Latency untuk kontrol waktu-nyata, massive machin
+     Isi narasi:  5G — Bukan Sekadar Lebih Cepat
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-TMUJ8YbpofI — SAMSUNG I Galaxy A53 5G: Fenomenalna kamera
+       -> https://archive.org/download/youtube-TMUJ8YbpofI/TMUJ8YbpofI.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kecepatan hanyalah sepertiga.
+     Isi narasi:  Standar 5G menjanjikan tiga keluarga pemakaian sekaligus. Enhanced broadband untuk data besar, low-latency untuk kontrol presisi, dan massive IoT untuk jutaan s
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-LDvfu-jX-NA — Samsung | CES 2020 | 5G and V2X Vehicle to Everything
+       -> https://archive.org/download/youtube-LDvfu-jX-NA/LDvfu-jX-NA.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sinyal kini menunjuk.
+     Isi narasi:  Antena 5G modern memakai banyak elemen untuk mengarahkan berkas sinyal ke perangkatmu. Alih-alih berteriak ke segala arah, BTS berbisik tepat ke arahmu. Efisien
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Cepat dekat, jauh tapi terbatas.
+     Isi narasi:  Pita rendah menjangkau jauh tetapi lambat; pita milimeter sangat cepat namun jarak pendek dan mudah terhalang. Penyebaran nyata mencampur ketiganya sesuai kebut
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kontrol waktu-nyata.
+     Isi narasi:  Untuk robot pabrik dan kendaraan otonom, keterlambatan milidetik dapat berarti bahaya. URLLC 5G dirancang menekan latensi dan keandalan pada level itu. Jaringan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Lebih dari sekadar cepat.
+     Isi narasi:  eMBB, URLLC, dan mMTC adalah tiga janji standar 5G — kecepatan hanya salah satunya. Jaringan 5G adalah infrastruktur kontrol, bukan hanya hiburan di saku.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 6G mulai dibayangkan.
+     Isi narasi:  Riset 6G sudah berjalan sementara 5G masih menyebar di banyak negara. Generasi seluler kini berlari lebih cepat dari pergantian dekadenya sendiri.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

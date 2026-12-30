@@ -1,0 +1,223 @@
+{
+ "slug": "deteksi-liveness-biometrik",
+ "channel": "excode",
+ "title": "Deteksi Liveness Biometrik — Wajahmu Harus Hidup untuk Lolos",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Wajahmu harus hidup untuk lolos. Deteksi liveness menguji tanda kehidupan agar foto dan video rekaman gagal menipunya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · FOTO BISA MENIPU KAMERA — Gambar diam berbohong.",
+   "dateLabel": "Serangan presentasi",
+   "brief": "Pengenalan wajah awal hanya mencocokkan pola gambar dan bisa ditipu foto cetak pemiliknya. Video rekaman menambahkan gerakan sehingga tiruan dan foto hidup tampak mirip bagi sistem sederhana. Deteksi liveness lahir sebagai penjaga gerbang s",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TANTANGAN GERAKAN — Ikuti instruksi acak.",
+   "dateLabel": "Uji interaktif",
+   "brief": "Sistem meminta pengguna menoleh, tersenyum, atau berkedip sesuai urutan acak saat itu. Urutan yang selalu berubah membuat rekaman lama gagal mengikuti tantangan baru. Interaksi hidup inilah bukti termudah bahwa ada manusia di depan kamera.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · FISIKA KULIT ASLI — Tekstur dan kedalaman.",
+   "dateLabel": "Analisis sensor",
+   "brief": "Sistem lanjutan menganalisis tekstur kulit, pantulan inframerah, dan kedalaman tiga dimensi wajah. Foto datar gagal pada kedalaman, layar gagal pada pantulan, topeng gagal pada tekstur. Beberapa sistem bahkan melacak aliran darah wajah mela",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LOMBA SENJATA TERUS — Standar terus diuji.",
+   "dateLabel": "Keamanan berlapis",
+   "brief": "Pembuat serangan terus menaikkan kualitas topeng dan video sintetisnya. Pengujian standar seperti ISO/IEC 30107 mengukur seberapa tahan sistem terhadap serangan itu. Liveness modern adalah beberapa lapis uji gerak, fisik, dan fisiologi seka",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hidup adalah bukti yang tak bisa difoto.",
+   "dateLabel": "Keamanan biometrik",
+   "brief": "Liveness memeriksa gerak, kedalaman, dan fisiologi sekaligus. Foto diam berhenti bekerja sebagai kunci.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wajah menjadi sandi yang bergerak.",
+   "dateLabel": "Ponsel modern",
+   "brief": "Identitas kini termasuk membuktikan diri sedang hidup saat itu. Lomba dengan tiruan sintetis tidak pernah benar-benar selesai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sistem liveness",
+   "caption": "Lapisan uji kehidupan yang memeriksa wajah hidup sebelum pengenalan wajah dijalankan.",
+   "role": "UJI HIDUP",
+   "wikiTitle": "Liveness detection",
+   "sourceUrl": "https://www.technosidd.com/2025/11/liveness-detection-future-of-digital-identity-verification.html",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiK0-fkaBQ2Exoa_qMm9-mcTMdAWEDmhgUPhH5u4YgyXbnJsepH2_bW2lqpKOTfKfkFm82PzR14AWFP0dJztiGN_c_LmvwR3woMW3H10EF_H7q8emzcQybkPBUFb8xkYRx8OTsgc8tanr1PHaiELbL6FKHN-Q5N5bTD-Y_lg4dZ-4epvDYxqcwmRM-c0zSj/s1312/liveness-detection-future-of-digital-identity-verification.jpg",
+   "pageTitle": "Liveness Detection: The Future of Digital Identity Verification",
+   "credit": "www.technosidd.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sistem-liveness",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sistem-liveness.jpg",
+   "searchQuery": "Liveness detection detection"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Foto dan video palsu",
+   "caption": "Artefak presentasi berupa gambar diam atau rekaman yang berusaha meniru pemilik wajah.",
+   "role": "SERANGAN PRESENTASI",
+   "wikiTitle": "Presentation attack",
+   "sourceUrl": "https://www.youtube.com/watch?v=Yp8eyp8s4Ns",
+   "imageUrl": "https://i.ytimg.com/vi/Yp8eyp8s4Ns/maxresdefault.jpg",
+   "pageTitle": "Cross-Domain Face Presentation Attack Detection via Multi-Domain Disentangled Representation Lear... - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/foto-dan-video-palsu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/foto-dan-video-palsu.jpg",
+   "searchQuery": "Presentation attack detection"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kamera ponsel",
+   "caption": "Sensor utama tempat uji liveness wajah berlangsung dalam keseharian pengguna.",
+   "role": null,
+   "wikiTitle": "Smartphone camera",
+   "sourceUrl": "https://thebroodle.com/android/turn-your-android-smartphone-into-a-spy-camera/",
+   "imageUrl": "https://thebroodle.com/wp-content/uploads/2019/09/Spy-Camera-using-Android-Phone.jpg",
+   "pageTitle": "Turn your Android Smartphone into a Spy Camera - Broodle",
+   "credit": "thebroodle.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kamera-ponsel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kamera-ponsel.jpg",
+   "searchQuery": "Smartphone camera detection"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "ISO/IEC 30107",
+   "caption": "Standar pengujian ketahanan sistem biometrik terhadap serangan presentasi.",
+   "role": null,
+   "wikiTitle": "ISO 30107",
+   "sourceUrl": "https://idnow.io/insights/pr/videoident-certified-iso-iec-30107-lsti-clr-labs/",
+   "imageUrl": "https://idnow.io/wp-content/uploads/LSTI-and-CLR-Labs-press-release.png",
+   "pageTitle": "IDnow VideoIdent certified according to ISO/IEC 30107",
+   "credit": "idnow.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/iso-iec-30107",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/iso-iec-30107.png",
+   "searchQuery": "ISO 30107 detection"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,59 @@
+DOWNLOAD LIST — komputer-kuantum-qubit (channel excode)
+Judul: Komputer Kuantum — Qubit yang Berada di Mana-mana Sekaligus
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Qubit, Shor's algorithm, Quantum computing, Komputer Kuantum
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Qubit bukan nol atau satu, melainkan campuran keduanya sekaligus — superposisi. Banyak qubit yang terikat (entanglement) dapat mewakili ruan
+     Isi narasi:  Komputer Kuantum — Qubit yang Berada di Mana-mana Sekaligus
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Campuran keduanya sekaligus.
+     Isi narasi:  Bit klasik selalu tepat 0 atau 1 dalam satu waktu. Qubit dapat berada dalam campuran terukur keduanya — superposisi. Satu qubit membawa kemungkinan, bukan kepas
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Korelasi lebih dari sekadar kebetulan.
+     Isi narasi:  Qubit-qubit yang terikat tidak dapat dideskripsikan sendiri-sendiri. Keadaan bersamanya tumbuh eksponensial seiring jumlah qubit. Keterikatan itulah bahan bakar
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kuatkan yang benar.
+     Isi narasi:  Gate kuantum memutar amplitudo keadaan sehingga jawaban salah saling meniadakan. Algoritma Shor (1994) memanfaatkannya untuk memfaktorkan bilangan besar. Komput
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kemungkinan menjadi kepastian.
+     Isi narasi:  Saat diukur, superposisi runtuh menjadi satu hasil 0 atau 1 yang probabilistik. Karena itu algoritma kuantum diulang untuk memperkuat jawaban benar. Sihirnya bu
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kemungkinan yang dikendalikan, bukan dicoba semua.
+     Isi narasi:  Qubit dalam superposisi dan terikat, diatur interferensi, dibaca sebagai satu hasil probabilistik. Komputer kuantum adalah mesin probabilitas yang sangat terkon
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Skala masih rapuh.
+     Isi narasi:  Qubit rentan derau dan decoherence sehingga koreksi kesalahan kuantum menjadi tantangan utama. Raksasa probabilitas itu masih perlu pendinginan ekstrem untuk st
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

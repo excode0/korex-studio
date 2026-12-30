@@ -1,0 +1,223 @@
+{
+ "slug": "galon-isi-ulang-gravitasi",
+ "channel": "excode",
+ "title": "Galon Isi Ulang — Air Turun oleh Gravitasi Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Air turun sendiri tanpa pompa. Galon isi ulang mengalirkan air ke wadahmu semata-mata oleh gravitasi tangki atasnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TANGKI TINGGI DI ATAS KERAN — Air menunggu di ketinggian.",
+   "dateLabel": "Dispenser isi ulang",
+   "brief": "Dispenser isi ulang warung menempatkan tangki air besarnya di bagian atas mesin yang tinggi jauh di atas keran pengisiannya. Ketinggian tangki itulah yang menciptakan tekanan hidrostatik pada air di keran bawah mesin dispenser tersebut. Sem",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TUAS MEMBUKA KERAN BAWAH — Tanpa pompa listrik.",
+   "dateLabel": "Aliran oleh gravitasi",
+   "brief": "Saat pelanggan menekan tuas keran dispenser, katup keran bawah itu terbuka mengalirkan air dari tangki atasnya yang bertekanan gravitasi. Air mengalir turun deras melalui keran sepanjang tuas masih ditekan pengguna mengisi jeriken atau boto",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KOLOM AIR MENDORONG TERUS — Laju tetap selama tangki.",
+   "dateLabel": "Hidrostatik bekerja",
+   "brief": "Selama tangki atas masih berisi air, kolom cairan yang tinggi di dalamnya terus mendorong air keluar melalui keran yang terbuka itu. Laju aliran pengisian tetap kuat sampai permukaan air tangki turun mendekati ketinggian keran dispenser di ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ISI ULANG TANPA LISTRIK — Gravitasi pelayan diam.",
+   "dateLabel": "Warung hemat energi",
+   "brief": "Dispenser galon isi ulang adalah mesin air yang bekerja semata-mata oleh gravitasi tangki atasnya tanpa konsumsi listrik untuk memompanya. Warung-warung kecil dapat melayani isi ulang air pelanggan setiap hari tanpa beban biaya listrik pomp",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gravitasi adalah pompanya.",
+   "dateLabel": "Teknik dispenser",
+   "brief": "Tekanan hidrostatik kolom tangki atas dispenser mendorong air keluar keran bawah mengalir ke wadah pelanggan tanpa pompa listrik sama sekali. Semakin tinggi tangki disimpan semakin besar tekanan gravitasi yang mengisi jeriken pelanggan waru",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Air turun karena ia ingin turun sendiri.",
+   "dateLabel": "Warung isi ulang",
+   "brief": "Dispenser isi ulang adalah gravitasi yang disulap menjadi layanan air tanpa motor oleh warung-warung Indonesia. Tangki tingginya adalah pompa abadi yang bekerja sunyi setiap pelanggan menekan tuas kerannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tangki atas dispenser isi ulang",
+   "caption": "Tangki air tinggi dispenser yang tekanannya oleh gravitasi mendorong air keluar keran bawahnya ke wadah pelanggan.",
+   "role": "TEKANAN GRAVITASI",
+   "wikiTitle": "Water dispenser",
+   "sourceUrl": "https://wellsmalaysia.com/water-dispensers-guide-types-benefits-applications/",
+   "imageUrl": "https://wellsmalaysia.com/wp-content/uploads/2024/01/Bottled-Water-Dispenser.png",
+   "pageTitle": "Exploring Water Dispensers: Types, Benefits & Applications",
+   "credit": "wellsmalaysia.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tangki-atas-dispenser-isi-ulang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tangki-atas-dispenser-isi-ulang.png",
+   "searchQuery": "Water dispenser water"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Keran dispenser gravitasi",
+   "caption": "Keran bawah dispenser yang membuka aliran air oleh tekanan kolom tangki atasnya saat tuas ditekan pelanggan.",
+   "role": "ALIR TURUN",
+   "wikiTitle": "Water tap",
+   "sourceUrl": "https://nelsonwater.com/blog/5-countries-best-tap-water/",
+   "imageUrl": "https://nelsonwater.com/wp-content/uploads/2024/11/Clean-Drinking-Tap-Water-min.png",
+   "pageTitle": "Top 5 Countries With the Best Tap Water Nelson Water",
+   "credit": "nelsonwater.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/keran-dispenser-gravitasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/keran-dispenser-gravitasi.png",
+   "searchQuery": "Water tap water"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Warung dan depot isi ulang",
+   "caption": "Tempat dispenser gravitasi mengisi jeriken pelanggan dengan air tangki atasnya setiap hari tanpa pompa listrik.",
+   "role": null,
+   "wikiTitle": "Refill water depots",
+   "sourceUrl": "https://br.pinterest.com/ideas/primo-water-refill-station/940491406975/",
+   "imageUrl": "https://i.pinimg.com/originals/df/9f/a4/df9fa44ce623a6c07f1ae6be4097b13c.jpg?nii=t",
+   "pageTitle": "Primo Water Refill Station",
+   "credit": "br.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/warung-dan-depot-isi-ulang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/warung-dan-depot-isi-ulang.jpg",
+   "searchQuery": "Refill water depots water"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Tekanan hidrostatik air",
+   "caption": "Tekanan fluida oleh ketinggian kolom cairannya yang mendorong air keluar keran dispenser isi ulang di bawahnya.",
+   "role": null,
+   "wikiTitle": "Hydrostatic pressure",
+   "sourceUrl": "https://www.dubai-sensor.com/blog/deep-dive-into-hydrostatic-pressure-sensor-everything-you-need-to-know/?setCurrencyId=2",
+   "imageUrl": "https://cdn11.bigcommerce.com/s-sgprcd6/product_images/uploaded_images/moved-230a0d43aef9a39cfa37698343fc444a.png",
+   "pageTitle": "Deep Dive into Hydrostatic Pressure Sensor: Everything You Need to Know - Dubai Sensor",
+   "credit": "www.dubai-sensor.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tekanan-hidrostatik-air",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tekanan-hidrostatik-air.png",
+   "searchQuery": "Hydrostatic pressure water"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

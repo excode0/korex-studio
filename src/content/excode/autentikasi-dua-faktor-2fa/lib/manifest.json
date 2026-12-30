@@ -1,0 +1,242 @@
+{
+ "slug": "autentikasi-dua-faktor-2fa",
+ "title": "Autentikasi Dua Faktor — Kata Sandi Saja Tidak Cukup",
+ "subtitle": "Akun dijaga dua jenis bukti berbeda: yang kau tahu dan yang kau miliki atau dirimu sendiri",
+ "subGenre": "keamanan-akun",
+ "channel": "excode",
+ "region": "Digital",
+ "yearLabel": "Standar NIST",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan model 2FA umum; kekuatan tiap metode kedua berbeda dan SMS dinilai lemah oleh standar keamanan modern.",
+ "contentWarning": "Pembahasan keamanan akun defensif; panduan umum bukan pengganti kebijakan keamanan organisasi.",
+ "hook": "Kata sandi saja tidak cukup. Autentikasi dua faktor menambah bukti kedua yang berbeda jenis dari kata sandi.",
+ "summary": "Kata sandi yang bocor atau ditebak membuka akun begitu saja bila menjadi satu-satunya kunci. Autentikasi dua faktor (2FA) mewajibkan jenis bukti kedua yang berbeda: kode dari aplikasi authenticator atau kunci fisik yang kau miliki, atau sidik jari yang merupakan dirimu. Kode SMS adalah bentuk yang paling lemah karena nomor bisa dibajak, sedangkan aplikasi TOTP dan kunci keamanan perangkat keras jauh lebih tahan terhadap pencurian jarak jauh.",
+ "cast": [
+  {
+   "label": "Kode TOTP authenticator",
+   "caption": "Kode enam digit berganti tiap 30 detik dari aplikasi authenticator di ponsel pengguna.",
+   "role": "KODE BERGANTI",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Two-factor_authentication",
+   "wikiTitle": "Two-factor authentication",
+   "imageUrl": "/assets/photos/autentikasi-dua-faktor-2fa/kode-totp-authenticator.webp",
+   "credit": "doubleoctopus.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Kata sandi bocor",
+   "caption": "Kata sandi yang dicuri dari kebocoran basis data dan tidak lagi cukup membuka akun sendirian.",
+   "role": "TIDAK CUKUP LAGI",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Password",
+   "wikiTitle": "Password",
+   "imageUrl": "/assets/photos/autentikasi-dua-faktor-2fa/kata-sandi-bocor.png",
+   "credit": "dzone.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Layar masuk akun",
+   "caption": "Tempat pengguna diminta bukti kedua setelah memasukkan kata sandinya dengan benar.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Halaman_login",
+   "wikiTitle": "Halaman login",
+   "imageUrl": "/assets/photos/autentikasi-dua-faktor-2fa/layar-masuk-akun.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Panduan 2FA NIST",
+   "caption": "Rekomendasi autentikasi resmi yang menilai kekuatan tiap jenis faktor bukti.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/NIST_SP_800-63B",
+   "wikiTitle": "NIST SP 800-63B",
+   "imageUrl": "/assets/photos/autentikasi-dua-faktor-2fa/panduan-2fa-nist.png",
+   "credit": "www.commandprompt.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SATU KUNCI MUDAH DICURI",
+   "day": 0,
+   "dateLabel": "Masalah kata sandi",
+   "headline": "Bocor bukan soal waktu.",
+   "lines": [
+    "Kata sandi dipakai ulang dan dicuri dari kebocoran basis data setiap tahun dalam skala besar.",
+    "Penyerang yang memegang kata sandimu dapat masuk dari mana pun tanpa hambatan berarti.",
+    "Satu jenis bukti saja berarti satu kegagalan membuka seluruh akunmu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KATA SANDI BOCOR",
+    "SATU KUNCI"
+   ]
+  },
+  {
+   "chapter": "BAB · JENIS BUKTI BERBEDA",
+   "day": 30,
+   "dateLabel": "Dua faktor",
+   "headline": "Tahu, milik, diri.",
+   "lines": [
+    "Faktor pertama adalah yang kau tahu: kata sandi atau PIN hafalanmu selama ini.",
+    "Faktor kedua adalah yang kau miliki: ponsel, kode authenticator, atau kunci keamanan fisik.",
+    "Ada juga faktor ketiga: yang merupakan dirimu, seperti sidik jari dan wajah."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TAHU",
+    "MILIK",
+    "DIRI"
+   ]
+  },
+  {
+   "chapter": "BAB · TIDAK SEMUA KODE SAMA",
+   "day": 60,
+   "dateLabel": "SMS vs authenticator",
+   "headline": "Nomor bisa dibajak.",
+   "lines": [
+    "Kode melalui SMS dapat dicegat lewat pembajakan nomor ponsel yang dikenal sebagai SIM swap.",
+    "Aplikasi authenticator menghasilkan kode TOTP lokal yang berganti tiap 30 detik setempat.",
+    "Kunci keamanan perangkat keras bahkan menolak situs palsu secara kriptografis sejak awal."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SMS LEMAH",
+    "TOTP LEBIH KUAT"
+   ]
+  },
+  {
+   "chapter": "BAB · MENYALAKAN DI MANA BISA",
+   "day": 90,
+   "dateLabel": "Kebiasaan akun",
+   "headline": "Email dan bank dulu.",
+   "lines": [
+    "Layanan email dan perbankan adalah titik awal paling penting untuk mengaktifkan dua faktor.",
+    "Authenticator lebih baik daripada SMS bila pilihan itu tersedia di akunmu.",
+    "Satu langkah pengaturan ini menutup sebagian besar serangan kata sandi curian."
+   ],
+   "art": "archive",
+   "highlight": [
+    "EMAIL BANK DULU",
+    "AUTHENTICATOR"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Kata sandi adalah faktor pertama.",
+  "lines": [
+   "Bukti kedua dari jenis berbeda menutup celah kata sandi bocor.",
+   "Authenticator dan kunci fisik mengalahkan kode SMS."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan akun",
+  "highlight": [
+   "2FA"
+  ]
+ },
+ "aftermath": {
+  "headline": "Satu kunci hilang, dua kunci selamat.",
+  "lines": [
+   "Akun terpentingmu pantas mendapat gerbang kedua yang berbeda jenis.",
+   "Menyalakan 2FA adalah perbaikan keamanan tercepat bagi pengguna."
+  ],
+  "art": "archive",
+  "dateLabel": "Akun digital",
+  "highlight": [
+   "AKTIFKAN 2FA"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Multi-factor authentication",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Two-factor authentication",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Two-factor_authentication",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "NIST SP 800-63B digital identity",
+   "publisher": "NIST",
+   "url": "https://pages.nist.gov/800-63-3/sp800-63b.html",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SATU KUNCI MUDAH DICURI",
+   "day": 0,
+   "dateLabel": "Masalah kata sandi",
+   "headline": "Bocor bukan soal waktu.",
+   "lines": [
+    "Kata sandi dipakai ulang dan dicuri dari kebocoran basis data setiap tahun dalam skala besar.",
+    "Penyerang yang memegang kata sandimu dapat masuk dari mana pun tanpa hambatan berarti.",
+    "Satu jenis bukti saja berarti satu kegagalan membuka seluruh akunmu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KATA SANDI BOCOR",
+    "SATU KUNCI"
+   ]
+  },
+  {
+   "chapter": "BAB · JENIS BUKTI BERBEDA",
+   "day": 30,
+   "dateLabel": "Dua faktor",
+   "headline": "Tahu, milik, diri.",
+   "lines": [
+    "Faktor pertama adalah yang kau tahu: kata sandi atau PIN hafalanmu selama ini.",
+    "Faktor kedua adalah yang kau miliki: ponsel, kode authenticator, atau kunci keamanan fisik.",
+    "Ada juga faktor ketiga: yang merupakan dirimu, seperti sidik jari dan wajah."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TAHU",
+    "MILIK",
+    "DIRI"
+   ]
+  },
+  {
+   "chapter": "BAB · TIDAK SEMUA KODE SAMA",
+   "day": 60,
+   "dateLabel": "SMS vs authenticator",
+   "headline": "Nomor bisa dibajak.",
+   "lines": [
+    "Kode melalui SMS dapat dicegat lewat pembajakan nomor ponsel yang dikenal sebagai SIM swap.",
+    "Aplikasi authenticator menghasilkan kode TOTP lokal yang berganti tiap 30 detik setempat.",
+    "Kunci keamanan perangkat keras bahkan menolak situs palsu secara kriptografis sejak awal."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SMS LEMAH",
+    "TOTP LEBIH KUAT"
+   ]
+  },
+  {
+   "chapter": "BAB · MENYALAKAN DI MANA BISA",
+   "day": 90,
+   "dateLabel": "Kebiasaan akun",
+   "headline": "Email dan bank dulu.",
+   "lines": [
+    "Layanan email dan perbankan adalah titik awal paling penting untuk mengaktifkan dua faktor.",
+    "Authenticator lebih baik daripada SMS bila pilihan itu tersedia di akunmu.",
+    "Satu langkah pengaturan ini menutup sebagian besar serangan kata sandi curian."
+   ],
+   "art": "archive",
+   "highlight": [
+    "EMAIL BANK DULU",
+    "AUTHENTICATOR"
+   ]
+  }
+ ]
+}

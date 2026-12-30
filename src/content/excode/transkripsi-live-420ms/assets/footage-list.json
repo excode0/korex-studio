@@ -1,0 +1,220 @@
+{
+ "slug": "transkripsi-live-420ms",
+ "channel": "excode",
+ "title": "Transkripsi Live 420 Milidetik — Mendengar Hampir Seketika",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Di bawah 420 milidetik. Gemini Transcribe Live mengubah suara menjadi teks hampir seketika — dalam 88 bahasa, dirilis 10 Desember 2026.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 10 DESEMBER 2026 — Batch dan live.",
+   "dateLabel": "Dua model sekaligus",
+   "brief": "Google DeepMind merilis Gemini Transcribe 1 dan Transcribe Live 1 pada 10 Desember 2026. Versi batch menangani rekaman kontinu hingga delapan jam dalam 93 bahasa. Versi Live streaming dirancang untuk agen suara dan panggilan telepon dalam 8",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DI BAWAH 420 MILIDETIK — Hampir tanpa jeda.",
+   "dateLabel": "Transcribe Live",
+   "brief": "Transcribe Live dilaporkan mencapai latensi transkrip akhir di bawah 420 milidetik. Angka itu diukur pada mode streaming waktu nyatanya. Di bawah setengah detik, percakapan terasa seperti didengar langsung oleh mesin.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 2,6 PERSEN SALAH — Akurasi terukur.",
+   "dateLabel": "Word error rate",
+   "brief": "Model Live itu dilaporkan memiliki word error rate streaming 2,6 persen menurut data Google. Batch saudaranya mencatat WER non-streaming 2,2 persen pada benchmark tertentu. Kedua angka itu adalah klaim pengukuran pada kondisi uji yang dinya",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · 1.000 ISTILAH SENDIRI — Nama obat sampai ticker saham.",
+   "dateLabel": "Kosa kata kustom",
+   "brief": "Kedua model mendukung hingga 1.000 istilah kustom untuk kosakata teknis. Nama obat, kode saham, dan istilah khusus dapat diajarkan terlebih dahulu. Agen suara pun mendengar domain penggunanya dengan lebih akurat.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mendengar dalam 420 milidetik.",
+   "dateLabel": "Speech-to-Text 2026",
+   "brief": "Transcribe Live membawa latensi transkrip di bawah 420 ms ke 88 bahasa streaming. Batch saudaranya menangani delapan jam audio kontinu dalam 93 bahasa.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Agen suara makin natural.",
+   "dateLabel": "AI Suara",
+   "brief": "Latensi transkrip sub-detik membuat percakapan suara dengan AI terasa mengalir. Istilah kustom menjadi perisai akurasi untuk domain khusus.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gemini Transcribe Live 1",
+   "caption": "Model transkripsi streaming waktu nyata Google Desember 2026.",
+   "role": "<420 MS",
+   "wikiTitle": "Gemini Transcribe",
+   "sourceUrl": "https://the-geek.ru/news/google-predstavila-gemini-3-5-transcribe-i-obnovila-linejku-gemini-audio",
+   "imageUrl": "https://cdn.the-geek.ru/wp-content/uploads/2026/08/gemini-3.5-transcribe-.jpg",
+   "pageTitle": "Google Ð¿ÑÐµÐ´ÑÑÐ°Ð²Ð¸Ð»Ð° Gemini 3.5 Transcribe Ð¸ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ð»Ð° Ð»Ð¸Ð½ÐµÐ¹ÐºÑ Gemini Audio",
+   "credit": "the-geek.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gemini-transcribe-live-1",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gemini-transcribe-live-1.jpg",
+   "searchQuery": "Gemini Transcribe transcribe"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gemini Transcribe 1",
+   "caption": "Saudara batch-nya untuk audio panjang hingga 8 jam kontinu.",
+   "role": "8 JAM · 93 BAHASA",
+   "wikiTitle": "Gemini Transcribe",
+   "sourceUrl": "https://www.youtube.com/watch?v=BMe9QFU2GSY",
+   "imageUrl": "https://i.ytimg.com/vi/BMe9QFU2GSY/maxresdefault.jpg",
+   "pageTitle": "ÐÐ°Ðº Ð¸ÑÐ¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÑ Google Gemini Ð´Ð»Ñ Ð°Ð²ÑÐ¾Ð¼Ð°ÑÐ¸ÑÐµÑÐºÐ¾Ð¹ ÑÑÐ°Ð½ÑÐºÑÐ¸Ð±Ð°ÑÐ¸Ð¸ Ð°ÑÐ´Ð¸Ð¾ Ð¸Ð»Ð¸ Ð²Ð¸Ð´ÐµÐ¾ Ð² ÑÐµÐºÑÑÐ¾Ð²ÑÐµ ÑÑÐ°Ð½Ñ... - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gemini-transcribe-1",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gemini-transcribe-1.jpg",
+   "searchQuery": "Gemini Transcribe transcribe"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Panggilan telepon dan agen suara",
+   "caption": "Lingkungan streaming tempat latensi 420 ms itu diuji bekerja.",
+   "role": null,
+   "wikiTitle": "Speech-to-text",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Speech-to-text",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/panggilan-telepon-dan-agen-suara",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Latensi di bawah 420 ms",
+   "caption": "Pengukuran waktu akhir transkrip pada mode streaming Live 1.",
+   "role": null,
+   "wikiTitle": "Gemini Transcribe",
+   "sourceUrl": "https://www.newsminimalist.com/articles/google-launches-gemini-35-transcribe-its-most-precise-speech-to-text-model-80a183dd",
+   "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Rambler-1.jpg?quality=82&amp;strip=all&amp;resize=1200,628",
+   "pageTitle": "Google launches Gemini 3.5 Transcribe, its most precise speech-to-text model News Minimalist",
+   "credit": "www.newsminimalist.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/latensi-di-bawah-420-ms",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/latensi-di-bawah-420-ms.jpg",
+   "searchQuery": "Gemini Transcribe transcribe"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

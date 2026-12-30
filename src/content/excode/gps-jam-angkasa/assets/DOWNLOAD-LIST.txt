@@ -1,0 +1,63 @@
+DOWNLOAD LIST — gps-jam-angkasa (channel excode)
+Judul: GPS — Jam Atom di Langit
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Navstar-2F, GPS
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ponselmu bisa tahu kamu ada di mana, sampai hitungan meter, hanya dengan mendengarkan jam-jam di langit. Bukan kamera, bukan peta. Jam. Kok 
+     Isi narasi:  GPS — Jam Atom di Langit
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-w8clc3CYo3Y — UPDATE: New Records on Bruce Ohr/Fusion GPS Involvement in Trump Targeting COMING SOON...
+       -> https://archive.org/download/youtube-w8clc3CYo3Y/w8clc3CYo3Y.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satelit hanya terus menyiarkan waktu.
+     Isi narasi:  GPS bekerja dengan puluhan satelit yang mengorbit Bumi. Setiap satelit membawa jam atom dan terus menyiarkan dua hal: waktu saat ini, dan posisinya sendiri. Sin
+     Sumber ditemukan sebelumnya (authentic): archive.org:football-gps-comment-sept.-17-2013-donald-oliver-480p-h-264-youtube — FOOTBALL GPS COMMENT SEPT. 17, 2013
+       -> https://archive.org/download/football-gps-comment-sept.-17-2013-donald-oliver-480p-h-264-youtube/FOOTBALL%20GPS%20COMMENT%20SEPT.%2017%2C%202013%20-%20Donald%20Oliver%20%28480p%2C%20h264%2C%20youtube%29.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu satelit, satu lingkaran jarak.
+     Isi narasi:  Dari satu satelit, ponselmu hanya tahu satu hal: jaraknya ke satelit itu. Di permukaan Bumi, jarak yang sama membentuk lingkaran. Dengan tiga satelit, tiga ling
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Jam di orbit tidak sama dengan jam di Bumi.
+     Isi narasi:  Di ketinggian orbit, jam satelit berjalan berbeda dibanding jam di permukaan Bumi. Gabungan efek kecepatan dan gravitasi membuat jam satelit bergeser sekitar 38
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Satelit tidak tahu kamu di mana.
+     Isi narasi:  Satelit tidak menghitung posisimu. Ia hanya mengumumkan: sekarang jam sekian, dan aku ada di koordinat ini. Semua perhitungan jarak, irisan lingkaran, dan korek
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Waktu adalah posisi.
+     Isi narasi:  Pada dasarnya GPS adalah soal waktu: jam atom di angkasa, sinyal secepat cahaya, dan satu koreksi relativitas. Semua itu bekerja bersamaan agar titik di peta te
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Einstein di saku.
+     Isi narasi:  Tanpa koreksi 38 mikrodetik per hari, navigasi modern bisa meleset kilometer hanya dalam sehari. Jadi setiap kali kamu membuka peta, teori relativitas ikut beke
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

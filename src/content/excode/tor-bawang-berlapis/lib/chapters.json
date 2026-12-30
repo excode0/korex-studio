@@ -1,0 +1,102 @@
+{
+ "slug": "tor-bawang-berlapis",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2004-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Pesanmu melewati 3 relay Tor, dibungkus 3 lapis enkripsi seperti bawang. Setiap relay hanya mengupas satu lapis dan hanya tahu tetangganya langsung — tak satu pun tahu asal dan tujuan sekaligus. Sejak 2004 untuk publik. Bisakah pesan punya perjalanan tanpa asal yang diketahui?",
+ "hookHeadline": "Pesanmu melewati 3 relay Tor, dibungkus 3 lapis enkripsi seperti bawan",
+ "statusNote": "Arsitektur tiga relay dan enkripsi ala bawang adalah desain publik Tor; keamanan statistiknya bergantung pada keragaman relay jaringan.",
+ "summary": "Tor (The Onion Router) adalah jaringan anonimitas yang merutekan lalu lintas klien melalui rangkaian tiga relay sukarelawan (entry, middle, exit) dengan enkripsi berlapis gaya bawang. Setiap relay hanya mengetahui hop tetangganya, sehingga pengamat tunggal tidak dapat menghubungkan sumber dengan tujuan. Perangkat lunak Tor dirilis untuk publik pada 2004 oleh Dingledine, Mathewson, dan Syverson dari laboratorium riset angkatan laut dan kemudian proyek independen.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · TIGA LAPIS BAWANG",
+   "dateLabel": "Entry–middle–exit",
+   "headline": "Satu kupas per relay.",
+   "art": "evidence",
+   "highlight": [
+    "3 LAPIS",
+    "KUPAS BERGILIR"
+   ],
+   "lines": [
+    "Pesanmu dibungkus tiga lapis enkripsi sebelum berangkat.",
+    "Relay pertama mengupas lapisan luar dan hanya tahu kamu dan relay kedua.",
+    "Relay terakhir mengupas sisa lapisan dan meneruskan ke tujuan, tanpa tahu sumbernya."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · TAK ADA YANG TAHU KEDUANYA",
+   "dateLabel": "Pengetahuan parsial",
+   "headline": "Desain ketidaktahuan.",
+   "art": "archive",
+   "highlight": [
+    "PARSIAL",
+    "TERDISTRIBUKSI"
+   ],
+   "lines": [
+    "Relay mana pun hanya mengenal tetangga langsungnya dalam rantai.",
+    "Tidak ada satu relay pun yang memegang asal dan tujuan sekaligus.",
+    "Itulah jantung anonimitas Tor: ketidaktahuan yang terdistribusi."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · 2004 UNTUK PUBLIK",
+   "dateLabel": "The Onion Router",
+   "headline": "Dari lab riset jadi proyek nirlaba.",
+   "art": "archive",
+   "highlight": [
+    "2004",
+    "PUBLIK"
+   ],
+   "lines": [
+    "Tor lahir dari riset di Naval Research Laboratory pada akhir 1990-an.",
+    "Pada 2004 perangkat lunaknya dirilis untuk publik dan proyeknya menjadi nirlaba.",
+    "Jurnalis dan warga biasa kemudian menjadi pengguna regulernya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · LEBIH LAMBAT, LEBIH AMAN",
+   "dateLabel": "Harga anonimitas",
+   "headline": "Tiga lompatan sukarelawan.",
+   "art": "street",
+   "highlight": [
+    "LATENSI",
+    "KERAHASIAAN"
+   ],
+   "lines": [
+    "Rute tiga relay dan enkripsi berlapis menambah latensi dibanding internet langsung.",
+    "Kelebihannya adalah pemisahan identitas dari tujuan pada tiap hop.",
+    "Tor menukar kecepatan dengan kerahasiaan yang terdistribusi."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Bawang yang menjaga rahasia.",
+  "lines": [
+   "Tiga relay mengupas tiga lapis, dan tak satu pun tahu asal dan tujuan sekaligus.",
+   "Anonimitas Tor lahir dari ketidaktahuan yang dibagi rata."
+  ],
+  "art": "archive",
+  "dateLabel": "Anonimitas Jaringan",
+  "highlight": [
+   "3 RELAY",
+   "2004"
+  ]
+ },
+ "aftermath": {
+  "headline": "Dipakai luas untuk jurnalisme aman.",
+  "lines": [
+   "Tor Browser dipakai jurnalis, aktivis, dan peneliti di seluruh dunia.",
+   "Bawang 2004 itu kini adalah infrastruktur kebebasan informasi."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi Privasi",
+  "highlight": [
+   "TOR BROWSER"
+  ]
+ }
+}

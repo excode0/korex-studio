@@ -1,0 +1,79 @@
+{
+ "slug": "kunci-u-sepeda",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Borgol baja sekokoh tiang parkirmu. Kunci U sepeda mengunci rangka sepedamu ke tiang dengan palang baja dobelnya....\"",
+   "expectedFile": "footage/kunci-u-sepeda/prolog.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BORGOL U DIATAS RANGKA — Dua kaki menancap.",
+   "description": "Footage bab: Dua kaki menancap. (Baja padat melengkung). Narasi: Kunci U sepeda adalah batangan baja padat yang dibengkokkan menjadi huruf U terbalik dengan kedua ujung kakinya lurus sejajar. Kedua kaki U baja itu ditancapkan...",
+   "expectedFile": "footage/kunci-u-sepeda/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PALANG MELINTANG MENGUNCI — Kedua ujung terkunci.",
+   "description": "Footage bab: Kedua ujung terkunci. (Tutup borgol baja). Narasi: Palang pengunci melintang kemudian dimasukkan menutup kedua ujung kaki U baja itu pada satu kunci silinder kecil di sisinya. Penutupan palang melintang itu meng...",
+   "expectedFile": "footage/kunci-u-sepeda/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BAJA LAMBAT DIPOTONG — Pencuri berpikir dua kali.",
+   "description": "Footage bab: Pencuri berpikir dua kali. (Gerinda berisik lama). Narasi: Baja batangan padat kunci U yang dikeraskan sangat lambat dipotong gerinda bertenaga dan menimbulkan kebisingan besar saat dipotong. Lama dan bisingnya pemotong...",
+   "expectedFile": "footage/kunci-u-sepeda/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RANGKA HARUS IKUT TERKUNCI — Rangka adalah sepedanya.",
+   "description": "Footage bab: Rangka adalah sepedanya. (Roda saja tak cukup). Narasi: Kunci U harus selalu mengunci rangka segitiga utama sepeda itu sendiri ke objek parkir tetap, bukan roda depannya saja yang mudah dilepas. Roda depan yang hanya...",
+   "expectedFile": "footage/kunci-u-sepeda/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Borgol baja melengkung penjaga sepedamu.",
+   "description": "Footage penutup jawaban: Kunci U sepeda adalah batangan baja padat berbentuk U terbalik yang palang melintangnya mengunci rangka sepeda ke objek parkir dalam loop ba...",
+   "expectedFile": "footage/kunci-u-sepeda/vonis.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Huruf U baja penjaga rangka sepedamu.",
+   "description": "Footage sesudahnya: Setiap kunci U yang baik selalu mengunci rangka utama sepedamu ke tiang parkir tetap yang kokoh di tempat umum. Palang melintang dan baja pa...",
+   "expectedFile": "footage/kunci-u-sepeda/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kunci-u-sepeda/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

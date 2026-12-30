@@ -1,0 +1,220 @@
+{
+ "slug": "sel-surya-listrik-cahaya",
+ "channel": "excode",
+ "title": "Sel Surya — Listrik dari Cahaya di Persimpangan P-N",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Sel surya adalah persimpangan P-N yang mengubah foton menjadi elektron bergerak. Saat cahaya mengenai silikon, energi foton membebaskan elektron dari ikatannya, dan medan listrik bawaan sambungan P-N menyalurkannya keluar sebagai arus. Bell",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · FOTON MEMBEBASKAN ELEKTRON — Cahaya menjadi arus.",
+   "dateLabel": "Persimpangan P-N",
+   "brief": "Saat foton mengenai silikon, energinya membebaskan elektron dari ikatan atomnya. Medan listrik di sambungan P-N langsung memisahkan elektron itu dari lubangnya. Elektron yang dipisahkan mengalir keluar sebagai arus listrik yang dapat dipaka",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1954 BELL LABS — ±6% efisiensi awal.",
+   "dateLabel": "Sel praktis pertama",
+   "brief": "Pada 1954 Bell Labs mendemonstrasikan sel surya silikon dengan efisiensi sekitar 6%. Dulu cukup mahal untuk satelit, bukan untuk atap rumah. Sel sederhana itu adalah nenek moyang panel di atapmu hari ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS TIDAK SELALU BAIK — Ditambah radiasi penting.",
+   "dateLabel": "Suhu menurunkan",
+   "brief": "Panel yang terlalu panas justru kehilangan sebagian efisiensinya. Yang dihitung adalah radiasi cahaya yang tiba, dikurangi kerugian suhu. Panel di gurun sangat cerah tidak selalu menjadi yang paling produktif.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DARI SATELIT KE ATAP — Listrik di atas rumah.",
+   "dateLabel": "Biaya turun jauh",
+   "brief": "Dulu sel surya hanya mampu dibeli program luar angkasa. Produksi massal menurunkan biaya watt-nya selama dekade-de findings. Kini jutaan atap mengubah cahaya menjadi tagihan yang berkurang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya yang disalurkan pulang.",
+   "dateLabel": "Fotovoltaik",
+   "brief": "Foton membebaskan elektron; sambungan P-N menyalurkannya keluar sebagai listrik. Sel 1954 itu kini menutupi atap dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Efisiensi terus naik pelan.",
+   "dateLabel": "Energi Surya",
+   "brief": "Sel tandem dan material baru mendorong efisiensi melampaui silikon tunggal. Cahaya yang sama kini diperas lebih rapat dari sebelumnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sel surya Bell 1954",
+   "caption": "Sel silikon praktis pertama dari Bell Telephone Laboratories.",
+   "role": "1954 · ±6%",
+   "wikiTitle": "Solar cell",
+   "sourceUrl": "https://www.chilweebattery.com/info/the-working-principle-and-classification-of-so-34215305.html",
+   "imageUrl": "https://www.chilweebattery.com/uploads/20199560/i201904170859111796357.png",
+   "pageTitle": "The working principle and classification of solar cells - Knowledge - Chilwee Group",
+   "credit": "www.chilweebattery.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sel-surya-bell-1954",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sel-surya-bell-1954.png",
+   "searchQuery": "Solar cell solar"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sambungan P-N",
+   "caption": "Persimpangan semikonduktor yang memisahkan elektron dan lubang hasil cahaya.",
+   "role": "MEDAN LISTRIK BAWAAN",
+   "wikiTitle": "P–n junction",
+   "sourceUrl": "https://mechanicalbooster.com/2017/12/solar-power-plant.html/p-n-junction-solar-power-plant",
+   "imageUrl": "https://mechanicalbooster.com/wp-content/uploads/2017/12/P-N-junction-Solar-power-plant.jpg",
+   "pageTitle": "P-N junction (Solar power plant) - Mechanical Booster",
+   "credit": "mechanicalbooster.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sambungan-p-n",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sambungan-p-n.jpg",
+   "searchQuery": "P–n junction solar"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Atap dan ladang surya",
+   "caption": "Tempat panel mengubah sinar Matahari menjadi listrik harian.",
+   "role": null,
+   "wikiTitle": "Solar cell",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Solar_cell",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/atap-dan-ladang-surya",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Arus dari foton",
+   "caption": "Pembangkitan elektron bebas oleh energi cahaya pada semikonduktor.",
+   "role": null,
+   "wikiTitle": "Solar cell",
+   "sourceUrl": "https://engineerine.com/japans-solar-super-panel/?trk=article-ssr-frontend-pulse_little-text-block",
+   "imageUrl": "https://engineerine.com/wp-content/uploads/2025/04/LATEST-2025-04-21T232438570-Picsart-AiImageEnhancer-1-2048x1075.png",
+   "pageTitle": "Japanâs Solar Super-PanelâMore Powerful Than 20 Nuclear Reactors! - Engineerine",
+   "credit": "engineerine.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/arus-dari-foton",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/arus-dari-foton.png",
+   "searchQuery": "Solar cell solar"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

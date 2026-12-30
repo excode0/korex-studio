@@ -1,0 +1,59 @@
+DOWNLOAD LIST — qr-code (channel excode)
+Judul: QR Code — Tiga Kotak yang Mengubah Segalanya
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Qr Code Free, QR Code
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Coba lihat kode QR di layar ponselmu. Tiga kotak besar di sudutnya bukan hiasan. Tiga kotak itulah yang membuat kamera langsung tahu posisi 
+     Isi narasi:  QR Code — Tiga Kotak yang Mengubah Segalanya
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dari pelacak komponen jadi kode universal.
+     Isi narasi:  QR Code diciptakan Masahiro Hara di Denso Wave, Jepang, pada 1994. Tugas awalnya sederhana: melacak suku cadang mobil di lini perakitan. Barcode lama hanya bisa
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kamera mencari tiga titik dulu.
+     Isi narasi:  Sebelum membaca isinya, kamera mencari tiga kotak besar di sudut kode. Namanya finder pattern. Dari tiga titik itu, kamera tahu di mana posisi kode dan ke mana 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Sebagian rusak, tetap terbaca.
+     Isi narasi:  Data di dalam QR dilindungi mekanisme koreksi kesalahan. Pada level koreksi tertinggi, kode masih bisa dibaca walau sekitar tiga puluh persen areanya rusak atau
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Murah, cepat, dan sulit dikalahkan.
+     Isi narasi:  QR bertahan lebih dari tiga dekade karena tiga hal: murah dibuat, bisa dipindai dari banyak sudut, dan tetap terbaca saat kotor. Satu kotak kecil bisa membawa t
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Penemu plus pengoreksi.
+     Isi narasi:  Jadi tiga kotak di sudut dan koreksi kesalahan bekerja sebagai satu tim. Finder pattern memastikan kamera menemukan kodenya. Koreksi kesalahan memastikan isinya
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dari kertas ke ponsel.
+     Isi narasi:  Hari ini QR membuka pembayaran, menu restoran, dan tiket di seluruh dunia. Kode dari pabrik tahun 1994 itu kini menjadi jembatan antara benda fisik dan layar di
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

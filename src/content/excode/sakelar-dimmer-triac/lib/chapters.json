@@ -1,0 +1,101 @@
+{
+ "slug": "sakelar-dimmer-triac",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Cahayamu direduksi gelombangnya sendiri. Dimmer TRIAC memotong gelombang AC mengatur terang lampu pijar kamarmu.",
+ "hookHeadline": "Cahayamu direduksi gelombangnya sendiri",
+ "statusNote": "Penjelasan dimmer pemotong fasa TRIAC umum; kompatibilitas lampu LED memerlukan dimmer LED khusus karena karakteristik bebannya berbeda.",
+ "summary": "Sakelar dimmer modern tidak memakai resistor variabel yang membuang energi sebagai panas seperti pengatur cahaya jadul. Di dalamnya terdapat komponen semikonduktor TRIAC yang dapat menunda sesaat titik penyalaan gelombang arus bolak-balik setiap setengah siklusnya. Dengan menunda penyalaan TRIAC itu beberapa milidetik pada setiap setengah gelombang AC, hanya sebagian tegangan awal gelombang yang mencapai lampu pijar pengguna sehingga lampu menyala lebih redup secara proporsional dengan penundaan itu. Pemotongan fase gelombang itulah prinsip seluruh dimmer TRIAC modern yang mengatur suasana cahaya ruangan penggunanya setiap malam di rumah-rumah modern.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · GELOMBANG DIPOTONG DI AWAL",
+   "dateLabel": "Setengah siklus AC",
+   "headline": "Sebagian dilewatkan saja.",
+   "art": "archive",
+   "highlight": [
+    "POTONG FASA",
+    "AWAL GELOMBANG"
+   ],
+   "lines": [
+    "Dimmer TRIAC tidak meneruskan seluruh gelombang tegangan arus bolak-balik jaringan listrik rumah tangga penggunanya sama sekali.",
+    "Setiap setengah gelombang TRIAC-nya menahan tegangan itu sesaat sebelum diizinkan mengalir ke lampu pijar penggunanya.",
+    "Penahanan sesaat di awal setiap setengah gelombang itulah pemotongan fasa yang menjadi prinsip seluruh dimmer modern."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · TUNDA MENENTUKAN TERANG",
+   "dateLabel": "Kenop dimmer diputar pengguna",
+   "headline": "Sudut picu berubah.",
+   "art": "evidence",
+   "highlight": [
+    "TUNDA LAMA",
+    "MAKIN REDUP"
+   ],
+   "lines": [
+    "Memutar kenop dimmer lebih jauh menunda pemicuan TRIAC-nya lebih lama pada setiap setengah gelombang AC yang mengalir di sirkuitnya itu.",
+    "Semakin lama tunda pemicuannya, semakin kecil bagian gelombang yang mencapai lampu pijar penggunanya pada setiap siklusnya itu.",
+    "Hubungan tunda-terang itulah pengatur cahaya kontinu yang diputar pengguna di dinding kamar tidurnya setiap malam."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TANPA RESISTOR TERBUANG",
+   "dateLabel": "Efisiensi pemotongan fasa",
+   "headline": "Hampir tanpa panas sia-sia.",
+   "art": "evidence",
+   "highlight": [
+    "TANPA PANAS",
+    "EFISIEN PENUH"
+   ],
+   "lines": [
+    "Berbeda dengan dimmer resistif jadul yang membuang energi berlebih sebagai panas pada resistor variabelnya yang besar itu.",
+    "Dimmer TRIAC modern hanya memotong gelombang tanpa menghamburkan energi berlebih sehingga tetap dingin disentuh penggunanya di dinding kamarnya.",
+    "Efisiensi pemotongan sakelar itulah alasan TRIAC menggantikan resistor dalam seluruh dimmer modern penggunanya di seluruh dunia."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · KECOCOKAN BEBAN DIPERHATIKAN",
+   "dateLabel": "Lampu LED khusus dimmer",
+   "headline": "Karakteristik beban berbeda.",
+   "art": "archive",
+   "highlight": [
+    "COCOK BEBAN",
+    "LED KHUSUS DIMMER"
+   ],
+   "lines": [
+    "Lampu LED yang dirancang untuk dimmer memerlukan sirkuit driver khusus agar pemotongan fasa TRIAC tidak membuatnya berkedip-kedip mengganggu penggunanya.",
+    "Dimmer TRIAC lama yang dirancang untuk lampu pijar dapat menyebabkan LED berkedip tidak stabil pada beban lampu LED modern penggunanya.",
+    "Kecocokan beban itulah pertimbangan instalasi dimmer modern yang harus diperhatikan pengguna lampu LED di rumahnya setiap hari."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Gelombang dipotong, terang diatur.",
+  "lines": [
+   "Dimmer TRIAC menunda pemicuannya pada setiap setengah gelombang AC memotong bagian awal tegangan yang mencapai lampu pijar penggunanya secara proporsional dengan penundaannya itu.",
+   "Pemotongan fasa tanpa resistor itu efisien dingin dan memerlukan kecocokan beban khusus untuk lampu LED modern penggunanya."
+  ],
+  "art": "archive",
+  "dateLabel": "Kontrol cahaya",
+  "highlight": [
+   "TRIAC"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kenop yang memotong gelombang listriknya sendiri.",
+  "lines": [
+   "Memutar dimmer kamarmu adalah menunda setengah gelombang listriknya beberapa milidetik setiap siklusnya tanpa henti.",
+   "Cahaya redup yang nyaman itu adalah gelombang AC yang dipotong di awalnya oleh TRIAC mungil di dinding kamarmu."
+  ],
+  "art": "archive",
+  "dateLabel": "Dinding kamar",
+  "highlight": [
+   "POTONG FASA"
+  ]
+ }
+}

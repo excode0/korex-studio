@@ -1,0 +1,79 @@
+{
+ "slug": "gpu-vs-cpu-paralel",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"CPU itu pelari cepat dengan sedikit kaki yang sangat kuat. GPU sebaliknya: ribuan tangan kecil yang masing-masing sederh...\"",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/prolog.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEDIKIT KAKI, SANGAT KUAT — Untuk keputusan bercabang.",
+   "description": "Footage bab: Untuk keputusan bercabang. (CPU inti cepat). Narasi: CPU punya sedikit inti yang sangat cepat dan cerdas menghadapi cabang logika. Ia unggul menjalankan sistem operasi dan program dengan langkah tak terduga. Satu ...",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/bab-1.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RIBUAN TANGAN KECIL — Jutaan piksel sekaligus.",
+   "description": "Footage bab: Jutaan piksel sekaligus. (GPU paralel massal). Narasi: Setiap piksel di layarmu adalah tugas kecil yang bisa dikerjakan tetangganya. GPU membagi pekerjaan itu ke ribuan inti sederhana yang bekerja serentak. Hasilnya...",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/bab-2.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DARI GAMBAR KE AI — Kelerengnya berputar.",
+   "description": "Footage bab: Kelerengnya berputar. (CUDA 2007). Narasi: Pada 2007 CUDA membuka GPU untuk komputasi non-grafis. Para peneliti menyadari operasi matriks AI sangat cocok untuk ribuan inti itu. Kartu gambar pun menjadi m...",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/bab-3.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN SATU LAWAN SATU — Tim, bukan duel.",
+   "description": "Footage bab: Tim, bukan duel. (Dua spesialis). Narasi: Komputer modern membagi pekerjaan: CPU memimpin dan memutuskan, GPU mengerjakan hitungan masal. Menghapus salah satu akan melumpuhkan separuh kemampuannya. Mere...",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/bab-4.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pelari cepat dan tentara semut.",
+   "description": "Footage penutup jawaban: CPU menangani logika kompleks, GPU menangani paralel massal. AI modern hidup di atas pundak ribuan tangan kecil GPU....",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/vonis.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — GPU jadi komoditas strategis.",
+   "description": "Footage sesudahnya: Permintaan GPU untuk AI melampaui pasar game dan membentuk geopolitik chip. Ribuan tangan kecil itu kini menentukan kurikulum riset dunia....",
+   "expectedFile": "footage/gpu-vs-cpu-paralel/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/gpu-vs-cpu-paralel/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

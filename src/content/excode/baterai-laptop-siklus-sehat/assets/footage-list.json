@@ -1,0 +1,223 @@
+{
+ "slug": "baterai-laptop-siklus-sehat",
+ "channel": "excode",
+ "title": "Baterai Laptop Siklus Sehat — Umur yang Dihitung Siklusnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Siklus baterai menentukan umur laptopmu. Kesehatan baterai dihitung dalam siklus pengosongan penuh ekuivalennya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SIKLUS BUKAN COLOK CABUT — Tiga kali sepertiga.",
+   "dateLabel": "Ekuivalen penuh",
+   "brief": "Penghitungan siklus baterai laptop tidak bertambah setiap kali charger dicolokkan dan dicabut dari laptop. Sistem mengakumulasi energi yang dikeluarkan hingga setara satu kali pengosongan penuh dari seratus ke nol persen. Tiga kali pemakaia",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 80 PERSEN SETELAH RATUSAN — Kimia menua perlahan.",
+   "dateLabel": "Kapasitas menyusut",
+   "brief": "Baterai lithium laptop umumnya dinilai masih sehat bila mempertahankan sekitar delapan puluh persen kapasitas awalnya. Angka itu tercapai setelah ratusan siklus penuh bergantung pada kimia sel dan panas pemakaiannya. Di bawah ambang itulah ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS MEMPERCEPAT PENUAAN — Suhu tinggi memakan umur.",
+   "dateLabel": "Musuh kimia sel",
+   "brief": "Suhu baterai yang terus tinggi selama pengisian dan pemakaian berat mempercepat penuaan kimiawi selnya. Laptop yang selalu tercolok listrik dengan baterai penuh di suhu hangat menua lebih cepat siklusnya. Panas itulah pembunuh umur baterai ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PERSEN DIATURAN SISTEM — Tebakan tegangan sel.",
+   "dateLabel": "Estimasi sisa kapasitas",
+   "brief": "Persentase kesehatan baterai yang kau lihat di pengaturan adalah estimasi kapasitas sisa berdasarkan siklus dan tegangan selnya. Sistem operasi terus mengkalibrasi estimasi itu dari pola pengosongan dan pengisian baterai terbaru penggunanya",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Umur baterai adalah hitungan energi.",
+   "dateLabel": "Manajemen baterai",
+   "brief": "Siklus ekuivalen mengakumulasi pengosongan penuh bukan hitungan colok charger. Kesehatan delapan puluh persen setelah ratusan siklus adalah ambang sehat umumnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Panas adalah pencuri umur laptopmu.",
+   "dateLabel": "Laptop harian",
+   "brief": "Setiap siklus penuh dan setiap jam panas memakan kapasitas baterai selamanya. Persentase kesehatan di pengaturan adalah rapor kimia sel yang jujur.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Siklus baterai ekuivalen",
+   "caption": "Akumulasi pengosongan penuh setara yang dihitung sistem manajemen baterai laptop pengguna.",
+   "role": "HITUNG TOTAL",
+   "wikiTitle": "Battery cycle count",
+   "sourceUrl": "https://www.igeeksblog.com/HOW-TO-CHECK-IPHONE-BATTERY-CHARGE-CYCLE-COUNT/",
+   "imageUrl": "https://www.igeeksblog.com/wp-content/uploads/2025/05/battery-cycle-count-in-an-iphone.jpg",
+   "pageTitle": "How to Check iPhone Battery Cycle Count (Works on All) - iGeeksBlog",
+   "credit": "www.igeeksblog.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/siklus-baterai-ekuivalen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/siklus-baterai-ekuivalen.jpg",
+   "searchQuery": "Battery cycle count battery"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kesehatan baterai persen",
+   "caption": "Estimasi kapasitas tersisa baterai yang ditampilkan sistem operasi berdasar siklus dan tegangannya.",
+   "role": "ESTIMASI SISA",
+   "wikiTitle": "Battery health",
+   "sourceUrl": "https://m.apkpure.com/battery-health-monitor-care/fastcharging.batteryalarm.batterymonitor.batteryhealth",
+   "imageUrl": "https://image.winudf.com/v2/image1/ZmFzdGNoYXJnaW5nLmJhdHRlcnlhbGFybS5iYXR0ZXJ5bW9uaXRvci5iYXR0ZXJ5aGVhbHRoX3NjcmVlbl80XzE3MjUzNTg1MTBfMDAz/screen-4.jpg?fakeurl=1&type=.jpg",
+   "pageTitle": "Battery Health APK for Android Download",
+   "credit": "m.apkpure.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kesehatan-baterai-persen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kesehatan-baterai-persen.jpg",
+   "searchQuery": "Battery health battery"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laptop kerja harian",
+   "caption": "Perangkat yang baterainya menempuh ratusan siklus ekuivalen sepanjang tahun pemakaian penggunanya.",
+   "role": null,
+   "wikiTitle": "Work laptops",
+   "sourceUrl": "https://reviewsparrow.com/best-laptops-for-remote-work-2026/",
+   "imageUrl": "https://reviewsparrow.com/wp-content/uploads/2025/05/top_remote_work_laptops.jpg",
+   "pageTitle": "9 Best Laptops for Remote Work in 2026 - Top Picks",
+   "credit": "reviewsparrow.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laptop-kerja-harian",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laptop-kerja-harian.jpg",
+   "searchQuery": "Work laptops"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sistem manajemen baterai laptop",
+   "caption": "Sirkuit penghitung siklus dan penjaga tegangan yang melaporkan kesehatan baterai ke sistem operasi penggunanya.",
+   "role": null,
+   "wikiTitle": "Battery management system",
+   "sourceUrl": "https://www.large-battery.com/blog/what-is-a-battery-management-system-bms-essential-guide-for-engineers/",
+   "imageUrl": "https://www.large-battery.com/wp-content/uploads/2025/06/Battery-Management-System.jpg",
+   "pageTitle": "What is a Battery Management System (BMS)? Essential Guide for Engineers - Large Battery",
+   "credit": "www.large-battery.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sistem-manajemen-baterai-laptop",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sistem-manajemen-baterai-laptop.jpg",
+   "searchQuery": "Battery management system battery"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

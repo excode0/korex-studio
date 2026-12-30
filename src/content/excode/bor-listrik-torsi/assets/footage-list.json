@@ -1,0 +1,223 @@
+{
+ "slug": "bor-listrik-torsi",
+ "channel": "excode",
+ "title": "Bor Listrik Torsi — Putaran yang Disesuaikan Kekuatannya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bor menyesuaikan kekuatannya sendiri. Kopling torsi bor listrik mencegah sekrup rusak saat batas pengencangannya tercapai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MOTOR BERPUTAR BURU-BURU — Torsi masih kecil.",
+   "dateLabel": "Kecepatan tinggi kosong",
+   "brief": "Motor listrik kecil di dalam bor berputar sangat cepat ribuan putaran per menit saat tombol ditekan. Putaran motor mentah yang cepat itu torsinya masih kecil dan tidak berguna langsung untuk sekrup keras. Diperlukan pengubahan putaran menja",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GIRBOKS MENUKAR KECEPATAN — Pelan tapi kuat.",
+   "dateLabel": "Planet reduksi",
+   "brief": "Girboks planet di dalam badan bor mereduksi putaran motor tinggi itu menjadi putaran mata bor yang jauh lebih lambat. Penurunan kecepatan itu secara timbal balik melipatgandakan torsi yang tersedia pada ujung mata bornya. Tukar kecepatan me",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KOPLING BERSELIP AMAN — Sekrup tak rusak kepala.",
+   "dateLabel": "Batas angka torsi",
+   "brief": "Cincin angka torsi yang dipilih pengguna mengatur kapan kopling pembatas di poros bor akan mulai berselip. Begitu torsi mencapai angka pilihan itu, kopling berselip dan mata bor berhenti mengencangkan walau tombol tetap ditekan. Selip penga",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DARI PLASTIK SAMPAI LOGAM — Satu bor semua bahan.",
+   "dateLabel": "Rentang aplikasi",
+   "brief": "Pengaturan torsi rendah melindungi sekrup plastik dan kayu lunak dari kerusakan pengencangan berlebih. Pengaturan torsi tinggi pada bor yang sama cukup kuat mengencangkan baut keras ke dalam logam padat. Rentang aplikasi seluas itulah yang ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kecepatan ditukar menjadi kekuatan.",
+   "dateLabel": "Perkakas listrik",
+   "brief": "Girboks planet mengubah putaran motor tinggi menjadi torsi besar mata bor yang lambat dan kuat. Kopling berselip di angka pilihan mencegah sekrup rusak saat pengencangan selesai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bor yang tahu kapan harus berhenti mengencang.",
+   "dateLabel": "Bengkel rumah",
+   "brief": "Cincin torsi bor adalah pengatur kekuatan yang disesuaikan bahan pekerjaannya. Motor cepat dan girboksnya adalah resep kekuatan genggam modern di bengkel.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kopling pembatas torsi",
+   "caption": "Mekanisme selip bor yang membatasi kekuatan pengencangan sekrup hingga angka torsi yang dipilih penggunanya.",
+   "role": "SELIP AMAN",
+   "wikiTitle": "Torque limiter",
+   "sourceUrl": "https://tsubaki.ca/resources/knowledge-center/what-is-a-torque-limiter/",
+   "imageUrl": "https://tsubaki.ca/wp-content/uploads/Torque-Limiter.jpg",
+   "pageTitle": "What is a Torque Limiter? - TSUBAKI OF CANADA LIMITED",
+   "credit": "tsubaki.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kopling-pembatas-torsi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kopling-pembatas-torsi.jpg",
+   "searchQuery": "Torque limiter torque"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Girboks planet bor",
+   "caption": "Sistem roda gigi reduksi yang mengubah putaran motor tinggi menjadi torsi besar mata bornya.",
+   "role": "TURUN KECEPATAN",
+   "wikiTitle": "Planetary gearbox",
+   "sourceUrl": "https://www.sogears.com/planetary-gear-motor/37-high-torque-planetary-gearbox",
+   "imageUrl": "https://www.sogears.com/images/showcase/planetary/Epicyclic-Gearbox.jpg",
+   "pageTitle": "High torque planetary gearbox",
+   "credit": "www.sogears.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/girboks-planet-bor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/girboks-planet-bor.jpg",
+   "searchQuery": "Planetary gearbox torque"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Bengkel rumah dan tukang kayu",
+   "caption": "Tempat bor listrik memasang sekrup dan melubangi kayu dengan torsi yang diatur penggunanya.",
+   "role": null,
+   "wikiTitle": "Home workshops",
+   "sourceUrl": "https://www.youtube.com/watch?v=5aXmwR8R37s",
+   "imageUrl": "https://i.ytimg.com/vi/5aXmwR8R37s/maxresdefault.jpg",
+   "pageTitle": "ð¨ Monsta Torque HALTECH WORKSHOPS - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bengkel-rumah-dan-tukang-kayu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bengkel-rumah-dan-tukang-kayu.jpg",
+   "searchQuery": "Home workshops torque"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Cincin angka torsi bor",
+   "caption": "Pengatur putar di badan bor yang memilih batas torsi selip kopling untuk pengencangan sekrupnya.",
+   "role": null,
+   "wikiTitle": "Torque ring",
+   "sourceUrl": "https://www.trendhim.co.uk/pearce-torque-steel-ring-p.html",
+   "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt7dcd2cfbc90d45de/blt607fd2bac04d42b8/61e80908e7fe2c3aa8b3b107/3-1.2ee3cdee22c75da366d338fba1bb55a8_8.jpg?format=pjpg&auto=webp&quality=75%2C90&width=3840",
+   "pageTitle": "Pearce Torque Steel Ring Lucleon 30 day return policy",
+   "credit": "www.trendhim.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cincin-angka-torsi-bor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cincin-angka-torsi-bor.jpg",
+   "searchQuery": "Torque ring torque"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

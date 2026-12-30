@@ -1,0 +1,240 @@
+{
+ "slug": "deteksi-liveness-biometrik",
+ "title": "Deteksi Liveness Biometrik — Wajahmu Harus Hidup untuk Lolos",
+ "subtitle": "Sistem biometrik modern menguji tanda kehidupan untuk menolak foto, video lama, dan topeng palsu",
+ "subGenre": "keamanan-biometrik",
+ "channel": "excode",
+ "region": "Ponsel dan pembayaran",
+ "yearLabel": "ISO/IEC 30107",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan teknologi anti-spoofing umum; standar pengujian memakai ISO/IEC 30107.",
+ "contentWarning": "Pembahasan keamanan biometrik defensif untuk edukasi sistem; bukan panduan melewati sistem keamanan mana pun.",
+ "hook": "Wajahmu harus hidup untuk lolos. Deteksi liveness menguji tanda kehidupan agar foto dan video rekaman gagal menipunya.",
+ "summary": "Deteksi liveness (presentation attack detection) membedakan manusia hidup dari artefak presentasi seperti foto cetak, video rekaman, dan topeng. Caranya beragam: meminta gerakan mengikuti tantangan, menganalisis kedalaman wajah tiga dimensi, tekstur kulit, dan refleksi cahaya inframerah, hingga mengukur aliran darah wajah. Sistem pembayaran dan ponsel modern memakainya bersama pengenalan wajah agar bukti biometrik benar-benar berasal dari orang hidup di depan sensor saat itu juga.",
+ "cast": [
+  {
+   "label": "Sistem liveness",
+   "caption": "Lapisan uji kehidupan yang memeriksa wajah hidup sebelum pengenalan wajah dijalankan.",
+   "role": "UJI HIDUP",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Liveness_detection",
+   "wikiTitle": "Liveness detection",
+   "imageUrl": "/assets/photos/deteksi-liveness-biometrik/sistem-liveness.jpg",
+   "credit": "www.technosidd.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Foto dan video palsu",
+   "caption": "Artefak presentasi berupa gambar diam atau rekaman yang berusaha meniru pemilik wajah.",
+   "role": "SERANGAN PRESENTASI",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Presentation_attack",
+   "wikiTitle": "Presentation attack",
+   "imageUrl": "/assets/photos/deteksi-liveness-biometrik/foto-dan-video-palsu.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Kamera ponsel",
+   "caption": "Sensor utama tempat uji liveness wajah berlangsung dalam keseharian pengguna.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Smartphone_camera",
+   "wikiTitle": "Smartphone camera",
+   "imageUrl": "/assets/photos/deteksi-liveness-biometrik/kamera-ponsel.jpg",
+   "credit": "thebroodle.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "ISO/IEC 30107",
+   "caption": "Standar pengujian ketahanan sistem biometrik terhadap serangan presentasi.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ISO_30107",
+   "wikiTitle": "ISO 30107",
+   "imageUrl": "/assets/photos/deteksi-liveness-biometrik/iso-iec-30107.png",
+   "credit": "idnow.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · FOTO BISA MENIPU KAMERA",
+   "day": 0,
+   "dateLabel": "Serangan presentasi",
+   "headline": "Gambar diam berbohong.",
+   "lines": [
+    "Pengenalan wajah awal hanya mencocokkan pola gambar dan bisa ditipu foto cetak pemiliknya.",
+    "Video rekaman menambahkan gerakan sehingga tiruan dan foto hidup tampak mirip bagi sistem sederhana.",
+    "Deteksi liveness lahir sebagai penjaga gerbang sebelum pencocokan wajah dilakukan."
+   ],
+   "art": "archive",
+   "highlight": [
+    "FOTO MENIPU",
+    "VIDEO PALSU"
+   ]
+  },
+  {
+   "chapter": "BAB · TANTANGAN GERAKAN",
+   "day": 30,
+   "dateLabel": "Uji interaktif",
+   "headline": "Ikuti instruksi acak.",
+   "lines": [
+    "Sistem meminta pengguna menoleh, tersenyum, atau berkedip sesuai urutan acak saat itu.",
+    "Urutan yang selalu berubah membuat rekaman lama gagal mengikuti tantangan baru.",
+    "Interaksi hidup inilah bukti termudah bahwa ada manusia di depan kamera."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TANTANGAN ACAK",
+    "GERAK HIDUP"
+   ]
+  },
+  {
+   "chapter": "BAB · FISIKA KULIT ASLI",
+   "day": 60,
+   "dateLabel": "Analisis sensor",
+   "headline": "Tekstur dan kedalaman.",
+   "lines": [
+    "Sistem lanjutan menganalisis tekstur kulit, pantulan inframerah, dan kedalaman tiga dimensi wajah.",
+    "Foto datar gagal pada kedalaman, layar gagal pada pantulan, topeng gagal pada tekstur.",
+    "Beberapa sistem bahkan melacak aliran darah wajah melalui perubahan warna sangat halus."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "INFRAMERAH",
+    "KEDALAMAN 3D"
+   ]
+  },
+  {
+   "chapter": "BAB · LOMBA SENJATA TERUS",
+   "day": 90,
+   "dateLabel": "Keamanan berlapis",
+   "headline": "Standar terus diuji.",
+   "lines": [
+    "Pembuat serangan terus menaikkan kualitas topeng dan video sintetisnya.",
+    "Pengujian standar seperti ISO/IEC 30107 mengukur seberapa tahan sistem terhadap serangan itu.",
+    "Liveness modern adalah beberapa lapis uji gerak, fisik, dan fisiologi sekaligus."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ISO 30107",
+    "UJI TAHANAN"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Hidup adalah bukti yang tak bisa difoto.",
+  "lines": [
+   "Liveness memeriksa gerak, kedalaman, dan fisiologi sekaligus.",
+   "Foto diam berhenti bekerja sebagai kunci."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan biometrik",
+  "highlight": [
+   "LIVENESS"
+  ]
+ },
+ "aftermath": {
+  "headline": "Wajah menjadi sandi yang bergerak.",
+  "lines": [
+   "Identitas kini termasuk membuktikan diri sedang hidup saat itu.",
+   "Lomba dengan tiruan sintetis tidak pernah benar-benar selesai."
+  ],
+  "art": "archive",
+  "dateLabel": "Ponsel modern",
+  "highlight": [
+   "HIDUP = BUKTI"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Biometric presentation attack detection",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Biometric_presentation_attack_detection",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Facial recognition system",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Facial_recognition_system",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "ISO/IEC 30107 — NIST biometrics",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · FOTO BISA MENIPU KAMERA",
+   "day": 0,
+   "dateLabel": "Serangan presentasi",
+   "headline": "Gambar diam berbohong.",
+   "lines": [
+    "Pengenalan wajah awal hanya mencocokkan pola gambar dan bisa ditipu foto cetak pemiliknya.",
+    "Video rekaman menambahkan gerakan sehingga tiruan dan foto hidup tampak mirip bagi sistem sederhana.",
+    "Deteksi liveness lahir sebagai penjaga gerbang sebelum pencocokan wajah dilakukan."
+   ],
+   "art": "archive",
+   "highlight": [
+    "FOTO MENIPU",
+    "VIDEO PALSU"
+   ]
+  },
+  {
+   "chapter": "BAB · TANTANGAN GERAKAN",
+   "day": 30,
+   "dateLabel": "Uji interaktif",
+   "headline": "Ikuti instruksi acak.",
+   "lines": [
+    "Sistem meminta pengguna menoleh, tersenyum, atau berkedip sesuai urutan acak saat itu.",
+    "Urutan yang selalu berubah membuat rekaman lama gagal mengikuti tantangan baru.",
+    "Interaksi hidup inilah bukti termudah bahwa ada manusia di depan kamera."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TANTANGAN ACAK",
+    "GERAK HIDUP"
+   ]
+  },
+  {
+   "chapter": "BAB · FISIKA KULIT ASLI",
+   "day": 60,
+   "dateLabel": "Analisis sensor",
+   "headline": "Tekstur dan kedalaman.",
+   "lines": [
+    "Sistem lanjutan menganalisis tekstur kulit, pantulan inframerah, dan kedalaman tiga dimensi wajah.",
+    "Foto datar gagal pada kedalaman, layar gagal pada pantulan, topeng gagal pada tekstur.",
+    "Beberapa sistem bahkan melacak aliran darah wajah melalui perubahan warna sangat halus."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "INFRAMERAH",
+    "KEDALAMAN 3D"
+   ]
+  },
+  {
+   "chapter": "BAB · LOMBA SENJATA TERUS",
+   "day": 90,
+   "dateLabel": "Keamanan berlapis",
+   "headline": "Standar terus diuji.",
+   "lines": [
+    "Pembuat serangan terus menaikkan kualitas topeng dan video sintetisnya.",
+    "Pengujian standar seperti ISO/IEC 30107 mengukur seberapa tahan sistem terhadap serangan itu.",
+    "Liveness modern adalah beberapa lapis uji gerak, fisik, dan fisiologi sekaligus."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ISO 30107",
+    "UJI TAHANAN"
+   ]
+  }
+ ]
+}

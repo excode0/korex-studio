@@ -1,0 +1,258 @@
+{
+ "slug": "cache-browser-jalan-pintas",
+ "title": "Cache Browser — Jalan Pintas Tanpa Mengambil Buku Lagi",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3251,
+ "totalSeconds": 108.4,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "HTTP Caching",
+   "headline": "Kunjungan kedua terasa jauh lebih ringan.",
+   "lines": [
+    "Kunjungan kedua terasa jauh lebih ringan. Itu kerja cache. Itu kerja cache. Browser menyimpan salinan gambar dan skripnya, lalu bertanya satu hal ke server lewat ETag: masih sama? Jawabannya singkat saja, 304, bukan halaman utuh yang diunduh ulang."
+   ],
+   "audioSec": 18.801,
+   "startFrame": 0,
+   "durationFrames": 564,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Kunjungan kedua terasa jauh lebih ringan."
+    },
+    {
+     "index": 1,
+     "text": "Itu kerja cache. Itu kerja cache."
+    },
+    {
+     "index": 2,
+     "text": "Browser menyimpan salinan gambar dan skripnya,"
+    },
+    {
+     "index": 3,
+     "text": "lalu bertanya satu hal ke server lewat ETag: masih sama?"
+    },
+    {
+     "index": 4,
+     "text": "Jawabannya singkat saja, 304, bukan halaman utuh yang diunduh ulang."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · TIDAK UNDUH DARI NOL",
+   "day": 0,
+   "dateLabel": "Salinan lokal",
+   "headline": "Kunjungan kedua lebih ringan.",
+   "lines": [
+    "Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya.",
+    "Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache.",
+    "Gambar dan skrip yang sama tidak perlu menyeberangi internet dua kali."
+   ],
+   "audioSec": 14.564,
+   "startFrame": 564,
+   "durationFrames": 437,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya."
+    },
+    {
+     "index": 1,
+     "text": "Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache."
+    },
+    {
+     "index": 2,
+     "text": "Gambar dan skrip yang sama tidak perlu menyeberangi internet dua kali."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · ETAG BERTANYA DULU",
+   "day": 30,
+   "dateLabel": "If-None-Match",
+   "headline": "Sidik jari ke server.",
+   "lines": [
+    "Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya.",
+    "Server menjawab 304 Not Modified bila versinya tidak berubah.",
+    "Jawaban singkat itu menghemat seluruh isi halaman."
+   ],
+   "audioSec": 13.881,
+   "startFrame": 1001,
+   "durationFrames": 416,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya."
+    },
+    {
+     "index": 1,
+     "text": "Server menjawab 304 Not Modified bila versinya tidak berubah."
+    },
+    {
+     "index": 2,
+     "text": "Jawaban singkat itu menghemat seluruh isi halaman."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · TTL MENENTUKAN SEGAR TIDAKNYA",
+   "day": 60,
+   "dateLabel": "Max-age",
+   "headline": "Jam kedaluwarsa salinan.",
+   "lines": [
+    "Header Cache-Control memberi masa segar (max-age) pada setiap respons.",
+    "Di dalam masa itu browser tidak perlu bertanya sama sekali.",
+    "Sesudah kedaluwarsa, ia memvalidasi ulang ke server."
+   ],
+   "audioSec": 13.199,
+   "startFrame": 1417,
+   "durationFrames": 396,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Header Cache-Control memberi masa segar (max-age) pada setiap respons."
+    },
+    {
+     "index": 1,
+     "text": "Di dalam masa itu browser tidak perlu bertanya sama sekali."
+    },
+    {
+     "index": 2,
+     "text": "Sesudah kedaluwarsa, ia memvalidasi ulang ke server."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · SERVER PUN TERBANTU",
+   "day": 90,
+   "dateLabel": "Beban berkurang",
+   "headline": "Ribuan cache di antara.",
+   "lines": [
+    "Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung.",
+    "Sebagian besar permintaan berhenti di cache terdekat, bukan server asal.",
+    "Web cepat adalah web yang jarang mengambil buku yang sama berulang kali."
+   ],
+   "audioSec": 13.54,
+   "startFrame": 1813,
+   "durationFrames": 406,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung."
+    },
+    {
+     "index": 1,
+     "text": "Sebagian besar permintaan berhenti di cache terdekat, bukan server asal."
+    },
+    {
+     "index": 2,
+     "text": "Web cepat adalah web yang jarang mengambil buku yang sama berulang kali."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "HTTP Caching",
+   "headline": "Salinan lokal, pertanyaan singkat.",
+   "lines": [
+    "Browser menyimpan respons segar dan memvalidasinya dengan ETag untuk jawaban 304 hemat.",
+    "Cache HTTP adalah alasan kunjungan kedua terasa ringan."
+   ],
+   "audioSec": 11.009,
+   "startFrame": 2219,
+   "durationFrames": 330,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Browser menyimpan respons segar dan memvalidasinya dengan ETag untuk jawaban 304 hemat."
+    },
+    {
+     "index": 1,
+     "text": "Cache HTTP adalah alasan kunjungan kedua terasa ringan."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Standar IETF",
+   "headline": "RFC 9111 mengonsolidasikan.",
+   "lines": [
+    "Spesifikasi cache modern 2022 merapikan semua aturan lama menjadi satu dokumen.",
+    "Jalan pintas browser itu kini adalah infrastruktur resmi web."
+   ],
+   "audioSec": 10.21,
+   "startFrame": 2549,
+   "durationFrames": 306,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Spesifikasi cache modern 2022 merapikan semua aturan lama menjadi satu dokumen."
+    },
+    {
+     "index": 1,
+     "text": "Jalan pintas browser itu kini adalah infrastruktur resmi web."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Web cache.",
+    "IETF — RFC 9111 — HTTP Caching.",
+    "MDN Web Docs — HTTP caching — MDN.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2855,
+   "durationFrames": 396,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Web cache."
+    },
+    {
+     "index": 2,
+     "text": "IETF — RFC 9111 — HTTP Caching."
+    },
+    {
+     "index": 3,
+     "text": "MDN Web Docs — HTTP caching — MDN."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

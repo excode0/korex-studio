@@ -1,0 +1,229 @@
+{
+ "slug": "layar-oled-vs-lcd",
+ "channel": "excode",
+ "title": "OLED vs LCD — Lampu di Belakang vs Lampu di Depan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Layar LCD itu seperti jendela berpenggorden di depan lampu ruangan raksasa. Layar OLED membuang lampunya: setiap pikselnya adalah lampu kecil sendiri yang bisa padam total. Itulah sebabnya warna hitam OLED benar-benar hitam, bukan abu-abu g",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JENDELA DAN LAMPU RUANGAN — Cahaya selalu menyala di belakang.",
+   "dateLabel": "LCD klasik",
+   "brief": "LCD tidak menghasilkan cahaya sendiri sama sekali. Di belakang panelnya menyala lampu LED raksasa yang bersinar terus. Kristal cair hanya membuka dan menutup gorden untuk membentuk gambar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SETIAP PIKSEL LAMPU SENDIRI — Padam berarti padam.",
+   "dateLabel": "OLED emissive",
+   "brief": "Di OLED, setiap subpiksel adalah dioda organik yang bercahaya sendiri. Piksel hitam dimatikan total, bukan hanya ditutup gordennya. Hasilnya hitam sejati dan kontras yang tidak tertandingi LCD biasa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KEKURANGAN OLED — Ada harga untuk hitam sempurna.",
+   "dateLabel": "Burn-in dan biaya",
+   "brief": "Piksel organik OLED menua tidak merata dengan pemakaian bertahun-tahun. Gambar statis yang lama dapat meninggalkan bekas permanen (burn-in) pada panel lama. Panel besarnya juga umumnya lebih mahal daripada LCD setara.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LCD JUGA MAJU — Gorden yang makin pintar.",
+   "dateLabel": "Mini-LED lokal",
+   "brief": "LCD modern memakai ribuan mini-LED lokal (local dimming) di belakang panel. Zona lampu latar itu bisa redup per area mendekati hitam OLED. Persaingan layar kini adalah soal seberapa pintar gorden dan lampunya bekerja sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hitam sejati lahir dari lampu yang bisa padam sendiri.",
+   "dateLabel": "Teknologi Layar",
+   "brief": "LCD mengatur cahaya belakang; OLED memancarkan cahaya per piksel. Dua filsafat layar yang sama-sama matang — dengan harga berbeda.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — MicroLED mengintip.",
+   "dateLabel": "Layar Masa Depan",
+   "brief": "MicroLED menjanjikan emisi per piksel tanpa kelemahan organik OLED. Layar masa depan mungkin mewarisi yang terbaik dari keduanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "OLED",
+   "caption": "Layar yang tiap pikselnya memancarkan cahaya sendiri dan bisa padam total.",
+   "role": "HITAM SEJATI",
+   "wikiTitle": "OLED",
+   "sourceUrl": "https://club.dns-shop.ru/amp/blog/t-132-televizoryi/36325-chto-takoe-oled-v-televizorah/",
+   "imageUrl": "https://c.dns-shop.ru/thumb/st4/fit/760/600/97867f924d4826afbbf7370b29913d63/q93_6ca44c043615154bcb4bb24b8d92a126ed5ed7eaced1fe76810afb0c4621729c.jpg",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ OLED Ð² ÑÐµÐ»ÐµÐ²Ð¸Ð·Ð¾ÑÐ°Ñ Ð¢ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾ÑÑ ÐÐ»Ð¾Ð³ ÐÐ»ÑÐ± DNS",
+   "credit": "club.dns-shop.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/oled.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_OLED_TV.jpg?width=1400",
+   "existingFile": "photos/oled.jpg",
+   "sizeBytes": 207526,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/oled.jpg",
+   "searchQuery": "OLED"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "LCD + LED backlight",
+   "caption": "Panel kristal cair yang mengatur cahaya dari lampu latar di belakangnya.",
+   "role": "BUTUH LAMPU LATAR",
+   "wikiTitle": "Liquid-crystal display",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Liquid-crystal_display",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:LCD_Clock_Grey.jpg",
+   "pageTitle": "File:LCD Clock Grey.jpg",
+   "credit": "Ozguy89 at English Wikipedia",
+   "license": "Public domain",
+   "targetPath": "photos/lcd-led-backlight.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/LCD_Clock_Grey.jpg?width=1400",
+   "existingFile": "photos/lcd-led-backlight.jpg",
+   "sizeBytes": 414708
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ponsel dan TV modern",
+   "caption": "Perangkat tempat OLED dan LCD bersaing paling terlihat.",
+   "role": null,
+   "wikiTitle": "OLED",
+   "sourceUrl": "https://hi-news.ru/eto-interesno/kak-eto-rabotaet-oled-displej.html",
+   "imageUrl": "https://hi-news.ru/wp-content/uploads/2017/09/Samsung-Curved-TV.jpg",
+   "pageTitle": "ÐÐ°Ðº ÑÑÐ¾ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ? OLED-Ð´Ð¸ÑÐ¿Ð»ÐµÐ¹",
+   "credit": "hi-news.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ponsel-dan-tv-modern.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_OLED_TV.jpg?width=1400",
+   "existingFile": "photos/ponsel-dan-tv-modern.jpg",
+   "sizeBytes": 207526,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ponsel-dan-tv-modern.jpg",
+   "searchQuery": "OLED"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Piksel padam total OLED",
+   "caption": "Keadaan piksel OLED mati total yang menghasilkan hitam tanpa bocor cahaya.",
+   "role": null,
+   "wikiTitle": "OLED",
+   "sourceUrl": "https://en.wikipedia.org/wiki/OLED",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Samsung_OLED_TV.jpg",
+   "pageTitle": "File:Samsung OLED TV.jpg",
+   "credit": "Samsung Belgium",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/piksel-padam-total-oled.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_OLED_TV.jpg?width=1400",
+   "existingFile": "photos/piksel-padam-total-oled.jpg",
+   "sizeBytes": 207526
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

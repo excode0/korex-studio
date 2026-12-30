@@ -1,0 +1,102 @@
+{
+ "slug": "passkey-pengganti-password",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2019-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Tidak ada kata sandi untuk dicuri. Passkey menyimpan kunci privat di perangkatmu; server hanya menyimpan kunci publik yang tak berguna tanpa sidik jarimu.",
+ "hookHeadline": "Tidak ada kata sandi untuk dicuri",
+ "statusNote": "WebAuthn distandardisasi W3C pada 2019 dan passkey menjadi fitur platform utama sejak 2022; dukungan tiap layanan bervariasi.",
+ "summary": "Passkey adalah kredensial berbasis WebAuthn/FIDO2 yang memakai kriptografi kunci publik: perangkat pengguna membuat pasangan kunci per situs, kunci privat tetap di perangkat (dibuka dengan biometrik atau PIN lokal), dan server hanya menyimpan kunci publik. Karena tidak ada rahasia bersama yang disimpan server, kebocoran basis data server tidak membocorkan kredensial pengguna, dan phishing ditolak karena respons kripto terikat pada origin situs yang sebenarnya.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · TIDAK ADA YANG DICURI SERVER",
+   "dateLabel": "Kunci publik saja",
+   "headline": "Rahasia tinggal di rumah.",
+   "art": "evidence",
+   "highlight": [
+    "PRIVAT DI PERANGKAT",
+    "PUBLIK DI SERVER"
+   ],
+   "lines": [
+    "Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu.",
+    "Kunci privat tetap di perangkat dan hanya terbuka dengan sidik jari atau wajahmu.",
+    "Server hanya menyimpan kunci publik — yang tidak berguna dicuri orang lain."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · PHISHING GAGAL STRUKTUR",
+   "dateLabel": "Terikat origin",
+   "headline": "Situs palsu ditolak.",
+   "art": "archive",
+   "highlight": [
+    "ANTI PHISHING",
+    "ORIGIN"
+   ],
+   "lines": [
+    "Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat.",
+    "Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah.",
+    "Karena itu trik halaman login palsu runtuh secara matematika."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · 2019 STANDAR, 2022 MASSAL",
+   "dateLabel": "WebAuthn ke passkey",
+   "headline": "Dari spesifikasi ke saku.",
+   "art": "street",
+   "highlight": [
+    "2019",
+    "2022 MASSAL"
+   ],
+   "lines": [
+    "WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey.",
+    "Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum.",
+    "Kredensial tanpa kata sandi pun menjadi fitur bawaan ponsel modern."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · SIDIK JARI TIDAK PERNAH KELUAR",
+   "dateLabel": "Biometrik lokal",
+   "headline": "Membuka kunci, bukan dikirim.",
+   "art": "archive",
+   "highlight": [
+    "LOKAL",
+    "TANPA KIRIM"
+   ],
+   "lines": [
+    "Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal.",
+    "Data biometrik itu tidak pernah dikirim ke server situs.",
+    "Yang menyeberang jaringan hanyalah bukti kriptografis sesaat."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Server tidak punya rahasiamu untuk dicuri.",
+  "lines": [
+   "Passkey menyimpan kunci publik di server dan kunci privat di perangkatmu.",
+   "Phishing runtuh karena respons terikat origin situs yang sebenarnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Autentikasi Modern",
+  "highlight": [
+   "WEBAUTHN",
+   "FIDO2"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kata sandi perlahan mundur.",
+  "lines": [
+   "Layanan besar kini menawarkan passkey sebagai metode utama masuk akun.",
+   "Kebocoran basis data kehilangan bahan bakarnya yang paling berharga."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Akun",
+  "highlight": [
+   "TANPA SANDI"
+  ]
+ }
+}

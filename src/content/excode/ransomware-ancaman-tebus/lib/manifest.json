@@ -1,0 +1,247 @@
+{
+ "slug": "ransomware-ancaman-tebus",
+ "title": "Ransomware — Bandit yang Mengunci Datamu Sendiri",
+ "subtitle": "Enkripsi sebagai penyanderaan, tebusan sebagai bisnisnya",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Keamanan Siber Modern",
+ "eraStart": "2017-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2017",
+ "status": "historis",
+ "statusNote": "Pembayaran tebusan tidak menjamin pemulihan dan dapat melanggar hukum di beberapa yurisdiksi; saran pertahanan bersifat umum dari lembaga keamanan siber.",
+ "contentWarning": "Konten edukasi keamanan defensif. Ransomware dijelaskan sebagai ancaman dan pencegahannya, bukan panduan melakukan serangan.",
+ "hook": "Ransomware tidak mencuri laptopmu. Ia mengenkripsi isi laptopmu dengan kunci yang hanya dimiliki penyerang, lalu menuntut tebusan untuk membuka kembali. Korbannya bukan barangnya yang hilang — melainkan aksesnya sendiri, disandera oleh matematika.",
+ "summary": "Ransomware adalah malware yang mengenkripsi file korban dan menuntut pembayaran tebusan (umumnya kripto) dengan janji kunci dekripsinya. Serangan sering masuk lewat phishing, kredensial curian, atau kerentanan yang belum ditambal, lalu menyebar ke sistem lain sebelum enkripsi massal. Pertahanan yang lazim dirujuk adalah cadangan data offline yang teruji, patching, autentikasi multifaktor, dan segmentasi jaringan.",
+ "cast": [
+  {
+   "label": "Ransomware",
+   "caption": "Malware penyandera yang mengenkripsi file dan menuntut tebusan.",
+   "role": "ENKRIPSI + TEBUSAN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ransomware",
+   "wikiTitle": "Ransomware",
+   "imageUrl": "/assets/photos/ransomware-ancaman-tebus/ransomware.jpg",
+   "pageTitle": "File:Ransomware-pic.jpg",
+   "credit": "www.itpro.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Cadangan offline",
+   "caption": "Salinan data terpisah yang menjadi jalan pemulihan tanpa membayar.",
+   "role": "PERTAHANAN INTI",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ransomware",
+   "wikiTitle": "Ransomware",
+   "imageUrl": "/assets/photos/ransomware-ancaman-tebus/cadangan-offline.webp",
+   "pageTitle": "File:Ransomware-pic.jpg",
+   "credit": "blog.infra-tech.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Jaringan perusahaan dan rumah sakit",
+   "caption": "Target bernilai tinggi yang paling sering disandera ransomware.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ransomware",
+   "wikiTitle": "Ransomware",
+   "imageUrl": "/assets/photos/ransomware-ancaman-tebus/jaringan-perusahaan-dan-rumah-sakit.jpg",
+   "pageTitle": "File:Ransomware-pic.jpg",
+   "credit": "screenshot of Motormille2",
+   "license": "Public domain"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Catatan tebusan",
+   "caption": "Pesan tuntutan digital yang ditinggalkan ransomware di layar korban.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ransomware",
+   "wikiTitle": "Ransomware",
+   "imageUrl": "/assets/photos/ransomware-ancaman-tebus/catatan-tebusan.png",
+   "pageTitle": "File:Ransomware-pic.jpg",
+   "credit": "www.dnssense.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · MASUK LEWAT PINTU BIASA",
+   "day": 0,
+   "dateLabel": "Phishing dan kredensial",
+   "headline": "Biasanya bukan sihir.",
+   "lines": [
+    "Serangan sering bermula dari lampiran phishing atau kredensial yang dicuri.",
+    "Penyerang lalu bergerak pelan di dalam jaringan mencuri sebelum mengenkripsi.",
+    "Enkripsi massal adalah babak terakhir, bukan yang pertama."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PHISHING",
+    "GERAK LATERAL"
+   ]
+  },
+  {
+   "chapter": "BAB · FILE DISANDERA MATEMATIKA",
+   "day": 30,
+   "dateLabel": "Kunci hanya di penyerang",
+   "headline": "Tanpa kunci, data angka acak.",
+   "lines": [
+    "Ransomware mengenkripsi file dengan kunci acak per korban.",
+    "Kunci dekripsinya hanya dimiliki penyerang yang menuntut tebusan.",
+    "Bagi pemilik data, file sah menjadi blok-blok tak terbaca."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI",
+    "KUNCI PENYERANG"
+   ]
+  },
+  {
+   "chapter": "BAB · TEBUSAN BUKAN JAMINAN",
+   "day": 60,
+   "dateLabel": "Bayar pun belum pulih",
+   "headline": "Risiko berlapis.",
+   "lines": [
+    "Tidak ada jaminan penyerang benar-benar membuka data setelah dibayar.",
+    "Otoritas keamanan umumnya tidak menganjurkan membayar tebusan.",
+    "Ia dapat mendanai serangan berikutnya atas korban yang sama."
+   ],
+   "art": "street",
+   "highlight": [
+    "TAK ADA JAMINAN",
+    "DANA SERANGAN BARU"
+   ]
+  },
+  {
+   "chapter": "BAB · JALAN PULANG NYATA",
+   "day": 90,
+   "dateLabel": "Cadangan offline teruji",
+   "headline": "Pertahanan yang bekerja.",
+   "lines": [
+    "Cadangan yang terpisah dari jaringan dan rutin diuji adalah jalan pulih utama.",
+    "Patching, MFA, dan segmentasi mempersulit masuk dan menyebar.",
+    "Pencegahan membosankan mengalahkan tebusan dramatis."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BACKUP OFFLINE",
+    "MFA",
+    "PATCH"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Disandera oleh kunci sendiri.",
+  "lines": [
+   "Ransomware mengenkripsi aksesmu dan menjual kuncinya kembali — tanpa jaminan.",
+   "Cadangan offline dan tambal-menetambal adalah pertahanan yang sebenarnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Siber",
+  "highlight": [
+   "ENKRIPSI",
+   "BACKUP"
+  ]
+ },
+ "aftermath": {
+  "headline": "Menjadi industri kejahatan.",
+  "lines": [
+   "Ransomware kini dioperasikan sebagai layanan dengan afiliasi dan negosiator.",
+   "Bandit digital itu punya rantai pasok sendiri."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Modern",
+  "highlight": [
+   "SERIUS"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Ransomware",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Ransomware",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "StopRansomware Guide — CISA",
+   "publisher": "CISA (AS)",
+   "url": "https://www.cisa.gov/stopransomware",
+   "kind": "resmi"
+  },
+  {
+   "label": "Ransomware — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · MASUK LEWAT PINTU BIASA",
+   "day": 0,
+   "dateLabel": "Phishing dan kredensial",
+   "headline": "Biasanya bukan sihir.",
+   "lines": [
+    "Serangan sering bermula dari lampiran phishing atau kredensial yang dicuri.",
+    "Penyerang lalu bergerak pelan di dalam jaringan mencuri sebelum mengenkripsi.",
+    "Enkripsi massal adalah babak terakhir, bukan yang pertama."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PHISHING",
+    "GERAK LATERAL"
+   ]
+  },
+  {
+   "chapter": "BAB · FILE DISANDERA MATEMATIKA",
+   "day": 30,
+   "dateLabel": "Kunci hanya di penyerang",
+   "headline": "Tanpa kunci, data angka acak.",
+   "lines": [
+    "Ransomware mengenkripsi file dengan kunci acak per korban.",
+    "Kunci dekripsinya hanya dimiliki penyerang yang menuntut tebusan.",
+    "Bagi pemilik data, file sah menjadi blok-blok tak terbaca."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI",
+    "KUNCI PENYERANG"
+   ]
+  },
+  {
+   "chapter": "BAB · TEBUSAN BUKAN JAMINAN",
+   "day": 60,
+   "dateLabel": "Bayar pun belum pulih",
+   "headline": "Risiko berlapis.",
+   "lines": [
+    "Tidak ada jaminan penyerang benar-benar membuka data setelah dibayar.",
+    "Otoritas keamanan umumnya tidak menganjurkan membayar tebusan.",
+    "Ia dapat mendanai serangan berikutnya atas korban yang sama."
+   ],
+   "art": "street",
+   "highlight": [
+    "TAK ADA JAMINAN",
+    "DANA SERANGAN BARU"
+   ]
+  },
+  {
+   "chapter": "BAB · JALAN PULANG NYATA",
+   "day": 90,
+   "dateLabel": "Cadangan offline teruji",
+   "headline": "Pertahanan yang bekerja.",
+   "lines": [
+    "Cadangan yang terpisah dari jaringan dan rutin diuji adalah jalan pulih utama.",
+    "Patching, MFA, dan segmentasi mempersulit masuk dan menyebar.",
+    "Pencegahan membosankan mengalahkan tebusan dramatis."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BACKUP OFFLINE",
+    "MFA",
+    "PATCH"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "kunci-imobilizer-motor",
+ "channel": "excode",
+ "title": "Kunci Imobilizer Motor — Chip yang Berbicara dengan ECU",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Chip di kunci motor menolak pencuri bodongnya. Imobilizer menukar kode radio transponder kuncimu dengan ECU sebelum motor hidup.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KUNCI LOGAM SAJA TAK CUKUP — Chip tetap ditagih.",
+   "dateLabel": "Silinder cocok fisik",
+   "brief": "Memutar kunci logam sepeda motor modern yang cocok bentuknya dengan silinder kuncinya saja tidak lagi cukup untuk menyalakan mesin motor tersebut sama sekali. Di kepala kuncinya tertanam chip transponder pasif tanpa baterai yang berisi kode",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · ANTENA MENGINDUKSI CHIP PASIF — Daya tanpa baterai chip.",
+   "dateLabel": "Cincin kumparan silinder kunci",
+   "brief": "Antena cincin kumparan di sekitar silinder kunci motor itu menghasilkan medan magnet induksi ketika kunci dimasukkan dan diputar pengendaranya di sana. Medan magnet induksi itulah yang menginduksi daya listrik kecil ke chip transponder pasi",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KODE COCOK ECU MENGIZINKAN — Injeksi bahan bakar boleh.",
+   "dateLabel": "Pengapian dihidupkan sistem",
+   "brief": "Chip transponder yang terinduksi itu membalas menstransmisikan kode identifikasi uniknya kembali ke antena cincin imobilizer motornya secara radio. ECU sepeda motor membandingkan kode yang diterima itu dengan kode-kode terdaftar di memoriny",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DUPLIKASI LOGAM TANPA CHIP GAGAL — Motor tetap mati total.",
+   "dateLabel": "Pencuri kunci palsu",
+   "brief": "Pencuri sepeda motor yang berhasil membuat duplikasi kunci logam fisik yang cocok silindernya saja tetap tidak dapat menyalakan mesin motor tersebut sama sekali. Tanpa chip transponder berkode identifikasi yang cocok terdaftar di ECU motorn",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kode radio chip kecil gerbang pengapian motornya.",
+   "dateLabel": "Keamanan motor",
+   "brief": "Chip transponder tanpa baterai di kepala kunci motor diinduksi daya oleh antena cincin kumparan silinder kuncinya membalas kode identifikasi uniknya secara radio ke ECU motor yang hanya mengizinkan sistem pengapian dan injeksi bahan bakarny",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kunci motor yang berbicara radio dengan otaknya.",
+   "dateLabel": "Sepeda motor modern",
+   "brief": "Kepala kunci sepeda motormu berisi chip pasif yang berbicara kode identifikasi radio dengan ECU-nya setiap kali diputar pengendaranya di silinder kunci. Tanpa percakapan kode yang cocok itu sepeda motor modern penggunanya tidak akan pernah ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip transponder kunci imobilizer",
+   "caption": "Chip pasif tanpa baterai di kepala kunci motor yang membalas kode identifikasi uniknya secara radio ketika diinduksi antena cincin ECU-nya.",
+   "role": "KODE RADIO",
+   "wikiTitle": "Immobilizer transponder",
+   "sourceUrl": "https://www.carfeature.de/en/electrics/alarm-security/wegfahrsperren/17901/ampire-wfs200-24v-transponder-immobilizer",
+   "imageUrl": "https://www.carfeature.de/media/image/4a/11/8e/4d4fec025377f0847e4449fa5c008732-427722_604142edd436b_604142edd436b_Amp_WFS200-24V_02.jpg",
+   "pageTitle": "Ampire WFS200-24V - transponder immobilizer Wegfahrsperren Alarm & Security Electrics carfeature.de - Car Hifi Shop",
+   "credit": "www.carfeature.de",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chip-transponder-kunci-imobilizer",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chip-transponder-kunci-imobilizer.jpg",
+   "searchQuery": "Immobilizer transponder immobilizer"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Antena cincin imobilizer",
+   "caption": "Kumparan antena di sekitar silinder kunci motor yang menginduksi daya ke chip transponder dan menerima kode baliknya secara radio ke ECU-nya.",
+   "role": "DUA ARAH RADIO",
+   "wikiTitle": "Immobilizer antenna",
+   "sourceUrl": "https://www.umgenio.com.br/understand-the-operation-of-immobilizer/",
+   "imageUrl": "https://umgenio.com.br/wp-content/uploads/2016/01/antena_imobilizador.jpg",
+   "pageTitle": "Immobilizer and Coded Key - If your car doesn't pick up, be aware of problems in them.",
+   "credit": "www.umgenio.com.br",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/antena-cincin-imobilizer",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/antena-cincin-imobilizer.jpg",
+   "searchQuery": "Immobilizer antenna immobilizer"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sepeda motor imobilizer modern",
+   "caption": "Kendaraan roda dua yang sistem pengapiannya hanya diizinkan hidup ECU-nya setelah kode transponder kunci cocok terverifikasi radio.",
+   "role": null,
+   "wikiTitle": "Modern motorcycles",
+   "sourceUrl": "https://www.totalmotorcycle.com/motorcycles/2024/2024-ducati-panigale-v4sp2-30-anniversario",
+   "imageUrl": "https://www.totalmotorcycle.com/wp-content/uploads/2023/11/2024-Ducati-Panigale-V4SP2-30%C2%B0-Anniversario-916a.jpg",
+   "pageTitle": "2024 Ducati Panigale V4SP2 30 Â° Anniversario 916 Guide Total Motorcycle",
+   "credit": "www.totalmotorcycle.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sepeda-motor-imobilizer-modern",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sepeda-motor-imobilizer-modern.jpg",
+   "searchQuery": "Modern motorcycles"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kode identifikasi transponder",
+   "caption": "Nomor identitas unik chip kunci yang menjadi gerbang izin ECU memberikan perintah pengapian dan injeksi bahan bakar motornya.",
+   "role": null,
+   "wikiTitle": "Kode unik",
+   "sourceUrl": "https://www.cnnindonesia.com/otomotif/20241108182844-598-1164600/infografis-cara-baca-kode-unik-ban-sepeda-motor",
+   "imageUrl": "https://akcdn.detik.net.id/visual/2024/11/08/infografis-cara-baca-kode-unik-ban-sepeda-motor.jpeg?w=650&q=90",
+   "pageTitle": "INFOGRAFIS: Cara Baca Kode Unik Ban Sepeda Motor",
+   "credit": "www.cnnindonesia.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kode-identifikasi-transponder",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kode-identifikasi-transponder.jpg",
+   "searchQuery": "Kode unik"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

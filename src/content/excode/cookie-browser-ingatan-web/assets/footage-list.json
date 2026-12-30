@@ -1,0 +1,255 @@
+{
+ "slug": "cookie-browser-ingatan-web",
+ "channel": "excode",
+ "title": "Cookie — Ingatan Kecil Perambanmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kenapa situs ingat kamu sudah login, bahasa pilihanmu, dan isi keranjang belanjamu? Jawabannya adalah cookie: berkas teks mungil berisi nama-nilai yang dititipkan server di browsermu, lalu dikembalikan setiap kunjungan berikutnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "HTTP cookie",
+    "title": "File:How To Make A Cookie Cutter.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/How_To_Make_A_Cookie_Cutter.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SERVER MENITIPKAN CATATAN — Browser menyimpan, bukan server.",
+   "dateLabel": "Set-Cookie",
+   "brief": "Saat kamu login, server mengirim cookie sesi lewat header Set-Cookie. Browser menyimpannya dan mengirimkannya balik di setiap permintaan ke situs itu. Server membaca catatan itu dan tahu ini kamu, tanpa memeriksa ulang kata sandi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "HTTP cookie",
+    "title": "File:Mrs. Claus' WinterFest Sugar Cookie Recipe.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mrs._Claus%27_WinterFest_Sugar_Cookie_Recipe.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1994 DARI NETSCAPE — Ingatan web pertama.",
+   "dateLabel": "Cookie lahir",
+   "brief": "Netscape memperkenalkan cookie pada 1994 untuk keranjang belanja yang persisten. Tanpa itu, setiap klik halaman akan terlihat seperti pengunjung baru. Cookie adalah solusi sederhana untuk protokol web yang stateless.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "HTTP cookie",
+    "title": "File:Pacific Update - Yokota Cookie Crunch - No Graphics (994834).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Pacific_Update_-_Yokota_Cookie_Crunch_-_No_Graphics_%28994834%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PIHAK KETIGA MENGINTIP — Catatan lintas situs.",
+   "dateLabel": "Cookie pelacakan iklan",
+   "brief": "Iklan dari domain lain dapat menitipkan cookie pihak ketiga di halaman yang kamu kunjungi. Cookie itu memetakan kebiasaanmu melintasi banyak situs milik jaringan iklan. Browser modern kini membatasi pihak ketiga demi privasi pengguna.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENGHAPUSNYA AMAN — Tidak merusak internet.",
+   "dateLabel": "Kontrol pengguna",
+   "brief": "Menghapus cookie biasanya hanya membuatmu keluar dari sesi dan mengatur ulang preferensi. Situs akan menitipkannya lagi saat kamu kembali dan menyetujui. Kontrol itu adalah keseimbangan ingatan dan privasi di ujung jarimu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet ingat karena catatan kecilmu.",
+   "dateLabel": "Privat Web",
+   "brief": "Cookie menitipkan nama-nilai di browser dan dikembalikan di setiap kunjungan. Tanpanya, web yang stateless akan melupakanmu di setiap halaman.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "HTTP cookie",
+    "title": "File:Cookie Crunch 2025 (991072).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cookie_Crunch_2025_%28991072%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Era pasca-cookie pihak ketiga.",
+   "dateLabel": "Privasi Browser",
+   "brief": "Browser besar membatasi cookie pelacakan lintas situs secara default. Ingatan web kini sedang dirundingkan ulang antara kenyamanan dan privasi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Cookie sesi",
+   "caption": "Cookie sementara yang hidup selama sesi browser dan hilang saat ditutup.",
+   "role": "SEMENTARA",
+   "wikiTitle": "HTTP cookie",
+   "sourceUrl": "https://startx.team/blog/statyi/kak-bezopasno-rabotat-s-cookie",
+   "imageUrl": "https://static.tildacdn.com/tild3837-3438-4362-b636-643137343339/HttpOnly-pic.png",
+   "pageTitle": "ÐÐ°Ðº Ð±ÐµÐ·Ð¾Ð¿Ð°ÑÐ½Ð¾ ÑÐ°Ð±Ð¾ÑÐ°ÑÑ ÑÂ cookie: ÑÐ»Ð°Ð³Ð¸, Ð¿Ð°ÑÐ°Ð¼ÐµÑÑÑ Ð¸Â Ð´ÑÑÐ³Ð¸Ðµ Ð¼ÐµÑÐ¾Ð´Ñ Ð·Ð°ÑÐ¸ÑÑ",
+   "credit": "startx.team",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cookie-sesi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cookie-sesi.png",
+   "searchQuery": "HTTP cookie cookie"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "RFC 6265",
+   "caption": "Standar modern mekanisme cookie HTTP.",
+   "role": "2011",
+   "wikiTitle": "HTTP cookie",
+   "sourceUrl": "https://ru.education-wiki.com/2060163-http-cookies",
+   "imageUrl": "https://cdn.education-wiki.com/img/software-development-basics/2060163/http-cookies.png.webp",
+   "pageTitle": "HTTP Cookies - ÐÐ°Ðº ÑÐ¾Ð·Ð´Ð°ÑÑ Cookie - Cookie Path & Cookie Security Ð Ð°Ð·ÑÐ°Ð±Ð¾ÑÐºÐ° Ð¿ÑÐ¾Ð³ÑÐ°Ð¼Ð¼Ð½Ð¾Ð³Ð¾ Ð¾Ð±ÐµÑÐ¿ÐµÑÐµÐ½Ð¸Ñ 2026",
+   "credit": "ru.education-wiki.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rfc-6265",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rfc-6265.webp",
+   "searchQuery": "HTTP cookie cookie"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Penyimpanan browser",
+   "caption": "Tempat cookie disimpan per domain dan dikirim balik otomatis.",
+   "role": null,
+   "wikiTitle": "HTTP cookie",
+   "sourceUrl": "https://medium.com/@shayaan0920/understanding-common-cookie-attributes-with-simple-security-explanations-1572bd417783",
+   "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*HNmz5iVeX_eIuvZ8FD8bNg.png",
+   "pageTitle": "Understanding Common Cookie Attributes (With Simple Security Explanations) by Shayaan Khan Jan, 2026 Medium",
+   "credit": "medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penyimpanan-browser",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penyimpanan-browser.png",
+   "searchQuery": "HTTP cookie cookie"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Header Set-Cookie",
+   "caption": "Instruksi server yang menitipkan cookie ke browser pengunjung.",
+   "role": null,
+   "wikiTitle": "HTTP cookie",
+   "sourceUrl": "https://ppt-online.org/192272",
+   "imageUrl": "https://cf.ppt-online.org/files/slide/a/a0BbK3SVHJyrOYTvx9GhDgwoPnc1QLzpNRWm8e/slide-1.jpg",
+   "pageTitle": "ÐÐ¾Ð½ÑÑÐ¸Ðµ Cookie. ÐÐ»Ð°ÑÑ javax.servlet.http.Cookie - Ð¿ÑÐµÐ·ÐµÐ½ÑÐ°ÑÐ¸Ñ Ð¾Ð½Ð»Ð°Ð¹Ð½",
+   "credit": "ppt-online.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/header-set-cookie",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/header-set-cookie.jpg",
+   "searchQuery": "HTTP cookie cookie"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "sinkronisasi-waktu-ntp",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jam di semua perangkat sama. NTP menyelaraskan miliaran jam perangkat ke rujukan jam atom yang tak pernah meleset jauh....\"",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/prolog.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JAM Ponsel BOHONG PELAN — Kristal meleset tiap hari.",
+   "description": "Footage bab: Kristal meleset tiap hari. (Drift alami). Narasi: Jam kuarsa di ponsel dan server meleset detik hingga menit seiring waktu karena presisi kristalnya terbatas. Tanpa koreksi, log dan transaksi dari perangkat ber...",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/bab-1.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERTINGKAT DARI ATOM — Rantai kepercayaan.",
+   "description": "Footage bab: Rantai kepercayaan. (Strata waktu). Narasi: Jam atom adalah sumber strata 1 yang menjadi induk rujukan waktu jaringan. Server strata 2 menyelaraskan diri kepadanya, lalu strata 3 menyelaraskan ke strata 2...",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/bab-2.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGUKUR BOLAK-BALIK — Perjalanan pulang-pergi.",
+   "description": "Footage bab: Perjalanan pulang-pergi. (Offset paket). Narasi: NTP mengirim paket bertanda waktu dan mencatat waktu kirim, tiba, balas, dan kembali. Dari empat cap waktu itu protokol mengestimasi offset jam lokal dan keterl...",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/bab-3.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA DIA, SEMUA KACAU — Sertifikat sampai log.",
+   "description": "Footage bab: Sertifikat sampai log. (Taruhan global). Narasi: Sertifikat TLS memeriksa tanggal berlaku sehingga jam meleset bisa menolak koneksi yang sah. Log server dari banyak negara hanya bisa diurutkan bermakna bila ja...",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/bab-4.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet sepakat soal sekarang.",
+   "description": "Footage penutup jawaban: Rantai strata membawa waktu jam atom ke setiap perangkat. Koreksi bertahap menjaga jam tetap jujur tanpa lompatan....",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/vonis.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Waktu adalah layanan publik tak terlihat.",
+   "description": "Footage sesudahnya: Setiap koneksi aman dan log yang rapi berutang pada NTP. Jam yang diam-diam diluruskan adalah fondasi kepercayaan digital....",
+   "expectedFile": "footage/sinkronisasi-waktu-ntp/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/sinkronisasi-waktu-ntp/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

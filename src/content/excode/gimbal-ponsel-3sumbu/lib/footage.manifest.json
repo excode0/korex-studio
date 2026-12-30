@@ -1,0 +1,79 @@
+{
+ "slug": "gimbal-ponsel-3sumbu",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Video berjalanmu sehalus melayang. Gimbal tiga sumbu menstabilkan kamera ponsel melawan goyangan langkah kakimu seketika...\"",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/prolog.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANGAN ITU BERGETAR — Kamera ikut berguncang.",
+   "description": "Footage bab: Kamera ikut berguncang. (Goyangan manusiawi). Narasi: Tangan manusia yang memegang ponsel tidak pernah benar-benar diam bahkan saat berusaha perlahan menahan kameranya. Berjalan kaki menambahkan guncangan naik turu...",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/bab-1.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SENSOR MERASAKAN KEMIRINGAN — Deteksi setiap saat.",
+   "description": "Footage bab: Deteksi setiap saat. (Giroskop cepat). Narasi: Giroskop dan akselerometer di dalam pegangan gimbal mengukur kemiringan dan putaran kamera ribuan kali per detik. Setiap deviasi kecil dari posisi stabil yang d...",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/bab-2.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MOTOR BERLAWANAN KOREKSI — Pan tilt roll melawan.",
+   "description": "Footage bab: Pan tilt roll melawan. (Tiga sumbu brushless). Narasi: Motor brushless tanpa sikat pada poros pan, tilt, dan roll masing-masing berputar kecil berlawanan arah untuk menahan kamera. Koreksi berlawanan itu terjadi sek...",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/bab-3.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MELUNCUR SEPERTI REL TAK TERLIHAT — Sihir pegangan gimbal.",
+   "description": "Footage bab: Sihir pegangan gimbal. (Hasil video mulus). Narasi: Dengan gimbal aktif, video berjalan kaki yang berguncang parah berubah menjadi rekaman meluncur mulus seperti di rel kamera profesional. Penonton tidak lagi mer...",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/bab-4.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga motor melawan satu tangan berguncang.",
+   "description": "Footage penutup jawaban: Giroskop mendeteksi kemiringan ribuan kali per detik dan motor brushless tiga sumbu mengoreksinya berlawanan seketika. Video berjalan beruba...",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/vonis.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kamera yang berjalan lebih tenang dari pemegangnya.",
+   "description": "Footage sesudahnya: Gimbal menahan setiap guncangan langkah manusia dengan koreksi motor seketika tiga sumbunya. Video amatir pun terasa sinematik berkat pegang...",
+   "expectedFile": "footage/gimbal-ponsel-3sumbu/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/gimbal-ponsel-3sumbu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

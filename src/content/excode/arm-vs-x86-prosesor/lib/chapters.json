@@ -1,0 +1,102 @@
+{
+ "slug": "arm-vs-x86-prosesor",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1985-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Ponselmu hampir pasti memakai ARM, laptop kantormu hampir pasti x86. Bukan soal siapa lebih cepat hari ini — ini dua filosofi: ARM lahir sebagai RISC yang sederhana dan hemat daya untuk perangkat kecil, x86 lahir sebagai CISC warisan PC dengan instruksi kompleks dan kompatibilitas raksasa.",
+ "hookHeadline": "Ponselmu hampir pasti memakai ARM, laptop kantormu hampir pasti x86",
+ "statusNote": "Karakterisasi RISC vs CISC adalah kerangka historis yangmapan; implementasi modern keduanya jauh lebih kompleks dari label awalnya.",
+ "summary": "ARM adalah keluarga arsitektur prosesor berlisensi (dari Acorn RISC Machine 1985) berbasis reduced instruction set computer (RISC): instruksi sederhana, pipeline efisien, dan hemat daya — dominan di ponsel dan perangkat tertanam. x86 (Intel/AMD, dari 8086 pada 1978) adalah kompleks instruction set computer (CISC) dengan instruksi variabel dan kompatibilitas mundur panjang yang mendominasi PC dan server. Batasnya kini kabur karena ARM masuk laptop/server dan x86 modern mengurai instruksi kompleks secara internal.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · SEDERHANA DAN HEMAT",
+   "dateLabel": "ARM RISC 1985",
+   "headline": "Instruksi kecil, daya kecil.",
+   "art": "evidence",
+   "highlight": [
+    "1985",
+    "HEMAT DAYA"
+   ],
+   "lines": [
+    "ARM lahir di Acorn Computers Inggris pada 1985 sebagai prosesor RISC.",
+    "Instruksinya sederhana dan seragam sehingga chipnya hemat daya dan murah dibuat.",
+    "Itulah DNA yang sempurna untuk ponsel bertenaga baterai kecil."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · KOMPLEKS DAN BERSEJARAH",
+   "dateLabel": "x86 CISC 1978",
+   "headline": "Kompatibilitas sebagai mahkota.",
+   "art": "archive",
+   "highlight": [
+    "1978",
+    "8086"
+   ],
+   "lines": [
+    "Keluarga x86 bermula dari Intel 8086 pada 1978.",
+    "Instruksinya kompleks dan panjang, tetapi program lama tetap berjalan sampai hari ini.",
+    "Kompatibilitas mundur itulah bentengnya di PC dan server."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · Ponsel MEMILIH ARM",
+   "dateLabel": "Efisiensi menang",
+   "headline": "Baterai adalah segalanya.",
+   "art": "street",
+   "highlight": [
+    "PONSEL",
+    "EFISIENSI"
+   ],
+   "lines": [
+    "Ponsel tidak punya ruang untuk daya x86 klasik.",
+    "ARM menang telak karena efisiensinya per watt.",
+    "Praktis seluruh ponsel dan tablet dunia kini berbasis ARM."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · BATAS MENGABUR KINI",
+   "dateLabel": "Saling meminjam",
+   "headline": "Label lama, isi baru.",
+   "art": "archive",
+   "highlight": [
+    "KABUR",
+    "EKOSISTEM"
+   ],
+   "lines": [
+    "ARM kini masuk laptop dan server kelas atas dengan performa besar.",
+    "x86 modern mengurai instruksi kompleksnya menjadi operasi sederhana secara internal.",
+    "Perang lama itu kini lebih soal ekosistem daripada instruksi."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Dua jalan menuju otak yang sama fungsinya.",
+  "lines": [
+   "ARM menang di hemat daya dan ponsel; x86 menang di warisan kompatibilitas PC.",
+   "Hari ini batasnya adalah ekosistem, bukan sekadar instruksi."
+  ],
+  "art": "archive",
+  "dateLabel": "Arsitektur Prosesor",
+  "highlight": [
+   "RISC",
+   "CISC"
+  ]
+ },
+ "aftermath": {
+  "headline": "Apple Silicon bukti pergeseran.",
+  "lines": [
+   "Chip Apple berbasis ARM sejak 2020 menunjukkan ARM dapat menanggung laptop kelas atas.",
+   "Perbatasan 1985–1978 itu kini benar-benar kabur."
+  ],
+  "art": "archive",
+  "dateLabel": "Prosesor Modern",
+  "highlight": [
+   "2020"
+  ]
+ }
+}

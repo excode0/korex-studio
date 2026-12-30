@@ -1,0 +1,223 @@
+{
+ "slug": "wifi-gelombang-router",
+ "channel": "excode",
+ "title": "WiFi — Internet Tanpa Kabel Lewat Gelombang",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Router di sudut ruangan terus-menerus meneriakkan data ke udara dengan gelombang radio. Laptop dan ponselmu menangkap teriakan itu, membalas balik dalam giliran yang diatur protokol 802.11. Bedanya dengan kabel fiber hanya satu: mediumnya u",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · UDARA SEBAGAI KABEL — Medium tak terlihat.",
+   "dateLabel": "Gelombang radio",
+   "brief": "Router mengubah data menjadi gelombang radio dan memancarkannya ke ruangan. Antena ponsel menangkap gelombang itu dan mengubahnya kembali menjadi bit. Udara di sekitarmu sesungguhnya dipenuhi lalu lintas tak terlihat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GILIRAN BERBICARA — Mencegah tabrakan.",
+   "dateLabel": "CSMA/CA",
+   "brief": "Semua perangkat berbagi kanal radio yang sama. Mereka mendengarkan dulu, lalu berbicara bergiliran agar tidak bertabrakan. WiFi adalah percakapan sopan dalam satu frekuensi ramai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 1997 STANDAR LAHIR — Awal WiFi publik.",
+   "dateLabel": "IEEE 802.11",
+   "brief": "Keluarga standar 802.11 pertama terbit pada 1997. Kecepatan awalnya hanya sekitar 2 Mbps — terasa ajaib saat itu. Generasi berikutnya melipatgandakannya berulang kali hingga gigabit.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · FREKUENSI BARU 6 GHZ — Lahan lebih lapang.",
+   "dateLabel": "Wi-Fi 6E",
+   "brief": "Pita 2,4 dan 5 GHz makin padat di kota-kota besar. Kini sebagian perangkat memakai pita 6 GHz yang lebih lapang. Sama seperti tol baru di udara untuk lalu lintas data.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kabel yang tak terlihat.",
+   "dateLabel": "Jaringan Nirkabel",
+   "brief": "Router dan perangkat bergiliran berbicara lewat gelombang radio standar 802.11. Udara ruanganmu adalah jaringan — hanya saja mediumnya tak terlihat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Generasi terus naik.",
+   "dateLabel": "Standar WiFi",
+   "brief": "Wi-Fi 7 dan seterusnya memperluas kanal dan efisiensi spektral. Teriakan router itu kini membawa gigabit tanpa kabel satu pun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Router / titik akses",
+   "caption": "Perangkat yang memancarkan dan menerima gelombang WiFi untuk jaringan lokal.",
+   "role": "802.11",
+   "wikiTitle": "Wi-Fi",
+   "sourceUrl": "https://www.tutorialspoint.com/data_communication_computer_network/ieee_802_11_wireless_lan_standards.htm",
+   "imageUrl": "https://www.tutorialspoint.com/data_communication_computer_network/images/ieee-802-11-wireless-lan-standards.jpg",
+   "pageTitle": "What are IEEE 802.11 Wireless LAN Standards?",
+   "credit": "www.tutorialspoint.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/router-titik-akses",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/router-titik-akses.jpg",
+   "searchQuery": "Wi-Fi ieee"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "IEEE 802.11",
+   "caption": "Keluarga standar WiFi yang pertama terbit pada 1997.",
+   "role": "1997",
+   "wikiTitle": "IEEE 802.11",
+   "sourceUrl": "https://en.wikipedia.org/wiki/IEEE_802.11",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Linksys-Wireless-G-Router.jpg",
+   "pageTitle": "File:Linksys-Wireless-G-Router.jpg",
+   "credit": "Evan-Amos",
+   "license": "Public domain",
+   "targetPath": "photos/ieee-802-11.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Linksys-Wireless-G-Router.jpg?width=1400",
+   "existingFile": "photos/ieee-802-11.jpg",
+   "sizeBytes": 252868
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruangan dan kantor",
+   "caption": "Lingkungan dalam ruangan tempat gelombang WiFi dirancang bekerja.",
+   "role": null,
+   "wikiTitle": "Wi-Fi",
+   "sourceUrl": "https://ppt-online.org/365927",
+   "imageUrl": "https://cf.ppt-online.org/files1/slide/z/ZFKNslRS128ioJmnuYBEb7TxkDH5zPwU30IXcCGWf/slide-14.jpg",
+   "pageTitle": "Ð¢ÐµÑÐ½Ð¾Ð»Ð¾Ð³Ð¸Ñ Wi-Fi IEEE 802.11* - Ð¿ÑÐµÐ·ÐµÐ½ÑÐ°ÑÐ¸Ñ Ð¾Ð½Ð»Ð°Ð¹Ð½",
+   "credit": "ppt-online.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruangan-dan-kantor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruangan-dan-kantor.jpg",
+   "searchQuery": "Wi-Fi ieee"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Modulasi radio 2,4/5/6 GHz",
+   "caption": "Cara data diubah menjadi gelombang elektromagnetik pada pita WiFi.",
+   "role": null,
+   "wikiTitle": "Wi-Fi",
+   "sourceUrl": "https://ppt-online.org/365927",
+   "imageUrl": "https://cf.ppt-online.org/files1/slide/z/ZFKNslRS128ioJmnuYBEb7TxkDH5zPwU30IXcCGWf/slide-12.jpg",
+   "pageTitle": "Ð¢ÐµÑÐ½Ð¾Ð»Ð¾Ð³Ð¸Ñ Wi-Fi IEEE 802.11* - Ð¿ÑÐµÐ·ÐµÐ½ÑÐ°ÑÐ¸Ñ Ð¾Ð½Ð»Ð°Ð¹Ð½",
+   "credit": "ppt-online.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/modulasi-radio-2-4-5-6-ghz",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/modulasi-radio-2-4-5-6-ghz.jpg",
+   "searchQuery": "Wi-Fi ieee"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

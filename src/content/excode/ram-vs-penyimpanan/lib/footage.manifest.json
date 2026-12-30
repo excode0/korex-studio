@@ -1,0 +1,79 @@
+{
+ "slug": "ram-vs-penyimpanan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"RAM itu meja kerja: begitu listrik mati, mejanya kosong. Penyimpanan adalah gudangnya: lebih lambat dijangkau, tapi file...\"",
+   "expectedFile": "footage/ram-vs-penyimpanan/prolog.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MEJA YANG KOSONG SAAT LAMPU MATI — RAM tidak menyimpan apa pun.",
+   "description": "Footage bab: RAM tidak menyimpan apa pun. (Volatile). Narasi: RAM menyimpan program dan data yang sedang bekerja. Begitu komputer mati, seluruh isi RAM lenyap seketika. Itulah sebabnya pekerjaan yang belum disimpan bisa hi...",
+   "expectedFile": "footage/ram-vs-penyimpanan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GUDANG YANG SABAR — File menginap bertahun-tahun.",
+   "description": "Footage bab: File menginap bertahun-tahun. (Non-volatil). Narasi: SSD dan HDD menyimpan file tanpa membutuhkan daya. Foto, dokumen, dan sistem operasi tinggal di sana dengan aman. Harganya: jauh lebih lambat dijangkau daripada...",
+   "expectedFile": "footage/ram-vs-penyimpanan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CPU HANYA BEKERJA DI MEJA — RAM adalah lantai kerjanya.",
+   "description": "Footage bab: RAM adalah lantai kerjanya. (Dimuat dulu baru jalan). Narasi: CPU tidak menjalankan program langsung dari penyimpanan. Sistem operasi memuatnya ke RAM terlebih dahulu. RAM penuh membuat komputer mulai menukar data ke penyi...",
+   "expectedFile": "footage/ram-vs-penyimpanan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH BANYAK MEJA, LEBIH LAPANG — Terasa di multitasking.",
+   "description": "Footage bab: Terasa di multitasking. (Kapasitas RAM). Narasi: RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret. Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat. Dua...",
+   "expectedFile": "footage/ram-vs-penyimpanan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Meja untuk bekerja, gudang untuk menyimpan.",
+   "description": "Footage penutup jawaban: RAM volatile dan kilat, penyimpanan permanen dan lambat. Komputer membutuhkan keduanya persis karena mereka berbeda....",
+   "expectedFile": "footage/ram-vs-penyimpanan/vonis.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hibrida makin canggih.",
+   "description": "Footage sesudahnya: NVMe dan RAM generasi baru mempersempit jurang kecepatan keduanya. Meja dan gudang kini dihubungkan jalan tol serat optik digital....",
+   "expectedFile": "footage/ram-vs-penyimpanan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ram-vs-penyimpanan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "starlink-orbit-rendah",
+ "channel": "excode",
+ "title": "Starlink — Internet dari Orbit Rendah",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Satelit internet lama mengorbit 36.000 kilometer — sinyalnya pulang-pergi terasa jedanya. Starlink menaruh satelitnya hanya 550 kilometer, di bawah pesawat komersial. Latensinya jatuh ke puluhan milidetik. Berapa jauh orbit bisa diturunkan ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 550 KILOMETER, BUKAN 36.000 — Dekat adalah cepat.",
+   "dateLabel": "Orbit rendah menang latensi",
+   "brief": "Satelit geostasioner klasik mengorbit sekitar 36.000 kilometer di atas khatulistiwa. Satelit Starlink mengorbit hanya sekitar 550 kilometer — di bawah stasiun luar angkasa. Jarak pulang-perginya 65 kali lebih pendek, latensinya jatuh seketi",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RIBUAN BINTANG BUATAN — Saling bergantian melayani.",
+   "dateLabel": "Konstelasi LEO",
+   "brief": "Setiap satelit melintas cepat dan digantikan satelit berikutnya dalam beberapa menit. Terminal di tanah melacak estafet itu secara elektronik tanpa piring bergerak. Ribuan satelit bersama-sama menutupi Bumi sebagai satu jaringan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ANTENA YANG MEMANDANG ELEKTRONIK — Berkas digerakkan elektronik.",
+   "dateLabel": "Phased-array",
+   "brief": "Terminal pengguna memakai susunan antena phased-array kecilnya. Berkas sinyal dibelokkan secara elektronik mengikuti satelit yang lewat. Tidak ada motor, dan pengguna cukup menaruhnya menghadap langit.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · UNTUK YANG TAK TERJANGKAU KABEL — Kapal, desa, lokasi bencana.",
+   "dateLabel": "Tempat terpencil bergerak",
+   "brief": "Di daerah tanpa serat dan menara seluler, orbit rendah menjadi menara di langit. Kapal, pesawat, dan tim bencana menggunakan jalur yang sama. Konstelasinya mengubah geografi menjadi sekadar koordinat layanan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet yang diturunkan orbitnya.",
+   "dateLabel": "Satelit LEO",
+   "brief": "550 km dan ribuan satelit memangkas latensi dibanding GEO 36.000 km. Starlink menaruh menara seluler di langit untuk tempat kabel tak sampai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Konstelasi pesaing bermunculan.",
+   "dateLabel": "Komunikasi Satelit",
+   "brief": "Operator orbit rendah lain dan satelit langsung-ke-ponsel kini bangkit mengikuti. Langit rendah itu menjadi infrastruktur komunikasi baru.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Konstelasi Starlink",
+   "caption": "Ribuan satelit LEO SpaceX penyedia broadband global.",
+   "role": "±550 KM",
+   "wikiTitle": "Starlink",
+   "sourceUrl": "https://life.ru/p/1536227",
+   "imageUrl": "https://static.life.ru/publications/2022/11/2/141325432659.36166.jpg",
+   "pageTitle": "ÐÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Starlink, ÐÐ»Ð¾Ð½ ÐÐ°ÑÐº Ð¸ ÑÐµÑÑ Starlink, Ð´Ð»Ñ ÑÐµÐ³Ð¾ Ð¿Ð¾ÑÑÐ°Ð²Ð»ÑÑÑ ÑÐµÑÐ¼Ð¸Ð½Ð°Ð»Ñ Starlink Ð½Ð° Ð£ÐºÑÐ°Ð¸Ð½Ñ",
+   "credit": "life.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konstelasi-starlink",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konstelasi-starlink.jpg",
+   "searchQuery": "Starlink"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Terminal phased-array",
+   "caption": "Antena pengguna yang secara elektronik mengarahkan berkas ke satelit lewat.",
+   "role": "TANPA GERAK MEKANIK",
+   "wikiTitle": "Starlink",
+   "sourceUrl": "https://tengrinews.kz/curious/starlink-kazahstane-eto-takoe-pochem-stoit-podklyuchat-577959/amp/?dark=0&size=normal",
+   "imageUrl": "https://tengrinews.kz/userdata/news/2025/news_577959/resize/photo_519572.jpg",
+   "pageTitle": "Starlink Ð² ÐÐ°Ð·Ð°ÑÑÑÐ°Ð½Ðµ: ÑÑÐ¾ ÑÑÐ¾ ÑÐ°ÐºÐ¾Ðµ, Ð¿Ð¾ÑÐµÐ¼ Ð¸ ÑÑÐ¾Ð¸Ñ Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑÑÐ°ÑÑ: 13 Ð°Ð²Ð³ÑÑÑÐ° 2025 13:02 - Ð½Ð¾Ð²Ð¾ÑÑÐ¸ Ð½Ð° Tengri Life",
+   "credit": "tengrinews.kz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/terminal-phased-array",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/terminal-phased-array.jpg",
+   "searchQuery": "Starlink"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Wilayah terpencil dan bergerak",
+   "caption": "Tempat internet orbit rendah paling terasa bedanya.",
+   "role": null,
+   "wikiTitle": "Starlink",
+   "sourceUrl": "https://www.space.com/spacex-starlink-satellites.html?_gl=1*r9ar6g*_ga*YW1wLXo1NWNCV1NPWkhmZFBBUjc3SEZhX21vcVlhREhLWXRXSXJpenBSVkRnYTcxOVNnSnQ4TjBYQW96Y3JmalBPYUo.",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/akPAeYAnmPz9h7ypV2hXgX-1024-80.jpg",
+   "pageTitle": "Starlink satellites: Facts, tracking and impact on astronomy Space",
+   "credit": "www.space.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wilayah-terpencil-dan-bergerak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wilayah-terpencil-dan-bergerak.jpg",
+   "searchQuery": "Starlink"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Latensi LEO vs GEO",
+   "caption": "Perbandingan waktu tempuh sinyal orbit rendah dan geostasioner.",
+   "role": null,
+   "wikiTitle": "Starlink",
+   "sourceUrl": "https://istorespb.ru/blog/starlink-indoneziya-iphone-svyaz/",
+   "imageUrl": "https://istorespb.ru/wp-content/uploads/2026/08/170628_9.webp",
+   "pageTitle": "Starlink Ð² ÐÐ½Ð´Ð¾Ð½ÐµÐ·Ð¸Ð¸: iPhone ÐºÐ¾Ð³Ð´Ð° ÑÐµÑÑ ÑÐ¿Ð°Ð»Ð°",
+   "credit": "istorespb.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/latensi-leo-vs-geo",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/latensi-leo-vs-geo.webp",
+   "searchQuery": "Starlink"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

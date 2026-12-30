@@ -1,0 +1,63 @@
+DOWNLOAD LIST — firewall-penjaga-gerbang (channel excode)
+Judul: Firewall — Penjaga Gerbang Jaringanmu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Firewall (computing), Firewall
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Firewall adalah penjaga gerbang yang memeriksa setiap paket data yang mau masuk atau keluar jaringamu. Ia memegang daftar aturan: port ini b
+     Isi narasi:  Firewall — Penjaga Gerbang Jaringanmu
+     Sumber ditemukan sebelumnya (authentic): archive.org:twitter-1308414486001446916 — Jake Williams - Increasingly restrictive firewall rules are certainly better than wide open, but let's not pretend that attackers won't still move through whatever openings are still left.
+       -> https://archive.org/download/twitter-1308414486001446916/1308414486001446916.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tak ada yang lewat tak diperiksa.
+     Isi narasi:  Setiap paket yang mencoba masuk atau keluar diperiksa firewall. Ia membaca alamat asal, tujuan, port, dan jenis protokolnya. Paket yang cocok aturan boleh jalan
+     Sumber ditemukan sebelumnya (authentic): archive.org:firewall-oc-map-complete — FIREWALL OC MAP [Complete]
+       -> https://archive.org/download/firewall-oc-map-complete/firewall%20oc%20map%20complete.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Yang tak diizinkan, ditolak.
+     Isi narasi:  Firewall yang aman mulai dari menolak semuanya. Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan. Keamanan dimulai dari daftar larangan total
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Balasan sah boleh pulang.
+     Isi narasi:  Firewall stateful mengingat koneksi keluar yang kamu mulai. Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus. Konsernya yang tanpa izin akan ditol
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Memeriksa isi percakapan.
+     Isi narasi:  Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya. Ia menandai perilaku mencurigakan, bukan hanya alamat dan port. Penjaga gerbang itu ki
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Penjaga yang kejam demi aman.
+     Isi narasi:  Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat. Firewall adalah undang-undang tertulis bagi lalu lintas jaringanmu.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipakai di host dan cloud.
+     Isi narasi:  Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus. Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

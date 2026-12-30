@@ -1,0 +1,223 @@
+{
+ "slug": "websocket-vs-polling",
+ "channel": "excode",
+ "title": "WebSocket vs Polling — Dua Cara Ponsel Mendengar Kabar",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Server menunggumu bertanya terus. Polling membuat klien bertanya berulang, WebSocket membuka satu jalur dua arah yang terus terjaga.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BERTANYA TAK HENTI — Sudah ada yang baru?",
+   "dateLabel": "Polling klasik",
+   "brief": "Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu. Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel percuma. Pola ini sederhana dan menembus semua firewall karena berbentuk permintaa",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SATU SALURAN DUA ARAH — Server bisa menyapa duluan.",
+   "dateLabel": "WebSocket",
+   "brief": "WebSocket membuka satu koneksi TCP persisten yang kedua ujungnya bisa mengirim kapan pun. Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ada kabar. Satu jabat tangan awal di HTTP kemudian berubah menjadi jalur permanen ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENJAGA JALUR TETAP HIDUP — Biaya persisten.",
+   "dateLabel": "Ping dan reconnect",
+   "brief": "Koneksi persisten butuh pesan ping berkala agar tidak diputus diam-diam oleh perantara jaringan. Klien harus menangani putus sambung dan menyambung ulang dengan cerdas. Infrastruktur server juga harus memegang banyak koneksi terbuka sekalig",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KAPAN MEMILIH MANA — Sederhana vs seketika.",
+   "dateLabel": "Keputusan arsitek",
+   "brief": "Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala. WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus seketika. Banyak sistem nyata memakai polling untuk data lambat dan WebSocket u",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bertanya terus atau dijaga terhubung.",
+   "dateLabel": "Arsitektur web",
+   "brief": "Polling menawar kesederhanaan dengan biaya pertanyaan kosong. WebSocket menawar keseketikaan dengan biaya koneksi persisten.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Keduanya masih hidup berdampingan.",
+   "dateLabel": "Jaringan web",
+   "brief": "Web bukan medan satu pemenang. Kebutuhan data menentukan pola yang dipilih arsitek.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Klien polling",
+   "caption": "Aplikasi yang bertanya berulang secara berkala apakah ada data baru di server.",
+   "role": "BERTANYA TERUS",
+   "wikiTitle": "Polling (computer science)",
+   "sourceUrl": "https://www.geeksforgeeks.org/computer-networks/polling-and-streaming-concept-scenarios/",
+   "imageUrl": "https://media.geeksforgeeks.org/wp-content/uploads/20200729133154/pollin1.png",
+   "pageTitle": "Polling and Streaming - Concept &amp; Scenarios - GeeksforGeeks",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/klien-polling",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/klien-polling.png",
+   "searchQuery": "Polling (computer science)"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Koneksi WebSocket",
+   "caption": "Satu saluran TCP persisten dua arah antara klien dan server yang dijaga tetap hidup.",
+   "role": "SATU JALUR HIDUP",
+   "wikiTitle": "WebSocket",
+   "sourceUrl": "https://apidog.com/blog/long-polling-vs-websocket/",
+   "imageUrl": "https://assets.apidog.com/blog/2024/01/WebSockets.png",
+   "pageTitle": "Long Polling vs WebSocket: Key Differences You Should Know",
+   "credit": "apidog.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/koneksi-websocket",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/koneksi-websocket.png",
+   "searchQuery": "WebSocket polling"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Browser dan server web",
+   "caption": "Dua ujung tempat polling dan WebSocket bersaing menjadi cara mendengar kabar terbaru.",
+   "role": null,
+   "wikiTitle": "Web browser server",
+   "sourceUrl": "https://yapro.ru/article/16602",
+   "imageUrl": "https://yapro.ru/uploads/users/1/2023/10/13/bb52db57c0a436d8c65cbd1b8fa6988b0b6f05ba-12-29-03.png",
+   "pageTitle": "Long Polling VS Server-Sent Events VS WebSocket",
+   "credit": "yapro.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/browser-dan-server-web",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/browser-dan-server-web.png",
+   "searchQuery": "Web browser server polling"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "RFC 6455",
+   "caption": "Dokumen standar protokol WebSocket yang diterbitkan IETF pada 2011.",
+   "role": null,
+   "wikiTitle": "RFC 6455",
+   "sourceUrl": "https://sapabapcentral.blogspot.com/2021/02/rfc-gateway-security-part-2-reginfo-acl.html?m=1",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiprXgc7mATKixBd-rBIHTCG7OPfGCXkC5AZM6XcSACoj-svs5U7R8VuPvzPQvJEnExF_vv05x2q4GmlxpiQsfRRY6PZuM4H5ay8fbqLXuYXhnY-UM0sJOeFlouCFUQqo6wruH6K6uDTH7Q/s1246/7.png",
+   "pageTitle": "SAP ABAP Central: RFC Gateway security, part 2 - reginfo ACL",
+   "credit": "sapabapcentral.blogspot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rfc-6455",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rfc-6455.png",
+   "searchQuery": "RFC 6455"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

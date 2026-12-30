@@ -1,0 +1,241 @@
+{
+ "slug": "tor-bawang-berlapis",
+ "title": "Tor — Bawang Berlapis untuk Anonimitas",
+ "subtitle": "Tiga relay, tiga lapis enkripsi yang dikupas bergiliran",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "The Onion Router",
+ "eraStart": "2004-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2004",
+ "status": "historis",
+ "statusNote": "Arsitektur tiga relay dan enkripsi ala bawang adalah desain publik Tor; keamanan statistiknya bergantung pada keragaman relay jaringan.",
+ "contentWarning": "Konten edukasi anonimitas jaringan. Tor dijelaskan sebagai teknologi privasi publik, bukan panduan aktivitas ilegal.",
+ "hook": "Pesanmu melewati 3 relay Tor, dibungkus 3 lapis enkripsi seperti bawang. Setiap relay hanya mengupas satu lapis dan hanya tahu tetangganya langsung — tak satu pun tahu asal dan tujuan sekaligus. Sejak 2004 untuk publik. Bisakah pesan punya perjalanan tanpa asal yang diketahui?",
+ "summary": "Tor (The Onion Router) adalah jaringan anonimitas yang merutekan lalu lintas klien melalui rangkaian tiga relay sukarelawan (entry, middle, exit) dengan enkripsi berlapis gaya bawang. Setiap relay hanya mengetahui hop tetangganya, sehingga pengamat tunggal tidak dapat menghubungkan sumber dengan tujuan. Perangkat lunak Tor dirilis untuk publik pada 2004 oleh Dingledine, Mathewson, dan Syverson dari laboratorium riset angkatan laut dan kemudian proyek independen.",
+ "cast": [
+  {
+   "label": "Tiga relay Tor",
+   "caption": "Entry, middle, dan exit guard yang masing-masing mengupas satu lapis enkripsi.",
+   "role": "3 RELAY",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tor_%28network%29",
+   "wikiTitle": "Tor (network)",
+   "imageUrl": "/assets/photos/tor-bawang-berlapis/tiga-relay-tor.png",
+   "credit": "www.wordfence.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Rilis publik 2004",
+   "caption": "Perangkat lunak Tor diluncurkan untuk publik oleh proyek Tor.",
+   "role": "2004",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tor_%28anonymity_network%29",
+   "wikiTitle": "Tor (anonymity network)",
+   "imageUrl": "/assets/photos/tor-bawang-berlapis/rilis-publik-2004.png",
+   "credit": "www.zenarmor.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Jaringan relay sukarelawan global",
+   "caption": "Infrastruktur tersebar yang mengantar lalu lintas Tor lapis demi lapis.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tor_%28network%29",
+   "wikiTitle": "Tor (network)",
+   "imageUrl": "/assets/photos/tor-bawang-berlapis/jaringan-relay-sukarelawan-global.jpg",
+   "credit": "gate.ac",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Enkripsi berlapis bawang",
+   "caption": "Pembungkusan pesan dalam lapisan yang dikupas satu per satu oleh tiap relay.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tor_%28network%29",
+   "wikiTitle": "Tor (network)",
+   "imageUrl": "/assets/photos/tor-bawang-berlapis/enkripsi-berlapis-bawang.jpg",
+   "credit": "windscribe.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · TIGA LAPIS BAWANG",
+   "day": 0,
+   "dateLabel": "Entry–middle–exit",
+   "headline": "Satu kupas per relay.",
+   "lines": [
+    "Pesanmu dibungkus tiga lapis enkripsi sebelum berangkat.",
+    "Relay pertama mengupas lapisan luar dan hanya tahu kamu dan relay kedua.",
+    "Relay terakhir mengupas sisa lapisan dan meneruskan ke tujuan, tanpa tahu sumbernya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "3 LAPIS",
+    "KUPAS BERGILIR"
+   ]
+  },
+  {
+   "chapter": "BAB · TAK ADA YANG TAHU KEDUANYA",
+   "day": 30,
+   "dateLabel": "Pengetahuan parsial",
+   "headline": "Desain ketidaktahuan.",
+   "lines": [
+    "Relay mana pun hanya mengenal tetangga langsungnya dalam rantai.",
+    "Tidak ada satu relay pun yang memegang asal dan tujuan sekaligus.",
+    "Itulah jantung anonimitas Tor: ketidaktahuan yang terdistribusi."
+   ],
+   "art": "archive",
+   "highlight": [
+    "PARSIAL",
+    "TERDISTRIBUKSI"
+   ]
+  },
+  {
+   "chapter": "BAB · 2004 UNTUK PUBLIK",
+   "day": 60,
+   "dateLabel": "The Onion Router",
+   "headline": "Dari lab riset jadi proyek nirlaba.",
+   "lines": [
+    "Tor lahir dari riset di Naval Research Laboratory pada akhir 1990-an.",
+    "Pada 2004 perangkat lunaknya dirilis untuk publik dan proyeknya menjadi nirlaba.",
+    "Jurnalis dan warga biasa kemudian menjadi pengguna regulernya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "2004",
+    "PUBLIK"
+   ]
+  },
+  {
+   "chapter": "BAB · LEBIH LAMBAT, LEBIH AMAN",
+   "day": 90,
+   "dateLabel": "Harga anonimitas",
+   "headline": "Tiga lompatan sukarelawan.",
+   "lines": [
+    "Rute tiga relay dan enkripsi berlapis menambah latensi dibanding internet langsung.",
+    "Kelebihannya adalah pemisahan identitas dari tujuan pada tiap hop.",
+    "Tor menukar kecepatan dengan kerahasiaan yang terdistribusi."
+   ],
+   "art": "street",
+   "highlight": [
+    "LATENSI",
+    "KERAHASIAAN"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Bawang yang menjaga rahasia.",
+  "lines": [
+   "Tiga relay mengupas tiga lapis, dan tak satu pun tahu asal dan tujuan sekaligus.",
+   "Anonimitas Tor lahir dari ketidaktahuan yang dibagi rata."
+  ],
+  "art": "archive",
+  "dateLabel": "Anonimitas Jaringan",
+  "highlight": [
+   "3 RELAY",
+   "2004"
+  ]
+ },
+ "aftermath": {
+  "headline": "Dipakai luas untuk jurnalisme aman.",
+  "lines": [
+   "Tor Browser dipakai jurnalis, aktivis, dan peneliti di seluruh dunia.",
+   "Bawang 2004 itu kini adalah infrastruktur kebebasan informasi."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi Privasi",
+  "highlight": [
+   "TOR BROWSER"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Tor (network)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Tor_(network)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Tor Project",
+   "publisher": "Tor Project",
+   "url": "https://www.torproject.org/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Onion routing",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Onion_routing",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · TIGA LAPIS BAWANG",
+   "day": 0,
+   "dateLabel": "Entry–middle–exit",
+   "headline": "Satu kupas per relay.",
+   "lines": [
+    "Pesanmu dibungkus tiga lapis enkripsi sebelum berangkat.",
+    "Relay pertama mengupas lapisan luar dan hanya tahu kamu dan relay kedua.",
+    "Relay terakhir mengupas sisa lapisan dan meneruskan ke tujuan, tanpa tahu sumbernya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "3 LAPIS",
+    "KUPAS BERGILIR"
+   ]
+  },
+  {
+   "chapter": "BAB · TAK ADA YANG TAHU KEDUANYA",
+   "day": 30,
+   "dateLabel": "Pengetahuan parsial",
+   "headline": "Desain ketidaktahuan.",
+   "lines": [
+    "Relay mana pun hanya mengenal tetangga langsungnya dalam rantai.",
+    "Tidak ada satu relay pun yang memegang asal dan tujuan sekaligus.",
+    "Itulah jantung anonimitas Tor: ketidaktahuan yang terdistribusi."
+   ],
+   "art": "archive",
+   "highlight": [
+    "PARSIAL",
+    "TERDISTRIBUKSI"
+   ]
+  },
+  {
+   "chapter": "BAB · 2004 UNTUK PUBLIK",
+   "day": 60,
+   "dateLabel": "The Onion Router",
+   "headline": "Dari lab riset jadi proyek nirlaba.",
+   "lines": [
+    "Tor lahir dari riset di Naval Research Laboratory pada akhir 1990-an.",
+    "Pada 2004 perangkat lunaknya dirilis untuk publik dan proyeknya menjadi nirlaba.",
+    "Jurnalis dan warga biasa kemudian menjadi pengguna regulernya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "2004",
+    "PUBLIK"
+   ]
+  },
+  {
+   "chapter": "BAB · LEBIH LAMBAT, LEBIH AMAN",
+   "day": 90,
+   "dateLabel": "Harga anonimitas",
+   "headline": "Tiga lompatan sukarelawan.",
+   "lines": [
+    "Rute tiga relay dan enkripsi berlapis menambah latensi dibanding internet langsung.",
+    "Kelebihannya adalah pemisahan identitas dari tujuan pada tiap hop.",
+    "Tor menukar kecepatan dengan kerahasiaan yang terdistribusi."
+   ],
+   "art": "street",
+   "highlight": [
+    "LATENSI",
+    "KERAHASIAAN"
+   ]
+  }
+ ]
+}

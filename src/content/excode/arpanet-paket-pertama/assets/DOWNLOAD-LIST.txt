@@ -1,0 +1,59 @@
+DOWNLOAD LIST — arpanet-paket-pertama (channel excode)
+Judul: ARPANET — Paket Pertama Internet
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): ARPANET, Packet switching, ARPANET
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pada 29 Oktober 1969 seorang mahasiswa di UCLA mengetik huruf pertama kata ‘login’ ke komputer di Stanford. Sistemnya crash setelah dua huru
+     Isi narasi:  ARPANET — Paket Pertama Internet
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Login yang gagal di huruf ketiga.
+     Isi narasi:  Operator UCLA mengetik L, lalu O, ke komputer Stanford. Sistem penerima crash saat huruf G berikutnya dikirim. Dua huruf itu adalah transmisi jaringan paket per
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: UCLA, SRI, UCSB, Utah.
+     Isi narasi:  Pada akhir 1969 empat node terhubung: UCLA, SRI, UC Santa Barbara, dan Universitas Utah. Setiap node adalah komputer riset yang sangat berbeda jenisnya. Mereka 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Potongan bebas merambat.
+     Isi narasi:  Berbeda dengan sambungan telepon khusus, ARPANET memecah data menjadi paket-paket. Paket-paket itu merambat lewat jalur yang tersedia lalu disusun ulang di tuju
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Jaringan riset menjadi jaringan dunia.
+     Isi narasi:  ARPANET berkembang puluhan tahun sebagai jaringan riset terbuka antaruniversitas. Protokol TCP/IP-nya kelak diadopsi sebagai fondasi internet. Dua huruf yang cr
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Internet dimulai dengan crash.
+     Isi narasi:  Dua huruf ‘LO’ pada 1969 adalah transmisi paket pertama yang tercatat. Empat node riset itulah akar dari jaringan yang kini menopang planet.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dihentikan resmi 1990.
+     Isi narasi:  ARPANET resmi ditutup pada 1990 setelah penerusnya mengambil alih. Node pertamanya kini monumen museum sejarah internet.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

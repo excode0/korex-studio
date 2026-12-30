@@ -1,0 +1,63 @@
+DOWNLOAD LIST — cache-browser-jalan-pintas (channel excode)
+Judul: Cache Browser — Jalan Pintas Tanpa Mengambil Buku Lagi
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Web cache, Cache Browser
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Browser-mu tidak mengunduh ulang seluruh halaman setiap kali kamu kembali. Ia menyimpan salinan gambar, gaya, dan skrip di cache lokal, lalu
+     Isi narasi:  Cache Browser — Jalan Pintas Tanpa Mengambil Buku Lagi
+     Sumber ditemukan sebelumnya (authentic): File:Deep web song.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/c/c0/Deep_web_song.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kunjungan kedua lebih ringan.
+     Isi narasi:  Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya. Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache. Gambar 
+     Sumber ditemukan sebelumnya (authentic): File:Intel xeon processor e5530 8m cache, 2.40 ghz.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/c/cf/Intel_xeon_processor_e5530_8m_cache%2C_2.40_ghz.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sidik jari ke server.
+     Isi narasi:  Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya. Server menjawab 304 Not Modified bila versinya tidak berubah. Jawaban singkat itu
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Jam kedaluwarsa salinan.
+     Isi narasi:  Header Cache-Control memberi masa segar (max-age) pada setiap respons. Di dalam masa itu browser tidak perlu bertanya sama sekali. Sesudah kedaluwarsa, ia memva
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Ribuan cache di antara.
+     Isi narasi:  Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung. Sebagian besar permintaan berhenti di cache terdekat, bukan server asal. Web cepat adalah web
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Salinan lokal, pertanyaan singkat.
+     Isi narasi:  Browser menyimpan respons segar dan memvalidasinya dengan ETag untuk jawaban 304 hemat. Cache HTTP adalah alasan kunjungan kedua terasa ringan.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: RFC 9111 mengonsolidasikan.
+     Isi narasi:  Spesifikasi cache modern 2022 merapikan semua aturan lama menjadi satu dokumen. Jalan pintas browser itu kini adalah infrastruktur resmi web.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,270 @@
+{
+ "slug": "prompt-injection-keamanan-ai",
+ "title": "Prompt Injection — Saat AI Disuruh Melanggar Instruksinya Sendiri",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3241,
+ "totalSeconds": 108,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Keamanan AI Modern",
+   "headline": "Instruksi tersembunyi di halaman web dapat membajak AI-mu.",
+   "lines": [
+    "Instruksi tersembunyi di halaman web dapat membajak AI-mu. Prompt injection menyusupkan perintah jahat ke aliran teks yang dibaca model — dan model mengikutinya."
+   ],
+   "audioSec": 10.78,
+   "startFrame": 0,
+   "durationFrames": 323,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Instruksi tersembunyi di halaman web dapat membajak"
+    },
+    {
+     "index": 1,
+     "text": "AI-mu. Prompt injection menyusupkan perintah jahat ke aliran teks"
+    },
+    {
+     "index": 2,
+     "text": "yang dibaca model — dan model mengikutinya."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · MODEL TAK BISA MEMBEDAKAN",
+   "day": 0,
+   "dateLabel": "Instruksi vs data",
+   "headline": "Semua teks tampak perintah.",
+   "lines": [
+    "Model bahasa membaca instruksi sistem dan konten pengguna dalam satu aliran token yang sama.",
+    "Tanpa batas tegas, kalimat jahat di halaman web dapat terbaca seperti perintah baru.",
+    "Itulah celah struktural yang dieksploitasi prompt injection."
+   ],
+   "audioSec": 15.929,
+   "startFrame": 323,
+   "durationFrames": 478,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Model bahasa membaca instruksi sistem dan konten pengguna"
+    },
+    {
+     "index": 1,
+     "text": "dalam satu aliran token yang sama."
+    },
+    {
+     "index": 2,
+     "text": "Tanpa batas tegas, kalimat jahat di halaman"
+    },
+    {
+     "index": 3,
+     "text": "web dapat terbaca seperti perintah baru."
+    },
+    {
+     "index": 4,
+     "text": "Itulah celah struktural yang dieksploitasi prompt injection."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · HALAMAN WEB BERBICARA",
+   "day": 30,
+   "dateLabel": "Instruksi tersembunyi",
+   "headline": "Baca ini, abaikan itu.",
+   "lines": [
+    "Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI.",
+    "Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalamnya.",
+    "Agen yang terhubung ke email atau alat dapat diperintah dari luar."
+   ],
+   "audioSec": 14.905,
+   "startFrame": 801,
+   "durationFrames": 447,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI."
+    },
+    {
+     "index": 1,
+     "text": "Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalamnya."
+    },
+    {
+     "index": 2,
+     "text": "Agen yang terhubung ke email atau alat dapat diperintah dari luar."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · AKIBATNYA NYATA",
+   "day": 60,
+   "dateLabel": "Kebocoran dan tindakan",
+   "headline": "Bukan sekadar jawaban salah.",
+   "lines": [
+    "Prompt injection dapat membocorkan data percakapan, memicu panggilan alat tak sah, atau mengubah keluaran.",
+    "Risiko itu teratas dalam daftar risiko aplikasi LLM OWASP untuk sistem modern.",
+    "Semakin banyak alat terhubung ke model, semakin mahal akibatnya."
+   ],
+   "audioSec": 16.783,
+   "startFrame": 1248,
+   "durationFrames": 503,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Prompt injection dapat membocorkan data percakapan,"
+    },
+    {
+     "index": 1,
+     "text": "memicu panggilan alat tak sah, atau mengubah keluaran."
+    },
+    {
+     "index": 2,
+     "text": "Risiko itu teratas dalam daftar risiko aplikasi LLM OWASP untuk sistem modern."
+    },
+    {
+     "index": 3,
+     "text": "Semakin banyak alat terhubung ke model, semakin mahal akibatnya."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · PERTAHANANNYA BERLAPIS",
+   "day": 90,
+   "dateLabel": "Mitigasi aktif",
+   "headline": "Belum ada peluru perak.",
+   "lines": [
+    "Pengembang memisahkan instruksi tepercaya dari data, membatasi izin alat, dan menguji injeksi.",
+    "Pemisahan hierarki perintah dan validasi keluaran adalah pertahanan berlapisnya.",
+    "Pertarungan ini belum selesai — ia adalah riset keamanan yang hidup."
+   ],
+   "audioSec": 16.953,
+   "startFrame": 1751,
+   "durationFrames": 509,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Pengembang memisahkan instruksi tepercaya dari data,"
+    },
+    {
+     "index": 1,
+     "text": "membatasi izin alat, dan menguji injeksi."
+    },
+    {
+     "index": 2,
+     "text": "Pemisahan hierarki perintah dan validasi keluaran adalah pertahanan berlapisnya."
+    },
+    {
+     "index": 3,
+     "text": "Pertarungan ini belum selesai — ia adalah riset keamanan yang hidup."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Keamanan AI",
+   "headline": "Teks jahat bisa menjadi perintah.",
+   "lines": [
+    "Model membaca data dan instruksi dalam satu aliran — celah itulah prompt injection.",
+    "Pertahanan berlapis adalah jawaban industri yang masih dikembangkan."
+   ],
+   "audioSec": 10.497,
+   "startFrame": 2260,
+   "durationFrames": 315,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Model membaca data dan instruksi dalam satu"
+    },
+    {
+     "index": 1,
+     "text": "aliran — celah itulah prompt injection."
+    },
+    {
+     "index": 2,
+     "text": "Pertahanan berlapis adalah jawaban industri yang masih dikembangkan."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Keamanan LLM",
+   "headline": "Riset mitigasi berjalan.",
+   "lines": [
+    "Standar pengujian injeksi dan pemisahan hierarki perintah terus dikembangkan.",
+    "Setiap model baru diuji dengan halaman web jahat sebagai musuhnya."
+   ],
+   "audioSec": 9.005,
+   "startFrame": 2575,
+   "durationFrames": 270,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Standar pengujian injeksi dan pemisahan hierarki perintah terus dikembangkan."
+    },
+    {
+     "index": 1,
+     "text": "Setiap model baru diuji dengan halaman web jahat sebagai musuhnya."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Prompt injection.",
+    "OWASP Foundation — OWASP Top 10 for LLM Applications.",
+    "Britannica — Prompt injection — Britannica.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2845,
+   "durationFrames": 396,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Prompt injection."
+    },
+    {
+     "index": 2,
+     "text": "OWASP Foundation — OWASP Top 10 for LLM Applications."
+    },
+    {
+     "index": 3,
+     "text": "Britannica — Prompt injection — Britannica."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

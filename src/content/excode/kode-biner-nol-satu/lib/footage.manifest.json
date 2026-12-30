@@ -1,0 +1,79 @@
+{
+ "slug": "kode-biner-nol-satu",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Foto kucingmu dan novel ini pada akhirnya adalah deretan 0 dan 1. Dua simbol itu cukup karena perangkat elektronik hidup...\"",
+   "expectedFile": "footage/kode-biner-nol-satu/prolog.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUA KEADAAN CUKUP — Nyala–mati, tinggi–rendah.",
+   "description": "Footage bab: Nyala–mati, tinggi–rendah. (0 dan 1). Narasi: Perangkat digital hanya mengenal dua keadaan stabil yang dapat dibedakan andal. Keadaan itu dilabeli 0 untuk rendah dan 1 untuk tinggi. Dua simbol itu saja suda...",
+   "expectedFile": "footage/kode-biner-nol-satu/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 1948 SHANNON MENGHUBUNGKAN — Matematika menjadi sakelar.",
+   "description": "Footage bab: Matematika menjadi sakelar. (Aljabar Boolean jadi sirkuit). Narasi: Claude Shannon menunjukkan operasi logika Boolean dapat diwujudkan sakelar listrik. Ger bang AND, OR, dan NOT dibangun dari kesepakatan dua keadaan itu. Seluruh...",
+   "expectedFile": "footage/kode-biner-nol-satu/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DELAPAN BIT JADI HURUF — 256 kemungkinan karakter.",
+   "description": "Footage bab: 256 kemungkinan karakter. (Byte dan ASCII). Narasi: Delapan bit (satu byte) dapat mewakili 256 kombinasi berbeda. ASCII 1963 memetakan kombinasi itu menjadi huruf, angka, dan simbol. Huruf ‘A’ menjadi 01000001 — ...",
+   "expectedFile": "footage/kode-biner-nol-satu/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEGALANYA MENJADI ANGKA — Gambar, musik, teks sama saja.",
+   "description": "Footage bab: Gambar, musik, teks sama saja. (Representasi universal). Narasi: Foto, lagu, dan film pada akhirnya adalah urutan bait yang sama bentuknya. Perbedaannya hanya pada cara menafsirkan angka-angka itu kembali. Dua simbol itu adal...",
+   "expectedFile": "footage/kode-biner-nol-satu/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua jari menulis seluruh dunia digital.",
+   "description": "Footage penutup jawaban: Keadaan 0–1 di sirkuit, aljabar Boolean 1948, dan bait ASCII mengubah apa pun menjadi angka. Biner adalah bahasa ibu segala perangkat pintar...",
+   "expectedFile": "footage/kode-biner-nol-satu/vonis.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — UTF-8 menampung semua aksara.",
+   "description": "Footage sesudahnya: Pengodean UTF-8 kini menjadi standar de facto teks web sedunia. Huruf dari semua bahasa kini berbagi bait yang sama....",
+   "expectedFile": "footage/kode-biner-nol-satu/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kode-biner-nol-satu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

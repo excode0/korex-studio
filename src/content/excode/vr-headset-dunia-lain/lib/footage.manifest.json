@@ -1,0 +1,79 @@
+{
+ "slug": "vr-headset-dunia-lain",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dua layar di depan matamu menipu otak ke ruang lain. Otakmu menerima dua gambar berbeda yang sudutnya selaras dengan ger...\"",
+   "expectedFile": "footage/vr-headset-dunia-lain/prolog.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUA MATA, DUA GAMBAR — Otak menyatukan kedalaman palsu.",
+   "description": "Footage bab: Otak menyatukan kedalaman palsu. (Stereoskopik dekat). Narasi: Setiap mata menerima gambarnya sendiri dari layar terpisah di headset. Kedua gambar berbeda sudut pandang seperti mata asli melihat dunia. Otak membaca bedanya ...",
+   "expectedFile": "footage/vr-headset-dunia-lain/bab-1.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KEPALA DIPINDAI TERUS — Gerak menjadi sudut pandang.",
+   "description": "Footage bab: Gerak menjadi sudut pandang. (Pelacakan 6 derajat). Narasi: Sensor headset membaca rotasi dan posisi kepalamu berkali-kali per detik. Dunia virtual digeser persis mengikuti gerakan kepalamu. Menoleh membuka ruangan yang ...",
+   "expectedFile": "footage/vr-headset-dunia-lain/bab-2.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LATENSI ITU KENYAMANAN — Telat berarti mabuk.",
+   "description": "Footage bab: Telat berarti mabuk. (Gerak-ke-foton <20 ms). Narasi: Jika gambar terlambat mengikuti kepala, otak menerima sinyal yang bertabrakan. Hasilnya mabuk gerak yang membuat VR awal terasa menyiksa. Racing melawan waktu m...",
+   "expectedFile": "footage/vr-headset-dunia-lain/bab-3.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 2016 GELOMBANG KONSUMEN — Masuk ruang keluarga.",
+   "description": "Footage bab: Masuk ruang keluarga. (Headset modern pertama). Narasi: Headset konsumen modern pertama gelombang 2016 membawa VR ke publik luas. Grafis waktu-nyata dan pelacakan luar membuat kehadirannya meyakinkan. Dua layar di wa...",
+   "expectedFile": "footage/vr-headset-dunia-lain/bab-4.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tipuan perseptual yang jujur secara teknis.",
+   "description": "Footage penutup jawaban: Dua gambar stereo dan pelacakan kepala milidetik meyakinkan otak kamu berada di tempat lain. VR adalah ilusi yang dihitung dengan sangat tep...",
+   "expectedFile": "footage/vr-headset-dunia-lain/vonis.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Masuk pelatihan dan medis.",
+   "description": "Footage sesudahnya: VR dipakai melatih pilot, dokter bedah, dan teknisi berbahaya tanpa risiko asli. Dua layar itu kini mengajar pekerjaan yang tidak bisa dilak...",
+   "expectedFile": "footage/vr-headset-dunia-lain/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/vr-headset-dunia-lain/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

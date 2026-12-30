@@ -1,0 +1,79 @@
+{
+ "slug": "jam-quartz-32768",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"32768 denyut per detik. Kristal quartz jam tanganmu bergetar tepat menjadi dasar hitungan waktu presisi pergelanganmu....\"",
+   "expectedFile": "footage/jam-quartz-32768/prolog.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KRISTAL BERGETAR LISTRIK — Tepat dan stabil.",
+   "description": "Footage bab: Tepat dan stabil. (Kuarsa piezoelektrik). Narasi: Kristal kuarsa kecil di dalam jam tangan bergetar hebat setiap kali dialiri arus listrik baterai mungilnya yang terus-menerus. Getarannya yang sangat cepat dan ...",
+   "expectedFile": "footage/jam-quartz-32768/bab-1.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 32768 KALI PER DETIK — Pangkat dua mudah dibagi.",
+   "description": "Footage bab: Pangkat dua mudah dibagi. (Frekuensi standar industri). Narasi: Kristal jam tangan dirancang khusus bergetar tepat tiga puluh dua ribu tujuh ratus enam puluh delapan kali setiap detiknya. Angka itu adalah dua pangkat lima be...",
+   "expectedFile": "footage/jam-quartz-32768/bab-2.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIBAGI DUA SAMPAI SATU DETIK — Jarum detik bergerak.",
+   "description": "Footage bab: Jarum detik bergerak. (Sirkuit pembagi digital). Narasi: Sirkuit digital jam membagi frekuensi getaran kristal itu berulang kali menjadi dua hingga menghasilkan denyut tepat satu kali per detik. Denyut satu detik itul...",
+   "expectedFile": "footage/jam-quartz-32768/bab-3.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DETIK PER BULAN MELET — Beberapa detik sebulan.",
+   "description": "Footage bab: Beberapa detik sebulan. (Akurasi meleset kecil). Narasi: Akurasi jam kuarsa umumnya hanya meleset beberapa detik saja dalam sebulan penuh pemakaian penggunanya sehari-hari. Kesalahan sekecil itu berasal dari toleransi...",
+   "expectedFile": "footage/jam-quartz-32768/bab-4.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 32768 denyut menjadi satu detik sempurna.",
+   "description": "Footage penutup jawaban: Kristal kuarsa jam tangan bergetar tepat 32768 kali per detik dan sirkuit digitalnya membagi frekuensi itu berulang menjadi denyut satu deti...",
+   "expectedFile": "footage/jam-quartz-32768/vonis.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kristal kecil penentu waktu pergelanganmu.",
+   "description": "Footage sesudahnya: Di dalam jam tanganmu kristal kuarsa berdenyut ribuan kali per detik tanpa pernah lelah sepanjang baterainya hidup. Pembagian binernya mengu...",
+   "expectedFile": "footage/jam-quartz-32768/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/jam-quartz-32768/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

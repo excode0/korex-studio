@@ -1,0 +1,253 @@
+{
+ "slug": "fiber-optik-cahaya-data",
+ "channel": "excode",
+ "title": "Fiber Optik — Data yang Bepergian sebagai Cahaya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Internet antarbenua-mu tidak merambat sebagai listrik, melainkan sebagai kedipan cahaya dalam serat kaca setipis rambut. Cahaya itu memantul terus di dinding bagian dalam serat tanpa pernah bocor keluar — pantulan dalam total. Kabel transat",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Optical fiber",
+    "title": "File:Fiber optic cables — How they work.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fiber_optic_cables_%E2%80%94_How_they_work.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · CAHAYA DALAM KACA — Sekali masuk, terus memantul.",
+   "dateLabel": "Pantulan dalam total",
+   "brief": "Pulsa cahaya ditembakkan ke inti serat kaca setipis rambut. Karena indeks bias inti lebih tinggi, cahaya memantul total di batasnya. Ia berkelok ribuan kilometer di dalam kaca tanpa bocor keluar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Optical fiber",
+    "title": "archive.org:youtube-GVakZh1PfOc — WOW! Amazing DIY Led Lamp with Optical Fiber",
+    "sourceUrl": "https://archive.org/download/youtube-GVakZh1PfOc/Mr._Inventor-WOW_Amazing_DIY_Led_Lamp_with_Optical_Fiber-GVakZh1PfOc.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LEBIH DARI SEHELAI RAMBUT — WDM membagi warna.",
+   "dateLabel": "Banyak kanal cahaya",
+   "brief": "Sistem modern mengirim banyak panjang gelombang cahaya sekaligus dalam satu serat. Teknik ini disebut wavelength division multiplexing (WDM). Satu helai kaca setipis rambut membawa percakapan jutaan orang sekaligus.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Total internal reflection",
+    "title": "archive.org:KA-converted-WRuatAcd2WY — Total Internal Reflection",
+    "sourceUrl": "https://archive.org/download/KA-converted-WRuatAcd2WY/WRuatAcd2WY.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 1988 MENYEBERANGI ATLANTIK — Serat bawah laut masif.",
+   "dateLabel": "TAT-8 pertama",
+   "brief": "Kabel TAT-8 mulai beroperasi 1988, kabel serat transatlantik pertama. Ia menggantikan kabel tembaga koaksial yang jauh lebih lambat dan tipis kapasitasnya. Internet antarbenua sejak itu berdenyut sebagai cahaya di dasar laut.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TAHAN INTERFERENSI — Kebal derau elektromagnetik.",
+   "dateLabel": "Bukan listrik",
+   "brief": "Karena pembawanya cahaya, bukan arus listrik, serat kebal interferensi elektromagnetik. Sinyalnya dapat menempuh jarak jauh dengan penguat optik di tengah jalan. Badai elektromagnetik pun tidak mudah mengganggunya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet adalah cahaya yang terperangkap.",
+   "dateLabel": "Fotonik Jaringan",
+   "brief": "Pantulan dalam total menjaga pulsa laser di dalam serat kaca melintasi samudra. Takdir data globalmu adalah berkelok sebagai cahaya dalam gelas tipis.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terabit menjadi norma.",
+   "dateLabel": "Kabel Bawah Laut",
+   "brief": "Kabel modern membawa puluhan terabit per detik melalui banyak pasangan serat. Serat setipis rambut itu kini menanggung peradaban digital.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kabel bawah laut serat",
+   "caption": "Jaringan kabel samudra pembawa pulsa cahaya antarbenua.",
+   "role": "TAT-8 · 1988",
+   "wikiTitle": "Optical fiber",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Optical_fiber",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Fibreoptic.jpg",
+   "pageTitle": "File:Fibreoptic.jpg",
+   "credit": "BigRiz",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/kabel-bawah-laut-serat.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Fibreoptic.jpg?width=1400",
+   "existingFile": "photos/kabel-bawah-laut-serat.jpg",
+   "sizeBytes": 34082
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pantulan dalam total",
+   "caption": "Mekanisme cahaya memantul di dalam inti serat tanpa bocor keluar.",
+   "role": "INDEKS BIAS",
+   "wikiTitle": "Total internal reflection",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Total_internal_reflection",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Total_internal_reflection_by_fluorescence.jpg",
+   "pageTitle": "File:Total internal reflection by fluorescence.jpg",
+   "credit": "yellowcloud from Germany",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/pantulan-dalam-total.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Total_internal_reflection_by_fluorescence.jpg?width=1400",
+   "existingFile": "photos/pantulan-dalam-total.jpg",
+   "sizeBytes": 1086367
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dasar Samudra Atlantik dan Pasifik",
+   "caption": "Rute kabel serat bawah laut penghubung benua.",
+   "role": null,
+   "wikiTitle": "Optical fiber",
+   "sourceUrl": "https://www.coractive.com/blog/what-is-an-optical-fiber/",
+   "imageUrl": "https://www.coractive.com/wp-content/uploads/2022/10/fiber-cover-blog-scaled.jpg",
+   "pageTitle": "WHAT IS AN OPTICAL FIBER, EXACTLY? - Coractive",
+   "credit": "www.coractive.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dasar-samudra-atlantik-dan-pasifik.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Fibreoptic.jpg?width=1400",
+   "existingFile": "photos/dasar-samudra-atlantik-dan-pasifik.jpg",
+   "sizeBytes": 34082,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dasar-samudra-atlantik-dan-pasifik.jpg",
+   "searchQuery": "Optical fiber fiber"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pulsa laser WDM",
+   "caption": "Sinyal cahaya multi-panjang gelombang yang membawa terabit data sekaligus.",
+   "role": null,
+   "wikiTitle": "Optical fiber",
+   "sourceUrl": "https://www.bcsconsultants.com/blog/fiber-optic-technology-and-how-it-works/",
+   "imageUrl": "https://www.bcsconsultants.com/wp-content/uploads/2023/12/BCS-2023-12-Content-4-1536x937.png",
+   "pageTitle": "Fiber Optic Technology and How it Works BCS Consultants",
+   "credit": "www.bcsconsultants.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pulsa-laser-wdm.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Fibreoptic.jpg?width=1400",
+   "existingFile": "photos/pulsa-laser-wdm.jpg",
+   "sizeBytes": 34082,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pulsa-laser-wdm.png",
+   "searchQuery": "Optical fiber fiber"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "charger-cepat-usb-pd",
+ "channel": "excode",
+ "title": "Charger Cepat USB-PD — Watt yang Dinegosiasikan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Charger bernegosiasi watt. USB Power Delivery membuat charger dan ponsel sepakat soal daya aman sebelum mengisi cepat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · COLOK TIDAK LANGSUNG BESAR — Sepakat dulu soal watt.",
+   "dateLabel": "Negosiasi awal",
+   "brief": "Saat kabel dicolokkan, charger dan ponsel tidak langsung mengalirkan daya besar begitu saja. Keduanya bertukar profil tegangan dan arus yang didukung melalui protokol USB-PD digital. Baru setelah sepakat pada tingkat bersama yang aman, alir",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TINGKAT AMAN TERTINGGI — Baterai menentukan batas.",
+   "dateLabel": "Profil bersama",
+   "brief": "Ponsel memilih profil tegangan dan arus tertinggi yang masih aman untuk baterainya dari tawaran charger. Profil yang lebih rendah dipilih otomatis bila baterai atau kabel tidak mendukung yang tinggi. Kesepakatan dua arah inilah yang membuat",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS MENURUNKAN DAYA — Negosiasi ulang terus.",
+   "dateLabel": "Pengaman suhu",
+   "brief": "Selama mengisi, perangkat terus memantau suhu baterai dan dapat menegosiasikan daya turun sewaktu-waktu. Pengisian yang melambat pada persen akhir adalah hasil negosiasi pengaman suhu yang sama itu. Sistem ini melindungi baterai dari kerusa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KABEL IKUT BERBICARA — Kabel cerdas bersertifikat.",
+   "dateLabel": "Chip kabel e-marker",
+   "brief": "Kabel USB-C bersertifikat membawa chip e-marker yang memberi tahu charger kemampuan dayanya sendiri. Tanpa chip itu, daya besar di atas batas aman kabel tidak akan pernah dinegosiasikan kedua ujung. Kabel adalah peserta ketiga dalam negosia",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Watt adalah hasil kesepakatan.",
+   "dateLabel": "Pengisian daya",
+   "brief": "Charger, ponsel, dan kabel menegosiasikan daya aman melalui USB-PD. Pengaman suhu menurunkan daya otomatis demi baterai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Colok cepat yang dinegosiasikan.",
+   "dateLabel": "USB-C modern",
+   "brief": "Sepersekian detik perundingan digital sebelum puluhan watt mengalir. Mengisi cepat adalah diplomasi tegangan dan arus yang aman.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Negosiasi USB-PD",
+   "caption": "Protokol jabat tangan digital yang menyepakati tegangan dan arus pengisian antara kedua ujung kabel.",
+   "role": "SEPAKAT WATT",
+   "wikiTitle": "USB Power Delivery",
+   "sourceUrl": "https://www.simplexitypd.com/usb-power-delivery-explained/",
+   "imageUrl": "https://www.simplexitypd.com/wp-content/uploads/2025/06/USB-Power-Delivery-Explained-scaled-e1748961555227.jpeg",
+   "pageTitle": "Build Better Devices: USB Power Delivery Explained Simplexity",
+   "credit": "www.simplexitypd.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/negosiasi-usb-pd",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/negosiasi-usb-pd.jpg",
+   "searchQuery": "USB Power Delivery power"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip pengaman baterai",
+   "caption": "Sirkuit perangkat yang menurunkan daya saat suhu baterai naik demi keselamatan pengisian cepatnya.",
+   "role": "TURUN SAAT PANAS",
+   "wikiTitle": "Battery management system",
+   "sourceUrl": "https://www.rdbatteries.com/blog/post/what-is-a-battery-management-system.html",
+   "imageUrl": "https://www.rdbatteries.com/media/magebees_blog/b/m/bms_hero_image.png",
+   "pageTitle": "What is a Battery Management System? Complete Guide to BMS Technology",
+   "credit": "www.rdbatteries.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chip-pengaman-baterai",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chip-pengaman-baterai.png",
+   "searchQuery": "Battery management system power"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kabel USB-C bersertifikat",
+   "caption": "Kabel yang ikut menegosiasikan kemampuan dayanya agar aliran watt besar hanya terjadi bila aman.",
+   "role": null,
+   "wikiTitle": "Kabel cerdas",
+   "sourceUrl": "https://id.made-in-china.com/co_kmcablegroup/product_Copper-Conductor-Royal-Cord-Flexible-Cable-Rvv-2-3-4-5-Core-0-75-1-5-2-5-4-6-mm-Electrical-Cable-Wire-Nym-H05VV-F-Power-Cable_yugiyosysg.html",
+   "imageUrl": "https://image.made-in-china.com/203f0j00zQFeqOsMlWkP/Copper-Conductor-Royal-Cord-Flexible-Cable-Rvv-2-3-4-5-Core-0-75-1-5-2-5-4-6-mm-Electrical-Cable-Wire-Nym-H05VV-F-Power-Cable.webp",
+   "pageTitle": "Kabel Fleksibel Inti Tembaga Royal Cord Rvv, 2 3 4 5 Inti 0.75 1.5 2.5 4 6 mm Kabel Listrik Nym H05VV-F Kabel Daya - 2026 Kabel",
+   "credit": "id.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kabel-usb-c-bersertifikat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kabel-usb-c-bersertifikat.webp",
+   "searchQuery": "Kabel cerdas power"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Profil daya USB-PD",
+   "caption": "Daftar kombinasi tegangan dan arus yang ditawarkan charger dan dipilih ponsel untuk diterima.",
+   "role": null,
+   "wikiTitle": "Power profiles",
+   "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-arrow-lake-and-panther-lake-cpu-power-profiles-allegedly-surfaced-leak-details-intel-baseline-performance-and-extreme-profiles-for-next-gen-chips",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/ajrErLvXSVtqzUVFtsqsfn.jpg",
+   "pageTitle": "Intel Arrow Lake and Panther Lake CPU power profiles allegedly surfaced - leak details Intel Baseline, Performance, and Extreme",
+   "credit": "www.tomshardware.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/profil-daya-usb-pd",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/profil-daya-usb-pd.jpg",
+   "searchQuery": "Power profiles power"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

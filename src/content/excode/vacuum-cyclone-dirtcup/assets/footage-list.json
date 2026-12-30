@@ -1,0 +1,223 @@
+{
+ "slug": "vacuum-cyclone-dirtcup",
+ "channel": "excode",
+ "title": "Vacuum Cyclone — Debu yang Diputar Pisah dari Udara",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Debu diputar keluar dari udaranya. Vacuum cyclone memisahkan debu dari udara dengan putaran sentrifugal wadah siklonnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MOTOR MENGHISAP KUAT — Dari lantai ke tabung.",
+   "dateLabel": "Udara kotor masuk",
+   "brief": "Motor vacuum cleaner menghisap udara beserta debu dan kotoran lantai melalui mulut pembersih dan tabung panjangnya dengan kuat. Aliran udara kotor itu masuk ke dalam badan vacuum cleaner menuju wadah siklon kerucut plastiknya yang khas. His",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIPUTAR SENTRIFUGAL CEPAT — Debu terlempar dinding.",
+   "dateLabel": "Wadah kerucut siklon",
+   "brief": "Di dalam wadah siklon yang berbentuk kerucut, udara kotor itu diputar sangat cepat oleh blower motor vacuum cleaner penggunanya. Putaran sentrifugal itu melempar partikel debu dan kotoran yang lebih berat keluar ke dinding-dinding wadah ker",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DEBU JATUH UDARA NAIK — Bersih keluar atas.",
+   "dateLabel": "Gravitasi wadah bening",
+   "brief": "Debu yang terlempar ke dinding wadah siklon itu kehilangan kecepatannya lalu jatuh turun mengendap di dasar wadah beningnya. Sementara itu udara yang telah bersih dari debu partikel beratnya naik ke atas melalui saringan busa keluar dari ba",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA KANTONG PENYARING — Kosongkan di luar ruangan.",
+   "dateLabel": "Ganti wadah bening",
+   "brief": "Vacuum bersiklon tidak memerlukan kantong kertas penyaring sekali pakai yang harus dibeli dan diganti berkala oleh penggunanya. Pengguna cukup mengosongkan wadah bening berisi debu terkumpul itu di luar ruangan agar debu halusnya tidak bete",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sentrifugal memisahkan debu dari udara.",
+   "dateLabel": "Teknik vacuum",
+   "brief": "Motor vacuum menghisap udara kotor ke wadah siklon kerucutnya yang memutar aliran itu sentrifugal sehingga debu terlempar ke dinding dan jatuh ke dasar wadah beningnya. Udara bersih naik melalui saringan atas kembali ke ruangan tanpa membaw",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Debu yang diputar keluar dari udaranya sendiri.",
+   "dateLabel": "Lantai bersih",
+   "brief": "Vacuum siklon adalah pemisah sentrifugal yang memutar debu keluar dari aliran udara bersih pengisap lantai rumahmu. Wadah beningnya yang terisi debu adalah bukti putaran pemisahannya setiap selesai membersihkan ruangan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Wadah siklon vacuum",
+   "caption": "Wadah kerucut plastik vacuum cleaner tempat udara kotor berputar sentrifugal memisahkan debu dari alirannya ke dindingnya.",
+   "role": "PUTAR PISAH",
+   "wikiTitle": "Cyclonic vacuum",
+   "sourceUrl": "https://www.vacuumcleanersplus.com.au/products/panasonic-2000w-bagless-cyclonic-vacuum-cleaner-mc-cl605",
+   "imageUrl": "https://www.vacuumcleanersplus.com.au/cdn/shop/files/Panasonic_bagless.webp?v=1755152626&width=978",
+   "pageTitle": "Panasonic 2000W Bagless Cyclonic Vacuum Cleaner MC-CL605 - Vacuum Cleaners PLUS",
+   "credit": "www.vacuumcleanersplus.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wadah-siklon-vacuum",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wadah-siklon-vacuum.jpg",
+   "searchQuery": "Cyclonic vacuum vacuum"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Motor hisap vacuum",
+   "caption": "Motor penghisap vacuum yang menggerakkan udara kotor dari lantai melalui tabungnya ke wadah siklon pemisahnya.",
+   "role": "HISAP KUAT",
+   "wikiTitle": "Vacuum motor",
+   "sourceUrl": "https://www.thevacuumfactory.com/product/air-master-a575h-ametek-vacuum-motor-120-volt/",
+   "imageUrl": "https://the-vacuum-factory.s3.us-west-2.amazonaws.com/wp-content/uploads/119992-00.jpg",
+   "pageTitle": "AirMaster A575H Ametek Vacuum Motor, 120 Volt - The Vacuum Factory",
+   "credit": "www.thevacuumfactory.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/motor-hisap-vacuum",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/motor-hisap-vacuum.jpg",
+   "searchQuery": "Vacuum motor vacuum"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Lantai rumah pengguna vacuum",
+   "caption": "Permukaan lantai yang debu dan kotorannya dihisap vakum siklon dipisahkan dari udara bersih keluarnya setiap hari.",
+   "role": null,
+   "wikiTitle": "Home floors",
+   "sourceUrl": "https://www.gossip-addict.com/en-us/article/home/the-12-best-vacuums-for-hardwood-floors-we-tested-for-a-deep-clean-without-the-damage/69fddea340f7a2ccab09d992",
+   "imageUrl": "https://people.com/thmb/yvsjw_sgmDy3lCiKfpNN6bU5ygM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/peo-detail-dyson-omni-glide-at-dyson-hwortock-0013-tout-d2ce917878564140b73db46bf7c38e6d.jpg",
+   "pageTitle": "The 12 Best Vacuums for Hardwood Floors We Tested for a Deep Clean Without the Damage Gossip-Addict",
+   "credit": "www.gossip-addict.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lantai-rumah-pengguna-vacuum",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lantai-rumah-pengguna-vacuum.jpg",
+   "searchQuery": "Home floors vacuum"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pemisahan sentrifugal siklon",
+   "caption": "Prinsip gaya sentrifugal yang memisahkan partikel debu berat ke dinding wadah dari udara bersih yang keluar atasnya.",
+   "role": null,
+   "wikiTitle": "Cyclone separation",
+   "sourceUrl": "https://wiki2.org/en/Cyclone_(industry)",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Horizontal-cyclone.jpg/960px-Horizontal-cyclone.jpg",
+   "pageTitle": "Cyclonic separation - Wikipedia Republished // WIKI 2",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemisahan-sentrifugal-siklon",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemisahan-sentrifugal-siklon.jpg",
+   "searchQuery": "Cyclone separation vacuum"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

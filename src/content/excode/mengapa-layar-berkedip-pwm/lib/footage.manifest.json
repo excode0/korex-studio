@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-layar-berkedip-pwm",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Layar yang tampak menyala stabil ternyata berkedip ribuan kali per detik. Tekniknya PWM — menyalakan-mematikan lampu rib...\"",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/prolog.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERANG DARI KEDIPAN — Mata merata-ratakan.",
+   "description": "Footage bab: Mata merata-ratakan. (Menyala–mati bergantian). Narasi: Layar LED tidak selalu menyala penuh untuk mengatur terangnya. Ia berkedip ribuan kali per detik dan matamu merata-ratakan kedipan itu menjadi terang stabil. Se...",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · REDUP MAKIN TERASA — Di kecerahan rendah.",
+   "description": "Footage bab: Di kecerahan rendah. (Proporsi menyala kecil). Narasi: Pada kecerahan rendah, LED menyala hanya sebagian kecil waktu. Kedipan yang jarang itu lebih mudah ditangkap mata yang sensitif. Mode malam dengan terang rendah...",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · FREKUENSI BERBEDA-BEDA — Tiap perangkat berbeda.",
+   "description": "Footage bab: Tiap perangkat berbeda. (Ratusan sampai ribuan Hz). Narasi: Frekuensi PWM tiap produk berbeda, dari ratusan hertz sampai ribuan hertz pada model modern. Kamera gerak lambat dapat memperlihatkan kedipan yang tak terlihat ...",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ALTERNATIF DC DIMMING — Arus dikurangi langsung.",
+   "description": "Footage bab: Arus dikurangi langsung. (Redup tanpa kedip). Narasi: Sebagian produsen meredupkan dengan menurunkan arus secara konstan (DC dimming). Tanpa kedipan, mata sensitif umumnya lebih nyaman pada metode itu. Dua filsafat...",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terang adalah rata-rata kedipan.",
+   "description": "Footage penutup jawaban: PWM menyalakan-mematikan LED ribuan kali per detik; matamu yang merata-ratakannya. Redup justru paling terasa — dan DC dimming adalah jawaba...",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/vonis.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Frekuensi naik tiap generasi.",
+   "description": "Footage sesudahnya: Produsen menaikkan frekuensi PWM dan opsi bebas kedip pada layar baru. Kedipan tak terlihat itu kini menjadi angka pemasaran layar....",
+   "expectedFile": "footage/mengapa-layar-berkedip-pwm/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mengapa-layar-berkedip-pwm/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

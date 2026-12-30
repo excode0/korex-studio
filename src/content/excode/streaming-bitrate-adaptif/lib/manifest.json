@@ -1,0 +1,241 @@
+{
+ "slug": "streaming-bitrate-adaptif",
+ "title": "Streaming Bitrate Adaptif — Video yang Menyesuaikan Jaringanmu",
+ "subtitle": "Pemutar mengukur kecepatan unduh terus-menerus dan berganti kualitas video agar putaran tidak tersendat",
+ "subGenre": "streaming",
+ "channel": "excode",
+ "region": "Internet video",
+ "yearLabel": "Standar HLS/DASH",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan HLS dan DASH sebagai standar industri; implementasi tiap platform bervariasi parameternya.",
+ "contentWarning": "Pembahasan teknologi streaming; contoh bitrate bersifat ilustratif umum.",
+ "hook": "Kualitas video naik turun sendiri. Streaming adaptif adalah sistem yang terus mengukur jaringanmu dan mengganti kualitas video secara diam-diam.",
+ "summary": "Streaming adaptif memecah video menjadi potongan kecil pada banyak tingkat kualitas, dari rendah untuk jaringan lambat sampai tinggi untuk jaringan cepat. Pemutar mengunduh potongan berikutnya pada tingkat yang dipilih berdasarkan kecepatan unduh terukur potongan sebelumnya, memakai protokol seperti HLS Apple dan DASH MPEG. Hasilnya video jarang berhenti di tengah: kualitas merendah sesaat saat jaringan macet, lalu naik lagi ketika lapang.",
+ "cast": [
+  {
+   "label": "Pemutar video adaptif",
+   "caption": "Perangkat lunak pemutar yang mengukur throughput dan memilih tingkat kualitas potongan video berikutnya.",
+   "role": "ALGORITMA PEMUTAR",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+   "wikiTitle": "Adaptive bitrate streaming",
+   "imageUrl": "/assets/photos/streaming-bitrate-adaptif/pemutar-video-adaptif.png",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Server video HLS/DASH",
+   "caption": "Penyimpan potongan video multi-kualitas yang dikirim sesuai permintaan pemutar.",
+   "role": "POTONGAN MULTI-KUALITAS",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+   "wikiTitle": "HTTP Live Streaming",
+   "imageUrl": "/assets/photos/streaming-bitrate-adaptif/server-video-hls-dash.png",
+   "credit": "www.keycdn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Internet rumah",
+   "caption": "Jaringan yang kecepatan efektifnya berubah-ubah dan menjadi dasar keputusan adaptif pemutar.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Home_broadband",
+   "wikiTitle": "Home broadband",
+   "imageUrl": "/assets/photos/streaming-bitrate-adaptif/internet-rumah.jpg",
+   "credit": "www.t3.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Manifest playlist HLS/DASH",
+   "caption": "File indeks berisi daftar tingkat kualitas yang ditawarkan satu judul video.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/HLS_playlist",
+   "wikiTitle": "HLS playlist",
+   "imageUrl": "/assets/photos/streaming-bitrate-adaptif/manifest-playlist-hls-dash.png",
+   "credit": "www.servermania.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · VIDEO DIPOTONG KECIL",
+   "day": 0,
+   "dateLabel": "HLS dan DASH",
+   "headline": "Bukan satu file utuh.",
+   "lines": [
+    "Video streaming modern dipotong menjadi segmen-segmen berdurasi beberapa detik saja.",
+    "Setiap segmen tersedia dalam banyak tingkat kualitas, dari buram ringan sampai tajam penuh.",
+    "Pemutar tidak mengunduh satu file raksasa; ia mengunduh segmen demi segmen seperlunya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POTONGAN SEGMEN",
+    "MULTI-KUALITAS"
+   ]
+  },
+  {
+   "chapter": "BAB · UKUR LALU PILIH",
+   "day": 30,
+   "dateLabel": "Kecepatan terukur",
+   "headline": "Setiap segmen memberi data.",
+   "lines": [
+    "Pemutar mencatat berapa cepat segmen terakhir selesai terunduh dari jaringanmu.",
+    "Angka throughput itulah dasar memilih kualitas segmen berikutnya secara real time.",
+    "Jaringan cepat mendapat segmen tajam; jaringan padat otomatis turun ke kualitas ringan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "UKUR THROUGHPUT",
+    "PILIH KUALITAS"
+   ]
+  },
+  {
+   "chapter": "BAB · DUA FAMILI BESAR",
+   "day": 60,
+   "dateLabel": "HLS dan DASH",
+   "headline": "Dua nama satu ide.",
+   "lines": [
+    "HLS dari Apple mempopulerkan playlist teks berisi daftar varian kualitas yang bisa dipilih pemutar.",
+    "DASH dari MPEG adalah saudara standarnya dengan manifest XML yang ekuivalen fungsinya.",
+    "Hampir semua layanan video besar kini berbicara dalam salah satu atau kedua dialek ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HLS APPLE",
+    "DASH MPEG"
+   ]
+  },
+  {
+   "chapter": "BAB · TANPA BERHENTI DI TENGAH",
+   "day": 90,
+   "dateLabel": "Pengalaman pengguna",
+   "headline": "Turun sesaat, bukan macet.",
+   "lines": [
+    "Saat jaringan melambat, kualitas turun beberapa detik alih-alih pemutaran berhenti menunggu.",
+    "Saat jaringan lapang kembali, kualitas naik bertahap menuju tajam semula.",
+    "Adaptasi berkelanjutan inilah yang membuat streaming terasa mulus di jaringan yang tak pernah stabil sempurna."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TURUN SESAAT",
+    "NAIK BERTAHAP"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Kualitas mengikuti jaringan, bukan sebaliknya.",
+  "lines": [
+   "Segmen kecil dan pengukuran terus-menerus adalah inti streaming adaptif.",
+   "HLS dan DASH adalah dua dialek standarnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Streaming video",
+  "highlight": [
+   "HLS",
+   "DASH"
+  ]
+ },
+ "aftermath": {
+  "headline": "Video modern adalah aliran keputusan.",
+  "lines": [
+   "Setiap beberapa detik pemutar memutuskan nasib kualitas berikutnya.",
+   "Kelancaran yang terasa adalah hasil adaptasi yang tak terlihat."
+  ],
+  "art": "archive",
+  "dateLabel": "Internet video",
+  "highlight": [
+   "ADAPTIF TERUS"
+  ]
+ },
+ "sources": [
+  {
+   "label": "HTTP Live Streaming (HLS)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Adaptive bitrate streaming",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "DASH Industry Forum",
+   "publisher": "DASH Industry Forum",
+   "url": "https://dashif.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · VIDEO DIPOTONG KECIL",
+   "day": 0,
+   "dateLabel": "HLS dan DASH",
+   "headline": "Bukan satu file utuh.",
+   "lines": [
+    "Video streaming modern dipotong menjadi segmen-segmen berdurasi beberapa detik saja.",
+    "Setiap segmen tersedia dalam banyak tingkat kualitas, dari buram ringan sampai tajam penuh.",
+    "Pemutar tidak mengunduh satu file raksasa; ia mengunduh segmen demi segmen seperlunya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POTONGAN SEGMEN",
+    "MULTI-KUALITAS"
+   ]
+  },
+  {
+   "chapter": "BAB · UKUR LALU PILIH",
+   "day": 30,
+   "dateLabel": "Kecepatan terukur",
+   "headline": "Setiap segmen memberi data.",
+   "lines": [
+    "Pemutar mencatat berapa cepat segmen terakhir selesai terunduh dari jaringanmu.",
+    "Angka throughput itulah dasar memilih kualitas segmen berikutnya secara real time.",
+    "Jaringan cepat mendapat segmen tajam; jaringan padat otomatis turun ke kualitas ringan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "UKUR THROUGHPUT",
+    "PILIH KUALITAS"
+   ]
+  },
+  {
+   "chapter": "BAB · DUA FAMILI BESAR",
+   "day": 60,
+   "dateLabel": "HLS dan DASH",
+   "headline": "Dua nama satu ide.",
+   "lines": [
+    "HLS dari Apple mempopulerkan playlist teks berisi daftar varian kualitas yang bisa dipilih pemutar.",
+    "DASH dari MPEG adalah saudara standarnya dengan manifest XML yang ekuivalen fungsinya.",
+    "Hampir semua layanan video besar kini berbicara dalam salah satu atau kedua dialek ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HLS APPLE",
+    "DASH MPEG"
+   ]
+  },
+  {
+   "chapter": "BAB · TANPA BERHENTI DI TENGAH",
+   "day": 90,
+   "dateLabel": "Pengalaman pengguna",
+   "headline": "Turun sesaat, bukan macet.",
+   "lines": [
+    "Saat jaringan melambat, kualitas turun beberapa detik alih-alih pemutaran berhenti menunggu.",
+    "Saat jaringan lapang kembali, kualitas naik bertahap menuju tajam semula.",
+    "Adaptasi berkelanjutan inilah yang membuat streaming terasa mulus di jaringan yang tak pernah stabil sempurna."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TURUN SESAAT",
+    "NAIK BERTAHAP"
+   ]
+  }
+ ]
+}

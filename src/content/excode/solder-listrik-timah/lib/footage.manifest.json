@@ -1,0 +1,79 @@
+{
+ "slug": "solder-listrik-timah",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Timah meleleh menyambung sirkuitmu. Ujung solder listrik memanaskan timah hingga ia membasahi kontak elektronik membentu...\"",
+   "expectedFile": "footage/solder-listrik-timah/prolog.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · UJUNG TEMBAGA DIPANASKAN — Ratusan derajat panas.",
+   "description": "Footage bab: Ratusan derajat panas. (Elemen listrik internal). Narasi: Di dalam badan solder listrik terdapat elemen pemanas resistif yang menaikkan ujung besi tembaganya hingga beberapa ratus derajat selsius. Ujung tembaga yang pa...",
+   "expectedFile": "footage/solder-listrik-timah/bab-1.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIMAH MELELEH MEMBASAHI — Aliran kapiler cair.",
+   "description": "Footage bab: Aliran kapiler cair. (Kontak logam disambung). Narasi: Saat ujung solder panas itu menyentuh kawat timah pada sambungan komponen elektronik, timah paduan itu meleleh seketika menjadi cairan mengkilap. Timah cair itu...",
+   "expectedFile": "footage/solder-listrik-timah/bab-2.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BEKU MENGKRISTAL PERMANEN — Sambungan kuat terbentuk.",
+   "description": "Footage bab: Sambungan kuat terbentuk. (Diangkat soldernya). Narasi: Begitu ujung solder diangkat dari campuan timah cairnya, timah itu membeku dan mengkristal dalam hitungan detik saja di tempatnya. Kristalisasi timah itulah yan...",
+   "expectedFile": "footage/solder-listrik-timah/bab-3.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ASAPNYA TAK BOLEH DIHIRUP — Ventilasi meja solder wajib.",
+   "description": "Footage bab: Ventilasi meja solder wajib. (Peringatan kesehatan kerja). Narasi: Asap tipis yang mengepul dari timah meleleh saat menyolder komponen elektronik mengandung partikel yang tidak boleh dihirup langsung penggunanya. Teknisi elektr...",
+   "expectedFile": "footage/solder-listrik-timah/bab-4.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Timah meleleh membeku permanen menyambung sirkuitmu.",
+   "description": "Footage penutup jawaban: Ujung solder listrik yang dipanaskan elemen internalnya hingga ratusan derajat melelehkan timah paduan membasahi kontak komponen dan jalur t...",
+   "expectedFile": "footage/solder-listrik-timah/vonis.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ujung panas yang menyambung ingatan sirkuitmu.",
+   "description": "Footage sesudahnya: Setiap sambungan elektronik di papan sirkuit perangkatmu adalah timah meleleh yang dibekukan ujung solder panas teknisi di meja kerjanya. As...",
+   "expectedFile": "footage/solder-listrik-timah/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/solder-listrik-timah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

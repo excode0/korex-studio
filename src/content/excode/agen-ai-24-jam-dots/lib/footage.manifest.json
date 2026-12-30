@@ -1,0 +1,79 @@
+{
+ "slug": "agen-ai-24-jam-dots",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"24 jam sehari, 7 hari seminggu. Dots adalah agen AI dengan komputer cloud sendiri yang menyelesaikan tugas pekerjaan tan...\"",
+   "expectedFile": "footage/agen-ai-24-jam-dots/prolog.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK PERNAH TIDUR — Kerja tanpa perintah ulang.",
+   "description": "Footage bab: Kerja tanpa perintah ulang. (24/7 berkelanjutan). Narasi: Dots dirancang bekerja berkelanjutan 24 jam sehari tujuh hari seminggu. Ia memiliki lingkungan komputer berbasis cloud sendiri untuk menjalankan tugas. Pengguna...",
+   "expectedFile": "footage/agen-ai-24-jam-dots/bab-1.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 4.000 APLIKASI TERHUBUNG — Satu agen, ribuan alat.",
+   "description": "Footage bab: Satu agen, ribuan alat. (Ekosistem plugin). Narasi: Melalui plugin, Dots terhubung dengan lebih dari 4.000 aplikasi. Ia mempelajari preferensi kerja penggunanya dari waktu ke waktu. Email, dokumen, dan kalender m...",
+   "expectedFile": "footage/agen-ai-24-jam-dots/bab-2.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LAPORAN TANPA DISURUH — Koordinasi operasional.",
+   "description": "Footage bab: Koordinasi operasional. (Otomatisasi kerja). Narasi: Pengelolaan informasi dan pembuatan laporan dapat berjalan lebih otomatis. Koordinasi operasional sehari-hari adalah target langsung agen semacam ini. Beban pek...",
+   "expectedFile": "footage/agen-ai-24-jam-dots/bab-3.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · IZIN TETAP PENJAGA — Keputusan penting tetap dikonfirmasi.",
+   "description": "Footage bab: Keputusan penting tetap dikonfirmasi. (Pengawasan manusia). Narasi: Dots tetap memerlukan pengaturan izin dan pengawasan untuk keputusan penting. Otonomi agen dibatasi gerbang persetujuan penggunanya. Batas itulah yang membedaka...",
+   "expectedFile": "footage/agen-ai-24-jam-dots/bab-4.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Agen yang tidak pernah pulang.",
+   "description": "Footage penutup jawaban: Dots bekerja 24/7 di komputer cloud sendiri dengan 4.000+ plugin aplikasi. Izin manusia tetap menjadi gerbang untuk keputusan pentingnya....",
+   "expectedFile": "footage/agen-ai-24-jam-dots/vonis.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Preferensi dipelajari mesin.",
+   "description": "Footage sesudahnya: Agen semacam ini mempelajari pola kerja penggunanya untuk tugas berikutnya. Batas antara asisten dan rekan kerja digital makin tipis....",
+   "expectedFile": "footage/agen-ai-24-jam-dots/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/agen-ai-24-jam-dots/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

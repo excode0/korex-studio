@@ -1,0 +1,79 @@
+{
+ "slug": "charger-cepat-usb-pd",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Charger bernegosiasi watt. USB Power Delivery membuat charger dan ponsel sepakat soal daya aman sebelum mengisi cepat....\"",
+   "expectedFile": "footage/charger-cepat-usb-pd/prolog.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · COLOK TIDAK LANGSUNG BESAR — Sepakat dulu soal watt.",
+   "description": "Footage bab: Sepakat dulu soal watt. (Negosiasi awal). Narasi: Saat kabel dicolokkan, charger dan ponsel tidak langsung mengalirkan daya besar begitu saja. Keduanya bertukar profil tegangan dan arus yang didukung melalui pr...",
+   "expectedFile": "footage/charger-cepat-usb-pd/bab-1.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TINGKAT AMAN TERTINGGI — Baterai menentukan batas.",
+   "description": "Footage bab: Baterai menentukan batas. (Profil bersama). Narasi: Ponsel memilih profil tegangan dan arus tertinggi yang masih aman untuk baterainya dari tawaran charger. Profil yang lebih rendah dipilih otomatis bila baterai ...",
+   "expectedFile": "footage/charger-cepat-usb-pd/bab-2.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS MENURUNKAN DAYA — Negosiasi ulang terus.",
+   "description": "Footage bab: Negosiasi ulang terus. (Pengaman suhu). Narasi: Selama mengisi, perangkat terus memantau suhu baterai dan dapat menegosiasikan daya turun sewaktu-waktu. Pengisian yang melambat pada persen akhir adalah hasil ...",
+   "expectedFile": "footage/charger-cepat-usb-pd/bab-3.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KABEL IKUT BERBICARA — Kabel cerdas bersertifikat.",
+   "description": "Footage bab: Kabel cerdas bersertifikat. (Chip kabel e-marker). Narasi: Kabel USB-C bersertifikat membawa chip e-marker yang memberi tahu charger kemampuan dayanya sendiri. Tanpa chip itu, daya besar di atas batas aman kabel tidak a...",
+   "expectedFile": "footage/charger-cepat-usb-pd/bab-4.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Watt adalah hasil kesepakatan.",
+   "description": "Footage penutup jawaban: Charger, ponsel, dan kabel menegosiasikan daya aman melalui USB-PD. Pengaman suhu menurunkan daya otomatis demi baterai....",
+   "expectedFile": "footage/charger-cepat-usb-pd/vonis.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Colok cepat yang dinegosiasikan.",
+   "description": "Footage sesudahnya: Sepersekian detik perundingan digital sebelum puluhan watt mengalir. Mengisi cepat adalah diplomasi tegangan dan arus yang aman....",
+   "expectedFile": "footage/charger-cepat-usb-pd/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/charger-cepat-usb-pd/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

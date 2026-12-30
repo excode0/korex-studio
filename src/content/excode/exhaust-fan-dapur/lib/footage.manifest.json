@@ -1,0 +1,79 @@
+{
+ "slug": "exhaust-fan-dapur",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Asap masakanmu dihisap keluar. Exhaust fan dapur menghisap asap minyaknya mengalir keluar rumah melalui saluran ventilas...\"",
+   "expectedFile": "footage/exhaust-fan-dapur/prolog.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ASAP MASAKAN MEMBANJIRI DAPUR — Ruangan pengap kotor.",
+   "description": "Footage bab: Ruangan pengap kotor. (Udara panas berminyak). Narasi: Setiap kali memasak di dapur rumah, asap dan uap minyak panas dari wajan penggorengan memenuhi udara ruangan memasak penggunanya dengan cepat. Tanpa ventilasi u...",
+   "expectedFile": "footage/exhaust-fan-dapur/bab-1.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KIPAS MENGHISAP KELUAR KUAT — Asap masuk kisi depan.",
+   "description": "Footage bab: Asap masuk kisi depan. (Baling berputar cepat). Narasi: Baling-baling exhaust fan dapur yang berputar cepat itu menarik udara berasap masakan masuk melalui kisi-kisi depannya yang terbuka lebar. Hisapan kuat baling i...",
+   "expectedFile": "footage/exhaust-fan-dapur/bab-2.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SALURAN MENDORONG KE LUAR — Udara kotor dibuang bebas.",
+   "description": "Footage bab: Udara kotor dibuang bebas. (Ventilasi dinding rumah). Narasi: Udara berasap yang terhisap itu kemudian didorong kipas exhaust dapur melalui saluran ventilasi menembus dinding rumah penggunanya ke luar. Di luar rumah udara ...",
+   "expectedFile": "footage/exhaust-fan-dapur/bab-3.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DINDING BEBAS LAPISAN MINYAK — Kipas dijaga kebersihannya.",
+   "description": "Footage bab: Kipas dijaga kebersihannya. (Dapur tetap bersih segar). Narasi: Dengan exhaust fan yang bekerja baik dinding-dinding dan langit-langit dapur rumah penggunanya tetap bersih bebas lapisan minyak lengket yang mengendap. Kisi-ki...",
+   "expectedFile": "footage/exhaust-fan-dapur/bab-4.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Asap keluar, dapur tetap segar.",
+   "description": "Footage penutup jawaban: Kipas exhaust dapur menghisap udara berasap masakan melalui kisi-kisi depannya mendorongnya keluar rumah melalui saluran ventilasi dindingny...",
+   "expectedFile": "footage/exhaust-fan-dapur/vonis.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kipas yang mengusir asap masakanmu diam-diam.",
+   "description": "Footage sesudahnya: Setiap masakan harian di dapur rumahmu dihisap asapnya keluar oleh baling exhaust fan yang berputar di dinding atau langit-langit dapurnya. ...",
+   "expectedFile": "footage/exhaust-fan-dapur/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/exhaust-fan-dapur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "speaker-cone-mag",
+ "channel": "excode",
+ "title": "Speaker Cone Mag — Membran yang Bergetar dari Magnet",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Membran kertas menghasilkan suaramu. Voice coil bergerak dalam medan magnet menggerakkan cone kertas menghasilkan bunyi speaker.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ARUS AUDIO MENGALIR DI COIL — Bolaj balik cepat berubah.",
+   "dateLabel": "Sinyal dari amplifier",
+   "brief": "Arus listrik audio bolak-balik dari amplifier penguat mengalir melalui lilitan kawat tembaga voice coil speaker yang ringan itu. Arus yang berubah arahnya sangat cepat mengikuti gelombang suara musik aslinya itu mengalir terus-menerus di da",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MAGNET MENDORONG COIL BERGERAK — Maju mundur selaras.",
+   "dateLabel": "Interaksi medan magnet",
+   "brief": "Voice coil tergantung di dalam celah medan magnet permanen yang kuat di belakang kerucut speaker loudspeaker tersebut. Interaksi arus coil dengan medan magnet permanen itu mendorong coil maju atau mundur bergantian mengikuti arah arusnya. G",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KERUCUT MENDORONG UDARA — Gelombang bunyi lahir.",
+   "dateLabel": "Membran bergetar",
+   "brief": "Kerucut speaker yang terpasang kokoh pada voice coil bergerak maju mundur persis mengikuti gerakan coil penggeraknya itu. Setiap gerakan maju kerucut mendorong udara di depannya dan setiap gerakan mundur menariknya kembali ke belakang. Doro",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · FREKUENSI MENENTUKAN NADA — Bas treble terpisah driver.",
+   "dateLabel": "Getaran sesuai sinyal",
+   "brief": "Semakin cepat arus audio berbolak-balik, semakin cepat pula voice coil dan kerucut speaker bergetar menghasilkan nada tinggi. Driver woofer besar menangani frekuensi rendah sementara tweeter kecil menangani nada tinggi pada sistem loudspeak",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Arus berubah, magnet mendorong, kerucut bernyanyi.",
+   "dateLabel": "Elektroakustik speaker",
+   "brief": "Voice coil dalam medan magnet permanen bergerak maju mundur mengikuti arus audio bolak-balik amplifier penguatnya. Kerucut speaker yang digerakkan coil itu mendorong udara ruangan menjadi gelombang bunyi musik yang didengar pendengarnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kertas bergetar menjadi musik.",
+   "dateLabel": "Audio harian",
+   "brief": "Speaker adalah coil tembaga dalam magnet yang menggerakkan kerucut kertasnya mendorong udara menghasilkan seluruh bunyi yang kau dengar. Setiap lagu yang diputar loudspeaker adalah getaran kerucut mengikuti arus audio dari amplifier penguat",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Voice coil speaker",
+   "caption": "Kumparan kawat tembaga bergerak di celah magnet yang mengubah arus audio menjadi gerak maju mundur kerucut speakernya.",
+   "role": "GERAK COIL",
+   "wikiTitle": "Loudspeaker voice coil",
+   "sourceUrl": "https://feyonspeaker.en.made-in-china.com/product/HdznFsgJntkN/China-12-Professional-Audio-Speaker-3-Voice-Coil-Loudspeaker.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00HqZUBKyzfgbk/12-Professional-Audio-Speaker-3-Voice-Coil-Loudspeaker.webp",
+   "pageTitle": "12\" Professional Audio Speaker 3\" Voice Coil Loudspeaker - Loudspeaker and Voice Coil price",
+   "credit": "feyonspeaker.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/voice-coil-speaker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/voice-coil-speaker.webp",
+   "searchQuery": "Loudspeaker voice coil loudspeaker"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kerucut kertas speaker",
+   "caption": "Membran kerucut ringan penghasil gelombang bunyi yang digerakkan voice coil maju mundur mengikuti sinyal audionya.",
+   "role": "DORONG UDARA",
+   "wikiTitle": "Speaker cone",
+   "sourceUrl": "https://au.pinterest.com/pin/cone-speakers--6403624442545041/",
+   "imageUrl": "https://i.pinimg.com/736x/4f/cf/db/4fcfdba4b0032d313b22e2e3b766198d.jpg",
+   "pageTitle": "Cone Speakers Broberg & RidderstrÃ¥le Stereo speaker cone design, Large speaker cone design, Yellow cone speakers",
+   "credit": "au.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kerucut-kertas-speaker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kerucut-kertas-speaker.jpg",
+   "searchQuery": "Speaker cone loudspeaker"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Loudspeaker rumah dan panggung",
+   "caption": "Perangkat audio yang kerucut dan voice coilnya mengubah sinyal listrik menjadi musik yang didengar setiap hari.",
+   "role": null,
+   "wikiTitle": "Home stage loudspeakers",
+   "sourceUrl": "https://zy-export.com/products/2x15-stage-loudspeaker-rx215",
+   "imageUrl": "https://ueeshop.ly200-cdn.com/u_file/UPBG/UPBG539/2210/products/27/25f0c65f88.jpg",
+   "pageTitle": "2x15\" Stage Loudspeaker RX215",
+   "credit": "zy-export.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/loudspeaker-rumah-dan-panggung",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/loudspeaker-rumah-dan-panggung.jpg",
+   "searchQuery": "Home stage loudspeakers loudspeaker"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Medan magnet permanen speaker",
+   "caption": "Magnet ring kuat di belakang kerucut yang celah magnetnya menjadi lintasan voice coil bergerak maju mundurnya.",
+   "role": null,
+   "wikiTitle": "Permanent magnet",
+   "sourceUrl": "https://www.youtube.com/watch?v=fn17aVqyBOA",
+   "imageUrl": "https://i.ytimg.com/vi/fn17aVqyBOA/maxresdefault.jpg",
+   "pageTitle": "5965-00-892-3597 Permanent Magnet Loudspeaker - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/medan-magnet-permanen-speaker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/medan-magnet-permanen-speaker.jpg",
+   "searchQuery": "Permanent magnet loudspeaker"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "transistor-sakelar-abadi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu transistor pada dasarnya sakelar listrik kecil yang bisa menyala, mati, atau memperkuat sinyal. Pada Desember 1947 ...\"",
+   "expectedFile": "footage/transistor-sakelar-abadi/prolog.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DESEMBER 1947 — Sakelar yang bisa berpikir kolektif.",
+   "description": "Footage bab: Sakelar yang bisa berpikir kolektif. (Bell Labs). Narasi: Pada 23 Desember 1947 tim Bell Labs mendemonstrasikan transistor yang berfungsi. Ia bisa menyalakan dan mematikan arus dengan sinyal kecil, dan memperkuatnya. T...",
+   "expectedFile": "footage/transistor-sakelar-abadi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SAKELAR DAN PENGUAT — Logika dan suara lahir darinya.",
+   "description": "Footage bab: Logika dan suara lahir darinya. (Dua sihir satu alat). Narasi: Sebagai sakelar, transistor mewujudkan logika 1 dan 0 dalam komputer. Sebagai penguat, ia membesarkan sinyal radio, audio, dan sensor. Satu keluarga perangkat m...",
+   "expectedFile": "footage/transistor-sakelar-abadi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PULUHAN MILIAR DALAM SATU CHIP — Tersembunyi di perangko silikon.",
+   "description": "Footage bab: Tersembunyi di perangko silikon. (Skala nanometer). Narasi: Prosesor modern memuat puluhan miliar transistor dalam kepingan seukuran perangko. Setiap transistor kini berukuran puluhan nanometer. Kepadatan itu dicapai den...",
+   "expectedFile": "footage/transistor-sakelar-abadi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DARI RADIO KE SEMUA — Tidak ada elektronik modern tanpanya.",
+   "description": "Footage bab: Tidak ada elektronik modern tanpanya. (Perjalanan perangkat). Narasi: Radio transistor pertama membuka elektronika portabel pada 1950-an. Komputer, ponsel, dan satelit semuanya berdiri di atas sakelar yang sama. Penemuan satu ruan...",
+   "expectedFile": "footage/transistor-sakelar-abadi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sakelar terkecil, dampak terbesar.",
+   "description": "Footage penutup jawaban: Dari prototipe 1947 menjadi puluhan miliar per chip, transistor adalah sel dasar dunia digital. Tanpa sakelar mungil ini, tidak ada komputer...",
+   "expectedFile": "footage/transistor-sakelar-abadi/vonis.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Batas fisik terus dikejar.",
+   "description": "Footage sesudahnya: Ukuran transistor mendekati batas atom dan riset material baru bermunculan. Sakelar 1947 itu masih menunggu penerusnya....",
+   "expectedFile": "footage/transistor-sakelar-abadi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/transistor-sakelar-abadi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

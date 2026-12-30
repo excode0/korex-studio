@@ -1,0 +1,79 @@
+{
+ "slug": "perangkat-lunak-open-source",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kode sumbernya terbuka untuk semua. Perangkat lunak open source membiarkan siapa pun melihat, mengubah, dan membagikan k...\"",
+   "expectedFile": "footage/perangkat-lunak-open-source/prolog.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KODE TIDAK DISembunyikan — Semua boleh melihat.",
+   "description": "Footage bab: Semua boleh melihat. (Keterbukaan sumber). Narasi: Perangkat lunak open source menerbitkan kode sumbernya secara terbuka untuk dibaca siapa pun. Pengguna dapat memeriksa cara kerja programnya sendiri tanpa izin ...",
+   "expectedFile": "footage/perangkat-lunak-open-source/bab-1.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BOLEH DIUBAH DIBAGIKAN — Lebih dari sekadar gratis.",
+   "description": "Footage bab: Lebih dari sekadar gratis. (Hak lisensi). Narasi: Lisensi open source mengizinkan pengguna mengubah kode dan membagikan ulang hasilnya kepada orang lain. Kebebasan ini berbeda dari gratis harga: perangkat bebas...",
+   "expectedFile": "footage/perangkat-lunak-open-source/bab-2.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA KELUARGA LISENSI — Bebas dan copyleft.",
+   "description": "Footage bab: Bebas dan copyleft. (MIT dan GPL). Narasi: Lisensi permisif seperti MIT mengizinkan hampir semua penggunaan turunan termasuk produk tertutup. Lisensi copyleft seperti GPL mewajibkan distribusi turunan te...",
+   "expectedFile": "footage/perangkat-lunak-open-source/bab-3.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · INTERNET BERJALAN DI ATASNYA — Linux di mana-mana.",
+   "description": "Footage bab: Linux di mana-mana. (Infrastruktur terbuka). Narasi: Server web, ponsel Android, dan sebagian besar awan modern berjalan di atas Linux dan perangkat terbuka. Ribuan sukarelawan dan perusahaan raksasa sama-sama men...",
+   "expectedFile": "footage/perangkat-lunak-open-source/bab-4.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gratis harga bukan intinya.",
+   "description": "Footage penutup jawaban: Lisensi terbuka memberi hak melihat, mengubah, dan membagikan kode. MIT permisif dan GPL copyleft adalah dua jalurnya....",
+   "expectedFile": "footage/perangkat-lunak-open-source/vonis.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Internet dibangun di tempat terbuka.",
+   "description": "Footage sesudahnya: Kode yang dapat dibaca semua orang menopang layanan miliaran pengguna. Kontributor global memperbaikinya bersama setiap hari....",
+   "expectedFile": "footage/perangkat-lunak-open-source/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/perangkat-lunak-open-source/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "slug": "fotografi-malam-komputasi",
+ "channel": "excode",
+ "title": "Fotografi Malam Komputasi — Ponsel Melihat dalam Gelap",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Foto malam dari kegelapan. Ponsel menggabungkan selusin frame gelap menjadi satu foto terang dengan komputasi cahayanya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SATU FRAME TERLALU GELAP — Kecil dan haus cahaya.",
+   "dateLabel": "Keterbatasan sensor",
+   "brief": "Sensor kamera ponsel yang mungil menangkap sangat sedikit cahaya pada adegan malam yang gelap. Satu jepretan biasa hasilnya gelap, berderau, dan kabur hampir tidak dapat dikenali sama sekali. Era sebelum komputasi malam menerima hasil buruk",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BANYAK FRAME SEKALIGUS — Selusin jepretan beruntun.",
+   "dateLabel": "Burst malam",
+   "brief": "Mode malam modern menangkap rangkaian belasan frame berurutan selama beberapa detik pemotretan. Setiap frame membawa potongan informasi cahaya terbaik dari adegan gelap yang sama. Tangan yang sedikit bergoyang pun masih tertoleransi karena ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ALGORITMA MENJAHIT CAHAYA — Terbaik dari tiap frame.",
+   "dateLabel": "Penggabungan cerdas",
+   "brief": "Algoritma menyelaraskan semua frame lalu menjahit bagian terbaik tiap frame menjadi satu gambar utuh. Area terang diambil dari frame terekam terbaik dan derau direduksi gabungan multi-frame itu. Hasilnya foto malam terang dan tajam yang mus",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · GUNCANGAN MASIH MAMPUS — Tahan sedikit goyang.",
+   "dateLabel": "Batasan gerak",
+   "brief": "Penggabungan multi-frame menoleransi guncangan tangan kecil yang biasanya merusak foto malam. Gerakan subjek yang cepat tetap menjadi tantangan algoritma karena frame-frame bergeser karenanya. Diam beberapa detik tetap memberi hasil malam k",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Selusin gelap menjadi satu terang.",
+   "dateLabel": "Fotografi komputasi",
+   "brief": "Mode malam menggabungkan terbaik banyak frame menjadi satu foto akhir. Sensor kecil kalah oleh komputasi multi-frame di malam hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kegelapan kini bukan akhir foto.",
+   "dateLabel": "Kamera ponsel",
+   "brief": "Algoritma menjahit cahaya dari belasan frame gelap berurutan. Ponsel melihat jauh melampaui mata pemiliknya di malam hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rangkaian frame malam",
+   "caption": "Belasan jepretan berurutan dalam gelap yang ditangkap mode malam ponsel sebelum digabungkan.",
+   "role": "BURST GELAP",
+   "wikiTitle": "Computational photography",
+   "sourceUrl": "https://wiki2.org/en/Computational_photography",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Process_nocomparam.png",
+   "pageTitle": "Computational photography - Wikipedia Republished // WIKI 2",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rangkaian-frame-malam",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rangkaian-frame-malam.png",
+   "searchQuery": "Computational photography photography"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Algoritma penggabungan",
+   "caption": "Perangkat lunak yang menyelaraskan dan menggabungkan frame terbaik menjadi satu foto akhir.",
+   "role": "GABUNG CERDAS",
+   "wikiTitle": "Computational photography",
+   "sourceUrl": "https://letsenhance.io/blog/all/computational-photographyfrom-selfies-to-black-holes/",
+   "imageUrl": "https://letsenhance.io/blog/content/images/2021/03/image-16.png",
+   "pageTitle": "Computational Photography From Selfies to Black Holes Let's Enhance",
+   "credit": "letsenhance.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/algoritma-penggabungan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/algoritma-penggabungan.png",
+   "searchQuery": "Computational photography photography"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jalanan malam kota",
+   "caption": "Lingkungan gelap tempat mode malam ponsel paling dramatis mengalahkan keterbatasan sensor kecilnya.",
+   "role": null,
+   "wikiTitle": "Night streets",
+   "sourceUrl": "https://za.pinterest.com/pin/712202128557723653/",
+   "imageUrl": "https://i.pinimg.com/736x/9c/b7/b3/9cb7b3d60351747446899dd574de4585.jpg",
+   "pageTitle": "Por las calles de Oporto City streets photography, Night sky photography, Portrait photography poses",
+   "credit": "za.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jalanan-malam-kota",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jalanan-malam-kota.jpg",
+   "searchQuery": "Night streets photography"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Mode malam ponsel",
+   "caption": "Fitur kamera komputasi yang menangkap banyak frame dan menggabungkannya menjadi foto terang.",
+   "role": null,
+   "wikiTitle": "Night mode photography",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Night_mode_photography",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/mode-malam-ponsel",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

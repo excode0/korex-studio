@@ -1,0 +1,79 @@
+{
+ "slug": "linux-open-source-kernel",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Agustus 1991, mahasiswa Linus Torvalds mengumumkan proyek hobinya. Tiga dekade kemudian kernel yang sama menjalankan ham...\"",
+   "expectedFile": "footage/linux-open-source-kernel/prolog.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AGUSTUS 1991 SEORANG MAHASISWA — Proyek hobi yang tidak kecil akibatnya.",
+   "description": "Footage bab: Proyek hobi yang tidak kecil akibatnya. (Pengumuman Usenet). Narasi: Pada 25 Agustus 1991 Linus Torvalds mengumumkan proyek hobinya di grup diskusi comp.os.minix. Ia menulisnya sebagai sistem mirip Unix yang bebas untuk komputer ...",
+   "expectedFile": "footage/linux-open-source-kernel/bab-1.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GRATIS DAN TERBUKA GPL — Boleh pakai asal tetap terbuka.",
+   "description": "Footage bab: Boleh pakai asal tetap terbuka. (Lisensi copyleft). Narasi: Kernel Linux dirilis di bawah GNU General Public License. Siapa pun boleh memakai dan memodifikasinya selama turunannya tetap terbuka. Model itu menarik ribuan ...",
+   "expectedFile": "footage/linux-open-source-kernel/bab-2.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KERNEL BUKAN SISTEM UTUH — Ubuntu, Debian, Android.",
+   "description": "Footage bab: Ubuntu, Debian, Android. (Distribusi membungkus). Narasi: Linux pada ketat adalah kernelnya saja, bukan sistem operasi lengkapnya. Distribusi seperti Ubuntu dan Debian membungkusnya dengan aplikasi dan alat. Android me...",
+   "expectedFile": "footage/linux-open-source-kernel/bab-3.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TAK TERLIHAT, DI MANA-MANA — Mayoritas internet bersandar padanya.",
+   "description": "Footage bab: Mayoritas internet bersandar padanya. (Server sampai ponsel). Narasi: Hampir semua superkomputer, mayoritas server web, dan miliaran ponsel berjalan beragam Linux. Kebanyakan penggunanya bahkan tidak pernah tahu. Kernel hobi 1991 ...",
+   "expectedFile": "footage/linux-open-source-kernel/bab-4.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Proyek hobi yang menopang planet.",
+   "description": "Footage penutup jawaban: Kernel GPL 1991 itu kini menjalankan server, ponsel, dan superkomputer dunia. Linux membuktikan perangkat lunak terbuka dapat mengungguli ya...",
+   "expectedFile": "footage/linux-open-source-kernel/vonis.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kontribusi global tak henti.",
+   "description": "Footage sesudahnya: Ribuan pengembang perusahaan dan komunitas memperbarui kernel setiap rilis. Hobi Agustus itu kini adalah proyek kolaborasi terbesar umat man...",
+   "expectedFile": "footage/linux-open-source-kernel/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/linux-open-source-kernel/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

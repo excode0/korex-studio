@@ -1,0 +1,240 @@
+{
+ "slug": "asisten-suara-kata-bangun",
+ "title": "Kata Bangun Asisten Suara — Mendesah Mendengar Namanya Disebut",
+ "subtitle": "Microchip DSP terus mendengarkan frasa pemicu pendek secara lokal dan hanya membangunkan asisten penuh saat namanya dipanggil",
+ "subGenre": "asisten-suara",
+ "channel": "excode",
+ "region": "Ponsel pintar",
+ "yearLabel": "Wake word lokal",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan wake word on-device umum; kebijakan retensi audio berbeda per platform dan pengguna dapat meninjau rekaman tersimpan.",
+ "contentWarning": "Pembahasan privasi asisten suara umum; pengguna dapat meninjau dan menghapus riwayat audio di pengaturan akunnya.",
+ "hook": "Asisten menunggu namanya disebut. Chip hemat daya di ponselmu terus mendengarkan kata bangun tanpa merekam setiap percakapanmu.",
+ "summary": "Asisten suara tidak merekam dan mengirimkan setiap kata yang kau ucapkan ke server. Chip prosesor sinyal digital berdaya sangat rendah di ponsel terus-menerus mencocokkan audio mikrofon dengan pola frasa bangun pendek seperti Hai Siri atau OK Google secara lokal. Hanya ketika pola itu cocok, asisten penuh dibangunkan dan sisa perintahmu dikirim untuk diproses. Tanpa berkata bangun yang tepat, audio ruanganmu tetap hanya diolah chip lokal dan dibuang tanpa pernah meninggalkan ponselmu.",
+ "cast": [
+  {
+   "label": "Chip DSP kata bangun",
+   "caption": "Prosesor sinyal hemat daya yang terus mencocokkan audio dengan frasa pemicu secara lokal di ponsel.",
+   "role": "DENGAR LOKAL",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wake_word",
+   "wikiTitle": "Wake word",
+   "imageUrl": "/assets/photos/asisten-suara-kata-bangun/chip-dsp-kata-bangun.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Frasa pemicu asisten",
+   "caption": "Pola kata pendek seperti Hai Siri yang membangungkan asisten penuh setelah cocok di chip lokal.",
+   "role": "NAMA PANGGILAN",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wake_word",
+   "wikiTitle": "Wake word",
+   "imageUrl": "/assets/photos/asisten-suara-kata-bangun/frasa-pemicu-asisten.png",
+   "credit": "onlymyenglish.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Ruang bersama pengguna",
+   "caption": "Lingkungan tempat chip kata bangun terus mendengarkan frasa pemicu tanpa merekam percakapan utuh.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Living_room",
+   "wikiTitle": "Living room",
+   "imageUrl": "/assets/photos/asisten-suara-kata-bangun/ruang-bersama-pengguna.jpg",
+   "credit": "cl.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Audio perintah setelah bangun",
+   "caption": "Bagian suara sesudah frasa pemicu yang dikirim ke server setelah chip lokal mengenali namanya.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Voice_command_audio",
+   "wikiTitle": "Voice command audio",
+   "imageUrl": "/assets/photos/asisten-suara-kata-bangun/audio-perintah-setelah-bangun.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SELALU MENDENGARKAN NAMA",
+   "day": 0,
+   "dateLabel": "Chip hemat daya",
+   "headline": "Sebuah kata kunci.",
+   "lines": [
+    "Chip prosesor sinyal berdaya sangat rendah terus mendengarkan audio di sekeliling ponsel penggunanya.",
+    "Ia mencocokkan setiap potongan bunyi dengan pola frasa bangun pendek yang ditentukan saja.",
+    "Selama kata bangun belum tercocokkan, tidak ada percakapan yang diteruskan ke mana pun."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DENGAR LOKAL",
+    "FRASA PENENTU"
+   ]
+  },
+  {
+   "chapter": "BAB · HANYA COCOK YANG BANGUN",
+   "day": 30,
+   "dateLabel": "Pengenalan pola",
+   "headline": "Asisten terbangun.",
+   "lines": [
+    "Begitu pola frasa bangun cocok dikenali chip lokal, asisten suara penuh segera dibangunkan.",
+    "Perintah yang kau ucapkan sesudah frasa pemicu itulah yang kemudian dikirim untuk diproses lebih lanjut.",
+    "Tanpa kata bangun yang tepat, asisten tetap tidur dan tidak pernah bergerak sama sekali."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "COCOK LOKAL",
+    "ASISTEN BANGUN"
+   ]
+  },
+  {
+   "chapter": "BAB · AUDIO SEBELUMNYA DIBUANG",
+   "day": 60,
+   "dateLabel": "Hanya sesudah nama",
+   "headline": "Dibuang tanpa jejak.",
+   "lines": [
+    "Audio ruangan sebelum frasa bangun dikenali hanya diolah chip lokal dan langsung dibuang tanpa jejak.",
+    "Audio itu tidak disimpan dan tidak dikirim ke server mana pun selama proses pencocokan lokalnya.",
+    "Privasi percakapan keseharianmu dijaga oleh arsitektur dengar lokal yang sempit ini."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "DIBUANG LOKAL",
+    "TAK TERSIMPAN"
+   ]
+  },
+  {
+   "chapter": "BAB · NAMA LAIN SALAH DENGAAR",
+   "day": 90,
+   "dateLabel": "Pemicu palsu sesekali",
+   "headline": "Televisi bisa memanggilnya.",
+   "lines": [
+    "Kata-kata mirip frasa bangun dari televisi atau percakapan dapat sesekali memicu bangun palsu sesaat.",
+    "Asisten yang terbangun keliru itu segera kembali tidur begitu menyadari tidak ada perintah nyata.",
+    "Kejadian langka itulah yang menunjukkan sistem dengar lokalnya bekerja terus nyata."
+   ],
+   "art": "archive",
+   "highlight": [
+    "PALSU LANGKA",
+    "KEMBALI TIDUR"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Namamu adalah sakelarnya.",
+  "lines": [
+   "Chip hemat daya hanya mendengarkan frasa bangun pendek secara lokal.",
+   "Audio sebelum nama dibuang tanpa pernah meninggalkan ponsel."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi suara",
+  "highlight": [
+   "WAKE WORD"
+  ]
+ },
+ "aftermath": {
+  "headline": "Asisten yang tidur dengan sopan.",
+  "lines": [
+   "Ia menunggu dipanggil namanya sebelum mulai mendengarkan sungguhan.",
+   "Percakapanmu tetap milikmu sampai kata bangun diucapkan."
+  ],
+  "art": "archive",
+  "dateLabel": "Asisten suara",
+  "highlight": [
+   "LOKAL DULU"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Wake word",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Wake_word",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Digital signal processor",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Digital_signal_processor",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Voice assistant privacy — EFF",
+   "publisher": "Electronic Frontier Foundation",
+   "url": "https://www.eff.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SELALU MENDENGARKAN NAMA",
+   "day": 0,
+   "dateLabel": "Chip hemat daya",
+   "headline": "Sebuah kata kunci.",
+   "lines": [
+    "Chip prosesor sinyal berdaya sangat rendah terus mendengarkan audio di sekeliling ponsel penggunanya.",
+    "Ia mencocokkan setiap potongan bunyi dengan pola frasa bangun pendek yang ditentukan saja.",
+    "Selama kata bangun belum tercocokkan, tidak ada percakapan yang diteruskan ke mana pun."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DENGAR LOKAL",
+    "FRASA PENENTU"
+   ]
+  },
+  {
+   "chapter": "BAB · HANYA COCOK YANG BANGUN",
+   "day": 30,
+   "dateLabel": "Pengenalan pola",
+   "headline": "Asisten terbangun.",
+   "lines": [
+    "Begitu pola frasa bangun cocok dikenali chip lokal, asisten suara penuh segera dibangunkan.",
+    "Perintah yang kau ucapkan sesudah frasa pemicu itulah yang kemudian dikirim untuk diproses lebih lanjut.",
+    "Tanpa kata bangun yang tepat, asisten tetap tidur dan tidak pernah bergerak sama sekali."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "COCOK LOKAL",
+    "ASISTEN BANGUN"
+   ]
+  },
+  {
+   "chapter": "BAB · AUDIO SEBELUMNYA DIBUANG",
+   "day": 60,
+   "dateLabel": "Hanya sesudah nama",
+   "headline": "Dibuang tanpa jejak.",
+   "lines": [
+    "Audio ruangan sebelum frasa bangun dikenali hanya diolah chip lokal dan langsung dibuang tanpa jejak.",
+    "Audio itu tidak disimpan dan tidak dikirim ke server mana pun selama proses pencocokan lokalnya.",
+    "Privasi percakapan keseharianmu dijaga oleh arsitektur dengar lokal yang sempit ini."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "DIBUANG LOKAL",
+    "TAK TERSIMPAN"
+   ]
+  },
+  {
+   "chapter": "BAB · NAMA LAIN SALAH DENGAAR",
+   "day": 90,
+   "dateLabel": "Pemicu palsu sesekali",
+   "headline": "Televisi bisa memanggilnya.",
+   "lines": [
+    "Kata-kata mirip frasa bangun dari televisi atau percakapan dapat sesekali memicu bangun palsu sesaat.",
+    "Asisten yang terbangun keliru itu segera kembali tidur begitu menyadari tidak ada perintah nyata.",
+    "Kejadian langka itulah yang menunjukkan sistem dengar lokalnya bekerja terus nyata."
+   ],
+   "art": "archive",
+   "highlight": [
+    "PALSU LANGKA",
+    "KEMBALI TIDUR"
+   ]
+  }
+ ]
+}

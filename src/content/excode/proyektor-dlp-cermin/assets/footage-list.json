@@ -1,0 +1,220 @@
+{
+ "slug": "proyektor-dlp-cermin",
+ "channel": "excode",
+ "title": "Proyektor DLP — Jutaan Cermin Mikroskopis Berayun",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Jutaan cermin kecil membentuk gambarmu. Chip DLP mengayunkan cermin mikroskopisnya on-off ribuan kali per detik untuk layar proyektor.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JUTAAN CERMIN LEBIH KECIL DARI RAMBUT — Permukaan cermin raksasa.",
+   "dateLabel": "Chip semikonduktor DMD",
+   "brief": "Chip DLP proyektor adalah semikonduktor yang permukaannya dipenuhi jutaan cermin mikroskopis yang sangat kecil. Setiap cermin mikroskopis itu berukuran lebih kecil daripada sehelai rambut manusia yang tipis sekalipun. Permukaan chip yang ta",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BERAYUN RIBUAN KALI PER DETIK — Pantul atau buang cahaya.",
+   "dateLabel": "On-off digital",
+   "brief": "Setiap cermin mikroskopis dapat berayun miring on atau off hingga ribuan kali setiap detik mengikuti sinyal gambarnya. Posisi on memantulkan cahaya lampu proyektor ke layar, sedangkan posisi off membuangnya ke perangkap cahaya internalnya. ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · RODA WARNA MEMBERI WARNA — Bergantian sangat cepat.",
+   "dateLabel": "Segmen merah hijau biru",
+   "brief": "Proyektor DLP satu chip memakai roda warna berputar cepat yang menyisipkan warna bergantian pada cahaya lampunya. Cermin-cermin itu memantulkan warna-warna roda yang berputar itu sesuai intensitas gambar yang diperintahkan sinyalnya. Pergan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · GAMBAR RAKSASA DARI MIKROSKOPIS — Kecil dari dekat utuh jauh.",
+   "dateLabel": "Dinding jadi layar",
+   "brief": "Dari kejauhan gambar yang dipantulkan jutaan cermin mikroskopis itu tampak sebagai film raksasa yang menyatu utuh di layar. Dari dekat chip DMD-nya sendiri adalah permukaan cermin mikroskopis yang nyaris tak terbayangkan ukurannya. Skala mi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jutaan cermin berayun membentuk gambar.",
+   "dateLabel": "Teknologi proyeksi",
+   "brief": "Chip DLP berisi jutaan cermin mikroskopis yang berayun on-off ribuan kali per detik mengikuti sinyal gambar digitalnya. Roda warna cepat menyisipkan warna sehingga mata melihat gambar berwarna penuh di layar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Layar raksasa dari cermin rambut.",
+   "dateLabel": "Teater kelas",
+   "brief": "Proyektor DLP memantulkan kota cermin mikroskopis-chipnya menjadi gambar raksasa di dinding. Kedipan on-off ribuan kali per detik adalah denyut gambar yang tak terlihat mata.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip DMD DLP",
+   "caption": "Permukaan semikonduktor berisi jutaan cermin mikroskopis berayun on-off membentuk gambar digital proyektornya.",
+   "role": "JUTAAN CERMIN",
+   "wikiTitle": "Digital micromirror device",
+   "sourceUrl": "https://spectrum.ieee.org/chip-hall-of-fame-texas-instruments-digital-micromirror-device",
+   "imageUrl": "https://spectrum.ieee.org/media-library/close-up-of-microscopic-square-tiles-with-holes-in-the-center-arranged-in-a-grid-pattern.jpg?id=25583281&width=1200&height=600&coordinates=0%2C117%2C0%2C118",
+   "pageTitle": "Chip Hall of Fame: Texas Instruments Digital Micromirror Device - IEEE Spectrum",
+   "credit": "spectrum.ieee.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chip-dmd-dlp",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chip-dmd-dlp.jpg",
+   "searchQuery": "Digital micromirror device micromirror"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Cermin mikroskopis DMD",
+   "caption": "Cermin lebih kecil dari rambut manusia yang berayun ribuan kali per detik memantulkan atau membuang cahaya lampunya.",
+   "role": "AYUN ON OFF",
+   "wikiTitle": "Micromirror",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Digital_micromirror_device",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/MIT_6.777J_-_2.372J_Design_and_Fabrication_of_Microelectromechanical_Devices%2C_Spring_2007_-_Texas_Instruments_DMD_-_3501145604.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled",
+   "pageTitle": "Digital micromirror device - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cermin-mikroskopis-dmd",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cermin-mikroskopis-dmd.jpg",
+   "searchQuery": "Micromirror"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang teater dan kelas",
+   "caption": "Tempat proyektor DLP memantulkan gambar cermin mikroskopisnya raksasa ke layar dinding setiap pertunjukan.",
+   "role": null,
+   "wikiTitle": "Theater classrooms",
+   "sourceUrl": "https://in.pinterest.com/pin/movie-theater-classroom-theme-themed-classrooms-how-fun-i-know-theres-teachers-out-there-who-p--360780620120025749/",
+   "imageUrl": "https://i.pinimg.com/originals/37/16/c0/3716c01a17124a96f7cb3f62c6e5ade9.jpg",
+   "pageTitle": "Movie theater classroom theme Classroom themes, Teaching themes, Hollywood theme classroom",
+   "credit": "in.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-teater-dan-kelas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-teater-dan-kelas.jpg",
+   "searchQuery": "Theater classrooms micromirror"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Roda warna proyektor DLP",
+   "caption": "Roda warna berputar cepat yang memberi warna bergantian pada cahaya monokrom chip DLP-nya.",
+   "role": null,
+   "wikiTitle": "Color wheel",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Color_wheel",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/roda-warna-proyektor-dlp",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

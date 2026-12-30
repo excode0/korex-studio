@@ -1,0 +1,79 @@
+{
+ "slug": "firewall-penjaga-gerbang",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall. Aturannya kejam tapi aman: mulai ...\"",
+   "expectedFile": "footage/firewall-penjaga-gerbang/prolog.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PERIKSA SETIAP PAKET — Tak ada yang lewat tak diperiksa.",
+   "description": "Footage bab: Tak ada yang lewat tak diperiksa. (Di gerbang jaringan). Narasi: Setiap paket yang mencoba masuk atau keluar diperiksa firewall. Ia membaca alamat asal, tujuan, port, dan jenis protokolnya. Paket yang cocok aturan boleh jalan...",
+   "expectedFile": "footage/firewall-penjaga-gerbang/bab-1.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DEFAULT-NYA MENOLAK — Yang tak diizinkan, ditolak.",
+   "description": "Footage bab: Yang tak diizinkan, ditolak. (Default-deny). Narasi: Firewall yang aman mulai dari menolak semuanya. Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan. Keamanan dimulai dari daftar larangan total...",
+   "expectedFile": "footage/firewall-penjaga-gerbang/bab-2.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · INGAT KONEKSI SEBELUMNYA — Balasan sah boleh pulang.",
+   "description": "Footage bab: Balasan sah boleh pulang. (Stateful inspection). Narasi: Firewall stateful mengingat koneksi keluar yang kamu mulai. Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus. Konsernya yang tanpa izin akan ditol...",
+   "expectedFile": "footage/firewall-penjaga-gerbang/bab-3.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH DARI PAKET — Memeriksa isi percakapan.",
+   "description": "Footage bab: Memeriksa isi percakapan. (NGFW aplikasi). Narasi: Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya. Ia menandai perilaku mencurigakan, bukan hanya alamat dan port. Penjaga gerbang itu ki...",
+   "expectedFile": "footage/firewall-penjaga-gerbang/bab-4.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Penjaga yang kejam demi aman.",
+   "description": "Footage penutup jawaban: Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat. Firewall adalah undang-undang tertulis bagi lalu lintas jarin...",
+   "expectedFile": "footage/firewall-penjaga-gerbang/vonis.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai di host dan cloud.",
+   "description": "Footage sesudahnya: Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus. Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan....",
+   "expectedFile": "footage/firewall-penjaga-gerbang/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/firewall-penjaga-gerbang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

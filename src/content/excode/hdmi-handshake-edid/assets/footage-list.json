@@ -1,0 +1,223 @@
+{
+ "slug": "hdmi-handshake-edid",
+ "channel": "excode",
+ "title": "HDMI Handshake EDID — Layar yang Memperkenalkan Dirinya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "TV memperkenalkan dirinya ke laptopmu. Jabat tangan HDMI menukar kemampuan layar agar gambar tampil pada resolusi terbaiknya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MONITOR MEMPERKENALKAN DIRI — Daftar kemampuan.",
+   "dateLabel": "EDID dibaca sumber",
+   "brief": "Monitor mengirimkan blok data EDID melalui pin khusus kabel HDMI begitu sumber menyalakannya untuk pertama kali. Blok itu berisi daftar nama monitor, resolusi yang didukung, dan laju refresh maksimal layarnya. Laptop atau pemutar membaca ka",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · NEGOSIASI FORMAT TERBAIK — Tertinggi bersama aman.",
+   "dateLabel": "Cocokkan kemampuan",
+   "brief": "Sumber membandingkan daftar kemampuannya sendiri dengan EDID monitor untuk menemukan format tertinggi yang sama-sama didukung. Kesepakatan format itulah yang menentukan resolusi, kedalaman warna, dan laju refresh gambar akhirnya. Tanpa kese",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · HDCP MEMBERI IZIN — Sinyal diizinkan mengalir.",
+   "dateLabel": "Jabat tangan konten",
+   "brief": "Setelah format disepakati, jabat tangan HDCP menegosiasikan kunci konten antara sumber dan layar penerima. Bila kunci tidak cocok, sumber menahan sinyal video sehingga layar menampilkan kehitaman perlindungan konten. Perlindungan salin digi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HITAM SESaat ADALAH NEGOSIASI — Jabat tangan berlangsung.",
+   "dateLabel": "Layar berkedip awal",
+   "brief": "Kedipan hitam sesaat saat menyambungkan proyektor sering kali adalah proses negosiasi EDID dan HDCP yang sedang berlangsung. Layar kembali menampilkan gambar begitu kedua perangkat mencapai kesepakatan format bersama yang final. Fenomena se",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Layar memperkenalkan diri dalam data.",
+   "dateLabel": "Antarmuka tampil",
+   "brief": "EDID berisi daftar kemampuan monitor yang dibaca sumber sebelum format disepakati bersama. Jabat tangan HDCP memberi izin akhir sebelum sinyal video mengalir ke layar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kedip hitam adalah perundingan.",
+   "dateLabel": "Layar dan laptop",
+   "brief": "Detik awal colokan HDMI adalah negosiasi kemampuan antarperangkat yang tak terlihat. Gambar muncul hanya setelah kedua ujung mencapai kesepakatan digital.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Data EDID monitor",
+   "caption": "Blok identitas kemampuan layar yang dibaca sumber sebelum negosiasi format tampilan HDMI dimulai.",
+   "role": "KARTU IDENTITAS",
+   "wikiTitle": "Extended Display Identification Data",
+   "sourceUrl": "https://www.extron.com/article/uedid",
+   "imageUrl": "https://media.extron.com/public/company/img/table2.jpg",
+   "pageTitle": "Understanding EDID - Extended Display Identification Data Extron",
+   "credit": "www.extron.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/data-edid-monitor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/data-edid-monitor.jpg",
+   "searchQuery": "Extended Display Identification Data display"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jabat tangan HDCP",
+   "caption": "Negosiasi kunci konten antara sumber dan layar yang mengizinkan sinyal video akhirnya mengalir.",
+   "role": "IZIN ALIRAN",
+   "wikiTitle": "High-bandwidth Digital Content Protection",
+   "sourceUrl": "https://www.minitool.com/lib/hdcp.html",
+   "imageUrl": "https://images.minitool.com/minitool.com/images/uploads/lib/2020/06/hdcp/hdcp-1.jpg",
+   "pageTitle": "An Overview of HDCP (High-Bandwidth Digital Content Protection) - MiniTool",
+   "credit": "www.minitool.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jabat-tangan-hdcp",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jabat-tangan-hdcp.jpg",
+   "searchQuery": "High-bandwidth Digital Content Protection display"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Meja kerja dan TV ruang keluarga",
+   "caption": "Tempat laptop dan televisi saling bernegosiasi kemampuan tampilannya setiap kali kabel HDMI dicolokkan.",
+   "role": null,
+   "wikiTitle": "Desks and living rooms",
+   "sourceUrl": "https://ru.pinterest.com/pin/modern-living-room-with-white-couch-and-book-shelf--360288038957315411/",
+   "imageUrl": "https://i.pinimg.com/originals/34/33/77/343377d403cce2e3a88ad3a25da65f17.jpg",
+   "pageTitle": "Modern Living Room with White Couch and Book Shelf Home office display wall, Modern office display, Display awards in office",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/meja-kerja-dan-tv-ruang-keluarga",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/meja-kerja-dan-tv-ruang-keluarga.jpg",
+   "searchQuery": "Desks and living rooms display"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Data EDID resolusi didukung",
+   "caption": "Daftar resolusi dan laju refresh resmi sebuah monitor dalam blok EDID yang dikirimkannya.",
+   "role": null,
+   "wikiTitle": "EDID resolution list",
+   "sourceUrl": "https://electronicshelponline.blogspot.com/2014/03/how-to-download-edidthe-extended.html?m=1",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-W9zxU6NVGVh08bsSQFTetFolvxPDJCa8HsmffDTnKZ9eepbDF1OIlwb6VIcrmg9A9_Kbs4gdZAfkEry08PxIpm8s60mOg2UEYHsuGuD3YcrLqz7e7Gpiz4tz_ZurjvM_1N6Vs-0G7eE/s1600/untitled.bmp.jpg",
+   "pageTitle": "Electro help: HOW TO DOWNLOAD EDID(The Extended Display Identification Data ) / DDC(Display Data Channel) Data. LG37LC4R - LCD T",
+   "credit": "electronicshelponline.blogspot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/data-edid-resolusi-didukung",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/data-edid-resolusi-didukung.jpg",
+   "searchQuery": "EDID resolution list display"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

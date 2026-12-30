@@ -1,0 +1,79 @@
+{
+ "slug": "tetikus-nirkabel-dongle",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dongle kecil itu mendengar tetikusmu. Tetikus nirkabel mengirimkan sinyal radio 2,4 GHz yang diterima dongle USB mungiln...\"",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/prolog.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TETIKUS TANPA KABEL SAMA SEKALI — Klik melayang udara.",
+   "description": "Footage bab: Klik melayang udara. (Gerakan jadi radio). Narasi: Tetikus nirkabel tidak memiliki kabel apa pun yang menghubungkannya secara fisik ke komputer penggunanya sama sekali. Setiap gerakan optik dan kliknya diubah me...",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/bab-1.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DONGLE MUNGIL MENERIMA — Terjemah jadi kursor.",
+   "description": "Footage bab: Terjemah jadi kursor. (Penerima USB kecil). Narasi: Dongle USB yang tercolok permanen pada komputer adalah penerima radio khusus untuk tetikus nirkabel tersebut. Sinyalnya diterjemahkan dongle itu menjadi gerakan...",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/bab-2.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LATENSI NYARIS TANPA JEDA — Instan seperti berkabel.",
+   "description": "Footage bab: Instan seperti berkabel. (Radio terdedikasi). Narasi: Radio 2,4 gigahertz terdedikasi dongle itu mengirimkan paket gerakan dengan latensi hanya beberapa milidetik saja. Respons secepat itu membuat tetikus nirkabel ...",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/bab-3.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DONGLE HILANG, TETIKUS BISU — Radio tanpa penerima.",
+   "description": "Footage bab: Radio tanpa penerima. (Pasangan eksklusif). Narasi: Tetikus nirkabel dongle hanya dapat berbicara kepada dongle pasangannya yang terdaftar secara radio kepadanya. Dongle yang hilang membuat tetikus yang sehat men...",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/bab-4.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Radio mungil menggantikan kabel tetikusmu.",
+   "description": "Footage penutup jawaban: Tetikus nirkabel mengirimkan gerakan sebagai paket radio 2,4 GHz yang diterima dongle USB penerjemahnya. Latensi milidetik membuatnya terasa...",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/vonis.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dongle sebesar kuku, otak kursornya.",
+   "description": "Footage sesudahnya: Penerima mungil yang tercolok USB-lah yang mengubah radio tetikus menjadi gerakan di layarmu. Kabel yang hilang digantikan oleh gelombang ra...",
+   "expectedFile": "footage/tetikus-nirkabel-dongle/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/tetikus-nirkabel-dongle/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

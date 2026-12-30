@@ -1,0 +1,223 @@
+{
+ "slug": "cara-kerja-ac-pendingin",
+ "channel": "excode",
+ "title": "Cara Kerja AC — Panas Dipindahkan, Bukan Dihilangkan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "AC memindahkan panas keluar. Pendingin ruangan tidak menciptakan udara dingin, ia membuang kalor dari kamarmu ke luar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PANAS TAK BISA DIMUSNAHKAN — Hanya bisa dipindah.",
+   "dateLabel": "Hukum termodinamika",
+   "brief": "Udara dingin di kamar bukan hasil ciptaan dari ketiadaan oleh AC sama sekali. Yang dilakukan AC adalah mengambil kalor dari udara ruangan dan memindahkannya ke luar rumah. Karena itu unit luar AC selalu menghembuskan udara yang lebih panas ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPRESOR MEMAMPATKAN — Langkah pertama siklus.",
+   "dateLabel": "Gas panas bertekanan",
+   "brief": "Kompresor jantung sistem memampatkan refrigeran menjadi gas yang sangat panas dan bertekanan tinggi. Gas panas itu dialirkan ke kondensor di unit luar rumah pengguna AC. Di sanalah kalor pertama dibuang ke udara luar bersama kipas kondensor",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KATUP MENURUNKAN TEKANAN — Cairan jadi sangat dingin.",
+   "dateLabel": "Ekspansi dingin",
+   "brief": "Setelah kondensor, refrigeran cair bertekanan tinggi melewati katup ekspansi yang menyempit. Penyempitan itu menurunkan tekanan dan suhu refrigeran secara drastis dalam sekejap. Cairan dingin bertekanan rendah itulah yang siap menyerap kalo",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · EVAPORATOR MENYERAP KALOR — Udara sejuk lahir.",
+   "dateLabel": "Di dalam ruangan",
+   "brief": "Refrigeran dingin mengalir melalui evaporator di unit dalam sementara kipas meniup udara ruangan melintasinya. Udara ruangan kehilangan kalornya ke refrigeran dan keluar kembali sebagai udara sejuk yang menenangkan. Siklus tertutup itu beru",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kamar sejuk, luar yang menanggung panas.",
+   "dateLabel": "Termodinamika rumah",
+   "brief": "Kompresor, kondensor, katup, dan evaporator memindahkan kalor dalam satu siklus tertutup. AC pada dasarnya adalah pompa kalor yang bekerja terbalik arah rumahmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hembusan panas luar adalah bayaran dingin dalam.",
+   "dateLabel": "Pendingin ruangan",
+   "brief": "Setiap ruangan sejuk membayar kalornya ke udara luar lewat kondensor. Memahami siklus ini membuat perawatan filter terasa masuk akal.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kompresor AC",
+   "caption": "Pompa jantung siklus yang memampatkan refrigeran menjadi gas panas bertekanan tinggi.",
+   "role": "JANTUNG SIKLUS",
+   "wikiTitle": "Air conditioning",
+   "sourceUrl": "https://hunterconair.com.au/blog/air-conditioning-vs-heat-pump/",
+   "imageUrl": "https://hunterconair.com.au/wp-content/uploads/2022/03/Air-conditioning-vs-Heat-Pump-02.png",
+   "pageTitle": "Air Conditioning vs Heat Pump",
+   "credit": "hunterconair.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kompresor-ac",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kompresor-ac.png",
+   "searchQuery": "Air conditioning conditioning"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Refrigeran siklus",
+   "caption": "Cairan kerja yang bersirkulasi menyerap dan membuang kalor dari dalam ke luar ruangan.",
+   "role": "CAIRAN KERJA",
+   "wikiTitle": "Refrigerant",
+   "sourceUrl": "https://www.russettsouthwest.com/blog/r-410a-refrigerant-phaseout-what-you-need-to-know/",
+   "imageUrl": "https://www.russettsouthwest.com/wp-content/uploads/2024/11/Checking-refrigerant-in-an-HVAC-unit.jpg",
+   "pageTitle": "R-410A Refrigerant Phaseout: What You Need To Know Russett Southwest Â®",
+   "credit": "www.russettsouthwest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/refrigeran-siklus",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/refrigeran-siklus.jpg",
+   "searchQuery": "Refrigerant conditioning"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruangan rumah",
+   "caption": "Ruang dalam yang kalornya diserap evaporator dan dipindahkan keluar lewat kondensor.",
+   "role": null,
+   "wikiTitle": "Indoor space",
+   "sourceUrl": "https://ru.pinterest.com/pin/acoustic-walls--520588038179149979/",
+   "imageUrl": "https://i.pinimg.com/originals/f8/65/42/f8654220933b54833db092537de368fa.jpg",
+   "pageTitle": "Acoustic Walls Contemporary patio design, How to create a cozy indoor space, Indoor garden decor ideas",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruangan-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruangan-rumah.jpg",
+   "searchQuery": "Indoor space conditioning"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Unit luar kondensor",
+   "caption": "Bagian AC luar yang membuang kalor ruangan ke udara luar dengan kipasnya.",
+   "role": null,
+   "wikiTitle": "Outdoor unit",
+   "sourceUrl": "https://www.princetonfuel.com/blog/can-you-replace-just-the-outside-ac-unit/",
+   "imageUrl": "https://www.princetonfuel.com/wp-content/uploads/2021/08/image-of-an-outdoor-condenser-for-an-air-conditioning-unit.jpg",
+   "pageTitle": "Can You Replace Just The Outside A/C Unit? - PFO Heating & Air Conditioning",
+   "credit": "www.princetonfuel.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/unit-luar-kondensor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/unit-luar-kondensor.jpg",
+   "searchQuery": "Outdoor unit conditioning"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

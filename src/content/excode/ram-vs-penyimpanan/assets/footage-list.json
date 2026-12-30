@@ -1,0 +1,229 @@
+{
+ "slug": "ram-vs-penyimpanan",
+ "channel": "excode",
+ "title": "RAM vs Penyimpanan — Meja Kerja vs Gudang Arsip",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "RAM itu meja kerja: begitu listrik mati, mejanya kosong. Penyimpanan adalah gudangnya: lebih lambat dijangkau, tapi file dan foto berhargamu aman menginap bertahun-tahun. Keduanya memori, kenapa mereka begitu berbeda?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MEJA YANG KOSONG SAAT LAMPU MATI — RAM tidak menyimpan apa pun.",
+   "dateLabel": "Volatile",
+   "brief": "RAM menyimpan program dan data yang sedang bekerja. Begitu komputer mati, seluruh isi RAM lenyap seketika. Itulah sebabnya pekerjaan yang belum disimpan bisa hilang saat listrik padam.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GUDANG YANG SABAR — File menginap bertahun-tahun.",
+   "dateLabel": "Non-volatil",
+   "brief": "SSD dan HDD menyimpan file tanpa membutuhkan daya. Foto, dokumen, dan sistem operasi tinggal di sana dengan aman. Harganya: jauh lebih lambat dijangkau daripada RAM.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · CPU HANYA BEKERJA DI MEJA — RAM adalah lantai kerjanya.",
+   "dateLabel": "Dimuat dulu baru jalan",
+   "brief": "CPU tidak menjalankan program langsung dari penyimpanan. Sistem operasi memuatnya ke RAM terlebih dahulu. RAM penuh membuat komputer mulai menukar data ke penyimpanan — terasa melambat.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH BANYAK MEJA, LEBIH LAPANG — Terasa di multitasking.",
+   "dateLabel": "Kapasitas RAM",
+   "brief": "RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret. Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat. Dua angka itu menjawab dua pertanyaan berbeda.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Meja untuk bekerja, gudang untuk menyimpan.",
+   "dateLabel": "Memori Komputer",
+   "brief": "RAM volatile dan kilat, penyimpanan permanen dan lambat. Komputer membutuhkan keduanya persis karena mereka berbeda.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hibrida makin canggih.",
+   "dateLabel": "Teknologi Memori",
+   "brief": "NVMe dan RAM generasi baru mempersempit jurang kecepatan keduanya. Meja dan gudang kini dihubungkan jalan tol serat optik digital.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "RAM",
+   "caption": "Meja kerja volatil tempat program berjalan saat ini juga.",
+   "role": "CEPAT · VOLATIL",
+   "wikiTitle": "Random-access memory",
+   "sourceUrl": "https://www.learncomputerscienceonline.com/random-access-memory/",
+   "imageUrl": "https://www.learncomputerscienceonline.com/wp-content/uploads/2020/05/Computer-Memory-Hierarchy.jpg",
+   "pageTitle": "Random Access Memory What Is RAM ? Explained RAM Types",
+   "credit": "www.learncomputerscienceonline.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ram.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Swissbit_2GB_PC2-5300U-555.jpg?width=1400",
+   "existingFile": "photos/ram.jpg",
+   "sizeBytes": 413059,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ram.jpg",
+   "searchQuery": "Random-access memory memory"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Memory paging",
+   "caption": "Mekanisme sistem operasi menukar data antara RAM dan penyimpanan saat RAM penuh.",
+   "role": "SWAPPING",
+   "wikiTitle": "Memory paging",
+   "sourceUrl": "https://www.tutorialspoint.com/operating_system/os_virtual_memory.htm",
+   "imageUrl": "https://www.tutorialspoint.com/operating_system/images/paging_example.jpg",
+   "pageTitle": "Operating System - Virtual Memory",
+   "credit": "www.tutorialspoint.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/memory-paging",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/memory-paging.jpg",
+   "searchQuery": "Memory paging memory"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Slot DIMM motherboard",
+   "caption": "Tempat modul RAM terpasang di dekat prosesor.",
+   "role": null,
+   "wikiTitle": "Random-access memory",
+   "sourceUrl": "https://www.testingdocs.com/random-access-memory/",
+   "imageUrl": "https://www.testingdocs.com/wp-content/uploads/Random-Access-Memory.png",
+   "pageTitle": "Random Access Memory (RAM)Â TestingDocs",
+   "credit": "www.testingdocs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/slot-dimm-motherboard.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Swissbit_2GB_PC2-5300U-555.jpg?width=1400",
+   "existingFile": "photos/slot-dimm-motherboard.jpg",
+   "sizeBytes": 413059,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/slot-dimm-motherboard.png",
+   "searchQuery": "Random-access memory memory"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Hilang saat mati daya",
+   "caption": "Sifat volatil RAM yang mengosongkan isinya seketika listrik padam.",
+   "role": null,
+   "wikiTitle": "Random-access memory",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg",
+   "pageTitle": "File:Swissbit 2GB PC2-5300U-555.jpg",
+   "credit": "An-d",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/hilang-saat-mati-daya.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Swissbit_2GB_PC2-5300U-555.jpg?width=1400",
+   "existingFile": "photos/hilang-saat-mati-daya.jpg",
+   "sizeBytes": 413059
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

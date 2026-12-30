@@ -1,0 +1,79 @@
+{
+ "slug": "fiber-optik-cahaya-data",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Internet antarbenua-mu tidak merambat sebagai listrik, melainkan sebagai kedipan cahaya dalam serat kaca setipis rambut....\"",
+   "expectedFile": "footage/fiber-optik-cahaya-data/prolog.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · CAHAYA DALAM KACA — Sekali masuk, terus memantul.",
+   "description": "Footage bab: Sekali masuk, terus memantul. (Pantulan dalam total). Narasi: Pulsa cahaya ditembakkan ke inti serat kaca setipis rambut. Karena indeks bias inti lebih tinggi, cahaya memantul total di batasnya. Ia berkelok ribuan kilomete...",
+   "expectedFile": "footage/fiber-optik-cahaya-data/bab-1.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEBIH DARI SEHELAI RAMBUT — WDM membagi warna.",
+   "description": "Footage bab: WDM membagi warna. (Banyak kanal cahaya). Narasi: Sistem modern mengirim banyak panjang gelombang cahaya sekaligus dalam satu serat. Teknik ini disebut wavelength division multiplexing (WDM). Satu helai kaca se...",
+   "expectedFile": "footage/fiber-optik-cahaya-data/bab-2.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 1988 MENYEBERANGI ATLANTIK — Serat bawah laut masif.",
+   "description": "Footage bab: Serat bawah laut masif. (TAT-8 pertama). Narasi: Kabel TAT-8 mulai beroperasi 1988, kabel serat transatlantik pertama. Ia menggantikan kabel tembaga koaksial yang jauh lebih lambat dan tipis kapasitasnya. Inte...",
+   "expectedFile": "footage/fiber-optik-cahaya-data/bab-3.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TAHAN INTERFERENSI — Kebal derau elektromagnetik.",
+   "description": "Footage bab: Kebal derau elektromagnetik. (Bukan listrik). Narasi: Karena pembawanya cahaya, bukan arus listrik, serat kebal interferensi elektromagnetik. Sinyalnya dapat menempuh jarak jauh dengan penguat optik di tengah jalan...",
+   "expectedFile": "footage/fiber-optik-cahaya-data/bab-4.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet adalah cahaya yang terperangkap.",
+   "description": "Footage penutup jawaban: Pantulan dalam total menjaga pulsa laser di dalam serat kaca melintasi samudra. Takdir data globalmu adalah berkelok sebagai cahaya dalam ge...",
+   "expectedFile": "footage/fiber-optik-cahaya-data/vonis.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terabit menjadi norma.",
+   "description": "Footage sesudahnya: Kabel modern membawa puluhan terabit per detik melalui banyak pasangan serat. Serat setipis rambut itu kini menanggung peradaban digital....",
+   "expectedFile": "footage/fiber-optik-cahaya-data/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/fiber-optik-cahaya-data/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "edge-computing",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Komputer di dekatmu bekerja. Edge computing memindahkan sebagian kerja aplikasi ke server yang dekat dengan penggunamu di mana pun.",
+ "hookHeadline": "Komputer di dekatmu bekerja",
+ "statusNote": "Penjelasan arsitektur edge modern; batas dengan CDN bersifat praktis dan sering tumpang tindih pada penyedia yang sama.",
+ "summary": "Edge computing menjalankan kode dan data sedekat mungkin dengan pengguna akhir, pada jaringan tepi (edge) ratusan titik di seluruh dunia, alih-alih memusatkannya di satu pusat data jauh. Fungsi tepi seperti personalisasi halaman, autentikasi cepat, dan pemrosesan API ringan berjalan di server terdekat sehingga latensinya turun drastis dibanding perjalanan ke benua lain. Beda dengan CDN yang meng-cache konten statis, edge mengeksekusi kode dinamis sesuai permintaan setiap pengguna.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · JAUH ITU LAMBAT",
+   "dateLabel": "Masalah jarak",
+   "headline": "Cahaya pun butuh waktu.",
+   "art": "archive",
+   "highlight": [
+    "JARAK MAKAN WAKTU",
+    "LATENSI"
+   ],
+   "lines": [
+    "Permintaan ke pusat data di benua lain menempuh perjalanan bolak-balik yang memakan waktu terasa.",
+    "Untuk aplikasi interaktif, jeda jarak itu berubah menjadi halaman yang lambat merespons.",
+    "Edge computing lahir dari fisika sederhana: lebih dekat berarti lebih cepat."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · RATUSAN TITIK TEpi",
+   "dateLabel": "Jaringan global",
+   "headline": "Dekat hampir di mana saja.",
+   "art": "evidence",
+   "highlight": [
+    "RATUSAN KOTA",
+    "RUTE TERDEKAT"
+   ],
+   "lines": [
+    "Penyedia awan kini menjalankan fungsi di ratusan kota di seluruh dunia sekaligus.",
+    "Permintaan pengguna dirutekan otomatis ke titik tepi terdekat yang tersedia.",
+    "Kode yang sama dapat berjalan di semua titik tanpa memikirkan lokasi pusat."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · BEDA DENGAN CDN",
+   "dateLabel": "Eksekusi vs cache",
+   "headline": "Dinamis, bukan sekadar salinan.",
+   "art": "archive",
+   "highlight": [
+    "CDN CACHE",
+    "EDGE EKSEKUSI"
+   ],
+   "lines": [
+    "CDN menyimpan salinan konten statis agar gambar dan video cepat tiba dari tepi.",
+    "Edge mengeksekusi kode dinamis per pengguna: personalisasi, autentikasi, dan logika API ringan.",
+    "Batas keduanya kabur pada penyedia modern, tetapi ide dasarnya berbeda."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · RINGAN DI TEPI, BERAT DI PUSAT",
+   "dateLabel": "Pembagian kerja",
+   "headline": "Arsitektur hibrida.",
+   "art": "archive",
+   "highlight": [
+    "RINGAN KE TEPI",
+    "BERAT KE PUSAT"
+   ],
+   "lines": [
+    "Tugas ringan dan sensitif latensi tinggal di tepi dekat pengguna.",
+    "Basis data besar dan komputasi berat tetap berada di pusat data utama.",
+    "Kombinasi keduanya adalah pola dominan layanan web modern hingga 2026."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Dekat adalah fitur arsitektur.",
+  "lines": [
+   "Edge memindahkan kode ke arah pengguna, bukan menunggu pengguna datang.",
+   "CDN meng-cache benda mati; edge menjalankan logika hidup."
+  ],
+  "art": "archive",
+  "dateLabel": "Awan modern",
+  "highlight": [
+   "EDGE",
+   "CDN"
+  ]
+ },
+ "aftermath": {
+  "headline": "Pusatnya kini di mana-mana.",
+  "lines": [
+   "Ratusan titik tepi membuat jawaban terasa lokal di setiap kota.",
+   "Fisika cahaya tetap menjadi batas akhir kecepatan."
+  ],
+  "art": "archive",
+  "dateLabel": "Internet global",
+  "highlight": [
+   "TERSERBAR"
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "bor-listrik-torsi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bor menyesuaikan kekuatannya sendiri. Kopling torsi bor listrik mencegah sekrup rusak saat batas pengencangannya tercapa...\"",
+   "expectedFile": "footage/bor-listrik-torsi/prolog.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MOTOR BERPUTAR BURU-BURU — Torsi masih kecil.",
+   "description": "Footage bab: Torsi masih kecil. (Kecepatan tinggi kosong). Narasi: Motor listrik kecil di dalam bor berputar sangat cepat ribuan putaran per menit saat tombol ditekan. Putaran motor mentah yang cepat itu torsinya masih kecil da...",
+   "expectedFile": "footage/bor-listrik-torsi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GIRBOKS MENUKAR KECEPATAN — Pelan tapi kuat.",
+   "description": "Footage bab: Pelan tapi kuat. (Planet reduksi). Narasi: Girboks planet di dalam badan bor mereduksi putaran motor tinggi itu menjadi putaran mata bor yang jauh lebih lambat. Penurunan kecepatan itu secara timbal bali...",
+   "expectedFile": "footage/bor-listrik-torsi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KOPLING BERSELIP AMAN — Sekrup tak rusak kepala.",
+   "description": "Footage bab: Sekrup tak rusak kepala. (Batas angka torsi). Narasi: Cincin angka torsi yang dipilih pengguna mengatur kapan kopling pembatas di poros bor akan mulai berselip. Begitu torsi mencapai angka pilihan itu, kopling bers...",
+   "expectedFile": "footage/bor-listrik-torsi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DARI PLASTIK SAMPAI LOGAM — Satu bor semua bahan.",
+   "description": "Footage bab: Satu bor semua bahan. (Rentang aplikasi). Narasi: Pengaturan torsi rendah melindungi sekrup plastik dan kayu lunak dari kerusakan pengencangan berlebih. Pengaturan torsi tinggi pada bor yang sama cukup kuat men...",
+   "expectedFile": "footage/bor-listrik-torsi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kecepatan ditukar menjadi kekuatan.",
+   "description": "Footage penutup jawaban: Girboks planet mengubah putaran motor tinggi menjadi torsi besar mata bor yang lambat dan kuat. Kopling berselip di angka pilihan mencegah s...",
+   "expectedFile": "footage/bor-listrik-torsi/vonis.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bor yang tahu kapan harus berhenti mengencang.",
+   "description": "Footage sesudahnya: Cincin torsi bor adalah pengatur kekuatan yang disesuaikan bahan pekerjaannya. Motor cepat dan girboksnya adalah resep kekuatan genggam mode...",
+   "expectedFile": "footage/bor-listrik-torsi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/bor-listrik-torsi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

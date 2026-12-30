@@ -1,0 +1,241 @@
+{
+ "slug": "vpn-terowongan-privasi",
+ "title": "VPN — Terowongan Terenkripsi di Internet Terbuka",
+ "subtitle": "Lalu lintas dibungkus dan dilempar ke server VPN, bukan langsung ke tujuan",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Tunnel Internet",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Sifat pemindahan kepercayaan VPN adalah fakta arsitektur yangmapan; kualitas enkripsi dan kebijakan log bervariasi antarpenyedia VPN.",
+ "contentWarning": "Konten edukasi privasi jaringan. VPN dijelaskan sebagai alat privasi sah, bukan alat menyembunyikan pelanggaran hukum.",
+ "hook": "VPN bekerja seperti terowongan tertutup yang menggali menembus internet publik. Lalu lintasmu dibungkus enkripsi, dilempar ke server VPN, dan baru dari sanalah ia muncul seolah-olah berangkat dari kota server itu. Penyedia WiFi dan ISP hanya melihat terowongannya, bukan isinya.",
+ "summary": "Virtual Private Network membuat jaringan privat virtual di atas infrastruktur publik: perangkat mengenkripsi lalu lintas dan mengirimkannya melalui tunnel ke server VPN, yang kemudian meneruskannya ke tujuan dengan alamat IP server itu. Akibatnya penyedia jaringan lokal tidak dapat membaca isi dan tujuan langsungmu, meskipun penyedia VPN itu sendiri dapat melihatnya — VPN memindahkan kepercayaan, bukan menghapusnya.",
+ "cast": [
+  {
+   "label": "Tunnel VPN",
+   "caption": "Saluran terenkripsi antara perangkatmu dan server VPN di atas internet publik.",
+   "role": "TEROWONGAN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "wikiTitle": "Virtual private network",
+   "imageUrl": "/assets/photos/vpn-terowongan-privasi/tunnel-vpn.png",
+   "credit": "www.engineeringa2z.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Server VPN",
+   "caption": "Perantara yang menerima lalu lintas terenkripsi dan meneruskannya ke tujuan.",
+   "role": "IP SERVER",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "wikiTitle": "Virtual private network",
+   "imageUrl": "/assets/photos/vpn-terowongan-privasi/server-vpn.png",
+   "credit": "letstechiteasy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Internet publik",
+   "caption": "Medan terbuka tempat terowongan VPN menggali jalur privatnya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "wikiTitle": "Virtual private network",
+   "imageUrl": "/assets/photos/vpn-terowongan-privasi/internet-publik.png",
+   "credit": "ipwithease.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "IP publik berubah",
+   "caption": "Alamat IP yang terlihat situs tujuan adalah milik server VPN, bukan milikmu.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "wikiTitle": "Virtual private network",
+   "imageUrl": "/assets/photos/vpn-terowongan-privasi/ip-publik-berubah.jpg",
+   "credit": "www.my-private-network.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · DIBUNGKUS DULU BARU DIKIRIM",
+   "day": 0,
+   "dateLabel": "Enkripsi tunnel",
+   "headline": "Isi tak terbaca di jalan.",
+   "lines": [
+    "Perangkatmu mengenkripsi seluruh lalu lintas sebelum masuk internet publik.",
+    "Paket terenkripsi itu hanya bermakna bagi server VPN di ujung terowongannya.",
+    "Pengintip di jaringan lokal hanya melihat amplop tertutup rapat."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TERENKRIPSI",
+    "AMPLOP"
+   ]
+  },
+  {
+   "chapter": "BAB · MUNCUL DARI KOTA LAIN",
+   "day": 30,
+   "dateLabel": "IP server VPN",
+   "headline": "Alamat siluman geografis.",
+   "lines": [
+    "Dari server VPN, lalu lintasmu diteruskan ke situs tujuan.",
+    "Situs itu melihat alamat IP server VPN, bukan alamat rumahmu.",
+    "Kamu tampak berangkat dari kota tempat server itu berada."
+   ],
+   "art": "archive",
+   "highlight": [
+    "IP SERVER",
+    "LOKASI SEMU"
+   ]
+  },
+  {
+   "chapter": "BAB · KEPERCAYAAN BERPINDAH",
+   "day": 60,
+   "dateLabel": "VPN melihatmu",
+   "headline": "Bukan anonim mutlak.",
+   "lines": [
+    "Penyedia VPN berada di posisi melihat lalu lintas yang keluar darimu.",
+    "VPN memindahkan titik percaya dari ISP ke penyedia VPN, tidak menghapusnya.",
+    "Memilih VPN adalah memilih siapa yang kamu percayai."
+   ],
+   "art": "street",
+   "highlight": [
+    "PINDAH PERCAYA",
+    "BUKAN ANONIM PENUH"
+   ]
+  },
+  {
+   "chapter": "BAB · BUKAN PERISAI SEGALANYA",
+   "day": 90,
+   "dateLabel": "Batas VPN",
+   "headline": "Cookie dan akun tetap mengenalimu.",
+   "lines": [
+    "Situs tetap dapat mengenalimu dari cookie, login, dan sidik browser.",
+    "VPN tidak menyembunyikan siapa dirimu dari layanan yang kamu masuki sendiri.",
+    "Terowongannya melindungi jalan, bukan identitas di ujung jalan."
+   ],
+   "art": "archive",
+   "highlight": [
+    "COOKIE",
+    "LOGIN"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Terowongan, bukan jubah gaib.",
+  "lines": [
+   "VPN mengenkripsi jalanmu dan memindahkan titik percayamu ke penyedia VPN.",
+   "Ia melindungi perjalanan — bukan menyamarkan siapa yang tiba."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi Jaringan",
+  "highlight": [
+   "TUNNEL",
+   "IP SERVER"
+  ]
+ },
+ "aftermath": {
+  "headline": "Protokol makin cepat.",
+  "lines": [
+   "WireGuard dan protokol modern memangkas overhead terowongan lama.",
+   "Terowongan privat itu kini lebih ringan dari sebelumnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Protokol VPN",
+  "highlight": [
+   "WIREGUARD"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Virtual private network",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Virtual_private_network",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "VPN explained — EFF",
+   "publisher": "Electronic Frontier Foundation",
+   "url": "https://www.eff.org/",
+   "kind": "resmi"
+  },
+  {
+   "label": "WireGuard",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/WireGuard",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · DIBUNGKUS DULU BARU DIKIRIM",
+   "day": 0,
+   "dateLabel": "Enkripsi tunnel",
+   "headline": "Isi tak terbaca di jalan.",
+   "lines": [
+    "Perangkatmu mengenkripsi seluruh lalu lintas sebelum masuk internet publik.",
+    "Paket terenkripsi itu hanya bermakna bagi server VPN di ujung terowongannya.",
+    "Pengintip di jaringan lokal hanya melihat amplop tertutup rapat."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TERENKRIPSI",
+    "AMPLOP"
+   ]
+  },
+  {
+   "chapter": "BAB · MUNCUL DARI KOTA LAIN",
+   "day": 30,
+   "dateLabel": "IP server VPN",
+   "headline": "Alamat siluman geografis.",
+   "lines": [
+    "Dari server VPN, lalu lintasmu diteruskan ke situs tujuan.",
+    "Situs itu melihat alamat IP server VPN, bukan alamat rumahmu.",
+    "Kamu tampak berangkat dari kota tempat server itu berada."
+   ],
+   "art": "archive",
+   "highlight": [
+    "IP SERVER",
+    "LOKASI SEMU"
+   ]
+  },
+  {
+   "chapter": "BAB · KEPERCAYAAN BERPINDAH",
+   "day": 60,
+   "dateLabel": "VPN melihatmu",
+   "headline": "Bukan anonim mutlak.",
+   "lines": [
+    "Penyedia VPN berada di posisi melihat lalu lintas yang keluar darimu.",
+    "VPN memindahkan titik percaya dari ISP ke penyedia VPN, tidak menghapusnya.",
+    "Memilih VPN adalah memilih siapa yang kamu percayai."
+   ],
+   "art": "street",
+   "highlight": [
+    "PINDAH PERCAYA",
+    "BUKAN ANONIM PENUH"
+   ]
+  },
+  {
+   "chapter": "BAB · BUKAN PERISAI SEGALANYA",
+   "day": 90,
+   "dateLabel": "Batas VPN",
+   "headline": "Cookie dan akun tetap mengenalimu.",
+   "lines": [
+    "Situs tetap dapat mengenalimu dari cookie, login, dan sidik browser.",
+    "VPN tidak menyembunyikan siapa dirimu dari layanan yang kamu masuki sendiri.",
+    "Terowongannya melindungi jalan, bukan identitas di ujung jalan."
+   ],
+   "art": "archive",
+   "highlight": [
+    "COOKIE",
+    "LOGIN"
+   ]
+  }
+ ]
+}

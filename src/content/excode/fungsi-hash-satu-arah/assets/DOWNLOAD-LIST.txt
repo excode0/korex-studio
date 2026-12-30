@@ -1,0 +1,59 @@
+DOWNLOAD LIST — fungsi-hash-satu-arah (channel excode)
+Judul: Fungsi Hash — Sidik Jari Digital Satu Arah
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): SHA-2, Avalanche effect, Cryptographic hash function, Fungsi Hash
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Fungsi hash adalah mesin yang mengubah apa pun — dari satu huruf sampai novel — menjadi sidik jari huruf-acak sepanjang tetap. Ubah satu bit
+     Isi narasi:  Fungsi Hash — Sidik Jari Digital Satu Arah
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Novel dan huruf sama panjang.
+     Isi narasi:  Masukkan satu karakter atau seluruh novel ke SHA-256. Keluaran keduanya tetap 256 bit — tepatnya 64 karakter heksadesimal. Sidik jari digital itu ukurannya tida
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Efek salju kriptografis.
+     Isi narasi:  Ubah satu huruf pada data dan sidik jarinya berubah hampir seluruhnya. Tidak ada jejak kemiripan yang tersisa untuk ditebak. Karakteristik inilah yang membuat h
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Sidik jari tanpa jari.
+     Isi narasi:  Menghitung hash dari data adalah operasi cepat. Mencari data asal dari hash-nya adalah pekerjaan komputasi raksasa. Asimetri itulah inti keamanan yang dibangun 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Di balik layar verifikasi.
+     Isi narasi:  Pengunduhan memeriksa hash untuk memastikan file utuh dan asli. Sistem menyimpan hash kata sandi, bukan kata sandi itu sendiri. Blockchain merantai blok-bloknya
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sidik jari yang tidak bisa dibuat jarinya.
+     Isi narasi:  Hash mengubah apa pun menjadi sidik tetap 256 bit yang sensitif total dan satu arah. Integritas digital modern bertumpu pada ketidakmampuan mesin untuk mundur.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Algoritma lama diteliti terus.
+     Isi narasi:  SHA-1 yang lebih tua perlahan ditinggalkan karena kelemahannya ditemukan. Sidik jari digital pun punya masa pensiun.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

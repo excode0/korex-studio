@@ -1,0 +1,258 @@
+{
+ "slug": "token-llm-kara-chatgpt",
+ "title": "Token — Cara ChatGPT Memotong Kata",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3312,
+ "totalSeconds": 110.4,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Transformer 2017",
+   "headline": "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai kata utuh.",
+   "lines": [
+    "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai kata utuh. Ia dipotong menjadi token — kepingan kata, suku kata, bahkan potongan huruf. Model besar seperti GPT lalu menebak token berikutnya satu per satu, jutaan kali, sampai kalimatmu selesai dari tebakan beruntun itu."
+   ],
+   "audioSec": 19.313,
+   "startFrame": 0,
+   "durationFrames": 579,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai"
+    },
+    {
+     "index": 1,
+     "text": "kata utuh. Ia dipotong menjadi token — kepingan kata,"
+    },
+    {
+     "index": 2,
+     "text": "suku kata, bahkan potongan huruf. Model besar"
+    },
+    {
+     "index": 3,
+     "text": "seperti GPT lalu menebak token berikutnya satu per satu,"
+    },
+    {
+     "index": 4,
+     "text": "jutaan kali, sampai kalimatmu selesai dari tebakan beruntun itu."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · KATAMU DIPOTONG-POTONG",
+   "day": 0,
+   "dateLabel": "Token subword",
+   "headline": "Keping, bukan kata.",
+   "lines": [
+    "Teks masuk dipotong tokenizer menjadi kepingan-kepingan token.",
+    "Kata populer sering satu token; kata asing terbelah lebih kecil.",
+    "Model tidak pernah melihat huruf-hurufmu secara utuh sejak titik ini."
+   ],
+   "audioSec": 13.369,
+   "startFrame": 579,
+   "durationFrames": 401,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Teks masuk dipotong tokenizer menjadi kepingan-kepingan token."
+    },
+    {
+     "index": 1,
+     "text": "Kata populer sering satu token; kata asing terbelah lebih kecil."
+    },
+    {
+     "index": 2,
+     "text": "Model tidak pernah melihat huruf-hurufmu secara utuh sejak titik ini."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · TRANSFORMER MEMBACA SEKALIAN",
+   "day": 30,
+   "dateLabel": "Attention 2017",
+   "headline": "Seluruh konteks sekaligus.",
+   "lines": [
+    "Arsitektur transformer membaca semua token dalam konteks sekaligus lewat attention.",
+    "Setiap token menimbang relevansi token-token lain di sekitarnya.",
+    "Makalah 2017 ‘Attention Is All You Need’ meletakkan fondasinya."
+   ],
+   "audioSec": 14.734,
+   "startFrame": 980,
+   "durationFrames": 442,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Arsitektur transformer membaca semua token dalam konteks sekaligus lewat attention."
+    },
+    {
+     "index": 1,
+     "text": "Setiap token menimbang relevansi token-token lain di sekitarnya."
+    },
+    {
+     "index": 2,
+     "text": "Makalah 2017 ‘Attention Is All You Need’ meletakkan fondasinya."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · MENEBak SATU DEMI SATU",
+   "day": 60,
+   "dateLabel": "Autoregresif",
+   "headline": "Satu token, hasilkan berikutnya.",
+   "lines": [
+    "Model memprediksi probabilitas token berikutnya dari konteks sejauh ini.",
+    "Token terpilih ditambahkan, lalu proses diulang dari awal dengan token baru itu.",
+    "Kalimat panjang adalah ribuan tebakan beruntun yang saling mengunci."
+   ],
+   "audioSec": 14.734,
+   "startFrame": 1422,
+   "durationFrames": 442,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Model memprediksi probabilitas token berikutnya dari konteks sejauh ini."
+    },
+    {
+     "index": 1,
+     "text": "Token terpilih ditambahkan, lalu proses diulang dari awal dengan token baru itu."
+    },
+    {
+     "index": 2,
+     "text": "Kalimat panjang adalah ribuan tebakan beruntun yang saling mengunci."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · JENDELA ITU TERBATAS",
+   "day": 90,
+   "dateLabel": "Context window",
+   "headline": "Memori percakapan dibatasi token.",
+   "lines": [
+    "Model hanya dapat membaca sejumlah token dalam satu jendela konteks.",
+    "Percakapan panjang akhirnya memaksa potongan awal terbuang atau diringkas.",
+    "Keterbatasan jumlah token adalah batas keras fisiknya."
+   ],
+   "audioSec": 13.71,
+   "startFrame": 1864,
+   "durationFrames": 411,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Model hanya dapat membaca sejumlah token dalam satu jendela konteks."
+    },
+    {
+     "index": 1,
+     "text": "Percakapan panjang akhirnya memaksa potongan awal terbuang atau diringkas."
+    },
+    {
+     "index": 2,
+     "text": "Keterbatasan jumlah token adalah batas keras fisiknya."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Model Bahasa",
+   "headline": "Bahasa diubah jadi kepingan tebakan.",
+   "lines": [
+    "Tokenizer memotong teks menjadi token; transformer membaca konteksnya; model menebak berikutnya berulang.",
+    "ChatGPT berbicara dengan aritmetika probabilitas, token demi token."
+   ],
+   "audioSec": 13.228,
+   "startFrame": 2275,
+   "durationFrames": 397,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Tokenizer memotong teks menjadi token; transformer membaca konteksnya; model menebak berikutnya berulang."
+    },
+    {
+     "index": 1,
+     "text": "ChatGPT berbicara dengan aritmetika probabilitas, token demi token."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "AI Modern",
+   "headline": "Anggaran token menentukan harga.",
+   "lines": [
+    "Biaya dan batas model modern kini dihitung per token.",
+    "Kepingan kecil 2017 itu kini adalah satuan ekonomi AI."
+   ],
+   "audioSec": 8.132,
+   "startFrame": 2672,
+   "durationFrames": 244,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Biaya dan batas model modern kini dihitung per token."
+    },
+    {
+     "index": 1,
+     "text": "Kepingan kecil 2017 itu kini adalah satuan ekonomi AI."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Large language model.",
+    "Wikipedia EN — Transformer (machine learning).",
+    "arXiv — Attention Is All You Need 2017.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2916,
+   "durationFrames": 396,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Large language model."
+    },
+    {
+     "index": 2,
+     "text": "Wikipedia EN — Transformer (machine learning)."
+    },
+    {
+     "index": 3,
+     "text": "arXiv — Attention Is All You Need 2017."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

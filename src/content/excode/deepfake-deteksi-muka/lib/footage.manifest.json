@@ -1,0 +1,79 @@
+{
+ "slug": "deepfake-deteksi-muka",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Wajah seseorang bisa dipinjam mesin: ekspresi ditukar, bibir digerakkan mengucapkan kata lain, potret diam dihidupkan. I...\"",
+   "expectedFile": "footage/deepfake-deteksi-muka/prolog.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 2017 NAMA LAHIR — Satu akun, satu istilah.",
+   "description": "Footage bab: Satu akun, satu istilah. (Forum Reddit). Narasi: Pada akhir 2017 pengguna forum mempopulerkan kata ‘deepfake’ untuk video tukar wajah dengan deep learning. Teknik awalnya memakai autoencoder yang belajar wajah...",
+   "expectedFile": "footage/deepfake-deteksi-muka/bab-1.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GENERATOR MAKIN HALUS — Artefak makin mengecil.",
+   "description": "Footage bab: Artefak makin mengecil. (GAN ke difusi). Narasi: Generator berkembang dari GAN ke model difusi dan reenactment penggerak wajah. Bibir, ekspresi, dan kepala kini digerakkan mengikuti audio dengan semakin sinkro...",
+   "expectedFile": "footage/deepfake-deteksi-muka/bab-2.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DETEKTOR BERBURU ARTEFAK — Perlombaan probabilitas.",
+   "description": "Footage bab: Perlombaan probabilitas. (Mata, bibir, tepi). Narasi: Detektor memeriksa kedipan tidak wajar, sinkron bibir-audio, dan tepi wajah yang retak. Hasilnya skor probabilitas, bukan kepastian mutlak. Detektor terbaik pun...",
+   "expectedFile": "footage/deepfake-deteksi-muka/bab-3.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VERIFIKASI MENJADI KUNCI — Sumber lebih penting dari mata.",
+   "description": "Footage bab: Sumber lebih penting dari mata. (Provenance dan konteks). Narasi: Tanda asal konten (provenance) dan cek sumber kini sama pentingnya dengan deteksi visual. Literasi media mengajarkan memeriksa asal sebelum menyimpulkan. Mata m...",
+   "expectedFile": "footage/deepfake-deteksi-muka/bab-4.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mata bukan lagi bukti.",
+   "description": "Footage penutup jawaban: Generator dan detektor berlari beriringan tanpa garis akhir yang pasti. Di era deepfake, sumber konten sama berharganya dengan isinya....",
+   "expectedFile": "footage/deepfake-deteksi-muka/vonis.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Regulasi dan watermark berkembang.",
+   "description": "Footage sesudahnya: Standar provenance konten dan kewajiban label sintetis sedang dibangun berbagai yurisdiksi. Wajah pinjaman mesin itu kini harus membawa labe...",
+   "expectedFile": "footage/deepfake-deteksi-muka/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/deepfake-deteksi-muka/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

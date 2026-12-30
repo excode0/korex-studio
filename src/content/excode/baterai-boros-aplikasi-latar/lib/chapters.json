@@ -1,0 +1,101 @@
+{
+ "slug": "baterai-boros-aplikasi-latar",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Aplikasi diam menguras bateraimu. Ponsel yang tampak tidur sebenarnya dibangunkan terus oleh aplikasi latar yang haus daya.",
+ "hookHeadline": "Aplikasi diam menguras bateraimu",
+ "statusNote": "Penjelasan mekanisme latar Android/iOS umum; kebijakan pembatasan tiap sistem operasi dan produsen berbeda detailnya.",
+ "summary": "Banyak aplikasi terus bekerja di latar belakang ponsel setelah layarnya mati: menyinkronkan data, memutar lokasi, menerima pesan diam, dan menahan prosesor tetap bangun melalui mekanisme wakelock. Setiap terbangun kecil menghabiskan daya baterai yang terakumulasi besar semalaman tanpa disadari pengguna yang mengira ponselnya sedang beristirahat total. Sistem modern seperti Android membatasi aplikasi latar secara agresif sejak versi Doze dan App Standby, tetapi aplikasi yang benar-benar perlu sering membangunkan perangkat induknya kembali.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · LAYAR MATI BUKAN TIDUR",
+   "dateLabel": "Aplikasi latar",
+   "headline": "Ponsel tetap bekerja.",
+   "art": "archive",
+   "highlight": [
+    "LAYAR MATI",
+    "TETAP BEKERJA"
+   ],
+   "lines": [
+    "Saat layar padam, ponsel tidak serta-merta berhenti bekerja di dalam tubuhnya sama sekali.",
+    "Aplikasi latar terus menyinkronkan data, memeriksa pesan, dan melacak lokasi secara berkala.",
+    "Pengguna mengira ponsel beristirahat padahal di dalamnya ratusan tugas kecil terus berputar."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · WAKELOCK MENAHAN BANGUN",
+   "dateLabel": "Kunci prosesor",
+   "headline": "Tak boleh tidur.",
+   "art": "evidence",
+   "highlight": [
+    "WAKELOCK MACET",
+    "TERJAGA TERUS"
+   ],
+   "lines": [
+    "Aplikasi dapat meminta wakelock yang menahan prosesor ponsel tetap terjaga penuh tanpa layar menyala.",
+    "Satu wakelock yang macet dapat membuat prosesor terjaga berjam-jam tanpa henti sama sekali.",
+    "Pengurasan seperti inilah yang membuat baterai penuh sore hari menjadi kritis pagi harinya."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TERBANGUN BERKALI-KALI KECIL",
+   "dateLabel": "Sinkronisasi diam",
+   "headline": "Tetesan jadi banjir.",
+   "art": "evidence",
+   "highlight": [
+    "TERBANGUN KECIL",
+    "MENUMPUK BESAR"
+   ],
+   "lines": [
+    "Sinkronisasi pesan, email, dan pembaruan aplikasi membangunkan ponsel berkali-kali dalam semalam seperlunya.",
+    "Setiap terbangun kecil hanya sebentar tetapi ratusan kali jumlahnya menumpuk menjadi pengurasan nyata.",
+    "Analogi tetesan air yang menjadi banjir adalah gambaran akurat pengurasan latar itu."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · SISTEM KINI MEMBATASI",
+   "dateLabel": "Doze dan standby",
+   "headline": "Latar dijinakkan.",
+   "art": "archive",
+   "highlight": [
+    "DOZE AKTIF",
+    "PETA PENGURAS"
+   ],
+   "lines": [
+    "Android modern membatasi aplikasi latar agresif melalui Doze dan App Standby sejak bertahun-tahun refining.",
+    "Aplikasi yang jarang dipakai ditidurkan lebih dalam oleh sistem seiring waktu berlalunya.",
+    "Statistik baterai di pengaturan menjadi peta siapa penguras diam-diam di ponselmu."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Semalaman diam, pagi hari kritis.",
+  "lines": [
+   "Wakelock dan sinkronisasi latar menguras baterai tanpa layar menyala.",
+   "Pembatasan sistem modern menjinakkan pengurasan itu sebagian."
+  ],
+  "art": "archive",
+  "dateLabel": "Manajemen baterai",
+  "highlight": [
+   "LATAR BELAKANG"
+  ]
+ },
+ "aftermath": {
+  "headline": "Ponselmu bekerja saat kau tidur.",
+  "lines": [
+   "Statistik baterai menunjukkan siapa yang tidak membiarkan perangkatmu beristirahat.",
+   "Membatasi latar aplikasi tak penting adalah penghematan tercepat."
+  ],
+  "art": "archive",
+  "dateLabel": "Pengaturan ponsel",
+  "highlight": [
+   "CEK STATISTIK"
+  ]
+ }
+}

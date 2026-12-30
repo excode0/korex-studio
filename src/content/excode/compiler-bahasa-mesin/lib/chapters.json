@@ -1,0 +1,102 @@
+{
+ "slug": "compiler-bahasa-mesin",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1952-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "CPU tidak paham Python atau Java. Ia hanya paham instruksi mesin dalam angka biner. Compilerlah penerjemahnya: ia membaca kode manusia, memahami struktur kalimatnya, mengoptimalkannya, lalu menulisnya ulang sebagai instruksi mesin yang siap dijalankan prosesor.",
+ "hookHeadline": "CPU tidak paham Python atau Java",
+ "statusNote": "Compiler FORTRAN IBM 1957 umumnya disebut compiler bahasa tingkat tinggi praktis pertama yang sukses komersial.",
+ "summary": "Compiler menerjemahkan kode sumber bahasa tingkat tinggi menjadi kode objek/mesin melalui tahap leksikal dan sintaksis, pembentukan pohon abstrak/intermediate representation, optimasi, dan penautan. FORTRAN membawa compiler praktis pertama ke penggunaan luas pada akhir 1950-an (IBM, 1957). Berbeda dengan interpreter yang menjalankan baris per baris saat runtime, compiler menghasilkan berkas executable yang dijalankan CPU langsung.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · CPU TIDAK PAHAM BAHASAMU",
+   "dateLabel": "Bahasa mesin saja",
+   "headline": "Angka biner untuk sakelar.",
+   "art": "evidence",
+   "highlight": [
+    "KODE MESIN",
+    "BINER"
+   ],
+   "lines": [
+    "Prosesor hanya menjalankan instruksi dalam kode mesin biner.",
+    "Kode Python atau C adalah bahasa manusia yang jauh lebih tinggi tingkatannya.",
+    "Di tengahnya berdiri compiler sebagai penerjemah resmi."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · DARI KALIMAT KE POHON",
+   "dateLabel": "Parsing dan IR",
+   "headline": "Makna sebelum mesin.",
+   "art": "archive",
+   "highlight": [
+    "PARSING",
+    "IR"
+   ],
+   "lines": [
+    "Compiler mengurai teks sumber menjadi token dan pohon sintaks yang bermakna.",
+    "Pohon abstrak itu diubah menjadi intermediate representation yang netral.",
+    "Baru dari bentuk netral inilah instruksi mesin yang optimal ditulis."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · 1957 FORTRAN MENYALA",
+   "dateLabel": "Compiler praktis pertama",
+   "headline": "Bahasa tingkat tinggi lahir.",
+   "art": "archive",
+   "highlight": [
+    "1957",
+    "FORTRAN"
+   ],
+   "lines": [
+    "Tim IBM merilis compiler FORTRAN pada 1957 yang sukses komersial luas.",
+    "Untuk pertama kalinya ilmuwan menulis rumus dalam bahasa dekat manusia.",
+    "Era bahasa pemrograman modern resmi dimulai dari situ."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · DITERJEMAHKAN ATAU DITAFSIRKAN",
+   "dateLabel": "Compile vs interpret",
+   "headline": "Dua strategi penerjemahan.",
+   "art": "street",
+   "highlight": [
+    "KOMPILE",
+    "INTERPRETASI"
+   ],
+   "lines": [
+    "Compiler menerjemahkan seluruh program sebelum dijalankan menjadi executable.",
+    "Interpreter menjalankan dan menerjemahkan baris demi baris saat runtime.",
+    "Sebagian bahasa modern mencampur keduanya lewat JIT."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Penerjemah resmi antara dua bahasa.",
+  "lines": [
+   "Compiler mengurai sumbermu, mengoptimalkannya, dan menulis instruksi mesin sekaligus.",
+   "Setiap aplikasi yang dibuka adalah hasil terjemahan senyap itu."
+  ],
+  "art": "archive",
+  "dateLabel": "Pemrograman",
+  "highlight": [
+   "1957",
+   "IR"
+  ]
+ },
+ "aftermath": {
+  "headline": "JIT mencampur keduanya.",
+  "lines": [
+   "Kompilasi just-in-time menerjemahkan saat program berjalan dengan optimasi runtime.",
+   "Batas compile vs interpret kini adalah spektrum, bukan tembok."
+  ],
+  "art": "archive",
+  "dateLabel": "Runtime Modern",
+  "highlight": [
+   "JIT"
+  ]
+ }
+}

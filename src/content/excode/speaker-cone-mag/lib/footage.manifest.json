@@ -1,0 +1,79 @@
+{
+ "slug": "speaker-cone-mag",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Membran kertas menghasilkan suaramu. Voice coil bergerak dalam medan magnet menggerakkan cone kertas menghasilkan bunyi ...\"",
+   "expectedFile": "footage/speaker-cone-mag/prolog.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ARUS AUDIO MENGALIR DI COIL — Bolaj balik cepat berubah.",
+   "description": "Footage bab: Bolaj balik cepat berubah. (Sinyal dari amplifier). Narasi: Arus listrik audio bolak-balik dari amplifier penguat mengalir melalui lilitan kawat tembaga voice coil speaker yang ringan itu. Arus yang berubah arahnya sanga...",
+   "expectedFile": "footage/speaker-cone-mag/bab-1.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MAGNET MENDORONG COIL BERGERAK — Maju mundur selaras.",
+   "description": "Footage bab: Maju mundur selaras. (Interaksi medan magnet). Narasi: Voice coil tergantung di dalam celah medan magnet permanen yang kuat di belakang kerucut speaker loudspeaker tersebut. Interaksi arus coil dengan medan magnet p...",
+   "expectedFile": "footage/speaker-cone-mag/bab-2.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KERUCUT MENDORONG UDARA — Gelombang bunyi lahir.",
+   "description": "Footage bab: Gelombang bunyi lahir. (Membran bergetar). Narasi: Kerucut speaker yang terpasang kokoh pada voice coil bergerak maju mundur persis mengikuti gerakan coil penggeraknya itu. Setiap gerakan maju kerucut mendorong ...",
+   "expectedFile": "footage/speaker-cone-mag/bab-3.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · FREKUENSI MENENTUKAN NADA — Bas treble terpisah driver.",
+   "description": "Footage bab: Bas treble terpisah driver. (Getaran sesuai sinyal). Narasi: Semakin cepat arus audio berbolak-balik, semakin cepat pula voice coil dan kerucut speaker bergetar menghasilkan nada tinggi. Driver woofer besar menangani frek...",
+   "expectedFile": "footage/speaker-cone-mag/bab-4.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Arus berubah, magnet mendorong, kerucut bernyanyi.",
+   "description": "Footage penutup jawaban: Voice coil dalam medan magnet permanen bergerak maju mundur mengikuti arus audio bolak-balik amplifier penguatnya. Kerucut speaker yang dige...",
+   "expectedFile": "footage/speaker-cone-mag/vonis.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kertas bergetar menjadi musik.",
+   "description": "Footage sesudahnya: Speaker adalah coil tembaga dalam magnet yang menggerakkan kerucut kertasnya mendorong udara menghasilkan seluruh bunyi yang kau dengar. Set...",
+   "expectedFile": "footage/speaker-cone-mag/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/speaker-cone-mag/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

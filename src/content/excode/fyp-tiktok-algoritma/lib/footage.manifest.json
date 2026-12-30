@@ -1,0 +1,79 @@
+{
+ "slug": "fyp-tiktok-algoritma",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dua detik. Itulah waktu jempolmu untuk memberi tahu TikTok: bukan ini. Menonton sampai selesai, membagikan, melewatkan d...\"",
+   "expectedFile": "footage/fyp-tiktok-algoritma/prolog.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JEMPOLMU BUKAN NOI — Melewat pun bicara.",
+   "description": "Footage bab: Melewat pun bicara. (Tonton selesai adalah sinyal). Narasi: Menonton sampai selesai memberi sinyal kuat bahwa konten itu cocok. Melewatkan dalam dua detik juga sinyal — tapi sinyal penolakan. Sistem membaca setiap geraka...",
+   "expectedFile": "footage/fyp-tiktok-algoritma/bab-1.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SELERA KAMU DIPELAJARI CEPAT — Akun baru pun langsung diarahkan.",
+   "description": "Footage bab: Akun baru pun langsung diarahkan. (Cold start singkat). Narasi: Video pertama yang kamu tonton habis membentuk tebakan awal sistem. Eksperimen akun baru menunjukkan preferensi terbentuk hanya dalam belasan interaksi. Mesinny...",
+   "expectedFile": "footage/fyp-tiktok-algoritma/bab-2.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KREATOR KECIL PUNYA KESEMPATAN — Tes audiens kecil dulu.",
+   "description": "Footage bab: Tes audiens kecil dulu. (Konten baru diuji). Narasi: Video baru diuji ke audiens kecil yang modelnya mengira akan cocok. Jika sinyalnya kuat, distribusinya diperluas bertahap. Viral bukan sulap — ia adalah hasil u...",
+   "expectedFile": "footage/fyp-tiktok-algoritma/bab-3.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BOBOTNYA TERSEMBUNYI — Rahasia perusahaan.",
+   "description": "Footage bab: Rahasia perusahaan. (Model internal). Narasi: Sinyal mana yang paling berat tidak pernah diumumkan presisi. Penjelasan resmi hanya menyebut kategori-kategorinya. FYP adalah kotak hitam yang transparan kateg...",
+   "expectedFile": "footage/fyp-tiktok-algoritma/bab-4.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jempolmu adalah kurikulumnya.",
+   "description": "Footage penutup jawaban: Selesai menonton, berbagi, dan melewatkan adalah kosakata yang dibaca FYP. Mesin itu tidak tahu siapa kamu — ia hanya sangat baik menebak da...",
+   "expectedFile": "footage/fyp-tiktok-algoritma/vonis.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Platform lain meniru pola yang sama.",
+   "description": "Footage sesudahnya: Umpan video vertikal pendek kini menjadi standar industri. Mesin penebak selera itu adalah salah satu sistem paling berpengaruh di dunia....",
+   "expectedFile": "footage/fyp-tiktok-algoritma/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/fyp-tiktok-algoritma/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

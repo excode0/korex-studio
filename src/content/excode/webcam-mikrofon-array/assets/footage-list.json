@@ -1,0 +1,223 @@
+{
+ "slug": "webcam-mikrofon-array",
+ "channel": "excode",
+ "title": "Webcam Mikrofon Array — Suara yang Difokuskan Digitalnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Webcam mendengar fokus padamu. Array mikrofonnya memproses multi sinyal memfokuskan suaramu menekan bising ruangan di sekelilingmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BANYAK MIKROFON SATU WEBCAM — Di sekitar lensa kamera.",
+   "dateLabel": "Array tertanam bodi",
+   "brief": "Webcam modern berkualitas membawa dua hingga beberapa mikrofon kecil yang tertanam berjajar di bodinya di sekitar lensa kameranya. Setiap mikrofon array itu menangkap suara ruangan dari posisi sudutnya masing-masing secara serentak setiap s",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SINYAL DIGABUNGKAN DIGITAL — Beamforming terbentuk.",
+   "dateLabel": "PENUNDAAN dan penjumlahan",
+   "brief": "Sirkuit pemrosesan sinyal digital webcam menunda sinyal-sinyal setiap mikrofon array-nya sebesar selisih waktu tempuh bunyi dari sumber suaranya ke tiap mikrofonnya. Setelah ditunda tepat, sinyal-sinyal mikrofon itu dijumlahkan sehingga sua",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BISING RUANGAN DILEMAHKAN — Suara fokus jernih.",
+   "dateLabel": "Arah lain ditekan digital",
+   "brief": "Bunyi-bunyi bising ruangan seperti kipas pendingin dan lalu lintas luar yang datang dari arah lain dilemahkan secara digital oleh beamforming array mikrofonnya itu. Penekanan arah itulah yang membuat lawan bicara panggilan video penggunanya",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SUARA PEMBICARA JERNIH MENANG — Lawan bicara mendengar jelas.",
+   "dateLabel": "Rapat daring sehari-hari",
+   "brief": "Hasil beamforming array mikrofon webcam adalah suara pembicara di depannya yang jernih dan terfokus untuk lawan bicara panggilan videonya. Pengguna rapat daring dari rumah yang bising pun suaranya tetap terdengar jelas karena fokus digital ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Array mikrofon yang memfokuskan suaramu.",
+   "dateLabel": "Audio webcam",
+   "brief": "Webcam modern menggabungkan sinyal mikrofon-mikrofon jamaknya secara digital dengan penundaan presisi membentuk beamforming yang memfokuskan suara pembicara di depannya. Bising ruangan dari arah lain dilemahkan digital sehingga lawan bicara",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kamera yang mendengar lebih pintar dari telinga.",
+   "dateLabel": "Panggilan video",
+   "brief": "Array mikrofon webcam adalah telinga digital jamak yang memfokuskan pendengarannya hanya kepada suara pembicara di depannya saja. Beamformingnya menekan bising ruangan sehingga rapat daring penggunanya terdengar jernih bahkan dari rumah yan",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Array mikrofon webcam",
+   "caption": "Susunan mikrofon jamak tertanam bodi webcam yang sinyal audionya digabungkan digital membentuk beamforming fokus suaranya.",
+   "role": "FOKUS DIGITAL",
+   "wikiTitle": "Microphone array",
+   "sourceUrl": "https://www.mdpi.com/1424-8220/20/24/7308",
+   "imageUrl": "https://pub.mdpi-res.com/sensors/sensors-20-07308/article_deploy/html/images/sensors-20-07308-g001.png?1608614506",
+   "pageTitle": "Achieving 3D Beamforming by Non-Synchronous Microphone Array Measurements",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/array-mikrofon-webcam",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/array-mikrofon-webcam.png",
+   "searchQuery": "Microphone array beamforming"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Beamforming suara webcam",
+   "caption": "Pemrosesan sinyal digital pengarah sensitivitas array yang memfokuskan suara pembicara dan melemahkan bising dari arah lain ruangan panggilan videonya.",
+   "role": "ARAHKAN SUARA",
+   "wikiTitle": "Beamforming",
+   "sourceUrl": "https://rfengineer.net/beamforming/",
+   "imageUrl": "https://rfengineer.net/wp-content/uploads/2023/08/beamforming.jpg",
+   "pageTitle": "Beamforming RF ENGINEER NETWORK",
+   "credit": "rfengineer.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/beamforming-suara-webcam",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/beamforming-suara-webcam.jpg",
+   "searchQuery": "Beamforming"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Rapat video daring pengguna",
+   "caption": "Panggilan video dari rumah kantor tempat array mikrofon webcam memfokuskan suaranya jernih lawan bicaranya.",
+   "role": null,
+   "wikiTitle": "Video calls",
+   "sourceUrl": "https://www.youtube.com/watch?v=Yg2A2BLrQFU",
+   "imageUrl": "https://i.ytimg.com/vi/Yg2A2BLrQFU/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGHIgaCgRMA8=&amp;rs=AOn4CLDDXi7lEQvezCvaWXXOZBkg8mrMBA",
+   "pageTitle": "Beamforming in WiFi and 5G cellular - clearing the air - part 2 video - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rapat-video-daring-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rapat-video-daring-pengguna.jpg",
+   "searchQuery": "Video calls beamforming"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pemrosesan sinyal digital audio",
+   "caption": "Algoritma penunda dan penjumlahan sinyal mikrofon jamak yang membentuk pola sensitivitas arah suara di depannya.",
+   "role": null,
+   "wikiTitle": "Digital beamforming",
+   "sourceUrl": "https://5gworldpro.com/blog/2022/04/10/what-are-the-types-of-beamforming-used-in-5g/",
+   "imageUrl": "https://5gworldpro.com/wp-content/uploads/2022/04/digi-beamforming.jpg",
+   "pageTitle": "What are the types of Beamforming used in 5G? - 5G Training and 5G Certification",
+   "credit": "5gworldpro.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemrosesan-sinyal-digital-audio",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemrosesan-sinyal-digital-audio.jpg",
+   "searchQuery": "Digital beamforming beamforming"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

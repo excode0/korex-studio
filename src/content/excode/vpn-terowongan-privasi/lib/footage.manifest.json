@@ -1,0 +1,79 @@
+{
+ "slug": "vpn-terowongan-privasi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"VPN bekerja seperti terowongan tertutup yang menggali menembus internet publik. Lalu lintasmu dibungkus enkripsi, dilemp...\"",
+   "expectedFile": "footage/vpn-terowongan-privasi/prolog.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DIBUNGKUS DULU BARU DIKIRIM — Isi tak terbaca di jalan.",
+   "description": "Footage bab: Isi tak terbaca di jalan. (Enkripsi tunnel). Narasi: Perangkatmu mengenkripsi seluruh lalu lintas sebelum masuk internet publik. Paket terenkripsi itu hanya bermakna bagi server VPN di ujung terowongannya. Pengint...",
+   "expectedFile": "footage/vpn-terowongan-privasi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MUNCUL DARI KOTA LAIN — Alamat siluman geografis.",
+   "description": "Footage bab: Alamat siluman geografis. (IP server VPN). Narasi: Dari server VPN, lalu lintasmu diteruskan ke situs tujuan. Situs itu melihat alamat IP server VPN, bukan alamat rumahmu. Kamu tampak berangkat dari kota tempat ...",
+   "expectedFile": "footage/vpn-terowongan-privasi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KEPERCAYAAN BERPINDAH — Bukan anonim mutlak.",
+   "description": "Footage bab: Bukan anonim mutlak. (VPN melihatmu). Narasi: Penyedia VPN berada di posisi melihat lalu lintas yang keluar darimu. VPN memindahkan titik percaya dari ISP ke penyedia VPN, tidak menghapusnya. Memilih VPN ad...",
+   "expectedFile": "footage/vpn-terowongan-privasi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN PERISAI SEGALANYA — Cookie dan akun tetap mengenalimu.",
+   "description": "Footage bab: Cookie dan akun tetap mengenalimu. (Batas VPN). Narasi: Situs tetap dapat mengenalimu dari cookie, login, dan sidik browser. VPN tidak menyembunyikan siapa dirimu dari layanan yang kamu masuki sendiri. Terowongannya ...",
+   "expectedFile": "footage/vpn-terowongan-privasi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terowongan, bukan jubah gaib.",
+   "description": "Footage penutup jawaban: VPN mengenkripsi jalanmu dan memindahkan titik percayamu ke penyedia VPN. Ia melindungi perjalanan — bukan menyamarkan siapa yang tiba....",
+   "expectedFile": "footage/vpn-terowongan-privasi/vonis.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Protokol makin cepat.",
+   "description": "Footage sesudahnya: WireGuard dan protokol modern memangkas overhead terowongan lama. Terowongan privat itu kini lebih ringan dari sebelumnya....",
+   "expectedFile": "footage/vpn-terowongan-privasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/vpn-terowongan-privasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

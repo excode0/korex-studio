@@ -1,0 +1,241 @@
+{
+ "slug": "cara-kerja-ssh-terminal-aman",
+ "title": "Cara Kerja SSH — Terowongan Terenkripsi ke Server Jauhmu",
+ "subtitle": "Kriptografi kunci publik menjaga sesi terminal dari pengintip",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "SSH-2 · RFC 4251",
+ "eraStart": "2006-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2006",
+ "status": "historis",
+ "statusNote": "SSH-2 adalah standar RFC 4251; praktik kunci host dan autentikasi kunci publik adalah penggunaan standar administrasinya.",
+ "contentWarning": "Konten edukasi administrasi sistem defensif. SSH dijelaskan sebagai kanal administratif aman, bukan alat akses tanpa izin.",
+ "hook": "Terminal jarak jauh tanpa pengintai. SSH mengenkripsi seluruh sesi loginmu ke server — kata sandi dan perintahmu bepergian dalam terowongan terkunci.",
+ "summary": "Secure Shell (SSH, spesifikasi SSH-2 RFC 4251 tahun 2006) membangun kanal terenkripsi antara klien dan server untuk login jarak jauh dan eksekusi perintah yang aman. Pada awal sesi, klien memverifikasi identitas server lewat kunci host publiknya, lalu pertukaran kunci publik menyepakati kunci sesi simetris untuk mengenkripsi seluruh percakapan — termasuk kata sandi dan keluaran terminal — menggantikan protokol teks terbuka seperti Telnet.",
+ "cast": [
+  {
+   "label": "Kunci host server",
+   "caption": "Kunci publik server yang diverifikasi klien pada awal sesi SSH.",
+   "role": "IDENTITAS SERVER",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Secure_Shell",
+   "wikiTitle": "Secure Shell",
+   "imageUrl": "/assets/photos/cara-kerja-ssh-terminal-aman/kunci-host-server.png",
+   "credit": "blog.sucuri.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Kunci sesi SSH",
+   "caption": "Kunci simetris sekali pakai hasil pertukaran awal untuk enkripsi sesi.",
+   "role": "SESI TERENKRIPSI",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Secure_Shell",
+   "wikiTitle": "Secure Shell",
+   "imageUrl": "/assets/photos/cara-kerja-ssh-terminal-aman/kunci-sesi-ssh.png",
+   "credit": "www.securitylab.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Terminal jarak jauh",
+   "caption": "Sesi interaksi administrasi yang diamankan SSH dari ujung ke ujung.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Secure_Shell",
+   "wikiTitle": "Secure Shell",
+   "imageUrl": "/assets/photos/cara-kerja-ssh-terminal-aman/terminal-jarak-jauh.png",
+   "credit": "blog.sucuri.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Verifikasi host key",
+   "caption": "Pemeriksaan sidik kunci host server oleh klien sebelum sesi berjalan.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Secure_Shell",
+   "wikiTitle": "Secure Shell",
+   "imageUrl": "/assets/photos/cara-kerja-ssh-terminal-aman/verifikasi-host-key.jpg",
+   "credit": "helenix.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · TELNET MEMBIARKAN SEMUA TERBACA",
+   "day": 0,
+   "dateLabel": "Era teks terbuka",
+   "headline": "Kata sandi berjalan telanjang.",
+   "lines": [
+    "Sebelum SSH, protokol seperti Telnet mengirim kata sandi dan perintah sebagai teks terbuka.",
+    "Siapa pun di jalur jaringan yang sama dapat membaca sesi administrasimu.",
+    "Kelemahan warisan itulah yang hendak dibunuh SSH sejak pertengahan 1990-an."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TELNET",
+    "TERBUKA"
+   ]
+  },
+  {
+   "chapter": "BAB · KENALAN DENGAN FINGERPRINT",
+   "day": 30,
+   "dateLabel": "Verifikasi host",
+   "headline": "Sidik kunci server.",
+   "lines": [
+    "Pada awal sesi server menunjukkan kunci host publiknya kepada klien.",
+    "Klien memeriksa sidik kunci itu terhadap catatan yang dipercayai sebelumnya.",
+    "Bila cocok, sesi dilanjutkan dalam keyakinan berbicara dengan server yang benar."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "HOST KEY",
+    "FINGERPRINT"
+   ]
+  },
+  {
+   "chapter": "BAB · KUNCI DINEGOSIASIKAN",
+   "day": 60,
+   "dateLabel": "Pertukaran kunci",
+   "headline": "Rahasia tanpa pernah berbagi rahasia.",
+   "lines": [
+    "Klien dan server menyepakati kunci sesi simetris lewat pertukaran kunci publik.",
+    "Seluruh isi sesi — perintah dan keluarannya — terenkripsi sejak titik itu.",
+    "Pengintip di tengah hanya melihat byte acak yang tak bermakna."
+   ],
+   "art": "archive",
+   "highlight": [
+    "NEGOSIASI",
+    "SIMETRIS"
+   ]
+  },
+  {
+   "chapter": "BAB · STANDAR 2006",
+   "day": 90,
+   "dateLabel": "RFC 4251 SSH-2",
+   "headline": "Resmi dan awet.",
+   "lines": [
+    "Spesifikasi SSH-2 diterbitkan sebagai RFC 4251 pada Januari 2006.",
+    "Format paket dan pertukaran kuncinya menjadi standar yang diimplementasikan luas.",
+    "Hampir semua administrasi server modern berjalan di rel yang sama."
+   ],
+   "art": "street",
+   "highlight": [
+    "RFC 4251",
+    "2006"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Terowongan untuk terminal jauh.",
+  "lines": [
+   "Verifikasi kunci host dan negosiasi kunci sesi mengenkripsi seluruh sesi SSH.",
+   "RFC 4251 tahun 2006 membuat Telnet menjadi fosil administrasi."
+  ],
+  "art": "archive",
+  "dateLabel": "Administrasi Sistem",
+  "highlight": [
+   "SSH-2",
+   "RFC 4251"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kunci publik menggantikan sandi.",
+  "lines": [
+   "Autentikasi kunci publik SSH kini menjadi praktik standar menggantikan kata sandi.",
+   "Setiap sesi baru mewarisi verifikasi yang sama."
+  ],
+  "art": "archive",
+  "dateLabel": "DevOps Modern",
+  "highlight": [
+   "KUNCI PUBLIK"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Secure Shell",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Secure_Shell",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 4251 — SSH Protocol Architecture",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc4251.txt",
+   "kind": "resmi"
+  },
+  {
+   "label": "SSH — MDN glossary",
+   "publisher": "MDN Web Docs",
+   "url": "https://developer.mozilla.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · TELNET MEMBIARKAN SEMUA TERBACA",
+   "day": 0,
+   "dateLabel": "Era teks terbuka",
+   "headline": "Kata sandi berjalan telanjang.",
+   "lines": [
+    "Sebelum SSH, protokol seperti Telnet mengirim kata sandi dan perintah sebagai teks terbuka.",
+    "Siapa pun di jalur jaringan yang sama dapat membaca sesi administrasimu.",
+    "Kelemahan warisan itulah yang hendak dibunuh SSH sejak pertengahan 1990-an."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TELNET",
+    "TERBUKA"
+   ]
+  },
+  {
+   "chapter": "BAB · KENALAN DENGAN FINGERPRINT",
+   "day": 30,
+   "dateLabel": "Verifikasi host",
+   "headline": "Sidik kunci server.",
+   "lines": [
+    "Pada awal sesi server menunjukkan kunci host publiknya kepada klien.",
+    "Klien memeriksa sidik kunci itu terhadap catatan yang dipercayai sebelumnya.",
+    "Bila cocok, sesi dilanjutkan dalam keyakinan berbicara dengan server yang benar."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "HOST KEY",
+    "FINGERPRINT"
+   ]
+  },
+  {
+   "chapter": "BAB · KUNCI DINEGOSIASIKAN",
+   "day": 60,
+   "dateLabel": "Pertukaran kunci",
+   "headline": "Rahasia tanpa pernah berbagi rahasia.",
+   "lines": [
+    "Klien dan server menyepakati kunci sesi simetris lewat pertukaran kunci publik.",
+    "Seluruh isi sesi — perintah dan keluarannya — terenkripsi sejak titik itu.",
+    "Pengintip di tengah hanya melihat byte acak yang tak bermakna."
+   ],
+   "art": "archive",
+   "highlight": [
+    "NEGOSIASI",
+    "SIMETRIS"
+   ]
+  },
+  {
+   "chapter": "BAB · STANDAR 2006",
+   "day": 90,
+   "dateLabel": "RFC 4251 SSH-2",
+   "headline": "Resmi dan awet.",
+   "lines": [
+    "Spesifikasi SSH-2 diterbitkan sebagai RFC 4251 pada Januari 2006.",
+    "Format paket dan pertukaran kuncinya menjadi standar yang diimplementasikan luas.",
+    "Hampir semua administrasi server modern berjalan di rel yang sama."
+   ],
+   "art": "street",
+   "highlight": [
+    "RFC 4251",
+    "2006"
+   ]
+  }
+ ]
+}

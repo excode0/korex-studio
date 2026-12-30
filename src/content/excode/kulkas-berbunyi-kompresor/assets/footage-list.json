@@ -1,0 +1,223 @@
+{
+ "slug": "kulkas-berbunyi-kompresor",
+ "channel": "excode",
+ "title": "Kulkas Berbunyi Klik — Kompresor yang Bertugas Bergiliran",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kulkas berbunyi klik lalu berdengung. Kompresor kulkasmu menyala bergiliran menjaga makanan tetap dingin sepanjang hari.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SUHU NAIK, KOMPRESOR BANGUN — Batas atas tercapai.",
+   "dateLabel": "Termostat merasakan",
+   "brief": "Suasana dapur yang hangat perlahan menaikkan suhu interior kulkas melewati batas atas yang ditetapkan pengatur suhunya. Termostat merasakan kenaikan itu dan menyalakan kompresor agar pendinginan dimulai kembali. Tanpa siklus bangun berkala ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DENGUNG MENANDAKAN KERJA — Refrigeran bergerak.",
+   "dateLabel": "Kompresor menyala",
+   "brief": "Kompresor yang menyala mengeluarkan dengung rendah khas yang terdengar bergantian di dapur rumah. Dengung itu adalah kerja memompa refrigeran memindahkan kalor dari interior kulkas ke belakangnya. Selama dengung berlanjut, suhu interior kul",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KLIK MEMATIKAN MESIN — Batas bawah tercapai.",
+   "dateLabel": "Relai termostat",
+   "brief": "Saat suhu turun mencapai batas bawah, termostat memerintahkan relai memutus daya kompresor dengan bunyi klik. Klik khas itulah suara kulkas mematikan siklus pendinginannya untuk sementara waktu. Kulkas kemudian beristirahat dalam keheningan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SIKLUS TAK PERNAH BERHENTI TOTAL — Napas dapur harian.",
+   "dateLabel": "Bergiliran seumur pakai",
+   "brief": "Siklus bangun-dengung-klik-istirahat itu berulang terus sepanjang tahun menjaga makanan tetap dingin. Kulkas yang benar-benar sunyi berjam-jam tanpa dengung sama sekali justru patut dicurigai rusak. Bunyi berkala kulkas adalah tanda vitalit",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Klik dan dengung adalah napasnya.",
+   "dateLabel": "Pendingin rumah",
+   "brief": "Termostat menyalakan kompresor saat suhu naik dan mematikannya dengan klik saat dingin tercapai. Siklus bergiliran itulah penjaga kesegaran makananmu setiap hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kulkas yang sunyi total patut dicurigai.",
+   "dateLabel": "Dapur rumah",
+   "brief": "Dengung berkala adalah bukti kompresor masih bekerja menjaga dingin. Keheningan panjang tanpa klik justru alarm kerusakan tersembunyi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kompresor kulkas",
+   "caption": "Unit pemompa refrigeran kulkas yang menyala berkala menggerakkan siklus pendinginan makanannya.",
+   "role": "NADI DINGIN",
+   "wikiTitle": "Refrigerator",
+   "sourceUrl": "https://www.rtings.com/refrigerator/reviews/best/refrigerators",
+   "imageUrl": "https://i.rtings.com/assets/pages/rfWMFPJu/best-refrigerators-20250922-medium.jpg?format=auto",
+   "pageTitle": "The 5 Best Refrigerators of 2026 - RTINGS.com",
+   "credit": "www.rtings.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kompresor-kulkas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kompresor-kulkas.jpg",
+   "searchQuery": "Refrigerator"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Termostat kulkas",
+   "caption": "Sensor suhu pengatur yang menyalakan dan mematikan kompresor menjaga suhu interior tetap dingin.",
+   "role": "PENGAWAS SUHU",
+   "wikiTitle": "Thermostat",
+   "sourceUrl": "https://www.ebay.co.uk/itm/127853849894",
+   "imageUrl": "https://00c9c0f6.img.yafex.com/upload/product/2025/07/07/UUU0429953/original/06483ae65b906eeb03eb11204e7f8487.jpeg",
+   "pageTitle": "Mechanical Rotary Thermostat Accurate Cooling For Refrigerators Simple Operation eBay UK",
+   "credit": "www.ebay.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/termostat-kulkas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/termostat-kulkas.jpg",
+   "searchQuery": "Thermostat refrigerator"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dapur rumah",
+   "caption": "Tempat kulkas berdengung bergiliran menjaga makanan seluruh keluarga tetap dingin setiap hari.",
+   "role": null,
+   "wikiTitle": "Home kitchen",
+   "sourceUrl": "https://id.pinterest.com/ideas/refrigerator-ideas-for-small-kitchen/939557314084/",
+   "imageUrl": "https://i.pinimg.com/originals/46/3e/49/463e49216779eb6086ac1ee01cba05a3.jpg?nii=t",
+   "pageTitle": "Refrigerator Ideas for Small Kitchen",
+   "credit": "id.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dapur-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dapur-rumah.jpg",
+   "searchQuery": "Home kitchen refrigerator"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Relai klik kompresor",
+   "caption": "Sakelar elektromagnetik yang memutus kompresor dengan bunyi klik khas saat suhu tercapai.",
+   "role": null,
+   "wikiTitle": "BUNYI KLIK",
+   "sourceUrl": "https://www.youtube.com/watch?v=z8GALtz_2ZQ",
+   "imageUrl": "https://i.ytimg.com/vi/z8GALtz_2ZQ/maxresdefault.jpg",
+   "pageTitle": "Efek Bunyi Klik Sound effect Click Button S,E 1 - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/relai-klik-kompresor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/relai-klik-kompresor.jpg",
+   "searchQuery": "BUNYI KLIK"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "bitcoin-tambang-digital",
+ "channel": "excode",
+ "title": "Penambangan Bitcoin — Lomba Pecahkan Teka-teki Hash",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Penambang Bitcoin pada dasarnya berlomba menebak angka yang membuat hash bloknya berawalan banyak nol. Siapa yang berhasil duluan mengunggah blok baru, ia mendapat hadiah koin baru dan biaya transaksi. Lomba itu sengaja dibuat sulit — dan k",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LOMBA TEBAK ANGKA — Hash berawalan nol dicari.",
+   "dateLabel": "Nonce berputar",
+   "brief": "Setiap percobaan mengubah satu angka kecil bernama nonce dalam blok kandidat. Hash SHA-256-nya dihitung ulang dari awal setiap kali. Penambang mengulang jutaan sampai triliunan kali sampai menemukan awalan nol yang dituntut.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PEMENANG DIBERIKAN KOIN — Lomba yang dibayar protokol.",
+   "dateLabel": "Imbalan blok",
+   "brief": "Blok pertama yang menemukan hash yang sah disiarkan ke jaringan. Jaringan memvalidasi dan menerimanya sebagai blok berikutnya. Penambang pemenang menerima imbalan blok baru plus biaya transaksi di blok itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SULITNYA MENYESUAIKAN DIRI — Rata-rata tetap sepuluh menit.",
+   "dateLabel": "Tiap ±2.016 blok",
+   "brief": "Jika penambang bertambah cepat, kesulitan naik otomatis pada penyesuaian berikutnya. Jika melambat, kesulitan turun agar blok tetap sekitar sepuluh menit. Termometer jaringan itu menjaga ritme apapun jumlah pesertanya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HADIAH BERKURANG — Pasokan yang mengecil terjadwal.",
+   "dateLabel": "Halving berkala",
+   "brief": "Imbalan blok Bitcoin dipotong dua melalui peristiwa halving tiap 210.000 blok. Pasokan akhirnya mendekati batas 21 juta koin yang ditetapkan protokol. Penambangan adalah penerbitan terkendali, bukan pencetakan bebas.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lomba hash yang menjaga ritme.",
+   "dateLabel": "Proof-of-Work",
+   "brief": "Penambang berlomba menemukan hash berawalan nol dan pemenangnya menerbitkan blok berikutnya. Kesulitan otomatis menjaga ritme sepuluh menit selamanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Konsumsi energi menjadi debat.",
+   "dateLabel": "Kebijakan Energi",
+   "brief": "Kebutuhan energi penambangan PoW menjadi topik kebijakan publik yang hidup. Lomba hash itu kini juga lomba legitimasi di mata dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Penambang PoW",
+   "caption": "Komputer yang berlomba menemukan hash blok yang memenuhi target kesulitan.",
+   "role": "NONCE",
+   "wikiTitle": "Bitcoin mining",
+   "sourceUrl": "https://www.lifestan.com/how-to-build-a-bitcoin-mining-rig-at-home/",
+   "imageUrl": "https://www.lifestan.com/wp-content/uploads/2018/07/bitcoin-rig.jpeg",
+   "pageTitle": "How to Build a Bitcoin Mining Rig at Home, Bitcoin Mining Computer",
+   "credit": "www.lifestan.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penambang-pow",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penambang-pow.jpg",
+   "searchQuery": "Bitcoin mining mining"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Penyesuaian kesulitan",
+   "caption": "Mekanisme otomatis yang menjaga rata-rata blok sekitar sepuluh menit.",
+   "role": "TIAP ±2.016 BLOK",
+   "wikiTitle": "Bitcoin mining",
+   "sourceUrl": "https://www.ccn.com/news/crypto/marathon-earnings-anduro-bitcoin-l2/",
+   "imageUrl": "https://www.ccn.com/wp-content/uploads/2023/11/hash-rates-soar-bitcoin-miners-network-hits-ath-raising-difficulty.webp",
+   "pageTitle": "Marathon Celebrates Record Earnings With New Bitcoin Layer 2 Anduro CCN.com",
+   "credit": "www.ccn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penyesuaian-kesulitan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penyesuaian-kesulitan.webp",
+   "searchQuery": "Bitcoin mining mining"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jaringan Bitcoin global",
+   "caption": "Arena lomba hash yang tersebar di banyak pool penambangan.",
+   "role": null,
+   "wikiTitle": "Bitcoin mining",
+   "sourceUrl": "https://woolypooly.com/en/blog/bitcoin-mining-rig",
+   "imageUrl": "https://woolypooly.com/en/blog/wp-content/uploads/2023/09/Modern-Bitcoin-Mining-Rig.jpg",
+   "pageTitle": "Bitcoin Mining Rig: What to Buy in 2025",
+   "credit": "woolypooly.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jaringan-bitcoin-global",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jaringan-bitcoin-global.jpg",
+   "searchQuery": "Bitcoin mining mining"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Hash berawalan nol",
+   "caption": "Syarat keluaran hash yang dicari penambang dalam setiap percobaan nonce.",
+   "role": null,
+   "wikiTitle": "Bitcoin mining",
+   "sourceUrl": "https://miningbitcoinguide.com/kriptovalyuty/bitcoin/majning-btc",
+   "imageUrl": "https://miningbitcoinguide.com/wp-content/uploads/2017/11/Majning-na-FPGA.jpg",
+   "pageTitle": "ÐÐ°Ð¹Ð½Ð¸Ð½Ð³ Ð±Ð¸ÑÐºÐ¾Ð¸Ð½Ð¾Ð² - ÑÐµÑÐ½Ð¸ÑÐµÑÐºÐ¸Ðµ Ð¿Ð°ÑÐ°Ð¼ÐµÑÑÑ Ð¸ ÑÐ¿Ð¾ÑÐ¾Ð±Ñ Ð´Ð¾Ð±ÑÑÐ¸",
+   "credit": "miningbitcoinguide.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hash-berawalan-nol",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hash-berawalan-nol.jpg",
+   "searchQuery": "Bitcoin mining mining"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

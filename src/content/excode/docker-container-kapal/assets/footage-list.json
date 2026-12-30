@@ -1,0 +1,256 @@
+{
+ "slug": "docker-container-kapal",
+ "channel": "excode",
+ "title": "Docker — Satu Kapal untuk Semua Aplikasi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Di komputerku bisa jalan — kalimat yang menghantui pengembang puluhan tahun. Docker membungkus aplikasi beserta library dan pengaturannya ke dalam 1 peti standar yang sama di laptop, server, dan cloud, sejak 2013. Apa yang berubah dari cara",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Docker (software)",
+    "title": "File:SMW DOCKER.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/SMW_DOCKER.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ‘DI KOMPUTERKU BISA’ SELESAI — Lingkungan ikut terbungkus.",
+   "dateLabel": "Peti untuk aplikasi",
+   "brief": "Masalah klasik pengembang: aplikasi jalan di laptop, gagal di server. Docker membungkus aplikasi beserta library dan pengaturannya dalam satu peti standar. Peti itu berjalan sama persis di mana pun dibuka.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 2013 DILUNCURKAN — Open source yang meledak.",
+   "dateLabel": "Solomon Hykes dotCloud",
+   "brief": "Docker dipublikasikan sebagai open source pada Maret 2013 oleh tim dotCloud. Dalam hitungan bulan, kontainer menjadi kosakata standar industri perangkat lunak. Peti-peti kecil itu mengubah cara aplikasi dibangun dan dikirim.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Containerization",
+    "title": "archive.org:navigating-the-web-server-landscape-containerization-and-microservices-impact — Navigating The Web Server Landscape Containerization And Microservices Impact",
+    "sourceUrl": "https://archive.org/download/navigating-the-web-server-landscape-containerization-and-microservices-impact/Navigating%20the%20Web%20Server%20Landscape%20Containerization%20and%20Microservices%20Impact.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · RINGAN KARENA BERBAGI KERNEL — Satu kernel, banyak peti.",
+   "dateLabel": "Beda dengan VM",
+   "brief": "Container berbagi kernel sistem operasi host, bukan menjalankan OS tamu utuh. Ia jauh lebih ringan dan mulai dalam hitungan detik dibanding virtual machine. Hypervisor tidak tadinya ikut berlayar dalam peti ini.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LAPISAN YANG DIBAGIKAN — Satu lapis dipakai sejuta peti.",
+   "dateLabel": "Image berstratifikasi",
+   "brief": "Image Docker tersusun dari lapisan yang dapat dibagikan antaraplikasi. Mengubah satu bagian hanya mengunduh ulang lapis yang berubah. Ekonomi berbagi lapis itulah yang membuat kontainer terasa ajaib cepatnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu peti, semua pelabuhan.",
+   "dateLabel": "Virtualisasi Kontainer",
+   "brief": "Kontainer membungkus aplikasi dengan lingkungannya dan berbagi kernel host. Docker 2013 mengubah ‘di komputerku bisa’ menjadi jaminan industri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Containerization",
+    "title": "archive.org:ssfHMCONTAN — Herb Mills on Containerization",
+    "sourceUrl": "https://archive.org/download/ssfHMCONTAN/HerbMillsContainerization.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Standar runtime terbuka.",
+   "dateLabel": "Cloud Native",
+   "brief": "Runtime kontainer kini distandardisasi OCI dan dipakai Kubernetes di mana-mana. Peti Docker itu menjadi bahasa bersama cloud modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Docker 2013",
+   "caption": "Platform kontainer yang mempopulerkan image dan runtime kontainer modern.",
+   "role": "2013",
+   "wikiTitle": "Docker (software)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Docker_%28software%29",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Docker_commands_screenshot.webp",
+   "pageTitle": "File:Docker commands screenshot.webp",
+   "credit": "Software: Docker, Inc. Screenshot: VulcanSphere",
+   "license": "Apache License 2.0",
+   "targetPath": "photos/docker-2013.webp",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Docker_commands_screenshot.webp?width=1400",
+   "existingFile": "photos/docker-2013.webp",
+   "sizeBytes": 21536
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Container vs VM",
+   "caption": "Perbedaan kontainer berbagi kernel melawan mesin virtual utuh berhypervisor.",
+   "role": "KERNEL BERSAMA",
+   "wikiTitle": "Containerization",
+   "sourceUrl": "https://vfunction.com/blog/containerization-software/",
+   "imageUrl": "https://vfunction.com/wp-content/uploads/2024/04/containerization-software-how-does-it-work-1024x683.png",
+   "pageTitle": "What is Containerization Software? Definition & Benefits",
+   "credit": "vfunction.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/container-vs-vm.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth,_New_Jersey_-_NOAA.jpg?width=1400",
+   "existingFile": "photos/container-vs-vm.jpg",
+   "sizeBytes": 668448,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/container-vs-vm.png",
+   "searchQuery": "Containerization software"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laptop hingga cloud",
+   "caption": "Tempat peti kontainer yang sama berjalan tanpa diubah.",
+   "role": null,
+   "wikiTitle": "Docker (software)",
+   "sourceUrl": "https://xakep.ru/2015/06/01/docker-usage/",
+   "imageUrl": "https://xakep.ru/wp-content/uploads/2015/06/195_docker.jpg",
+   "pageTitle": "ÐÐ½Ð°ÐºÐ¾Ð¼Ð¸Ð¼ÑÑ Ñ Ð¾ÑÐ½Ð¾Ð²Ð½ÑÐ¼Ð¸ Ð²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ÑÑÑÐ¼Ð¸ Docker - Ð¥Ð°ÐºÐµÑ",
+   "credit": "xakep.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laptop-hingga-cloud.webp",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Docker_commands_screenshot.webp?width=1400",
+   "existingFile": "photos/laptop-hingga-cloud.webp",
+   "sizeBytes": 21536,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laptop-hingga-cloud.jpg",
+   "searchQuery": "Docker (software) software"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Image berlapis",
+   "caption": "Struktur paket kontainer yang dibangun dari lapisan-lapisan yang dapat dibagikan.",
+   "role": null,
+   "wikiTitle": "Docker (software)",
+   "sourceUrl": "https://cloud.vk.ru/blog/chto-takoe-docker-i-kak-on-rabotaet/",
+   "imageUrl": "https://vkcs-blog-cms.mrgcdn.ru/wp-content/uploads/2021/06/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_01.png",
+   "pageTitle": "Docker: ÑÑÐ¾ ÑÑÐ¾ Ð¸ ÐºÐ°Ðº Ð¾Ð½ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ",
+   "credit": "cloud.vk.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/image-berlapis.webp",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Docker_commands_screenshot.webp?width=1400",
+   "existingFile": "photos/image-berlapis.webp",
+   "sizeBytes": 21536,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/image-berlapis.png",
+   "searchQuery": "Docker (software) software"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

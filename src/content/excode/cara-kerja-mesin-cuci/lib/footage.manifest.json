@@ -1,0 +1,79 @@
+{
+ "slug": "cara-kerja-mesin-cuci",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Mesin cuci memutar pakaianmu bersih. Drum berputar dan gaya sentrifugal memeras air dari kain dengan kecepatan ribuan pu...\"",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/prolog.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AIR DAN DETERJEN MASUK — Pakaian tercelup sabun.",
+   "description": "Footage bab: Pakaian tercelup sabun. (Awal siklus cuci). Narasi: Mesin cuci mengisi drumnya dengan air dan melepas deterjen ke dalam rendaman pakaian kotor. Pakaian tenggelam dalam air sabun hangat yang melonggarkan kotoran d...",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DRUM BERPUTAR BOLAK-BALIK — Gosok tanpa tangan.",
+   "description": "Footage bab: Gosok tanpa tangan. (Gesekan mekanis). Narasi: Drum berputar bergantian arah utara-selatan mengangkat lalu menjatuhkan pakaian berulang kali ke dalam air sabun. Gesekan pakaian terhadap sesamanya dan dinding...",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PERAS SENTRIFUGAL — Air terlempar keluar.",
+   "description": "Footage bab: Air terlempar keluar. (Putaran ribuan RPM). Narasi: Setelah pembilasan, drum mempercepat putaran hingga ribuan putaran per menit dalam siklus spin. Gaya sentripetal melempar air keluar melalui lubang drum sementa...",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SEIMBANG DIJAGA SENSOR — Muatan diatur merata.",
+   "description": "Footage bab: Muatan diatur merata. (Anti getar liar). Narasi: Sensor ketidakseimbangan memantau distribusi pakaian di dalam drum yang berputar cepat itu sepanjang siklus. Bila muatan menumpuk satu sisi, mesin memperlambat ...",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Air, sabun, dan putaran membersihkan.",
+   "description": "Footage penutup jawaban: Drum menggosok mekanis lalu memeras sentrifugal ribuan RPM. Sensor keseimbangan menjaga tabung tetap stabil berputar cepat....",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/vonis.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Peras ribuan putaran dalam tabung kecilnya.",
+   "description": "Footage sesudahnya: Mesin cuci adalah drum putar yang menggantikan tangan mengucek pakaianmu. Air keluar oleh gaya, kotoran keluar oleh gesekan sabun....",
+   "expectedFile": "footage/cara-kerja-mesin-cuci/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-mesin-cuci/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

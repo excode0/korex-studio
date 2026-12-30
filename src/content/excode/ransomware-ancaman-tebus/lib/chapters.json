@@ -1,0 +1,103 @@
+{
+ "slug": "ransomware-ancaman-tebus",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2017-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Ransomware tidak mencuri laptopmu. Ia mengenkripsi isi laptopmu dengan kunci yang hanya dimiliki penyerang, lalu menuntut tebusan untuk membuka kembali. Korbannya bukan barangnya yang hilang — melainkan aksesnya sendiri, disandera oleh matematika.",
+ "hookHeadline": "Ransomware tidak mencuri laptopmu",
+ "statusNote": "Pembayaran tebusan tidak menjamin pemulihan dan dapat melanggar hukum di beberapa yurisdiksi; saran pertahanan bersifat umum dari lembaga keamanan siber.",
+ "summary": "Ransomware adalah malware yang mengenkripsi file korban dan menuntut pembayaran tebusan (umumnya kripto) dengan janji kunci dekripsinya. Serangan sering masuk lewat phishing, kredensial curian, atau kerentanan yang belum ditambal, lalu menyebar ke sistem lain sebelum enkripsi massal. Pertahanan yang lazim dirujuk adalah cadangan data offline yang teruji, patching, autentikasi multifaktor, dan segmentasi jaringan.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MASUK LEWAT PINTU BIASA",
+   "dateLabel": "Phishing dan kredensial",
+   "headline": "Biasanya bukan sihir.",
+   "art": "evidence",
+   "highlight": [
+    "PHISHING",
+    "GERAK LATERAL"
+   ],
+   "lines": [
+    "Serangan sering bermula dari lampiran phishing atau kredensial yang dicuri.",
+    "Penyerang lalu bergerak pelan di dalam jaringan mencuri sebelum mengenkripsi.",
+    "Enkripsi massal adalah babak terakhir, bukan yang pertama."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · FILE DISANDERA MATEMATIKA",
+   "dateLabel": "Kunci hanya di penyerang",
+   "headline": "Tanpa kunci, data angka acak.",
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI",
+    "KUNCI PENYERANG"
+   ],
+   "lines": [
+    "Ransomware mengenkripsi file dengan kunci acak per korban.",
+    "Kunci dekripsinya hanya dimiliki penyerang yang menuntut tebusan.",
+    "Bagi pemilik data, file sah menjadi blok-blok tak terbaca."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TEBUSAN BUKAN JAMINAN",
+   "dateLabel": "Bayar pun belum pulih",
+   "headline": "Risiko berlapis.",
+   "art": "street",
+   "highlight": [
+    "TAK ADA JAMINAN",
+    "DANA SERANGAN BARU"
+   ],
+   "lines": [
+    "Tidak ada jaminan penyerang benar-benar membuka data setelah dibayar.",
+    "Otoritas keamanan umumnya tidak menganjurkan membayar tebusan.",
+    "Ia dapat mendanai serangan berikutnya atas korban yang sama."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · JALAN PULANG NYATA",
+   "dateLabel": "Cadangan offline teruji",
+   "headline": "Pertahanan yang bekerja.",
+   "art": "archive",
+   "highlight": [
+    "BACKUP OFFLINE",
+    "MFA",
+    "PATCH"
+   ],
+   "lines": [
+    "Cadangan yang terpisah dari jaringan dan rutin diuji adalah jalan pulih utama.",
+    "Patching, MFA, dan segmentasi mempersulit masuk dan menyebar.",
+    "Pencegahan membosankan mengalahkan tebusan dramatis."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Disandera oleh kunci sendiri.",
+  "lines": [
+   "Ransomware mengenkripsi aksesmu dan menjual kuncinya kembali — tanpa jaminan.",
+   "Cadangan offline dan tambal-menetambal adalah pertahanan yang sebenarnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Siber",
+  "highlight": [
+   "ENKRIPSI",
+   "BACKUP"
+  ]
+ },
+ "aftermath": {
+  "headline": "Menjadi industri kejahatan.",
+  "lines": [
+   "Ransomware kini dioperasikan sebagai layanan dengan afiliasi dan negosiator.",
+   "Bandit digital itu punya rantai pasok sendiri."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Modern",
+  "highlight": [
+   "SERIUS"
+  ]
+ }
+}

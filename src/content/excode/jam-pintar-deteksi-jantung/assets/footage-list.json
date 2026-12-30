@@ -1,0 +1,220 @@
+{
+ "slug": "jam-pintar-deteksi-jantung",
+ "channel": "excode",
+ "title": "Jam Pintar Deteksi Jantung — Fotoplethysmography di Pergelangan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Lampu hijau membaca denyutmu. Jam pintar menyinari pergelanganmu dan mengukur pantulan darah dari denyut jantungmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · CAHAYA HIJAU MENEMBUS KULIT — Darah menyerap hijau.",
+   "dateLabel": "LED di pergelangan",
+   "brief": "Jam pintar menyalakan deretan LED hijau mungil yang menembus kulit pergelangan pengguna. Hemoglobin darah menyerap cahaya hijau jauh lebih kuat daripada jaringan di sekitarnya. Penyerapan selektif itulah kunci sensor denyut berbasis cahaya ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DARAH BERDENYUT MEMANTULKAN — Irama jadi angka.",
+   "dateLabel": "Fotodioda membaca",
+   "brief": "Setiap denyut jantung mendorong gelombang darah yang mengubah volume di bawah kulit pergelangan. Perubahan volume itu mengubah jumlah cahaya hijau yang dipantulkan kembali ke fotodioda. Algoritma mengubah gelombang pantulan itu menjadi angk",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · GERAKAN MENJADI NOISE — Berlari vs beristirahat.",
+   "dateLabel": "Saringan algoritma",
+   "brief": "Gerakan pergelangan saat berlari menciptakan noise besar yang mengganggu pembacaan pantulan cahaya itu. Algoritma modern memakai akselerometer untuk menyaring noise gerakan dari sinyal denyut murni. Penyaringan itulah yang membuat angka jam",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SEPANJANG HARI TERUS MEMANTAU — Pola terbentuk total.",
+   "dateLabel": "Tidur dan aktivitas",
+   "brief": "Jam pintar mengukur denyut terus-menerus sepanjang hari dan malam dari pergelangan pengguna. Data itu membentuk pola tidur, istirahat, dan aktivitas yang dibaca algoritma kesehatan pengguna. Satu sensor cahaya di pergelangan menjadi stasiun",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya hijau membaca darahmu.",
+   "dateLabel": "Sensor wearable",
+   "brief": "LED dan fotodioda mengubah pantulan denyut menjadi angka per menit. Algoritma menyaring noise gerakan dari sinyal murninya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pergelangan menjadi rumah sakit mini.",
+   "dateLabel": "Teknologi kesehatan",
+   "brief": "Jam pintar memantau denyutmu dari subuh hingga tidur setiap hari. Pantulan cahaya hijau adalah stetoskop abad ini di pergelangan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "LED hijau PPG",
+   "caption": "Deretan lampu hijau jam pintar yang menyinari pergelangan untuk membaca aliran darah denyutnya.",
+   "role": "SINAR HIJAU",
+   "wikiTitle": "Photoplethysmography",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Photoplethysmography",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/led-hijau-ppg",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Fotodioda penerima",
+   "caption": "Sensor penerima pantulan cahaya darah yang mengubahnya menjadi sinyal denyut jantung.",
+   "role": "BACA PANTULAN",
+   "wikiTitle": "Photoplethysmography",
+   "sourceUrl": "https://www.medit.hia.rwth-aachen.de/en/research/research/single/project/photoplethysmography-imaging-ppgi-118",
+   "imageUrl": "https://www.medit.hia.rwth-aachen.de/fileadmin/_processed_/6/0/csm_Photoplethysmographie_Imaging_PPGI_1_f5564e9294.jpg",
+   "pageTitle": "Photoplethysmography Imaging (PPGI)",
+   "credit": "www.medit.hia.rwth-aachen.de",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/fotodioda-penerima",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/fotodioda-penerima.jpg",
+   "searchQuery": "Photoplethysmography"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pergelangan pengguna",
+   "caption": "Tempat jam pintar mengukur denyut berdasar pantulan cahaya pada pembuluh di bawah kulitnya.",
+   "role": null,
+   "wikiTitle": "Wrist",
+   "sourceUrl": "https://www.mdpi.com/2306-5729/2/1/1",
+   "imageUrl": "https://pub.mdpi-res.com/data/data-02-00001/article_deploy/html/images/data-02-00001-g001.png?1569156935",
+   "pageTitle": "Description of a Database Containing Wrist PPG Signals Recorded during Physical Exercise with Both Accelerometer and Gyroscope M",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pergelangan-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pergelangan-pengguna.png",
+   "searchQuery": "Wrist photoplethysmography"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sinyal PPG denyut",
+   "caption": "Gelombang pantulan cahaya yang diolah algoritma menjadi angka detak per menit pengguna.",
+   "role": null,
+   "wikiTitle": "Pulse waveform",
+   "sourceUrl": "https://www.nature.com/articles/s41598-020-60317-7?error=cookies_not_supported&code=967dce97-a4d3-4813-9d66-b5774fb5bea8",
+   "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-020-60317-7/MediaObjects/41598_2020_60317_Fig1_HTML.png",
+   "pageTitle": "Extracting the Jugular Venous Pulse from Anterior Neck Contact Photoplethysmography Scientific Reports",
+   "credit": "www.nature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sinyal-ppg-denyut",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sinyal-ppg-denyut.png",
+   "searchQuery": "Pulse waveform photoplethysmography"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

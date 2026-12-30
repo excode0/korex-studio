@@ -1,0 +1,79 @@
+{
+ "slug": "fotokopi-xerografi-drum",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Listrik menarik serbuk gambarnya. Drum fotokopi bermuatan elektrostatik menarik toner membentuk salinan halaman aslinya....\"",
+   "expectedFile": "footage/fotokopi-xerografi-drum/prolog.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DRUM DIMUATKAN SERAGAM — Seluruh permukaan siap.",
+   "description": "Footage bab: Seluruh permukaan siap. (Muatan elektrostatik awal). Narasi: Drum logam berlapis fotosensitif mesin fotokopi terlebih dahulu diberi muatan listrik statis seragam oleh kawat korona di permukaannya. Muatan seragam itulah ka...",
+   "expectedFile": "footage/fotokopi-xerografi-drum/bab-1.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CAHAYA MENGHAPUS SEBAGIAN MUATAN — Pola gelap bertahan.",
+   "description": "Footage bab: Pola gelap bertahan. (Lensa memantulkan halaman). Narasi: Cahaya hasil pantulan halaman dokumen asli difokuskan lensa mesin tepat ke permukaan drum yang telah dimuatkan seragam itu. Bagian drum yang terkena cahaya tera...",
+   "expectedFile": "footage/fotokopi-xerografi-drum/bab-2.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TONER MENEMPEL PADA MUATAN — Pola jadi kasat mata.",
+   "description": "Footage bab: Pola jadi kasat mata. (Serbuk bermuatan lawan). Narasi: Serbuk toner hitam bermuatan listrik berlawanan kemudian ditaburkan melintasi drum yang membawa pola muatan laten gambar itu. Toner menempel persis hanya pada b...",
+   "expectedFile": "footage/fotokopi-xerografi-drum/bab-3.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ROLLER MELEBUR KE KERTAS — Salinan permanen lahir.",
+   "description": "Footage bab: Salinan permanen lahir. (Fuser panas bertekanan). Narasi: Kertas kosong ditarik melintasi drum sehingga gambar serbuk toner berpindah dari drum ke permukaan kertas salinannya. Roller fuser yang sangat panas dan berteka...",
+   "expectedFile": "footage/fotokopi-xerografi-drum/bab-4.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Muatan gambar yang tak terlihat menjadi salinan.",
+   "description": "Footage penutup jawaban: Cahaya menghapus muatan drum di bagian terang gambar dan mempertahankannya di bagian gelap membentuk pola laten. Toner bermuatan lawan menem...",
+   "expectedFile": "footage/fotokopi-xerografi-drum/vonis.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Listrik statis yang menggambar halamanmu.",
+   "description": "Footage sesudahnya: Mesin fotokopi adalah mesin muatan listrik yang menggambar ulang dokumen dengan serbuk toner hitamnya. Setiap salinan adalah pola muatan dru...",
+   "expectedFile": "footage/fotokopi-xerografi-drum/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/fotokopi-xerografi-drum/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

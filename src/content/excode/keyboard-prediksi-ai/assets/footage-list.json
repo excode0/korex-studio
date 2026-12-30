@@ -1,0 +1,220 @@
+{
+ "slug": "keyboard-prediksi-ai",
+ "channel": "excode",
+ "title": "Keyboard Prediksi AI — Kata Berikutnya yang Ditebak Model",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Keyboard menebak kata berikutnya. Model bahasa kecil di ponselmu memprediksi ketikan berikut berdasar konteks kalimatmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENEBak SEBELUM SELESAI — Berikutnya sudah disiapkan.",
+   "dateLabel": "Ketik satu kata",
+   "brief": "Baris saran di atas keyboard menampilkan tebakan kata berikutnya sebelum kau sempat mengetiknya. Tebakan itu berubah seketika mengikuti setiap kata baru yang kau tambahkan ke kalimat. Pengalaman mengetik terasa dibantu karena kata yang dica",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MODEL KECIL DI Ponsel — Tanpa server per ketukan.",
+   "dateLabel": "Bahasa lokal",
+   "brief": "Model bahasa keyboard tinggal di dalam ponsel dan berjalan lokal setiap kali kau mengetik. Ia tidak perlu mengirim setiap ketikanmu ke server untuk menebak kata berikutnya. Pelatihan lokalnya membuat saran tetap privat sekaligus seketika ta",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BELAJAR DARI KEBIASAANMU — Gaya bahasamu dicatat.",
+   "dateLabel": "Personalisasi ketikan",
+   "brief": "Model mempelajari kata-kata favorit dan pola kalimat yang sering kau pakai dari waktu ke waktu. Saran menjadi makin mirip gaya bahasamu sendiri seiring frekuensi pemakaian keyboard itu. Teman yang sama dapat memperoleh saran sangat berbeda ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KOREKSI SEDIKIT SEMPURNA — Niat dibaca dari konteks.",
+   "dateLabel": "AutoCorrect",
+   "brief": "Sistem yang sama mengoreksi ketikan meleset memakai konteks kalimat di sekeliling kata yang salah ketik itu. Kata yang secara harfiah jauh dapat menjadi benar bila konteks kalimat mendesaknya kuat ke sana. Kontekstual inilah yang membuat ko",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Keyboard membaca konteks, bukan huruf.",
+   "dateLabel": "Model di perangkat",
+   "brief": "Model lokal menebak kata berikutnya dari kalimat yang sedang ditulis. Personalisasi membuat saran berbeda untuk tiap pengguna.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kata berikutnya menunggu sebelum diketik.",
+   "dateLabel": "Ponsel pintar",
+   "brief": "Baris saran adalah tebakan konteks yang diperbarui tiap ketukan. Mengetik cepat terasa dibantu oleh model kecil di saku.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Model bahasa keyboard",
+   "caption": "Model kecil di perangkat yang memprediksi kata berikutnya dari konteks kalimat berjalan.",
+   "role": "PREDIKSI LOKAL",
+   "wikiTitle": "Keyboard prediction",
+   "sourceUrl": "https://windowsloop.com/enable-disable-on-screen-keyboard-text-prediction/",
+   "imageUrl": "https://i0.wp.com/windowsloop.com/wp-content/uploads/2020/02/on-screen-text-prediction-Windows-featured.png?fit=1500%2C844&ssl=1",
+   "pageTitle": "How to Enable or Disable On-Screen Keyboard Text Prediction",
+   "credit": "windowsloop.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/model-bahasa-keyboard",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/model-bahasa-keyboard.png",
+   "searchQuery": "Keyboard prediction prediction"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Konteks kalimatmu",
+   "caption": "Urutan kata yang sedang kau tulis dan menjadi bahan tebakan model setiap ketukan.",
+   "role": "KONTEKS AKTIF",
+   "wikiTitle": "Language model",
+   "sourceUrl": "https://sahajgodhani777.medium.com/future-live-stock-prediction-using-large-language-models-in-python-870550cda0ce?responsesOpen=true",
+   "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*3WFy0_yvq0SzNCNhf9RMFg.jpeg",
+   "pageTitle": "Future Live Stock Prediction using Large Language Models in Python. by Sahaj Godhani Medium",
+   "credit": "sahajgodhani777.medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konteks-kalimatmu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konteks-kalimatmu.png",
+   "searchQuery": "Language model prediction"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ponsel pintar",
+   "caption": "Perangkat tempat model bahasa keyboard tinggal dan belajar dari pengetikan penggunanya.",
+   "role": null,
+   "wikiTitle": "Smartphone",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Smartphone",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/ponsel-pintar",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Saran kata real time",
+   "caption": "Bilangan tebakan kata yang muncul di atas keyboard setiap kali pengguna mengetik atau berhenti.",
+   "role": null,
+   "wikiTitle": "Next word suggestion",
+   "sourceUrl": "https://ru.pinterest.com/pin/next-word-prediction-a-complete-guide--30328997483055050/",
+   "imageUrl": "https://i.pinimg.com/736x/e5/db/0b/e5db0b67f3650e5827cbaa574d774e18.jpg",
+   "pageTitle": "Next Word Prediction: A Complete Guide Database system diagram, Neural networks lisp resources, Algorithm explanation diagram",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/saran-kata-real-time",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/saran-kata-real-time.jpg",
+   "searchQuery": "Next word suggestion prediction"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

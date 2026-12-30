@@ -1,0 +1,65 @@
+DOWNLOAD LIST — deepfake-deteksi-muka (channel excode)
+Judul: Deepfake — Wajah yang Dipinjam Mesin
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Deepfake, Deepfake
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Deepfake meminjam wajah seseorang lewat jaringan saraf — menukar ekspresi, menggerakkan bibir kata lain, bahkan menghidupkan potret diam. Is
+     Isi narasi:  Deepfake — Wajah yang Dipinjam Mesin
+     Sumber ditemukan sebelumnya (authentic): archive.org:Popcornarchive-preview2BowserDeepfake — Preview 2 Bowser Deepfake
+       -> https://archive.org/download/Popcornarchive-preview2BowserDeepfake/Popcornarchive-preview2BowserDeepfake.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu akun, satu istilah.
+     Isi narasi:  Pada akhir 2017 pengguna forum mempopulerkan kata ‘deepfake’ untuk video tukar wajah dengan deep learning. Teknik awalnya memakai autoencoder yang belajar wajah
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-jRAewR5OYEk — #macron #trogneux #deepfake
+       -> https://archive.org/download/youtube-jRAewR5OYEk/jRAewR5OYEk.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Artefak makin mengecil.
+     Isi narasi:  Generator berkembang dari GAN ke model difusi dan reenactment penggerak wajah. Bibir, ekspresi, dan kepala kini digerakkan mengikuti audio dengan semakin sinkro
+     Sumber ditemukan sebelumnya (authentic): archive.org:cactus-mc-coy-deepfake — Cactus Mc Coy Deepfake
+       -> https://archive.org/download/cactus-mc-coy-deepfake/Cactus%20McCoy%20Deepfake.ia.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Perlombaan probabilitas.
+     Isi narasi:  Detektor memeriksa kedipan tidak wajar, sinkron bibir-audio, dan tepi wajah yang retak. Hasilnya skor probabilitas, bukan kepastian mutlak. Detektor terbaik pun
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Sumber lebih penting dari mata.
+     Isi narasi:  Tanda asal konten (provenance) dan cek sumber kini sama pentingnya dengan deteksi visual. Literasi media mengajarkan memeriksa asal sebelum menyimpulkan. Mata m
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Mata bukan lagi bukti.
+     Isi narasi:  Generator dan detektor berlari beriringan tanpa garis akhir yang pasti. Di era deepfake, sumber konten sama berharganya dengan isinya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Regulasi dan watermark berkembang.
+     Isi narasi:  Standar provenance konten dan kewajiban label sintetis sedang dibangun berbagai yurisdiksi. Wajah pinjaman mesin itu kini harus membawa labelnya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

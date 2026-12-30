@@ -1,0 +1,223 @@
+{
+ "slug": "sensor-gerak-pir",
+ "channel": "excode",
+ "title": "Sensor Gerak PIR — Mata Inframerah yang Membaca Hangat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Mata_sensor membaca kehangatanmu. Sensor gerak PIR menyalakan lampu saat panas tubuhmu bergerak di bidang pandangnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TAK MEMANCAR APA PUN — Hanya menerima hangat.",
+   "dateLabel": "Pasif sejati",
+   "brief": "Sensor gerak PIR adalah perangkat pasif yang tidak memancarkan gelombang apa pun ke ruangan sama sekali. Ia hanya menerima radiasi panas inframerah yang dipancarkan tubuh manusia dan benda hangat lainnya. Sifat pasif itulah yang membuat sen",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LENSA MEMBAGI ZONA — Bidang pandang terpotong.",
+   "dateLabel": "Fresnel plastik",
+   "brief": "Lensa Fresnel berlekuk di depan sensor membagi ruang di depannya menjadi banyak zona pandang inframerah. Setiap zona memfokuskan radiasinya sendiri ke elemen piroelektrik mungil di belakang lensa tersebut. Pembagian zona itulah yang membuat",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BERGERAK MEMICU SINYAL — Lampu menyala otomatis.",
+   "dateLabel": "Perubahan radiasi panas",
+   "brief": "Saat manusia hangat bergerak melintasi zona-zona pandang sensor, radiasi panas yang diterimanya berubah tiba-tiba. Perubahan mendadak itulah sinyal listrik yang memicu relai menyalakan lampu koridor secara otomatis. Tidak ada tombol yang di",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DIAM MEMATIKAN KEMBALI — Gelap hemat otomatis.",
+   "dateLabel": "Waktu tunda sensor",
+   "brief": "Setelah tidak ada perubahan radiasi panas terdeteksi selama waktu tunda yang diatur, sensor mematikan lampunya. Koridor yang kembali kosong menjadi gelap dan hemat listrik kembali secara otomatis sepenuhnya. Siklus nyala-gerak-mati inilah k",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mata panas yang membaca gerakanmu.",
+   "dateLabel": "Sensor gerak",
+   "brief": "Sensor PIR pasif hanya menerima radiasi hangat tubuh yang berubah melintasi zonanya. Lensa Fresnel membagi pandangannya agar gerakan sekecil apa pun memicu lampu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lampu yang menyala oleh kehangatanmu.",
+   "dateLabel": "Koridor rumah",
+   "brief": "Tubuhmu sendiri adalah pemicu sakelar koridor yang tak terlihat itu. Tanpa pancaran apa pun, mata inframerahnya berjaga nyaris tanpa daya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sensor piroelektrik PIR",
+   "caption": "Elemen penerima radiasi panas pasif yang mengubah perubahan inframerah tubuh menjadi sinyal pemicu lampu.",
+   "role": "BACA PANAS",
+   "wikiTitle": "Passive infrared sensor",
+   "sourceUrl": "https://www.circuitspecialists.com/osep_passive_infrared_sensor_module_pir-02",
+   "imageUrl": "https://www.circuitspecialists.com/content/564192/PIR-02-1.jpg",
+   "pageTitle": "OSEPP Passive Infrared Sensor (PIR) Module - PIR-02",
+   "credit": "www.circuitspecialists.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sensor-piroelektrik-pir",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sensor-piroelektrik-pir.jpg",
+   "searchQuery": "Passive infrared sensor infrared"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lensa Fresnel sensor gerak",
+   "caption": "Lensa plastik berlekuk yang membagi bidang pandang sensor gerak menjadi banyak zona deteksi panas.",
+   "role": "BAGI ZONA",
+   "wikiTitle": "Fresnel lens",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Steamer_lens",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MuseeMarine-phareFresnel-p1000466.jpg/960px-MuseeMarine-phareFresnel-p1000466.jpg",
+   "pageTitle": "Fresnel lens - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lensa-fresnel-sensor-gerak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lensa-fresnel-sensor-gerak.jpg",
+   "searchQuery": "Fresnel lens"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Koridor dan garasi rumah",
+   "caption": "Tempat sensor PIR menyalakan lampu otomatis saat penghuni bergerak melintasi bidang pandangnya.",
+   "role": null,
+   "wikiTitle": "Home corridors",
+   "sourceUrl": "https://uk.pinterest.com/pin/691091505338566161/",
+   "imageUrl": "https://i.pinimg.com/736x/f4/b7/34/f4b73425fe3878c3de9a8fe8d86426a3.jpg",
+   "pageTitle": "Indirect lightings: the touch of modernity you never knew you needed Home lighting design, House design, Corridors design home",
+   "credit": "uk.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/koridor-dan-garasi-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/koridor-dan-garasi-rumah.jpg",
+   "searchQuery": "Home corridors infrared"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Radiasi panas tubuh manusia",
+   "caption": "Sinyal inframerah hangat yang diterima sensor PIR berubah saat tubuh bergerak melintasi zonanya.",
+   "role": null,
+   "wikiTitle": "Body heat radiation",
+   "sourceUrl": "https://www.universityofcalifornia.edu/news/mosquitoes-sense-infrared-body-heat-help-track-humans-down",
+   "imageUrl": "https://www.universityofcalifornia.edu/sites/default/files/2024-08/infrared-human%20arm.jpg",
+   "pageTitle": "Mosquitoes sense infrared from body heat to help track humans down University of California",
+   "credit": "www.universityofcalifornia.edu",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/radiasi-panas-tubuh-manusia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/radiasi-panas-tubuh-manusia.jpg",
+   "searchQuery": "Body heat radiation infrared"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

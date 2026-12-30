@@ -1,0 +1,79 @@
+{
+ "slug": "kunci-imobilizer-motor",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Chip di kunci motor menolak pencuri bodongnya. Imobilizer menukar kode radio transponder kuncimu dengan ECU sebelum moto...\"",
+   "expectedFile": "footage/kunci-imobilizer-motor/prolog.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KUNCI LOGAM SAJA TAK CUKUP — Chip tetap ditagih.",
+   "description": "Footage bab: Chip tetap ditagih. (Silinder cocok fisik). Narasi: Memutar kunci logam sepeda motor modern yang cocok bentuknya dengan silinder kuncinya saja tidak lagi cukup untuk menyalakan mesin motor tersebut sama sekali. D...",
+   "expectedFile": "footage/kunci-imobilizer-motor/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ANTENA MENGINDUKSI CHIP PASIF — Daya tanpa baterai chip.",
+   "description": "Footage bab: Daya tanpa baterai chip. (Cincin kumparan silinder kunci). Narasi: Antena cincin kumparan di sekitar silinder kunci motor itu menghasilkan medan magnet induksi ketika kunci dimasukkan dan diputar pengendaranya di sana. Medan ma...",
+   "expectedFile": "footage/kunci-imobilizer-motor/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KODE COCOK ECU MENGIZINKAN — Injeksi bahan bakar boleh.",
+   "description": "Footage bab: Injeksi bahan bakar boleh. (Pengapian dihidupkan sistem). Narasi: Chip transponder yang terinduksi itu membalas menstransmisikan kode identifikasi uniknya kembali ke antena cincin imobilizer motornya secara radio. ECU sepeda m...",
+   "expectedFile": "footage/kunci-imobilizer-motor/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUPLIKASI LOGAM TANPA CHIP GAGAL — Motor tetap mati total.",
+   "description": "Footage bab: Motor tetap mati total. (Pencuri kunci palsu). Narasi: Pencuri sepeda motor yang berhasil membuat duplikasi kunci logam fisik yang cocok silindernya saja tetap tidak dapat menyalakan mesin motor tersebut sama sekali...",
+   "expectedFile": "footage/kunci-imobilizer-motor/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kode radio chip kecil gerbang pengapian motornya.",
+   "description": "Footage penutup jawaban: Chip transponder tanpa baterai di kepala kunci motor diinduksi daya oleh antena cincin kumparan silinder kuncinya membalas kode identifikasi...",
+   "expectedFile": "footage/kunci-imobilizer-motor/vonis.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kunci motor yang berbicara radio dengan otaknya.",
+   "description": "Footage sesudahnya: Kepala kunci sepeda motormu berisi chip pasif yang berbicara kode identifikasi radio dengan ECU-nya setiap kali diputar pengendaranya di sil...",
+   "expectedFile": "footage/kunci-imobilizer-motor/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kunci-imobilizer-motor/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

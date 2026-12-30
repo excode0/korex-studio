@@ -1,0 +1,79 @@
+{
+ "slug": "proyektor-dlp-cermin",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jutaan cermin kecil membentuk gambarmu. Chip DLP mengayunkan cermin mikroskopisnya on-off ribuan kali per detik untuk la...\"",
+   "expectedFile": "footage/proyektor-dlp-cermin/prolog.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JUTAAN CERMIN LEBIH KECIL DARI RAMBUT — Permukaan cermin raksasa.",
+   "description": "Footage bab: Permukaan cermin raksasa. (Chip semikonduktor DMD). Narasi: Chip DLP proyektor adalah semikonduktor yang permukaannya dipenuhi jutaan cermin mikroskopis yang sangat kecil. Setiap cermin mikroskopis itu berukuran lebih ke...",
+   "expectedFile": "footage/proyektor-dlp-cermin/bab-1.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERAYUN RIBUAN KALI PER DETIK — Pantul atau buang cahaya.",
+   "description": "Footage bab: Pantul atau buang cahaya. (On-off digital). Narasi: Setiap cermin mikroskopis dapat berayun miring on atau off hingga ribuan kali setiap detik mengikuti sinyal gambarnya. Posisi on memantulkan cahaya lampu proyek...",
+   "expectedFile": "footage/proyektor-dlp-cermin/bab-2.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RODA WARNA MEMBERI WARNA — Bergantian sangat cepat.",
+   "description": "Footage bab: Bergantian sangat cepat. (Segmen merah hijau biru). Narasi: Proyektor DLP satu chip memakai roda warna berputar cepat yang menyisipkan warna bergantian pada cahaya lampunya. Cermin-cermin itu memantulkan warna-warna roda...",
+   "expectedFile": "footage/proyektor-dlp-cermin/bab-3.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GAMBAR RAKSASA DARI MIKROSKOPIS — Kecil dari dekat utuh jauh.",
+   "description": "Footage bab: Kecil dari dekat utuh jauh. (Dinding jadi layar). Narasi: Dari kejauhan gambar yang dipantulkan jutaan cermin mikroskopis itu tampak sebagai film raksasa yang menyatu utuh di layar. Dari dekat chip DMD-nya sendiri adal...",
+   "expectedFile": "footage/proyektor-dlp-cermin/bab-4.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jutaan cermin berayun membentuk gambar.",
+   "description": "Footage penutup jawaban: Chip DLP berisi jutaan cermin mikroskopis yang berayun on-off ribuan kali per detik mengikuti sinyal gambar digitalnya. Roda warna cepat men...",
+   "expectedFile": "footage/proyektor-dlp-cermin/vonis.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Layar raksasa dari cermin rambut.",
+   "description": "Footage sesudahnya: Proyektor DLP memantulkan kota cermin mikroskopis-chipnya menjadi gambar raksasa di dinding. Kedipan on-off ribuan kali per detik adalah den...",
+   "expectedFile": "footage/proyektor-dlp-cermin/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/proyektor-dlp-cermin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

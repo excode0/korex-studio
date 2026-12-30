@@ -1,0 +1,59 @@
+DOWNLOAD LIST — ram-vs-penyimpanan (channel excode)
+Judul: RAM vs Penyimpanan — Meja Kerja vs Gudang Arsip
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Random-access memory, Memory paging, RAM vs Penyimpanan
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: RAM itu meja kerjamu: semua yang sedang dikerjakan terbuka di atasnya, tapi begitu listrik mati, mejanya langsung kosong. Penyimpanan adalah
+     Isi narasi:  RAM vs Penyimpanan — Meja Kerja vs Gudang Arsip
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: RAM tidak menyimpan apa pun.
+     Isi narasi:  RAM menyimpan program dan data yang sedang bekerja. Begitu komputer mati, seluruh isi RAM lenyap seketika. Itulah sebabnya pekerjaan yang belum disimpan bisa hi
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: File menginap bertahun-tahun.
+     Isi narasi:  SSD dan HDD menyimpan file tanpa membutuhkan daya. Foto, dokumen, dan sistem operasi tinggal di sana dengan aman. Harganya: jauh lebih lambat dijangkau daripada
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: RAM adalah lantai kerjanya.
+     Isi narasi:  CPU tidak menjalankan program langsung dari penyimpanan. Sistem operasi memuatnya ke RAM terlebih dahulu. RAM penuh membuat komputer mulai menukar data ke penyi
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Terasa di multitasking.
+     Isi narasi:  RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret. Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat. Dua
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Meja untuk bekerja, gudang untuk menyimpan.
+     Isi narasi:  RAM volatile dan kilat, penyimpanan permanen dan lambat. Komputer membutuhkan keduanya persis karena mereka berbeda.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Hibrida makin canggih.
+     Isi narasi:  NVMe dan RAM generasi baru mempersempit jurang kecepatan keduanya. Meja dan gudang kini dihubungkan jalan tol serat optik digital.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

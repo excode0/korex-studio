@@ -1,0 +1,223 @@
+{
+ "slug": "wifi-lemot-banyak-perangkat",
+ "channel": "excode",
+ "title": "Mengapa WiFi Lemot saat Ramai — Satu Udara untuk Semua",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Wifi melambat saat ramai. Puluhan perangkat bergantian bicara pada udara yang sama dan router membagi giliran mereka.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HANYA SATU BOLEH BICARA — Antrean di udara.",
+   "dateLabel": "Medium bersama",
+   "brief": "Perangkat WiFi mendengarkan dulu sebelum bicara agar tidak bertabrakan dengan transmisi lain di kanalnya. Satu bicara berlangsung, semua perangkat lain pada kanal itu menunggu gilirannya tiba. Antrean bicara inilah fondasi cara kerja seluru",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PULUHAN REBUT GILIRAN — Lawnmower antrean panjang.",
+   "dateLabel": "Rumah modern",
+   "brief": "Rumah modern menyambungkan puluhan perangkat: ponsel, televisi, lampu, kamera, hingga jam tangan. Semua antrean itu dibagi router bergiliran sehingga tiap perangkat menunggu lebih lama. Semakin banyak yang bicara, semakin lambat giliran ter",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TETANGGA IKUT BICARA — Boros udara bersama.",
+   "dateLabel": "Interferensi kanal",
+   "brief": "Router tetangga pada kanal yang sama ikut menghabiskan udara yang sama di sekeliling rumahmu. Perangkatmu harus menunggu kanal kosong dari interferensi asing itu sebelum bicara. Memilih kanal yang lebih sepi sering memperbaiki kecepatan tan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · YANG MENANG ADALAH YANG DEKAT — Sinyal lemah diulang.",
+   "dateLabel": "Jarak router",
+   "brief": "Perangkat jauh dari router mengirim dengan kecepatan rendah dan sering mengulang paket yang gagal. Pengulangan itu menyita udara lebih lama dan memperlambat antrean semua perangkat lain. Memindahkan router ke tengah rumah terpusat sering me",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Udara adalah sumber daya antrean.",
+   "dateLabel": "Jaringan rumah",
+   "brief": "Satu kanal hanya melayani satu pembicara pada satu saat. Puluhan perangkat dan tetangga membagi giliran yang sama.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cepat adalah soal giliran.",
+   "dateLabel": "Wifi rumah",
+   "brief": "Router tengah dan kanal sepi mengembalikan kecepatan rumahmu. Semakin sedikit rebutan udara, semakin lapang setiap perangkat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Medium udara bersama WiFi",
+   "caption": "Saluran radio satu kanal yang hanya boleh dipakai satu perangkat bicara pada satu saat.",
+   "role": "GILIRAN BICARA",
+   "wikiTitle": "Wi-Fi",
+   "sourceUrl": "https://www.picochip.com/wireless-network-changing-world/",
+   "imageUrl": "https://www.picochip.com/wp-content/uploads/Wireless-Network.jpg",
+   "pageTitle": "25 Ways Wireless Network is Changing the World Today",
+   "credit": "www.picochip.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/medium-udara-bersama-wifi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/medium-udara-bersama-wifi.jpg",
+   "searchQuery": "Wi-Fi wireless"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Router rumah",
+   "caption": "Pengatur lalu lintas udara rumah yang membagi giliran bicara antar perangkat terhubung.",
+   "role": "REGULATOR",
+   "wikiTitle": "Wireless router",
+   "sourceUrl": "https://helptechco.com/content/X5000R",
+   "imageUrl": "https://helptechco.com/files/X5000R_04.png",
+   "pageTitle": "TOTOLINK (X5000R) AX1800 Wireless Dual Band Gigabit Router Help Tech Co. Ltd",
+   "credit": "helptechco.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/router-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/router-rumah.png",
+   "searchQuery": "Wireless router wireless"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Rumah padat perangkat",
+   "caption": "Lingkungan dengan puluhan gawai terhubung yang berebut giliran bicara pada router yang sama.",
+   "role": null,
+   "wikiTitle": "Smart home",
+   "sourceUrl": "https://www.ixbt.com/live/chome/xiaomi-smart-wireless-switch---besprovodnaya-knopka-dlya-upravleniya-sistemoy-umnyy-dom.html",
+   "imageUrl": "https://img.ixbt.site/live/images/original/00/32/07/2017/03/05/096dec29e8.jpg",
+   "pageTitle": "Xiaomi Smart Wireless Switch - Ð±ÐµÑÐ¿ÑÐ¾Ð²Ð¾Ð´Ð½Ð°Ñ ÐºÐ½Ð¾Ð¿ÐºÐ° Ð´Ð»Ñ ÑÐ¿ÑÐ°Ð²Ð»ÐµÐ½Ð¸Ñ ÑÐ¸ÑÑÐµÐ¼Ð¾Ð¹ ÑÐ¼Ð½ÑÐ¹ Ð´Ð¾Ð¼ / Ð¢ÐµÑÐ½Ð¸ÐºÐ° Ð´Ð»Ñ Ð´Ð¾Ð¼Ð° / iXBT Live",
+   "credit": "www.ixbt.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rumah-padat-perangkat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rumah-padat-perangkat.jpg",
+   "searchQuery": "Smart home wireless"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Analisis kanal WiFi",
+   "caption": "Pemetaan jaringan tetangga pada kanal yang sama yang menyebabkan interferensi dan tunggu.",
+   "role": null,
+   "wikiTitle": "WiFi channel analysis",
+   "sourceUrl": "https://www.digitalcitizen.life/pick-best-channel-your-wireless-network-using-wifi-analyzer-android/",
+   "imageUrl": "https://www.digitalcitizen.life/wp-content/uploads/2016/04/netspot_wifi_analyzer-4.png",
+   "pageTitle": "Use NetSpot WiFi Analyzer to identify the best channel for your Wi-Fi",
+   "credit": "www.digitalcitizen.life",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/analisis-kanal-wifi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/analisis-kanal-wifi.png",
+   "searchQuery": "WiFi channel analysis wireless"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

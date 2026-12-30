@@ -1,0 +1,59 @@
+DOWNLOAD LIST — layar-sentuh-kapasitif (channel excode)
+Judul: Layar Sentuh Kapasitif — Jarimu Mengubah Medan Listrik
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Touchscreen, IPhone (1st generation), Layar Sentuh Kapasitif
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Layar sentuh ponselmu tidak merasakan tekanan. Ia merasakan listrik: pola elektroda transparan di bawah kaca menyimpan medan kecil, dan jari
+     Isi narasi:  Layar Sentuh Kapasitif — Jarimu Mengubah Medan Listrik
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sentuh mengubah kapasitor.
+     Isi narasi:  Di bawah kaca layar tersembunyi grid elektroda transparan. Tiap perpotongan baris-kolom menyimpan muatan listrik kecil. Jarimu yang konduktif menyerap muatan it
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Titik sentuh ditemukan.
+     Isi narasi:  Pengendali mengukur perubahan kapasitansi di setiap perpotongan. Baris dan kolom dengan gangguan terbesar menunjukkan koordinat sentuh. Itulah cara layar menget
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dua jari kini bahasa.
+     Isi narasi:  Sebelum 2007, layar sentuh resistif dengan tekanan mendominasi ponsel biasa. iPhone generasi pertama mempopulerkan kapasitif multitouch untuk cubitan zoom. Pinc
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Konduktivitas yang dibutuhkan.
+     Isi narasi:  Sarung tangan tebal yang insulatif memblokir gangguan listrik itu. Karena itu layar kapasitif memerlukan kulit langsung atau stylus konduktif khusus. Teknologi 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sentuhan yang dibaca sebagai listrik.
+     Isi narasi:  Grid kapasitif merasakan perubahan muatan oleh jarimu, bukan tekanan tekanannya. Multitouch 2007 mengubah jari menjadi pena universal.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Stylus dan haptik berkembang.
+     Isi narasi:  Pena aktif dan umpan balik getaran kini memperhalus pengalaman sentuh. Jari konduktif itu kini punya banyak dialek.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

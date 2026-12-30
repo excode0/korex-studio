@@ -1,0 +1,59 @@
+DOWNLOAD LIST — arm-vs-x86-prosesor (channel excode)
+Judul: ARM vs x86 — Dua Filosofi Otak Komputer
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): ARM architecture family, X86, Reduced instruction set computer, ARM vs x86
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ponselmu hampir pasti memakai ARM, laptop kantormu hampir pasti x86. Bukan soal siapa lebih cepat hari ini — ini dua filosofi: ARM lahir seb
+     Isi narasi:  ARM vs x86 — Dua Filosofi Otak Komputer
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Instruksi kecil, daya kecil.
+     Isi narasi:  ARM lahir di Acorn Computers Inggris pada 1985 sebagai prosesor RISC. Instruksinya sederhana dan seragam sehingga chipnya hemat daya dan murah dibuat. Itulah DN
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kompatibilitas sebagai mahkota.
+     Isi narasi:  Keluarga x86 bermula dari Intel 8086 pada 1978. Instruksinya kompleks dan panjang, tetapi program lama tetap berjalan sampai hari ini. Kompatibilitas mundur itu
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Baterai adalah segalanya.
+     Isi narasi:  Ponsel tidak punya ruang untuk daya x86 klasik. ARM menang telak karena efisiensinya per watt. Praktis seluruh ponsel dan tablet dunia kini berbasis ARM.
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Label lama, isi baru.
+     Isi narasi:  ARM kini masuk laptop dan server kelas atas dengan performa besar. x86 modern mengurai instruksi kompleksnya menjadi operasi sederhana secara internal. Perang l
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dua jalan menuju otak yang sama fungsinya.
+     Isi narasi:  ARM menang di hemat daya dan ponsel; x86 menang di warisan kompatibilitas PC. Hari ini batasnya adalah ekosistem, bukan sekadar instruksi.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Apple Silicon bukti pergeseran.
+     Isi narasi:  Chip Apple berbasis ARM sejak 2020 menunjukkan ARM dapat menanggung laptop kelas atas. Perbatasan 1985–1978 itu kini benar-benar kabur.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

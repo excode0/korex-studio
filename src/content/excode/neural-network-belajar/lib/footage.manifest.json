@@ -1,0 +1,79 @@
+{
+ "slug": "neural-network-belajar",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Neural network tidak belajar seperti manusia membaca buku. Ia menebak, diukur seberapa salah tebakannya, lalu menyesuaik...\"",
+   "expectedFile": "footage/neural-network-belajar/prolog.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TEBAK, UKUR SALAH, SESUAIKAN — Kesalahan adalah guru.",
+   "description": "Footage bab: Kesalahan adalah guru. (Loop belajar). Narasi: Model diberi contoh dan diminta menebak jawabannya. Selisih tebakannya dengan jawaban benar dihitung sebagai loss. Bobot-bobotnya lalu digeser sedikit ke arah y...",
+   "expectedFile": "footage/neural-network-belajar/bab-1.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JUTAAN TOMBOL KECIL — Setiap sambungan punya angka.",
+   "description": "Footage bab: Setiap sambungan punya angka. (Bobot koneksi). Narasi: Neuron buatan saling terhubung lewat koneksi berbobot. Menyesuaikan satu bobot saja tidak mengubah keluaran banyak. Kekuatan jaringan lahir dari penyesuaian ser...",
+   "expectedFile": "footage/neural-network-belajar/bab-2.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BACKPROPAGATION MENJALANKAN — Siapa bersalah berapa.",
+   "description": "Footage bab: Siapa bersalah berapa. (Rantai kesalahan). Narasi: Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total. Gradient descent menggerakkannya menuruni lereng loss. Iterasi kecil yang diu...",
+   "expectedFile": "footage/neural-network-belajar/bab-3.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN OTAK, TAPI BERGUNA — Model, bukan makhluk.",
+   "description": "Footage bab: Model, bukan makhluk. (Generalisasi pola). Narasi: Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat. Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia. Ia m...",
+   "expectedFile": "footage/neural-network-belajar/bab-4.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Salah yang dibenahi jutaan kali adalah belajar.",
+   "description": "Footage penutup jawaban: Bobot disesuaikan dari kesalahan lewat backpropagation sampai pola mengkristal. Neural network adalah fungsi yang belajar bentuknya dari con...",
+   "expectedFile": "footage/neural-network-belajar/vonis.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Skala model meledak.",
+   "description": "Footage sesudahnya: Model modern mencapai ratusan miliar sampai triliunan parameter. Tombol kecil 2012 itu kini menjadi mesin terbesar di pusat data....",
+   "expectedFile": "footage/neural-network-belajar/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/neural-network-belajar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

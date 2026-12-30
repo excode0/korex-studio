@@ -1,0 +1,223 @@
+{
+ "slug": "relai-elektromagnetik-sakelar",
+ "channel": "excode",
+ "title": "Relai Elektromagnetik — Sakelar Kuat oleh Arus Kecil",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Arus kecil mengendalikan beban raksasa. Relai elektromagnetik membiarkan sinyal mini menggeser kontak daya besarnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ARUS KECIL MASUK KUMPARAN — Daya sangat kecil.",
+   "dateLabel": "Sinyal kontrol komputer",
+   "brief": "Arus listrik kecil dari sirkuit kontrol komputer atau sensor mengalir melalui lilitan kumparan tembaga relai elektromagnetiknya itu. Arus kecil itu tidak pernah mengalir ke beban daya besar yang dikendalikan relai tersebut sama sekali di si",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KUMPARAN JADI ELEKTROMAGNET — Armature bergerak mendekat.",
+   "dateLabel": "Lilitan menarik besi",
+   "brief": "Arus kecil yang mengalir membuat kumparan relai itu menjadi elektromagnet yang kuat menarik armature besi lunak di dekatnya dengan cepat. Armature yang tertarik itu berputar menggerakkan mekanisme kontak sakelar relai pada sisi daya besarny",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KONTAK BESAR MENUTUP SIRKUIT — Sirkuit beban mengalir.",
+   "dateLabel": "Daya terpisah total",
+   "brief": "Kontak-kontak logam relai yang terpisah sama sekali dari sirkuit kumparannya itu menutup menghubungkan beban listrik bertegangan besar di luarnya. Arus daya besar mengalir melalui kontak tertutup itu menghidupkan motor, lampu, dan pemanas i",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PUTUS SAAT ARUS HILANG — Aman gagal tertutup.",
+   "dateLabel": "Pegas mengembalikan kontak",
+   "brief": "Begitu arus kecil kumparan relai berhenti mengalir, medan magnetnya hilang dan pegas pengembali mendorong armature menjauh dari kumparannya. Kontak daya besarnya terbuka kembali memutus sirkuit beban luarnya secara otomatis tanpa campur tan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kecil mengendalikan besar dengan isolasi total.",
+   "dateLabel": "Kontrol listrik",
+   "brief": "Arus kecil kumparan relai membuat elektromagnet menarik armature menggerakkan kontak daya besar di sirkuit terpisah sama sekali dari kontrol komputer penggunanya. Kontak tertutupnya mengalirkan daya beban besar ke motor dan lampu, dan pegas",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sakelar kuat yang digerakkan bisikan arus.",
+   "dateLabel": "Panel kontrol",
+   "brief": "Relai elektromagnetik adalah penerjemah antara sirkuit kecil komputer dan beban listrik raksasa panel kontrol penggunanya. Isolasi kontak dayanya membuat arus kecil tak pernah bersentuhan dengan tegangan besar yang dikendalikannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kumparan relai elektromagnetik",
+   "caption": "Lilitan tembaga pemicu yang menjadi elektromagnet menarik armature sakelar kontak daya besarnya saat dialiri arus kecilnya.",
+   "role": "TARIK ARUS KECIL",
+   "wikiTitle": "Relay coil",
+   "sourceUrl": "https://alramizequip.com/product/coil-relay/",
+   "imageUrl": "https://alramizequip.com/wp-content/uploads/2024/09/41ycJRgqjqL._AC_UF10001000_QL80_.jpg",
+   "pageTitle": "COIL RELAY - Al-Ramize",
+   "credit": "alramizequip.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kumparan-relai-elektromagnetik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kumparan-relai-elektromagnetik.jpg",
+   "searchQuery": "Relay coil relay"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Armature relai bergerak",
+   "caption": "Bilah besi lunak penggerak kontak yang ditarik kumparan elektromagnetik relai menutup kontak daya besar sirkuit beban luarnya.",
+   "role": "GERAK KONTAK",
+   "wikiTitle": "Relay armature",
+   "sourceUrl": "https://www.tecisoft.com/products/altronix-rdc24-relay",
+   "imageUrl": "https://www.tecisoft.com/cdn/shop/products/Altronix-RDC24-Relay.jpg?v=1691052872",
+   "pageTitle": "Altronix Rdc24 Relay",
+   "credit": "www.tecisoft.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/armature-relai-bergerak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/armature-relai-bergerak.jpg",
+   "searchQuery": "Relay armature relay"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Panel kontrol industri rumah",
+   "caption": "Tempat relai mengendalikan motor dan lampu beban besarnya oleh sinyal kecil komputer kontrol penggunanya.",
+   "role": null,
+   "wikiTitle": "Control panels",
+   "sourceUrl": "https://ie-corp.com/relay-control-panels-and-enclosures/",
+   "imageUrl": "https://ie-corp.com/wp-content/uploads/2020/11/RCP-002-scaled.jpg",
+   "pageTitle": "Relay Control Panels and Enclosures - IE Corp",
+   "credit": "ie-corp.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/panel-kontrol-industri-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/panel-kontrol-industri-rumah.jpg",
+   "searchQuery": "Control panels relay"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Isolasi sirkuit relai",
+   "caption": "Pemisahan listrik total antara sirkuit kumparan kontrol kecil dan sirkuit kontak daya besar yang dikendalikannya.",
+   "role": null,
+   "wikiTitle": "Isolation gap",
+   "sourceUrl": "https://raspberrypi.stackexchange.com/questions/17159/how-to-add-isolation-between-raspberry-pi-and-relay-board",
+   "imageUrl": "https://i.sstatic.net/Q30TC.jpg",
+   "pageTitle": "gpio - How to add isolation between raspberry pi and relay board? - Raspberry Pi Stack Exchange",
+   "credit": "raspberrypi.stackexchange.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/isolasi-sirkuit-relai",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/isolasi-sirkuit-relai.jpg",
+   "searchQuery": "Isolation gap relay"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

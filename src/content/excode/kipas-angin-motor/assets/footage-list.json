@@ -1,0 +1,223 @@
+{
+ "slug": "kipas-angin-motor",
+ "channel": "excode",
+ "title": "Kipas Angin Motor — Medan Magnet yang Berputar",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kipas berputar oleh magnet tak terlihat. Medan magnet motor induksi menyeret baling-baling menggerakkan udara kamarmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · STATOR MEMBUAT MEDAN PUTAR — Magnet tak terlihat.",
+   "dateLabel": "Arus bolak-balik",
+   "brief": "Kumparan stator kipas dialiri arus bolak-balik yang arah magnetnya berubah terus-menerus sangat cepat. Perubahan itu menciptakan medan magnet yang tampak berputar mengelilingi pusat motor kipas. Medan berputar tak terlihat inilah mesin peng",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · ROTOR DISERET MEDAN — Kejar tanpa kontak.",
+   "dateLabel": "Induksi elektromagnetik",
+   "brief": "Medan magnet berputar stator menginduksi arus listrik di dalam batang-batang rotor aluminiumnya. Arus induksi itu menciptakan medan sendiri yang diseret medan stator agar ikut berputar mengejarnya. Rotor berputar tanpa sikat dan tanpa konta",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BALING MEMOTONG UDARA — Angin lahir.",
+   "dateLabel": "Poros ke baling",
+   "brief": "Poros rotor yang berputar menggerakkan baling-baling plastik besar di depan motor kipas angin tersebut. Bilah baling yang miring memotong udara dan mendorongnya maju sebagai angin sejuk ke ruangan. Segera setelah inti motor berputar, penghu",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KAPASITOR MEMBANTU MULAI — Dorongan putaran pertama.",
+   "dateLabel": "Fase awal listrik",
+   "brief": "Motor fase tunggal tidak dapat mulai berputar sendiri dari diam tanpa bantuan fase tambahan. Kapasitor start memberi beda fase awal yang menciptakan medan putar permulaan untuk rotornya. Sekali berputar, motor induksi itu mempertahankan put",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Magnet berputar menyeret baling.",
+   "dateLabel": "Motor induksi",
+   "brief": "Stator menciptakan medan berputar yang menginduksi dan menyeret rotor kipas. Tanpa sikat dan kontak, baling-baling memotong udara ruangan sejuk.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angin sejuk dari magnet tak terlihat.",
+   "dateLabel": "Tropis malam",
+   "brief": "Kipas listrik adalah medan magnet berputar yang menyeret bilah-bilahnya. Kapasitor mungilnya memberi hidup setiap kali sakelar dinyalakan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Motor induksi kipas",
+   "caption": "Motor arus bolak-balik tanpa sikat yang medan magnet berputarnya menyeret rotor kipas berputar.",
+   "role": "MEDAN PUTAR",
+   "wikiTitle": "Induction motor",
+   "sourceUrl": "https://engineeringlearn.com/operation-of-induction-motor/",
+   "imageUrl": "https://engineeringlearn.com/wp-content/uploads/2021/03/Operation-of-Induction-Motor-Three-Phase-Induction-Motor-1024x539.jpg",
+   "pageTitle": "Operation of Induction Motor - Engineering Learn",
+   "credit": "engineeringlearn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/motor-induksi-kipas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/motor-induksi-kipas.jpg",
+   "searchQuery": "Induction motor induction"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rotor kipas angin",
+   "caption": "Bagian berputar motor yang diseret medan stator dan menggerakkan baling-baling pendingin ruangan.",
+   "role": "DISERET MEDAN",
+   "wikiTitle": "Fan rotor",
+   "sourceUrl": "https://sy-motor.en.made-in-china.com/product/NFDnJQsxXlkZ/China-Wound-Rotor-Induction-Motor-Wound-Rotor-Asynchronous-Slip-Ring-Hv-Motor-for-Compressor-Pump-Crusher-Fan-Mill-Machine-Tool-Yr500-8-630kw-6000V.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00mZWfOJdKeUqM/Wound-Rotor-Induction-Motor-Wound-Rotor-Asynchronous-Slip-Ring-Hv-Motor-for-Compressor-Pump-Crusher-Fan-Mill-Machine-Tool-Yr500-8-630kw-6000V.jpg",
+   "pageTitle": "Wound-Rotor Induction Motor, Wound-Rotor Asynchronous /Slip Ring Hv Motor for Compressor, Pump, Crusher, Fan, Mill, Machine Tool",
+   "credit": "sy-motor.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rotor-kipas-angin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rotor-kipas-angin.jpg",
+   "searchQuery": "Fan rotor induction"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang tidur tropis",
+   "caption": "Tempat kipas induksi menggerakkan udara malam sepanjang musim panas di rumah-rumah tropis.",
+   "role": null,
+   "wikiTitle": "Tropical bedrooms",
+   "sourceUrl": "https://in.pinterest.com/pin/309692911847806263/",
+   "imageUrl": "https://i.pinimg.com/originals/a8/aa/2b/a8aa2bce20d59d0f13f36bcfe94e818b.jpg",
+   "pageTitle": "Symmetrical and comfy Tropical bedrooms, Bedroom design, House design",
+   "credit": "in.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-tidur-tropis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-tidur-tropis.jpg",
+   "searchQuery": "Tropical bedrooms induction"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kapasitor start kipas",
+   "caption": "Komponen pemberi beda fase awal yang membantu motor kipas mulai berputar dari keadaan diam.",
+   "role": null,
+   "wikiTitle": "DORONG AWAL",
+   "sourceUrl": "https://www.caretxdigital.com/fan-motor-connection-with-capacitor/",
+   "imageUrl": "https://www.elprocus.com/wp-content/uploads/Fan-Capacitor-Connection-Diagram.jpg",
+   "pageTitle": "fan motor connection with capacitor - Wiring Diagram and Schematics",
+   "credit": "www.caretxdigital.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kapasitor-start-kipas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kapasitor-start-kipas.jpg",
+   "searchQuery": "fan motor capacitor wiring"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

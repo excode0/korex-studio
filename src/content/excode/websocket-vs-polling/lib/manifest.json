@@ -1,0 +1,240 @@
+{
+ "slug": "websocket-vs-polling",
+ "title": "WebSocket vs Polling — Dua Cara Ponsel Mendengar Kabar",
+ "subtitle": "Polling bertanya berulang kali; WebSocket membuka satu saluran dua arah yang dijaga tetap hidup",
+ "subGenre": "jaringan-web",
+ "channel": "excode",
+ "region": "Web",
+ "yearLabel": "RFC 6455",
+ "eraStart": "2011-12-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2011",
+ "status": "historis",
+ "statusNote": "Penjelasan pola arsitektur umum; detail protokol merujuk RFC 6455 untuk WebSocket.",
+ "contentWarning": "Pembahasan jaringan web; contoh kasus bersifat arsitektur umum.",
+ "hook": "Server menunggumu bertanya terus. Polling membuat klien bertanya berulang, WebSocket membuka satu jalur dua arah yang terus terjaga.",
+ "summary": "Polling adalah pola klien bertanya ke server secara berkala: sudah ada yang baru? WebSocket menggantikannya dengan satu koneksi persisten berbasis protokolnya sendiri di atas TCP, tempat server dan klien bisa saling mengirim pesan kapan pun tanpa membuka permintaan baru. Batasnya: polling sederhana dan melewati semua infrastruktur HTTP biasa, sedangkan WebSocket butuh pengelolaan koneksi, ping penjaga hidup, dan infrastruktur khusus. Keduanya tetap hidup berdampingan hingga 2026.",
+ "cast": [
+  {
+   "label": "Klien polling",
+   "caption": "Aplikasi yang bertanya berulang secara berkala apakah ada data baru di server.",
+   "role": "BERTANYA TERUS",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Polling_%28computer_science%29",
+   "wikiTitle": "Polling (computer science)",
+   "imageUrl": "/assets/photos/websocket-vs-polling/klien-polling.png",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Koneksi WebSocket",
+   "caption": "Satu saluran TCP persisten dua arah antara klien dan server yang dijaga tetap hidup.",
+   "role": "SATU JALUR HIDUP",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/WebSocket",
+   "wikiTitle": "WebSocket",
+   "imageUrl": "/assets/photos/websocket-vs-polling/koneksi-websocket.png",
+   "credit": "apidog.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Browser dan server web",
+   "caption": "Dua ujung tempat polling dan WebSocket bersaing menjadi cara mendengar kabar terbaru.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_browser_server",
+   "wikiTitle": "Web browser server",
+   "imageUrl": "/assets/photos/websocket-vs-polling/browser-dan-server-web.png",
+   "credit": "yapro.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "RFC 6455",
+   "caption": "Dokumen standar protokol WebSocket yang diterbitkan IETF pada 2011.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/RFC_6455",
+   "wikiTitle": "RFC 6455",
+   "imageUrl": "/assets/photos/websocket-vs-polling/rfc-6455.png",
+   "credit": "sapabapcentral.blogspot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · BERTANYA TAK HENTI",
+   "day": 0,
+   "dateLabel": "Polling klasik",
+   "headline": "Sudah ada yang baru?",
+   "lines": [
+    "Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu.",
+    "Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel percuma.",
+    "Pola ini sederhana dan menembus semua firewall karena berbentuk permintaan web biasa."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BERTANYA BERULANG",
+    "BOROS KOSONG"
+   ]
+  },
+  {
+   "chapter": "BAB · SATU SALURAN DUA ARAH",
+   "day": 30,
+   "dateLabel": "WebSocket",
+   "headline": "Server bisa menyapa duluan.",
+   "lines": [
+    "WebSocket membuka satu koneksi TCP persisten yang kedua ujungnya bisa mengirim kapan pun.",
+    "Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ada kabar.",
+    "Satu jabat tangan awal di HTTP kemudian berubah menjadi jalur permanen gesit."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SATU KONEKSI",
+    "DUA ARAH"
+   ]
+  },
+  {
+   "chapter": "BAB · MENJAGA JALUR TETAP HIDUP",
+   "day": 60,
+   "dateLabel": "Ping dan reconnect",
+   "headline": "Biaya persisten.",
+   "lines": [
+    "Koneksi persisten butuh pesan ping berkala agar tidak diputus diam-diam oleh perantara jaringan.",
+    "Klien harus menangani putus sambung dan menyambung ulang dengan cerdas.",
+    "Infrastruktur server juga harus memegang banyak koneksi terbuka sekaligus."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PING BERKALA",
+    "SAMBUNG ULANG"
+   ]
+  },
+  {
+   "chapter": "BAB · KAPAN MEMILIH MANA",
+   "day": 90,
+   "dateLabel": "Keputusan arsitek",
+   "headline": "Sederhana vs seketika.",
+   "lines": [
+    "Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala.",
+    "WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus seketika.",
+    "Banyak sistem nyata memakai polling untuk data lambat dan WebSocket untuk data hidup."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POLLING LAMBAT",
+    "WEBSOCKET SEKETIKA"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Bertanya terus atau dijaga terhubung.",
+  "lines": [
+   "Polling menawar kesederhanaan dengan biaya pertanyaan kosong.",
+   "WebSocket menawar keseketikaan dengan biaya koneksi persisten."
+  ],
+  "art": "archive",
+  "dateLabel": "Arsitektur web",
+  "highlight": [
+   "2 POLA"
+  ]
+ },
+ "aftermath": {
+  "headline": "Keduanya masih hidup berdampingan.",
+  "lines": [
+   "Web bukan medan satu pemenang.",
+   "Kebutuhan data menentukan pola yang dipilih arsitek."
+  ],
+  "art": "archive",
+  "dateLabel": "Jaringan web",
+  "highlight": [
+   "PILIH TEPAT"
+  ]
+ },
+ "sources": [
+  {
+   "label": "WebSocket",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/WebSocket",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Polling — computer science",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Polling_(computer_science)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 6455 — WebSocket Protocol",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc6455",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · BERTANYA TAK HENTI",
+   "day": 0,
+   "dateLabel": "Polling klasik",
+   "headline": "Sudah ada yang baru?",
+   "lines": [
+    "Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu.",
+    "Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel percuma.",
+    "Pola ini sederhana dan menembus semua firewall karena berbentuk permintaan web biasa."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BERTANYA BERULANG",
+    "BOROS KOSONG"
+   ]
+  },
+  {
+   "chapter": "BAB · SATU SALURAN DUA ARAH",
+   "day": 30,
+   "dateLabel": "WebSocket",
+   "headline": "Server bisa menyapa duluan.",
+   "lines": [
+    "WebSocket membuka satu koneksi TCP persisten yang kedua ujungnya bisa mengirim kapan pun.",
+    "Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ada kabar.",
+    "Satu jabat tangan awal di HTTP kemudian berubah menjadi jalur permanen gesit."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SATU KONEKSI",
+    "DUA ARAH"
+   ]
+  },
+  {
+   "chapter": "BAB · MENJAGA JALUR TETAP HIDUP",
+   "day": 60,
+   "dateLabel": "Ping dan reconnect",
+   "headline": "Biaya persisten.",
+   "lines": [
+    "Koneksi persisten butuh pesan ping berkala agar tidak diputus diam-diam oleh perantara jaringan.",
+    "Klien harus menangani putus sambung dan menyambung ulang dengan cerdas.",
+    "Infrastruktur server juga harus memegang banyak koneksi terbuka sekaligus."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PING BERKALA",
+    "SAMBUNG ULANG"
+   ]
+  },
+  {
+   "chapter": "BAB · KAPAN MEMILIH MANA",
+   "day": 90,
+   "dateLabel": "Keputusan arsitek",
+   "headline": "Sederhana vs seketika.",
+   "lines": [
+    "Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala.",
+    "WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus seketika.",
+    "Banyak sistem nyata memakai polling untuk data lambat dan WebSocket untuk data hidup."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POLLING LAMBAT",
+    "WEBSOCKET SEKETIKA"
+   ]
+  }
+ ]
+}

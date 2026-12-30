@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-hp-panas-charging",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Panas itu energi yang tersesat. Pengisian cepat mengubah sebagian listrik menjadi panas di adaptor, baterai, dan proseso...\"",
+   "expectedFile": "footage/mengapa-hp-panas-charging/prolog.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK ADA KONVERSI SEMPURNA — Listrik menjadi panas di jalan.",
+   "description": "Footage bab: Listrik menjadi panas di jalan. (Rugi di setiap tahap). Narasi: Listrik dari stopkontak melewati adaptor dan sirkuit pengatur sebelum menjadi energi kimia baterai. Setiap tahap mengubah sebagian energi menjadi panas karena r...",
+   "expectedFile": "footage/mengapa-hp-panas-charging/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MAKIN CEPAT MAKIN PANAS — Watt besar, panas besar.",
+   "description": "Footage bab: Watt besar, panas besar. (Arus tinggi). Narasi: Pengisian berdaya tinggi mengalirkan arus besar dalam waktu singkat. Arus besar melewati resistansi menghasilkan panas yang jauh lebih besar per detik. Fast cha...",
+   "expectedFile": "footage/mengapa-hp-panas-charging/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PROSESOR TURUT BEKERJA — Di balik layar mengisi.",
+   "description": "Footage bab: Di balik layar mengisi. (Manajemen dan aplikasi). Narasi: Selama mengisi, prosesor mengatur tegangan, arus, dan suhu baterai secara aktif. Aplikasi yang berjalan di latar belakang menambah beban panasnya sendiri. Ponse...",
+   "expectedFile": "footage/mengapa-hp-panas-charging/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LINGKUNGAN MEMPERBURUK — Bodi butuh udara.",
+   "description": "Footage bab: Bodi butuh udara. (Pembuangan panas). Narasi: Panas hanya bisa pergi bila permukaan ponsel dapat membuangnya ke udara. Sinar Matahari dan casing tebal memerangkap panas ekstra di bodi. Itulah sebabnya pengi...",
+   "expectedFile": "footage/mengapa-hp-panas-charging/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Panas adalah pajak efisiensi.",
+   "description": "Footage penutup jawaban: Setiap tahap konversi pengisian membocorkan energi sebagai panas di adaptor sampai prosesor. Arus besar fast-charging membayarnya dalam hitu...",
+   "expectedFile": "footage/mengapa-hp-panas-charging/vonis.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pendinginan jadi fitur jualan.",
+   "description": "Footage sesudahnya: Produsen kini memamerkan ruang uap dan grafit pendingin pada ponsel flagship. Panas pengisian yang dulu aib kini menjadi angka spesifikasi p...",
+   "expectedFile": "footage/mengapa-hp-panas-charging/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mengapa-hp-panas-charging/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

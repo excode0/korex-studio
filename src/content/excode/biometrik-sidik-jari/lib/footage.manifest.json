@@ -1,0 +1,79 @@
+{
+ "slug": "biometrik-sidik-jari",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ponsel modern tidak membaca sidik jarimu seperti polisi membaca berkas. Sensornya mengubah pola punggungan ujung jarimu ...\"",
+   "expectedFile": "footage/biometrik-sidik-jari/prolog.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · POLA YANG TIDAK PERNAH SAMA — Identik kembar pun beda.",
+   "description": "Footage bab: Identik kembar pun beda. (Punggungan unik). Narasi: Setiap ujung jari memiliki pola punggungan dan lekukan yang khas sejak lahir. Bahkan kembar identik memiliki sidik jari yang berbeda. Keunikan biologis itulah b...",
+   "expectedFile": "footage/biometrik-sidik-jari/bab-1.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MINUTIAE JADI TEMPLATE — Matematika menggantikan gambar.",
+   "description": "Footage bab: Matematika menggantikan gambar. (Titik dan cabang). Narasi: Sistem mengekstrak minutiae: ujung akhir dan titik cabang punggungan. Angka-angka itu disimpan sebagai template, bukan foto sidik jarimu. Pencocokan mencari tem...",
+   "expectedFile": "footage/biometrik-sidik-jari/bab-2.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 2013 MASUK SAKU SEMUA ORANG — Biometrik jadi konsumen.",
+   "description": "Footage bab: Biometrik jadi konsumen. (Touch ID iPhone 5s). Narasi: Pada 2013 iPhone 5s membawa Touch ID ke pasar ponsel arus utama. Sensor kapasitifnya membaca sentuhan dalam sepersekian detik. Sidik jari berubah dari alat poli...",
+   "expectedFile": "footage/biometrik-sidik-jari/bab-3.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · AMAN JIKA DIKELOLA BENAR — Tidak bepergian ke cloud.",
+   "description": "Footage bab: Tidak bepergian ke cloud. (Template di enklave). Narasi: Template sidik jari modern disimpan dalam enklave aman di perangkat. Ia tidak dikirim ke server dan tidak dibandingkan sebagai gambar mentah. Keamanan biometrik...",
+   "expectedFile": "footage/biometrik-sidik-jari/bab-4.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sentuhan yang mengenali pemiliknya.",
+   "description": "Footage penutup jawaban: Pola punggungan unik diubah menjadi template minutiae lokal yang dicocokkan tiap sentuhan. Sidik jarimu adalah kata sandi biologis yang lahi...",
+   "expectedFile": "footage/biometrik-sidik-jari/vonis.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bersanding dengan wajah dan PIN.",
+   "description": "Footage sesudahnya: Biometrik kini berlapis dengan kata sandi cadangan dan deteksi kehidupan (liveness). Satu sentuhan tetap cara tercepat mengaku sebagai dirim...",
+   "expectedFile": "footage/biometrik-sidik-jari/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/biometrik-sidik-jari/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

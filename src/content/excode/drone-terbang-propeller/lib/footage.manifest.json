@@ -1,0 +1,79 @@
+{
+ "slug": "drone-terbang-propeller",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Drone tidak punya sayap dan tidak mengepak — ia miring untuk terbang. Keempat propellernya diperdagangkan kecepatannya: ...\"",
+   "expectedFile": "footage/drone-terbang-propeller/prolog.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MIRING ADALAH KEMUDI — Miring untuk maju.",
+   "description": "Footage bab: Miring untuk maju. (Pitch dan roll). Narasi: Untuk bergerak maju, drone memiringkan badan ke depan. Komponen gaya angkat yang miring itu kini punya arah horizontal. Kemiringan kecil menentukan kecepatan da...",
+   "expectedFile": "footage/drone-terbang-propeller/bab-1.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · EMPAT MOTOR BERDAGANG KECEPATAN — Cepat di satu sisi, lambat di lawannya.",
+   "description": "Footage bab: Cepat di satu sisi, lambat di lawannya. (Diferensial thrust). Narasi: Memutar lebih cepat motor depan dan melambatkan belakang membuat drone maju. Membedakan putaran diagonal mengendalikan yaw tanpa ekor vertikal. Seluruh manuvern...",
+   "expectedFile": "footage/drone-terbang-propeller/bab-2.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · IMU MENARI, PID MENJAWAB — Guncangan dibetulkan instan.",
+   "description": "Footage bab: Guncangan dibetulkan instan. (Ribuan koreksi per detik). Narasi: Giroskop dan akselerometer membaca kemiringan dan guncangan terus-menerus. Algoritma PID memerintahkan koreksi motor sebelum manusia sempat bereaksi. Drone yang...",
+   "expectedFile": "footage/drone-terbang-propeller/bab-3.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA SAYAP, TANPA EKOR — Komputer adalah stabilisatornya.",
+   "description": "Footage bab: Komputer adalah stabilisatornya. (Stabilitas aktif). Narasi: Berbeda pesawat bersayap, multirotor secara alami tidak stabil di udara. Stabilitasnya murni aktif: tanpa komputer, ia langsung jungkir. Drone adalah software y...",
+   "expectedFile": "footage/drone-terbang-propeller/bab-4.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terbang dengan miring yang dihitung.",
+   "description": "Footage penutup jawaban: Empat motor memperdagangkan kecepatan untuk miring, maju, dan berputar. Komputer imbanglah yang membuat miring menjadi terbang....",
+   "expectedFile": "footage/drone-terbang-propeller/vonis.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pengiriman dan survei nyata.",
+   "description": "Footage sesudahnya: Drone kini mengantar paket kecil, memetakan lahan, dan memeriksa infrastruktur. Miring terhitung itu menjadi kendaraan kerja harian....",
+   "expectedFile": "footage/drone-terbang-propeller/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/drone-terbang-propeller/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

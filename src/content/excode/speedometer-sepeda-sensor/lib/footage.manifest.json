@@ -1,0 +1,79 @@
+{
+ "slug": "speedometer-sepeda-sensor",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Magnetmu dihitung putarannya. Sensor reed speedometer sepeda menghitung lewat magnet jarimu menjadi kecepatan dan jarak ...\"",
+   "expectedFile": "footage/speedometer-sepeda-sensor/prolog.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MAGNET MELINTAS GARPU — Kontak reed menutup.",
+   "description": "Footage bab: Kontak reed menutup. (Satu putaran satu pulsa). Narasi: Magnet kecil yang dibaut pada jari-jari roda depan sepeda melintasi sensor reed yang dipasang pada garpu depan sepedanya. Setiap lintasan magnet itu menutup kon...",
+   "expectedFile": "footage/speedometer-sepeda-sensor/bab-1.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPUTER MENGHITUNG FREKUENSI — Waktu antar pulsa diukur.",
+   "description": "Footage bab: Waktu antar pulsa diukur. (Denyut jadi kecepatan). Narasi: Komputer speedometer di setang menghitung berapa denyut pulsa reed yang diterimanya dalam satu satuan waktu tertentu. Frekuensi denyut yang tinggi berarti roda ...",
+   "expectedFile": "footage/speedometer-sepeda-sensor/bab-2.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JUMLAH PULSA JADI JARAK — Jarak tempuh terkumpul.",
+   "description": "Footage bab: Jarak tempuh terkumpul. (Keliling roda dikali putaran). Narasi: Komputer speedometer menjumlahkan seluruh denyut pulsa putaran roda sepanjang perjalanan dan mengalikannya dengan keliling roda yang dikalibrasi penggunanya. Ha...",
+   "expectedFile": "footage/speedometer-sepeda-sensor/bab-3.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BATERAI KECIL TAHUNAN — Hidup bertahun-tahun.",
+   "description": "Footage bab: Hidup bertahun-tahun. (Hemat daya pulsa). Narasi: Sensor reed dan komputer speedometer sepeda mengonsumsi daya sangat kecil sehingga baterai koinnya bertahan bertahun-tahun lamanya. Setiap pulsa magnet yang lew...",
+   "expectedFile": "footage/speedometer-sepeda-sensor/bab-4.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu magnet, satu denyut, satu kecepatan.",
+   "description": "Footage penutup jawaban: Magnet jari roda sepeda melintasi sensor reed garpu depan setiap putaran mengirimkan denyut pulsa yang dihitung komputer speedometer setang ...",
+   "expectedFile": "footage/speedometer-sepeda-sensor/vonis.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Putaran rodamu menjadi angka di setang.",
+   "description": "Footage sesudahnya: Speedometer sepeda adalah penghitung denyut magnetik yang mengubah setiap putaran rodamu menjadi kecepatan dan kilometer kayuhan yang ditamp...",
+   "expectedFile": "footage/speedometer-sepeda-sensor/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/speedometer-sepeda-sensor/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

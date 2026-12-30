@@ -1,0 +1,239 @@
+{
+ "slug": "docker-container-kapal",
+ "title": "Docker — Satu Kapal untuk Semua Aplikasi",
+ "subtitle": "Container membungkus aplikasi dengan lingkungannya jadi satu peti",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Docker 2013",
+ "eraStart": "2013-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2013",
+ "status": "historis",
+ "statusNote": "Docker dipublikasikan 2013 di PyCon; teknologi kontainer Linux mendahuluinya, Docker mempopulerkan kemudahan dan ekosistem imagenya.",
+ "contentWarning": "Konten edukasi virtualisasi ringan. Docker dijelaskan sebagai pemaketan perangkat lunak standar.",
+ "hook": "Di komputerku bisa jalan — kalimat yang menghantui pengembang puluhan tahun. Docker membungkus aplikasi beserta library dan pengaturannya ke dalam 1 peti standar yang sama di laptop, server, dan cloud, sejak 2013. Apa yang berubah dari cara kita mengemas aplikasi?",
+ "summary": "Docker, dirilis open source pada 2013 oleh Solomon Hykes dan tim dotCloud, mempopulerkan container Linux dengan membangun di atas namespace dan cgroups kernel. Container membagikan kernel host, jauh lebih ringan daripada virtual machine dan hypervisor utuh, dan dikemas sebagai image berlapis yang dapat dibagikan dan dijalankan di mana saja dengan runtime kontainer yang kompatibel.",
+ "cast": [
+  {
+   "label": "Docker 2013",
+   "caption": "Platform kontainer yang mempopulerkan image dan runtime kontainer modern.",
+   "role": "2013",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Docker_%28software%29",
+   "wikiTitle": "Docker (software)"
+  },
+  {
+   "label": "Container vs VM",
+   "caption": "Perbedaan kontainer berbagi kernel melawan mesin virtual utuh berhypervisor.",
+   "role": "KERNEL BERSAMA",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Containerization",
+   "wikiTitle": "Containerization",
+   "imageUrl": "/assets/photos/docker-container-kapal/container-vs-vm.png",
+   "credit": "vfunction.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Laptop hingga cloud",
+   "caption": "Tempat peti kontainer yang sama berjalan tanpa diubah.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Docker_%28software%29",
+   "wikiTitle": "Docker (software)",
+   "imageUrl": "/assets/photos/docker-container-kapal/laptop-hingga-cloud.jpg",
+   "credit": "xakep.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Image berlapis",
+   "caption": "Struktur paket kontainer yang dibangun dari lapisan-lapisan yang dapat dibagikan.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Docker_%28software%29",
+   "wikiTitle": "Docker (software)",
+   "imageUrl": "/assets/photos/docker-container-kapal/image-berlapis.png",
+   "pageTitle": "File:Docker commands screenshot.webp",
+   "credit": "cloud.vk.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · ‘DI KOMPUTERKU BISA’ SELESAI",
+   "day": 0,
+   "dateLabel": "Peti untuk aplikasi",
+   "headline": "Lingkungan ikut terbungkus.",
+   "lines": [
+    "Masalah klasik pengembang: aplikasi jalan di laptop, gagal di server.",
+    "Docker membungkus aplikasi beserta library dan pengaturannya dalam satu peti standar.",
+    "Peti itu berjalan sama persis di mana pun dibuka."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "IMAGE",
+    "LINGKUNGAN IKUT"
+   ]
+  },
+  {
+   "chapter": "BAB · 2013 DILUNCURKAN",
+   "day": 30,
+   "dateLabel": "Solomon Hykes dotCloud",
+   "headline": "Open source yang meledak.",
+   "lines": [
+    "Docker dipublikasikan sebagai open source pada Maret 2013 oleh tim dotCloud.",
+    "Dalam hitungan bulan, kontainer menjadi kosakata standar industri perangkat lunak.",
+    "Peti-peti kecil itu mengubah cara aplikasi dibangun dan dikirim."
+   ],
+   "art": "archive",
+   "highlight": [
+    "2013",
+    "OPEN SOURCE"
+   ]
+  },
+  {
+   "chapter": "BAB · RINGAN KARENA BERBAGI KERNEL",
+   "day": 60,
+   "dateLabel": "Beda dengan VM",
+   "headline": "Satu kernel, banyak peti.",
+   "lines": [
+    "Container berbagi kernel sistem operasi host, bukan menjalankan OS tamu utuh.",
+    "Ia jauh lebih ringan dan mulai dalam hitungan detik dibanding virtual machine.",
+    "Hypervisor tidak tadinya ikut berlayar dalam peti ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "NAMESPACE",
+    "CGROUPS"
+   ]
+  },
+  {
+   "chapter": "BAB · LAPISAN YANG DIBAGIKAN",
+   "day": 90,
+   "dateLabel": "Image berstratifikasi",
+   "headline": "Satu lapis dipakai sejuta peti.",
+   "lines": [
+    "Image Docker tersusun dari lapisan yang dapat dibagikan antaraplikasi.",
+    "Mengubah satu bagian hanya mengunduh ulang lapis yang berubah.",
+    "Ekonomi berbagi lapis itulah yang membuat kontainer terasa ajaib cepatnya."
+   ],
+   "art": "street",
+   "highlight": [
+    "LAYERS",
+    "TERBAGI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Satu peti, semua pelabuhan.",
+  "lines": [
+   "Kontainer membungkus aplikasi dengan lingkungannya dan berbagi kernel host.",
+   "Docker 2013 mengubah ‘di komputerku bisa’ menjadi jaminan industri."
+  ],
+  "art": "archive",
+  "dateLabel": "Virtualisasi Kontainer",
+  "highlight": [
+   "2013",
+   "IMAGE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Standar runtime terbuka.",
+  "lines": [
+   "Runtime kontainer kini distandardisasi OCI dan dipakai Kubernetes di mana-mana.",
+   "Peti Docker itu menjadi bahasa bersama cloud modern."
+  ],
+  "art": "archive",
+  "dateLabel": "Cloud Native",
+  "highlight": [
+   "OCI"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Docker (software)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Docker_(software)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Containerization",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Containerization",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Docker — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · ‘DI KOMPUTERKU BISA’ SELESAI",
+   "day": 0,
+   "dateLabel": "Peti untuk aplikasi",
+   "headline": "Lingkungan ikut terbungkus.",
+   "lines": [
+    "Masalah klasik pengembang: aplikasi jalan di laptop, gagal di server.",
+    "Docker membungkus aplikasi beserta library dan pengaturannya dalam satu peti standar.",
+    "Peti itu berjalan sama persis di mana pun dibuka."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "IMAGE",
+    "LINGKUNGAN IKUT"
+   ]
+  },
+  {
+   "chapter": "BAB · 2013 DILUNCURKAN",
+   "day": 30,
+   "dateLabel": "Solomon Hykes dotCloud",
+   "headline": "Open source yang meledak.",
+   "lines": [
+    "Docker dipublikasikan sebagai open source pada Maret 2013 oleh tim dotCloud.",
+    "Dalam hitungan bulan, kontainer menjadi kosakata standar industri perangkat lunak.",
+    "Peti-peti kecil itu mengubah cara aplikasi dibangun dan dikirim."
+   ],
+   "art": "archive",
+   "highlight": [
+    "2013",
+    "OPEN SOURCE"
+   ]
+  },
+  {
+   "chapter": "BAB · RINGAN KARENA BERBAGI KERNEL",
+   "day": 60,
+   "dateLabel": "Beda dengan VM",
+   "headline": "Satu kernel, banyak peti.",
+   "lines": [
+    "Container berbagi kernel sistem operasi host, bukan menjalankan OS tamu utuh.",
+    "Ia jauh lebih ringan dan mulai dalam hitungan detik dibanding virtual machine.",
+    "Hypervisor tidak tadinya ikut berlayar dalam peti ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "NAMESPACE",
+    "CGROUPS"
+   ]
+  },
+  {
+   "chapter": "BAB · LAPISAN YANG DIBAGIKAN",
+   "day": 90,
+   "dateLabel": "Image berstratifikasi",
+   "headline": "Satu lapis dipakai sejuta peti.",
+   "lines": [
+    "Image Docker tersusun dari lapisan yang dapat dibagikan antaraplikasi.",
+    "Mengubah satu bagian hanya mengunduh ulang lapis yang berubah.",
+    "Ekonomi berbagi lapis itulah yang membuat kontainer terasa ajaib cepatnya."
+   ],
+   "art": "street",
+   "highlight": [
+    "LAYERS",
+    "TERBAGI"
+   ]
+  }
+ ]
+}

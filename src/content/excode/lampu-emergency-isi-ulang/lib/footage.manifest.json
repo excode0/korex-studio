@@ -1,0 +1,79 @@
+{
+ "slug": "lampu-emergency-isi-ulang",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Listrik padam, lampunya menyala sendiri. Lampu emergency isi ulang baterainya menerangi rumahmu saat jaringan padam mend...\"",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/prolog.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DIISI PENUH SAAT LISTRIK NORMAL — Siaga dalam diam.",
+   "description": "Footage bab: Siaga dalam diam. (Baterai menunggu terisi). Narasi: Selama listrik jaringan rumah menyala normal setiap hari, sirkuit pengisian lampu emergency menjaga baterai internalnya tetap terisi penuh siap darurat sewaktu-...",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/bab-1.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PADAM MENYALAKAN OTOMATIS — LED langsung menyala.",
+   "description": "Footage bab: LED langsung menyala. (Detik listrik hilang). Narasi: Begitu listrik jaringan rumah padam mendadak pada malam hari, sirkuit deteksi lampu emergency itu seketika mengalihkan daya baterai internalnya ke LED-LED lampu...",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/bab-2.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BATERAI MENOPANG JAM-JAMAN — Terang radius ruangan.",
+   "description": "Footage bab: Terang radius ruangan. (Durasi darurat malam). Narasi: Baterai internal lampu emergency yang terisi penuh itu menopang nyala LED-LED daruratnya selama berjam-jam dalam kegelapan total rumah penggunanya pada malam pa...",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/bab-3.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LISTRIK KEMBALI MENGISI LAGI — Baterai terisi otomatis lagi.",
+   "description": "Footage bab: Baterai terisi otomatis lagi. (Sirkuit kembali normal). Narasi: Begitu listrik jaringan rumah kembali menyala normal, sirkuit lampu emergency itu kembali mengisi ulang baterai internalnya secara otomatis penuh lagi. Pengisia...",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/bab-4.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Padam seketika, lampunya menyala otomatis.",
+   "description": "Footage penutup jawaban: Lampu emergency isi ulang menjaga baterai internalnya terisi penuh otomatis dari listrik jaringan rumah normal dan seketika mengalihkan daya...",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/vonis.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cahaya yang bangun saat semua gelap.",
+   "description": "Footage sesudahnya: Lampu emergency isi ulang adalah penjaga dalam diam yang selalu terisi penuh siap menerangi rumahmu pada detik listrik jaringan padam mendad...",
+   "expectedFile": "footage/lampu-emergency-isi-ulang/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/lampu-emergency-isi-ulang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "stopkontak-proteksi-surge",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Petir dibuang ke tanah. Protektor surge mencengkeram lonjakan tegangan mematikan perangkat elektronikmu dari kerusakan s...\"",
+   "expectedFile": "footage/stopkontak-proteksi-surge/prolog.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TEGANGAN NORMAL TERISOLASI — Tak menghantarkan apa pun.",
+   "description": "Footage bab: Tak menghantarkan apa pun. (MOV siaga diam). Narasi: Pada tegangan jaringan listrik rumah yang normal, varistor MOV di dalam stopkontak proteksi berperilaku sebagai isolator yang hampir sempurna. Arus listrik norm...",
+   "expectedFile": "footage/stopkontak-proteksi-surge/bab-1.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LONJAKAN DATANG SEKETIKA — Tegangan melonjak gila.",
+   "description": "Footage bab: Tegangan melonjak gila. (Petir jaringan listrik). Narasi: Petir yang menyambar jaringan listrik atau switching besar dapat melontarkan lonjakan tegangan berlebih yang sangat besar ke rumah-rumah di jalurnya. Lonjakan m...",
+   "expectedFile": "footage/stopkontak-proteksi-surge/bab-2.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MOV MENCENGKERAM ALIR KE TANAH — Energi dibuang aman.",
+   "description": "Footage bab: Energi dibuang aman. (Resistansi anjlok drastis). Narasi: Tegangan berlebih itu membuat resistansi MOV anjlok drastis sehingga komponen pengaman itu mencengkeram lonjakan tersebut mengalirkannya ke kabel tanah. Energi ...",
+   "expectedFile": "footage/stopkontak-proteksi-surge/bab-3.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UMUR PAKAI TERBATAS — Ganti segera stopkontak.",
+   "description": "Footage bab: Ganti segera stopkontak. (Indikator padam tanda). Narasi: Setiap lonjakan besar yang dicengkeram MOV menghabiskan sedikit demi sedikit umur pakai komponen pengamannya itu selamanya. Indikator lampu protektor yang padam...",
+   "expectedFile": "footage/stopkontak-proteksi-surge/bab-4.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — MOV mencengkeram kilat untuk perangkatmu.",
+   "description": "Footage penutup jawaban: Varistor MOV stopkontak proteksi anjlok resistansinya saat lonjakan tegangan datang mencengkeramnya mengalirkan energi mematikan itu ke tana...",
+   "expectedFile": "footage/stopkontak-proteksi-surge/vonis.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Penjaga kilat sekecil stopkontak.",
+   "description": "Footage sesudahnya: Protektor surge adalah pengorban diri elektronik yang menyerap lonjakan mematikan demi perangkat rumah tanggamu. Sekali ia mencengkeram kila...",
+   "expectedFile": "footage/stopkontak-proteksi-surge/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/stopkontak-proteksi-surge/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

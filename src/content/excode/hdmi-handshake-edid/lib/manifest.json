@@ -1,0 +1,240 @@
+{
+ "slug": "hdmi-handshake-edid",
+ "title": "HDMI Handshake EDID — Layar yang Memperkenalkan Dirinya",
+ "subtitle": "Perangkat HDMI bertukar data EDID kemampuan resolusi lalu menegosiasikan format terbaik melalui jabat tangan digitalnya",
+ "subGenre": "antarmuka-tampil",
+ "channel": "excode",
+ "region": "Layar dan laptop",
+ "yearLabel": "Standar HDMI",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan EDID dan HDCP umum standar HDMI; versi dan kemampuan tiap perangkat bervariasi standar HDMI yang didukungnya.",
+ "contentWarning": "Pembahasan antarmuka tampilan umum; kabel dan port bersertifikat menentukan dukungan versi HDMI yang dinegosiasikan.",
+ "hook": "TV memperkenalkan dirinya ke laptopmu. Jabat tangan HDMI menukar kemampuan layar agar gambar tampil pada resolusi terbaiknya.",
+ "summary": "Saat kabel HDMI dicolokkan, televisi atau monitor tidak langsung menampilkan gambar laptop begitu saja. Monitor mengirimkan blok data EDID melalui pin khusus berisi daftar resolusi, laju refresh, dan kemampuan audio yang didukungnya. Laptop membaca EDID itu lalu menegosiasikan format tampilan yang sama-sama didukung kedua perangkat melalui jabat tangan HDCP dan TMDS sebelum sinyal video akhirnya mengalir. Itulah sebabnya layar yang salah resolusi atau hitam sesaat sering merupakan negosiasi kemampuan yang gagal cocok antar kedua ujung kabel itu.",
+ "cast": [
+  {
+   "label": "Data EDID monitor",
+   "caption": "Blok identitas kemampuan layar yang dibaca sumber sebelum negosiasi format tampilan HDMI dimulai.",
+   "role": "KARTU IDENTITAS",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Extended_Display_Identification_Data",
+   "wikiTitle": "Extended Display Identification Data",
+   "imageUrl": "/assets/photos/hdmi-handshake-edid/data-edid-monitor.jpg",
+   "credit": "www.extron.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Jabat tangan HDCP",
+   "caption": "Negosiasi kunci konten antara sumber dan layar yang mengizinkan sinyal video akhirnya mengalir.",
+   "role": "IZIN ALIRAN",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection",
+   "wikiTitle": "High-bandwidth Digital Content Protection",
+   "imageUrl": "/assets/photos/hdmi-handshake-edid/jabat-tangan-hdcp.jpg",
+   "credit": "www.minitool.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Meja kerja dan TV ruang keluarga",
+   "caption": "Tempat laptop dan televisi saling bernegosiasi kemampuan tampilannya setiap kali kabel HDMI dicolokkan.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Desks_and_living_rooms",
+   "wikiTitle": "Desks and living rooms",
+   "imageUrl": "/assets/photos/hdmi-handshake-edid/meja-kerja-dan-tv-ruang-keluarga.jpg",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Data EDID resolusi didukung",
+   "caption": "Daftar resolusi dan laju refresh resmi sebuah monitor dalam blok EDID yang dikirimkannya.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/EDID_resolution_list",
+   "wikiTitle": "EDID resolution list",
+   "imageUrl": "/assets/photos/hdmi-handshake-edid/data-edid-resolusi-didukung.jpg",
+   "credit": "electronicshelponline.blogspot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · MONITOR MEMPERKENALKAN DIRI",
+   "day": 0,
+   "dateLabel": "EDID dibaca sumber",
+   "headline": "Daftar kemampuan.",
+   "lines": [
+    "Monitor mengirimkan blok data EDID melalui pin khusus kabel HDMI begitu sumber menyalakannya untuk pertama kali.",
+    "Blok itu berisi daftar nama monitor, resolusi yang didukung, dan laju refresh maksimal layarnya.",
+    "Laptop atau pemutar membaca kartu identitas digital itu sebelum memutuskan format tampilannya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "EDID KIRIM",
+    "DAFTAR KEMAMPUAN"
+   ]
+  },
+  {
+   "chapter": "BAB · NEGOSIASI FORMAT TERBAIK",
+   "day": 30,
+   "dateLabel": "Cocokkan kemampuan",
+   "headline": "Tertinggi bersama aman.",
+   "lines": [
+    "Sumber membandingkan daftar kemampuannya sendiri dengan EDID monitor untuk menemukan format tertinggi yang sama-sama didukung.",
+    "Kesepakatan format itulah yang menentukan resolusi, kedalaman warna, dan laju refresh gambar akhirnya.",
+    "Tanpa kesepakatan bersama itu, gambar tidak akan mengalir sama sekali melainkan layar tetap hitam saja."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "COCOK BERSAMA",
+    "FORMAT TERTINGGI"
+   ]
+  },
+  {
+   "chapter": "BAB · HDCP MEMBERI IZIN",
+   "day": 60,
+   "dateLabel": "Jabat tangan konten",
+   "headline": "Sinyal diizinkan mengalir.",
+   "lines": [
+    "Setelah format disepakati, jabat tangan HDCP menegosiasikan kunci konten antara sumber dan layar penerima.",
+    "Bila kunci tidak cocok, sumber menahan sinyal video sehingga layar menampilkan kehitaman perlindungan konten.",
+    "Perlindungan salin digital inilah gerbang terakhir sebelum gambar akhirnya muncul di layar."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "KUNCI KONTEN",
+    "IZIN ALIR"
+   ]
+  },
+  {
+   "chapter": "BAB · HITAM SESaat ADALAH NEGOSIASI",
+   "day": 90,
+   "dateLabel": "Layar berkedip awal",
+   "headline": "Jabat tangan berlangsung.",
+   "lines": [
+    "Kedipan hitam sesaat saat menyambungkan proyektor sering kali adalah proses negosiasi EDID dan HDCP yang sedang berlangsung.",
+    "Layar kembali menampilkan gambar begitu kedua perangkat mencapai kesepakatan format bersama yang final.",
+    "Fenomena sekejap itu adalah bukti jabat tangan digital yang bekerja di balik setiap colokan HDMI sukses."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KEDIP HITAM",
+    "PROSES NEGO"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Layar memperkenalkan diri dalam data.",
+  "lines": [
+   "EDID berisi daftar kemampuan monitor yang dibaca sumber sebelum format disepakati bersama.",
+   "Jabat tangan HDCP memberi izin akhir sebelum sinyal video mengalir ke layar."
+  ],
+  "art": "archive",
+  "dateLabel": "Antarmuka tampil",
+  "highlight": [
+   "EDID"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kedip hitam adalah perundingan.",
+  "lines": [
+   "Detik awal colokan HDMI adalah negosiasi kemampuan antarperangkat yang tak terlihat.",
+   "Gambar muncul hanya setelah kedua ujung mencapai kesepakatan digital."
+  ],
+  "art": "archive",
+  "dateLabel": "Layar dan laptop",
+  "highlight": [
+   "HANDSHAKE"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Extended Display Identification Data",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Extended_Display_Identification_Data",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "HDMI",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/HDMI",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "HDMI Licensing Administrator — official specs",
+   "publisher": "HDMI.org",
+   "url": "https://www.hdmi.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · MONITOR MEMPERKENALKAN DIRI",
+   "day": 0,
+   "dateLabel": "EDID dibaca sumber",
+   "headline": "Daftar kemampuan.",
+   "lines": [
+    "Monitor mengirimkan blok data EDID melalui pin khusus kabel HDMI begitu sumber menyalakannya untuk pertama kali.",
+    "Blok itu berisi daftar nama monitor, resolusi yang didukung, dan laju refresh maksimal layarnya.",
+    "Laptop atau pemutar membaca kartu identitas digital itu sebelum memutuskan format tampilannya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "EDID KIRIM",
+    "DAFTAR KEMAMPUAN"
+   ]
+  },
+  {
+   "chapter": "BAB · NEGOSIASI FORMAT TERBAIK",
+   "day": 30,
+   "dateLabel": "Cocokkan kemampuan",
+   "headline": "Tertinggi bersama aman.",
+   "lines": [
+    "Sumber membandingkan daftar kemampuannya sendiri dengan EDID monitor untuk menemukan format tertinggi yang sama-sama didukung.",
+    "Kesepakatan format itulah yang menentukan resolusi, kedalaman warna, dan laju refresh gambar akhirnya.",
+    "Tanpa kesepakatan bersama itu, gambar tidak akan mengalir sama sekali melainkan layar tetap hitam saja."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "COCOK BERSAMA",
+    "FORMAT TERTINGGI"
+   ]
+  },
+  {
+   "chapter": "BAB · HDCP MEMBERI IZIN",
+   "day": 60,
+   "dateLabel": "Jabat tangan konten",
+   "headline": "Sinyal diizinkan mengalir.",
+   "lines": [
+    "Setelah format disepakati, jabat tangan HDCP menegosiasikan kunci konten antara sumber dan layar penerima.",
+    "Bila kunci tidak cocok, sumber menahan sinyal video sehingga layar menampilkan kehitaman perlindungan konten.",
+    "Perlindungan salin digital inilah gerbang terakhir sebelum gambar akhirnya muncul di layar."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "KUNCI KONTEN",
+    "IZIN ALIR"
+   ]
+  },
+  {
+   "chapter": "BAB · HITAM SESaat ADALAH NEGOSIASI",
+   "day": 90,
+   "dateLabel": "Layar berkedip awal",
+   "headline": "Jabat tangan berlangsung.",
+   "lines": [
+    "Kedipan hitam sesaat saat menyambungkan proyektor sering kali adalah proses negosiasi EDID dan HDCP yang sedang berlangsung.",
+    "Layar kembali menampilkan gambar begitu kedua perangkat mencapai kesepakatan format bersama yang final.",
+    "Fenomena sekejap itu adalah bukti jabat tangan digital yang bekerja di balik setiap colokan HDMI sukses."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KEDIP HITAM",
+    "PROSES NEGO"
+   ]
+  }
+ ]
+}

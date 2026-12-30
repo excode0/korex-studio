@@ -1,0 +1,79 @@
+{
+ "slug": "keyboard-prediksi-ai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Keyboard menebak kata berikutnya. Model bahasa kecil di ponselmu memprediksi ketikan berikut berdasar konteks kalimatmu....\"",
+   "expectedFile": "footage/keyboard-prediksi-ai/prolog.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENEBak SEBELUM SELESAI — Berikutnya sudah disiapkan.",
+   "description": "Footage bab: Berikutnya sudah disiapkan. (Ketik satu kata). Narasi: Baris saran di atas keyboard menampilkan tebakan kata berikutnya sebelum kau sempat mengetiknya. Tebakan itu berubah seketika mengikuti setiap kata baru yang ka...",
+   "expectedFile": "footage/keyboard-prediksi-ai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MODEL KECIL DI Ponsel — Tanpa server per ketukan.",
+   "description": "Footage bab: Tanpa server per ketukan. (Bahasa lokal). Narasi: Model bahasa keyboard tinggal di dalam ponsel dan berjalan lokal setiap kali kau mengetik. Ia tidak perlu mengirim setiap ketikanmu ke server untuk menebak kata...",
+   "expectedFile": "footage/keyboard-prediksi-ai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BELAJAR DARI KEBIASAANMU — Gaya bahasamu dicatat.",
+   "description": "Footage bab: Gaya bahasamu dicatat. (Personalisasi ketikan). Narasi: Model mempelajari kata-kata favorit dan pola kalimat yang sering kau pakai dari waktu ke waktu. Saran menjadi makin mirip gaya bahasamu sendiri seiring frekuens...",
+   "expectedFile": "footage/keyboard-prediksi-ai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KOREKSI SEDIKIT SEMPURNA — Niat dibaca dari konteks.",
+   "description": "Footage bab: Niat dibaca dari konteks. (AutoCorrect). Narasi: Sistem yang sama mengoreksi ketikan meleset memakai konteks kalimat di sekeliling kata yang salah ketik itu. Kata yang secara harfiah jauh dapat menjadi benar b...",
+   "expectedFile": "footage/keyboard-prediksi-ai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Keyboard membaca konteks, bukan huruf.",
+   "description": "Footage penutup jawaban: Model lokal menebak kata berikutnya dari kalimat yang sedang ditulis. Personalisasi membuat saran berbeda untuk tiap pengguna....",
+   "expectedFile": "footage/keyboard-prediksi-ai/vonis.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kata berikutnya menunggu sebelum diketik.",
+   "description": "Footage sesudahnya: Baris saran adalah tebakan konteks yang diperbarui tiap ketukan. Mengetik cepat terasa dibantu oleh model kecil di saku....",
+   "expectedFile": "footage/keyboard-prediksi-ai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/keyboard-prediksi-ai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

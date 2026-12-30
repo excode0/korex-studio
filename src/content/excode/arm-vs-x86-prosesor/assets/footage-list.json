@@ -1,0 +1,220 @@
+{
+ "slug": "arm-vs-x86-prosesor",
+ "channel": "excode",
+ "title": "ARM vs x86 — Dua Filosofi Otak Komputer",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ponselmu hampir pasti memakai ARM, laptop kantormu hampir pasti x86. Bukan soal siapa lebih cepat hari ini — ini dua filosofi: ARM lahir sebagai RISC yang sederhana dan hemat daya untuk perangkat kecil, x86 lahir sebagai CISC warisan PC den",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SEDERHANA DAN HEMAT — Instruksi kecil, daya kecil.",
+   "dateLabel": "ARM RISC 1985",
+   "brief": "ARM lahir di Acorn Computers Inggris pada 1985 sebagai prosesor RISC. Instruksinya sederhana dan seragam sehingga chipnya hemat daya dan murah dibuat. Itulah DNA yang sempurna untuk ponsel bertenaga baterai kecil.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPLEKS DAN BERSEJARAH — Kompatibilitas sebagai mahkota.",
+   "dateLabel": "x86 CISC 1978",
+   "brief": "Keluarga x86 bermula dari Intel 8086 pada 1978. Instruksinya kompleks dan panjang, tetapi program lama tetap berjalan sampai hari ini. Kompatibilitas mundur itulah bentengnya di PC dan server.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · Ponsel MEMILIH ARM — Baterai adalah segalanya.",
+   "dateLabel": "Efisiensi menang",
+   "brief": "Ponsel tidak punya ruang untuk daya x86 klasik. ARM menang telak karena efisiensinya per watt. Praktis seluruh ponsel dan tablet dunia kini berbasis ARM.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BATAS MENGABUR KINI — Label lama, isi baru.",
+   "dateLabel": "Saling meminjam",
+   "brief": "ARM kini masuk laptop dan server kelas atas dengan performa besar. x86 modern mengurai instruksi kompleksnya menjadi operasi sederhana secara internal. Perang lama itu kini lebih soal ekosistem daripada instruksi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua jalan menuju otak yang sama fungsinya.",
+   "dateLabel": "Arsitektur Prosesor",
+   "brief": "ARM menang di hemat daya dan ponsel; x86 menang di warisan kompatibilitas PC. Hari ini batasnya adalah ekosistem, bukan sekadar instruksi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Apple Silicon bukti pergeseran.",
+   "dateLabel": "Prosesor Modern",
+   "brief": "Chip Apple berbasis ARM sejak 2020 menunjukkan ARM dapat menanggung laptop kelas atas. Perbatasan 1985–1978 itu kini benar-benar kabur.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "ARM (RISC)",
+   "caption": "Arsitektur hemat daya dari Acorn 1985 yang mendominasi ponsel.",
+   "role": "1985",
+   "wikiTitle": "ARM architecture family",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/arm-risc",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "x86 (CISC)",
+   "caption": "Arsitektur PC Intel/AMD dari 8086 (1978) dengan kompatibilitas mundur panjang.",
+   "role": "1978",
+   "wikiTitle": "X86",
+   "sourceUrl": "https://www.computerhistory.org/revolution/story/330",
+   "imageUrl": "https://images.computerhistory.org/revonline/images/500004675-03-01.jpg?w=600",
+   "pageTitle": "Intel \"x86\" Family and the Microprocessor Wars - CHM Revolution",
+   "credit": "www.computerhistory.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/x86-cisc",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/x86-cisc.jpg",
+   "searchQuery": "X86 family"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ponsel dan PC",
+   "caption": "Dua dunia tempat masing-masing arsitektur menjadi raja.",
+   "role": null,
+   "wikiTitle": "ARM architecture family",
+   "sourceUrl": "https://slidetodoc.com/arm-architecture-computer-organization-and-assembly-languages-yungyu-4/",
+   "imageUrl": "https://slidetodoc.com/presentation_image_h2/0f2c1455e840258a7dc2b0423d143418/image-9.jpg",
+   "pageTitle": "ARM Architecture Computer Organization and Assembly Languages YungYu",
+   "credit": "slidetodoc.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ponsel-dan-pc",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ponsel-dan-pc.jpg",
+   "searchQuery": "ARM architecture family family"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Instruksi sederhana vs kompleks",
+   "caption": "Perbedaan filosofi set instruksi antara RISC dan CISC historis.",
+   "role": null,
+   "wikiTitle": "Reduced instruction set computer",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Reduced_instruction_set_computer",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:KL_Sun_UltraSparc.jpg",
+   "pageTitle": "File:KL Sun UltraSparc.jpg",
+   "credit": "Konstantin Lanzet (with permission)",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/instruksi-sederhana-vs-kompleks.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/KL_Sun_UltraSparc.jpg?width=1400",
+   "existingFile": "photos/instruksi-sederhana-vs-kompleks.jpg",
+   "sizeBytes": 306308
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

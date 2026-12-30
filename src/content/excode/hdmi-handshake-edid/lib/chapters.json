@@ -1,0 +1,101 @@
+{
+ "slug": "hdmi-handshake-edid",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "TV memperkenalkan dirinya ke laptopmu. Jabat tangan HDMI menukar kemampuan layar agar gambar tampil pada resolusi terbaiknya.",
+ "hookHeadline": "TV memperkenalkan dirinya ke laptopmu",
+ "statusNote": "Penjelasan EDID dan HDCP umum standar HDMI; versi dan kemampuan tiap perangkat bervariasi standar HDMI yang didukungnya.",
+ "summary": "Saat kabel HDMI dicolokkan, televisi atau monitor tidak langsung menampilkan gambar laptop begitu saja. Monitor mengirimkan blok data EDID melalui pin khusus berisi daftar resolusi, laju refresh, dan kemampuan audio yang didukungnya. Laptop membaca EDID itu lalu menegosiasikan format tampilan yang sama-sama didukung kedua perangkat melalui jabat tangan HDCP dan TMDS sebelum sinyal video akhirnya mengalir. Itulah sebabnya layar yang salah resolusi atau hitam sesaat sering merupakan negosiasi kemampuan yang gagal cocok antar kedua ujung kabel itu.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MONITOR MEMPERKENALKAN DIRI",
+   "dateLabel": "EDID dibaca sumber",
+   "headline": "Daftar kemampuan.",
+   "art": "archive",
+   "highlight": [
+    "EDID KIRIM",
+    "DAFTAR KEMAMPUAN"
+   ],
+   "lines": [
+    "Monitor mengirimkan blok data EDID melalui pin khusus kabel HDMI begitu sumber menyalakannya untuk pertama kali.",
+    "Blok itu berisi daftar nama monitor, resolusi yang didukung, dan laju refresh maksimal layarnya.",
+    "Laptop atau pemutar membaca kartu identitas digital itu sebelum memutuskan format tampilannya."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · NEGOSIASI FORMAT TERBAIK",
+   "dateLabel": "Cocokkan kemampuan",
+   "headline": "Tertinggi bersama aman.",
+   "art": "evidence",
+   "highlight": [
+    "COCOK BERSAMA",
+    "FORMAT TERTINGGI"
+   ],
+   "lines": [
+    "Sumber membandingkan daftar kemampuannya sendiri dengan EDID monitor untuk menemukan format tertinggi yang sama-sama didukung.",
+    "Kesepakatan format itulah yang menentukan resolusi, kedalaman warna, dan laju refresh gambar akhirnya.",
+    "Tanpa kesepakatan bersama itu, gambar tidak akan mengalir sama sekali melainkan layar tetap hitam saja."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · HDCP MEMBERI IZIN",
+   "dateLabel": "Jabat tangan konten",
+   "headline": "Sinyal diizinkan mengalir.",
+   "art": "evidence",
+   "highlight": [
+    "KUNCI KONTEN",
+    "IZIN ALIR"
+   ],
+   "lines": [
+    "Setelah format disepakati, jabat tangan HDCP menegosiasikan kunci konten antara sumber dan layar penerima.",
+    "Bila kunci tidak cocok, sumber menahan sinyal video sehingga layar menampilkan kehitaman perlindungan konten.",
+    "Perlindungan salin digital inilah gerbang terakhir sebelum gambar akhirnya muncul di layar."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · HITAM SESaat ADALAH NEGOSIASI",
+   "dateLabel": "Layar berkedip awal",
+   "headline": "Jabat tangan berlangsung.",
+   "art": "archive",
+   "highlight": [
+    "KEDIP HITAM",
+    "PROSES NEGO"
+   ],
+   "lines": [
+    "Kedipan hitam sesaat saat menyambungkan proyektor sering kali adalah proses negosiasi EDID dan HDCP yang sedang berlangsung.",
+    "Layar kembali menampilkan gambar begitu kedua perangkat mencapai kesepakatan format bersama yang final.",
+    "Fenomena sekejap itu adalah bukti jabat tangan digital yang bekerja di balik setiap colokan HDMI sukses."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Layar memperkenalkan diri dalam data.",
+  "lines": [
+   "EDID berisi daftar kemampuan monitor yang dibaca sumber sebelum format disepakati bersama.",
+   "Jabat tangan HDCP memberi izin akhir sebelum sinyal video mengalir ke layar."
+  ],
+  "art": "archive",
+  "dateLabel": "Antarmuka tampil",
+  "highlight": [
+   "EDID"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kedip hitam adalah perundingan.",
+  "lines": [
+   "Detik awal colokan HDMI adalah negosiasi kemampuan antarperangkat yang tak terlihat.",
+   "Gambar muncul hanya setelah kedua ujung mencapai kesepakatan digital."
+  ],
+  "art": "archive",
+  "dateLabel": "Layar dan laptop",
+  "highlight": [
+   "HANDSHAKE"
+  ]
+ }
+}

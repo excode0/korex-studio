@@ -1,0 +1,241 @@
+{
+ "slug": "mengapa-game-lag-ping",
+ "title": "Kenapa Game Online Lag — Soal Ping, Bukan Grafik",
+ "subtitle": "10 milidetik terasa, 100 milidetik merusak — perjalanan paketmu",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Jaringan & Game",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Angka ambang ping adalah pedoman pengalaman umum gim kompetitif, bukan standar fisik; toleransi tiap genre berbeda.",
+ "contentWarning": "Konten edukasi jaringan. Ping dijelaskan sebagai pengukuran waktu tempuh paket standar.",
+ "hook": "10 milidetik terasa. 100 milidetik merusak gim kompetitifmu. Lag bukan soal grafik jelek — ia soal berapa lama paketmu bepergian pulang-pergi ke server.",
+ "summary": "Lag dalam gim online terutama ditentukan latensi jaringan (ping: waktu tempuh pulang-pergi paket ke server, diukur milidetik), jitter (variasi latensi), dan packet loss — bukan resolusi grafik. Ping di bawah sekitar 20–30 ms umumnya terasa responsif untuk gim kompetitif, sedangkan di atas 100 ms aksi yang kamu lakukan terasa tertinggal dibanding yang dilihat lawan. Faktor penyebabnya meliputi jarak ke server, kepadatan router WiFi, dan kualitas jalur ISP.",
+ "cast": [
+  {
+   "label": "Ping (latensi)",
+   "caption": "Waktu tempuh pulang-pergi paket data ke server dalam milidetik.",
+   "role": "MS",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Latency_%28engineering%29",
+   "wikiTitle": "Latency (engineering)",
+   "imageUrl": "/assets/photos/mengapa-game-lag-ping/ping-latensi.png",
+   "credit": "thecustomizewindows.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Server gim",
+   "caption": "Komputer pusat yang mensimulasikan dunia bersama para pemain.",
+   "role": "SIMULASI BERSAMA",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Game_server",
+   "wikiTitle": "Game server",
+   "imageUrl": "/assets/photos/mengapa-game-lag-ping/server-gim.jpg",
+   "credit": "egcodclan.blogspot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Router WiFi rumah",
+   "caption": "Titik padat tempat paket gimmu antre sebelum ke internet.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Latency_%28engineering%29",
+   "wikiTitle": "Latency (engineering)",
+   "imageUrl": "/assets/photos/mengapa-game-lag-ping/router-wifi-rumah.jpg",
+   "credit": "www.pynetlabs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Pengukuran ping ms",
+   "caption": "Nilai waktu tempuh pulang-pergi yang ditampilkan utilitas jaringan dan gim.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Latency_%28engineering%29",
+   "wikiTitle": "Latency (engineering)",
+   "imageUrl": "/assets/photos/mengapa-game-lag-ping/pengukuran-ping-ms.png",
+   "credit": "www.ookla.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · PAKETMU BEPERGIAN",
+   "day": 0,
+   "dateLabel": "Pulang-pergi ke server",
+   "headline": "Waktu adalah jarak.",
+   "lines": [
+    "Setiap gerakan karaktermu dikirim sebagai paket ke server gim di kejauhan.",
+    "Server menghitungnya lalu membalas keadaan dunia terbaru kepadamu.",
+    "Seluruh perjalanan pulang-pergi itu diukur sebagai ping dalam milidetik."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PING MS",
+    "PULANG-PERGI"
+   ]
+  },
+  {
+   "chapter": "BAB · 30 BAGUS, 100 RUSAK",
+   "day": 30,
+   "dateLabel": "Ambang terasa",
+   "headline": "Genre kompetitif sensitif.",
+   "lines": [
+    "Ping di bawah sekitar 20 sampai 30 milidetik umumnya terasa responsif dan tajam.",
+    "Di atas 100 milidetik tembakan dan gerakanmu terasa tertinggal dari lawan.",
+    "Sepersepuluh detik adalah perbedaan antara menang dan mati di gim cepat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "<30 MS",
+    ">100 MS RUSAK"
+   ]
+  },
+  {
+   "chapter": "BAB · JITTER MENIPU RITME",
+   "day": 60,
+   "dateLabel": "Variasi latensi",
+   "headline": "Tak stabil lebih buruk dari lambat.",
+   "lines": [
+    "Jitter adalah naik-turunnya latensi dari paket ke paket.",
+    "Ping rata-rata rendah pun terasa patah-patah bila jitternya liar.",
+    "Kestabilan sering lebih berarti daripada angka ping terendah."
+   ],
+   "art": "street",
+   "highlight": [
+    "JITTER",
+    "STABIL > RENDAH"
+   ]
+  },
+  {
+   "chapter": "BAB · WI-FI PENUH ANTREAN",
+   "day": 90,
+   "dateLabel": "Router rumah",
+   "headline": "Packet loss di udara.",
+   "lines": [
+    "Router WiFi yang padat dan jauh menambah antrean paket sebelum ke ISP.",
+    "Kabel ethernet menghilangkan satu lapisan tabrakan nirkabel itu.",
+    "Sebagian lag rumahan adalah masalah lima meter terakhir, bukan servernya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "WI-FI",
+    "ETHERNET"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Lag adalah jarak yang diukur waktu.",
+  "lines": [
+   "Ping pulang-pergi menentukan respons gim, bukan ketajaman grafiknya.",
+   "10 ms terasa, 100 ms menghancurkan — paketmu butuh jalan yang pendek dan stabil."
+  ],
+  "art": "archive",
+  "dateLabel": "Jaringan Gim",
+  "highlight": [
+   "MS",
+   "PING"
+  ]
+ },
+ "aftermath": {
+  "headline": "Server tepi mempersingkat jalan.",
+  "lines": [
+   "Penyedia gim menaruh server lebih dekat ke pemain untuk memotong milidetik.",
+   "Geografi kembali menjadi faktor performa, seperti CDN."
+  ],
+  "art": "archive",
+  "dateLabel": "Infrastruktur Game",
+  "highlight": [
+   "EDGE SERVER"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Latency (engineering)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Ping (networking)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Ping_(networking_utility)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Network latency — MDN glossary",
+   "publisher": "MDN Web Docs",
+   "url": "https://developer.mozilla.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · PAKETMU BEPERGIAN",
+   "day": 0,
+   "dateLabel": "Pulang-pergi ke server",
+   "headline": "Waktu adalah jarak.",
+   "lines": [
+    "Setiap gerakan karaktermu dikirim sebagai paket ke server gim di kejauhan.",
+    "Server menghitungnya lalu membalas keadaan dunia terbaru kepadamu.",
+    "Seluruh perjalanan pulang-pergi itu diukur sebagai ping dalam milidetik."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PING MS",
+    "PULANG-PERGI"
+   ]
+  },
+  {
+   "chapter": "BAB · 30 BAGUS, 100 RUSAK",
+   "day": 30,
+   "dateLabel": "Ambang terasa",
+   "headline": "Genre kompetitif sensitif.",
+   "lines": [
+    "Ping di bawah sekitar 20 sampai 30 milidetik umumnya terasa responsif dan tajam.",
+    "Di atas 100 milidetik tembakan dan gerakanmu terasa tertinggal dari lawan.",
+    "Sepersepuluh detik adalah perbedaan antara menang dan mati di gim cepat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "<30 MS",
+    ">100 MS RUSAK"
+   ]
+  },
+  {
+   "chapter": "BAB · JITTER MENIPU RITME",
+   "day": 60,
+   "dateLabel": "Variasi latensi",
+   "headline": "Tak stabil lebih buruk dari lambat.",
+   "lines": [
+    "Jitter adalah naik-turunnya latensi dari paket ke paket.",
+    "Ping rata-rata rendah pun terasa patah-patah bila jitternya liar.",
+    "Kestabilan sering lebih berarti daripada angka ping terendah."
+   ],
+   "art": "street",
+   "highlight": [
+    "JITTER",
+    "STABIL > RENDAH"
+   ]
+  },
+  {
+   "chapter": "BAB · WI-FI PENUH ANTREAN",
+   "day": 90,
+   "dateLabel": "Router rumah",
+   "headline": "Packet loss di udara.",
+   "lines": [
+    "Router WiFi yang padat dan jauh menambah antrean paket sebelum ke ISP.",
+    "Kabel ethernet menghilangkan satu lapisan tabrakan nirkabel itu.",
+    "Sebagian lag rumahan adalah masalah lima meter terakhir, bukan servernya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "WI-FI",
+    "ETHERNET"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "pompa-ban-piston",
+ "channel": "excode",
+ "title": "Pompa Ban Piston — Udara Dimampatkan Tangannya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ompsan tanganmu memampatkan udara. Piston pompa ban memampatkan udara masuk silindernya mendorong ke ban sepedamu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TARIK KELUAR UDARA MASUK — Lintang intake terbuka.",
+   "dateLabel": "Langkah hisap piston",
+   "brief": "Saat pengendara menarik gagang pompa ban tangannya keluar, piston di dalam silindernya bergerak mundur menarik udara masuk keruangannya. Udara luar mengalir masuk melalui lubang intake silinder yang dilindungi katupnya sendiri pada langkah ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DORONG MASUK MEMAMPATKAN — Udara terjepit menyempit.",
+   "dateLabel": "Piston maju menekan",
+   "brief": "Saat gagang pompa didorong masuk kembali, piston itu maju memampatkan udara yang terjebak di depannya di dalam silinder hingga volumenya menyusut drastis. Pemampatan itu menaikkan tekanan udara di ruang depan piston hingga melampaui tekanan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KLEP MEMBUKA SEARAH MASUK — Udara lolos ke selang.",
+   "dateLabel": "Dasar silinder terbuka",
+   "brief": "Begitu tekanan di ruang silinder melampaui tekanan ban, klep satu arah di dasar silinder pompa itu terbuka searah mengalirkan udara bertekanan itu. Udara bertekanan hanya dapat mengalir keluar silinder melalui selang fleksibel menuju pentil",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DIULANG SAMPAI KERAS — Ban penuh bertahap.",
+   "dateLabel": "Banyak kayuhan pompa",
+   "brief": "Pengendara mengulang tarik-dorong pompa ban tangannya itu berkali-kali hingga ban sepedanya mengeras penuh oleh udara bertekanannya. Setiap ayunan pompa tangan menambahkan sejumlah kecil udara bertekanan lagi ke dalam ban sepeda yang makin ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Piston tangan memampatkan udara banmu.",
+   "dateLabel": "Teknik pompa ban",
+   "brief": "Pompa ban manual menarik udara masuk pada langkah tarik silindernya lalu memampatkannya pada langkah dorong hingga tekanannya melampaui ban sepeda menyalurkan udara searah melalui klep dasarnya ke pentil. Pengulangan tarik-dorong itu mengis",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ban keras dari ayunan tanganmu sendiri.",
+   "dateLabel": "Roda sepeda",
+   "brief": "Pompa ban piston adalah pemampat udara manual yang bekerja hanya oleh dorongan dan tarikan tangan pengendara sepedanya. Setiap ayunan pompa menambahkan udara bertekanan lagi ke ban hingga ia kembali keras siap dipakai berkendara.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Piston pompa ban manual",
+   "caption": "Torak silinder penarik dan pemampat udara pompa ban tangan yang memampatkan udara masuk ke ban sepeda penggunanya.",
+   "role": "KOMPRESI TANGAN",
+   "wikiTitle": "Bicycle pump",
+   "sourceUrl": "https://www.bike24.com/p2497198.html?origin=SP",
+   "imageUrl": "https://images.bike24.com/i/mb/e5/d0/c0/bluechain-compact-teleskop-pumpe-5-1221112.jpg",
+   "pageTitle": "BLUECHAIN Compact 2-Way Bicycle Pump - 8 bar (120 psi) BIKE24",
+   "credit": "www.bike24.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/piston-pompa-ban-manual",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/piston-pompa-ban-manual.jpg",
+   "searchQuery": "Bicycle pump pump"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Klep satu arah pompa",
+   "caption": "Katup dasar silinder yang membuka hanya saat tekanan pompa melampaui tekanan ban menyalurkan udara masuk ke pentil.",
+   "role": "SEARAH SAJA",
+   "wikiTitle": "Check valve",
+   "sourceUrl": "https://blog.boshart.com/standard-vs-quiet-sump-pump-check-valve",
+   "imageUrl": "https://blog.boshart.com/hs-fs/hubfs/CVSCV(Q)+SCV(Q).jpg?width=970&name=CVSCV(Q)+SCV(Q).jpg",
+   "pageTitle": "Standard vs. Quiet Sump Pump Check Valve",
+   "credit": "blog.boshart.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/klep-satu-arah-pompa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/klep-satu-arah-pompa.jpg",
+   "searchQuery": "Check valve pump"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ban sepeda kempis pengguna",
+   "caption": "Roda sepeda yang ban dalamnya diisi udara bertekanan oleh pompa piston tangannya sampai keras kembali dipakai.",
+   "role": null,
+   "wikiTitle": "Bicycle tires",
+   "sourceUrl": "https://www.amazon.com.be/-/en/VOGORA-Pressure-Schrader-Portable-Bicycles/dp/B0C3C4P4V5",
+   "imageUrl": "https://m.media-amazon.com/images/I/613B5rs-DbL.jpg",
+   "pageTitle": "VOGORA Foot Bike Pump with Pressure Gauge, Bicycle Pump with Presta and Schrader Valve, Portable Mini Bicycle Pump, High Pressur",
+   "credit": "www.amazon.com.be",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ban-sepeda-kempis-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ban-sepeda-kempis-pengguna.jpg",
+   "searchQuery": "Bicycle tires pump"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Silinder udara pompa ban",
+   "caption": "Ruang silinder logam tempat piston memampatkan udara masuk dari intakenya sebelum didorong ke ban sepeda.",
+   "role": null,
+   "wikiTitle": "Pump cylinder",
+   "sourceUrl": "https://hyco.de/en/pumps/pb-17-1-zylinder-service-pumpe-fuer-hydraulikwartungen",
+   "imageUrl": "https://hyco.de/uploads/pump/image/44/large_PB-17-1-web.jpg",
+   "pageTitle": "hyco - 1-Cylinder Diaphragm Pump",
+   "credit": "hyco.de",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/silinder-udara-pompa-ban",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/silinder-udara-pompa-ban.jpg",
+   "searchQuery": "Pump cylinder pump"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

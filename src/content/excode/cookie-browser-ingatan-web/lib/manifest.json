@@ -1,0 +1,241 @@
+{
+ "slug": "cookie-browser-ingatan-web",
+ "title": "Cookie — Ingatan Kecil Perambanmu",
+ "subtitle": "Berkas teks mungil tempat situs mengingatmu",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Sejak 1994",
+ "eraStart": "1994-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1994",
+ "status": "historis",
+ "statusNote": "Sejarah Netscape 1994 dan RFC 6265 adalah catatan standar; kebijakan cookie pihak ketiga bervariasi antar-browser.",
+ "contentWarning": "Konten edukasi privasi web. Cookie dijelaskan sebagai mekanisme penyimpanan sisi klien yang standar.",
+ "hook": "Kenapa situs ingat kamu sudah login, bahasa pilihanmu, dan isi keranjang belanjamu? Jawabannya adalah cookie: berkas teks mungil berisi nama-nilai yang dititipkan server di browsermu, lalu dikembalikan setiap kunjungan berikutnya.",
+ "summary": "Cookie HTTP adalah potongan kecil data nama-nilai yang dikirim server lewat header Set-Cookie dan disimpan browser, lalu dikirim balik pada permintaan berikutnya ke domain yang sama. Implementation pertama oleh Netscape pada 1994 dan kemudian distandardisasi sebagai RFC 6265. Cookie mengaktifkan sesi login, preferensi, dan keranjang; cookie pihak ketiga dari domain lain dipakai pelacakan iklan dan kini banyak dibatasi browser modern.",
+ "cast": [
+  {
+   "label": "Cookie sesi",
+   "caption": "Cookie sementara yang hidup selama sesi browser dan hilang saat ditutup.",
+   "role": "SEMENTARA",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/HTTP_cookie",
+   "wikiTitle": "HTTP cookie",
+   "imageUrl": "/assets/photos/cookie-browser-ingatan-web/cookie-sesi.png",
+   "credit": "startx.team",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "RFC 6265",
+   "caption": "Standar modern mekanisme cookie HTTP.",
+   "role": "2011",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/HTTP_cookie",
+   "wikiTitle": "HTTP cookie",
+   "imageUrl": "/assets/photos/cookie-browser-ingatan-web/rfc-6265.webp",
+   "credit": "ru.education-wiki.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Penyimpanan browser",
+   "caption": "Tempat cookie disimpan per domain dan dikirim balik otomatis.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/HTTP_cookie",
+   "wikiTitle": "HTTP cookie",
+   "imageUrl": "/assets/photos/cookie-browser-ingatan-web/penyimpanan-browser.png",
+   "credit": "medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Header Set-Cookie",
+   "caption": "Instruksi server yang menitipkan cookie ke browser pengunjung.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/HTTP_cookie",
+   "wikiTitle": "HTTP cookie",
+   "imageUrl": "/assets/photos/cookie-browser-ingatan-web/header-set-cookie.jpg",
+   "credit": "ppt-online.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SERVER MENITIPKAN CATATAN",
+   "day": 0,
+   "dateLabel": "Set-Cookie",
+   "headline": "Browser menyimpan, bukan server.",
+   "lines": [
+    "Saat kamu login, server mengirim cookie sesi lewat header Set-Cookie.",
+    "Browser menyimpannya dan mengirimkannya balik di setiap permintaan ke situs itu.",
+    "Server membaca catatan itu dan tahu ini kamu, tanpa memeriksa ulang kata sandi."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SET-COOKIE",
+    "DIKIRIM BALIK"
+   ]
+  },
+  {
+   "chapter": "BAB · 1994 DARI NETSCAPE",
+   "day": 30,
+   "dateLabel": "Cookie lahir",
+   "headline": "Ingatan web pertama.",
+   "lines": [
+    "Netscape memperkenalkan cookie pada 1994 untuk keranjang belanja yang persisten.",
+    "Tanpa itu, setiap klik halaman akan terlihat seperti pengunjung baru.",
+    "Cookie adalah solusi sederhana untuk protokol web yang stateless."
+   ],
+   "art": "archive",
+   "highlight": [
+    "1994",
+    "NETSCAPE"
+   ]
+  },
+  {
+   "chapter": "BAB · PIHAK KETIGA MENGINTIP",
+   "day": 60,
+   "dateLabel": "Cookie pelacakan iklan",
+   "headline": "Catatan lintas situs.",
+   "lines": [
+    "Iklan dari domain lain dapat menitipkan cookie pihak ketiga di halaman yang kamu kunjungi.",
+    "Cookie itu memetakan kebiasaanmu melintasi banyak situs milik jaringan iklan.",
+    "Browser modern kini membatasi pihak ketiga demi privasi pengguna."
+   ],
+   "art": "street",
+   "highlight": [
+    "PIHAK KETIGA",
+    "DIBATASI"
+   ]
+  },
+  {
+   "chapter": "BAB · MENGHAPUSNYA AMAN",
+   "day": 90,
+   "dateLabel": "Kontrol pengguna",
+   "headline": "Tidak merusak internet.",
+   "lines": [
+    "Menghapus cookie biasanya hanya membuatmu keluar dari sesi dan mengatur ulang preferensi.",
+    "Situs akan menitipkannya lagi saat kamu kembali dan menyetujui.",
+    "Kontrol itu adalah keseimbangan ingatan dan privasi di ujung jarimu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HAPUS",
+    "SESI HILANG"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Internet ingat karena catatan kecilmu.",
+  "lines": [
+   "Cookie menitipkan nama-nilai di browser dan dikembalikan di setiap kunjungan.",
+   "Tanpanya, web yang stateless akan melupakanmu di setiap halaman."
+  ],
+  "art": "archive",
+  "dateLabel": "Privat Web",
+  "highlight": [
+   "1994",
+   "SET-COOKIE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Era pasca-cookie pihak ketiga.",
+  "lines": [
+   "Browser besar membatasi cookie pelacakan lintas situs secara default.",
+   "Ingatan web kini sedang dirundingkan ulang antara kenyamanan dan privasi."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi Browser",
+  "highlight": [
+   "DIBATASI"
+  ]
+ },
+ "sources": [
+  {
+   "label": "HTTP cookie",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 6265 — HTTP State Management",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc6265.txt",
+   "kind": "resmi"
+  },
+  {
+   "label": "Cookies — MDN Web Docs",
+   "publisher": "MDN",
+   "url": "https://developer.mozilla.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SERVER MENITIPKAN CATATAN",
+   "day": 0,
+   "dateLabel": "Set-Cookie",
+   "headline": "Browser menyimpan, bukan server.",
+   "lines": [
+    "Saat kamu login, server mengirim cookie sesi lewat header Set-Cookie.",
+    "Browser menyimpannya dan mengirimkannya balik di setiap permintaan ke situs itu.",
+    "Server membaca catatan itu dan tahu ini kamu, tanpa memeriksa ulang kata sandi."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SET-COOKIE",
+    "DIKIRIM BALIK"
+   ]
+  },
+  {
+   "chapter": "BAB · 1994 DARI NETSCAPE",
+   "day": 30,
+   "dateLabel": "Cookie lahir",
+   "headline": "Ingatan web pertama.",
+   "lines": [
+    "Netscape memperkenalkan cookie pada 1994 untuk keranjang belanja yang persisten.",
+    "Tanpa itu, setiap klik halaman akan terlihat seperti pengunjung baru.",
+    "Cookie adalah solusi sederhana untuk protokol web yang stateless."
+   ],
+   "art": "archive",
+   "highlight": [
+    "1994",
+    "NETSCAPE"
+   ]
+  },
+  {
+   "chapter": "BAB · PIHAK KETIGA MENGINTIP",
+   "day": 60,
+   "dateLabel": "Cookie pelacakan iklan",
+   "headline": "Catatan lintas situs.",
+   "lines": [
+    "Iklan dari domain lain dapat menitipkan cookie pihak ketiga di halaman yang kamu kunjungi.",
+    "Cookie itu memetakan kebiasaanmu melintasi banyak situs milik jaringan iklan.",
+    "Browser modern kini membatasi pihak ketiga demi privasi pengguna."
+   ],
+   "art": "street",
+   "highlight": [
+    "PIHAK KETIGA",
+    "DIBATASI"
+   ]
+  },
+  {
+   "chapter": "BAB · MENGHAPUSNYA AMAN",
+   "day": 90,
+   "dateLabel": "Kontrol pengguna",
+   "headline": "Tidak merusak internet.",
+   "lines": [
+    "Menghapus cookie biasanya hanya membuatmu keluar dari sesi dan mengatur ulang preferensi.",
+    "Situs akan menitipkannya lagi saat kamu kembali dan menyetujui.",
+    "Kontrol itu adalah keseimbangan ingatan dan privasi di ujung jarimu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HAPUS",
+    "SESI HILANG"
+   ]
+  }
+ ]
+}

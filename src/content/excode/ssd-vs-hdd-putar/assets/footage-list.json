@@ -1,0 +1,229 @@
+{
+ "slug": "ssd-vs-hdd-putar",
+ "channel": "excode",
+ "title": "SSD vs HDD — Chip Senyap vs Piringan Berputar",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Piringan logam ini berputar 7.200 kali per menit, dibaca lengan mekanik yang menari di atasnya. SSD membuang semua itu: chip flash tanpa suara, tanpa gerak, sekian kali lebih cepat. Lalu kenapa HDD masih dijual? Karena harga per terabyte-ny",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PIRINGAN YANG MENARI — Putar dan luncur.",
+   "dateLabel": "HDD mekanik",
+   "brief": "Di dalam HDD ada piringan magnetis yang berputar ribuan kali per menit. Lengan mekanik melayang di atasnya membaca pola magnetik. Kecepatan aksesnya dibatasi seberapa cepat lengan itu bisa pindah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · CHIP YANG DIAM — Tanpa satu pun gerak.",
+   "dateLabel": "SSD flash",
+   "brief": "SSD menyimpan data dalam sel NAND yang menahan muatan listrik. Tidak ada piringan, tidak ada lengan, tidak ada getaran. Akses acaknya melesat karena tidak ada yang perlu menunggu putaran.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KECEPATAN BUKAN SEGALANYA — HDD masih menang.",
+   "dateLabel": "Harga per terabyte",
+   "brief": "SSD jauh lebih cepat, tetapi lebih mahal per terabyte di kapasitas besar. Untuk arsip video dan cadangan raksasa, HDD tetap ekonomis. Pasar membagi peran: SSD untuk sistem dan aplikasi, HDD untuk massa data.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH KUAT DIJATUHKAN — Guncangan bukan masalah.",
+   "dateLabel": "Tanpa piringan rapuh",
+   "brief": "Laptop dengan HDD rusak parah saat terjatuh di piringannya. SSD yang tanpa gerak jauh lebih tahan terhadap guncangan dan getaran. Senangnya bekerja dari pangkuan pun menjadi alasan SSD menang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu senyap dan kilat, satu murah dan lapang.",
+   "dateLabel": "Penyimpanan Modern",
+   "brief": "SSD mengandalkan chip tanpa gerak; HDD mengandalkan piringan ekonomis. Komputer modern sering memakai keduanya, masing-masing pada tugas terbaiknya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — NVMe memper lebar jurang.",
+   "dateLabel": "Penyimpanan",
+   "brief": "Antarmuka NVMe modern melipatgandakan lagi keunggulan SSD atas HDD. Piringan berputar kini adalah teknologi warisan yang terhormat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "SSD (NAND flash)",
+   "caption": "Penyimpanan chip tanpa bagian bergerak dengan akses acak kilat.",
+   "role": "TANPA GERAK",
+   "wikiTitle": "Solid-state drive",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Solid-state_drive",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:NVMe_SSd.jpg",
+   "pageTitle": "File:NVMe SSd.jpg",
+   "credit": "User5515",
+   "license": "CC0",
+   "targetPath": "photos/ssd-nand-flash.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/NVMe_SSd.jpg?width=1400",
+   "existingFile": "photos/ssd-nand-flash.jpg",
+   "sizeBytes": 146074
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "HDD (piringan magnetis)",
+   "caption": "Penyimpanan klasik piringan berputar yang murah per terabyte.",
+   "role": "5400–7200 RPM",
+   "wikiTitle": "Hard disk drive",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hard_Disk",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hard_drive_label_side.jpg/960px-Hard_drive_label_side.jpg",
+   "pageTitle": "Hard disk drive - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hdd-piringan-magnetis.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/ST3320620AS.jpg?width=1400",
+   "existingFile": "photos/hdd-piringan-magnetis.jpg",
+   "sizeBytes": 335556,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hdd-piringan-magnetis.jpg",
+   "searchQuery": "Hard disk drive drive"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Bay penyimpanan laptop",
+   "caption": "Tempat SSD atau HDD terpasang di perangkatmu.",
+   "role": null,
+   "wikiTitle": "Solid-state drive",
+   "sourceUrl": "https://www.advantech.com/ms-my/products/solid-state-drive/sub_2dd02bfc-0710-41b9-acf7-53a43a38f746",
+   "imageUrl": "https://advdownload.advantech.com/productfile/PIS/2dd02bfc-0710-41b9-acf7-53a43a38f746/Category_Photo/Solid-State-Drive20240115094618.png",
+   "pageTitle": "Solid State Drive - Advantech",
+   "credit": "www.advantech.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bay-penyimpanan-laptop.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/NVMe_SSd.jpg?width=1400",
+   "existingFile": "photos/bay-penyimpanan-laptop.jpg",
+   "sizeBytes": 146074,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bay-penyimpanan-laptop.png",
+   "searchQuery": "Solid-state drive drive"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sel NAND flash",
+   "caption": "Unit penyimpan elektronik SSD yang menahan muatan listrik sebagai data.",
+   "role": null,
+   "wikiTitle": "Flash memory",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flash_memory",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Flash_memory_cards_size.jpg",
+   "pageTitle": "File:Flash memory cards size.jpg",
+   "credit": "Wikimedia Commons",
+   "license": "CC BY-SA 2.0 at",
+   "targetPath": "photos/sel-nand-flash.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Flash_memory_cards_size.jpg?width=1400",
+   "existingFile": "photos/sel-nand-flash.jpg",
+   "sizeBytes": 335747
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

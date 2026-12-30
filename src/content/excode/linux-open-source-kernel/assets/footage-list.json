@@ -1,0 +1,220 @@
+{
+ "slug": "linux-open-source-kernel",
+ "channel": "excode",
+ "title": "Linux — Kernel Terbuka untuk Semua Perangkat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Agustus 1991, mahasiswa Linus Torvalds mengumumkan proyek hobinya. Tiga dekade kemudian kernel yang sama menjalankan hampir semua server internet, superkomputer, dan ponsel Android di planet ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AGUSTUS 1991 SEORANG MAHASISWA — Proyek hobi yang tidak kecil akibatnya.",
+   "dateLabel": "Pengumuman Usenet",
+   "brief": "Pada 25 Agustus 1991 Linus Torvalds mengumumkan proyek hobinya di grup diskusi comp.os.minix. Ia menulisnya sebagai sistem mirip Unix yang bebas untuk komputer PC. Dua bulan kemudian versi awalnya dirilis publik.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GRATIS DAN TERBUKA GPL — Boleh pakai asal tetap terbuka.",
+   "dateLabel": "Lisensi copyleft",
+   "brief": "Kernel Linux dirilis di bawah GNU General Public License. Siapa pun boleh memakai dan memodifikasinya selama turunannya tetap terbuka. Model itu menarik ribuan kontributor sukarelawan dari seluruh dunia.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KERNEL BUKAN SISTEM UTUH — Ubuntu, Debian, Android.",
+   "dateLabel": "Distribusi membungkus",
+   "brief": "Linux pada ketat adalah kernelnya saja, bukan sistem operasi lengkapnya. Distribusi seperti Ubuntu dan Debian membungkusnya dengan aplikasi dan alat. Android memakai kernel Linux di bawah lapisan sistemnya sendiri.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TAK TERLIHAT, DI MANA-MANA — Mayoritas internet bersandar padanya.",
+   "dateLabel": "Server sampai ponsel",
+   "brief": "Hampir semua superkomputer, mayoritas server web, dan miliaran ponsel berjalan beragam Linux. Kebanyakan penggunanya bahkan tidak pernah tahu. Kernel hobi 1991 itu adalah infrastruktur tak terlihat peradaban digital.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Proyek hobi yang menopang planet.",
+   "dateLabel": "Sistem Operasi Terbuka",
+   "brief": "Kernel GPL 1991 itu kini menjalankan server, ponsel, dan superkomputer dunia. Linux membuktikan perangkat lunak terbuka dapat mengungguli yang tertutup.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kontribusi global tak henti.",
+   "dateLabel": "Open Source",
+   "brief": "Ribuan pengembang perusahaan dan komunitas memperbarui kernel setiap rilis. Hobi Agustus itu kini adalah proyek kolaborasi terbesar umat manusia di perangkat lunak.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Linus Torvalds",
+   "caption": "Pencipta kernel Linux yang diumumkan sebagai proyek hobi pada 1991.",
+   "role": "25 AGU 1991",
+   "wikiTitle": "Linus Torvalds",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg",
+   "pageTitle": "File:LinuxCon Europe Linus Torvalds 03 (cropped).jpg",
+   "credit": "Krd (photo) Von Sprat (crop/extraction)",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/linus-torvalds.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg?width=1400",
+   "existingFile": "photos/linus-torvalds.jpg",
+   "sizeBytes": 578202
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kernel Linux",
+   "caption": "Inti sistem operasi open-source yang dipakai jutaan perangkat.",
+   "role": "GPL",
+   "wikiTitle": "Linux kernel",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Linux_kernel",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/kernel-linux",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Server, ponsel, superkomputer",
+   "caption": "Perangkat-perangkat yang berjalan di atas kernel Linux.",
+   "role": null,
+   "wikiTitle": "Linux",
+   "sourceUrl": "https://www.xelent.ru/blog/vsya-istoriya-linux-chast-1/",
+   "imageUrl": "https://www.xelent.ru/upload/medialibrary/d8c/intro.jpg",
+   "pageTitle": "ÐÑÑ Ð¸ÑÑÐ¾ÑÐ¸Ñ Linux. Ð§Ð°ÑÑÑ 1 Xelent22",
+   "credit": "www.xelent.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-ponsel-superkomputer",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-ponsel-superkomputer.jpg",
+   "searchQuery": "Linux"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Lisensi GPL",
+   "caption": "Lisensi perangkat lunak bebas yang menjamin kode kernel tetap terbuka.",
+   "role": null,
+   "wikiTitle": "Linux kernel",
+   "sourceUrl": "https://www.scaler.com/topics/understanding-linux-kernel/",
+   "imageUrl": "https://www.scaler.com/topics/images/linux-kernel-within-os.webp",
+   "pageTitle": "What is the Linux kernel? - Scaler Topics",
+   "credit": "www.scaler.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lisensi-gpl",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lisensi-gpl.webp",
+   "searchQuery": "Linux kernel linux"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

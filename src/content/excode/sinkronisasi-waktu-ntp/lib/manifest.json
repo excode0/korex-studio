@@ -1,0 +1,241 @@
+{
+ "slug": "sinkronisasi-waktu-ntp",
+ "title": "Sinkronisasi Waktu NTP — Semua Jam Menyerah pada Satu Jam Atom",
+ "subtitle": "Network Time Protocol menyelaraskan jam miliaran perangkat ke jam atom melalui rantai strata berlapis",
+ "subGenre": "protokol",
+ "channel": "excode",
+ "region": "Internet",
+ "yearLabel": "RFC 5900",
+ "eraStart": "2010-07-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2010",
+ "status": "historis",
+ "statusNote": "Penjelasan protokol RFC 5900; akurasi praktis bergantung topologi jaringan dan kualitas sumber waktu perangkat.",
+ "contentWarning": "Pembahasan protokol jaringan; contoh besaran offset bersifat ilustratif umum.",
+ "hook": "Jam di semua perangkat sama. NTP menyelaraskan miliaran jam perangkat ke rujukan jam atom yang tak pernah meleset jauh.",
+ "summary": "Network Time Protocol (NTP) menyelaraskan jam sistem komputer di seluruh internet ke waktu acuan bertingkat: jam atom di lapisan strata 1, server strata 2 di bawahnya, dan seterusnya hingga perangkat pengguna. Protokol ini mengukur waktu tempuh paket pergi-pulang dan mengestimasi offset jam lokal, lalu menyesuaikannya bertahap agar tidak melompat kasar. Tanpa NTP, catatan log server, sertifikat TLS, dan transaksi keuangan akan kacau oleh jam perangkat yang meleset menit demi menit.",
+ "cast": [
+  {
+   "label": "Jam atom strata 1",
+   "caption": "Sumber waktu acuan paling akurat yang menjadi induk semua lapisan NTP di bawahnya.",
+   "role": "ACUAN UTAMA",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/NTP",
+   "wikiTitle": "NTP",
+   "imageUrl": "/assets/photos/sinkronisasi-waktu-ntp/jam-atom-strata-1.png",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Perangkat pengguna",
+   "caption": "Komputer dan ponsel yang jam lokalnya dikoreksi bertahap oleh protokol NTP.",
+   "role": "JAM DIKOREKSI",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Network_Time_Protocol",
+   "wikiTitle": "Network Time Protocol",
+   "imageUrl": "/assets/photos/sinkronisasi-waktu-ntp/perangkat-pengguna.png",
+   "credit": "eureka.patsnap.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Internet global",
+   "caption": "Jaringan tempat rantai strata waktu menyebar dari jam atom ke miliaran perangkat.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Internet",
+   "wikiTitle": "Internet",
+   "imageUrl": "/assets/photos/sinkronisasi-waktu-ntp/internet-global.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Strata NTP",
+   "caption": "Jenjang lapisan sumber waktu dari strata 1 di dekat jam atom sampai strata klien pengguna.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stratum_%28NTP%29",
+   "wikiTitle": "Stratum (NTP)",
+   "imageUrl": "/assets/photos/sinkronisasi-waktu-ntp/strata-ntp.jpg",
+   "credit": "www.cbtnuggets.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · JAM Ponsel BOHONG PELAN",
+   "day": 0,
+   "dateLabel": "Drift alami",
+   "headline": "Kristal meleset tiap hari.",
+   "lines": [
+    "Jam kuarsa di ponsel dan server meleset detik hingga menit seiring waktu karena presisi kristalnya terbatas.",
+    "Tanpa koreksi, log dan transaksi dari perangkat berbeda akan tercatat pada waktu yang saling bertentangan.",
+    "NTP lahir untuk membuat semua perangkat sepakat soal sekarang yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DRIFT KUARSA",
+    "MELESET PELAN"
+   ]
+  },
+  {
+   "chapter": "BAB · BERTINGKAT DARI ATOM",
+   "day": 30,
+   "dateLabel": "Strata waktu",
+   "headline": "Rantai kepercayaan.",
+   "lines": [
+    "Jam atom adalah sumber strata 1 yang menjadi induk rujukan waktu jaringan.",
+    "Server strata 2 menyelaraskan diri kepadanya, lalu strata 3 menyelaraskan ke strata 2.",
+    "Rantai berjenjang ini menyebar ke miliaran perangkat tanpa membebani jam atomnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "STRATA 1",
+    "JAM ATOM"
+   ]
+  },
+  {
+   "chapter": "BAB · MENGUKUR BOLAK-BALIK",
+   "day": 60,
+   "dateLabel": "Offset paket",
+   "headline": "Perjalanan pulang-pergi.",
+   "lines": [
+    "NTP mengirim paket bertanda waktu dan mencatat waktu kirim, tiba, balas, dan kembali.",
+    "Dari empat cap waktu itu protokol mengestimasi offset jam lokal dan keterlambatan jaringan.",
+    "Koreksi diterapkan bertahap agar jam tidak melompat kasar di tengah sistem berjalan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "4 CAP WAKTU",
+    "ESTIMASI OFFSET"
+   ]
+  },
+  {
+   "chapter": "BAB · TANPA DIA, SEMUA KACAU",
+   "day": 90,
+   "dateLabel": "Taruhan global",
+   "headline": "Sertifikat sampai log.",
+   "lines": [
+    "Sertifikat TLS memeriksa tanggal berlaku sehingga jam meleset bisa menolak koneksi yang sah.",
+    "Log server dari banyak negara hanya bisa diurutkan bermakna bila jamnya sepakat.",
+    "NTP adalah infrastruktur diam-diam yang menopang hampir semua sistem digital modern."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TLS DAN LOG",
+    "SEPAKAT WAKTU"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Internet sepakat soal sekarang.",
+  "lines": [
+   "Rantai strata membawa waktu jam atom ke setiap perangkat.",
+   "Koreksi bertahap menjaga jam tetap jujur tanpa lompatan."
+  ],
+  "art": "archive",
+  "dateLabel": "Protokol NTP",
+  "highlight": [
+   "STRATA",
+   "OFFSET"
+  ]
+ },
+ "aftermath": {
+  "headline": "Waktu adalah layanan publik tak terlihat.",
+  "lines": [
+   "Setiap koneksi aman dan log yang rapi berutang pada NTP.",
+   "Jam yang diam-diam diluruskan adalah fondasi kepercayaan digital."
+  ],
+  "art": "archive",
+  "dateLabel": "Internet",
+  "highlight": [
+   "SINKRON TERUS"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Network Time Protocol",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Network_Time_Protocol",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 5900 — NTPv4",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc5900",
+   "kind": "resmi"
+  },
+  {
+   "label": "NTP servers — pool.ntp.org",
+   "publisher": "NTP Pool Project",
+   "url": "https://www.ntppool.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · JAM Ponsel BOHONG PELAN",
+   "day": 0,
+   "dateLabel": "Drift alami",
+   "headline": "Kristal meleset tiap hari.",
+   "lines": [
+    "Jam kuarsa di ponsel dan server meleset detik hingga menit seiring waktu karena presisi kristalnya terbatas.",
+    "Tanpa koreksi, log dan transaksi dari perangkat berbeda akan tercatat pada waktu yang saling bertentangan.",
+    "NTP lahir untuk membuat semua perangkat sepakat soal sekarang yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DRIFT KUARSA",
+    "MELESET PELAN"
+   ]
+  },
+  {
+   "chapter": "BAB · BERTINGKAT DARI ATOM",
+   "day": 30,
+   "dateLabel": "Strata waktu",
+   "headline": "Rantai kepercayaan.",
+   "lines": [
+    "Jam atom adalah sumber strata 1 yang menjadi induk rujukan waktu jaringan.",
+    "Server strata 2 menyelaraskan diri kepadanya, lalu strata 3 menyelaraskan ke strata 2.",
+    "Rantai berjenjang ini menyebar ke miliaran perangkat tanpa membebani jam atomnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "STRATA 1",
+    "JAM ATOM"
+   ]
+  },
+  {
+   "chapter": "BAB · MENGUKUR BOLAK-BALIK",
+   "day": 60,
+   "dateLabel": "Offset paket",
+   "headline": "Perjalanan pulang-pergi.",
+   "lines": [
+    "NTP mengirim paket bertanda waktu dan mencatat waktu kirim, tiba, balas, dan kembali.",
+    "Dari empat cap waktu itu protokol mengestimasi offset jam lokal dan keterlambatan jaringan.",
+    "Koreksi diterapkan bertahap agar jam tidak melompat kasar di tengah sistem berjalan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "4 CAP WAKTU",
+    "ESTIMASI OFFSET"
+   ]
+  },
+  {
+   "chapter": "BAB · TANPA DIA, SEMUA KACAU",
+   "day": 90,
+   "dateLabel": "Taruhan global",
+   "headline": "Sertifikat sampai log.",
+   "lines": [
+    "Sertifikat TLS memeriksa tanggal berlaku sehingga jam meleset bisa menolak koneksi yang sah.",
+    "Log server dari banyak negara hanya bisa diurutkan bermakna bila jamnya sepakat.",
+    "NTP adalah infrastruktur diam-diam yang menopang hampir semua sistem digital modern."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TLS DAN LOG",
+    "SEPAKAT WAKTU"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "rantai-sepeda-derailleur",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Rantai berpindah gir dengan sendirinya. Derailleur memindahkan rantaimu antar gir menyesuaikan beban kayuhan kakimu mena...\"",
+   "expectedFile": "footage/rantai-sepeda-derailleur/prolog.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RANTAI TAK TETAP SATU GIR — Besar kecil bergantian.",
+   "description": "Footage bab: Besar kecil bergantian. (Kaset belakang bertingkat). Narasi: Di roda belakang sepeda terpasang kaset sproket bertingkat yang gir-girnya berukuran dari kecil hingga besar berjajar rapat. Rantai sepeda dapat dipindahkan mel...",
+   "expectedFile": "footage/rantai-sepeda-derailleur/bab-1.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LENGAN PEGAS MENDORONG RANTAI — Pindah satu gir demi gir.",
+   "description": "Footage bab: Pindah satu gir demi gir. (Derailleur lateral). Narasi: Lengan derailleur belakang yang berpegas mendorong rantai secara lateral menyamping dari satu sproket gir ke sproket sebelahnya saat tuas shifter digerakkan. Do...",
+   "expectedFile": "footage/rantai-sepeda-derailleur/bab-2.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TANJAKAN BUTUH GIR BESAR — Rantai ke belakang besar.",
+   "description": "Footage bab: Rantai ke belakang besar. (Kayuhan jadi ringan). Narasi: Saat jalan menanjak pengendara memindahkan rantai ke gir belakang yang jauh lebih besar melalui derailleur sepedanya. Gir belakang besar itu membuat satu putara...",
+   "expectedFile": "footage/rantai-sepeda-derailleur/bab-3.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DATAR BUTUH GIR KECIL — Satu putaran jauh melaju.",
+   "description": "Footage bab: Satu putaran jauh melaju. (Jarak per kayuhan panjang). Narasi: Di jalan datar pengendara memindahkan rantai kembali ke gir belakang yang kecil melalui derailleur sepedanya yang sama. Gir kecil itu membuat satu putaran pedal...",
+   "expectedFile": "footage/rantai-sepeda-derailleur/bab-4.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu rantai, banyak rasio kayuhan.",
+   "description": "Footage penutup jawaban: Derailleur mendorong rantai lateral antar sproket kaset belakang berukuran bertingkat menyesuaikan tanjakan dan dataran jalan pengendara sep...",
+   "expectedFile": "footage/rantai-sepeda-derailleur/vonis.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rantai yang berpindah mengikuti jalanmu.",
+   "description": "Footage sesudahnya: Di tanjakan rantaimu naik gir besar dan di dataran ia turun gir kecil secara otomatis oleh tuas shifter pengendara. Derailleur kecil berpega...",
+   "expectedFile": "footage/rantai-sepeda-derailleur/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/rantai-sepeda-derailleur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

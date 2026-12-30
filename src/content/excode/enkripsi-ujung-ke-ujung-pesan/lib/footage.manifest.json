@@ -1,0 +1,79 @@
+{
+ "slug": "enkripsi-ujung-ke-ujung-pesan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Hanya pengirim dan penerima bisa membaca. Enkripsi ujung-ke-ujung mengunci pesan di perangkatmu sebelum server menyentuh...\"",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/prolog.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AMPLOP TERTUTUP — Pengantar buta.",
+   "description": "Footage bab: Pengantar buta. (Peran server). Narasi: Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya. Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima. ...",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KUNCI BERTUKAR AMAN — Tanpa pernah bertemu fisik.",
+   "description": "Footage bab: Tanpa pernah bertemu fisik. (Diffie-Hellman). Narasi: Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik. Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslin...",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KUNCI BARU TIAP PESAN — Bocor satu, lain aman.",
+   "description": "Footage bab: Bocor satu, lain aman. (Forward secrecy). Narasi: Protokol modern seperti Signal mengganti kunci sesi pada setiap pesan atau sesi singkat. Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat...",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BATASNYA DI UJUNG — E2EE bukan jimat.",
+   "description": "Footage bab: E2EE bukan jimat. (Keamanan gawai). Narasi: Enkripsi melindungi isi dalam perjalanan, bukan layar yang sudah disadap perangkat lunak jahat. Tangkapan layar penerima dan cadangan cloud yang tak terenkripsi...",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua ujung memegang kunci.",
+   "description": "Footage penutup jawaban: Server hanya mengantar amplop tertutup selamanya. Forward secrecy menjaga masa lalu tetap terkunci....",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/vonis.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Privasi adalah arsitektur, bukan janji.",
+   "description": "Footage sesudahnya: Tanpa kunci di server, tidak ada yang bisa diserahkan secara paksa di sana. Titik lemah selalu berpindah ke gawai penggunanya....",
+   "expectedFile": "footage/enkripsi-ujung-ke-ujung-pesan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/enkripsi-ujung-ke-ujung-pesan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

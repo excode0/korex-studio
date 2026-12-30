@@ -1,0 +1,79 @@
+{
+ "slug": "smtp-email-perjalanan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan. Ia diserahkan ke server suratmu, yang bertanya...\"",
+   "expectedFile": "footage/smtp-email-perjalanan/prolog.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SURAT TIDAK TERBANG LANGSUNG — Berhenti di tiap kota.",
+   "description": "Footage bab: Berhenti di tiap kota. (Store-and-forward). Narasi: Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima. Server itu lalu meneruskannya ke server penerima tujuan. Setiap lompatan ...",
+   "expectedFile": "footage/smtp-email-perjalanan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DNS MENUNJUKKAN KANTOR POS TUJUAN — Peta server surat domain.",
+   "description": "Footage bab: Peta server surat domain. (Catatan MX). Narasi: Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan? Jawabannya adalah catatan MX yang menunjuk hostname server penerima. Tanpa catata...",
+   "expectedFile": "footage/smtp-email-perjalanan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DITERIMA BARU DIBACA — SMTP hanya mengantar.",
+   "description": "Footage bab: SMTP hanya mengantar. (IMAP/POP3). Narasi: Setelah tiba, pesan disimpan di mailbox server penerima. Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman. SMTP adalah truk po...",
+   "expectedFile": "footage/smtp-email-perjalanan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 1982 DISTANDARKAN — Bahasa surat yang awet.",
+   "description": "Footage bab: Bahasa surat yang awet. (RFC 821 lalu 5321). Narasi: SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini. Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama ...",
+   "expectedFile": "footage/smtp-email-perjalanan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Email adalah surat berantai yang sopan.",
+   "description": "Footage penutup jawaban: Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS. SMTP yang berumur 1982 itu masih mengantar suratmu hari ini....",
+   "expectedFile": "footage/smtp-email-perjalanan/vonis.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Submission kini terpisah rapi.",
+   "description": "Footage sesudahnya: Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi. Truk posnya kini memakai gerbang terpisah untuk warga....",
+   "expectedFile": "footage/smtp-email-perjalanan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/smtp-email-perjalanan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

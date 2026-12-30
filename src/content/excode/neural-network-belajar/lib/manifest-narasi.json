@@ -1,0 +1,258 @@
+{
+ "slug": "neural-network-belajar",
+ "title": "Neural Network — Belajar dengan Salah yang Dibenahi",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3090,
+ "totalSeconds": 103,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Deep Learning Modern",
+   "headline": "Neural network tidak belajar seperti manusia membaca buku.",
+   "lines": [
+    "Neural network tidak belajar seperti manusia membaca buku. Ia menebak, diukur seberapa salah tebakannya, lalu menyesuaikan jutaan tombol kecil bernama bobot ke arah yang mengurangi kesalahan — berulang jutaan kali. Kesalahan yang dibenahi itulah guru satu-satunya."
+   ],
+   "audioSec": 18.119,
+   "startFrame": 0,
+   "durationFrames": 544,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Neural network tidak belajar seperti manusia membaca buku. Ia menebak,"
+    },
+    {
+     "index": 1,
+     "text": "diukur seberapa salah tebakannya, lalu menyesuaikan jutaan tombol"
+    },
+    {
+     "index": 2,
+     "text": "kecil bernama bobot ke arah yang mengurangi kesalahan —"
+    },
+    {
+     "index": 3,
+     "text": "berulang jutaan kali. Kesalahan yang dibenahi itulah guru satu-satunya."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · TEBAK, UKUR SALAH, SESUAIKAN",
+   "day": 0,
+   "dateLabel": "Loop belajar",
+   "headline": "Kesalahan adalah guru.",
+   "lines": [
+    "Model diberi contoh dan diminta menebak jawabannya.",
+    "Selisih tebakannya dengan jawaban benar dihitung sebagai loss.",
+    "Bobot-bobotnya lalu digeser sedikit ke arah yang mengurangi loss itu."
+   ],
+   "audioSec": 12.345,
+   "startFrame": 544,
+   "durationFrames": 370,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Model diberi contoh dan diminta menebak jawabannya."
+    },
+    {
+     "index": 1,
+     "text": "Selisih tebakannya dengan jawaban benar dihitung sebagai loss."
+    },
+    {
+     "index": 2,
+     "text": "Bobot-bobotnya lalu digeser sedikit ke arah yang mengurangi loss itu."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · JUTAAN TOMBOL KECIL",
+   "day": 30,
+   "dateLabel": "Bobot koneksi",
+   "headline": "Setiap sambungan punya angka.",
+   "lines": [
+    "Neuron buatan saling terhubung lewat koneksi berbobot.",
+    "Menyesuaikan satu bobot saja tidak mengubah keluaran banyak.",
+    "Kekuatan jaringan lahir dari penyesuaian serentak jutaan bobotnya."
+   ],
+   "audioSec": 12.516,
+   "startFrame": 914,
+   "durationFrames": 375,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Neuron buatan saling terhubung lewat koneksi berbobot."
+    },
+    {
+     "index": 1,
+     "text": "Menyesuaikan satu bobot saja tidak mengubah keluaran banyak."
+    },
+    {
+     "index": 2,
+     "text": "Kekuatan jaringan lahir dari penyesuaian serentak jutaan bobotnya."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · BACKPROPAGATION MENJALANKAN",
+   "day": 60,
+   "dateLabel": "Rantai kesalahan",
+   "headline": "Siapa bersalah berapa.",
+   "lines": [
+    "Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total.",
+    "Gradient descent menggerakkannya menuruni lereng loss.",
+    "Iterasi kecil yang diulang itulah pelatihan sebenarnya."
+   ],
+   "audioSec": 12.345,
+   "startFrame": 1289,
+   "durationFrames": 370,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total."
+    },
+    {
+     "index": 1,
+     "text": "Gradient descent menggerakkannya menuruni lereng loss."
+    },
+    {
+     "index": 2,
+     "text": "Iterasi kecil yang diulang itulah pelatihan sebenarnya."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · BUKAN OTAK, TAPI BERGUNA",
+   "day": 90,
+   "dateLabel": "Generalisasi pola",
+   "headline": "Model, bukan makhluk.",
+   "lines": [
+    "Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat.",
+    "Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia.",
+    "Ia meniru pencapaian belajar tanpa meniru biologinya."
+   ],
+   "audioSec": 15.236,
+   "startFrame": 1659,
+   "durationFrames": 457,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat."
+    },
+    {
+     "index": 1,
+     "text": "Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia."
+    },
+    {
+     "index": 2,
+     "text": "Ia meniru pencapaian belajar tanpa meniru biologinya."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Machine Learning",
+   "headline": "Salah yang dibenahi jutaan kali adalah belajar.",
+   "lines": [
+    "Bobot disesuaikan dari kesalahan lewat backpropagation sampai pola mengkristal.",
+    "Neural network adalah fungsi yang belajar bentuknya dari contoh — bukan otak tiruan."
+   ],
+   "audioSec": 11.1,
+   "startFrame": 2116,
+   "durationFrames": 333,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Bobot disesuaikan dari kesalahan lewat backpropagation sampai pola mengkristal."
+    },
+    {
+     "index": 1,
+     "text": "Neural network adalah fungsi yang belajar bentuknya"
+    },
+    {
+     "index": 2,
+     "text": "dari contoh — bukan otak tiruan."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "AI Modern",
+   "headline": "Skala model meledak.",
+   "lines": [
+    "Model modern mencapai ratusan miliar sampai triliunan parameter.",
+    "Tombol kecil 2012 itu kini menjadi mesin terbesar di pusat data."
+   ],
+   "audioSec": 9.326,
+   "startFrame": 2449,
+   "durationFrames": 280,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Model modern mencapai ratusan miliar sampai triliunan parameter."
+    },
+    {
+     "index": 1,
+     "text": "Tombol kecil 2012 itu kini menjadi mesin terbesar di pusat data."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Neural network.",
+    "Wikipedia EN — Backpropagation.",
+    "Nature — Deep learning — Nature 2015.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2729,
+   "durationFrames": 361,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Neural network."
+    },
+    {
+     "index": 2,
+     "text": "Wikipedia EN — Backpropagation."
+    },
+    {
+     "index": 3,
+     "text": "Nature — Deep learning — Nature 2015."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

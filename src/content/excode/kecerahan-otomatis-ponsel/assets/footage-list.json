@@ -1,0 +1,223 @@
+{
+ "slug": "kecerahan-otomatis-ponsel",
+ "channel": "excode",
+ "title": "Kecerahan Otomatis Ponsel — Layar yang Menyesuaikan Cahaya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Layar terang di bawah Matahari. Sensor cahaya ponsel mengukur ruangan lalu menyesuaikan kecerahan layar agar terbaca dan hemat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TERANG DIKUkur TERUS — Kecil tapi siaga.",
+   "dateLabel": "Sensor depan",
+   "brief": "Sensor cahaya sekitar yang mungil di sisi kamera depan terus mengukur terang sekeliling ponsel. Pengukuran itu berlangsung berkali-kali dalam sedetik tanpa disadari pengguna sama sekali. Tanpa sensor ini layar akan selalu pada satu tingkat ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · NAIK DI BAWAH MATAHARI — Terbaca atau silau.",
+   "dateLabel": "Penyesuaian terang",
+   "brief": "Berpindah ke bawah Matahari membuat sistem menaikkan kecerahan layar agar konten tetap terbaca. Peningkatan itu menjaga kontras layar terhadap cahaya lingkungan yang sangat kuat di luar ruangan. Itulah sebabnya layar yang sama terasa redup ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TURUN DI RUANGAN REDUP — Mata dan baterai.",
+   "dateLabel": "Hemat dan nyaman",
+   "brief": "Memasuki ruangan redup atau bioskop membuat layar otomatis turun jauh lebih lembut. Kecerahan rendah mengurangi silau mata sekaligus menghemat baterai secara nyata. Layar OLED redup adalah salah satu penghemat daya ponsel yang paling terasa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BELAJAR DARI GESERANMU — Preferensi direkam lokal.",
+   "dateLabel": "Kecerahan adaptif",
+   "brief": "Setiap kali pengguna menggeser kecerahan manual pada cahaya tertentu, sistem mencatatnya diam-diam. Catatan itu menjadi tebakan layar berikutnya pada tingkat cahaya yang serupa keesokan harinya. Pembelajaran lokal inilah yang membuat kecera",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Layar mengikuti cahaya ruangan.",
+   "dateLabel": "Sensor ponsel",
+   "brief": "Sensor mengukur terang lalu layar menyesuaikan dalam sekejap. Kecerahan adaptif mempelajari geseranmanual pengguna.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terbaca di siang, lembut di malam.",
+   "dateLabel": "Ponsel modern",
+   "brief": "Satu sensor kecil mengatur dua dunia cahaya yang berlawanan. Mata dan baterai sama-sama diuntungkan penyesuaian ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sensor cahaya sekitar",
+   "caption": "Sensor kecil dekat kamera depan yang mengukur terang lingkungan untuk mengatur layar.",
+   "role": "SENSOR TERANG",
+   "wikiTitle": "Ambient light sensor",
+   "sourceUrl": "https://randomnerdtutorials.com/esp32-bh1750-ambient-light-sensor/",
+   "imageUrl": "https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2022/02/BH1750-Ambient-light-sensor-f.jpg?resize=750%2C422&quality=100&strip=all&ssl=1",
+   "pageTitle": "ESP32 with BH1750 Ambient Light Sensor Random Nerd Tutorials",
+   "credit": "randomnerdtutorials.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sensor-cahaya-sekitar",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sensor-cahaya-sekitar.jpg",
+   "searchQuery": "Ambient light sensor light"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kecerahan adaptif",
+   "caption": "Pembelajaran lokal yang mengingat pilihan manual pengguna pada tiap tingkat cahaya.",
+   "role": "BELAJAR LOKAL",
+   "wikiTitle": "Adaptive brightness",
+   "sourceUrl": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/sensors-adaptive-brightness",
+   "imageUrl": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/images/adaptive-brightness-ambient-light-response-curve.png",
+   "pageTitle": "Adaptive brightness Microsoft Learn",
+   "credit": "learn.microsoft.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kecerahan-adaptif",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kecerahan-adaptif.png",
+   "searchQuery": "Adaptive brightness light"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruangan hingga luar ruangan",
+   "caption": "Rentang lingkungan terang yang berubah dari redup kamar sampai silau siang hari.",
+   "role": null,
+   "wikiTitle": "Indoor outdoor light",
+   "sourceUrl": "https://ru.pinterest.com/pin/57983913948414358/",
+   "imageUrl": "https://i.pinimg.com/originals/6b/e7/d1/6be7d1051ab650461efcf9bcaba62714.webp",
+   "pageTitle": "Indoor/Outdoor LED Warm White Twinkle Curtain Lights Curtain lights in house, Ou",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruangan-hingga-luar-ruangan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruangan-hingga-luar-ruangan.webp",
+   "searchQuery": "Indoor outdoor light light"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penyesuaian kecerahan manual",
+   "caption": "Koreksi geser pengguna yang dipakai sistem untuk mempelajari preferensinya pada cahaya tertentu.",
+   "role": null,
+   "wikiTitle": "Manual brightness adjustment",
+   "sourceUrl": "https://big-photography.com/guides/what-is-brightness-adjustment/",
+   "imageUrl": "https://big-photography.com/wp-content/uploads/2021/08/What-is-brightness-adjustment.jpg",
+   "pageTitle": "What is brightness adjustment? - Big Photography : Leading Photography Magazine, Explore, learn & Share Knowledge",
+   "credit": "big-photography.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penyesuaian-kecerahan-manual",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penyesuaian-kecerahan-manual.jpg",
+   "searchQuery": "Manual brightness adjustment light"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

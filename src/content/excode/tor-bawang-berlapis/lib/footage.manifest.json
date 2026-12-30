@@ -1,0 +1,79 @@
+{
+ "slug": "tor-bawang-berlapis",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pesanmu melewati 3 relay Tor, dibungkus 3 lapis enkripsi seperti bawang. Setiap relay hanya mengupas satu lapis dan hany...\"",
+   "expectedFile": "footage/tor-bawang-berlapis/prolog.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA LAPIS BAWANG — Satu kupas per relay.",
+   "description": "Footage bab: Satu kupas per relay. (Entry–middle–exit). Narasi: Pesanmu dibungkus tiga lapis enkripsi sebelum berangkat. Relay pertama mengupas lapisan luar dan hanya tahu kamu dan relay kedua. Relay terakhir mengupas sisa l...",
+   "expectedFile": "footage/tor-bawang-berlapis/bab-1.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TAK ADA YANG TAHU KEDUANYA — Desain ketidaktahuan.",
+   "description": "Footage bab: Desain ketidaktahuan. (Pengetahuan parsial). Narasi: Relay mana pun hanya mengenal tetangga langsungnya dalam rantai. Tidak ada satu relay pun yang memegang asal dan tujuan sekaligus. Itulah jantung anonimitas Tor...",
+   "expectedFile": "footage/tor-bawang-berlapis/bab-2.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 2004 UNTUK PUBLIK — Dari lab riset jadi proyek nirlaba.",
+   "description": "Footage bab: Dari lab riset jadi proyek nirlaba. (The Onion Router). Narasi: Tor lahir dari riset di Naval Research Laboratory pada akhir 1990-an. Pada 2004 perangkat lunaknya dirilis untuk publik dan proyeknya menjadi nirlaba. Jurnalis ...",
+   "expectedFile": "footage/tor-bawang-berlapis/bab-3.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH LAMBAT, LEBIH AMAN — Tiga lompatan sukarelawan.",
+   "description": "Footage bab: Tiga lompatan sukarelawan. (Harga anonimitas). Narasi: Rute tiga relay dan enkripsi berlapis menambah latensi dibanding internet langsung. Kelebihannya adalah pemisahan identitas dari tujuan pada tiap hop. Tor menuk...",
+   "expectedFile": "footage/tor-bawang-berlapis/bab-4.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bawang yang menjaga rahasia.",
+   "description": "Footage penutup jawaban: Tiga relay mengupas tiga lapis, dan tak satu pun tahu asal dan tujuan sekaligus. Anonimitas Tor lahir dari ketidaktahuan yang dibagi rata....",
+   "expectedFile": "footage/tor-bawang-berlapis/vonis.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai luas untuk jurnalisme aman.",
+   "description": "Footage sesudahnya: Tor Browser dipakai jurnalis, aktivis, dan peneliti di seluruh dunia. Bawang 2004 itu kini adalah infrastruktur kebebasan informasi....",
+   "expectedFile": "footage/tor-bawang-berlapis/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/tor-bawang-berlapis/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

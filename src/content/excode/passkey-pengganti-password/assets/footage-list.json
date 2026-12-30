@@ -1,0 +1,220 @@
+{
+ "slug": "passkey-pengganti-password",
+ "channel": "excode",
+ "title": "Passkey — Kata Sandi yang Tak Bisa Dicuri dari Server",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Tidak ada kata sandi untuk dicuri. Passkey menyimpan kunci privat di perangkatmu; server hanya menyimpan kunci publik yang tak berguna tanpa sidik jarimu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK ADA YANG DICURI SERVER — Rahasia tinggal di rumah.",
+   "dateLabel": "Kunci publik saja",
+   "brief": "Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu. Kunci privat tetap di perangkat dan hanya terbuka dengan sidik jari atau wajahmu. Server hanya menyimpan kunci publik — yang tidak berguna dicuri orang la",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PHISHING GAGAL STRUKTUR — Situs palsu ditolak.",
+   "dateLabel": "Terikat origin",
+   "brief": "Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat. Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah. Karena itu trik halaman login palsu runtuh secara matematika.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 2019 STANDAR, 2022 MASSAL — Dari spesifikasi ke saku.",
+   "dateLabel": "WebAuthn ke passkey",
+   "brief": "WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey. Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum. Kredensial tanpa kata sandi pun menjadi fitur bawaan ponsel modern.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SIDIK JARI TIDAK PERNAH KELUAR — Membuka kunci, bukan dikirim.",
+   "dateLabel": "Biometrik lokal",
+   "brief": "Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal. Data biometrik itu tidak pernah dikirim ke server situs. Yang menyeberang jaringan hanyalah bukti kriptografis sesaat.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Server tidak punya rahasiamu untuk dicuri.",
+   "dateLabel": "Autentikasi Modern",
+   "brief": "Passkey menyimpan kunci publik di server dan kunci privat di perangkatmu. Phishing runtuh karena respons terikat origin situs yang sebenarnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kata sandi perlahan mundur.",
+   "dateLabel": "Keamanan Akun",
+   "brief": "Layanan besar kini menawarkan passkey sebagai metode utama masuk akun. Kebocoran basis data kehilangan bahan bakarnya yang paling berharga.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Passkey (WebAuthn)",
+   "caption": "Kredensial kunci publik per situs yang dibuka biometrik di perangkat.",
+   "role": "FIDO2 · WEBAUTHN",
+   "wikiTitle": "Passkey",
+   "sourceUrl": "https://www.iphones.ru/iNotes/kak-rabotaet-novaya-opciya-passkey-v-ios-16-ipados-16-i-macos-ventura-novyy-sposob-avtorizacii-na-saytah-06-14-2022",
+   "imageUrl": "https://cdn.iphones.ru/wp-content/uploads/2022/06/Passkey-Feature-Orange-1.jpg",
+   "pageTitle": "ÐÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Passkey Ð² iOS 16 Ð¸ macOS Ventura. Ð­ÑÐ¾ Ð°Ð»ÑÑÐµÑÐ½Ð°ÑÐ¸Ð²Ð° Ð¿Ð°ÑÐ¾Ð»ÑÐ¼ Ð½Ð° ÑÐ°Ð¹ÑÐ°Ñ",
+   "credit": "www.iphones.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/passkey-webauthn",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/passkey-webauthn.jpg",
+   "searchQuery": "Passkey"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server penyimpan kunci publik",
+   "caption": "Pihak yang hanya memegang kunci publik tanpa akses ke rahasia pengguna.",
+   "role": "TANPA RAHASIA",
+   "wikiTitle": "WebAuthn",
+   "sourceUrl": "https://gate.ac/tr/learn/articles/webauthn-and-passkey-key-management-for-daily-crypto-users/1442",
+   "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/gimg.gateimg.com/learn/0b77afeecd72a4c1e553c58767fadd84150f04b3.png",
+   "pageTitle": "WebAuthn and Passkey, Key Management for Daily Crypto Users",
+   "credit": "gate.ac",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-penyimpan-kunci-publik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-penyimpan-kunci-publik.png",
+   "searchQuery": "WebAuthn passkey"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Peramban dan ponsel",
+   "caption": "Tempat passkey dibuat dan dibuka dengan biometrik lokal.",
+   "role": null,
+   "wikiTitle": "Passkey",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Passkey",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/peramban-dan-ponsel",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Server tanpa rahasia",
+   "caption": "Arsitektur yang membuat kebocoran basis data tidak membocorkan kredensial.",
+   "role": null,
+   "wikiTitle": "Passkey",
+   "sourceUrl": "https://www.business-standard.com/technology/tech-news/passkey-what-it-is-how-to-setup-password-less-authentication-using-phones-123101800756_1.html",
+   "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2023-10/18/full/1697628494-5522.jpg",
+   "pageTitle": "Passkey: What it is, how-to setup password-less authentication using phones 2023",
+   "credit": "www.business-standard.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-tanpa-rahasia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-tanpa-rahasia.webp",
+   "searchQuery": "Passkey"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

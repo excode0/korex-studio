@@ -1,0 +1,79 @@
+{
+ "slug": "sakelar-dimmer-triac",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Cahayamu direduksi gelombangnya sendiri. Dimmer TRIAC memotong gelombang AC mengatur terang lampu pijar kamarmu....\"",
+   "expectedFile": "footage/sakelar-dimmer-triac/prolog.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GELOMBANG DIPOTONG DI AWAL — Sebagian dilewatkan saja.",
+   "description": "Footage bab: Sebagian dilewatkan saja. (Setengah siklus AC). Narasi: Dimmer TRIAC tidak meneruskan seluruh gelombang tegangan arus bolak-balik jaringan listrik rumah tangga penggunanya sama sekali. Setiap setengah gelombang TRIAC...",
+   "expectedFile": "footage/sakelar-dimmer-triac/bab-1.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TUNDA MENENTUKAN TERANG — Sudut picu berubah.",
+   "description": "Footage bab: Sudut picu berubah. (Kenop dimmer diputar pengguna). Narasi: Memutar kenop dimmer lebih jauh menunda pemicuan TRIAC-nya lebih lama pada setiap setengah gelombang AC yang mengalir di sirkuitnya itu. Semakin lama tunda pemi...",
+   "expectedFile": "footage/sakelar-dimmer-triac/bab-2.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TANPA RESISTOR TERBUANG — Hampir tanpa panas sia-sia.",
+   "description": "Footage bab: Hampir tanpa panas sia-sia. (Efisiensi pemotongan fasa). Narasi: Berbeda dengan dimmer resistif jadul yang membuang energi berlebih sebagai panas pada resistor variabelnya yang besar itu. Dimmer TRIAC modern hanya memotong ge...",
+   "expectedFile": "footage/sakelar-dimmer-triac/bab-3.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KECOCOKAN BEBAN DIPERHATIKAN — Karakteristik beban berbeda.",
+   "description": "Footage bab: Karakteristik beban berbeda. (Lampu LED khusus dimmer). Narasi: Lampu LED yang dirancang untuk dimmer memerlukan sirkuit driver khusus agar pemotongan fasa TRIAC tidak membuatnya berkedip-kedip mengganggu penggunanya. Dimmer...",
+   "expectedFile": "footage/sakelar-dimmer-triac/bab-4.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gelombang dipotong, terang diatur.",
+   "description": "Footage penutup jawaban: Dimmer TRIAC menunda pemicuannya pada setiap setengah gelombang AC memotong bagian awal tegangan yang mencapai lampu pijar penggunanya secar...",
+   "expectedFile": "footage/sakelar-dimmer-triac/vonis.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kenop yang memotong gelombang listriknya sendiri.",
+   "description": "Footage sesudahnya: Memutar dimmer kamarmu adalah menunda setengah gelombang listriknya beberapa milidetik setiap siklusnya tanpa henti. Cahaya redup yang nyama...",
+   "expectedFile": "footage/sakelar-dimmer-triac/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/sakelar-dimmer-triac/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

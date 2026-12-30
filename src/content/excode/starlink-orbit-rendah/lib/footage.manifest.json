@@ -1,0 +1,79 @@
+{
+ "slug": "starlink-orbit-rendah",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satelit internet lama mengorbit 36.000 kilometer — sinyalnya pulang-pergi terasa jedanya. Starlink menaruh satelitnya ha...\"",
+   "expectedFile": "footage/starlink-orbit-rendah/prolog.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 550 KILOMETER, BUKAN 36.000 — Dekat adalah cepat.",
+   "description": "Footage bab: Dekat adalah cepat. (Orbit rendah menang latensi). Narasi: Satelit geostasioner klasik mengorbit sekitar 36.000 kilometer di atas khatulistiwa. Satelit Starlink mengorbit hanya sekitar 550 kilometer — di bawah stasiun l...",
+   "expectedFile": "footage/starlink-orbit-rendah/bab-1.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RIBUAN BINTANG BUATAN — Saling bergantian melayani.",
+   "description": "Footage bab: Saling bergantian melayani. (Konstelasi LEO). Narasi: Setiap satelit melintas cepat dan digantikan satelit berikutnya dalam beberapa menit. Terminal di tanah melacak estafet itu secara elektronik tanpa piring berge...",
+   "expectedFile": "footage/starlink-orbit-rendah/bab-2.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ANTENA YANG MEMANDANG ELEKTRONIK — Berkas digerakkan elektronik.",
+   "description": "Footage bab: Berkas digerakkan elektronik. (Phased-array). Narasi: Terminal pengguna memakai susunan antena phased-array kecilnya. Berkas sinyal dibelokkan secara elektronik mengikuti satelit yang lewat. Tidak ada motor, dan pe...",
+   "expectedFile": "footage/starlink-orbit-rendah/bab-3.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UNTUK YANG TAK TERJANGKAU KABEL — Kapal, desa, lokasi bencana.",
+   "description": "Footage bab: Kapal, desa, lokasi bencana. (Tempat terpencil bergerak). Narasi: Di daerah tanpa serat dan menara seluler, orbit rendah menjadi menara di langit. Kapal, pesawat, dan tim bencana menggunakan jalur yang sama. Konstelasinya meng...",
+   "expectedFile": "footage/starlink-orbit-rendah/bab-4.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet yang diturunkan orbitnya.",
+   "description": "Footage penutup jawaban: 550 km dan ribuan satelit memangkas latensi dibanding GEO 36.000 km. Starlink menaruh menara seluler di langit untuk tempat kabel tak sampai...",
+   "expectedFile": "footage/starlink-orbit-rendah/vonis.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Konstelasi pesaing bermunculan.",
+   "description": "Footage sesudahnya: Operator orbit rendah lain dan satelit langsung-ke-ponsel kini bangkit mengikuti. Langit rendah itu menjadi infrastruktur komunikasi baru....",
+   "expectedFile": "footage/starlink-orbit-rendah/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/starlink-orbit-rendah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

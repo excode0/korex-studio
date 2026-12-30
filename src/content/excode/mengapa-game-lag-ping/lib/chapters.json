@@ -1,0 +1,102 @@
+{
+ "slug": "mengapa-game-lag-ping",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2000-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "10 milidetik terasa. 100 milidetik merusak gim kompetitifmu. Lag bukan soal grafik jelek — ia soal berapa lama paketmu bepergian pulang-pergi ke server.",
+ "hookHeadline": "10 milidetik terasa",
+ "statusNote": "Angka ambang ping adalah pedoman pengalaman umum gim kompetitif, bukan standar fisik; toleransi tiap genre berbeda.",
+ "summary": "Lag dalam gim online terutama ditentukan latensi jaringan (ping: waktu tempuh pulang-pergi paket ke server, diukur milidetik), jitter (variasi latensi), dan packet loss — bukan resolusi grafik. Ping di bawah sekitar 20–30 ms umumnya terasa responsif untuk gim kompetitif, sedangkan di atas 100 ms aksi yang kamu lakukan terasa tertinggal dibanding yang dilihat lawan. Faktor penyebabnya meliputi jarak ke server, kepadatan router WiFi, dan kualitas jalur ISP.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · PAKETMU BEPERGIAN",
+   "dateLabel": "Pulang-pergi ke server",
+   "headline": "Waktu adalah jarak.",
+   "art": "evidence",
+   "highlight": [
+    "PING MS",
+    "PULANG-PERGI"
+   ],
+   "lines": [
+    "Setiap gerakan karaktermu dikirim sebagai paket ke server gim di kejauhan.",
+    "Server menghitungnya lalu membalas keadaan dunia terbaru kepadamu.",
+    "Seluruh perjalanan pulang-pergi itu diukur sebagai ping dalam milidetik."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · 30 BAGUS, 100 RUSAK",
+   "dateLabel": "Ambang terasa",
+   "headline": "Genre kompetitif sensitif.",
+   "art": "archive",
+   "highlight": [
+    "<30 MS",
+    ">100 MS RUSAK"
+   ],
+   "lines": [
+    "Ping di bawah sekitar 20 sampai 30 milidetik umumnya terasa responsif dan tajam.",
+    "Di atas 100 milidetik tembakan dan gerakanmu terasa tertinggal dari lawan.",
+    "Sepersepuluh detik adalah perbedaan antara menang dan mati di gim cepat."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · JITTER MENIPU RITME",
+   "dateLabel": "Variasi latensi",
+   "headline": "Tak stabil lebih buruk dari lambat.",
+   "art": "street",
+   "highlight": [
+    "JITTER",
+    "STABIL > RENDAH"
+   ],
+   "lines": [
+    "Jitter adalah naik-turunnya latensi dari paket ke paket.",
+    "Ping rata-rata rendah pun terasa patah-patah bila jitternya liar.",
+    "Kestabilan sering lebih berarti daripada angka ping terendah."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · WI-FI PENUH ANTREAN",
+   "dateLabel": "Router rumah",
+   "headline": "Packet loss di udara.",
+   "art": "archive",
+   "highlight": [
+    "WI-FI",
+    "ETHERNET"
+   ],
+   "lines": [
+    "Router WiFi yang padat dan jauh menambah antrean paket sebelum ke ISP.",
+    "Kabel ethernet menghilangkan satu lapisan tabrakan nirkabel itu.",
+    "Sebagian lag rumahan adalah masalah lima meter terakhir, bukan servernya."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Lag adalah jarak yang diukur waktu.",
+  "lines": [
+   "Ping pulang-pergi menentukan respons gim, bukan ketajaman grafiknya.",
+   "10 ms terasa, 100 ms menghancurkan — paketmu butuh jalan yang pendek dan stabil."
+  ],
+  "art": "archive",
+  "dateLabel": "Jaringan Gim",
+  "highlight": [
+   "MS",
+   "PING"
+  ]
+ },
+ "aftermath": {
+  "headline": "Server tepi mempersingkat jalan.",
+  "lines": [
+   "Penyedia gim menaruh server lebih dekat ke pemain untuk memotong milidetik.",
+   "Geografi kembali menjadi faktor performa, seperti CDN."
+  ],
+  "art": "archive",
+  "dateLabel": "Infrastruktur Game",
+  "highlight": [
+   "EDGE SERVER"
+  ]
+ }
+}

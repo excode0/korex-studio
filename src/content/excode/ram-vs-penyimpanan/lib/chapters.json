@@ -1,0 +1,102 @@
+{
+ "slug": "ram-vs-penyimpanan",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2000-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "RAM itu meja kerja: begitu listrik mati, mejanya kosong. Penyimpanan adalah gudangnya: lebih lambat dijangkau, tapi file dan foto berhargamu aman menginap bertahun-tahun. Keduanya memori, kenapa mereka begitu berbeda?",
+ "hookHeadline": "RAM itu meja kerja: begitu listrik mati, mejanya kosong",
+ "statusNote": "Perbedaan volatil vs non-volatil adalah definisi standar; rasio kecepatan bervariasi antar-generasi perangkat.",
+ "summary": "RAM adalah memori volatil yang cepat untuk data dan program yang sedang berjalan; isinya hilang saat daya mati. Penyimpanan (SSD/HDD) bersifat non-volatil dan mempertahankan data tanpa daya, tetapi jauh lebih lambat dari RAM. Komputer menukarkan file antara keduanya: sistem operasi memuat program dari penyimpanan ke RAM saat dibuka, karena CPU hanya bekerja langsung dengan data di RAM dan cache-nya.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MEJA YANG KOSONG SAAT LAMPU MATI",
+   "dateLabel": "Volatile",
+   "headline": "RAM tidak menyimpan apa pun.",
+   "art": "archive",
+   "highlight": [
+    "VOLATIL",
+    "LISTRIK MATI = KOSONG"
+   ],
+   "lines": [
+    "RAM menyimpan program dan data yang sedang bekerja.",
+    "Begitu komputer mati, seluruh isi RAM lenyap seketika.",
+    "Itulah sebabnya pekerjaan yang belum disimpan bisa hilang saat listrik padam."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · GUDANG YANG SABAR",
+   "dateLabel": "Non-volatil",
+   "headline": "File menginap bertahun-tahun.",
+   "art": "evidence",
+   "highlight": [
+    "NON-VOLATIL",
+    "TETAP ADA"
+   ],
+   "lines": [
+    "SSD dan HDD menyimpan file tanpa membutuhkan daya.",
+    "Foto, dokumen, dan sistem operasi tinggal di sana dengan aman.",
+    "Harganya: jauh lebih lambat dijangkau daripada RAM."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · CPU HANYA BEKERJA DI MEJA",
+   "dateLabel": "Dimuat dulu baru jalan",
+   "headline": "RAM adalah lantai kerjanya.",
+   "art": "archive",
+   "highlight": [
+    "MUAT KE RAM",
+    "SWAPPING"
+   ],
+   "lines": [
+    "CPU tidak menjalankan program langsung dari penyimpanan.",
+    "Sistem operasi memuatnya ke RAM terlebih dahulu.",
+    "RAM penuh membuat komputer mulai menukar data ke penyimpanan — terasa melambat."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · LEBIH BANYAK MEJA, LEBIH LAPANG",
+   "dateLabel": "Kapasitas RAM",
+   "headline": "Terasa di multitasking.",
+   "art": "street",
+   "highlight": [
+    "MULTITASKING",
+    "BUKAN PENGGANTI"
+   ],
+   "lines": [
+    "RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret.",
+    "Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat.",
+    "Dua angka itu menjawab dua pertanyaan berbeda."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Meja untuk bekerja, gudang untuk menyimpan.",
+  "lines": [
+   "RAM volatile dan kilat, penyimpanan permanen dan lambat.",
+   "Komputer membutuhkan keduanya persis karena mereka berbeda."
+  ],
+  "art": "archive",
+  "dateLabel": "Memori Komputer",
+  "highlight": [
+   "VOLATIL",
+   "NON-VOLATIL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Hibrida makin canggih.",
+  "lines": [
+   "NVMe dan RAM generasi baru mempersempit jurang kecepatan keduanya.",
+   "Meja dan gudang kini dihubungkan jalan tol serat optik digital."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi Memori",
+  "highlight": [
+   "NVMe"
+  ]
+ }
+}

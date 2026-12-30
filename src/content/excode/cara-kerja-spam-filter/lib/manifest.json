@@ -1,0 +1,244 @@
+{
+ "slug": "cara-kerja-spam-filter",
+ "title": "Cara Kerja Spam Filter — Bayes di Kotak Masukmu",
+ "subtitle": "Probabilitas kata yang memilah iklan sampah dari pesan sahabat",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Email Filtering",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Arsitektur filter spam (konten, reputasi, autentikasi) adalah praktik standar penyedia email modern; bobot tiap sinyal bervariasi antarpenyedia.",
+ "contentWarning": "Konten edukasi keamanan email. Filter spam dijelaskan sebagai sistem klasifikasi defensif.",
+ "hook": "Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata di email dan menimbangnya — kata yang terlalu sering muncul di spam menurunkan nilainya.",
+ "summary": "Filter spam modern menggabungkan klasifikasi statistik (sering berbasis Naive Bayes atas frekuensi kata pada korpus spam vs ham yang ditandai pengguna), reputasi pengirim dan domain, autentikasi email (SPF/DKIM/DMARC), serta pola tautan dan lampiran. Model dilatih dari jutaan pesan berlabel dan diperbarui terus-menerus, sehingga keputusan spam/ham adalah skor probabilitas gabungan — bukan aturan tunggal pada satu kata.",
+ "cast": [
+  {
+   "label": "Klasifier Bayes",
+   "caption": "Model statistik yang menimbang kata berdasarkan frekuensi spam vs ham.",
+   "role": "PROBABILITAS",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Naive_Bayes_spam_filtering",
+   "wikiTitle": "Naive Bayes spam filtering",
+   "imageUrl": "/assets/photos/cara-kerja-spam-filter/klasifier-bayes.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Autentikasi SPF/DKIM/DMARC",
+   "caption": "Pemeriksaan asal pengiriman sah di DNS dan tanda kriptografis email.",
+   "role": "ORIGIN RESMI",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Email_authentication",
+   "wikiTitle": "Email authentication",
+   "imageUrl": "/assets/photos/cara-kerja-spam-filter/autentikasi-spf-dkim-dmarc.png",
+   "credit": "oddstyle.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Server email penyedia",
+   "caption": "Gerbang tempat setiap pesan dinilai sebelum masuk kotak masukmu.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Email",
+   "wikiTitle": "Email",
+   "imageUrl": "/assets/photos/cara-kerja-spam-filter/server-email-penyedia.jpg",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Skor probabilitas kata",
+   "caption": "Penimbangan frekuensi kata pada korpus spam dan ham dalam klasifikasi Bayes.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Spam_filtering",
+   "wikiTitle": "Spam filtering",
+   "imageUrl": "/assets/photos/cara-kerja-spam-filter/skor-probabilitas-kata.png",
+   "pageTitle": "File:Spammed-mail-folder.png",
+   "credit": "The original uploader was Ascánder at Wikimedia Commons .",
+   "license": "GPL"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · KATA PUNYA BOBOT",
+   "day": 0,
+   "dateLabel": "Naive Bayes",
+   "headline": "Mayat kata di korpus.",
+   "lines": [
+    "Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah.",
+    "Kata hadiah besar kini dan klik di sini menaikkan skor spam pesan itu.",
+    "Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "BOBOT KATA",
+    "KORPUS LABEL"
+   ]
+  },
+  {
+   "chapter": "BAB · ASAL PENGIRIM DIPERIKSA",
+   "day": 30,
+   "dateLabel": "SPF DKIM DMARC",
+   "headline": "Sidik asal resmi.",
+   "lines": [
+    "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya.",
+    "Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal.",
+    "Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca."
+   ],
+   "art": "archive",
+   "highlight": [
+    "SPF",
+    "DKIM",
+    "DMARC"
+   ]
+  },
+  {
+   "chapter": "BAB · TAUTAN DAN LAMPIRAN",
+   "day": 60,
+   "dateLabel": "Pola berbahaya",
+   "headline": "Bentuk pesan ikut dinilai.",
+   "lines": [
+    "URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko.",
+    "Struktur pesan dan perilaku pengirim massal ikut masuk hitungan.",
+    "Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya."
+   ],
+   "art": "street",
+   "highlight": [
+    "TAUTAN",
+    "LAMPIRAN"
+   ]
+  },
+  {
+   "chapter": "BAB · MODEL BELAJAR DARI LABELMU",
+   "day": 90,
+   "dateLabel": "Ham dan spam tertandai",
+   "headline": "Korpus yang bernapas.",
+   "lines": [
+    "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru.",
+    "Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari.",
+    "Kotak masukmu adalah kelas latih yang tidak pernah libur."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LABEL PENGGUNA",
+    "TERUPDATE"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Spam adalah skor, bukan vonis satu kata.",
+  "lines": [
+   "Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya.",
+   "Model yang belajar dari label pengguna itulah penjaga kotak masuk modern."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Email",
+  "highlight": [
+   "BAYES",
+   "SPF DKIM"
+  ]
+ },
+ "aftermath": {
+  "headline": "Autentikasi jadi syarat tak terlihat.",
+  "lines": [
+   "Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam.",
+   "Label yang kamu berikan hari ini melatih filter esok hari."
+  ],
+  "art": "archive",
+  "dateLabel": "Email Modern",
+  "highlight": [
+   "TERLATIH"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Spam filtering",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Spam_filtering",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Naive Bayes spam filtering",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Naive_Bayes_spam_filtering",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Email authentication — MDN glossary",
+   "publisher": "MDN Web Docs",
+   "url": "https://developer.mozilla.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · KATA PUNYA BOBOT",
+   "day": 0,
+   "dateLabel": "Naive Bayes",
+   "headline": "Mayat kata di korpus.",
+   "lines": [
+    "Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah.",
+    "Kata hadiah besar kini dan klik di sini menaikkan skor spam pesan itu.",
+    "Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "BOBOT KATA",
+    "KORPUS LABEL"
+   ]
+  },
+  {
+   "chapter": "BAB · ASAL PENGIRIM DIPERIKSA",
+   "day": 30,
+   "dateLabel": "SPF DKIM DMARC",
+   "headline": "Sidik asal resmi.",
+   "lines": [
+    "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya.",
+    "Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal.",
+    "Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca."
+   ],
+   "art": "archive",
+   "highlight": [
+    "SPF",
+    "DKIM",
+    "DMARC"
+   ]
+  },
+  {
+   "chapter": "BAB · TAUTAN DAN LAMPIRAN",
+   "day": 60,
+   "dateLabel": "Pola berbahaya",
+   "headline": "Bentuk pesan ikut dinilai.",
+   "lines": [
+    "URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko.",
+    "Struktur pesan dan perilaku pengirim massal ikut masuk hitungan.",
+    "Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya."
+   ],
+   "art": "street",
+   "highlight": [
+    "TAUTAN",
+    "LAMPIRAN"
+   ]
+  },
+  {
+   "chapter": "BAB · MODEL BELAJAR DARI LABELMU",
+   "day": 90,
+   "dateLabel": "Ham dan spam tertandai",
+   "headline": "Korpus yang bernapas.",
+   "lines": [
+    "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru.",
+    "Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari.",
+    "Kotak masukmu adalah kelas latih yang tidak pernah libur."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LABEL PENGGUNA",
+    "TERUPDATE"
+   ]
+  }
+ ]
+}

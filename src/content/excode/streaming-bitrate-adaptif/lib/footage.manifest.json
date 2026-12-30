@@ -1,0 +1,79 @@
+{
+ "slug": "streaming-bitrate-adaptif",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kualitas video naik turun sendiri. Streaming adaptif adalah sistem yang terus mengukur jaringanmu dan mengganti kualitas...\"",
+   "expectedFile": "footage/streaming-bitrate-adaptif/prolog.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · VIDEO DIPOTONG KECIL — Bukan satu file utuh.",
+   "description": "Footage bab: Bukan satu file utuh. (HLS dan DASH). Narasi: Video streaming modern dipotong menjadi segmen-segmen berdurasi beberapa detik saja. Setiap segmen tersedia dalam banyak tingkat kualitas, dari buram ringan sam...",
+   "expectedFile": "footage/streaming-bitrate-adaptif/bab-1.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UKUR LALU PILIH — Setiap segmen memberi data.",
+   "description": "Footage bab: Setiap segmen memberi data. (Kecepatan terukur). Narasi: Pemutar mencatat berapa cepat segmen terakhir selesai terunduh dari jaringanmu. Angka throughput itulah dasar memilih kualitas segmen berikutnya secara real tim...",
+   "expectedFile": "footage/streaming-bitrate-adaptif/bab-2.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA FAMILI BESAR — Dua nama satu ide.",
+   "description": "Footage bab: Dua nama satu ide. (HLS dan DASH). Narasi: HLS dari Apple mempopulerkan playlist teks berisi daftar varian kualitas yang bisa dipilih pemutar. DASH dari MPEG adalah saudara standarnya dengan manifest XML...",
+   "expectedFile": "footage/streaming-bitrate-adaptif/bab-3.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA BERHENTI DI TENGAH — Turun sesaat, bukan macet.",
+   "description": "Footage bab: Turun sesaat, bukan macet. (Pengalaman pengguna). Narasi: Saat jaringan melambat, kualitas turun beberapa detik alih-alih pemutaran berhenti menunggu. Saat jaringan lapang kembali, kualitas naik bertahap menuju tajam s...",
+   "expectedFile": "footage/streaming-bitrate-adaptif/bab-4.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kualitas mengikuti jaringan, bukan sebaliknya.",
+   "description": "Footage penutup jawaban: Segmen kecil dan pengukuran terus-menerus adalah inti streaming adaptif. HLS dan DASH adalah dua dialek standarnya....",
+   "expectedFile": "footage/streaming-bitrate-adaptif/vonis.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Video modern adalah aliran keputusan.",
+   "description": "Footage sesudahnya: Setiap beberapa detik pemutar memutuskan nasib kualitas berikutnya. Kelancaran yang terasa adalah hasil adaptasi yang tak terlihat....",
+   "expectedFile": "footage/streaming-bitrate-adaptif/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/streaming-bitrate-adaptif/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

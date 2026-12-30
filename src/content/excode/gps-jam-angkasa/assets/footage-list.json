@@ -1,0 +1,242 @@
+{
+ "slug": "gps-jam-angkasa",
+ "channel": "excode",
+ "title": "GPS — Jam Atom di Langit",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ponselmu tahu lokasimu sampai hitungan meter — dari jam di langit. Bukan kamera, bukan peta. Jam. Kok bisa?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "GPS",
+    "title": "archive.org:youtube-w8clc3CYo3Y — UPDATE: New Records on Bruce Ohr/Fusion GPS Involvement in Trump Targeting COMING SOON...",
+    "sourceUrl": "https://archive.org/download/youtube-w8clc3CYo3Y/w8clc3CYo3Y.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JAM DI LANGIT — Satelit hanya terus menyiarkan waktu.",
+   "dateLabel": "Satelit GPS",
+   "brief": "GPS bekerja dengan puluhan satelit yang mengorbit Bumi. Setiap satelit membawa jam atom dan terus menyiarkan dua hal: waktu saat ini, dan posisinya sendiri. Sinyal itu bergerak dengan kecepatan cahaya. Ponselmu menghitung selisih waktunya, ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "GPS",
+    "title": "archive.org:football-gps-comment-sept.-17-2013-donald-oliver-480p-h-264-youtube — FOOTBALL GPS COMMENT SEPT. 17, 2013",
+    "sourceUrl": "https://archive.org/download/football-gps-comment-sept.-17-2013-donald-oliver-480p-h-264-youtube/FOOTBALL%20GPS%20COMMENT%20SEPT.%2017%2C%202013%20-%20Donald%20Oliver%20%28480p%2C%20h264%2C%20youtube%29.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · IRISAN LINGKARAN — Satu satelit, satu lingkaran jarak.",
+   "dateLabel": "Trilaterasi",
+   "brief": "Dari satu satelit, ponselmu hanya tahu satu hal: jaraknya ke satelit itu. Di permukaan Bumi, jarak yang sama membentuk lingkaran. Dengan tiga satelit, tiga lingkaran itu berpotongan di satu titik. Satelit keempat dibutuhkan untuk mengoreksi",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · EFEK RELATIVITAS — Jam di orbit tidak sama dengan jam di Bumi.",
+   "dateLabel": "38 Mikrodetik per Hari",
+   "brief": "Di ketinggian orbit, jam satelit berjalan berbeda dibanding jam di permukaan Bumi. Gabungan efek kecepatan dan gravitasi membuat jam satelit bergeser sekitar 38 mikrodetik per hari. Kedengarannya sangat kecil. Tapi tanpa koreksi itu, posisi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SIAPA YANG MENGHITUNG — Satelit tidak tahu kamu di mana.",
+   "dateLabel": "Di Ponselmu",
+   "brief": "Satelit tidak menghitung posisimu. Ia hanya mengumumkan: sekarang jam sekian, dan aku ada di koordinat ini. Semua perhitungan jarak, irisan lingkaran, dan koreksi jam dikerjakan oleh chip di ponselmu. Dalam hitungan milidetik, ponselmu meny",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Waktu adalah posisi.",
+   "dateLabel": "GPS",
+   "brief": "Pada dasarnya GPS adalah soal waktu: jam atom di angkasa, sinyal secepat cahaya, dan satu koreksi relativitas. Semua itu bekerja bersamaan agar titik di peta tetap jujur.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Einstein di saku.",
+   "dateLabel": "Setiap Hari",
+   "brief": "Tanpa koreksi 38 mikrodetik per hari, navigasi modern bisa meleset kilometer hanya dalam sehari. Jadi setiap kali kamu membuka peta, teori relativitas ikut bekerja di dalam sakumu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Satelit GPS",
+   "caption": "Satelit navigasi berjam atom yang menyiarkan waktu dan posisi orbitnya.",
+   "role": "Sistem",
+   "wikiTitle": null,
+   "sourceUrl": "https://www.gps.gov/",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/satelit-gps",
+   "folder": "photos",
+   "status": "missing-source"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jam atom",
+   "caption": "Jam presisi di satelit yang menjadi dasar pengukuran jarak GPS.",
+   "role": "Perangkat waktu",
+   "wikiTitle": null,
+   "sourceUrl": "https://www.idntimes.com/science/discovery/teknologi-jam-atom-c1c2-01-d4nxh-7k326n",
+   "imageUrl": "https://image.idntimes.com/post/20240520/atomic-clock039-4bb092-395b8651750222ad08a06340d6ffde82.jpg",
+   "pageTitle": "Fakta Seputar Jam Atom IDN Times",
+   "credit": "www.idntimes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jam-atom",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jam-atom.jpg",
+   "searchQuery": "Jam atom"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Orbit Bumi",
+   "caption": "Orbit tempat satelit GPS mengelilingi Bumi dan menyiarkan sinyal waktu.",
+   "role": null,
+   "wikiTitle": null,
+   "sourceUrl": "https://www.youtube.com/watch?v=QdG4h2SrqsE",
+   "imageUrl": "https://i.ytimg.com/vi/QdG4h2SrqsE/maxresdefault.jpg",
+   "pageTitle": "Orbit Bumi Semakin Bergeser â Apa yang Terjadi dan Bagaimana Dampaknya â #alaminspirasi - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/orbit-bumi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/orbit-bumi.jpg",
+   "searchQuery": "Orbit Bumi"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Satelit Navstar GPS",
+   "caption": "Foto satelit Navstar GPS milik Angkatan Udara AS.",
+   "role": null,
+   "wikiTitle": "Navstar-2F",
+   "sourceUrl": "https://www.geocaching.com/geocache/GC258R3_sats8-navstar-2f?guid=ed2263d3-d4f6-4e42-826f-1be57819e213",
+   "imageUrl": "https://s3.amazonaws.com/gs-geo-images/a7177e5d-01e1-4b6c-a578-9ecfa629d419.jpg",
+   "pageTitle": "GC258R3 Sats8 : Navstar-2F (Traditional Cache) in British Columbia, Canada created by Granitic Intrusions",
+   "credit": "www.geocaching.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/satelit-navstar-gps",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/satelit-navstar-gps.jpg",
+   "searchQuery": "Navstar-2F navstar"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": [
+  {
+   "file": "photos/navstar-2f.jpg",
+   "targetPath": "photos/navstar-2f.jpg",
+   "sizeBytes": 191181
+  }
+ ]
+}

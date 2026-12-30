@@ -1,0 +1,86 @@
+{
+ "slug": "oj-simpson",
+ "version": "footage-1.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri lalu menaruhnya di expectedFile dan menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik atau rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI peristiwa yang dibahas pada slot ini — bukan stok generik, bukan rekonstruksi.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 akan di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis seperti expectedFile (huruf kecil, .mp4).",
+  "Suara asli footage dibisukan di render (VO adalah audio utama) — ubah di src/remotion/premium/primitives.tsx bila perlu."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — pembuka",
+   "description": "Footage asli pembuka untuk hook: \"Malam 12 Juni 1994, dua nyawa berakhir di Brentwood. Yang menjadi tersangka adalah bintang olahraga terbesar A…\"",
+   "expectedFile": "footage/oj-simpson/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BRENTWOOD — 12 Juni 1994 · malam",
+   "description": "Footage asli peristiwa bab ini: Dua nyawa berakhir. (12 Juni 1994 · malam). Narasi: Malam 12 Juni 1994, Nicole Brown Simpson dan Ronald Goldman ditemukan tewas di luar apartemen Nicole di Brentwood. Enam hari kemudian limusi…",
+   "expectedFile": "footage/oj-simpson/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENGEJARAN — 17 Juni 1994",
+   "description": "Footage asli peristiwa bab ini: Amerika berhenti menonton. (17 Juni 1994). Narasi: Helikopter mengikuti Bronco putih Simpson melaju 56 km/jam di tol LA. Seluruh jaringan TV menayangkan langsung; final NBA pun tertunda tayan…",
+   "expectedFile": "footage/oj-simpson/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIDANG ABAD INI — Januari 1995",
+   "description": "Footage asli peristiwa bab ini: The Trial of the Century dimulai. (Januari 1995). Narasi: Sidang pidana dibuka di Los Angeles — kamera di semua sudut ruang sidang. Jaksa menayangkan foto TKP dan DNA; pembela menyerang kredibilitas…",
+   "expectedFile": "footage/oj-simpson/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BEBAS — 3 Oktober 1995",
+   "description": "Footage asli peristiwa bab ini: Not guilty. (3 Oktober 1995). Narasi: Juri membebaskan Simpson dari kedua tuduhan pembunuhan. Di jalan, sebagian Amerika merayakan; keluarga korban meneteskan air mata. Keputusan…",
+   "expectedFile": "footage/oj-simpson/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · PERDATA — Februari 1997",
+   "description": "Footage asli peristiwa bab ini: Bertanggung jawab. (Februari 1997). Narasi: Sidang perdata keluarga korban di Santa Monica: juri menyatakan Simpson bertanggung jawab. Ia diperintahkan membayar US$33,5 juta. Dua penga…",
+   "expectedFile": "footage/oj-simpson/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-6",
+   "chapterId": "bab-6",
+   "title": "BAB · SESUDAHNYA — 2008 – 2024",
+   "description": "Footage asli peristiwa bab ini: Penjara & akhir hidup. (2008 – 2024). Narasi: 2008 Simpson dipenjara di Nevada atas perampokan memorabilia bersenjata. Ia bebas bersyarat 2017 dan tinggal di Las Vegas. 10 April 2024: O.…",
+   "expectedFile": "footage/oj-simpson/bab-6.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "PUTUSAN — ",
+   "description": "Footage asli persidangan/putusan: Pidana: bebas. Perdata: bertanggung jawab.",
+   "expectedFile": "footage/oj-simpson/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — ",
+   "description": "Footage asli sesudahnya: Sidang yang mengubah TV.",
+   "expectedFile": "footage/oj-simpson/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

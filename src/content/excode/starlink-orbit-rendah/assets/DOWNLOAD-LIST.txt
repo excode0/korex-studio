@@ -1,0 +1,59 @@
+DOWNLOAD LIST — starlink-orbit-rendah (channel excode)
+Judul: Starlink — Internet dari Orbit Rendah
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Starlink, Starlink
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satelit internet lama mengorbit 36.000 kilometer — cukup jauh sampai sinyal pulang-pergi terasa jedanya. Starlink menaruh satelitnya hanya s
+     Isi narasi:  Starlink — Internet dari Orbit Rendah
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dekat adalah cepat.
+     Isi narasi:  Satelit geostasioner klasik mengorbit sekitar 36.000 kilometer di atas khatulistiwa. Satelit Starlink mengorbit hanya sekitar 550 kilometer — di bawah stasiun l
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Saling bergantian melayani.
+     Isi narasi:  Setiap satelit melintas cepat dan digantikan satelit berikutnya dalam beberapa menit. Terminal di tanah melacak estafet itu secara elektronik tanpa piring berge
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Berkas digerakkan elektronik.
+     Isi narasi:  Terminal pengguna memakai susunan antena phased-array kecilnya. Berkas sinyal dibelokkan secara elektronik mengikuti satelit yang lewat. Tidak ada motor, dan pe
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kapal, desa, lokasi bencana.
+     Isi narasi:  Di daerah tanpa serat dan menara seluler, orbit rendah menjadi menara di langit. Kapal, pesawat, dan tim bencana menggunakan jalur yang sama. Konstelasinya meng
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Internet yang diturunkan orbitnya.
+     Isi narasi:  550 km dan ribuan satelit memangkas latensi dibanding GEO 36.000 km. Starlink menaruh menara seluler di langit untuk tempat kabel tak sampai.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Konstelasi pesaing bermunculan.
+     Isi narasi:  Operator orbit rendah lain dan satelit langsung-ke-ponsel kini bangkit mengikuti. Langit rendah itu menjadi infrastruktur komunikasi baru.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

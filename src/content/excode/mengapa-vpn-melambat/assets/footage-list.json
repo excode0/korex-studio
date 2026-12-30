@@ -1,0 +1,223 @@
+{
+ "slug": "mengapa-vpn-melambat",
+ "channel": "excode",
+ "title": "Mengapa VPN Memperlambat Internetmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi, jarak server, dan protokol tunel yang berat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ENKRIPSI BUKAN GRATIS — Setiap paket diproses.",
+   "dateLabel": "Kerja prosesor",
+   "brief": "Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima. Perangkat lemah seperti router murah terasa paling berat menanggung kerja kriptografi ekstra ini. CPU yang bekerja lebih keras berarti waktu tempuh tiap p",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RUTE MEMUTAR JAUH — Semakin jauh semakin lambat.",
+   "dateLabel": "Geografi server",
+   "brief": "Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet. Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang nyata. Server terdekat biasanya memberi perlambatan paling kecil dibanding serve",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PROTOKOL MEMBUAT BEDA — Ramping menang.",
+   "dateLabel": "WireGuard vs OpenVPN",
+   "brief": "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut. WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil. Memilih protokol yang tepat sering lebih berdampak daripada mengg",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SERVER PENUH PENUH SESAK — Jam sibuk terasa.",
+   "dateLabel": "Kapasitas bersama",
+   "brief": "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk. Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata. Server kosong di luar jam ramai dapat terasa jauh lebih cepat pada penyedia yang",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Perlambatan adalah harga rute aman.",
+   "dateLabel": "Jaringan pribadi",
+   "brief": "Enkripsi, jarak, dan protokol adalah tiga pajak utamanya. Server dekat plus WireGuard meminimalkan ketiganya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cepat atau aman adalah spesifikasi.",
+   "dateLabel": "Privasi jaringan",
+   "brief": "VPN yang baik mengecilkan pajaknya hingga tak terasa. Pilihan server dan protokol menentukan pengalaman harianmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server VPN jauh",
+   "caption": "Titik putar lalu lintas yang sering berada lebih jauh daripada tujuan asli pengguna.",
+   "role": "RUTE MEMUTAR",
+   "wikiTitle": "Virtual private network",
+   "sourceUrl": "https://www.mbaknol.com/information-systems-management/an-overview-of-virtual-private-network-vpn-technology/",
+   "imageUrl": "https://mbaknol.com/wp-content/uploads/2018/09/virtual-private-network-vpn-mbaknol.jpg",
+   "pageTitle": "An Overview of Virtual Private Network (VPN) Technology - MBA Knowledge Base",
+   "credit": "www.mbaknol.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-vpn-jauh",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-vpn-jauh.jpg",
+   "searchQuery": "Virtual private network network"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Protokol WireGuard",
+   "caption": "Protokol VPN modern ramping dengan overhead kecil dibanding protokol pendahulunya.",
+   "role": "RINGAN MODERN",
+   "wikiTitle": "WireGuard",
+   "sourceUrl": "https://habr.com/en/companies/xakep/articles/699000/",
+   "imageUrl": "https://habrastorage.org/r/w1560/getpro/habr/post_images/39e/31f/2f6/39e31f2f6de80078ad349d1854131040.png",
+   "pageTitle": "Ð£ÐºÑÐ¾ÑÐ°ÐµÐ¼ Ð¾Ð´Ð½Ð¾Ð³Ð»Ð°Ð·Ð¾Ð³Ð¾ Ð·Ð¼ÐµÑ. Ð Ð°Ð·Ð±Ð¸ÑÐ°ÐµÐ¼ÑÑ Ñ WireGuard Ð¸ Ð´ÐµÐ»Ð°ÐµÐ¼ ÑÐ²Ð¾Ð¹ ÑÐ¼Ð½ÑÐ¹ VPN / Habr",
+   "credit": "habr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/protokol-wireguard",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/protokol-wireguard.png",
+   "searchQuery": "WireGuard network"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jaringan rumah pengguna",
+   "caption": "Garis awal internet yang ikut menentukan seberapa terasa tambahan beban VPN.",
+   "role": null,
+   "wikiTitle": "Home network",
+   "sourceUrl": "https://hackaday.com/2023/08/14/home-network-organization-gets-out-of-hand/",
+   "imageUrl": "https://hackaday.com/wp-content/uploads/2023/08/rack-feature.png",
+   "pageTitle": "Home Network Organization Gets Out Of Hand Hackaday",
+   "credit": "hackaday.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jaringan-rumah-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jaringan-rumah-pengguna.jpg",
+   "searchQuery": "Home network network"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Uji kecepatan sebelum-sesudah",
+   "caption": "Perbandingan throughput dan latensi yang menunjukkan besar perlambatan VPN pada jaringan tertentu.",
+   "role": null,
+   "wikiTitle": "VPN speed test",
+   "sourceUrl": "https://www.expressvpn.com/blog/vpn-speed-test/",
+   "imageUrl": "https://www.expressvpn.com/wp-ws-cache/uploads-expressvpn/2025/04/vpn-speed-test-07.png",
+   "pageTitle": "VPN speed test: How to test and improve your VPN speed",
+   "credit": "www.expressvpn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/uji-kecepatan-sebelum-sesudah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/uji-kecepatan-sebelum-sesudah.png",
+   "searchQuery": "VPN speed test network"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

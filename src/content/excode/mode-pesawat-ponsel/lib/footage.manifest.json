@@ -1,0 +1,79 @@
+{
+ "slug": "mode-pesawat-ponsel",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu tombol mematikan semua radio. Mode pesawat menonaktifkan transmisi ponselmu agar tidak mengganggu penerbangan di at...\"",
+   "expectedFile": "footage/mode-pesawat-ponsel/prolog.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RADIO DI PERANGKATMU — Selalu mencari sinyal.",
+   "description": "Footage bab: Selalu mencari sinyal. (Pemancar terus-menerus). Narasi: Ponsel menyala normal terus memancarkan dan mencari sinyal seluler, WiFi, dan Bluetooth di sekelilingnya. Di ketinggian, ponsel bekerja keras melompat antar men...",
+   "expectedFile": "footage/mode-pesawat-ponsel/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DILARANG DI FASE KRITIS — Navigasi dilindungi.",
+   "description": "Footage bab: Navigasi dilindungi. (Lepas landas pendaratan). Narasi: Regulator penerbangan mewajibkan mode pesawat terutama selama lepas landas dan pendaratan yang kritis. Sinyal ponsel berdaya tinggi dapat mengganggu sistem navi...",
+   "expectedFile": "footage/mode-pesawat-ponsel/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEMUA RADIO, SEKALI SAKELAR — Seluler WiFi Bluetooth.",
+   "description": "Footage bab: Seluler WiFi Bluetooth. (Satu tombol). Narasi: Satu sakelar mode pesawat mematikan seluruh pemancar radio ponsel secara serentak dalam sekejap. Seluler, WiFi, dan Bluetooth berhenti memancar bersama tanpa pe...",
+   "expectedFile": "footage/mode-pesawat-ponsel/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BOLEH NYALA SEBAGIAN — WiFi kabin maskapai.",
+   "description": "Footage bab: WiFi kabin maskapai. (Kebijakan baru). Narasi: Maskapai yang mengizinkan kini membolehkan penumpang menyalakan kembali WiFi atau Bluetooth setelah mode pesawat aktif. Aturan ini berbeda antar maskapai dan zo...",
+   "expectedFile": "footage/mode-pesawat-ponsel/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Diam di udara adalah aturan main.",
+   "description": "Footage penutup jawaban: Satu sakelar mematikan semua radio ponsel demi keselamatan penerbangan. Kebijakan WiFi kabin tetap mengikuti maskapai masing-masing....",
+   "expectedFile": "footage/mode-pesawat-ponsel/vonis.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Senyi di ketinggian adalah sopan santun teknologi.",
+   "description": "Footage sesudahnya: Ponsel yang diam melindungi kokpit dan sesama penumpang di kabin. Matikan pemancar, nikmati penerbangan dengan tenang....",
+   "expectedFile": "footage/mode-pesawat-ponsel/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mode-pesawat-ponsel/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

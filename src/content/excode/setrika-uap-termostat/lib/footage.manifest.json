@@ -1,0 +1,79 @@
+{
+ "slug": "setrika-uap-termostat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Uap meluruskan kerutanmu. Setrika uap menyemburkan steam dari tangki air yang diatur termostat bimetal solnya....\"",
+   "expectedFile": "footage/setrika-uap-termostat/prolog.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SOL DIPANASKAN ELEMEN — Bimetal mengatur siklus.",
+   "description": "Footage bab: Bimetal mengatur siklus. (Dua ratus derajat). Narasi: Elemen pemanas di dalam sol setrika menaikkan permukaannya hingga sekitar dua ratus derajat selsius untuk menyetrika. Termostat bimetal menyalakan dan mematikan...",
+   "expectedFile": "footage/setrika-uap-termostat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · AIR MENETES KE RUANG PANAS — Uap seketika lahir.",
+   "description": "Footage bab: Uap seketika lahir. (Tangki setrika). Narasi: Pengguna menekan tombol uap yang membuka katup tangki air meneteskan air ke ruang uap yang sangat panas di dalam badan setrika. Tetesan air itu menguap seketika...",
+   "expectedFile": "footage/setrika-uap-termostat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · UAP MELEMBABKAN SERAT — Sol meluruskan licin.",
+   "description": "Footage bab: Sol meluruskan licin. (Kerutan dilunakkan). Narasi: Uap panas yang disemburkan melalui lubang sol menembus kain kerutan dan melembabkan serta melunakkan seratnya. Serat kain yang lembab dan panas itu mudah diluru...",
+   "expectedFile": "footage/setrika-uap-termostat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIAL MENYESUAIKAN KAIN — Sutra sampai denim.",
+   "description": "Footage bab: Sutra sampai denim. (Pengaturan suhu bimetal). Narasi: Kenop dial setrika mengubah titik putus termostat bimetalnya untuk suhu kerja kain yang berbeda-beda. Kain sutra halus disetrika pada suhu rendah sementara deni...",
+   "expectedFile": "footage/setrika-uap-termostat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Uap dan sol bekerja berpasangan.",
+   "description": "Footage penutup jawaban: Termostat bimetal menjaga suhu sol stabil sementara ruang uap mengubah tetesan air menjadi steam penyembur. Uap melunakkan serat kerutan unt...",
+   "expectedFile": "footage/setrika-uap-termostat/vonis.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kerutan menyerah pada uapnya.",
+   "description": "Footage sesudahnya: Setrika uap menggabungkan panas sol dan uap lembab untuk meluruskan kain kerutmu. Bimetal mungilnya menjaga setiap derajat suhu kerjanya sep...",
+   "expectedFile": "footage/setrika-uap-termostat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/setrika-uap-termostat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

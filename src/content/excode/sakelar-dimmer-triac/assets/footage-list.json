@@ -1,0 +1,223 @@
+{
+ "slug": "sakelar-dimmer-triac",
+ "channel": "excode",
+ "title": "Sakelar Dimmer TRIAC — Cahaya yang Direduksi Gelombangnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Cahayamu direduksi gelombangnya sendiri. Dimmer TRIAC memotong gelombang AC mengatur terang lampu pijar kamarmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · GELOMBANG DIPOTONG DI AWAL — Sebagian dilewatkan saja.",
+   "dateLabel": "Setengah siklus AC",
+   "brief": "Dimmer TRIAC tidak meneruskan seluruh gelombang tegangan arus bolak-balik jaringan listrik rumah tangga penggunanya sama sekali. Setiap setengah gelombang TRIAC-nya menahan tegangan itu sesaat sebelum diizinkan mengalir ke lampu pijar pengg",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TUNDA MENENTUKAN TERANG — Sudut picu berubah.",
+   "dateLabel": "Kenop dimmer diputar pengguna",
+   "brief": "Memutar kenop dimmer lebih jauh menunda pemicuan TRIAC-nya lebih lama pada setiap setengah gelombang AC yang mengalir di sirkuitnya itu. Semakin lama tunda pemicuannya, semakin kecil bagian gelombang yang mencapai lampu pijar penggunanya pa",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TANPA RESISTOR TERBUANG — Hampir tanpa panas sia-sia.",
+   "dateLabel": "Efisiensi pemotongan fasa",
+   "brief": "Berbeda dengan dimmer resistif jadul yang membuang energi berlebih sebagai panas pada resistor variabelnya yang besar itu. Dimmer TRIAC modern hanya memotong gelombang tanpa menghamburkan energi berlebih sehingga tetap dingin disentuh pengg",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KECOCOKAN BEBAN DIPERHATIKAN — Karakteristik beban berbeda.",
+   "dateLabel": "Lampu LED khusus dimmer",
+   "brief": "Lampu LED yang dirancang untuk dimmer memerlukan sirkuit driver khusus agar pemotongan fasa TRIAC tidak membuatnya berkedip-kedip mengganggu penggunanya. Dimmer TRIAC lama yang dirancang untuk lampu pijar dapat menyebabkan LED berkedip tida",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gelombang dipotong, terang diatur.",
+   "dateLabel": "Kontrol cahaya",
+   "brief": "Dimmer TRIAC menunda pemicuannya pada setiap setengah gelombang AC memotong bagian awal tegangan yang mencapai lampu pijar penggunanya secara proporsional dengan penundaannya itu. Pemotongan fasa tanpa resistor itu efisien dingin dan memerl",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kenop yang memotong gelombang listriknya sendiri.",
+   "dateLabel": "Dinding kamar",
+   "brief": "Memutar dimmer kamarmu adalah menunda setengah gelombang listriknya beberapa milidetik setiap siklusnya tanpa henti. Cahaya redup yang nyaman itu adalah gelombang AC yang dipotong di awalnya oleh TRIAC mungil di dinding kamarmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "TRIAC dimmer pemotong fasa",
+   "caption": "Komponen semikonduktor pengatur nyala gelombang AC yang menunda pemicuan setiap setengah siklusnya mengatur terang lampu penggunanya.",
+   "role": "POTONG FASA",
+   "wikiTitle": "TRIAC",
+   "sourceUrl": "https://components101.com/articles/triac-symbol-working-and-application-circuits",
+   "imageUrl": "https://components101.com/sites/default/files/inline-images/VI-Characteristic-of-TRIAC.png",
+   "pageTitle": "TRIAC - Symbol, Construction, Working with Application Circuits",
+   "credit": "components101.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/triac-dimmer-pemotong-fasa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/triac-dimmer-pemotong-fasa.png",
+   "searchQuery": "TRIAC phase"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gelombang AC terpotong",
+   "caption": "Bentuk gelombang tegangan bolak-balik yang sebagian awalnya dipotong TRIAC setiap setengah siklusnya mencapai lampu pijar penggunanya.",
+   "role": "SEBAGIAN GELOMBANG",
+   "wikiTitle": "Phase cutting",
+   "sourceUrl": "https://www.kaoyi.com/en/blog/detail/phase-cut-dimming",
+   "imageUrl": "https://www.kaoyi.com/uploads/files/Diagram_4_6.jpg",
+   "pageTitle": "Phase-Cut Dimming",
+   "credit": "www.kaoyi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gelombang-ac-terpotong",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gelombang-ac-terpotong.jpg",
+   "searchQuery": "Phase cutting phase"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang keluarga lampu redup",
+   "caption": "Ruang rumah tempat dimmer TRIAC mengatur suasana cahaya lampu pijar penggunanya setiap malam harinya yang nyaman.",
+   "role": null,
+   "wikiTitle": "Living rooms",
+   "sourceUrl": "https://www.pinterest.com/pin/living-room-makeover-phase-1--10062799162067126/",
+   "imageUrl": "https://i.pinimg.com/736x/17/95/66/179566584c462511ab23bd999d51c612.jpg",
+   "pageTitle": "Living Room Makeover: Phase 1 Bare floor living room, Phase one living room, Living room inspiration",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-keluarga-lampu-redup",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-keluarga-lampu-redup.jpg",
+   "searchQuery": "Living rooms phase"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pemotongan fasa dimmer",
+   "caption": "Pengaturan sudut penyalaan TRIAC pada setiap setengah gelombang AC yang menentukan tegangan efektif lampu pijarnya.",
+   "role": null,
+   "wikiTitle": "Phase cutting",
+   "sourceUrl": "https://www.sparkwelding.com/cutting-machine/single-phase-cutting-machine.html",
+   "imageUrl": "https://www.sparkwelding.com/uploads/202339553/single-phase-cutting-machine0bd56ac0-4aca-4159-9f0b-87677098e291.jpg",
+   "pageTitle": "China Single Phase Cutting Machine Manufacturers Suppliers Factory - Customized Service",
+   "credit": "www.sparkwelding.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemotongan-fasa-dimmer",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemotongan-fasa-dimmer.webp",
+   "searchQuery": "Phase cutting phase"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

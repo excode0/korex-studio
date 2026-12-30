@@ -1,0 +1,79 @@
+{
+ "slug": "docker-container-kapal",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di komputerku bisa jalan — kalimat yang menghantui pengembang puluhan tahun. Docker membungkus aplikasi beserta library ...\"",
+   "expectedFile": "footage/docker-container-kapal/prolog.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ‘DI KOMPUTERKU BISA’ SELESAI — Lingkungan ikut terbungkus.",
+   "description": "Footage bab: Lingkungan ikut terbungkus. (Peti untuk aplikasi). Narasi: Masalah klasik pengembang: aplikasi jalan di laptop, gagal di server. Docker membungkus aplikasi beserta library dan pengaturannya dalam satu peti standar. Peti...",
+   "expectedFile": "footage/docker-container-kapal/bab-1.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 2013 DILUNCURKAN — Open source yang meledak.",
+   "description": "Footage bab: Open source yang meledak. (Solomon Hykes dotCloud). Narasi: Docker dipublikasikan sebagai open source pada Maret 2013 oleh tim dotCloud. Dalam hitungan bulan, kontainer menjadi kosakata standar industri perangkat lunak. ...",
+   "expectedFile": "footage/docker-container-kapal/bab-2.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RINGAN KARENA BERBAGI KERNEL — Satu kernel, banyak peti.",
+   "description": "Footage bab: Satu kernel, banyak peti. (Beda dengan VM). Narasi: Container berbagi kernel sistem operasi host, bukan menjalankan OS tamu utuh. Ia jauh lebih ringan dan mulai dalam hitungan detik dibanding virtual machine. Hyp...",
+   "expectedFile": "footage/docker-container-kapal/bab-3.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAPISAN YANG DIBAGIKAN — Satu lapis dipakai sejuta peti.",
+   "description": "Footage bab: Satu lapis dipakai sejuta peti. (Image berstratifikasi). Narasi: Image Docker tersusun dari lapisan yang dapat dibagikan antaraplikasi. Mengubah satu bagian hanya mengunduh ulang lapis yang berubah. Ekonomi berbagi lapis itul...",
+   "expectedFile": "footage/docker-container-kapal/bab-4.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu peti, semua pelabuhan.",
+   "description": "Footage penutup jawaban: Kontainer membungkus aplikasi dengan lingkungannya dan berbagi kernel host. Docker 2013 mengubah ‘di komputerku bisa’ menjadi jaminan indust...",
+   "expectedFile": "footage/docker-container-kapal/vonis.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Standar runtime terbuka.",
+   "description": "Footage sesudahnya: Runtime kontainer kini distandardisasi OCI dan dipakai Kubernetes di mana-mana. Peti Docker itu menjadi bahasa bersama cloud modern....",
+   "expectedFile": "footage/docker-container-kapal/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/docker-container-kapal/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

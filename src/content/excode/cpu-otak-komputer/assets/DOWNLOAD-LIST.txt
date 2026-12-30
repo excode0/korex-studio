@@ -1,0 +1,59 @@
+DOWNLOAD LIST — cpu-otak-komputer (channel excode)
+Judul: CPU — Pusat Pengambilan Keputusan Komputermu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Central processing unit, Intel 4004, CPU cache, CPU
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Anggap saja CPU sebagai pusat pengambilan keputusan di komputer. Setiap kali kamu membuka aplikasi atau mengetik sesuatu, ada jutaan instruk
+     Isi narasi:  CPU — Pusat Pengambilan Keputusan Komputermu
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Siklus abadi.
+     Isi narasi:  CPU berputar dalam siklus ambil–terjemahkan–jalankan tanpa henti. Program apa pun pada akhirnya adalah deretan instruksi mungil ini. Tiga kata itu adalah seluru
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Clock yang berdetak.
+     Isi narasi:  Clock CPU diukur dalam gigahertz. Satu GHz berarti satu miliar siklus per detik. Prosesor modern berjalan beberapa GHz dengan banyak inti bekerja paralel. Kecep
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Meja terdekat prosesor.
+     Isi narasi:  Mengambil data dari RAM itu lambat dibanding kecepatan CPU. Cache L1, L2, dan L3 menyimpan data yang baru dipakai sangat dekat dengan inti. CPU seperti pekerja 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Komputer dalam satu chip.
+     Isi narasi:  Pada 1971 Intel memasarkan 4004, prosesor komersial pertama dalam satu keping silikon. Ia hanya mampu beberapa ribu operasi per detik — chip kalkulator sebenarn
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Otak yang mendetikkan miliaran keputusan.
+     Isi narasi:  Fetch–decode–execute, gigahertz, banyak inti, dan cache berlapis menopang semua yang kamu lakukan di komputer. CPU adalah pusat keputusan yang berdetak tanpa pe
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kecepatan per inti melambat, paralelisme naik.
+     Isi narasi:  Perang GHz mereda; pabrikan menambah inti dan akselerator khusus. Detak 1971 itu kini adalah orkestra silikon multikore.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

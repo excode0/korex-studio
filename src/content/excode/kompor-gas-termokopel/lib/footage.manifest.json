@@ -1,0 +1,79 @@
+{
+ "slug": "kompor-gas-termokopel",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Api padam, gas berhenti sendiri. Termokopel kompor gas menghasilkan listrik dari panas api untuk menjaga katupnya terbuk...\"",
+   "expectedFile": "footage/kompor-gas-termokopel/prolog.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PILOT YANG TAK PERNAH PADAM — Ujung logam dipanaskan.",
+   "description": "Footage bab: Ujung logam dipanaskan. (Api kecil siaga). Narasi: Di belakang setiap tungku kompor gas modern menyala api pilot kecil yang biasanya tak terlihat jelas pengguna. Ujung termokopel ditempatkan tepat di lidah api p...",
+   "expectedFile": "footage/kompor-gas-termokopel/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PANAS JADI MILIVOLT — Listrik dari suhu.",
+   "description": "Footage bab: Listrik dari suhu. (Efek Seebeck). Narasi: Perbedaan suhu antara ujung panas dan dingin termokopel menghasilkan tegangan listrik milivolt kecil berdasar efek Seebeck. Tegangan kecil itu cukup kuat untuk ...",
+   "expectedFile": "footage/kompor-gas-termokopel/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · API MATI, KATUP MENUTUP — Gas berhenti sendiri.",
+   "description": "Footage bab: Gas berhenti sendiri. (Pengaman pasif). Narasi: Bila api padam karena tumpahan atau embusan angin, ujung termokopel perlahan mendingin dan tegangannya memudar. Pegas penutup kemudian mengambil alih dan menutu...",
+   "expectedFile": "footage/kompor-gas-termokopel/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA BATERAI SELAMANYA — Panas adalah dayanya sendiri.",
+   "description": "Footage bab: Panas adalah dayanya sendiri. (Pengaman pasif murni). Narasi: Seluruh sistem pengaman itu tidak membutuhkan baterai, colokan listrik, maupun sirkuit elektronik aktif sama sekali. Panas api itu sendiri yang menggerakkan lis...",
+   "expectedFile": "footage/kompor-gas-termokopel/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Api menjaga katupnya sendiri.",
+   "description": "Footage penutup jawaban: Panas pilot menghasilkan milivolt Seebeck yang menahan katup gas kompor tetap terbuka. Api padam membuat tegangan memudar dan katup menutup ...",
+   "expectedFile": "footage/kompor-gas-termokopel/vonis.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Penjaga kecil tanpa baterai di setiap tungku.",
+   "description": "Footage sesudahnya: Termokopel adalah pengaman pasif yang bekerja hanya dari panas api itu sendiri. Gas berhenti mengalir sendiri sebelum dapur dipenuhi bahayan...",
+   "expectedFile": "footage/kompor-gas-termokopel/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kompor-gas-termokopel/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

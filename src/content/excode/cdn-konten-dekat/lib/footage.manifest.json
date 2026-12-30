@@ -1,0 +1,79 @@
+{
+ "slug": "cdn-konten-dekat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Saat kamu membuka video dari server di benua lain, datanya mungkin tidak pernah menyeberang samudra. CDN menyalin konten...\"",
+   "expectedFile": "footage/cdn-konten-dekat/prolog.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SALINAN TINGGAL DI SEBELAH — Tidak perlu menyeberang samudra.",
+   "description": "Footage bab: Tidak perlu menyeberang samudra. (Edge terdekat). Narasi: Konten populer disalin CDN ke server-server tepi di banyak kota. Browser-mu diarahkan ke salinan terdekat secara geografis. Video yang kamu tonton mungkin lahir...",
+   "expectedFile": "footage/cdn-konten-dekat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 1998 AKAMAI DIMULAI — Ide salinan terdistribusi.",
+   "description": "Footage bab: Ide salinan terdistribusi. (CDN komersial pertama). Narasi: Akamai didirikan pada 1998 untuk memecahkan masalah konten web yang lambat dari satu server. Jaringannya menyalin konten ke puluhan ribu server di seluruh dunia...",
+   "expectedFile": "footage/cdn-konten-dekat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ORIGIN JARANG DISENTUH — Server asal bernapas.",
+   "description": "Footage bab: Server asal bernapas. (Cache tepi melayani). Narasi: Sebagian besar permintaan berhenti dan dijawab cache tepi. Server asal hanya mengisi ulang cache yang kedaluwarsa atau konten baru. Lonjakan trafik viral disera...",
+   "expectedFile": "footage/cdn-konten-dekat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LATENSI ADALAH JARINGAN — Geografi adalah performa.",
+   "description": "Footage bab: Geografi adalah performa. (Kecepatan cahaya terbatas). Narasi: Sinyal tidak bisa lebih cepat dari cahaya dalam serat. Satu-satunya cara mengurangi latensi adalah mendekatkan kontennya. CDN adalah jawaban fisik atas batas ke...",
+   "expectedFile": "footage/cdn-konten-dekat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Konten yang tinggal di sebelah rumahmu.",
+   "description": "Footage penutup jawaban: CDN menyalin konten ke ratusan kota dan menyajikannya dari tepi terdekatmu. Origin jarang disentuh — tepi yang bekerja untuk dunia....",
+   "expectedFile": "footage/cdn-konten-dekat/vonis.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Komputasi ikut ke tepi.",
+   "description": "Footage sesudahnya: Fungsi serverless kini berjalan di tepi CDN juga. Salinan di sebelah rumah itu kini ikut menghitung....",
+   "expectedFile": "footage/cdn-konten-dekat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cdn-konten-dekat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

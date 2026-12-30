@@ -1,0 +1,102 @@
+{
+ "slug": "lidar-melihat-jarak",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2000-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "LiDAR tidak benar-benar ‘melihat’. Ia menembakkan denyut laser, mengukur berapa lama denyut itu pulang, dan dari waktu tempuh itu menghitung jarak dengan presisi sentimeter. Jutaan denyut per detik kemudian menyusun awan titik tiga dimensi sekitarmu — peta yang dibangun dari gema cahaya.",
+ "hookHeadline": "LiDAR tidak benar-benar ‘melihat’",
+ "statusNote": "Prinsip time-of-flight adalah fisika standar; resolusi dan jangkauannya bervariasi besar antar-model sensor.",
+ "summary": "LiDAR (Light Detection and Ranging) mengukur jarak dengan time-of-flight: pulsa laser dipancarkan, dipantulkan objek, dan waktu tempuh pulang-pergi dikali setengah kecepatan cahaya menghasilkan jarak. Pemindaian cepat menghasilkan point cloud tiga dimensi yang dipakai pemetaan, arkeologi udara, dan persepsi kendaraan otonom.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MENGUKUR DENGAN WAKTU CAHAYA",
+   "dateLabel": "Time-of-flight",
+   "headline": "Jarak adalah waktu tempuh.",
+   "art": "evidence",
+   "highlight": [
+    "PULSA LASER",
+    "½c × t"
+   ],
+   "lines": [
+    "LiDAR menembakkan pulsa laser singkat ke arah yang ditargetkan.",
+    "Cahaya pulsa memantul dari objek dan kembali ke detektor.",
+    "Waktu pulang-pergi itu dikali setengah kecepatan cahaya menjadi jarak persis."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · JUTAAN TITIK MENJADI PETA",
+   "dateLabel": "Point cloud",
+   "headline": "Awan alih-alih foto.",
+   "art": "archive",
+   "highlight": [
+    "POINT CLOUD",
+    "3D"
+   ],
+   "lines": [
+    "Ribuan sampai jutaan denyut per detik menyambar ke berbagai arah.",
+    "Tiap denyut menghasilkan satu titik berkoordinat tiga dimensi.",
+    "Bersama-sama mereka membentuk awan titik yang adalah peta padat real-time."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TERBANG MEMETAKAN BUMI",
+   "dateLabel": "LiDAR udara arkeologi",
+   "headline": "Menembus sela kanopi hutan.",
+   "art": "street",
+   "highlight": [
+    "UDARA",
+    "ARSITEKTUR HILANG"
+   ],
+   "lines": [
+    "Pesawat membawa LiDAR memindai medan dari udara dengan denyut ke bawah.",
+    "Di hutan lebat, sebagian pulsa menyusup celah pohon hingga ke tanah.",
+    "Arkeolog menemukan struktur kuno tersembunyi yang tak terlihat dari foto udara."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · MATA MOBIL OTONOM",
+   "dateLabel": "Persepsi kendaraan",
+   "headline": "Melihat tanpa lampu pun bisa.",
+   "art": "archive",
+   "highlight": [
+    "OTONOM",
+    "GELAP TOTAL"
+   ],
+   "lines": [
+    "Mobil otonom memakai LiDAR memetakan jalan, pejalan, dan kendaraan sekitar dalam milidetik.",
+    "Data jaraknya melengkapi kamera yang bergantung pada cahaya dan warna.",
+    "Sensor yang bekerja dalam gelap total itulah yang membuatnya berharga."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Peta dari gema, bukan dari gambar.",
+  "lines": [
+   "Waktu tempuh pulsa laser menjadi jarak; jutaan titik menjadi dunia tiga dimensi.",
+   "LiDAR mengukur dengan cahaya apa yang kamera hanya bisa tebak."
+  ],
+  "art": "archive",
+  "dateLabel": "Penginderaan Jarak",
+  "highlight": [
+   "TOF",
+   "POINT CLOUD"
+  ]
+ },
+ "aftermath": {
+  "headline": "Makin kecil masuk ponsel.",
+  "lines": [
+   "LiDAR mini kini tertanam di ponsel dan tablet kelas atas untuk fokus dan pengukuran.",
+   "Pengukur cahaya itu berpindah dari pesawat survei ke sakumu."
+  ],
+  "art": "archive",
+  "dateLabel": "LiDAR Konsumer",
+  "highlight": [
+   "PONSEL"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+DOWNLOAD LIST — baterai-lithium-ion (channel excode)
+Judul: Baterai Lithium-ion — Kursi Goyang Ion
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Lithium-ion battery, Baterai Lithium-ion
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di dalam ponselmu, lithium tidak benar-benar ‘terbakar’ untuk menghasilkan listrik. Ion-ionnya digoyang bolak-balik antara dua elektroda, se
+     Isi narasi:  Baterai Lithium-ion — Kursi Goyang Ion
+     Sumber ditemukan sebelumnya (authentic): archive.org:mg_0254-SPOKANE_RIVER_FORUM_PRESENTS_LITHIUM-ION_BATTERY_DISPOSAL_EVENT — SPOKANE RIVER FORUM PRESENTS LITHIUM-ION BATTERY DISPOSAL EVENT
+       -> https://archive.org/download/mg_0254-SPOKANE_RIVER_FORUM_PRESENTS_LITHIUM-ION_BATTERY_DISPOSAL_EVENT/SPOKANE_RIVER_FORUM_PRESENTS_LITHIUM-ION_BATTERY_DISPOSAL_EVENT.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Mengisi adalah pindah alamat.
+     Isi narasi:  Saat baterai diisi, ion lithium dipaksa menyeberang dan menetap di anoda grafit. Saat dipakai, ion itu kembali ke katoda sambil melepaskan elektron lewat sirkui
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sel yang bisa diisi ulang.
+     Isi narasi:  Pada 1991 Sony memasarkan sel lithium-ion komersial pertama untuk kamera video. Kepadatan energinya jauh melampaui baterai isi ulang generasi sebelumnya. Ponsel
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Siklus dan panas mempercepat.
+     Isi narasi:  Setiap siklus penuh mengurangi kapasitas maksimum secara bertahap. Panas dan tegangan ekstrem mempercepat degradasi sel. Itulah sebabnya baterai lama bertahan l
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Rasa berbeda, keluarga sama.
+     Isi narasi:  Katoda lithium-ion hadir dalam banyak resep: LCO, NMC, LFP, dan lainnya. Masing-masing menukar kepadatan energi dengan keamanan dan umur. Mobil listrik dan pons
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Energi dari bolak-balik.
+     Isi narasi:  Ion lithium bergoyang antara elektroda menyimpan dunia portabelmu. Baterai yang menua adalah harga dari goyangan yang tak pernah benar-benar gratis.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Solid-state mengintip.
+     Isi narasi:  Baterai dengan elektrolit padat diteliti untuk kepadatan dan keamanan lebih tinggi. Kursi goyang ion itu mungkin segera berganti lantai.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,223 @@
+{
+ "slug": "cara-kerja-bluetooth",
+ "channel": "excode",
+ "title": "Cara Kerja Bluetooth — Sapa Jarak Pendek Tanpa Kabel",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Headphone tanpa kabel terhubung. Bluetooth menemukan tetangganya lalu berpasangan untuk bertukar suara dan data jarak dekat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENCARI TETANGGA RADIO — Siapa di dekatku?",
+   "dateLabel": "Penemuan perangkat",
+   "brief": "Perangkat yang siap dipasangkan menyiarkan sinyal penemuan berkala pada kanal-kanal pita 2,4 GHz. Perangkat lain yang mendengar siaran itu menampilkan namanya dalam daftar pasangan tersedia. Tahap penemuan inilah yang membuat headphone teta",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BERPASANGAN SEKALI — Bertukar rahasia sesi.",
+   "dateLabel": "Negosiasi kunci",
+   "brief": "Saat pengguna memilih perangkat, keduanya melakukan penyesuaian kriptografis untuk menegosiasikan kunci bersama. Kunci sesi itu kemudian mengenkripsi seluruh percakapan radio mereka sesudahnya. Pasangan yang sudah dikenal dapat menyambung o",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LOMPAT KANAL TERUS — Hindari hingar bising.",
+   "dateLabel": "Frekuensi adaptif",
+   "brief": "Bluetooth klasik melompat antar 79 kanal kecil sebanyak 1600 kali setiap detik saat terhubung. Lompatan cepat itu membuat koneksi tahan terhadap interferensi perangkat lain di pita yang sama. Udara 2,4 GHz yang sesak pun tetap dilalui denga",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BLE UNTUK YANG HEMAT — Baterai koin bertahun-tahun.",
+   "dateLabel": "Low Energy",
+   "brief": "Bluetooth Low Energy mengirim siaran singkat lalu tidur untuk sensor, beacon, dan pelacak kecil. Hemat dayanya membuat satu baterai koin bertahan bertahun-tahun pada perangkat mungil itu. Dua wajah bluetooth inilah yang mengisi era nirkabel",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Menemukan, berpasangan, lalu bicara.",
+   "dateLabel": "Jaringan personal",
+   "brief": "Penemuan radio membuka jalan bagi negosiasi kunci sesi yang aman. Klasik untuk audio, BLE untuk sensor hemat tahunan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Udara 2,4 GHz adalah jalan pintas.",
+   "dateLabel": "Area pribadi",
+   "brief": "Lompatan kanal cepat menjaga percakapan jarak dekat tetap bersih. Headphone dan sensor berbagi pita yang sama setiap hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Headphone Bluetooth",
+   "caption": "Perangkat audio nirkabel yang berpasangan dengan ponsel untuk menerima suara stereo.",
+   "role": "PASANGAN AUDIO",
+   "wikiTitle": "Bluetooth headphones",
+   "sourceUrl": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/sony/whch520l?source=webgains&siteid=1610000&utm_source=webgains&wgu=9831_1610000_17656894588105_0e3020a6c2&wgexpiry=1797225458",
+   "imageUrl": "https://cdn6.hughes.co.uk/thumbnail/be/66/ed/1678892480/SON-WHCH520L_1920x1920.jpg",
+   "pageTitle": "Sony WH-CH520 Wireless Bluetooth Headphones - Blue Hughes",
+   "credit": "www.hughes.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/headphone-bluetooth",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/headphone-bluetooth.jpg",
+   "searchQuery": "Bluetooth headphones bluetooth"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Beacon BLE",
+   "caption": "Pemancar bluetooth hemat daya yang menyiarkan paket kecil bertahun-tahun dari baterai koin.",
+   "role": "HEMAT TAHUNAN",
+   "wikiTitle": "Bluetooth low energy",
+   "sourceUrl": "https://kod.ru/kak-rabotaet-bluetooth-low-energy",
+   "imageUrl": "https://i.kod.ru/unsafe/rs:fill:1200:630:1/q:85/plain/https%3A%2F%2Fapi.kod.ru%2Fcontent%2Fimages%2F2025%2F08%2F111111-1.jpg",
+   "pageTitle": "ÐÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Bluetooth Low Energy (BLE), ÐºÐ¾ÑÐ¾ÑÑÐ¹ Ð·Ð°Ð¼ÐµÐ½ÑÐµÑ Ð² Ð Ð¾ÑÑÐ¸Ð¸ Apple Pay",
+   "credit": "kod.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/beacon-ble",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/beacon-ble.jpg",
+   "searchQuery": "Bluetooth low energy bluetooth"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Frekuensi 2,4 GHz",
+   "caption": "Pita radio bebas tempat bluetooth klasik dan BLE lompat antar kanal kecil saat bekerja.",
+   "role": null,
+   "wikiTitle": "2,4 GHZ ISM",
+   "sourceUrl": "https://www.antennacompany.com/product/ac11502-2_4ghz-bluetooth-ble-embedded-adhesive-mount-cabled-ufl-plug-fpc-antenna/",
+   "imageUrl": "https://www.antennacompany.com/wp-content/uploads/AC11503.png",
+   "pageTitle": "2.4 GHz Bluetooth/BLE/ISM Embedded Adhesive FPC Antenna - Antenna Company",
+   "credit": "www.antennacompany.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/frekuensi-2-4-ghz",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/frekuensi-2-4-ghz.png",
+   "searchQuery": "2,4 GHZ ISM bluetooth"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Proses pairing perangkat",
+   "caption": "Negosiasi penemuan dan kunci sesi yang membuka profil audio atau data antar perangkat.",
+   "role": null,
+   "wikiTitle": "Bluetooth pairing",
+   "sourceUrl": "https://www.wikihow.com/Pair-a-Bluetooth-Device-with-an-iPhone",
+   "imageUrl": "https://www.wikihow.com/images/thumb/0/0b/Pair-a-Bluetooth-Device-with-an-iPhone-Step-5-Version-6.jpg/v4-460px-Pair-a-Bluetooth-Device-with-an-iPhone-Step-5-Version-6.jpg",
+   "pageTitle": "How to Pair Any Bluetooth Accessory with an iPhone or iPad",
+   "credit": "www.wikihow.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/proses-pairing-perangkat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/proses-pairing-perangkat.jpg",
+   "searchQuery": "Bluetooth pairing bluetooth"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

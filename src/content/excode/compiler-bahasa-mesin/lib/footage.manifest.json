@@ -1,0 +1,79 @@
+{
+ "slug": "compiler-bahasa-mesin",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"CPU tidak paham Python atau Java. Ia hanya paham instruksi mesin dalam angka biner. Compilerlah penerjemahnya: ia membac...\"",
+   "expectedFile": "footage/compiler-bahasa-mesin/prolog.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · CPU TIDAK PAHAM BAHASAMU — Angka biner untuk sakelar.",
+   "description": "Footage bab: Angka biner untuk sakelar. (Bahasa mesin saja). Narasi: Prosesor hanya menjalankan instruksi dalam kode mesin biner. Kode Python atau C adalah bahasa manusia yang jauh lebih tinggi tingkatannya. Di tengahnya berdiri ...",
+   "expectedFile": "footage/compiler-bahasa-mesin/bab-1.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DARI KALIMAT KE POHON — Makna sebelum mesin.",
+   "description": "Footage bab: Makna sebelum mesin. (Parsing dan IR). Narasi: Compiler mengurai teks sumber menjadi token dan pohon sintaks yang bermakna. Pohon abstrak itu diubah menjadi intermediate representation yang netral. Baru dari...",
+   "expectedFile": "footage/compiler-bahasa-mesin/bab-2.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 1957 FORTRAN MENYALA — Bahasa tingkat tinggi lahir.",
+   "description": "Footage bab: Bahasa tingkat tinggi lahir. (Compiler praktis pertama). Narasi: Tim IBM merilis compiler FORTRAN pada 1957 yang sukses komersial luas. Untuk pertama kalinya ilmuwan menulis rumus dalam bahasa dekat manusia. Era bahasa pemrog...",
+   "expectedFile": "footage/compiler-bahasa-mesin/bab-3.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DITERJEMAHKAN ATAU DITAFSIRKAN — Dua strategi penerjemahan.",
+   "description": "Footage bab: Dua strategi penerjemahan. (Compile vs interpret). Narasi: Compiler menerjemahkan seluruh program sebelum dijalankan menjadi executable. Interpreter menjalankan dan menerjemahkan baris demi baris saat runtime. Sebagian ...",
+   "expectedFile": "footage/compiler-bahasa-mesin/bab-4.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Penerjemah resmi antara dua bahasa.",
+   "description": "Footage penutup jawaban: Compiler mengurai sumbermu, mengoptimalkannya, dan menulis instruksi mesin sekaligus. Setiap aplikasi yang dibuka adalah hasil terjemahan se...",
+   "expectedFile": "footage/compiler-bahasa-mesin/vonis.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — JIT mencampur keduanya.",
+   "description": "Footage sesudahnya: Kompilasi just-in-time menerjemahkan saat program berjalan dengan optimasi runtime. Batas compile vs interpret kini adalah spektrum, bukan t...",
+   "expectedFile": "footage/compiler-bahasa-mesin/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/compiler-bahasa-mesin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

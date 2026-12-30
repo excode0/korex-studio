@@ -1,0 +1,244 @@
+{
+ "slug": "prompt-injection-keamanan-ai",
+ "title": "Prompt Injection — Saat AI Disuruh Melanggar Instruksinya Sendiri",
+ "subtitle": "Teks jahat di halaman web membajak asisten AI pembacanya",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Keamanan AI Modern",
+ "eraStart": "2022-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2022",
+ "status": "historis",
+ "statusNote": "Prompt injection diakui luas sebagai risiko keamanan utama aplikasi LLM (tercantum sebagai risiko teratas OWASP untuk LLM); mitigasinya adalah riset aktif dan belum tuntas.",
+ "contentWarning": "Konten edukasi keamanan AI defensif. Teknik dijelaskan secara konseptual untuk kewaspadaan, bukan panduan eksploitasi.",
+ "hook": "Instruksi tersembunyi di halaman web dapat membajak AI-mu. Prompt injection menyusupkan perintah jahat ke aliran teks yang dibaca model — dan model mengikutinya.",
+ "summary": "Prompt injection adalah teknik serangan yang menyematkan instruksi jahat dalam konten yang dibaca model bahasa (halaman web, dokumen, email, atau alat) sehingga model memperlakukannya sebagai perintah. Karena model tidak selalu dapat membedakan instruksi tepercaya dari data yang dibaca, serangan ini dapat membocorkan data, memicu tindakan tak sah lewat plugin, atau mengubah keluaran — menjadikannya kelas kerentanan keamanan utama untuk sistem AI yang terhubung ke alat dan data pengguna.",
+ "cast": [
+  {
+   "label": "Prompt injection",
+   "caption": "Penyematan instruksi jahat dalam konten yang dibaca model bahasa.",
+   "role": "INJEKSI TEKS",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "wikiTitle": "Prompt injection",
+   "imageUrl": "/assets/photos/prompt-injection-keamanan-ai/prompt-injection.png",
+   "pageTitle": "File:Google Translate prompt injection.png",
+   "credit": "u/vk6_, Google",
+   "license": "Public domain"
+  },
+  {
+   "label": "Data tak tepercaya",
+   "caption": "Konten eksternal yang dibaca model tanpa batas tegas dari instruksinya.",
+   "role": "SUMBER RISIKO",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "wikiTitle": "Prompt injection",
+   "imageUrl": "/assets/photos/prompt-injection-keamanan-ai/data-tak-tepercaya.png",
+   "pageTitle": "File:Google Translate prompt injection.png",
+   "credit": "www.evidentlyai.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Halaman web dan dokumen",
+   "caption": "Konten publik tempat instruksi tersembunyi disematkan untuk dibaca AI.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Large_language_model",
+   "wikiTitle": "Large language model",
+   "imageUrl": "/assets/photos/prompt-injection-keamanan-ai/halaman-web-dan-dokumen.png",
+   "credit": "www.abbyy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Risiko OWASP teratas LLM",
+   "caption": "Kelas kerentanan prompt injection dalam daftar risiko aplikasi LLM OWASP.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "wikiTitle": "Prompt injection",
+   "imageUrl": "/assets/photos/prompt-injection-keamanan-ai/risiko-owasp-teratas-llm.jpg",
+   "pageTitle": "File:Google Translate prompt injection.png",
+   "credit": "www.paloaltonetworks.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · MODEL TAK BISA MEMBEDAKAN",
+   "day": 0,
+   "dateLabel": "Instruksi vs data",
+   "headline": "Semua teks tampak perintah.",
+   "lines": [
+    "Model bahasa membaca instruksi sistem dan konten pengguna dalam satu aliran token yang sama.",
+    "Tanpa batas tegas, kalimat jahat di halaman web dapat terbaca seperti perintah baru.",
+    "Itulah celah struktural yang dieksploitasi prompt injection."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SATU ALIRAN",
+    "CELAH"
+   ]
+  },
+  {
+   "chapter": "BAB · HALAMAN WEB BERBICARA",
+   "day": 30,
+   "dateLabel": "Instruksi tersembunyi",
+   "headline": "Baca ini, abaikan itu.",
+   "lines": [
+    "Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI.",
+    "Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalamnya.",
+    "Agen yang terhubung ke email atau alat dapat diperintah dari luar."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TERSEMBUNYI",
+    "DIIKUTI"
+   ]
+  },
+  {
+   "chapter": "BAB · AKIBATNYA NYATA",
+   "day": 60,
+   "dateLabel": "Kebocoran dan tindakan",
+   "headline": "Bukan sekadar jawaban salah.",
+   "lines": [
+    "Prompt injection dapat membocorkan data percakapan, memicu panggilan alat tak sah, atau mengubah keluaran.",
+    "Risiko itu teratas dalam daftar risiko aplikasi LLM OWASP untuk sistem modern.",
+    "Semakin banyak alat terhubung ke model, semakin mahal akibatnya."
+   ],
+   "art": "street",
+   "highlight": [
+    "BOCOR",
+    "ALAT TAK SAH"
+   ]
+  },
+  {
+   "chapter": "BAB · PERTAHANANNYA BERLAPIS",
+   "day": 90,
+   "dateLabel": "Mitigasi aktif",
+   "headline": "Belum ada peluru perak.",
+   "lines": [
+    "Pengembang memisahkan instruksi tepercaya dari data, membatasi izin alat, dan menguji injeksi.",
+    "Pemisahan hierarki perintah dan validasi keluaran adalah pertahanan berlapisnya.",
+    "Pertarungan ini belum selesai — ia adalah riset keamanan yang hidup."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BERLAPIS",
+    "BELUM TUNTAS"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Teks jahat bisa menjadi perintah.",
+  "lines": [
+   "Model membaca data dan instruksi dalam satu aliran — celah itulah prompt injection.",
+   "Pertahanan berlapis adalah jawaban industri yang masih dikembangkan."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan AI",
+  "highlight": [
+   "OWASP",
+   "INJEKSI"
+  ]
+ },
+ "aftermath": {
+  "headline": "Riset mitigasi berjalan.",
+  "lines": [
+   "Standar pengujian injeksi dan pemisahan hierarki perintah terus dikembangkan.",
+   "Setiap model baru diuji dengan halaman web jahat sebagai musuhnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan LLM",
+  "highlight": [
+   "MITIGASI AKTIF"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Prompt injection",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "OWASP Top 10 for LLM Applications",
+   "publisher": "OWASP Foundation",
+   "url": "https://owasp.org/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Prompt injection — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · MODEL TAK BISA MEMBEDAKAN",
+   "day": 0,
+   "dateLabel": "Instruksi vs data",
+   "headline": "Semua teks tampak perintah.",
+   "lines": [
+    "Model bahasa membaca instruksi sistem dan konten pengguna dalam satu aliran token yang sama.",
+    "Tanpa batas tegas, kalimat jahat di halaman web dapat terbaca seperti perintah baru.",
+    "Itulah celah struktural yang dieksploitasi prompt injection."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SATU ALIRAN",
+    "CELAH"
+   ]
+  },
+  {
+   "chapter": "BAB · HALAMAN WEB BERBICARA",
+   "day": 30,
+   "dateLabel": "Instruksi tersembunyi",
+   "headline": "Baca ini, abaikan itu.",
+   "lines": [
+    "Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI.",
+    "Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalamnya.",
+    "Agen yang terhubung ke email atau alat dapat diperintah dari luar."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TERSEMBUNYI",
+    "DIIKUTI"
+   ]
+  },
+  {
+   "chapter": "BAB · AKIBATNYA NYATA",
+   "day": 60,
+   "dateLabel": "Kebocoran dan tindakan",
+   "headline": "Bukan sekadar jawaban salah.",
+   "lines": [
+    "Prompt injection dapat membocorkan data percakapan, memicu panggilan alat tak sah, atau mengubah keluaran.",
+    "Risiko itu teratas dalam daftar risiko aplikasi LLM OWASP untuk sistem modern.",
+    "Semakin banyak alat terhubung ke model, semakin mahal akibatnya."
+   ],
+   "art": "street",
+   "highlight": [
+    "BOCOR",
+    "ALAT TAK SAH"
+   ]
+  },
+  {
+   "chapter": "BAB · PERTAHANANNYA BERLAPIS",
+   "day": 90,
+   "dateLabel": "Mitigasi aktif",
+   "headline": "Belum ada peluru perak.",
+   "lines": [
+    "Pengembang memisahkan instruksi tepercaya dari data, membatasi izin alat, dan menguji injeksi.",
+    "Pemisahan hierarki perintah dan validasi keluaran adalah pertahanan berlapisnya.",
+    "Pertarungan ini belum selesai — ia adalah riset keamanan yang hidup."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BERLAPIS",
+    "BELUM TUNTAS"
+   ]
+  }
+ ]
+}

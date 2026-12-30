@@ -1,0 +1,261 @@
+{
+ "slug": "drone-terbang-propeller",
+ "channel": "excode",
+ "title": "Drone — Terbang dengan Miring dan Imbang",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Drone tidak punya sayap dan tidak mengepak — ia miring untuk terbang. Keempat propellernya diperdagangkan kecepatannya: 2 depan diputar lebih cepat, 2 belakang dilambatkan, sementara komputer imbangnya membetulkan guncangan ribuan kali per ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Unmanned aerial vehicle",
+    "title": "File:Demonstration of Unmanned aerial vehicle during Makers Party 2013, Bangalore.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Demonstration_of_Unmanned_aerial_vehicle_during_Makers_Party_2013%2C_Bangalore.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MIRING ADALAH KEMUDI — Miring untuk maju.",
+   "dateLabel": "Pitch dan roll",
+   "brief": "Untuk bergerak maju, drone memiringkan badan ke depan. Komponen gaya angkat yang miring itu kini punya arah horizontal. Kemiringan kecil menentukan kecepatan dan arahnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Unmanned aerial vehicle",
+    "title": "File:IDF unmanned combat aerial vehicle during Operation Breaking Dawn.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/IDF_unmanned_combat_aerial_vehicle_during_Operation_Breaking_Dawn.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · EMPAT MOTOR BERDAGANG KECEPATAN — Cepat di satu sisi, lambat di lawannya.",
+   "dateLabel": "Diferensial thrust",
+   "brief": "Memutar lebih cepat motor depan dan melambatkan belakang membuat drone maju. Membedakan putaran diagonal mengendalikan yaw tanpa ekor vertikal. Seluruh manuvernya adalah pasar kecepatan empat motor.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Drone",
+    "title": "File:Armed Cobalt 110 G-VTOL Drone.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Armed_Cobalt_110_G-VTOL_Drone.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · IMU MENARI, PID MENJAWAB — Guncangan dibetulkan instan.",
+   "dateLabel": "Ribuan koreksi per detik",
+   "brief": "Giroskop dan akselerometer membaca kemiringan dan guncangan terus-menerus. Algoritma PID memerintahkan koreksi motor sebelum manusia sempat bereaksi. Drone yang terlihat diam sebenarnya sedang bertarung ribuan kali per detik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA SAYAP, TANPA EKOR — Komputer adalah stabilisatornya.",
+   "dateLabel": "Stabilitas aktif",
+   "brief": "Berbeda pesawat bersayap, multirotor secara alami tidak stabil di udara. Stabilitasnya murni aktif: tanpa komputer, ia langsung jungkir. Drone adalah software yang kebetulan punya propeller.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terbang dengan miring yang dihitung.",
+   "dateLabel": "Robotika Udara",
+   "brief": "Empat motor memperdagangkan kecepatan untuk miring, maju, dan berputar. Komputer imbanglah yang membuat miring menjadi terbang.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Drone",
+    "title": "File:Percepto Autonomous Drone Landing in Strong Winds.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Percepto_Autonomous_Drone_Landing_in_Strong_Winds.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pengiriman dan survei nyata.",
+   "dateLabel": "Drone Komersial",
+   "brief": "Drone kini mengantar paket kecil, memetakan lahan, dan memeriksa infrastruktur. Miring terhitung itu menjadi kendaraan kerja harian.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Quadcopter",
+   "caption": "Drone empat motor yang terbang dengan kemiringan dan diferensiasi thrust.",
+   "role": "4 MOTOR",
+   "wikiTitle": "Quadcopter",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quadcopter",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+   "pageTitle": "File:Quadcopter camera drone in flight.jpg",
+   "credit": "Josh Sorenson",
+   "license": "CC0",
+   "targetPath": "photos/quadcopter.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Quadcopter_camera_drone_in_flight.jpg?width=1400",
+   "existingFile": "photos/quadcopter.jpg",
+   "sizeBytes": 137280
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pengendali penerbangan PID",
+   "caption": "Komputer imbang yang membetulkan sikap drone ribuan kali per detik.",
+   "role": "PID",
+   "wikiTitle": "PID controller",
+   "sourceUrl": "https://microcontrollerslab.com/pid-controller-implementation-using-arduino/",
+   "imageUrl": "https://microcontrollerslab.com/wp-content/uploads/2019/02/2-PID-controller-Arduino.png",
+   "pageTitle": "PID controller implementation using Arduino",
+   "credit": "microcontrollerslab.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengendali-penerbangan-pid.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Pid-feedback-nct-int-correct.png?width=1400",
+   "existingFile": "photos/pengendali-penerbangan-pid.png",
+   "sizeBytes": 47624,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengendali-penerbangan-pid.png",
+   "searchQuery": "PID controller controller"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Udara dekat tanah",
+   "caption": "Ruang operasi multirotor untuk fotografi, survei, dan hobi.",
+   "role": null,
+   "wikiTitle": "Unmanned aerial vehicle",
+   "sourceUrl": "https://br.pinterest.com/pin/ground-control-system-for-unmanned-vehicles--386676318002988601/",
+   "imageUrl": "https://i.pinimg.com/736x/26/75/aa/2675aa308138cf52b91dd24d1e5b272b.jpg",
+   "pageTitle": "Terminated! Unmanned aerial vehicle, Control system, Unmanned aerial",
+   "credit": "br.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/udara-dekat-tanah.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/MQ-9_Reaper_UAV_(cropped).jpg?width=1400",
+   "existingFile": "photos/udara-dekat-tanah.jpg",
+   "sizeBytes": 302380,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/udara-dekat-tanah.jpg",
+   "searchQuery": "Unmanned aerial vehicle controller"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Loop PID sikap",
+   "caption": "Koreksi proporsional-integral-derivatif yang menjaga drone tetap imbang.",
+   "role": null,
+   "wikiTitle": "PID controller",
+   "sourceUrl": "https://en.wikipedia.org/wiki/PID_controller",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Pid-feedback-nct-int-correct.png",
+   "pageTitle": "File:Pid-feedback-nct-int-correct.png",
+   "credit": "SilverStar at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/loop-pid-sikap.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Pid-feedback-nct-int-correct.png?width=1400",
+   "existingFile": "photos/loop-pid-sikap.png",
+   "sizeBytes": 47624
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

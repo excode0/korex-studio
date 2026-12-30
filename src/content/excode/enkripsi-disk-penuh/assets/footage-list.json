@@ -1,0 +1,223 @@
+{
+ "slug": "enkripsi-disk-penuh",
+ "channel": "excode",
+ "title": "Enkripsi Disk Penuh — Seluruh Ponsel Terkunci Sekali Masuk",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Seluruh ponselmu terkunci sekali. Enkripsi disk penuh mengkodekan semua data perangkat di balik satu kata sandi masukmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · CHIP DICURI, DATA BISU — Tanpa sandi tak terbaca.",
+   "dateLabel": "Pencurian perangkat",
+   "brief": "Laptop yang dicuri beserta seluruh penyimpanannya sama sekali tidak berguna bagi pencurinya bila terkunci penuh. Data mentah yang diambil langsung dari chip penyimpanan hanyalah ciphertext acak tanpa kata sandi pemiliknya. Enkripsi disk pen",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SEMUA BIT TERKUNCI — Termasuk ruang kosong.",
+   "dateLabel": "Seluruh penyimpanan",
+   "brief": "Enkripsi disk penuh mengkodekan sistem, aplikasi, dokumen, dan ruang kosong penyimpanan sekaligus tanpa kecuali. Tidak ada satu berkas pun yang tertinggal terbuka di sudut chip penyimpanan perangkat pengguna. Ruang kosong ikut terenkripsi m",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TRANSPARAN SAAT TERBUKA — Pengguna tak merasakan.",
+   "dateLabel": "Dekripsi memori",
+   "brief": "Setelah pemilik membuka perangkat dengan kata sandinya, sistem mendekripsi data secara transparan di memori saja. Pengguna bekerja seperti biasa tanpa pernah menyadari lapisan enkripsi di bawah seluruh aktivitasnya. Transparansi itulah yang",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HILANG KUNCI HILANG SEMUA — Sandi jangan lupa.",
+   "dateLabel": "Risiko pemulihan",
+   "brief": "Kunci pemulihan yang hilang berarti seluruh penyimpanan yang terenkripsi hilang permanen bagi pemiliknya sendiri. Tidak ada jalan belakang universal yang dapat membuka disk terenkripsi tanpa kata sandi pemiliknya yang sah. Cadangan kunci pe",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu sandi mengunci seluruh perangkat.",
+   "dateLabel": "Keamanan perangkat",
+   "brief": "Enkripsi disk penuh mengkodekan semua bit penyimpanan termasuk ruang kosong sekalipun. Tanpa kata sandi pemilik, chip curian hanyalah ciphertext bisu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dekripsi transparan, proteksi total.",
+   "dateLabel": "FileVault BitLocker",
+   "brief": "Pengguna merasakan kecepatan biasa sementara seluruh disk tetap terkunci rapat. Kunci yang hilang tak dapat ditolong siapa pun di dunia ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kunci enkripsi disk",
+   "caption": "Kunci kriptografis turunan kata sandi yang membuka seluruh penyimpanan terenkripsi perangkat pemiliknya.",
+   "role": "SATU KUNCI SEMUA",
+   "wikiTitle": "Full-disk encryption",
+   "sourceUrl": "https://www.trentonsystems.com/en-us/resource-hub/blog/full-disk-encryption",
+   "imageUrl": "https://www.trentonsystems.com/hs-fs/hubfs/Full%20Disk%20Encryption%20.jpeg?width=2800&name=Full%20Disk%20Encryption%20.jpeg",
+   "pageTitle": "What is Full-Disk Encryption (FDE)?",
+   "credit": "www.trentonsystems.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kunci-enkripsi-disk",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kunci-enkripsi-disk.jpg",
+   "searchQuery": "Full-disk encryption encryption"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip penyimpanan terenkripsi",
+   "caption": "Media penyimpanan yang seluruh isinya tercampur ciphertext tanpa kata sandi pemilik perangkatnya.",
+   "role": "TAK TERBACA",
+   "wikiTitle": "Storage encryption",
+   "sourceUrl": "https://stonefly.com/blog/data-encryption-essential-for-data-storage/",
+   "imageUrl": "https://stonefly.com/wp-content/uploads/2018/09/Asymmetric-encryption.png",
+   "pageTitle": "Data Encryption Essential For Data Storage StoneFly",
+   "credit": "stonefly.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chip-penyimpanan-terenkripsi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chip-penyimpanan-terenkripsi.png",
+   "searchQuery": "Storage encryption encryption"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laptop dan ponsel pengguna",
+   "caption": "Perangkat harian yang seluruh penyimpanannya terkunci di balik kata sandi masuk pemiliknya.",
+   "role": null,
+   "wikiTitle": "Personal devices",
+   "sourceUrl": "https://www.newsoftwares.net/blog/securing-personal-data-the-need-for-encryption-on-personal-devices/",
+   "imageUrl": "https://www.newsoftwares.net/blog/wp-content/uploads/2023/11/Encryption-Tools-and-Software-1024x555.png",
+   "pageTitle": "Securing Personal Data: The Need For Encryption On Personal Devices - Newsoftwares.net Blog",
+   "credit": "www.newsoftwares.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laptop-dan-ponsel-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laptop-dan-ponsel-pengguna.png",
+   "searchQuery": "Personal devices encryption"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "FileVault dan BitLocker",
+   "caption": "Dua implementasi enkripsi disk penuh bawaan macOS dan Windows untuk perangkat penggunanya.",
+   "role": null,
+   "wikiTitle": "FileVault BitLocker",
+   "sourceUrl": "https://eclecticlight.co/2025/01/10/filevault-and-volume-encryption-explained/?like_comment=103010&_wpnonce=1a357a43ad",
+   "imageUrl": "https://eclecticlight.co/wp-content/uploads/2024/03/filevaultpasswords1.jpg",
+   "pageTitle": "FileVault and volume encryption explained - The Eclectic Light Company",
+   "credit": "eclecticlight.co",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/filevault-dan-bitlocker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/filevault-dan-bitlocker.jpg",
+   "searchQuery": "FileVault BitLocker encryption"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

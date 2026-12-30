@@ -1,0 +1,79 @@
+{
+ "slug": "eskalator-anak-tangga",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Eskalator adalah tangga yang berjalan sendiri. Pijakan logamnya mendatar di bawah lalu terlipat menjadi tangga sempurna ...\"",
+   "expectedFile": "footage/eskalator-anak-tangga/prolog.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LANTAI JADI TANGGA — Pijakan terangkat.",
+   "description": "Footage bab: Pijakan terangkat. (Permukaan atas). Narasi: Di permukaan atas eskalator pijakan logamnya terangkat satu per satu membentuk anak tangga sejati yang dapat diinjak. Anak tangga yang terbentuk dinamis itu ber...",
+   "expectedFile": "footage/eskalator-anak-tangga/bab-1.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RANTAI MENARIK SEMUA PIJAKAN — Lingkaran tanpa putus. berputar.",
+   "description": "Footage bab: Lingkaran tanpa putus. berputar. (Sproket raksasa ujung). Narasi: Seluruh pijakan logam eskalator saling terhubung pada satu rantai baja raksasa yang berputar tanpa putus mengelilinginya. Rantai itu berputar mengelilingi sprok...",
+   "expectedFile": "footage/eskalator-anak-tangga/bab-2.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · REL MELENGKUNG MEMAKSA BENTUK — Datar jadi tangga lagi.",
+   "description": "Footage bab: Datar jadi tangga lagi. (Pemandu internal). Narasi: Rel pemandu lengkung di dalam badan eskalator memaksa rol pijakan mengikuti jalur melengkung yang telah dirancangnya. Di jalur lengkung atas pijakan terangkat t...",
+   "expectedFile": "footage/eskalator-anak-tangga/bab-3.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENUMPANG BERDIRI DIAM — Tanpa melangkah sama sekali.",
+   "description": "Footage bab: Tanpa melangkah sama sekali. (Dibawa naik otomatis). Narasi: Penumpang hanya perlu berdiri diam pada anak tangga yang terbentuk dan eskalator membawanya naik antarlantai. Tidak ada langkah naik tangga yang perlu dilakukan...",
+   "expectedFile": "footage/eskalator-anak-tangga/bab-4.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tangga yang menulis dirinya sendiri.",
+   "description": "Footage penutup jawaban: Rantai raksasa menarik pijakan yang dilengkungkan rel pemandu menjadi tangga sejati di permukaan atasnya. Penumpang berdiri diam dibawa anta...",
+   "expectedFile": "footage/eskalator-anak-tangga/vonis.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Anak tangga yang lahir dari lantai datar.",
+   "description": "Footage sesudahnya: Setiap pijakan eskalator lahir mendatar lalu terlipat menjadi tangga sempurna untuk diinjak. Rel lengkungnya adalah penulis bentuk tangga ya...",
+   "expectedFile": "footage/eskalator-anak-tangga/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/eskalator-anak-tangga/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

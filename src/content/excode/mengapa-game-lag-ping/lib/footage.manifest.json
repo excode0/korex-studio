@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-game-lag-ping",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"10 milidetik terasa. 100 milidetik merusak gim kompetitifmu. Lag bukan soal grafik jelek — ia soal berapa lama paketmu b...\"",
+   "expectedFile": "footage/mengapa-game-lag-ping/prolog.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PAKETMU BEPERGIAN — Waktu adalah jarak.",
+   "description": "Footage bab: Waktu adalah jarak. (Pulang-pergi ke server). Narasi: Setiap gerakan karaktermu dikirim sebagai paket ke server gim di kejauhan. Server menghitungnya lalu membalas keadaan dunia terbaru kepadamu. Seluruh perjalanan...",
+   "expectedFile": "footage/mengapa-game-lag-ping/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 30 BAGUS, 100 RUSAK — Genre kompetitif sensitif.",
+   "description": "Footage bab: Genre kompetitif sensitif. (Ambang terasa). Narasi: Ping di bawah sekitar 20 sampai 30 milidetik umumnya terasa responsif dan tajam. Di atas 100 milidetik tembakan dan gerakanmu terasa tertinggal dari lawan. Sepe...",
+   "expectedFile": "footage/mengapa-game-lag-ping/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JITTER MENIPU RITME — Tak stabil lebih buruk dari lambat.",
+   "description": "Footage bab: Tak stabil lebih buruk dari lambat. (Variasi latensi). Narasi: Jitter adalah naik-turunnya latensi dari paket ke paket. Ping rata-rata rendah pun terasa patah-patah bila jitternya liar. Kestabilan sering lebih berarti darip...",
+   "expectedFile": "footage/mengapa-game-lag-ping/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WI-FI PENUH ANTREAN — Packet loss di udara.",
+   "description": "Footage bab: Packet loss di udara. (Router rumah). Narasi: Router WiFi yang padat dan jauh menambah antrean paket sebelum ke ISP. Kabel ethernet menghilangkan satu lapisan tabrakan nirkabel itu. Sebagian lag rumahan ada...",
+   "expectedFile": "footage/mengapa-game-lag-ping/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lag adalah jarak yang diukur waktu.",
+   "description": "Footage penutup jawaban: Ping pulang-pergi menentukan respons gim, bukan ketajaman grafiknya. 10 ms terasa, 100 ms menghancurkan — paketmu butuh jalan yang pendek da...",
+   "expectedFile": "footage/mengapa-game-lag-ping/vonis.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Server tepi mempersingkat jalan.",
+   "description": "Footage sesudahnya: Penyedia gim menaruh server lebih dekat ke pemain untuk memotong milidetik. Geografi kembali menjadi faktor performa, seperti CDN....",
+   "expectedFile": "footage/mengapa-game-lag-ping/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mengapa-game-lag-ping/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

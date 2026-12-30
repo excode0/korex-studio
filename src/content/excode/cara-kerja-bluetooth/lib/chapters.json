@@ -1,0 +1,101 @@
+{
+ "slug": "cara-kerja-bluetooth",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Headphone tanpa kabel terhubung. Bluetooth menemukan tetangganya lalu berpasangan untuk bertukar suara dan data jarak dekat.",
+ "hookHeadline": "Headphone tanpa kabel terhubung",
+ "statusNote": "Penjelasan Bluetooth klasik dan BLE umum; profil dan versi bervariasi antar produk.",
+ "summary": "Bluetooth beroperasi pada pita bebas 2,4 GHz dengan teknik lompatan frekuensi cepat yang membagi spektrum menjadi banyak kanal kecil agar tahan interferensi. Dua perangkat pertama saling menemukan melalui siaran penemuan, lalu melakukan penyesuaian (pairing) yang menegosiasikan kunci enkripsi bersama sebelum profil seperti audio stereo A2DP atau kontrol media dibuka. Bluetooth Low Energy memakai siaran singkat hemat daya untuk sensor dan beacon yang bertahan bertahun-tahun pada satu baterai koin.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · MENCARI TETANGGA RADIO",
+   "dateLabel": "Penemuan perangkat",
+   "headline": "Siapa di dekatku?",
+   "art": "archive",
+   "highlight": [
+    "SIARAN PENEMUAN",
+    "DAFTAR NAMA"
+   ],
+   "lines": [
+    "Perangkat yang siap dipasangkan menyiarkan sinyal penemuan berkala pada kanal-kanal pita 2,4 GHz.",
+    "Perangkat lain yang mendengar siaran itu menampilkan namanya dalam daftar pasangan tersedia.",
+    "Tahap penemuan inilah yang membuat headphone tetangga muncul di daftar ponselmu."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · BERPASANGAN SEKALI",
+   "dateLabel": "Negosiasi kunci",
+   "headline": "Bertukar rahasia sesi.",
+   "art": "evidence",
+   "highlight": [
+    "KUNCI BERSAMA",
+    "NEGOSIASI AMAN"
+   ],
+   "lines": [
+    "Saat pengguna memilih perangkat, keduanya melakukan penyesuaian kriptografis untuk menegosiasikan kunci bersama.",
+    "Kunci sesi itu kemudian mengenkripsi seluruh percakapan radio mereka sesudahnya.",
+    "Pasangan yang sudah dikenal dapat menyambung otomatis tanpa negosiasi ulang penuh."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · LOMPAT KANAL TERUS",
+   "dateLabel": "Frekuensi adaptif",
+   "headline": "Hindari hingar bising.",
+   "art": "evidence",
+   "highlight": [
+    "79 KANAL",
+    "1600 LOMPAT/DTK"
+   ],
+   "lines": [
+    "Bluetooth klasik melompat antar 79 kanal kecil sebanyak 1600 kali setiap detik saat terhubung.",
+    "Lompatan cepat itu membuat koneksi tahan terhadap interferensi perangkat lain di pita yang sama.",
+    "Udara 2,4 GHz yang sesak pun tetap dilalui dengan tabrakan seminimal mungkin."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · BLE UNTUK YANG HEMAT",
+   "dateLabel": "Low Energy",
+   "headline": "Baterai koin bertahun-tahun.",
+   "art": "archive",
+   "highlight": [
+    "BLE HEMAT",
+    "BERTAHUN BATERAI"
+   ],
+   "lines": [
+    "Bluetooth Low Energy mengirim siaran singkat lalu tidur untuk sensor, beacon, dan pelacak kecil.",
+    "Hemat dayanya membuat satu baterai koin bertahan bertahun-tahun pada perangkat mungil itu.",
+    "Dua wajah bluetooth inilah yang mengisi era nirkabel jarak dekat hingga kini."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Menemukan, berpasangan, lalu bicara.",
+  "lines": [
+   "Penemuan radio membuka jalan bagi negosiasi kunci sesi yang aman.",
+   "Klasik untuk audio, BLE untuk sensor hemat tahunan."
+  ],
+  "art": "archive",
+  "dateLabel": "Jaringan personal",
+  "highlight": [
+   "BLUETOOTH"
+  ]
+ },
+ "aftermath": {
+  "headline": "Udara 2,4 GHz adalah jalan pintas.",
+  "lines": [
+   "Lompatan kanal cepat menjaga percakapan jarak dekat tetap bersih.",
+   "Headphone dan sensor berbagi pita yang sama setiap hari."
+  ],
+  "art": "archive",
+  "dateLabel": "Area pribadi",
+  "highlight": [
+   "2,4 GHZ"
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "slug": "edge-computing",
+ "title": "Edge Computing — Komputer di Dekat Penggunamu",
+ "subtitle": "Fungsi aplikasi dijalankan di server tepi yang dekat pengguna, bukan satu pusat data jauh di benua lain",
+ "subGenre": "infrastruktur",
+ "channel": "excode",
+ "region": "Awan global",
+ "yearLabel": "Arsitektur modern",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan arsitektur edge modern; batas dengan CDN bersifat praktis dan sering tumpang tindih pada penyedia yang sama.",
+ "contentWarning": "Pembahasan infrastruktur awan; contoh latensi bersifat ilustratif umum.",
+ "hook": "Komputer di dekatmu bekerja. Edge computing memindahkan sebagian kerja aplikasi ke server yang dekat dengan penggunamu di mana pun.",
+ "summary": "Edge computing menjalankan kode dan data sedekat mungkin dengan pengguna akhir, pada jaringan tepi (edge) ratusan titik di seluruh dunia, alih-alih memusatkannya di satu pusat data jauh. Fungsi tepi seperti personalisasi halaman, autentikasi cepat, dan pemrosesan API ringan berjalan di server terdekat sehingga latensinya turun drastis dibanding perjalanan ke benua lain. Beda dengan CDN yang meng-cache konten statis, edge mengeksekusi kode dinamis sesuai permintaan setiap pengguna.",
+ "cast": [
+  {
+   "label": "Server tepi global",
+   "caption": "Jaringan ratusan titik komputasi di kota-kota dunia yang menjalankan fungsi dekat pengguna.",
+   "role": "RATUSAN TITIK",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Edge_computing",
+   "wikiTitle": "Edge computing",
+   "imageUrl": "/assets/photos/edge-computing/server-tepi-global.png",
+   "credit": "zilliz.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Pusat data terpusat",
+   "caption": "Model lama yang menjalankan semua kode di segelintir lokasi jauh dari pengguna kebanyakan.",
+   "role": "MODEL LAMA",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Data_center",
+   "wikiTitle": "Data center",
+   "imageUrl": "/assets/photos/edge-computing/pusat-data-terpusat.png",
+   "credit": "www.cantech.in",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Kota-kota pengguna",
+   "caption": "Tempat server tepi terdekat melayani permintaan dalam hitungan milidetik perjalanan.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Global_cities",
+   "wikiTitle": "Global cities",
+   "imageUrl": "/assets/photos/edge-computing/kota-kota-pengguna.png",
+   "pageTitle": "File:Global cities.png",
+   "credit": "23prootie",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Fungsi tepi tanpa server",
+   "caption": "Kode kecil yang di-deploy ke jaringan tepi dan berjalan sesuai permintaan pengguna.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Serverless_edge_functions",
+   "wikiTitle": "Serverless edge functions",
+   "imageUrl": "/assets/photos/edge-computing/fungsi-tepi-tanpa-server.png",
+   "credit": "www.tenupsoft.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · JAUH ITU LAMBAT",
+   "day": 0,
+   "dateLabel": "Masalah jarak",
+   "headline": "Cahaya pun butuh waktu.",
+   "lines": [
+    "Permintaan ke pusat data di benua lain menempuh perjalanan bolak-balik yang memakan waktu terasa.",
+    "Untuk aplikasi interaktif, jeda jarak itu berubah menjadi halaman yang lambat merespons.",
+    "Edge computing lahir dari fisika sederhana: lebih dekat berarti lebih cepat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "JARAK MAKAN WAKTU",
+    "LATENSI"
+   ]
+  },
+  {
+   "chapter": "BAB · RATUSAN TITIK TEpi",
+   "day": 30,
+   "dateLabel": "Jaringan global",
+   "headline": "Dekat hampir di mana saja.",
+   "lines": [
+    "Penyedia awan kini menjalankan fungsi di ratusan kota di seluruh dunia sekaligus.",
+    "Permintaan pengguna dirutekan otomatis ke titik tepi terdekat yang tersedia.",
+    "Kode yang sama dapat berjalan di semua titik tanpa memikirkan lokasi pusat."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "RATUSAN KOTA",
+    "RUTE TERDEKAT"
+   ]
+  },
+  {
+   "chapter": "BAB · BEDA DENGAN CDN",
+   "day": 60,
+   "dateLabel": "Eksekusi vs cache",
+   "headline": "Dinamis, bukan sekadar salinan.",
+   "lines": [
+    "CDN menyimpan salinan konten statis agar gambar dan video cepat tiba dari tepi.",
+    "Edge mengeksekusi kode dinamis per pengguna: personalisasi, autentikasi, dan logika API ringan.",
+    "Batas keduanya kabur pada penyedia modern, tetapi ide dasarnya berbeda."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CDN CACHE",
+    "EDGE EKSEKUSI"
+   ]
+  },
+  {
+   "chapter": "BAB · RINGAN DI TEPI, BERAT DI PUSAT",
+   "day": 90,
+   "dateLabel": "Pembagian kerja",
+   "headline": "Arsitektur hibrida.",
+   "lines": [
+    "Tugas ringan dan sensitif latensi tinggal di tepi dekat pengguna.",
+    "Basis data besar dan komputasi berat tetap berada di pusat data utama.",
+    "Kombinasi keduanya adalah pola dominan layanan web modern hingga 2026."
+   ],
+   "art": "archive",
+   "highlight": [
+    "RINGAN KE TEPI",
+    "BERAT KE PUSAT"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Dekat adalah fitur arsitektur.",
+  "lines": [
+   "Edge memindahkan kode ke arah pengguna, bukan menunggu pengguna datang.",
+   "CDN meng-cache benda mati; edge menjalankan logika hidup."
+  ],
+  "art": "archive",
+  "dateLabel": "Awan modern",
+  "highlight": [
+   "EDGE",
+   "CDN"
+  ]
+ },
+ "aftermath": {
+  "headline": "Pusatnya kini di mana-mana.",
+  "lines": [
+   "Ratusan titik tepi membuat jawaban terasa lokal di setiap kota.",
+   "Fisika cahaya tetap menjadi batas akhir kecepatan."
+  ],
+  "art": "archive",
+  "dateLabel": "Internet global",
+  "highlight": [
+   "TERSERBAR"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Edge computing",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Edge_computing",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Content delivery network",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Cloudflare Workers docs",
+   "publisher": "Cloudflare",
+   "url": "https://developers.cloudflare.com/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · JAUH ITU LAMBAT",
+   "day": 0,
+   "dateLabel": "Masalah jarak",
+   "headline": "Cahaya pun butuh waktu.",
+   "lines": [
+    "Permintaan ke pusat data di benua lain menempuh perjalanan bolak-balik yang memakan waktu terasa.",
+    "Untuk aplikasi interaktif, jeda jarak itu berubah menjadi halaman yang lambat merespons.",
+    "Edge computing lahir dari fisika sederhana: lebih dekat berarti lebih cepat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "JARAK MAKAN WAKTU",
+    "LATENSI"
+   ]
+  },
+  {
+   "chapter": "BAB · RATUSAN TITIK TEpi",
+   "day": 30,
+   "dateLabel": "Jaringan global",
+   "headline": "Dekat hampir di mana saja.",
+   "lines": [
+    "Penyedia awan kini menjalankan fungsi di ratusan kota di seluruh dunia sekaligus.",
+    "Permintaan pengguna dirutekan otomatis ke titik tepi terdekat yang tersedia.",
+    "Kode yang sama dapat berjalan di semua titik tanpa memikirkan lokasi pusat."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "RATUSAN KOTA",
+    "RUTE TERDEKAT"
+   ]
+  },
+  {
+   "chapter": "BAB · BEDA DENGAN CDN",
+   "day": 60,
+   "dateLabel": "Eksekusi vs cache",
+   "headline": "Dinamis, bukan sekadar salinan.",
+   "lines": [
+    "CDN menyimpan salinan konten statis agar gambar dan video cepat tiba dari tepi.",
+    "Edge mengeksekusi kode dinamis per pengguna: personalisasi, autentikasi, dan logika API ringan.",
+    "Batas keduanya kabur pada penyedia modern, tetapi ide dasarnya berbeda."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CDN CACHE",
+    "EDGE EKSEKUSI"
+   ]
+  },
+  {
+   "chapter": "BAB · RINGAN DI TEPI, BERAT DI PUSAT",
+   "day": 90,
+   "dateLabel": "Pembagian kerja",
+   "headline": "Arsitektur hibrida.",
+   "lines": [
+    "Tugas ringan dan sensitif latensi tinggal di tepi dekat pengguna.",
+    "Basis data besar dan komputasi berat tetap berada di pusat data utama.",
+    "Kombinasi keduanya adalah pola dominan layanan web modern hingga 2026."
+   ],
+   "art": "archive",
+   "highlight": [
+    "RINGAN KE TEPI",
+    "BERAT KE PUSAT"
+   ]
+  }
+ ]
+}

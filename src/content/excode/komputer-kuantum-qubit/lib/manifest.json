@@ -1,0 +1,242 @@
+{
+ "slug": "komputer-kuantum-qubit",
+ "title": "Komputer Kuantum — Qubit yang Berada di Mana-mana Sekaligus",
+ "subtitle": "Superposisi dan keterikatan bukan sihir paralel instan",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Komputasi Kuantum",
+ "eraStart": "1981-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1981",
+ "status": "historis",
+ "statusNote": "Prinsip superposisi, entanglement, dan pengukuran adalah mekanika kuantum standar; keunggulan praktis terbukti baru untuk masalah spesifik tertentu.",
+ "contentWarning": "Konten edukasi komputasi kuantum. Qubit dijelaskan sebagai sistem probabilistik terkontrol, bukan sihir paralel.",
+ "hook": "Qubit bisa berada di antara 0 dan 1 sekaligus — bukan nol, bukan satu. Dengan 50 qubit yang terikat, ruang keadaannya mencapai lebih dari 1 kuadriliun kemungkinan. Tapi komputer kuantum bukan mencoba semua jawaban sekaligus. Lalu bagaimana ia menemukan jawaban benar?",
+ "summary": "Komputer kuantum memanipulasi qubit yang dapat berada dalam superposisi keadaan basis serta terkait (entangled) satu sama lain, memungkinkan ruang keadaan bersama yang tumbuh eksponensial dengan jumlah qubit. Gate kuantum memutar keadaan ini dan interferensi membuat amplitudo jawaban salah saling meniadakan dalam algoritma tertentu (mis. algoritma Shor untuk faktorisasi dan Grover untuk pencarian), bukan mencoba semua jawaban dan membaca semuanya — pengukuran selalu runtuh menjadi satu hasil klasik.",
+ "cast": [
+  {
+   "label": "Qubit",
+   "caption": "Unit informasi kuantum yang dapat berada dalam superposisi 0 dan 1.",
+   "role": "SUPERPOSISI",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Qubit",
+   "wikiTitle": "Qubit",
+   "imageUrl": "/assets/photos/komputer-kuantum-qubit/qubit.jpg",
+   "credit": "www.forbes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Algoritma Shor 1994",
+   "caption": "Algoritma kuantum untuk faktorisasi bilangan besar secara efisien.",
+   "role": "1994",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+   "wikiTitle": "Shor's algorithm",
+   "imageUrl": "/assets/photos/komputer-kuantum-qubit/algoritma-shor-1994.png",
+   "credit": "courses.physics.illinois.edu",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Kriostat laboratorium",
+   "caption": "Tempat qubit superkonduktor didinginkan mendekati nol mutlak.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quantum_computing",
+   "wikiTitle": "Quantum computing",
+   "imageUrl": "/assets/photos/komputer-kuantum-qubit/kriostat-laboratorium.jpg",
+   "credit": "rachelanderse.medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Interferensi amplitudo",
+   "caption": "Mekanisme pembatalan jawaban salah dalam algoritma kuantum.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quantum_computing",
+   "wikiTitle": "Quantum computing",
+   "imageUrl": "/assets/photos/komputer-kuantum-qubit/interferensi-amplitudo.jpg",
+   "pageTitle": "File:IBM Quantum Computer Demo at ITUWTSA 2024, Delhi 2.jpg",
+   "credit": "Dev Jadiya",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · BUKAN NOL ATAU SATU",
+   "day": 0,
+   "dateLabel": "Superposisi qubit",
+   "headline": "Campuran keduanya sekaligus.",
+   "lines": [
+    "Bit klasik selalu tepat 0 atau 1 dalam satu waktu.",
+    "Qubit dapat berada dalam campuran terukur keduanya — superposisi.",
+    "Satu qubit membawa kemungkinan, bukan kepastian."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SUPERPOSISI",
+    "0 DAN 1"
+   ]
+  },
+  {
+   "chapter": "BAB · TERIKAT MENJADI SATU SISTEM",
+   "day": 30,
+   "dateLabel": "Entanglement",
+   "headline": "Korelasi lebih dari sekadar kebetulan.",
+   "lines": [
+    "Qubit-qubit yang terikat tidak dapat dideskripsikan sendiri-sendiri.",
+    "Keadaan bersamanya tumbuh eksponensial seiring jumlah qubit.",
+    "Keterikatan itulah bahan bakar ruang hitung kuantum."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENTANGLEMENT",
+    "EKSPONENSIAL"
+   ]
+  },
+  {
+   "chapter": "BAB · INTERFERENSI, BUKAN SULAP",
+   "day": 60,
+   "dateLabel": "Batalkan yang salah",
+   "headline": "Kuatkan yang benar.",
+   "lines": [
+    "Gate kuantum memutar amplitudo keadaan sehingga jawaban salah saling meniadakan.",
+    "Algoritma Shor (1994) memanfaatkannya untuk memfaktorkan bilangan besar.",
+    "Komputer kuantum bukan mencoba semuanya — ia mengatur interferensinya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "INTERFERENSI",
+    "SHOR 1994"
+   ]
+  },
+  {
+   "chapter": "BAB · PENGUKURAN SELALU RUNTUH",
+   "day": 90,
+   "dateLabel": "Satu hasil klasik",
+   "headline": "Kemungkinan menjadi kepastian.",
+   "lines": [
+    "Saat diukur, superposisi runtuh menjadi satu hasil 0 atau 1 yang probabilistik.",
+    "Karena itu algoritma kuantum diulang untuk memperkuat jawaban benar.",
+    "Sihirnya bukan membaca semua jawaban — melainkan mengarahkan probabilitasnya."
+   ],
+   "art": "street",
+   "highlight": [
+    "RUNTUH",
+    "PROBABILISTIK"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Kemungkinan yang dikendalikan, bukan dicoba semua.",
+  "lines": [
+   "Qubit dalam superposisi dan terikat, diatur interferensi, dibaca sebagai satu hasil probabilistik.",
+   "Komputer kuantum adalah mesin probabilitas yang sangat terkontrol."
+  ],
+  "art": "archive",
+  "dateLabel": "Komputasi Kuantum",
+  "highlight": [
+   "QUBIT",
+   "EKSPONENSIAL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Skala masih rapuh.",
+  "lines": [
+   "Qubit rentan derau dan decoherence sehingga koreksi kesalahan kuantum menjadi tantangan utama.",
+   "Raksasa probabilitas itu masih perlu pendinginan ekstrem untuk stabil."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi Kuantum",
+  "highlight": [
+   "DEKOHERENSI"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Quantum computing",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Qubit",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Qubit",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Shor's algorithm",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Shor's_algorithm",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · BUKAN NOL ATAU SATU",
+   "day": 0,
+   "dateLabel": "Superposisi qubit",
+   "headline": "Campuran keduanya sekaligus.",
+   "lines": [
+    "Bit klasik selalu tepat 0 atau 1 dalam satu waktu.",
+    "Qubit dapat berada dalam campuran terukur keduanya — superposisi.",
+    "Satu qubit membawa kemungkinan, bukan kepastian."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SUPERPOSISI",
+    "0 DAN 1"
+   ]
+  },
+  {
+   "chapter": "BAB · TERIKAT MENJADI SATU SISTEM",
+   "day": 30,
+   "dateLabel": "Entanglement",
+   "headline": "Korelasi lebih dari sekadar kebetulan.",
+   "lines": [
+    "Qubit-qubit yang terikat tidak dapat dideskripsikan sendiri-sendiri.",
+    "Keadaan bersamanya tumbuh eksponensial seiring jumlah qubit.",
+    "Keterikatan itulah bahan bakar ruang hitung kuantum."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENTANGLEMENT",
+    "EKSPONENSIAL"
+   ]
+  },
+  {
+   "chapter": "BAB · INTERFERENSI, BUKAN SULAP",
+   "day": 60,
+   "dateLabel": "Batalkan yang salah",
+   "headline": "Kuatkan yang benar.",
+   "lines": [
+    "Gate kuantum memutar amplitudo keadaan sehingga jawaban salah saling meniadakan.",
+    "Algoritma Shor (1994) memanfaatkannya untuk memfaktorkan bilangan besar.",
+    "Komputer kuantum bukan mencoba semuanya — ia mengatur interferensinya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "INTERFERENSI",
+    "SHOR 1994"
+   ]
+  },
+  {
+   "chapter": "BAB · PENGUKURAN SELALU RUNTUH",
+   "day": 90,
+   "dateLabel": "Satu hasil klasik",
+   "headline": "Kemungkinan menjadi kepastian.",
+   "lines": [
+    "Saat diukur, superposisi runtuh menjadi satu hasil 0 atau 1 yang probabilistik.",
+    "Karena itu algoritma kuantum diulang untuk memperkuat jawaban benar.",
+    "Sihirnya bukan membaca semua jawaban — melainkan mengarahkan probabilitasnya."
+   ],
+   "art": "street",
+   "highlight": [
+    "RUNTUH",
+    "PROBABILISTIK"
+   ]
+  }
+ ]
+}

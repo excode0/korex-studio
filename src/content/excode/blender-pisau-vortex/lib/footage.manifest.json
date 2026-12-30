@@ -1,0 +1,79 @@
+{
+ "slug": "blender-pisau-vortex",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pusar vortex mencincang es batumu. Pisau blender menciptakan pusaran cairan yang menarik bahan ke mata pisaunya berputar...\"",
+   "expectedFile": "footage/blender-pisau-vortex/prolog.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PISAU BERPUTAR BELASAN RIBU — RPM sangat tinggi.",
+   "description": "Footage bab: RPM sangat tinggi. (Motor listrik dapur). Narasi: Motor listrik blender memutar rakitan pisau logam di dasar tabungnya hingga belasan ribu putaran setiap menitnya saat tombol ditekan. Kecepatan putar ekstrem it...",
+   "expectedFile": "footage/blender-pisau-vortex/bab-1.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · VORTEX MENARIK BAHAN TURUN — Terisap ke mata pisau.",
+   "description": "Footage bab: Terisap ke mata pisau. (Pusaran tabung cairan). Narasi: Putaran pisau yang sangat cepat itu menciptakan pusaran vortex cairan di dalam tabung yang menarik potongan bahan turun ke dasarnya. Buah dan es batu yang terci...",
+   "expectedFile": "footage/blender-pisau-vortex/bab-2.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SENTRIFUGAL MELEMPAR KELUAR — Bahan terlempar radial.",
+   "description": "Footage bab: Bahan terlempar radial. (Bilah pisau berputar). Narasi: Mata pisau yang berputar ekstrem itu melempar bahan yang telah tercincang sebagian itu keluar secara radial dari porosnya. Lemparan radial itu menyebarkan bahan...",
+   "expectedFile": "footage/blender-pisau-vortex/bab-3.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JADI MINUMAAN HALUS MERATA — Hancur merata sempurna.",
+   "description": "Footage bab: Hancur merata sempurna. (Hasil vortex akhir). Narasi: Dalam hitungan detik seluruh isi tabung blender yang berputar vortex itu menjadi minuman halus tercampur merata tanpa sisa potongan. Es batu yang semula keras d...",
+   "expectedFile": "footage/blender-pisau-vortex/bab-4.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Vortex mencincang tanpa henti menarik bahan.",
+   "description": "Footage penutup jawaban: Pisau blender berputar belasan ribu RPM menciptakan pusaran vortex yang menarik bahan turun berulang kali ke mata pisaunya sambil melempar s...",
+   "expectedFile": "footage/blender-pisau-vortex/vonis.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pusaran tabung penghancur es pagi hari.",
+   "description": "Footage sesudahnya: Blender dapurmu adalah pusaran air berputar yang mencincang buah dan es menjadi minuman halus dalam hitungan detik saja. Vortex cairannya me...",
+   "expectedFile": "footage/blender-pisau-vortex/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/blender-pisau-vortex/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

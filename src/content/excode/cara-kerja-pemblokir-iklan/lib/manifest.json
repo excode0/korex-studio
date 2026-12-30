@@ -1,0 +1,241 @@
+{
+ "slug": "cara-kerja-pemblokir-iklan",
+ "title": "Cara Kerja Pemblokir Iklan — Daftar Larangan untuk Peramban",
+ "subtitle": "Filter lists berisi aturan URL yang harus ditolak peramban sebelum sempat dimuat server iklan",
+ "subGenre": "peramban",
+ "channel": "excode",
+ "region": "Web",
+ "yearLabel": "EasyList dan uBlock",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan model filter list umum (Adblock Plus, uBlock Origin); daftar komunitas utama dipelihara publik.",
+ "contentWarning": "Pembahasan teknologi peramban umum; pemblokiran iklan untuk situs yang mengandalkan iklan adalah pilihan pengguna dengan konsekuensi ekosistemnya.",
+ "hook": "Iklan hilang sebelum sempat tampil. Pemblokir iklan bekerja dengan daftar aturan yang melarang peramban meminta data iklan.",
+ "summary": "Pemblokir iklan bekerja dengan filter lists: daftar aturan teks yang cocok dengan URL server iklan, pelacak, atau elemen halaman tertentu. Ekstensi mencocokkan setiap permintaan jaringan halaman terhadap daftar itu dan membatalkannya sebelum terunduh, atau menyembunyikan elemen yang sudah cocok dengan aturan kosmetik. Daftar komunitas seperti EasyList dipelihara ribuan sukarelawan; pemblokiran terjadi lokal di peramban sehingga halaman tidak perlu menunggu iklan yang tidak pernah datang.",
+ "cast": [
+  {
+   "label": "Filter list komunitas",
+   "caption": "Daftar aturan publik berisi pola URL iklan dan pelacak yang harus diblokir peramban.",
+   "role": "EASYLIST DKK",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Adblock_Plus",
+   "wikiTitle": "Adblock Plus",
+   "imageUrl": "/assets/photos/cara-kerja-pemblokir-iklan/filter-list-komunitas.jpg",
+   "credit": "download-browser.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Ekstensi pemblokir",
+   "caption": "Perangkat lunak peramban yang mencocokkan dan membatalkan permintaan jaringan secara lokal.",
+   "role": "PEMBLOKIR LOKAL",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/uBlock_Origin",
+   "wikiTitle": "uBlock Origin",
+   "imageUrl": "/assets/photos/cara-kerja-pemblokir-iklan/ekstensi-pemblokir.webp",
+   "credit": "www.softslot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Halaman web pengguna",
+   "caption": "Tempat permintaan iklan dibatalkan sebelum sempat meninggalkan peramban sama sekali.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_page",
+   "wikiTitle": "Web page",
+   "imageUrl": "/assets/photos/cara-kerja-pemblokir-iklan/halaman-web-pengguna.png",
+   "pageTitle": "File:Web page (2023).png",
+   "credit": "Alexolotal",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "EasyList",
+   "caption": "Daftar filter komunitas terbesar yang dipelihara sukarelawan dan dipakai jutaan peramban.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/EasyList",
+   "wikiTitle": "EasyList",
+   "imageUrl": "/assets/photos/cara-kerja-pemblokir-iklan/easylist.jpg",
+   "credit": "forums.opera.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · DAFTAR LARANGAN",
+   "day": 0,
+   "dateLabel": "Filter lists",
+   "headline": "Aturan pola URL.",
+   "lines": [
+    "Inti pemblokir iklan adalah daftar teks berisi pola alamat server iklan dan pelacak yang dikenal.",
+    "Ratusan ribu aturan dalam daftar besar seperti EasyList dipelihara sukarelawan di seluruh dunia.",
+    "Daftar itu diperbarui rutin mengikuti server iklan baru yang muncul setiap minggu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "EASYLIST",
+    "Pola URL DILARANG"
+   ]
+  },
+  {
+   "chapter": "BAB · COCOKKAN SEBELUM MINTA",
+   "day": 30,
+   "dateLabel": "Keputusan lokal",
+   "headline": "Tidak sempat terunduh.",
+   "lines": [
+    "Setiap kali halaman meminta sesuatu, ekstensi mencocokkannya dengan daftar larangan dalam milidetik.",
+    "Permintaan yang cocok dibatalkan di dalam peramban sebelum meninggalkan perangkat pengguna.",
+    "Iklan tidak pernah terunduh, sehingga halaman lebih cepat dan lebih hemat data."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SEBELUM UNDUH",
+    "DIBATALKAN LOKAL"
+   ]
+  },
+  {
+   "chapter": "BAB · SEMBUNYIKAN SISA KOSMETIK",
+   "day": 60,
+   "dateLabel": "Aturan elemen",
+   "headline": "Ruang kosong ditutup.",
+   "lines": [
+    "Sebagian iklan datang dari server yang sama dengan isi halaman sehingga tidak bisa diblokir putus.",
+    "Aturan kosmetik menyembunyikan elemen halaman yang cocok dengan pola iklan yang dikenal.",
+    "Gabungan blokir jaringan dan sembunyi kosmetik membuat halaman bersih dari sisa iklan."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BLOKIR JARINGAN",
+    "SEMBUNYI KOSMETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · PERANG PERMANEN",
+   "day": 90,
+   "dateLabel": "Kucing dan tikus",
+   "headline": "Daftar melawan deteksi.",
+   "lines": [
+    "Ribuan situs mendeteksi pemblokir dan meminta pengguna mematikannya agar pendapatan iklan mengalir.",
+    "Daftar komunitas melawan balik dengan aturan baru untuk varian iklan yang menyamar.",
+    "Ekosistem iklan dan pemblokirnya adalah evolusi berpasangan yang tidak pernah selesai."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DETEKSI BLOKIR",
+    "EVOLUSI PASANGAN"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Daftar larangan adalah otaknya.",
+  "lines": [
+   "Filter lists sukarelawan memberi tahu peramban apa yang harus ditolak.",
+   "Pemblokiran lokal terjadi sebelum iklan sempat lahir di halaman."
+  ],
+  "art": "archive",
+  "dateLabel": "Peramban web",
+  "highlight": [
+   "FILTER LIST"
+  ]
+ },
+ "aftermath": {
+  "headline": "Halaman bersih adalah keputusan lokal.",
+  "lines": [
+   "Komunitas memelihara daftarnya untuk jutaan peramban setiap hari.",
+   "Pertarungan daftar dan deteksi terus berevolusi."
+  ],
+  "art": "archive",
+  "dateLabel": "Web terbuka",
+  "highlight": [
+   "EASYLIST"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Adblock Plus",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Adblock_Plus",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "uBlock Origin",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/UBlock_Origin",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "EasyList — resmi",
+   "publisher": "EasyList",
+   "url": "https://easylist.to/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · DAFTAR LARANGAN",
+   "day": 0,
+   "dateLabel": "Filter lists",
+   "headline": "Aturan pola URL.",
+   "lines": [
+    "Inti pemblokir iklan adalah daftar teks berisi pola alamat server iklan dan pelacak yang dikenal.",
+    "Ratusan ribu aturan dalam daftar besar seperti EasyList dipelihara sukarelawan di seluruh dunia.",
+    "Daftar itu diperbarui rutin mengikuti server iklan baru yang muncul setiap minggu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "EASYLIST",
+    "Pola URL DILARANG"
+   ]
+  },
+  {
+   "chapter": "BAB · COCOKKAN SEBELUM MINTA",
+   "day": 30,
+   "dateLabel": "Keputusan lokal",
+   "headline": "Tidak sempat terunduh.",
+   "lines": [
+    "Setiap kali halaman meminta sesuatu, ekstensi mencocokkannya dengan daftar larangan dalam milidetik.",
+    "Permintaan yang cocok dibatalkan di dalam peramban sebelum meninggalkan perangkat pengguna.",
+    "Iklan tidak pernah terunduh, sehingga halaman lebih cepat dan lebih hemat data."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SEBELUM UNDUH",
+    "DIBATALKAN LOKAL"
+   ]
+  },
+  {
+   "chapter": "BAB · SEMBUNYIKAN SISA KOSMETIK",
+   "day": 60,
+   "dateLabel": "Aturan elemen",
+   "headline": "Ruang kosong ditutup.",
+   "lines": [
+    "Sebagian iklan datang dari server yang sama dengan isi halaman sehingga tidak bisa diblokir putus.",
+    "Aturan kosmetik menyembunyikan elemen halaman yang cocok dengan pola iklan yang dikenal.",
+    "Gabungan blokir jaringan dan sembunyi kosmetik membuat halaman bersih dari sisa iklan."
+   ],
+   "art": "archive",
+   "highlight": [
+    "BLOKIR JARINGAN",
+    "SEMBUNYI KOSMETIK"
+   ]
+  },
+  {
+   "chapter": "BAB · PERANG PERMANEN",
+   "day": 90,
+   "dateLabel": "Kucing dan tikus",
+   "headline": "Daftar melawan deteksi.",
+   "lines": [
+    "Ribuan situs mendeteksi pemblokir dan meminta pengguna mematikannya agar pendapatan iklan mengalir.",
+    "Daftar komunitas melawan balik dengan aturan baru untuk varian iklan yang menyamar.",
+    "Ekosistem iklan dan pemblokirnya adalah evolusi berpasangan yang tidak pernah selesai."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DETEKSI BLOKIR",
+    "EVOLUSI PASANGAN"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "slug": "komputer-kuantum-qubit",
+ "channel": "excode",
+ "title": "Komputer Kuantum — Qubit yang Berada di Mana-mana Sekaligus",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Qubit bisa berada di antara 0 dan 1 sekaligus — bukan nol, bukan satu. Dengan 50 qubit yang terikat, ruang keadaannya mencapai lebih dari 1 kuadriliun kemungkinan. Tapi komputer kuantum bukan mencoba semua jawaban sekaligus. Lalu bagaimana ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BUKAN NOL ATAU SATU — Campuran keduanya sekaligus.",
+   "dateLabel": "Superposisi qubit",
+   "brief": "Bit klasik selalu tepat 0 atau 1 dalam satu waktu. Qubit dapat berada dalam campuran terukur keduanya — superposisi. Satu qubit membawa kemungkinan, bukan kepastian.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TERIKAT MENJADI SATU SISTEM — Korelasi lebih dari sekadar kebetulan.",
+   "dateLabel": "Entanglement",
+   "brief": "Qubit-qubit yang terikat tidak dapat dideskripsikan sendiri-sendiri. Keadaan bersamanya tumbuh eksponensial seiring jumlah qubit. Keterikatan itulah bahan bakar ruang hitung kuantum.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · INTERFERENSI, BUKAN SULAP — Kuatkan yang benar.",
+   "dateLabel": "Batalkan yang salah",
+   "brief": "Gate kuantum memutar amplitudo keadaan sehingga jawaban salah saling meniadakan. Algoritma Shor (1994) memanfaatkannya untuk memfaktorkan bilangan besar. Komputer kuantum bukan mencoba semuanya — ia mengatur interferensinya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PENGUKURAN SELALU RUNTUH — Kemungkinan menjadi kepastian.",
+   "dateLabel": "Satu hasil klasik",
+   "brief": "Saat diukur, superposisi runtuh menjadi satu hasil 0 atau 1 yang probabilistik. Karena itu algoritma kuantum diulang untuk memperkuat jawaban benar. Sihirnya bukan membaca semua jawaban — melainkan mengarahkan probabilitasnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kemungkinan yang dikendalikan, bukan dicoba semua.",
+   "dateLabel": "Komputasi Kuantum",
+   "brief": "Qubit dalam superposisi dan terikat, diatur interferensi, dibaca sebagai satu hasil probabilistik. Komputer kuantum adalah mesin probabilitas yang sangat terkontrol.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Skala masih rapuh.",
+   "dateLabel": "Teknologi Kuantum",
+   "brief": "Qubit rentan derau dan decoherence sehingga koreksi kesalahan kuantum menjadi tantangan utama. Raksasa probabilitas itu masih perlu pendinginan ekstrem untuk stabil.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Qubit",
+   "caption": "Unit informasi kuantum yang dapat berada dalam superposisi 0 dan 1.",
+   "role": "SUPERPOSISI",
+   "wikiTitle": "Qubit",
+   "sourceUrl": "https://www.forbes.com/sites/technology/article/what-is-a-qubit/",
+   "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/65d88e825ca6f1c0a009544d/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds",
+   "pageTitle": "What Is A Qubit (Quantum Bit)?",
+   "credit": "www.forbes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/qubit",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/qubit.jpg",
+   "searchQuery": "Qubit computing"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Algoritma Shor 1994",
+   "caption": "Algoritma kuantum untuk faktorisasi bilangan besar secara efisien.",
+   "role": "1994",
+   "wikiTitle": "Shor's algorithm",
+   "sourceUrl": "https://courses.physics.illinois.edu/phys498cmp/sp2022/QC/Shor-QuantumCircuit.html",
+   "imageUrl": "https://courses.physics.illinois.edu/phys498cmp/sp2022/_images/shor.png",
+   "pageTitle": "Shorâs Algorithm - Computing in Physics (498CMP)",
+   "credit": "courses.physics.illinois.edu",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/algoritma-shor-1994",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/algoritma-shor-1994.png",
+   "searchQuery": "Shor's algorithm computing"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kriostat laboratorium",
+   "caption": "Tempat qubit superkonduktor didinginkan mendekati nol mutlak.",
+   "role": null,
+   "wikiTitle": "Quantum computing",
+   "sourceUrl": "https://rachelanderse.medium.com/quantum-computing-6c6e9c13a841?source=user_profile---------1----------------------------",
+   "imageUrl": "https://miro.medium.com/v2/resize:fit:1125/1*Ur3CflQ2jkbepsHsDd9hyw.jpeg",
+   "pageTitle": "Quantum Computing. What is Quantum Computing? by Rachel Andersen Medium",
+   "credit": "rachelanderse.medium.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kriostat-laboratorium.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg?width=1400",
+   "existingFile": "photos/kriostat-laboratorium.jpg",
+   "sizeBytes": 1541283,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kriostat-laboratorium.jpg",
+   "searchQuery": "Quantum computing computing"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Interferensi amplitudo",
+   "caption": "Mekanisme pembatalan jawaban salah dalam algoritma kuantum.",
+   "role": null,
+   "wikiTitle": "Quantum computing",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quantum_computing",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg",
+   "pageTitle": "File:IBM Quantum Computer Demo at ITUWTSA 2024, Delhi 2.jpg",
+   "credit": "Dev Jadiya",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/interferensi-amplitudo.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg?width=1400",
+   "existingFile": "photos/interferensi-amplitudo.jpg",
+   "sizeBytes": 1541283
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

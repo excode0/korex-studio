@@ -1,0 +1,79 @@
+{
+ "slug": "drone-motor-brushless-esc",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tanpa sikat, presisi penuh. Motor brushless drone di-drive ESC elektroniknya mengomutasi putaran presisi tanpa sikat mek...\"",
+   "expectedFile": "footage/drone-motor-brushless-esc/prolog.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANPA SIKAT KARBON AUS — Gesekan hilang total.",
+   "description": "Footage bab: Gesekan hilang total. (Berbeda motor lama). Narasi: Motor brushless drone tidak memiliki sikat karbon mekanis sama sekali yang bersentuhan dan aus seiring pemakaian motor listrik lama. Tidak adanya gesekan sikat ...",
+   "expectedFile": "footage/drone-motor-brushless-esc/bab-1.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ESC MENGOMUTASI ELEKTRONIK — Arus berganti lilitan.",
+   "description": "Footage bab: Arus berganti lilitan. (Sakelar elektronik cepat). Narasi: ESC atau pengatur kecepatan elektronik pada tiap motor drone mengomutasi arus listrik secara elektronik antar lilitan statornya berurutan. Pergantian arus elekt...",
+   "expectedFile": "footage/drone-motor-brushless-esc/bab-2.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · FLIGHT CONTROLLER MEMERINTAH CEPAT — Stabil dan arah presisi.",
+   "description": "Footage bab: Stabil dan arah presisi. (Milidetik mengatur empat motor). Narasi: Flight controller drone mengirimkan perintah kecepatan berurutan kepada keempat ESC motor brushless-nya secara presisi milidetik. Setiap motor menyesuaikan kece...",
+   "expectedFile": "footage/drone-motor-brushless-esc/bab-3.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PROPELER MENDORONG UDARA TURUN — Terbang stabil terjaga.",
+   "description": "Footage bab: Terbang stabil terjaga. (Thrust ke atas lahir). Narasi: Putaran cepat motor brushless itu memutar propeler drone yang bilahnya mendorong udara ke bawah dengan kuat dari udara sekitarnya. Dorongan udara turun itulah g...",
+   "expectedFile": "footage/drone-motor-brushless-esc/bab-4.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tanpa sikat, putaran presisi milidetik.",
+   "description": "Footage penutup jawaban: Motor brushless drone dikomutasi elektronik oleh ESC-nya tanpa sikat mekanis yang aus sehingga berputar efisien dan presisi mengikuti perint...",
+   "expectedFile": "footage/drone-motor-brushless-esc/vonis.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Drone yang terbang tanpa sikat sama sekali.",
+   "description": "Footage sesudahnya: Setiap penerbangan drone modern adalah komutasi elektronik ESC yang menggantikan sikat karbon aus motor listrik lama penggunanya. Presisi mi...",
+   "expectedFile": "footage/drone-motor-brushless-esc/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/drone-motor-brushless-esc/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

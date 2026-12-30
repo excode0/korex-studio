@@ -1,0 +1,79 @@
+{
+ "slug": "lift-pemberat-kontra",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lift mengangkat dirinya sendiri setengah. Pemberat kontra menyeimbangkan kabinnya sehingga motor hanya melawan selisih b...\"",
+   "expectedFile": "footage/lift-pemberat-kontra/prolog.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KABIN TERLALU BERAT DIANGKAT SENDIRI — Motor kewalahan tanpa bantuan.",
+   "description": "Footage bab: Motor kewalahan tanpa bantuan. (Masalah gravitasi). Narasi: Kabin lift baja beserta isinya adalah beban sangat berat yang tidak ekonomis untuk diangkat motor dari nol setiap perjalanan. Tanpa penyeimbang, motor lift gedu...",
+   "expectedFile": "footage/lift-pemberat-kontra/bab-1.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PEMBERAT MENGGANTUNG SEBERANG — Seimbang separuh muatan.",
+   "description": "Footage bab: Seimbang separuh muatan. (Di balik poros). Narasi: Di ujung kabel lain di balik poros tergantung pemberat kontra beton atau baja yang beratnya telah diperhitungkan pabrikan. Berat pemberat itu dirancang menyamai...",
+   "expectedFile": "footage/lift-pemberat-kontra/bab-2.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · NAIK TURUN BERGANTIAN — Satu turun satu naik.",
+   "description": "Footage bab: Satu turun satu naik. (Ayunan seimbang). Narasi: Saat kabin bermuatan penuh naik, pemberat kontra turun bersamaan secara bergantian di sisi poros lainnya. Sebaliknya penumpang turun membuat kabin kosong naik d...",
+   "expectedFile": "footage/lift-pemberat-kontra/bab-3.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · REM DARURAT LEBIH RINGAN — Gesekan cukup menahan.",
+   "description": "Footage bab: Gesekan cukup menahan. (Keselamatan keseimbangan). Narasi: Karena beban bersih yang harus ditahan rem darurat lift hanya selisih kecil itu, rem mekanis yang wajar cukup menahannya. Keseimbangan pemberat kontra juga memb...",
+   "expectedFile": "footage/lift-pemberat-kontra/bab-4.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Beratnya diseimbangkan, bukan diangkat penuh.",
+   "description": "Footage penutup jawaban: Pemberat kontra menyamai kabin kosong ditambah separuh muatan sehingga motor hanya melawan selisih kecilnya. Ayunan bergantian kabin dan pem...",
+   "expectedFile": "footage/lift-pemberat-kontra/vonis.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satu naik, yang lain turun bersamanya.",
+   "description": "Footage sesudahnya: Kabin dan pemberatnya adalah timbangan raksasa yang mengayunkan penumpang antarlantai. Motor lift hanya menggeser keseimbangan, bukan mengan...",
+   "expectedFile": "footage/lift-pemberat-kontra/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/lift-pemberat-kontra/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

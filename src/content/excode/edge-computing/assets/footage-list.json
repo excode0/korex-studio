@@ -1,0 +1,220 @@
+{
+ "slug": "edge-computing",
+ "channel": "excode",
+ "title": "Edge Computing — Komputer di Dekat Penggunamu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Komputer di dekatmu bekerja. Edge computing memindahkan sebagian kerja aplikasi ke server yang dekat dengan penggunamu di mana pun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JAUH ITU LAMBAT — Cahaya pun butuh waktu.",
+   "dateLabel": "Masalah jarak",
+   "brief": "Permintaan ke pusat data di benua lain menempuh perjalanan bolak-balik yang memakan waktu terasa. Untuk aplikasi interaktif, jeda jarak itu berubah menjadi halaman yang lambat merespons. Edge computing lahir dari fisika sederhana: lebih dek",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RATUSAN TITIK TEpi — Dekat hampir di mana saja.",
+   "dateLabel": "Jaringan global",
+   "brief": "Penyedia awan kini menjalankan fungsi di ratusan kota di seluruh dunia sekaligus. Permintaan pengguna dirutekan otomatis ke titik tepi terdekat yang tersedia. Kode yang sama dapat berjalan di semua titik tanpa memikirkan lokasi pusat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BEDA DENGAN CDN — Dinamis, bukan sekadar salinan.",
+   "dateLabel": "Eksekusi vs cache",
+   "brief": "CDN menyimpan salinan konten statis agar gambar dan video cepat tiba dari tepi. Edge mengeksekusi kode dinamis per pengguna: personalisasi, autentikasi, dan logika API ringan. Batas keduanya kabur pada penyedia modern, tetapi ide dasarnya b",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · RINGAN DI TEPI, BERAT DI PUSAT — Arsitektur hibrida.",
+   "dateLabel": "Pembagian kerja",
+   "brief": "Tugas ringan dan sensitif latensi tinggal di tepi dekat pengguna. Basis data besar dan komputasi berat tetap berada di pusat data utama. Kombinasi keduanya adalah pola dominan layanan web modern hingga 2026.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dekat adalah fitur arsitektur.",
+   "dateLabel": "Awan modern",
+   "brief": "Edge memindahkan kode ke arah pengguna, bukan menunggu pengguna datang. CDN meng-cache benda mati; edge menjalankan logika hidup.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pusatnya kini di mana-mana.",
+   "dateLabel": "Internet global",
+   "brief": "Ratusan titik tepi membuat jawaban terasa lokal di setiap kota. Fisika cahaya tetap menjadi batas akhir kecepatan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server tepi global",
+   "caption": "Jaringan ratusan titik komputasi di kota-kota dunia yang menjalankan fungsi dekat pengguna.",
+   "role": "RATUSAN TITIK",
+   "wikiTitle": "Edge computing",
+   "sourceUrl": "https://zilliz.com/glossary/edge-computing",
+   "imageUrl": "https://assets.zilliz.com/Figure_Edge_computing_architecture_1f8ad84d31.png",
+   "pageTitle": "What is Edge Computing?",
+   "credit": "zilliz.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-tepi-global",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-tepi-global.png",
+   "searchQuery": "Edge computing edge"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pusat data terpusat",
+   "caption": "Model lama yang menjalankan semua kode di segelintir lokasi jauh dari pengguna kebanyakan.",
+   "role": "MODEL LAMA",
+   "wikiTitle": "Data center",
+   "sourceUrl": "https://www.cantech.in/blog/what-is-an-edge-data-center/",
+   "imageUrl": "https://www.cantech.in/blog/wp-content/uploads/2025/08/Types-Of-Edge-Data-Center.png",
+   "pageTitle": "What is an Edge Data Center? Architecture and Types",
+   "credit": "www.cantech.in",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pusat-data-terpusat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pusat-data-terpusat.png",
+   "searchQuery": "Data center edge"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kota-kota pengguna",
+   "caption": "Tempat server tepi terdekat melayani permintaan dalam hitungan milidetik perjalanan.",
+   "role": null,
+   "wikiTitle": "Global cities",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Global_cities",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/kota-kota-pengguna",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Fungsi tepi tanpa server",
+   "caption": "Kode kecil yang di-deploy ke jaringan tepi dan berjalan sesuai permintaan pengguna.",
+   "role": null,
+   "wikiTitle": "Serverless edge functions",
+   "sourceUrl": "https://www.tenupsoft.com/blog/computing-on-the-edge-why-serverless-edge-is-the-next-big-thing.html",
+   "imageUrl": "https://www.tenupsoft.com/images/blogs/Edge_Computing_OG_IMage.png",
+   "pageTitle": "Serverless Edge Computing: Revolutionizing Cloud Tech",
+   "credit": "www.tenupsoft.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/fungsi-tepi-tanpa-server",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/fungsi-tepi-tanpa-server.png",
+   "searchQuery": "Serverless edge functions edge"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

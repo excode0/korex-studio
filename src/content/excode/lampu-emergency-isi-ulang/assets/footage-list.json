@@ -1,0 +1,223 @@
+{
+ "slug": "lampu-emergency-isi-ulang",
+ "channel": "excode",
+ "title": "Lampu Emergency Isi Ulang — Cahaya Otomatis Saat Listrik Padam",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Listrik padam, lampunya menyala sendiri. Lampu emergency isi ulang baterainya menerangi rumahmu saat jaringan padam mendadak.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DIISI PENUH SAAT LISTRIK NORMAL — Siaga dalam diam.",
+   "dateLabel": "Baterai menunggu terisi",
+   "brief": "Selama listrik jaringan rumah menyala normal setiap hari, sirkuit pengisian lampu emergency menjaga baterai internalnya tetap terisi penuh siap darurat sewaktu-waktu. Pengisian otomatis yang terus-menerus itu membuat lampu emergency selalu ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PADAM MENYALAKAN OTOMATIS — LED langsung menyala.",
+   "dateLabel": "Detik listrik hilang",
+   "brief": "Begitu listrik jaringan rumah padam mendadak pada malam hari, sirkuit deteksi lampu emergency itu seketika mengalihkan daya baterai internalnya ke LED-LED lampunya. LED-LED darurat itu menyala otomatis menerangi ruangan rumah penggunanya da",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BATERAI MENOPANG JAM-JAMAN — Terang radius ruangan.",
+   "dateLabel": "Durasi darurat malam",
+   "brief": "Baterai internal lampu emergency yang terisi penuh itu menopang nyala LED-LED daruratnya selama berjam-jam dalam kegelapan total rumah penggunanya pada malam padam itu. Durasi panjang itulah yang membuat keluarga penggunanya dapat beraktivi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LISTRIK KEMBALI MENGISI LAGI — Baterai terisi otomatis lagi.",
+   "dateLabel": "Sirkuit kembali normal",
+   "brief": "Begitu listrik jaringan rumah kembali menyala normal, sirkuit lampu emergency itu kembali mengisi ulang baterai internalnya secara otomatis penuh lagi. Pengisian ulang otomatis itulah yang mengembalikan lampu emergency ke keadaan siaga diam",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Padam seketika, lampunya menyala otomatis.",
+   "dateLabel": "Keselamatan rumah",
+   "brief": "Lampu emergency isi ulang menjaga baterai internalnya terisi penuh otomatis dari listrik jaringan rumah normal dan seketika mengalihkan dayanya menyalakan LED-LED daruratnya begitu listrik jaringan mendadak padam menerangi ruangan rumah pen",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cahaya yang bangun saat semua gelap.",
+   "dateLabel": "Rumah malam gelap",
+   "brief": "Lampu emergency isi ulang adalah penjaga dalam diam yang selalu terisi penuh siap menerangi rumahmu pada detik listrik jaringan padam mendadak di malam hari. Baterai internalnya adalah tabungan cahaya yang menunggu momen gelap berikutnya un",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Baterai internal lampu emergency",
+   "caption": "Baterai isi ulang lampu darurat yang terisi otomatis listrik jaringan rumah siap menyala menerangi ruangan saat padam mendadak listriknya.",
+   "role": "ISI OTOMATIS",
+   "wikiTitle": "Emergency light battery",
+   "sourceUrl": "https://www.godsontechnology.com/lifepo4-series/",
+   "imageUrl": "https://www.godsontechnology.com/uploadfile/2020/0727/20200727101933464.jpg",
+   "pageTitle": "Emergency Lighting Battery LiFePO4, LiFePO4 Battery Exporter, LiFePO4 3.2V 500mAh, manufacturer",
+   "credit": "www.godsontechnology.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/baterai-internal-lampu-emergency",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/baterai-internal-lampu-emergency.jpg",
+   "searchQuery": "Emergency light battery emergency"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "LED darurat terang",
+   "caption": "Dioda pemancar lampu emergency isi ulang yang menyala otomatis oleh baterai internalnya saat listrik jaringan rumah total padam mendadak.",
+   "role": "NYALA DARURAT",
+   "wikiTitle": "Emergency LED",
+   "sourceUrl": "https://paceelectronics.com/products/pac0954-thin-style-emergency-lights/",
+   "imageUrl": "https://paceelectronics.com/wp-content/uploads/thin-emergency.jpg",
+   "pageTitle": "PAC0954 Thin-Style Emergency Lights - Pace Electronics",
+   "credit": "paceelectronics.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/led-darurat-terang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/led-darurat-terang.jpg",
+   "searchQuery": "Emergency LED emergency"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang rumah malam padam",
+   "caption": "Ruangan-ruangan rumah yang lampunya emergency isi ulangnya menerangi saat listrik jaringan malam hari mendadak padam total.",
+   "role": null,
+   "wikiTitle": "Darkened homes",
+   "sourceUrl": "https://www.nytimes.com/2012/11/20/business/energy-environment/solar-power-as-solution-for-storm-darkened-homes.html?src=rec&recp=13",
+   "imageUrl": "https://static01.nyt.com/images/2012/11/20/business/JP-GENERATE/JP-GENERATE-jumbo.jpg?quality=75&auto=webp&disable=upscale",
+   "pageTitle": "Solar Power as Solution for Storm-Darkened Homes - The New York Times",
+   "credit": "www.nytimes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-rumah-malam-padam",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-rumah-malam-padam.jpg",
+   "searchQuery": "Darkened homes emergency"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sirkuit deteksi padam otomatis",
+   "caption": "Rangkaian sakelar otomatis lampu emergency yang mengalihkan daya baterainya menyalakan LED-nya saat jaringan listrik rumah terputus total.",
+   "role": null,
+   "wikiTitle": "Auto switch circuit",
+   "sourceUrl": "https://next.gr/circuits/lighting/automatic-switching-on-emergency-light-c23267",
+   "imageUrl": "https://next.gr/uploads/12/Automatic-Switching-on-Emergency-Light-Circuit-Diagram.jpg",
+   "pageTitle": "Automatic Switching-on Emergency Light circuit Next Electronics",
+   "credit": "next.gr",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sirkuit-deteksi-padam-otomatis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sirkuit-deteksi-padam-otomatis.jpg",
+   "searchQuery": "Auto switch circuit emergency"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "cara-kerja-cd",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Laser mungil membaca musik dari cekungan sekecil rambut. Kalau spiral di dalam satu keping CD ditarik lurus, panjangnya ...\"",
+   "expectedFile": "footage/cara-kerja-cd/prolog.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SPIRAL LIMA KILOMETER — Data ditulis dalam satu spiral panjang.",
+   "description": "Footage bab: Data ditulis dalam satu spiral panjang. (Satu Jalur Tanpa Putus). Narasi: Permukaan CD menyimpan data dalam satu spiral tunggal yang sangat panjang. Kalau ditarik lurus, panjangnya bisa mencapai sekitar lima kilometer. Di sepanjang sp...",
+   "expectedFile": "footage/cara-kerja-cd/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CAHAYA MENJADI ANGKA — Pantulan berbeda jadi satu dan nol.",
+   "description": "Footage bab: Pantulan berbeda jadi satu dan nol. (Laser Inframerah). Narasi: Pemutar CD menembakkan laser inframerah ke permukaan kepingan. Titik laser itu sangat kecil, lebarnya kurang dari satu mikrometer, jauh lebih tipis dari rambut....",
+   "expectedFile": "footage/cara-kerja-cd/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PUTARAN YANG MELAMBAT — Cepat di tengah, pelan di tepi.",
+   "description": "Footage bab: Cepat di tengah, pelan di tepi. (CLV · 500 → 200 rpm). Narasi: Agar data terbaca dengan laju yang konstan, putaran CD harus berubah. Saat laser berada di dekat tengah, kepingan berputar sekitar lima ratus putaran per menit....",
+   "expectedFile": "footage/cara-kerja-cd/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · CEKUNGAN ITU TULISAN — Pit bukan kerusakan.",
+   "description": "Footage bab: Pit bukan kerusakan. (Data = Pola). Narasi: Pit bukan lecetan atau cacat. Pit adalah tulisan itu sendiri. Musik, foto, dan program disimpan sebagai pola panjang-pendek cekungan di plastik. Laser membacany...",
+   "expectedFile": "footage/cara-kerja-cd/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya yang membaca pola.",
+   "description": "Footage penutup jawaban: Jadi CD adalah buku yang ditulis dengan cekungan. Laser tidak melihat gambar. Ia hanya merasakan perbedaan permukaan, lalu mengubahnya kemba...",
+   "expectedFile": "footage/cara-kerja-cd/vonis.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari plastik ke awan.",
+   "description": "Footage sesudahnya: Hari ini musik mengalir dari cloud, tapi prinsipnya tetap sama: data adalah pola. Bedanya, dulu polanya digores permanen ke dalam plastik da...",
+   "expectedFile": "footage/cara-kerja-cd/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-cd/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

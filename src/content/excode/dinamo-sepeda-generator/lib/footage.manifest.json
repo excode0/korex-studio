@@ -1,0 +1,79 @@
+{
+ "slug": "dinamo-sepeda-generator",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Rodamu menyalakan lampumu sendiri. Putaran dinamo sepeda menghasilkan listrik langsung dari kayuhan kakimu mengayuh....\"",
+   "expectedFile": "footage/dinamo-sepeda-generator/prolog.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ROLLER MENGESEK BAN BERPUTAR — Kayuh jadi putaran.",
+   "description": "Footage bab: Kayuh jadi putaran. (Dinamo klasik pinggir). Narasi: Dinamo sepeda model klasik menempelkan roller karet kecilnya pada permukaan ban belakang sepeda yang berputar. Gesekan ban yang berputar memutar roller dan magn...",
+   "expectedFile": "footage/dinamo-sepeda-generator/bab-1.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MAGNET MELEWATI KUMPARAN — Arus lahir seketika.",
+   "description": "Footage bab: Arus lahir seketika. (Induksi Faraday bekerja). Narasi: Di dalam dinamo magnet permanen berputar melewati lilitan kawat tembaga kumparannya yang diam tetap pada tempatnya. Setiap lintasan magnet menginduksi arus list...",
+   "expectedFile": "footage/dinamo-sepeda-generator/bab-2.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEMAKIN CEPAT SEMAKIN TERANG — Lampu naik ikut kecepatan.",
+   "description": "Footage bab: Lampu naik ikut kecepatan. (Kayuh menentukan cahaya). Narasi: Semakin cepat pengendara mengayuh sepedanya, semakin cepat pula magnet dinamo berputar melintasi kumparannya. Putaran lebih cepat menghasilkan tegangan dan arus...",
+   "expectedFile": "footage/dinamo-sepeda-generator/bab-3.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA BATERAI SELAMANYA — Pekarangan gelap berani.",
+   "description": "Footage bab: Pekarangan gelap berani. (Listrik kayuhan sendiri). Narasi: Sistem dinamo sepeda tidak membutuhkan baterai, colokan listrik, maupun pengisian ulang sama sekali sepanjang hidupnya. Selama roda sepeda berputar oleh kayuhan...",
+   "expectedFile": "footage/dinamo-sepeda-generator/bab-4.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kayuhan kakimu adalah pembangkitnya.",
+   "description": "Footage penutup jawaban: Magnet berputar dinamo hub atau roller menginduksi arus Faraday langsung ke lampu sepeda tanpa baterai perantara. Semakin cepat mengayuh sem...",
+   "expectedFile": "footage/dinamo-sepeda-generator/vonis.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lampu yang lahir dari kayuhan sendiri.",
+   "description": "Footage sesudahnya: Dinamo sepeda adalah generator Faraday mungil yang mengubah putaran roda menjadi cahaya langsung. Tanpa satu baterai pun sepedamu dapat mene...",
+   "expectedFile": "footage/dinamo-sepeda-generator/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/dinamo-sepeda-generator/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

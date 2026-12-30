@@ -1,0 +1,220 @@
+{
+ "slug": "barcode-kasir-supermarket",
+ "channel": "excode",
+ "title": "Barcode Supermarket — Garis Hitam yang Menyimpan Angka",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Garis hitam menyimpan angka. Barcode kasir adalah pola garis yang diubah pemindai menjadi nomor harga barang belanjaanmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LEBAR GARIS BERARTI ANGKA — Hitam putih berbicara.",
+   "dateLabel": "Pola UPC",
+   "brief": "Barcode UPC adalah deretan garis hitam dan celah putih dengan lebar-lebar berbeda yang teratur. Setiap digit produk diterjemahkan menjadi pola empat garis dan celah di dalam bloknya. Lebar pola inilah seluruh pesan yang disimpan kemasan pro",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LASER MENGUKUR PANTULAN — Cahaya bercerita lebar.",
+   "dateLabel": "Pemindaian kasir",
+   "brief": "Pemindai kasir menyapu permukaan barcode dengan sinar laser yang bergerak cepat melintasinya. Garis hitam memantulkan sedikit cahaya sementara celah putih memantulkan banyak ke sensornya. Perbedaan pantulan itulah yang diubah pemindai menja",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DIGIT TERAKHIR MENJAGA — Salah baca ketahuan.",
+   "dateLabel": "Checksum UPC",
+   "brief": "Digit kedua belas dari UPC adalah angka cek yang dihitung dari sebelas digit sebelumnya. Pemindai memverifikasi hasil hitungan itu sebelum menerima pembacaan sebagai sah. Satu garis meleset saja membuat digit cek gagal dan pemindaian diulan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NOMOR MENJADI HARGA — Dari pindai ke total.",
+   "dateLabel": "Basis data toko",
+   "brief": "Nomor produk hasil pindai dicocokkan seketika dengan basis data nama dan harga toko itu. Nama barang dan harganya muncul di layar kasir dalam sepersekian detik saja. Seluruh deretan belanjaanmu menjadi total yang siap dibayar pada akhir ant",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Garis hitam adalah nomor produk.",
+   "dateLabel": "Teknologi ritel",
+   "brief": "Lebar garis dan celah diterjemahkan laser menjadi dua belas digit. Digit cek menjaga setiap pindaian dari salah baca.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kasir membaca tanpa mengetik.",
+   "dateLabel": "Supermarket",
+   "brief": "Nomor di kemasan membawa nama dan harga dari basis data toko. Sepersekian detik pindaian menggantikan pengetikan manual.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pemindai laser kasir",
+   "caption": "Perangkat penyinar pola barcode yang mengukur pantulan garis hitam dan celah putihnya.",
+   "role": "BACA LASER",
+   "wikiTitle": "Barcode reader",
+   "sourceUrl": "https://bigamart.com/product/inateck-barcode-scanner-wireless-bluetooth-laser-bar-code-scanner-1d-handheld-usb-wired-barcode-reader-1-charge-for-3-months-use-support-app-sdk-bcst-21/",
+   "imageUrl": "https://m.media-amazon.com/images/I/613Dtm2CzzL.jpg",
+   "pageTitle": "Inateck Barcode Scanner Wireless, Bluetooth Laser Bar Code Scanner, 1D Handheld USB Wired Barcode Reader - BigaMart",
+   "credit": "bigamart.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemindai-laser-kasir",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemindai-laser-kasir.jpg",
+   "searchQuery": "Barcode reader reader"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Digit cek UPC",
+   "caption": "Angka pengaman terakhir yang memvalidasi keabsahan dua belas digit kode produk.",
+   "role": "VALIDASI CEPAT",
+   "wikiTitle": "Universal Product Code",
+   "sourceUrl": "https://www.encstore.com/blog/5527-how-barcode-technology-uses-upc-universal-product-code",
+   "imageUrl": "https://www.encstore.com/assets/blogs/bcat5/1695925271-how-barcode-technology-uses-upc-universal-product-code.webp",
+   "pageTitle": "How barcode technology uses UPC (Universal Product Code)?",
+   "credit": "www.encstore.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/digit-cek-upc",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/digit-cek-upc.webp",
+   "searchQuery": "Universal Product Code reader"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kasir supermarket",
+   "caption": "Tempat setiap produk dipindai sesaat sebelum total belanjaan dihitung pembeli.",
+   "role": null,
+   "wikiTitle": "Supermarket checkout",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Supermarket_checkout",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/kasir-supermarket",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Basis data harga toko",
+   "caption": "Daftar nomor produk beserta nama dan harga yang dicocokkan dari hasil pindai barcode.",
+   "role": null,
+   "wikiTitle": "Store pricing database",
+   "sourceUrl": "https://subscription.packtpub.com/book/cloud_and_networking/9781789614503/12/ch12lvl1sec100/sql-database-pricing?_escaped_fragment_=",
+   "imageUrl": "https://static.packt-cdn.com/products/9781789614503/graphics/55478dc9-93ce-4f01-9bea-14108a25660f.png",
+   "pageTitle": "SQL database pricing - Azure for Architects - Second Edition",
+   "credit": "subscription.packtpub.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/basis-data-harga-toko",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/basis-data-harga-toko.png",
+   "searchQuery": "Store pricing database reader"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

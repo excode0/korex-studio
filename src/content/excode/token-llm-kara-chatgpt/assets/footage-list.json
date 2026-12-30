@@ -1,0 +1,223 @@
+{
+ "slug": "token-llm-kara-chatgpt",
+ "channel": "excode",
+ "title": "Token — Cara ChatGPT Memotong Kata",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai kata utuh. Ia dipotong menjadi token — kepingan kata, suku kata, bahkan potongan huruf. Model besar seperti GPT lalu menebak token berikutnya satu per satu, jutaan kali, sampai kalim",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KATAMU DIPOTONG-POTONG — Keping, bukan kata.",
+   "dateLabel": "Token subword",
+   "brief": "Teks masuk dipotong tokenizer menjadi kepingan-kepingan token. Kata populer sering satu token; kata asing terbelah lebih kecil. Model tidak pernah melihat huruf-hurufmu secara utuh sejak titik ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TRANSFORMER MEMBACA SEKALIAN — Seluruh konteks sekaligus.",
+   "dateLabel": "Attention 2017",
+   "brief": "Arsitektur transformer membaca semua token dalam konteks sekaligus lewat attention. Setiap token menimbang relevansi token-token lain di sekitarnya. Makalah 2017 ‘Attention Is All You Need’ meletakkan fondasinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENEBak SATU DEMI SATU — Satu token, hasilkan berikutnya.",
+   "dateLabel": "Autoregresif",
+   "brief": "Model memprediksi probabilitas token berikutnya dari konteks sejauh ini. Token terpilih ditambahkan, lalu proses diulang dari awal dengan token baru itu. Kalimat panjang adalah ribuan tebakan beruntun yang saling mengunci.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · JENDELA ITU TERBATAS — Memori percakapan dibatasi token.",
+   "dateLabel": "Context window",
+   "brief": "Model hanya dapat membaca sejumlah token dalam satu jendela konteks. Percakapan panjang akhirnya memaksa potongan awal terbuang atau diringkas. Keterbatasan jumlah token adalah batas keras fisiknya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bahasa diubah jadi kepingan tebakan.",
+   "dateLabel": "Model Bahasa",
+   "brief": "Tokenizer memotong teks menjadi token; transformer membaca konteksnya; model menebak berikutnya berulang. ChatGPT berbicara dengan aritmetika probabilitas, token demi token.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Anggaran token menentukan harga.",
+   "dateLabel": "AI Modern",
+   "brief": "Biaya dan batas model modern kini dihitung per token. Kepingan kecil 2017 itu kini adalah satuan ekonomi AI.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tokenizer BPE",
+   "caption": "Algoritma subword yang memotong teks menjadi token-token input model.",
+   "role": "SUBWORD",
+   "wikiTitle": "Byte pair encoding",
+   "sourceUrl": "https://www.gabormelli.com/RKB/Byte-Pair_Encoding",
+   "imageUrl": "https://www.gabormelli.com/RKB/images/1/12/2016_NeuralMachineTranslationofRareW_Fig1.png",
+   "pageTitle": "Byte-Pair Encoding (BPE) Algorithm - GM-RKB",
+   "credit": "www.gabormelli.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tokenizer-bpe",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tokenizer-bpe.png",
+   "searchQuery": "Byte pair encoding model"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Transformer 2017",
+   "caption": "Arsitektur attention yang membaca seluruh konteks sekaligus.",
+   "role": "ATTENTION IS ALL YOU NEED",
+   "wikiTitle": "Transformer (machine learning model)",
+   "sourceUrl": "https://domino.ai/blog/transformers-self-attention-to-the-rescue?utm_source=filice.beehiiv.com&utm_medium=referral&utm_campaign=siri-gets-an-mba-autonomous-agents-and-the-1-person-unicorn",
+   "imageUrl": "https://cdn.sanity.io/images/kuana2sp/production-main/8f5a2c61102f08343929746d937bfc30cb4c9b3f-4248x2264.png?w=1920&fit=max&auto=format",
+   "pageTitle": "Transformers models in machine learning: self-attention to the rescue",
+   "credit": "domino.ai",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/transformer-2017",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/transformer-2017.png",
+   "searchQuery": "Transformer (machine learning model) model"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Konteks jendela model",
+   "caption": "Ruang memori token yang dapat ‘dibaca’ model dalam satu permintaan.",
+   "role": null,
+   "wikiTitle": "Large language model",
+   "sourceUrl": "https://em360tech.com/tech-articles/what-large-language-model-llm-definition-examples-use-cases?trk=article-ssr-frontend-pulse_little-text-block",
+   "imageUrl": "https://em360tech.com/sites/default/files/inline-images/how-do-llms-work.jpg",
+   "pageTitle": "Large Language Model (LLM): Examples & Real-World Use EM360Tech",
+   "credit": "em360tech.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konteks-jendela-model",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konteks-jendela-model.jpg",
+   "searchQuery": "Large language model model"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Prediksi token berikutnya",
+   "caption": "Mekanisme autoregresif yang melahirkan teks token demi token.",
+   "role": null,
+   "wikiTitle": "Large language model",
+   "sourceUrl": "https://www.labellerr.com/blog/an-introduction-to-large-language-models-llms/",
+   "imageUrl": "https://cdn.labellerr.com/Foundation%20Models/Introduction%20to%20LLM/example%20of%20LLMs.webp",
+   "pageTitle": "Large Language Models: What Is It & Its Applications Updated",
+   "credit": "www.labellerr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/prediksi-token-berikutnya",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/prediksi-token-berikutnya.png",
+   "searchQuery": "Large language model model"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

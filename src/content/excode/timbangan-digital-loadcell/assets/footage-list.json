@@ -1,0 +1,223 @@
+{
+ "slug": "timbangan-digital-loadcell",
+ "channel": "excode",
+ "title": "Timbangan Digital Load Cell — Logam yang Melengkung Membaca Berat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Logam melengkung membaca beratmu. Strain gauge timbangan digital mengubah lengkungan mikro menjadi angka kilogram di layar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LOGAM MELENGKUNG TAK TERLIHAT — Mikron di bawah beban.",
+   "dateLabel": "Load cell elastis",
+   "brief": "Load cell timbangan digital adalah balok logam khusus yang dirancang melengkung secara elastis sangat kecil oleh beban di atasnya. Kelengkungan mikroskopisnya jauh terlalu kecil untuk dilihat mata manusia yang mengamati permukaan logamnya i",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KAWAT MENEMPEL MEREGANG — Resistansi berubah.",
+   "dateLabel": "Strain gauge permukaan",
+   "brief": "Di permukaan load cell ditempelkan strain gauge berupa kawat resistif ultra tipis yang ikut meregang mengikuti kelengkungan logamnya. Perenggangan kawat itu mengubah panjang dan penampangnya sehingga nilai resistansi listriknya berubah seca",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · JEMBATAN MENGUBAH MIKRO JADI ANGKA — Gram demi gram terbaca.",
+   "dateLabel": "Wheatstone presisi",
+   "brief": "Sirkuit jembatan Wheatstone mengukur perubahan resistansi strain gauge yang sangat kecil itu dengan presisi elektronik yang tinggi. Perubahan mikro itu diubah sirkuitnya menjadi angka berat dalam satuan gram yang ditampilkan layar timbangan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KALIBRASI MENJAGA KEJUJURAN — Nol dan rentang dijaga.",
+   "dateLabel": "Anak timbang standar",
+   "brief": "Produsen mengkalibrasi load cell dan sirkuit timbangan digitalnya dengan anak timbang standar pabrik sebelum dijual ke pasaran. Pengguna yang menaruh timbangan di permukaan datar keras menjaga bacaan strain gauge-nya tetap jujur setiap pema",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lengkungan mikro menjadi angka gram.",
+   "dateLabel": "Sensor timbangan",
+   "brief": "Load cell timbangan melengkung elastis mikroskopis oleh beban dan strain gauge di permukaannya mengubah regangan itu menjadi perubahan resistansi proporsional. Jembatan Wheatstone mengubah perubahan mikro itu menjadi angka berat presisi gra",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Logam yang membaca berat tanpa jarum.",
+   "dateLabel": "Timbangan harian",
+   "brief": "Timbangan digital tidak memiliki pegas atau jarum mekanis sama sekali di dalam tubuhnya yang datar itu. Kelengkungan logam tak terlihatnya adalah sensor berat modern yang paling presisi di dapur dan kamar mandi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Load cell timbangan digital",
+   "caption": "Balok logam elastis timbangan yang melengkung mikroskopis oleh beban mengubah bacaan strain gaugenya menjadi berat.",
+   "role": "LENGKUNG MIKRO",
+   "wikiTitle": "Load cell",
+   "sourceUrl": "https://www.realpars.com/blog/load-cell",
+   "imageUrl": "https://cdn.prod.website-files.com/65f854814fd223fc3678ea53/65f854814fd223fc3678f9d4_Strain-Gauge-Load-Cell.png",
+   "pageTitle": "What Is a Load Cell? Types of Load Cells - RealPars",
+   "credit": "www.realpars.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/load-cell-timbangan-digital",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/load-cell-timbangan-digital.png",
+   "searchQuery": "Load cell cell"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Strain gauge resistif",
+   "caption": "Kawat ultra tipis di permukaan load cell yang resistansinya berubah mengikuti regangan lengkungan logamnya.",
+   "role": "RESISTANSI BERUBAH",
+   "wikiTitle": "Strain gauge",
+   "sourceUrl": "https://electricalworkbook.com/strain-gauge-load-cell/",
+   "imageUrl": "https://electricalworkbook.com/wp-content/uploads/2021/07/Strain-Gauge-Load-cell.png",
+   "pageTitle": "What is Strain Gauge Load Cell? Working Principle, Construction & Applications - ElectricalWorkbook",
+   "credit": "electricalworkbook.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/strain-gauge-resistif",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/strain-gauge-resistif.png",
+   "searchQuery": "Strain gauge cell"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Timbangan dapur dan badan",
+   "caption": "Perangkat rumah yang strain gauge load cell-nya membaca berat makanan dan tubuh penggunanya setiap hari.",
+   "role": null,
+   "wikiTitle": "Kitchen bathroom scales",
+   "sourceUrl": "https://www.scalesplus.com/blog/the-5-best-bathroom-scales-to-help-you-keep-your-new-years-resolution/",
+   "imageUrl": "https://www.scalesplus.com/product_images/uploaded_images/img2119-09843.1594392334.png",
+   "pageTitle": "The 5 Best Bathroom Scales to Help You Keep Your New Yearâs Resolution - Scales Plus",
+   "credit": "www.scalesplus.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/timbangan-dapur-dan-badan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/timbangan-dapur-dan-badan.png",
+   "searchQuery": "Kitchen bathroom scales cell"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Jembatan Wheatstone timbangan",
+   "caption": "Rangkaian resistansi presisi pengubah mikro perubahan strain gauge menjadi sinyal berat yang dapat diukur sirkuitnya.",
+   "role": null,
+   "wikiTitle": "Wheatstone bridge",
+   "sourceUrl": "https://www.careers360.com/physics/wheatstone-bridge-topic-pge",
+   "imageUrl": "https://learn.careers360.com/media/uploads/2018/03/03/new-doc-2018-02-24-1_38.jpg",
+   "pageTitle": "Wheatstone Bridge - Definition, Working Principle, Formula, Application, FAQs",
+   "credit": "www.careers360.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jembatan-wheatstone-timbangan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jembatan-wheatstone-timbangan.jpg",
+   "searchQuery": "Wheatstone bridge cell"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

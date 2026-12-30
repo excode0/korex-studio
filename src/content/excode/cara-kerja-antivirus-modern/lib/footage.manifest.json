@@ -1,0 +1,79 @@
+{
+ "slug": "cara-kerja-antivirus-modern",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jutaan file diperiksa diam-diam. Antivirus modern tidak hanya mencocokkan sidik malware lama — ia membaca perilaku progr...\"",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/prolog.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SIDIK YANG DIKENAL — Katalog penjahat lama.",
+   "description": "Footage bab: Katalog penjahat lama. (Signature matching). Narasi: Lapisan pertama antivirus mencocokkan sidik digital file dengan basis data malware yang dikenal. File yang sidiknya cocok langsung ditandai dan dikarantina. Car...",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENILAI BENTUK FILE — Dugaan dari struktur.",
+   "description": "Footage bab: Dugaan dari struktur. (Analisis heuristik). Narasi: File asing diurai strukturnya untuk mencari ciri yang lazim pada malware baru. Skor kecurigaan menentukan pemeriksaan lanjutan atau isolasinya. Heuristik menang...",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGINTAI PERILAKU — Aksi lebih penting dari nama.",
+   "description": "Footage bab: Aksi lebih penting dari nama. (Pemantauan runtime). Narasi: Lapisan perilaku mengawasi apa yang benar-benar dilakukan program saat berjalan. Enkripsi massal file atau injeksi ke proses lain memicu blokir seketika. Ancama...",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · AWAN MENJAGA BARU — Katalog yang bernapas.",
+   "description": "Footage bab: Katalog yang bernapas. (Pembelajaran mesin). Narasi: Produk modern mengunggah metadata file mencurigakan ke analisis cloud vendor. Model pembelajaran mesin memperbarui deteksi untuk jutaan pengguna sekaligus. Basi...",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga mata mengawasi setiap file.",
+   "description": "Footage penutup jawaban: Signature mengenal yang lama, heuristik menilai yang asing, perilaku menghentikan yang berbahaya. Antivirus modern adalah sistem imun yang d...",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/vonis.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Deteksi jadi perlombaan adaptasi.",
+   "description": "Footage sesudahnya: Setiap varian baru memaksa basis data dan model diperbarui lebih cepat. Batas antara file asing dan sah kini digambar oleh perilaku....",
+   "expectedFile": "footage/cara-kerja-antivirus-modern/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-antivirus-modern/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

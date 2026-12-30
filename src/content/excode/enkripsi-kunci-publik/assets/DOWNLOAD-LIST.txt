@@ -1,0 +1,59 @@
+DOWNLOAD LIST — enkripsi-kunci-publik (channel excode)
+Judul: Kunci Publik — Kotak Surat yang Hanya Pemiliknya Bisa Buka
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Public-key cryptography, RSA (cryptosystem), Kunci Publik
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ada jenis brankas yang siapa pun bisa menguncinya, tapi hanya pemiliknya yang bisa membuka. Itulah kunci publik: kotak surat tertutup yang m
+     Isi narasi:  Kunci Publik — Kotak Surat yang Hanya Pemiliknya Bisa Buka
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hanya pemilik membuka.
+     Isi narasi:  Bayangkan kotak surat logam dengan slot di depan rumah. Siapa pun bisa memasukkan amplop terkunci lewat slot itu. Hanya pemilik dengan kunci yang bisa mengambil
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Berbagi tanpa berbagi rahasia.
+     Isi narasi:  Pada 1976 Diffie dan Hellman menguraikan gagasan kunci publik. Setahun kemudian RSA mewujudkan sistem praktis pertamanya. Untuk pertama kalinya, orang asing bis
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kunci privat juga bisa menandatangani.
+     Isi narasi:  Kunci publik mengenkripsi, kunci privat mendekripsi pesan rahasia. Dibalik, kunci privat menandatangani dan semua orang bisa memverifikasi dengan kunci publik. 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Di balik gembokmu.
+     Isi narasi:  Setiap koneksi HTTPS memakai pertukaran kunci publik di awal handshake. Email, VPN, dan tanda tangan digital memakai pasangan yang sama. Kotak surat 1977 itu ki
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Berbagi kunci tanpa membocorkan rahasia.
+     Isi narasi:  Kunci publik mengunci untuk semua, kunci privat membuka hanya untuk pemilik. Pasangan asimetris 1977 ini adalah fondasi kepercayaan digital modern.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kuantum mengancam, kriptografi pasca-kuantum lahir.
+     Isi narasi:  Komputer kuantum cukup besar dapat mengancam RSA di masa depan. Standar kriptografi pasca-kuantum kini disiapkan sebelum hari itu tiba.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

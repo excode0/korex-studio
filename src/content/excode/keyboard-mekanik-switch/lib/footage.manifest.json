@@ -1,0 +1,79 @@
+{
+ "slug": "keyboard-mekanik-switch",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Setiap tombol punya sakelar sendiri. Switch mekanik di bawah keycapmu menekan pegas dan kontak logam pada tiap ketukan....\"",
+   "expectedFile": "footage/keyboard-mekanik-switch/prolog.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SAKELAR DI BAWAH SETIAP TOMBOL — Individual presisi.",
+   "description": "Footage bab: Individual presisi. (Bukan membran bersama). Narasi: Keyboard membran murah menekan seluruh lapisan karet bersama untuk mendaftarkan ketukan penggunanya. Keyboard mekanik sebaliknya memasang satu switch lengkap ya...",
+   "expectedFile": "footage/keyboard-mekanik-switch/bab-1.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PEGAS DAN KONTAK EMAS — Tekan turun bunyi.",
+   "description": "Footage bab: Tekan turun bunyi. (Anatomi switch). Narasi: Keycap yang ditekan mendorong stem switch menekan pegas dan menutup sepasang kontak logam tipis di dalamnya. Kontak emas yang menutup itulah yang mengirimkan si...",
+   "expectedFile": "footage/keyboard-mekanik-switch/bab-2.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KARAKTER DAPAT DIPILIH — Selera jari berbeda.",
+   "description": "Footage bab: Selera jari berbeda. (Linear taktil kliky). Narasi: Switch linear bergerak mulus tanpa tonjolan, taktil memberi tonjolan rasa di titik aktifnya, dan kliky berbunyi keras. Setiap jenis switch dirancang untuk prefe...",
+   "expectedFile": "footage/keyboard-mekanik-switch/bab-3.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DAPAT DIGANTI SATU-SATU — Switch rusak diganti.",
+   "description": "Footage bab: Switch rusak diganti. (Modular hot-swap). Narasi: Keyboard mekanik hot-swap mengizinkan switch individual dicabut dan diganti tanpa menyolder sama sekali. Switch yang aus atau rusak dapat diganti satu tombol sa...",
+   "expectedFile": "footage/keyboard-mekanik-switch/bab-4.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu sakelar untuk satu huruf.",
+   "description": "Footage penutup jawaban: Switch mekanik individual menekan pegas dan kontak emas pada setiap ketukan keycap. Karakter linear, taktil, dan kliky adalah pilihan selera...",
+   "expectedFile": "footage/keyboard-mekanik-switch/vonis.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ketukan presisi dari pegas dan emas.",
+   "description": "Footage sesudahnya: Keyboard mekanik adalah ratusan sakelar kecil yang bekerja serempak di bawah jarimu. Menganti satu switch rusak semudah mencabutnya dan mema...",
+   "expectedFile": "footage/keyboard-mekanik-switch/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/keyboard-mekanik-switch/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

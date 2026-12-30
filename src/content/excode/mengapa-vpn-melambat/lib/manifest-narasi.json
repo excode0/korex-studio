@@ -1,0 +1,266 @@
+{
+ "slug": "mengapa-vpn-melambat",
+ "title": "Mengapa VPN Memperlambat Internetmu",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3100,
+ "totalSeconds": 103.3,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Teknologi VPN",
+   "headline": "VPN justru membuat internet lambat.",
+   "lines": [
+    "VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi, jarak server, dan protokol tunel yang berat."
+   ],
+   "audioSec": 8.732,
+   "startFrame": 0,
+   "durationFrames": 262,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi,"
+    },
+    {
+     "index": 1,
+     "text": "jarak server, dan protokol tunel yang berat."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · ENKRIPSI BUKAN GRATIS",
+   "day": 0,
+   "dateLabel": "Kerja prosesor",
+   "headline": "Setiap paket diproses.",
+   "lines": [
+    "Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima.",
+    "Perangkat lemah seperti router murah terasa paling berat menanggung kerja kriptografi ekstra ini.",
+    "CPU yang bekerja lebih keras berarti waktu tempuh tiap paket ikut bertambah."
+   ],
+   "audioSec": 17.656,
+   "startFrame": 262,
+   "durationFrames": 530,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap paket dalam tunel VPN harus dienkripsi"
+    },
+    {
+     "index": 1,
+     "text": "di pengirim dan didekripsi di penerima."
+    },
+    {
+     "index": 2,
+     "text": "Perangkat lemah seperti router murah terasa"
+    },
+    {
+     "index": 3,
+     "text": "paling berat menanggung kerja kriptografi ekstra ini."
+    },
+    {
+     "index": 4,
+     "text": "CPU yang bekerja lebih keras berarti waktu tempuh tiap paket ikut bertambah."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · RUTE MEMUTAR JAUH",
+   "day": 30,
+   "dateLabel": "Geografi server",
+   "headline": "Semakin jauh semakin lambat.",
+   "lines": [
+    "Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet.",
+    "Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang nyata.",
+    "Server terdekat biasanya memberi perlambatan paling kecil dibanding server jauh."
+   ],
+   "audioSec": 15.758,
+   "startFrame": 792,
+   "durationFrames": 473,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Lalu lintas VPN berbelok ke server penyedia"
+    },
+    {
+     "index": 1,
+     "text": "sebelum menuju tujuan akhir di internet."
+    },
+    {
+     "index": 2,
+     "text": "Server di kota lain atau benua"
+    },
+    {
+     "index": 3,
+     "text": "lain menambah waktu tempuh bolak-balik yang nyata."
+    },
+    {
+     "index": 4,
+     "text": "Server terdekat biasanya memberi perlambatan paling kecil dibanding server jauh."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · PROTOKOL MEMBUAT BEDA",
+   "day": 60,
+   "dateLabel": "WireGuard vs OpenVPN",
+   "headline": "Ramping menang.",
+   "lines": [
+    "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut.",
+    "WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil.",
+    "Memilih protokol yang tepat sering lebih berdampak daripada mengganti penyedia."
+   ],
+   "audioSec": 16.782,
+   "startFrame": 1265,
+   "durationFrames": 503,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut."
+    },
+    {
+     "index": 1,
+     "text": "WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil."
+    },
+    {
+     "index": 2,
+     "text": "Memilih protokol yang tepat sering lebih berdampak daripada mengganti penyedia."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · SERVER PENUH PENUH SESAK",
+   "day": 90,
+   "dateLabel": "Kapasitas bersama",
+   "headline": "Jam sibuk terasa.",
+   "lines": [
+    "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk.",
+    "Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata.",
+    "Server kosong di luar jam ramai dapat terasa jauh lebih cepat pada penyedia yang sama."
+   ],
+   "audioSec": 16.642,
+   "startFrame": 1768,
+   "durationFrames": 499,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk."
+    },
+    {
+     "index": 1,
+     "text": "Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata."
+    },
+    {
+     "index": 2,
+     "text": "Server kosong di luar jam ramai"
+    },
+    {
+     "index": 3,
+     "text": "dapat terasa jauh lebih cepat pada penyedia yang sama."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Jaringan pribadi",
+   "headline": "Perlambatan adalah harga rute aman.",
+   "lines": [
+    "Enkripsi, jarak, dan protokol adalah tiga pajak utamanya.",
+    "Server dekat plus WireGuard meminimalkan ketiganya."
+   ],
+   "audioSec": 8.791,
+   "startFrame": 2267,
+   "durationFrames": 264,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Enkripsi, jarak, dan protokol adalah tiga pajak utamanya."
+    },
+    {
+     "index": 1,
+     "text": "Server dekat plus WireGuard meminimalkan ketiganya."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Privasi jaringan",
+   "headline": "Cepat atau aman adalah spesifikasi.",
+   "lines": [
+    "VPN yang baik mengecilkan pajaknya hingga tak terasa.",
+    "Pilihan server dan protokol menentukan pengalaman harianmu."
+   ],
+   "audioSec": 6.937,
+   "startFrame": 2531,
+   "durationFrames": 208,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "VPN yang baik mengecilkan pajaknya hingga tak terasa."
+    },
+    {
+     "index": 1,
+     "text": "Pilihan server dan protokol menentukan pengalaman harianmu."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Virtual private network.",
+    "Wikipedia EN — WireGuard.",
+    "IEEE — VPN performance — research.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2739,
+   "durationFrames": 361,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Virtual private network."
+    },
+    {
+     "index": 2,
+     "text": "Wikipedia EN — WireGuard."
+    },
+    {
+     "index": 3,
+     "text": "IEEE — VPN performance — research."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

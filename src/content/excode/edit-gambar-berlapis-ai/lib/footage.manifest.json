@@ -1,0 +1,79 @@
+{
+ "slug": "edit-gambar-berlapis-ai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu foto, banyak lapisan. Model gambar Nano Banana 3 memecah gambar datar menjadi latar, objek, dan teks yang bisa disu...\"",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/prolog.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 8 DESEMBER 2026 — Lapisan jadi fitur utama.",
+   "description": "Footage bab: Lapisan jadi fitur utama. (Google merilis). Narasi: Google merilis model gambar Nano Banana 3 pada 8 Desember 2026. Fitur utamanya adalah menyunting satu objek secara presisi tanpa mengubah komposisi gambar lain....",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · FOTO MENJADI TUMPUKAN — Satu gambar, banyak lembar.",
+   "description": "Footage bab: Satu gambar, banyak lembar. (Layer editable). Narasi: Model ini memecah gambar datar menjadi lapisan latar, grafis, objek, dan teks. Tiap lapisan dapat disunting, dipindah, atau dihapus sendiri-sendiri. Foto yang d...",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PNG TRANSPARAN — Objek dicabut utuh.",
+   "description": "Footage bab: Objek dicabut utuh. (Mask presisi). Narasi: Objek dapat diisolasi menghasilkan PNG berlatar transparan yang siap tempel di karya lain. Warna dapat diganti memakai kode hex langsung pada objek terpilih. Ko...",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KELUAR SEBAGAI VEKTOR — Teks tetap bisa disunting.",
+   "description": "Footage bab: Teks tetap bisa disunting. (SVG berlapis). Narasi: Model ini mengekspor berkas vektor SVG berlapis sebagai keluaran lain. Teks di dalamnya tetap dapat disunting langsung sebagai teks, bukan piksel mati. Gambar A...",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu gambar, banyak lembar kerja.",
+   "description": "Footage penutup jawaban: Nano Banana 3 memecah foto menjadi lapisan yang bisa disunting terpisah sejak Desember 2026. Ekspor SVG-nya bahkan menjaga teks tetap hidup ...",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/vonis.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Editor gambar berubah paradigma.",
+   "description": "Footage sesudahnya: Alur kerja desain kini dimulai dari pemecahan lapisan otomatis oleh model. Keterampilan memisah objek menjadi standar baru editor gambar AI....",
+   "expectedFile": "footage/edit-gambar-berlapis-ai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/edit-gambar-berlapis-ai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "penguat-sinyal-wifi-repeater",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Zona mati sinyalmu dijangkau ulang. Repeater WiFi memancarkan ulang sinyal router utamanya ke sudut mati rumahmu....\"",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/prolog.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SUDUT RUMAH MATI SINYAL — Perangkat terputus total.",
+   "description": "Footage bab: Perangkat terputus total. (Zona tanpa WiFi router). Narasi: Di sudut-sudut jauh dan lantai lain rumah penggunanya, sinyal WiFi router utama yang diletakkan di ruang tengah sering hilang total sama sekali. Perangkat-peran...",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/bab-1.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · REPEATER MENERIMA SEBAGAI KLIEN — Sinyal lemah diterima.",
+   "description": "Footage bab: Sinyal lemah diterima. (Terhubung ke router utama). Narasi: Repeater WiFi pertama-tama terhubung sebagai klien nirkabel menerima sinyal WiFi router utama rumah penggunanya dari posisinya yang strategis di tengah rumah it...",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/bab-2.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MEMANCAR ULANG DAYA SENDIRI — Zona mati terjangkau kini.",
+   "description": "Footage bab: Zona mati terjangkau kini. (Titik akses lanjutan jadi). Narasi: Secara serentak repeater WiFi itu kemudian memancarkan ulang sinyal yang diterimanya dengan dayanya sendiri sebagai titik akses lanjutan berkode nama yang sama ...",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/bab-3.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SALAH TEMPAT PERLUASAN GAGAL — Hanya memperkuat kelemahannya.",
+   "description": "Footage bab: Hanya memperkuat kelemahannya. (Terlalu jauh dari router). Narasi: Repeater WiFi yang ditempatkan terlalu jauh dari router utama rumah penggunanya hanya memperkuat sinyal lemah yang diterimanya sendiri tanpa manfaat nyata. Pene...",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/bab-4.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jembatan sinyal ke zona mati rumahmu.",
+   "description": "Footage penutup jawaban: Repeater WiFi menerima sinyal router utama rumah penggunanya sebagai klien nirkabelnya dari posisi tengah strategis lalu secara serentak mem...",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/vonis.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Titik tengah penentu jangkauan rumahmu.",
+   "description": "Footage sesudahnya: Repeater WiFi yang baik ditempatkan persis di tengah antara router utama dan zona mati sinyal rumah penggunanya untuk penerimaan kuat dan pa...",
+   "expectedFile": "footage/penguat-sinyal-wifi-repeater/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/penguat-sinyal-wifi-repeater/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

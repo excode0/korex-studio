@@ -1,0 +1,79 @@
+{
+ "slug": "arm-vs-x86-prosesor",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ponselmu hampir pasti memakai ARM, laptop kantormu hampir pasti x86. Bukan soal siapa lebih cepat hari ini — ini dua fil...\"",
+   "expectedFile": "footage/arm-vs-x86-prosesor/prolog.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEDERHANA DAN HEMAT — Instruksi kecil, daya kecil.",
+   "description": "Footage bab: Instruksi kecil, daya kecil. (ARM RISC 1985). Narasi: ARM lahir di Acorn Computers Inggris pada 1985 sebagai prosesor RISC. Instruksinya sederhana dan seragam sehingga chipnya hemat daya dan murah dibuat. Itulah DN...",
+   "expectedFile": "footage/arm-vs-x86-prosesor/bab-1.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPLEKS DAN BERSEJARAH — Kompatibilitas sebagai mahkota.",
+   "description": "Footage bab: Kompatibilitas sebagai mahkota. (x86 CISC 1978). Narasi: Keluarga x86 bermula dari Intel 8086 pada 1978. Instruksinya kompleks dan panjang, tetapi program lama tetap berjalan sampai hari ini. Kompatibilitas mundur itu...",
+   "expectedFile": "footage/arm-vs-x86-prosesor/bab-2.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · Ponsel MEMILIH ARM — Baterai adalah segalanya.",
+   "description": "Footage bab: Baterai adalah segalanya. (Efisiensi menang). Narasi: Ponsel tidak punya ruang untuk daya x86 klasik. ARM menang telak karena efisiensinya per watt. Praktis seluruh ponsel dan tablet dunia kini berbasis ARM....",
+   "expectedFile": "footage/arm-vs-x86-prosesor/bab-3.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BATAS MENGABUR KINI — Label lama, isi baru.",
+   "description": "Footage bab: Label lama, isi baru. (Saling meminjam). Narasi: ARM kini masuk laptop dan server kelas atas dengan performa besar. x86 modern mengurai instruksi kompleksnya menjadi operasi sederhana secara internal. Perang l...",
+   "expectedFile": "footage/arm-vs-x86-prosesor/bab-4.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua jalan menuju otak yang sama fungsinya.",
+   "description": "Footage penutup jawaban: ARM menang di hemat daya dan ponsel; x86 menang di warisan kompatibilitas PC. Hari ini batasnya adalah ekosistem, bukan sekadar instruksi....",
+   "expectedFile": "footage/arm-vs-x86-prosesor/vonis.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Apple Silicon bukti pergeseran.",
+   "description": "Footage sesudahnya: Chip Apple berbasis ARM sejak 2020 menunjukkan ARM dapat menanggung laptop kelas atas. Perbatasan 1985–1978 itu kini benar-benar kabur....",
+   "expectedFile": "footage/arm-vs-x86-prosesor/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/arm-vs-x86-prosesor/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

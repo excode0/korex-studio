@@ -1,0 +1,104 @@
+{
+ "slug": "gps-jam-angkasa",
+ "version": "editorial-2.0",
+ "editorialNote": "Naskah ditulis ulang dengan gaya explainer: satu pertanyaan, satu rantai sebab-akibat, analogi konkret. Fakta tetap mengikuti manifest bersumber.",
+ "eraStart": "1978-01-01",
+ "verificationDate": "2026-12-25",
+ "hook": "Ponselmu tahu lokasimu sampai hitungan meter — dari jam di langit. Bukan kamera, bukan peta. Jam. Kok bisa?",
+ "statusNote": "GPS menentukan posisi dari sinyal waktu satelit berjam atom. Penerima menyelesaikan jarak dari beberapa satelit untuk menemukan posisi, termasuk mengoreksi bias jam penerima. Efek relativitas membuat jam satelit bergeser bersih sekitar 38 mikrodetik per hari.",
+ "summary": "GPS bekerja dari puluhan satelit yang mengorbit Bumi dan membawa jam atom presisi. Setiap satelit menyiarkan waktu dan posisinya; penerima di Bumi menghitung jarak dari selisih waktu sinyal, lalu menyelesaikan irisan beberapa lingkaran jarak untuk menentukan posisi. Karena efek relativitas, jam satelit bergeser bersih sekitar 38 mikrodetik per hari dibanding jam di Bumi, sehingga koreksi relativitas diterapkan agar posisi tetap akurat.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · JAM DI LANGIT",
+   "dateLabel": "Satelit GPS",
+   "headline": "Satelit hanya terus menyiarkan waktu.",
+   "art": "map",
+   "highlight": [
+    "JAM ATOM",
+    "KECEPATAN CAHAYA"
+   ],
+   "lines": [
+    "GPS bekerja dengan puluhan satelit yang mengorbit Bumi.",
+    "Setiap satelit membawa jam atom dan terus menyiarkan dua hal: waktu saat ini, dan posisinya sendiri.",
+    "Sinyal itu bergerak dengan kecepatan cahaya. Ponselmu menghitung selisih waktunya, lalu mengubahnya jadi jarak."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · IRISAN LINGKARAN",
+   "dateLabel": "Trilaterasi",
+   "headline": "Satu satelit, satu lingkaran jarak.",
+   "art": "city",
+   "highlight": [
+    "3 SATELIT",
+    "1 TITIK"
+   ],
+   "lines": [
+    "Dari satu satelit, ponselmu hanya tahu satu hal: jaraknya ke satelit itu.",
+    "Di permukaan Bumi, jarak yang sama membentuk lingkaran. Dengan tiga satelit, tiga lingkaran itu berpotongan di satu titik.",
+    "Satelit keempat dibutuhkan untuk mengoreksi jam ponselmu sendiri, yang jauh kurang presisi dibanding jam atom."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · EFEK RELATIVITAS",
+   "dateLabel": "38 Mikrodetik per Hari",
+   "headline": "Jam di orbit tidak sama dengan jam di Bumi.",
+   "art": "archive",
+   "highlight": [
+    "38 µs/HARI",
+    "10 kilometer"
+   ],
+   "lines": [
+    "Di ketinggian orbit, jam satelit berjalan berbeda dibanding jam di permukaan Bumi.",
+    "Gabungan efek kecepatan dan gravitasi membuat jam satelit bergeser sekitar 38 mikrodetik per hari.",
+    "Kedengarannya sangat kecil. Tapi tanpa koreksi itu, posisimu bisa meleset sekitar sepuluh kilometer hanya dalam sehari."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · SIAPA YANG MENGHITUNG",
+   "dateLabel": "Di Ponselmu",
+   "headline": "Satelit tidak tahu kamu di mana.",
+   "art": "city",
+   "highlight": [
+    "SIARAN WAKTU",
+    "CHIP PONSEL"
+   ],
+   "lines": [
+    "Satelit tidak menghitung posisimu. Ia hanya mengumumkan: sekarang jam sekian, dan aku ada di koordinat ini.",
+    "Semua perhitungan jarak, irisan lingkaran, dan koreksi jam dikerjakan oleh chip di ponselmu.",
+    "Dalam hitungan milidetik, ponselmu menyelesaikan matematika yang dulu butuh komputer besar."
+   ]
+  }
+ ],
+ "verdict": {
+  "id": "vonis",
+  "chapter": "KESIMPULAN",
+  "dateLabel": "GPS",
+  "headline": "Waktu adalah posisi.",
+  "art": "city",
+  "highlight": [
+   "WAKTU = POSISI"
+  ],
+  "lines": [
+   "Pada dasarnya GPS adalah soal waktu: jam atom di angkasa, sinyal secepat cahaya, dan satu koreksi relativitas.",
+   "Semua itu bekerja bersamaan agar titik di peta tetap jujur."
+  ]
+ },
+ "aftermath": {
+  "id": "sesudahnya",
+  "chapter": "SESUDAHNYA",
+  "dateLabel": "Setiap Hari",
+  "headline": "Einstein di saku.",
+  "art": "map",
+  "highlight": [
+   "38 µs/HARI"
+  ],
+  "lines": [
+   "Tanpa koreksi 38 mikrodetik per hari, navigasi modern bisa meleset kilometer hanya dalam sehari.",
+   "Jadi setiap kali kamu membuka peta, teori relativitas ikut bekerja di dalam sakumu."
+  ]
+ }
+}

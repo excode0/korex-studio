@@ -1,0 +1,79 @@
+{
+ "slug": "ssd-nvme-vs-sata",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Rel PCIe melawan jalan lama SATA. SSD NVMe mengakses kilatnya melalui ribuan antrian paralel jauh melampaui batas SATA l...\"",
+   "expectedFile": "footage/ssd-nvme-vs-sata/prolog.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATA WARISAN CAKRAM MAGNETIK — Enam ratus megabyte batas.",
+   "description": "Footage bab: Enam ratus megabyte batas. (Satu antrian lama). Narasi: Antarmuka SATA lahir untuk cakram keras magnetik berputar yang hanya memiliki satu aktuator kepala baca tulis di dalamnya. Warisan satu antrian itu membatasi SS...",
+   "expectedFile": "footage/ssd-nvme-vs-sata/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · NVME JALUR PCIe LEBAR — Jalan raya data komputer.",
+   "description": "Footage bab: Jalan raya data komputer. (Jalur khusus kilat). Narasi: Protokol NVMe mengakses kilat melalui jalur PCIe komputer yang lebar dengan ribuan antrian perintah paralelnya. Setiap jalur PCIe membawa perintah baca tulis se...",
+   "expectedFile": "footage/ssd-nvme-vs-sata/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · NVME RIBUAN ANTRIAN PARALEL — PCIe khusus kilat.",
+   "description": "Footage bab: PCIe khusus kilat. (64 ribu antrian perintah). Narasi: Protokol NVMe dirancang dari awal khusus untuk penyimpanan kilat dengan membagi aksesnya ke hingga enam puluh empat ribu antrian perintah paralel. Setiap antria...",
+   "expectedFile": "footage/ssd-nvme-vs-sata/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BOOT DETIKAN TERASA NYATA — Aplikasi membuka sekejap.",
+   "description": "Footage bab: Aplikasi membuka sekejap. (Sistem operasi kilat NVMe). Narasi: Komputer dengan SSD NVMe memuat sistem operasi dan membuka aplikasi berat dalam hitungan detik saja bagi penggunanya setiap pagi. Perbedaan kecepatan boot itu t...",
+   "expectedFile": "footage/ssd-nvme-vs-sata/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ribuan antrian melawan satu antrian warisan.",
+   "description": "Footage penutup jawaban: SSD NVMe mengakses penyimpanan kilat melalui hingga enam puluh empat ribu antrian perintah paralel PCIe mencapai kecepatan beberapa gigabita...",
+   "expectedFile": "footage/ssd-nvme-vs-sata/vonis.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — PCIe adalah jalan raya, SATA jalan setapak lama.",
+   "description": "Footage sesudahnya: Meng-upgrade dari SATA ke NVMe adalah berpindah dari jalur cakram berputar warisan ke jalan raya kilat paralel ribuan antriannya. Kecepatan ...",
+   "expectedFile": "footage/ssd-nvme-vs-sata/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ssd-nvme-vs-sata/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

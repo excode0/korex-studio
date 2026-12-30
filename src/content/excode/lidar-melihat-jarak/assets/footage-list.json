@@ -1,0 +1,229 @@
+{
+ "slug": "lidar-melihat-jarak",
+ "channel": "excode",
+ "title": "LiDAR — Mengukur Dunia dengan Denyut Cahaya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "LiDAR tidak benar-benar ‘melihat’. Ia menembakkan denyut laser, mengukur berapa lama denyut itu pulang, dan dari waktu tempuh itu menghitung jarak dengan presisi sentimeter. Jutaan denyut per detik kemudian menyusun awan titik tiga dimensi ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENGUKUR DENGAN WAKTU CAHAYA — Jarak adalah waktu tempuh.",
+   "dateLabel": "Time-of-flight",
+   "brief": "LiDAR menembakkan pulsa laser singkat ke arah yang ditargetkan. Cahaya pulsa memantul dari objek dan kembali ke detektor. Waktu pulang-pergi itu dikali setengah kecepatan cahaya menjadi jarak persis.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · JUTAAN TITIK MENJADI PETA — Awan alih-alih foto.",
+   "dateLabel": "Point cloud",
+   "brief": "Ribuan sampai jutaan denyut per detik menyambar ke berbagai arah. Tiap denyut menghasilkan satu titik berkoordinat tiga dimensi. Bersama-sama mereka membentuk awan titik yang adalah peta padat real-time.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TERBANG MEMETAKAN BUMI — Menembus sela kanopi hutan.",
+   "dateLabel": "LiDAR udara arkeologi",
+   "brief": "Pesawat membawa LiDAR memindai medan dari udara dengan denyut ke bawah. Di hutan lebat, sebagian pulsa menyusup celah pohon hingga ke tanah. Arkeolog menemukan struktur kuno tersembunyi yang tak terlihat dari foto udara.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MATA MOBIL OTONOM — Melihat tanpa lampu pun bisa.",
+   "dateLabel": "Persepsi kendaraan",
+   "brief": "Mobil otonom memakai LiDAR memetakan jalan, pejalan, dan kendaraan sekitar dalam milidetik. Data jaraknya melengkapi kamera yang bergantung pada cahaya dan warna. Sensor yang bekerja dalam gelap total itulah yang membuatnya berharga.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Peta dari gema, bukan dari gambar.",
+   "dateLabel": "Penginderaan Jarak",
+   "brief": "Waktu tempuh pulsa laser menjadi jarak; jutaan titik menjadi dunia tiga dimensi. LiDAR mengukur dengan cahaya apa yang kamera hanya bisa tebak.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Makin kecil masuk ponsel.",
+   "dateLabel": "LiDAR Konsumer",
+   "brief": "LiDAR mini kini tertanam di ponsel dan tablet kelas atas untuk fokus dan pengukuran. Pengukur cahaya itu berpindah dari pesawat survei ke sakumu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "LiDAR scanner",
+   "caption": "Sensor yang memancarkan pulsa laser dan menghitung jarak dari waktu tempuhnya.",
+   "role": "TIME-OF-FLIGHT",
+   "wikiTitle": "Lidar",
+   "sourceUrl": "https://topodrone.com/product/lidar/",
+   "imageUrl": "https://topodrone.com/upload/iblock/318/fph0a2nx5lm6jsl80pqiy3h8mw1v6tqm/DJI_Zenmuse_L3_5.webp",
+   "pageTitle": "LiDAR - Buy from TOPODRONE",
+   "credit": "topodrone.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lidar-scanner.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Starfire_Optical_Range_-_sodium_laser.jpg?width=1400",
+   "existingFile": "photos/lidar-scanner.jpg",
+   "sizeBytes": 780507,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lidar-scanner.webp",
+   "searchQuery": "Lidar"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Point cloud",
+   "caption": "Awan jutaan titik tiga dimensi hasil pemindaian LiDAR.",
+   "role": "AWAN TITIK",
+   "wikiTitle": "Point cloud",
+   "sourceUrl": "https://altigator.com/en/lidar-point-cloud-landscape_2/",
+   "imageUrl": "https://altigator.com/wp-content/uploads/lidar-point-cloud-landscape_2.jpg",
+   "pageTitle": "Lidar UAV point cloud - AltiGator Drone & UAV Technologies",
+   "credit": "altigator.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/point-cloud",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/point-cloud.jpg",
+   "searchQuery": "Point cloud lidar"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jalan dan medan udara",
+   "caption": "Ruang tempat LiDAR memetakan jarak dalam tiga dimensi.",
+   "role": null,
+   "wikiTitle": "Lidar",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lidar",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Starfire_Optical_Range_-_sodium_laser.jpg",
+   "pageTitle": "File:Starfire Optical Range - sodium laser.jpg",
+   "credit": "Wikimedia Commons",
+   "license": "Public domain",
+   "targetPath": "photos/jalan-dan-medan-udara.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Starfire_Optical_Range_-_sodium_laser.jpg?width=1400",
+   "existingFile": "photos/jalan-dan-medan-udara.jpg",
+   "sizeBytes": 780507
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pulsa laser pulang-pergi",
+   "caption": "Mekanisme pengukuran jarak dari lama perjalanan cahaya pulsa.",
+   "role": null,
+   "wikiTitle": "Lidar",
+   "sourceUrl": "https://www.slashgear.com/774991/what-is-lidar-and-how-does-it-work/",
+   "imageUrl": "https://www.slashgear.com/img/gallery/what-is-lidar-and-how-does-it-work/what-is-lidar-1645467740.jpg",
+   "pageTitle": "What Is LiDAR And How Does It Work?",
+   "credit": "www.slashgear.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pulsa-laser-pulang-pergi.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Starfire_Optical_Range_-_sodium_laser.jpg?width=1400",
+   "existingFile": "photos/pulsa-laser-pulang-pergi.jpg",
+   "sizeBytes": 780507,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pulsa-laser-pulang-pergi.jpg",
+   "searchQuery": "Lidar"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

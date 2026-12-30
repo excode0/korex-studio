@@ -1,0 +1,243 @@
+{
+ "slug": "passkey-pengganti-password",
+ "title": "Passkey — Kata Sandi yang Tak Bisa Dicuri dari Server",
+ "subtitle": "Kriptografi kunci publik: situs menyimpan kunci publik, bukan rahasimu",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "WebAuthn / FIDO2",
+ "eraStart": "2019-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2019",
+ "status": "historis",
+ "statusNote": "WebAuthn distandardisasi W3C pada 2019 dan passkey menjadi fitur platform utama sejak 2022; dukungan tiap layanan bervariasi.",
+ "contentWarning": "Konten edukasi autentikasi. Passkey dijelaskan sebagai kriptografi kunci publik untuk login sah pengguna sendiri.",
+ "hook": "Tidak ada kata sandi untuk dicuri. Passkey menyimpan kunci privat di perangkatmu; server hanya menyimpan kunci publik yang tak berguna tanpa sidik jarimu.",
+ "summary": "Passkey adalah kredensial berbasis WebAuthn/FIDO2 yang memakai kriptografi kunci publik: perangkat pengguna membuat pasangan kunci per situs, kunci privat tetap di perangkat (dibuka dengan biometrik atau PIN lokal), dan server hanya menyimpan kunci publik. Karena tidak ada rahasia bersama yang disimpan server, kebocoran basis data server tidak membocorkan kredensial pengguna, dan phishing ditolak karena respons kripto terikat pada origin situs yang sebenarnya.",
+ "cast": [
+  {
+   "label": "Passkey (WebAuthn)",
+   "caption": "Kredensial kunci publik per situs yang dibuka biometrik di perangkat.",
+   "role": "FIDO2 · WEBAUTHN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Passkey",
+   "wikiTitle": "Passkey",
+   "imageUrl": "/assets/photos/passkey-pengganti-password/passkey-webauthn.jpg",
+   "credit": "www.iphones.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Server penyimpan kunci publik",
+   "caption": "Pihak yang hanya memegang kunci publik tanpa akses ke rahasia pengguna.",
+   "role": "TANPA RAHASIA",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/WebAuthn",
+   "wikiTitle": "WebAuthn",
+   "imageUrl": "/assets/photos/passkey-pengganti-password/server-penyimpan-kunci-publik.png",
+   "credit": "gate.ac",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Peramban dan ponsel",
+   "caption": "Tempat passkey dibuat dan dibuka dengan biometrik lokal.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Passkey",
+   "wikiTitle": "Passkey",
+   "imageUrl": "/assets/photos/passkey-pengganti-password/peramban-dan-ponsel.png",
+   "pageTitle": "File:Bitwarden Passkey window screenshot.png",
+   "credit": "Software: Bitwarden Inc. Screenshot: VulcanSphere",
+   "license": "GPLv3"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Server tanpa rahasia",
+   "caption": "Arsitektur yang membuat kebocoran basis data tidak membocorkan kredensial.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Passkey",
+   "wikiTitle": "Passkey",
+   "imageUrl": "/assets/photos/passkey-pengganti-password/server-tanpa-rahasia.webp",
+   "pageTitle": "File:Bitwarden Passkey window screenshot.png",
+   "credit": "www.business-standard.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · TIDAK ADA YANG DICURI SERVER",
+   "day": 0,
+   "dateLabel": "Kunci publik saja",
+   "headline": "Rahasia tinggal di rumah.",
+   "lines": [
+    "Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu.",
+    "Kunci privat tetap di perangkat dan hanya terbuka dengan sidik jari atau wajahmu.",
+    "Server hanya menyimpan kunci publik — yang tidak berguna dicuri orang lain."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PRIVAT DI PERANGKAT",
+    "PUBLIK DI SERVER"
+   ]
+  },
+  {
+   "chapter": "BAB · PHISHING GAGAL STRUKTUR",
+   "day": 30,
+   "dateLabel": "Terikat origin",
+   "headline": "Situs palsu ditolak.",
+   "lines": [
+    "Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat.",
+    "Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah.",
+    "Karena itu trik halaman login palsu runtuh secara matematika."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ANTI PHISHING",
+    "ORIGIN"
+   ]
+  },
+  {
+   "chapter": "BAB · 2019 STANDAR, 2022 MASSAL",
+   "day": 60,
+   "dateLabel": "WebAuthn ke passkey",
+   "headline": "Dari spesifikasi ke saku.",
+   "lines": [
+    "WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey.",
+    "Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum.",
+    "Kredensial tanpa kata sandi pun menjadi fitur bawaan ponsel modern."
+   ],
+   "art": "street",
+   "highlight": [
+    "2019",
+    "2022 MASSAL"
+   ]
+  },
+  {
+   "chapter": "BAB · SIDIK JARI TIDAK PERNAH KELUAR",
+   "day": 90,
+   "dateLabel": "Biometrik lokal",
+   "headline": "Membuka kunci, bukan dikirim.",
+   "lines": [
+    "Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal.",
+    "Data biometrik itu tidak pernah dikirim ke server situs.",
+    "Yang menyeberang jaringan hanyalah bukti kriptografis sesaat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LOKAL",
+    "TANPA KIRIM"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Server tidak punya rahasiamu untuk dicuri.",
+  "lines": [
+   "Passkey menyimpan kunci publik di server dan kunci privat di perangkatmu.",
+   "Phishing runtuh karena respons terikat origin situs yang sebenarnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Autentikasi Modern",
+  "highlight": [
+   "WEBAUTHN",
+   "FIDO2"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kata sandi perlahan mundur.",
+  "lines": [
+   "Layanan besar kini menawarkan passkey sebagai metode utama masuk akun.",
+   "Kebocoran basis data kehilangan bahan bakarnya yang paling berharga."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Akun",
+  "highlight": [
+   "TANPA SANDI"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Passkey",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Passkey",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "WebAuthn — W3C Recommendation",
+   "publisher": "W3C",
+   "url": "https://www.w3.org/TR/webauthn-2/",
+   "kind": "resmi"
+  },
+  {
+   "label": "FIDO Alliance — Passkeys",
+   "publisher": "FIDO Alliance",
+   "url": "https://fidoalliance.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · TIDAK ADA YANG DICURI SERVER",
+   "day": 0,
+   "dateLabel": "Kunci publik saja",
+   "headline": "Rahasia tinggal di rumah.",
+   "lines": [
+    "Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu.",
+    "Kunci privat tetap di perangkat dan hanya terbuka dengan sidik jari atau wajahmu.",
+    "Server hanya menyimpan kunci publik — yang tidak berguna dicuri orang lain."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PRIVAT DI PERANGKAT",
+    "PUBLIK DI SERVER"
+   ]
+  },
+  {
+   "chapter": "BAB · PHISHING GAGAL STRUKTUR",
+   "day": 30,
+   "dateLabel": "Terikat origin",
+   "headline": "Situs palsu ditolak.",
+   "lines": [
+    "Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat.",
+    "Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah.",
+    "Karena itu trik halaman login palsu runtuh secara matematika."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ANTI PHISHING",
+    "ORIGIN"
+   ]
+  },
+  {
+   "chapter": "BAB · 2019 STANDAR, 2022 MASSAL",
+   "day": 60,
+   "dateLabel": "WebAuthn ke passkey",
+   "headline": "Dari spesifikasi ke saku.",
+   "lines": [
+    "WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey.",
+    "Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum.",
+    "Kredensial tanpa kata sandi pun menjadi fitur bawaan ponsel modern."
+   ],
+   "art": "street",
+   "highlight": [
+    "2019",
+    "2022 MASSAL"
+   ]
+  },
+  {
+   "chapter": "BAB · SIDIK JARI TIDAK PERNAH KELUAR",
+   "day": 90,
+   "dateLabel": "Biometrik lokal",
+   "headline": "Membuka kunci, bukan dikirim.",
+   "lines": [
+    "Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal.",
+    "Data biometrik itu tidak pernah dikirim ke server situs.",
+    "Yang menyeberang jaringan hanyalah bukti kriptografis sesaat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LOKAL",
+    "TANPA KIRIM"
+   ]
+  }
+ ]
+}

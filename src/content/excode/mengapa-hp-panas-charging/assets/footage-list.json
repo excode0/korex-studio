@@ -1,0 +1,220 @@
+{
+ "slug": "mengapa-hp-panas-charging",
+ "channel": "excode",
+ "title": "Kenapa HP Panas Saat Mengisi Daya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Panas itu energi yang tersesat. Pengisian cepat mengubah sebagian listrik menjadi panas di adaptor, baterai, dan prosesor yang bekerja — inilah termodinamika saku.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK ADA KONVERSI SEMPURNA — Listrik menjadi panas di jalan.",
+   "dateLabel": "Rugi di setiap tahap",
+   "brief": "Listrik dari stopkontak melewati adaptor dan sirkuit pengatur sebelum menjadi energi kimia baterai. Setiap tahap mengubah sebagian energi menjadi panas karena resistansi komponen. Panas yang kamu rasakan adalah tagihan rugi konversi itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MAKIN CEPAT MAKIN PANAS — Watt besar, panas besar.",
+   "dateLabel": "Arus tinggi",
+   "brief": "Pengisian berdaya tinggi mengalirkan arus besar dalam waktu singkat. Arus besar melewati resistansi menghasilkan panas yang jauh lebih besar per detik. Fast charging menukar waktu dengan kehangatan permukaan ponsel.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PROSESOR TURUT BEKERJA — Di balik layar mengisi.",
+   "dateLabel": "Manajemen dan aplikasi",
+   "brief": "Selama mengisi, prosesor mengatur tegangan, arus, dan suhu baterai secara aktif. Aplikasi yang berjalan di latar belakang menambah beban panasnya sendiri. Ponsel yang dipakai bermain sambil diisi adalah resep kehangatannya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LINGKUNGAN MEMPERBURUK — Bodi butuh udara.",
+   "dateLabel": "Pembuangan panas",
+   "brief": "Panas hanya bisa pergi bila permukaan ponsel dapat membuangnya ke udara. Sinar Matahari dan casing tebal memerangkap panas ekstra di bodi. Itulah sebabnya pengisian di kasus dan bawah sinar terasa jauh lebih panas.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Panas adalah pajak efisiensi.",
+   "dateLabel": "Termodinamika Saku",
+   "brief": "Setiap tahap konversi pengisian membocorkan energi sebagai panas di adaptor sampai prosesor. Arus besar fast-charging membayarnya dalam hitungan menit.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pendinginan jadi fitur jualan.",
+   "dateLabel": "Desain Termal",
+   "brief": "Produsen kini memamerkan ruang uap dan grafit pendingin pada ponsel flagship. Panas pengisian yang dulu aib kini menjadi angka spesifikasi pendinginan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Adaptor pengisi daya",
+   "caption": "Konverter awal yang mengubah listrik jala menjadi tegangan aman dengan rugi panas.",
+   "role": "KONVERSI",
+   "wikiTitle": "Battery charger",
+   "sourceUrl": "https://www.pinterest.com/pin/doublepow-rechargeable-aa-batteries-with-charger--907967974855519723/",
+   "imageUrl": "https://i.pinimg.com/originals/45/e2/a7/45e2a72b1098cc48745a3071a4c310af.jpg",
+   "pageTitle": "Doublepow Rechargeable AA Batteries with Charger Battery charger with multiple batteries, Battery charging, Best rechargeable ba",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/adaptor-pengisi-daya",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/adaptor-pengisi-daya.jpg",
+   "searchQuery": "Battery charger battery"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Manajemen daya ponsel",
+   "caption": "Sirkuit pengatur arus dan tegangan yang juga menghasilkan panas regulasi.",
+   "role": "REGULASI",
+   "wikiTitle": "Power management IC",
+   "sourceUrl": "https://www.circuitstate.com/news/npm1100-power-management-ic-from-nordic-semiconductor-delivers-power-to-your-circuits-and-charges-battery/",
+   "imageUrl": "https://www.circuitstate.com/wp-content/uploads/2021/05/Nordic-Semiconductor-nPM1100-Power-Management-IC-PMIC-Block-Diagram-1-2048x1362.png",
+   "pageTitle": "nPM1100 Power Management IC from Nordic Semiconductor Delivers Power to Your Circuits and Charges Battery - CIRCUITSTATE Electro",
+   "credit": "www.circuitstate.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/manajemen-daya-ponsel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/manajemen-daya-ponsel.png",
+   "searchQuery": "Power management IC battery"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Bodi ponsel saat charging",
+   "caption": "Permukaan tempat panas pengisian disebar ke udara sekitar.",
+   "role": null,
+   "wikiTitle": "Battery charging",
+   "sourceUrl": "https://www.dubizzle.com/blog/cars/ways-charge-car-battery/",
+   "imageUrl": "https://d2hucwwplm5rxi.cloudfront.net/wp-content/uploads/2024/06/10070019/Ways-to-Charge-a-Car-Battery-Safely-body-image-1024x640.jpg",
+   "pageTitle": "Ways to Charge Car Batteries: Battery Charger, Solar & More dubizzle",
+   "credit": "www.dubizzle.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bodi-ponsel-saat-charging",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bodi-ponsel-saat-charging.jpg",
+   "searchQuery": "Battery charging battery"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Panas sebanding arus pengisian",
+   "caption": "Kenaikan suhu yang lazim teramati pada pengisian berdaya tinggi.",
+   "role": null,
+   "wikiTitle": "Battery charging",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Battery_charging",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/panas-sebanding-arus-pengisian",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

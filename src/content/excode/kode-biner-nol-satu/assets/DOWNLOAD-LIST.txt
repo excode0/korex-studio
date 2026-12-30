@@ -1,0 +1,69 @@
+DOWNLOAD LIST — kode-biner-nol-satu (channel excode)
+Judul: Kode Biner — Bahasa Nol dan Satu Segala Perangkat
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Binary code, ASCII, Kode Biner
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Semua yang dilakukan komputer — foto kucingmu, lagu favoritmu, novel ini — pada akhirnya adalah deretan 0 dan 1. Dua simbol itu cukup karena
+     Isi narasi:  Kode Biner — Bahasa Nol dan Satu Segala Perangkat
+     Sumber ditemukan sebelumnya (authentic): archive.org:BinaryCodeBackground — Binary Code Background
+       -> https://archive.org/download/BinaryCodeBackground/Binary%20Code%20Background.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Nyala–mati, tinggi–rendah.
+     Isi narasi:  Perangkat digital hanya mengenal dua keadaan stabil yang dapat dibedakan andal. Keadaan itu dilabeli 0 untuk rendah dan 1 untuk tinggi. Dua simbol itu saja suda
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-91mlHPHZlZA — He Sent Me Binary Code to Test If I Was Human | Listen wherever you get your podcasts 🎧
+       -> https://archive.org/download/youtube-91mlHPHZlZA/91mlHPHZlZA.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Matematika menjadi sakelar.
+     Isi narasi:  Claude Shannon menunjukkan operasi logika Boolean dapat diwujudkan sakelar listrik. Ger bang AND, OR, dan NOT dibangun dari kesepakatan dua keadaan itu. Seluruh
+     Sumber ditemukan sebelumnya (authentic): archive.org:twitch-clips-PlayfulInexpensiveDogOSfrog-XyedFtcFpuPrtvEy — WE (Mainly Ascii) DONT LOSE THESE.
+       -> https://archive.org/download/twitch-clips-PlayfulInexpensiveDogOSfrog-XyedFtcFpuPrtvEy/4191854791.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: 256 kemungkinan karakter.
+     Isi narasi:  Delapan bit (satu byte) dapat mewakili 256 kombinasi berbeda. ASCII 1963 memetakan kombinasi itu menjadi huruf, angka, dan simbol. Huruf ‘A’ menjadi 01000001 — 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Gambar, musik, teks sama saja.
+     Isi narasi:  Foto, lagu, dan film pada akhirnya adalah urutan bait yang sama bentuknya. Perbedaannya hanya pada cara menafsirkan angka-angka itu kembali. Dua simbol itu adal
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dua jari menulis seluruh dunia digital.
+     Isi narasi:  Keadaan 0–1 di sirkuit, aljabar Boolean 1948, dan bait ASCII mengubah apa pun menjadi angka. Biner adalah bahasa ibu segala perangkat pintar.
+     Sumber ditemukan sebelumnya (authentic): archive.org:lbry-8f7a8d09580784cc44481c501bce7e28aeba91ce — ASCII
+       -> https://archive.org/download/lbry-8f7a8d09580784cc44481c501bce7e28aeba91ce/8f7a8d09580784cc44481c501bce7e28aeba91ce.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: UTF-8 menampung semua aksara.
+     Isi narasi:  Pengodean UTF-8 kini menjadi standar de facto teks web sedunia. Huruf dari semua bahasa kini berbagi bait yang sama.
+     Sumber ditemukan sebelumnya (authentic): archive.org:twitch-clips-FlaccidBrightLeopardKAPOW-dsbWos9w3VsBseAE — fraggin' w da catboy ascii !collab // !socials !twitter !discord
+       -> https://archive.org/download/twitch-clips-FlaccidBrightLeopardKAPOW-dsbWos9w3VsBseAE/1136958889.mp4
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

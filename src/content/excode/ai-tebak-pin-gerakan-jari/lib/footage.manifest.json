@@ -1,0 +1,79 @@
+{
+ "slug": "ai-tebak-pin-gerakan-jari",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"4 dari 5 percobaan. Sebuah demo mengklaim AI menebak PIN 4 digit hanya dari gerakan jari di webcam. Gemini disebut hanya...\"",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/prolog.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · VIDEO YANG BEREDAR — Gerakan jari tanpa layar.",
+   "description": "Footage bab: Gerakan jari tanpa layar. (Desember 2026). Narasi: Sebuah video viral memperlihatkan model AI menebak PIN ponsel hanya dari gerakan jari pengguna. Pengujian memakai rekaman webcam MacBook yang disimulasikan seba...",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 4 DARI 5, KATANYA — Angka yang perlu diaudit.",
+   "description": "Footage bab: Angka yang perlu diaudit. (Hasil uji demo). Narasi: GPT-6.3 Astra diklaim benar menebak PIN pada 4 dari 5 pengujian. Model pembanding hanya akurat 1 dari 5, dan model ketiga menolak mengikuti pengujian. Setiap pe...",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BELUM ADA PAPER — Klaim tanpa uraian.",
+   "description": "Footage bab: Klaim tanpa uraian. (Metodologi tertutup). Narasi: Startup tersebut belum menerbitkan publikasi ilmiah maupun uraian metodologi pengujiannya. PIN ujinya hanya 4 digit angka, bukan kata sandi campuran yang lebih ...",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PELAJARAN KEAMANANNYA — Privasi di ruang publik.",
+   "description": "Footage bab: Privasi di ruang publik. (Gerakan bisa bocor). Narasi: Demonstrasi itu mengingatkan gerakan jari dan tangan dapat membocorkan informasi sensitif. Melindungi ponsel di ruang publik kini termasuk membatasi pandangan k...",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Klaim demo, bukan vonis sains.",
+   "description": "Footage penutup jawaban: Angka 4 dari 5 itu datang dari video perusahaan tanpa paper pendamping. Sikap editorial yang benar: catat klaimnya, beri labelnya, tunggu ve...",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/vonis.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menunggu publikasi metodologi.",
+   "description": "Footage sesudahnya: Tanpa uraian pengujian terbuka, hasil serupa perlu diuji ulang secara independen. Sampai saat itu statusnya tetap demonstrasi, bukan penguku...",
+   "expectedFile": "footage/ai-tebak-pin-gerakan-jari/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ai-tebak-pin-gerakan-jari/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

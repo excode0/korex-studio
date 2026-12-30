@@ -1,0 +1,79 @@
+{
+ "slug": "kulkas-berbunyi-kompresor",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kulkas berbunyi klik lalu berdengung. Kompresor kulkasmu menyala bergiliran menjaga makanan tetap dingin sepanjang hari....\"",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/prolog.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SUHU NAIK, KOMPRESOR BANGUN — Batas atas tercapai.",
+   "description": "Footage bab: Batas atas tercapai. (Termostat merasakan). Narasi: Suasana dapur yang hangat perlahan menaikkan suhu interior kulkas melewati batas atas yang ditetapkan pengatur suhunya. Termostat merasakan kenaikan itu dan men...",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DENGUNG MENANDAKAN KERJA — Refrigeran bergerak.",
+   "description": "Footage bab: Refrigeran bergerak. (Kompresor menyala). Narasi: Kompresor yang menyala mengeluarkan dengung rendah khas yang terdengar bergantian di dapur rumah. Dengung itu adalah kerja memompa refrigeran memindahkan kalor ...",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KLIK MEMATIKAN MESIN — Batas bawah tercapai.",
+   "description": "Footage bab: Batas bawah tercapai. (Relai termostat). Narasi: Saat suhu turun mencapai batas bawah, termostat memerintahkan relai memutus daya kompresor dengan bunyi klik. Klik khas itulah suara kulkas mematikan siklus pen...",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SIKLUS TAK PERNAH BERHENTI TOTAL — Napas dapur harian.",
+   "description": "Footage bab: Napas dapur harian. (Bergiliran seumur pakai). Narasi: Siklus bangun-dengung-klik-istirahat itu berulang terus sepanjang tahun menjaga makanan tetap dingin. Kulkas yang benar-benar sunyi berjam-jam tanpa dengung sam...",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Klik dan dengung adalah napasnya.",
+   "description": "Footage penutup jawaban: Termostat menyalakan kompresor saat suhu naik dan mematikannya dengan klik saat dingin tercapai. Siklus bergiliran itulah penjaga kesegaran ...",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/vonis.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kulkas yang sunyi total patut dicurigai.",
+   "description": "Footage sesudahnya: Dengung berkala adalah bukti kompresor masih bekerja menjaga dingin. Keheningan panjang tanpa klik justru alarm kerusakan tersembunyi....",
+   "expectedFile": "footage/kulkas-berbunyi-kompresor/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kulkas-berbunyi-kompresor/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "lampu-led-driver",
+ "channel": "excode",
+ "title": "Lampu LED Driver — Arus Konstan Penjaga Diodanya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Arusnya dijaga konstan tak putus. Driver LED mengatur arus konstan ke diodanya mencegah panas berlebih lampumu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DIODA TAK BOLEH KELEBIHAN ARUS — Terbakar cepat rusak.",
+   "dateLabel": "Rentan panas berlebih",
+   "brief": "Dioda pemancar cahaya LED sangat sensitif terhadap arus listrik berlebih yang mengalir melaluinya dari jaringan rumah tangga. Arus berlebih yang tidak diatur itu akan memanaskan diodanya berlebihan hingga terbakar dan mati prematur dalam wa",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DRIVER MENGUBAH AC JADI DC KONSTAN — Arus diatur presisi.",
+   "dateLabel": "Sirkuit pengatur lampu",
+   "brief": "Driver LED mengubah tegangan arus bolak-balik jaringan listrik rumah menjadi arus searah konstan yang diatur presisinya untuk dioda-diodanya itu. Pengaturan konstan itulah yang memastikan dioda-dioda LED lampu penggunanya menerima arus yang",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS DIATUR DIBUANG — Dioda tetap dingin cukup.",
+   "dateLabel": "Heatsink aluminium lampu",
+   "brief": "Panas yang dihasilkan dioda LED saat menyala dibuang melalui heatsink aluminium di belakang panel lampunya ke udara ruangan di sekitarnya. Pendinginan heatsink itulah yang menjaga suhu kerja dioda LED tetap aman sepanjang lampu menyala berj",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NYALA STABIL TANPA KEDEIP — Mata nyaman sepanjang malam.",
+   "dateLabel": "Kecerahan konsisten malam",
+   "brief": "Dengan driver arus konstan dan heatsink yang baik lampu LED rumah tangga penggunanya menyala stabil tanpa kedip-kedip mengganggu mata sama sekali. Kestabilan cahaya itulah yang membuat lampu LED modern jauh lebih nyaman daripada lampu neon ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Konstan arusnya, stabil cahayanya.",
+   "dateLabel": "Pencahayaan LED",
+   "brief": "Driver LED mengubah tegangan jaringan menjadi arus DC konstan presisi yang menjaga dioda-dioda pemancarnya tidak kepanasan dan cahayanya tetap stabil tanpa kedip sepanjang umur lampunya. Heatsink aluminium di belakang panelnya membuang pana",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Penjaga arus kecil di balik cahaya besarmu.",
+   "dateLabel": "Rumah modern",
+   "brief": "Setiap lampu LED di rumahmu hidup dijaga driver arus konstan yang mencegah diodanya terbakar dan berkedip sepanjang malam penggunanya. Sirkuit mungil di balik panel lampunya adalah alasan cahaya modern tetap stabil dan awet puluhan ribu jam",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Driver LED arus konstan",
+   "caption": "Sirkuit elektronik pengatur arus DC konstan ke dioda lampu LED yang mencegah panas berlebih dan menjaga kecerahan stabil lampunya.",
+   "role": "ARUS KONSTAN",
+   "wikiTitle": "LED driver",
+   "sourceUrl": "https://www.rmverlichting.com/en/led-driver-12v-dc-1-36-watt-with-3-way-connector.html",
+   "imageUrl": "https://cdn.webshopapp.com/shops/23191/files/424290824/r-m-line-led-driver-12v-dc-1-36-watt-with-3-way-co.jpg",
+   "pageTitle": "LED driver set 12v DC for LED cabinet lighting - R&M Lighting",
+   "credit": "www.rmverlichting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/driver-led-arus-konstan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/driver-led-arus-konstan.jpg",
+   "searchQuery": "LED driver driver"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Dioda pemancar LED",
+   "caption": "Chip semikonduktor pemancar cahaya lampu LED yang cahayanya dijaga stabil oleh driver arus konstan di belakang panelnya.",
+   "role": "CAHAYA STABIL",
+   "wikiTitle": "Light-emitting diode",
+   "sourceUrl": "https://www.mdpi.com/2076-3417/7/2/167/xml",
+   "imageUrl": "https://www.mdpi.com/applsci/applsci-07-00167/article_deploy/html/images/applsci-07-00167-g001.png",
+   "pageTitle": "A Single-Stage High-Power-Factor Light-Emitting Diode (LED) Driver with Coupled Inductors for Streetlight Applications",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dioda-pemancar-led",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dioda-pemancar-led.png",
+   "searchQuery": "Light-emitting diode driver"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Lampu rumah modern LED",
+   "caption": "Ruangan rumah yang lampunya diterangi dioda LED berdriver arus konstan setiap malam harinya yang terang dan stabil.",
+   "role": null,
+   "wikiTitle": "Home LED lighting",
+   "sourceUrl": "https://ledsupplier.co.uk/collections/led-drivers/products/15w-smart-led-driver",
+   "imageUrl": "https://ledsupplier.co.uk/cdn/shop/products/15w_led_driver_-_smart_controlled.jpg?v=1630492681",
+   "pageTitle": "15w Smart LED Driver",
+   "credit": "ledsupplier.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lampu-rumah-modern-led",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lampu-rumah-modern-led.jpg",
+   "searchQuery": "Home LED lighting driver"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Arus konstan driver LED",
+   "caption": "Pengaturan arus presisi driver yang menjaga dioda LED tidak kepanasan dan cahayanya tidak berkedip-kedip mengganggu penggunanya.",
+   "role": null,
+   "wikiTitle": "Constant current",
+   "sourceUrl": "https://www.stratuslight.com/product-page/led-drayver-konstanten-po-tok-30w?lang=en",
+   "imageUrl": "https://static.wixstatic.com/media/2ac5b9_1f20b488f7374ad9bd6c18e5b00540c9~mv2.jpg/v1/fill/w_1200,h_1200,al_c,q_85,enc_avif,quality_auto/2ac5b9_1f20b488f7374ad9bd6c18e5b00540c9~mv2.jpg",
+   "pageTitle": "LED driver constant current 30W-48W 1200mA 22-42V IP67 Stratus Light",
+   "credit": "www.stratuslight.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/arus-konstan-driver-led",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/arus-konstan-driver-led.jpg",
+   "searchQuery": "Constant current driver"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

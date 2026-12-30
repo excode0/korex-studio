@@ -1,0 +1,240 @@
+{
+ "slug": "enkripsi-disk-penuh",
+ "title": "Enkripsi Disk Penuh — Seluruh Ponsel Terkunci Sekali Masuk",
+ "subtitle": "Enkripsi disk penuh mengkodekan seluruh penyimpanan perangkat dengan kunci yang hanya terbuka oleh kata sandi pemiliknya",
+ "subGenre": "keamanan-perangkat",
+ "channel": "excode",
+ "region": "Perangkat pribadi",
+ "yearLabel": "FileVault BitLocker",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan FDE umum FileVault dan BitLocker; model kunci dan pemulihan tiap platform berbeda detailnya.",
+ "contentWarning": "Pembahasan keamanan perangkat umum; simpan kata sandi pemulihan di tempat aman karena kehilangan kunci berarti kehilangan data permanen.",
+ "hook": "Seluruh ponselmu terkunci sekali. Enkripsi disk penuh mengkodekan semua data perangkat di balik satu kata sandi masukmu.",
+ "summary": "Enkripsi disk penuh (full-disk encryption) seperti FileVault Apple dan BitLocker Windows mengenkripsi setiap bit penyimpanan perangkat — sistem, aplikasi, dokumen, hingga ruang kosong sekalipun — dengan kunci kriptografis yang diturunkan dari kata sandi atau PIN pemiliknya. Tanpa kata sandi yang benar, data mentah pada chip penyimpanan hanyalah deretan ciphertext yang tidak dapat dibaca siapa pun, termasuk teknisi yang membongkar perangkat secara fisik. Begitu perangkat dibuka dengan kredensial pemiliknya, sistem mendekripsi secara transparan di memori sehingga pengguna tidak merasakan perbedaan apa pun dalam pemakaian sehari-hari.",
+ "cast": [
+  {
+   "label": "Kunci enkripsi disk",
+   "caption": "Kunci kriptografis turunan kata sandi yang membuka seluruh penyimpanan terenkripsi perangkat pemiliknya.",
+   "role": "SATU KUNCI SEMUA",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Full-disk_encryption",
+   "wikiTitle": "Full-disk encryption",
+   "imageUrl": "/assets/photos/enkripsi-disk-penuh/kunci-enkripsi-disk.jpg",
+   "credit": "www.trentonsystems.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Chip penyimpanan terenkripsi",
+   "caption": "Media penyimpanan yang seluruh isinya tercampur ciphertext tanpa kata sandi pemilik perangkatnya.",
+   "role": "TAK TERBACA",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Storage_encryption",
+   "wikiTitle": "Storage encryption",
+   "imageUrl": "/assets/photos/enkripsi-disk-penuh/chip-penyimpanan-terenkripsi.png",
+   "credit": "stonefly.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Laptop dan ponsel pengguna",
+   "caption": "Perangkat harian yang seluruh penyimpanannya terkunci di balik kata sandi masuk pemiliknya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Personal_devices",
+   "wikiTitle": "Personal devices",
+   "imageUrl": "/assets/photos/enkripsi-disk-penuh/laptop-dan-ponsel-pengguna.png",
+   "credit": "www.newsoftwares.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "FileVault dan BitLocker",
+   "caption": "Dua implementasi enkripsi disk penuh bawaan macOS dan Windows untuk perangkat penggunanya.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/FileVault_BitLocker",
+   "wikiTitle": "FileVault BitLocker",
+   "imageUrl": "/assets/photos/enkripsi-disk-penuh/filevault-dan-bitlocker.jpg",
+   "credit": "eclecticlight.co",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · CHIP DICURI, DATA BISU",
+   "day": 0,
+   "dateLabel": "Pencurian perangkat",
+   "headline": "Tanpa sandi tak terbaca.",
+   "lines": [
+    "Laptop yang dicuri beserta seluruh penyimpanannya sama sekali tidak berguna bagi pencurinya bila terkunci penuh.",
+    "Data mentah yang diambil langsung dari chip penyimpanan hanyalah ciphertext acak tanpa kata sandi pemiliknya.",
+    "Enkripsi disk penuh mengubah pencurian fisik menjadi masalah yang jauh lebih kecil akibatnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DICURI FISIK",
+    "DATA BISU"
+   ]
+  },
+  {
+   "chapter": "BAB · SEMUA BIT TERKUNCI",
+   "day": 30,
+   "dateLabel": "Seluruh penyimpanan",
+   "headline": "Termasuk ruang kosong.",
+   "lines": [
+    "Enkripsi disk penuh mengkodekan sistem, aplikasi, dokumen, dan ruang kosong penyimpanan sekaligus tanpa kecuali.",
+    "Tidak ada satu berkas pun yang tertinggal terbuka di sudut chip penyimpanan perangkat pengguna.",
+    "Ruang kosong ikut terenkripsi mencegah sisa berkas terhapus yang dapat dipulihkan pencuri data."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SEMUA BIT",
+    "TANPA KECUALI"
+   ]
+  },
+  {
+   "chapter": "BAB · TRANSPARAN SAAT TERBUKA",
+   "day": 60,
+   "dateLabel": "Dekripsi memori",
+   "headline": "Pengguna tak merasakan.",
+   "lines": [
+    "Setelah pemilik membuka perangkat dengan kata sandinya, sistem mendekripsi data secara transparan di memori saja.",
+    "Pengguna bekerja seperti biasa tanpa pernah menyadari lapisan enkripsi di bawah seluruh aktivitasnya.",
+    "Transparansi itulah yang membuat FDE dapat aktif di miliaran perangkat tanpa mengganggu pemakaian."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TERBUKA",
+    "TRANSPARAN"
+   ]
+  },
+  {
+   "chapter": "BAB · HILANG KUNCI HILANG SEMUA",
+   "day": 90,
+   "dateLabel": "Risiko pemulihan",
+   "headline": "Sandi jangan lupa.",
+   "lines": [
+    "Kunci pemulihan yang hilang berarti seluruh penyimpanan yang terenkripsi hilang permanen bagi pemiliknya sendiri.",
+    "Tidak ada jalan belakang universal yang dapat membuka disk terenkripsi tanpa kata sandi pemiliknya yang sah.",
+    "Cadangan kunci pemulihan di tempat aman adalah harga dari keamanan sebesar ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HILANG KUNCI",
+    "HILANG SEMUA"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Satu sandi mengunci seluruh perangkat.",
+  "lines": [
+   "Enkripsi disk penuh mengkodekan semua bit penyimpanan termasuk ruang kosong sekalipun.",
+   "Tanpa kata sandi pemilik, chip curian hanyalah ciphertext bisu."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan perangkat",
+  "highlight": [
+   "FDE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Dekripsi transparan, proteksi total.",
+  "lines": [
+   "Pengguna merasakan kecepatan biasa sementara seluruh disk tetap terkunci rapat.",
+   "Kunci yang hilang tak dapat ditolong siapa pun di dunia ini."
+  ],
+  "art": "archive",
+  "dateLabel": "FileVault BitLocker",
+  "highlight": [
+   "KUNCI"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Full-disk encryption",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Full-disk_encryption",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "FileVault — Apple Support",
+   "publisher": "Apple Support",
+   "url": "https://support.apple.com/",
+   "kind": "resmi"
+  },
+  {
+   "label": "BitLocker — Microsoft Learn",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · CHIP DICURI, DATA BISU",
+   "day": 0,
+   "dateLabel": "Pencurian perangkat",
+   "headline": "Tanpa sandi tak terbaca.",
+   "lines": [
+    "Laptop yang dicuri beserta seluruh penyimpanannya sama sekali tidak berguna bagi pencurinya bila terkunci penuh.",
+    "Data mentah yang diambil langsung dari chip penyimpanan hanyalah ciphertext acak tanpa kata sandi pemiliknya.",
+    "Enkripsi disk penuh mengubah pencurian fisik menjadi masalah yang jauh lebih kecil akibatnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DICURI FISIK",
+    "DATA BISU"
+   ]
+  },
+  {
+   "chapter": "BAB · SEMUA BIT TERKUNCI",
+   "day": 30,
+   "dateLabel": "Seluruh penyimpanan",
+   "headline": "Termasuk ruang kosong.",
+   "lines": [
+    "Enkripsi disk penuh mengkodekan sistem, aplikasi, dokumen, dan ruang kosong penyimpanan sekaligus tanpa kecuali.",
+    "Tidak ada satu berkas pun yang tertinggal terbuka di sudut chip penyimpanan perangkat pengguna.",
+    "Ruang kosong ikut terenkripsi mencegah sisa berkas terhapus yang dapat dipulihkan pencuri data."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SEMUA BIT",
+    "TANPA KECUALI"
+   ]
+  },
+  {
+   "chapter": "BAB · TRANSPARAN SAAT TERBUKA",
+   "day": 60,
+   "dateLabel": "Dekripsi memori",
+   "headline": "Pengguna tak merasakan.",
+   "lines": [
+    "Setelah pemilik membuka perangkat dengan kata sandinya, sistem mendekripsi data secara transparan di memori saja.",
+    "Pengguna bekerja seperti biasa tanpa pernah menyadari lapisan enkripsi di bawah seluruh aktivitasnya.",
+    "Transparansi itulah yang membuat FDE dapat aktif di miliaran perangkat tanpa mengganggu pemakaian."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "TERBUKA",
+    "TRANSPARAN"
+   ]
+  },
+  {
+   "chapter": "BAB · HILANG KUNCI HILANG SEMUA",
+   "day": 90,
+   "dateLabel": "Risiko pemulihan",
+   "headline": "Sandi jangan lupa.",
+   "lines": [
+    "Kunci pemulihan yang hilang berarti seluruh penyimpanan yang terenkripsi hilang permanen bagi pemiliknya sendiri.",
+    "Tidak ada jalan belakang universal yang dapat membuka disk terenkripsi tanpa kata sandi pemiliknya yang sah.",
+    "Cadangan kunci pemulihan di tempat aman adalah harga dari keamanan sebesar ini."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HILANG KUNCI",
+    "HILANG SEMUA"
+   ]
+  }
+ ]
+}

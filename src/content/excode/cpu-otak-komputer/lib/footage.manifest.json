@@ -1,0 +1,79 @@
+{
+ "slug": "cpu-otak-komputer",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Anggap saja CPU sebagai pusat pengambilan keputusan di komputer. Setiap kali kamu membuka aplikasi atau mengetik sesuatu...\"",
+   "expectedFile": "footage/cpu-otak-komputer/prolog.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA LANGKAH SELALU — Siklus abadi.",
+   "description": "Footage bab: Siklus abadi. (Fetch–decode–execute). Narasi: CPU berputar dalam siklus ambil–terjemahkan–jalankan tanpa henti. Program apa pun pada akhirnya adalah deretan instruksi mungil ini. Tiga kata itu adalah seluru...",
+   "expectedFile": "footage/cpu-otak-komputer/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MILIARAN PER DETIK — Clock yang berdetak.",
+   "description": "Footage bab: Clock yang berdetak. (Gigahertz). Narasi: Clock CPU diukur dalam gigahertz. Satu GHz berarti satu miliar siklus per detik. Prosesor modern berjalan beberapa GHz dengan banyak inti bekerja paralel. Kecep...",
+   "expectedFile": "footage/cpu-otak-komputer/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CACHE DI LAPIS DALAM — Meja terdekat prosesor.",
+   "description": "Footage bab: Meja terdekat prosesor. (L1, L2, L3). Narasi: Mengambil data dari RAM itu lambat dibanding kecepatan CPU. Cache L1, L2, dan L3 menyimpan data yang baru dipakai sangat dekat dengan inti. CPU seperti pekerja ...",
+   "expectedFile": "footage/cpu-otak-komputer/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 1971: PROSESOR LAHIR — Komputer dalam satu chip.",
+   "description": "Footage bab: Komputer dalam satu chip. (Intel 4004). Narasi: Pada 1971 Intel memasarkan 4004, prosesor komersial pertama dalam satu keping silikon. Ia hanya mampu beberapa ribu operasi per detik — chip kalkulator sebenarn...",
+   "expectedFile": "footage/cpu-otak-komputer/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Otak yang mendetikkan miliaran keputusan.",
+   "description": "Footage penutup jawaban: Fetch–decode–execute, gigahertz, banyak inti, dan cache berlapis menopang semua yang kamu lakukan di komputer. CPU adalah pusat keputusan ya...",
+   "expectedFile": "footage/cpu-otak-komputer/vonis.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kecepatan per inti melambat, paralelisme naik.",
+   "description": "Footage sesudahnya: Perang GHz mereda; pabrikan menambah inti dan akselerator khusus. Detak 1971 itu kini adalah orkestra silikon multikore....",
+   "expectedFile": "footage/cpu-otak-komputer/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cpu-otak-komputer/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

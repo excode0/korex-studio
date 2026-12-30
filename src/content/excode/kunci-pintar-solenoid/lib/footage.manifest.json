@@ -1,0 +1,79 @@
+{
+ "slug": "kunci-pintar-solenoid",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Solenoid membuka pintumu diam diam membuka. Kunci pintar menarik bautnya secara elektrik setelah sidik jarimu terverifik...\"",
+   "expectedFile": "footage/kunci-pintar-solenoid/prolog.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANPA KUNCI LOGAM LAGI — Elektrik gantikan putar.",
+   "description": "Footage bab: Elektrik gantikan putar. (Pengganti mekanis). Narasi: Kunci pintar tidak memiliki lubang kunci logam tradisional untuk dimasuki anak kunci sama sekali. Pengguna membuktikan dirinya dengan sidik jari, kode PIN, kart...",
+   "expectedFile": "footage/kunci-pintar-solenoid/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SIDIK JARI MEMBUKA IZIN — Sirkuit memeriksa.",
+   "description": "Footage bab: Sirkuit memeriksa. (Verifikasi pengguna). Narasi: Sidik jari pengguna yang ditempelkan ke sensor kunci diperiksa sirkuitnya terhadap templat yang telah tersimpan sebelumnya. Bila cocok, sirkuit memberi izin lis...",
+   "expectedFile": "footage/kunci-pintar-solenoid/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SOLENOIDA MENARIK BAUT — Baut masuk bebas.",
+   "description": "Footage bab: Baut masuk bebas. (Elektromagnet kecil). Narasi: Solenoida yang teraliri listrik berubah menjadi elektromagnet kecil yang kuat di dalam bodi kunci pintar tersebut. Medan magnetnya menarik pin pengunci kembali ...",
+   "expectedFile": "footage/kunci-pintar-solenoid/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · CATATAN AKSES TERCATAT — Siapa kapan terbaca.",
+   "description": "Footage bab: Siapa kapan terbaca. (Log elektronik). Narasi: Setiap pembukaan kunci pintar tercatat otomatis dalam log elektroniknya beserta waktu dan identitas penggunanya. Pemilik rumah dapat meninjau siapa membuka pint...",
+   "expectedFile": "footage/kunci-pintar-solenoid/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Magnet kecil membuka pintu rumahmu.",
+   "description": "Footage penutup jawaban: Verifikasi sidik jari atau PIN memberi izin listrik kepada solenoida untuk menarik baut pintu masuk. Seluruh akses tercatat otomatis dalam l...",
+   "expectedFile": "footage/kunci-pintar-solenoid/vonis.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pintu tanpa anak kunci logam.",
+   "description": "Footage sesudahnya: Baut elektroniknya digerakkan elektromagnet mungil setiap kali pemiliknya terverifikasi. Catatan siapa membuka pintu adalah jejak yang tak d...",
+   "expectedFile": "footage/kunci-pintar-solenoid/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kunci-pintar-solenoid/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

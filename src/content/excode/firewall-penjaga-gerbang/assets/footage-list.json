@@ -1,0 +1,239 @@
+{
+ "slug": "firewall-penjaga-gerbang",
+ "channel": "excode",
+ "title": "Firewall — Penjaga Gerbang Jaringanmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Setiap paket data yang mau masuk jaringamu diperiksa penjaga gerbang bernama firewall. Aturannya kejam tapi aman: mulai dari menolak semua, baru membuka yang perlu — misalnya port 443 untuk HTTPS. Kenapa yang ditolak justru yang menyelamatk",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Firewall",
+    "title": "archive.org:twitter-1308414486001446916 — Jake Williams - Increasingly restrictive firewall rules are certainly better than wide open, but let's not pretend that attackers won't still move through whatever openings are still left.",
+    "sourceUrl": "https://archive.org/download/twitter-1308414486001446916/1308414486001446916.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PERIKSA SETIAP PAKET — Tak ada yang lewat tak diperiksa.",
+   "dateLabel": "Di gerbang jaringan",
+   "brief": "Setiap paket yang mencoba masuk atau keluar diperiksa firewall. Ia membaca alamat asal, tujuan, port, dan jenis protokolnya. Paket yang cocok aturan boleh jalan; sisanya ditolak.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Firewall",
+    "title": "archive.org:firewall-oc-map-complete — FIREWALL OC MAP [Complete]",
+    "sourceUrl": "https://archive.org/download/firewall-oc-map-complete/firewall%20oc%20map%20complete.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DEFAULT-NYA MENOLAK — Yang tak diizinkan, ditolak.",
+   "dateLabel": "Default-deny",
+   "brief": "Firewall yang aman mulai dari menolak semuanya. Administrator lalu membuka hanya pintu-pintu yang memang dibutuhkan. Keamanan dimulai dari daftar larangan total, bukan daftar izin panjang.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · INGAT KONEKSI SEBELUMNYA — Balasan sah boleh pulang.",
+   "dateLabel": "Stateful inspection",
+   "brief": "Firewall stateful mengingat koneksi keluar yang kamu mulai. Balasan dari koneksi itu diizinkan kembali tanpa aturan khusus. Konsernya yang tanpa izin akan ditolak di pintu yang sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH DARI PAKET — Memeriksa isi percakapan.",
+   "dateLabel": "NGFW aplikasi",
+   "brief": "Firewall generasi baru (NGFW) memeriksa aplikasi di dalam lalu lintasnya. Ia menandai perilaku mencurigakan, bukan hanya alamat dan port. Penjaga gerbang itu kini juga membaca isi surat yang lewat.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Penjaga yang kejam demi aman.",
+   "dateLabel": "Keamanan Jaringan",
+   "brief": "Aturan allow/deny dan prinsip default-deny memutuskan setiap paket yang lewat. Firewall adalah undang-undang tertulis bagi lalu lintas jaringanmu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai di host dan cloud.",
+   "dateLabel": "Keamanan Modern",
+   "brief": "Firewall kini hidup di laptop, jaringan perusahaan, dan cloud sekaligus. Gerbangnya berlapis — tetapi prinsipnya tetap satu daftar aturan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Firewall stateful",
+   "caption": "Firewall yang melacak status koneksi sehingga balasan koneksi sah boleh lewat.",
+   "role": "STATEFUL",
+   "wikiTitle": "Firewall (computing)",
+   "sourceUrl": "https://blog.skillfactory.ru/chto-takoe-firewall/",
+   "imageUrl": "https://blog.skillfactory.ru/wp-content/uploads/2025/09/image2-2.png",
+   "pageTitle": "Ð¤Ð°Ð¹ÐµÑÐ²Ð¾Ð» - ÑÑÐ¾ ÑÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Ð¸ Ð·Ð°ÑÐµÐ¼ Ð½ÑÐ¶ÐµÐ½",
+   "credit": "blog.skillfactory.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/firewall-stateful",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/firewall-stateful.png",
+   "searchQuery": "Firewall (computing) computing"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Aturan default-deny",
+   "caption": "Prinsip menolak semua yang tidak diizinkan eksplisit daftar aturan.",
+   "role": "AMAN SECARA DEFAULT",
+   "wikiTitle": "Firewall (computing)",
+   "sourceUrl": "https://www.paloaltonetworks.com.au/cyberpedia/what-is-a-firewall",
+   "imageUrl": "https://www.paloaltonetworks.com.au/content/dam/pan/en_US/images/cyberpedia/what-is-a-firewall/FW-2025_1-How-firewalls-work-new.png",
+   "pageTitle": "What Is a Firewall? Definition & Explanation - Palo Alto Networks",
+   "credit": "www.paloaltonetworks.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/aturan-default-deny",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/aturan-default-deny.png",
+   "searchQuery": "Firewall (computing) computing"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Perbatasan jaringan",
+   "caption": "Garis tempat firewall memutuskan nasib setiap paket yang lewat.",
+   "role": null,
+   "wikiTitle": "Firewall (computing)",
+   "sourceUrl": "https://ms.codes/blogs/internet-security/firewall-and-how-it-works",
+   "imageUrl": "https://ms.codes/cdn/shop/articles/1676880267078_3a8b5175-2985-47d4-a622-4c993ba66896.png?v=1707856178",
+   "pageTitle": "Firewall And How It Works",
+   "credit": "ms.codes",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perbatasan-jaringan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perbatasan-jaringan.jpg",
+   "searchQuery": "Firewall (computing) computing"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Daftar aturan allow/deny",
+   "caption": "Kebijakan tertulis yang menjadi undang-undang lalu lintas jaringan.",
+   "role": null,
+   "wikiTitle": "Firewall (computing)",
+   "sourceUrl": "https://www.zenarmor.com/docs/network-security-tutorials/what-is-hardware-firewall",
+   "imageUrl": "https://www.zenarmor.com/docs/assets/images/1-d8ec646ed6a2d2d1e3277171db4cfa25.png",
+   "pageTitle": "Understanding Hardware Firewall - zenarmor.com",
+   "credit": "www.zenarmor.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/daftar-aturan-allow-deny",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/daftar-aturan-allow-deny.png",
+   "searchQuery": "Firewall (computing) computing"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

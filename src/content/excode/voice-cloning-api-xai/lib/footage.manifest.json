@@ -1,0 +1,79 @@
+{
+ "slug": "voice-cloning-api-xai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"204 juta tayangan. Voice Cloning API xAI menjadi peluncuran AI terbesar 2026 di X menurut satu direktori — suara kini bi...\"",
+   "expectedFile": "footage/voice-cloning-api-xai/prolog.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 1 MEI 2026 — Dilihat 204 juta kali.",
+   "description": "Footage bab: Dilihat 204 juta kali. (Peluncuran xAI). Narasi: xAI meluncurkan Voice Cloning API pada 1 Mei 2026. Posting peluncurannya tercatat sekitar 204 juta tayangan menurut direktori Doomers AI. Itu menjadikannya pelu...",
+   "expectedFile": "footage/voice-cloning-api-xai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SUARA DARI SAMPEL SINGKAT — Tiru dari audio pendek.",
+   "description": "Footage bab: Tiru dari audio pendek. (Kloning via API). Narasi: API kloning suara bekerja dari sampel audio pendek pemilik suara. Hasilnya suara sintetis yang dapat mengucapkan teks baru apa pun. Aplikasi dubbing dan asisten...",
+   "expectedFile": "footage/voice-cloning-api-xai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PERSETUJUAN ADALAH KUNCINYA — Tanpa izin adalah penipuan.",
+   "description": "Footage bab: Tanpa izin adalah penipuan. (Etika pinjam suara). Narasi: Kloning suara sah mensyaratkan persetujuan pemilik suara yang direkam. Tanpa persetujuan, klon menjadi alat penipuan suara yang berbahaya. Label konten sintetis...",
+   "expectedFile": "footage/voice-cloning-api-xai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIREKTORI MENGUKUR HYPE — Popularitas bukan kegunaan.",
+   "description": "Footage bab: Popularitas bukan kegunaan. (204 juta tayangan). Narasi: Angka 204 juta itu mengukur tayangan posting peluncuran di X, bukan pengguna aktif. Direktori Doomers menghitung 2.039 peluncuran sepanjang Januari–Oktober 2026...",
+   "expectedFile": "footage/voice-cloning-api-xai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Suara bisa dipinjam lewat API.",
+   "description": "Footage penutup jawaban: Voice Cloning API xAI memimpin tayangan peluncuran AI 2026 dengan 204 juta menurut direktori Doomers. Persetujuan pemilik suara adalah batas...",
+   "expectedFile": "footage/voice-cloning-api-xai/vonis.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Label sintetis jadi wajib etika.",
+   "description": "Footage sesudahnya: Platform menuntut penandaan konten suara sintetis pada produk komersial. Hype peluncuran dan kepercayaan produk berjalan di jalur berbeda....",
+   "expectedFile": "footage/voice-cloning-api-xai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/voice-cloning-api-xai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

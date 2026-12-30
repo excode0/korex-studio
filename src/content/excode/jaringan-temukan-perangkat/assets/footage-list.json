@@ -1,0 +1,223 @@
+{
+ "slug": "jaringan-temukan-perangkat",
+ "channel": "excode",
+ "title": "Jaringan Temukan Perangkat — Ponsel Asing Menemukan Barangmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ponsel orang asing melacak barangmu. Jaringan temukan memakai ponsel sekitar untuk melaporkan posisi barang hilmu secara anonim terenkripsi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BARANG HILANG DI KOTA — Bluetooth mungil berteriak.",
+   "dateLabel": "Kunci tertinggal",
+   "brief": "Pelacak kecil di kunci atau tas memancarkan sinyal Bluetooth singkat secara berkala setiap hari. Sinyalnya tidak membawa posisi apa pun; ia hanya pengenal yang berubah-ubah demi privasi. Di kota ramai, sinyal kecil itu akan didengar banyak ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · ORANG ASING MELAPORKAN — Tanpa tahu pemiliknya.",
+   "dateLabel": "Jaringan sukarela",
+   "brief": "Ponsel asing yang menerima sinyal meneruskan waktu dan perkiraan posisinya ke server jaringan. Laporan itu terenkripsi oleh kunci pemilik barang sehingga pelapor tidak tahu barang milik siapa. Ratusan juta ponsel sukarela membentuk jaringan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · HANYA PEMILIK MEMBACA — Privasi di kedua sisi.",
+   "dateLabel": "Kunci membuka peta",
+   "brief": "Pemilik membuka aplikasi temukan dan hanya kuncinyalah yang dapat mendekripsi laporan posisi barangnya. Pelapor asing tidak pernah mengetahui siapa pemilik barang yang baru saja dilaporkannya. Arsitektur kunci publik inilah yang membuat pen",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BATAS PENYALAHGUNAAN — Hukum melarang mengintai.",
+   "dateLabel": "Pelacak dan stalking",
+   "brief": "Teknologi yang sama dapat disalahgunakan memasang pelacak pada barang orang lain tanpa izin. Platform modern memperingatkan bunyi periodik dan deteksi pelacak tak dikenal di ponsel pengguna. Melacak orang lain tanpa persetujuan adalah pelan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Orang asing menjadi mata barangmu.",
+   "dateLabel": "Jaringan temukan",
+   "brief": "Ponsel sukarela melaporkan posisi terenkripsi tanpa tahu pemiliknya. Hanya kunci pemilik yang membuka peta kembali.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Privasi dan pencarian berbagi jalan.",
+   "dateLabel": "Kota modern",
+   "brief": "Jaringan raksasa bekerja anonim di kedua ujungnya sekaligus. Barang hilang ditemukan kembali tanpa identitas pemiliknya ikut terpapar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pelacak barang hilang",
+   "caption": "Tag kecil atau ponsel yang memancarkan sinyal Bluetooth berkala untuk ditemukan jaringan.",
+   "role": "PANCAR PERIODIK",
+   "wikiTitle": "Find My network",
+   "sourceUrl": "https://candid.technology/iphone-is-findable/find-my-network-iphone/",
+   "imageUrl": "https://candid.technology/wp-content/uploads/2023/04/Find-my-network-iphone.jpeg",
+   "pageTitle": "Find-my-network-iphone Candid.Technology",
+   "credit": "candid.technology",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pelacak-barang-hilang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pelacak-barang-hilang.jpg",
+   "searchQuery": "Find My network network"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ponsel asing pelapor",
+   "caption": "Perangkat orang lain yang meneruskan posisi terenkripsi tanpa tahu pemilik barang itu.",
+   "role": "PELAPOR ANONIM",
+   "wikiTitle": "Crowdsourcing",
+   "sourceUrl": "https://www.marketingscoop.com/ai/crowdsourcing-platforms/",
+   "imageUrl": "https://www.marketingscoop.com/wp-content/uploads/2024/03/Umbrella-of-crowdsourcing-1200x788-1.png",
+   "pageTitle": "Crowdsourcing Platforms: A Comprehensive Comparison & Selection Guide for 2025 - Marketing Scoop",
+   "credit": "www.marketingscoop.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ponsel-asing-pelapor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ponsel-asing-pelapor.png",
+   "searchQuery": "Crowdsourcing network"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kota ramai setiap hari",
+   "caption": "Lautan ponsel asing yang menjadi mata jaringan temukan di tempat umum.",
+   "role": null,
+   "wikiTitle": "Crowded cities",
+   "sourceUrl": "https://ru.pinterest.com/pin/the-smart-cities-of-the-future-5-ways-technology-is-transforming-our-cities--441986150945892825/",
+   "imageUrl": "https://i.pinimg.com/originals/5e/ef/34/5eef3489d6a75e9963054cafe66f7777.jpg",
+   "pageTitle": "The Smart Cities Of The Future: 5 Ways Technology Is Transforming Our Cities Digital currency network, City connection network,",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kota-ramai-setiap-hari",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kota-ramai-setiap-hari.jpg",
+   "searchQuery": "Crowded cities network"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Laporan lokasi terenkripsi",
+   "caption": "Paket posisi yang hanya dapat dibuka kunci pemilik barang aslinya di server jaringan.",
+   "role": null,
+   "wikiTitle": "Encrypted location report",
+   "sourceUrl": "https://www.semanticscholar.org/paper/Datanet%3A-Deep-Learning-Based-Encrypted-Network-in-Wang-Ye/e78cc709dd4dfa0b8a2a329c2ee496b1bbdf3e27/figure/1",
+   "imageUrl": "https://d3i71xaburhd42.cloudfront.net/e78cc709dd4dfa0b8a2a329c2ee496b1bbdf3e27/3-Figure1-1.png",
+   "pageTitle": "Table 1 from Datanet: Deep Learning Based Encrypted Network Traffic Classification in SDN Home Gateway Semantic Scholar",
+   "credit": "www.semanticscholar.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laporan-lokasi-terenkripsi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laporan-lokasi-terenkripsi.png",
+   "searchQuery": "Encrypted location report network"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

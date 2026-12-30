@@ -1,0 +1,223 @@
+{
+ "slug": "lampu-neon-ballast",
+ "channel": "excode",
+ "title": "Lampu Neon Ballast — Starter yang Menyalakan Gasnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Gasnya menyala oleh starter mungilnya. Ballast lampu neon memanaskan filamen tabungnya hingga gas di dalamnya menyala terang.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · FILAMEN DIPANASKAN STARTER — Lontaran elektron awal.",
+   "dateLabel": "Ujung tabung neon",
+   "brief": "Starter mungil lampu neon memanaskan filamen elektroda di kedua ujung tabung kaca panjangnya dengan arus listrik kecilnya itu. Pemanas filamen itulah yang melepaskan elektron-elektron bebas ke dalam campuran gas argon di dalam tabungnya yan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BALLAST MELONJAKKAN TEGANGAN — Gas terionisasi seketika.",
+   "dateLabel": "Induktor penyalaan",
+   "brief": "Ketika starter terputus, ballast induktif rangkaian neon itu menghasilkan lonjakan tegangan tinggi sesaat yang sangat besar ke tabungnya. Lonjakan itulah yang mengionisasi campuran gas argon dan uap merkuri di dalam tabung kaca panjang menj",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PLASMA MENGHANTAM FOSFOR — Cahaya putih terang lahir.",
+   "dateLabel": "Dinding tabung bersinar",
+   "brief": "Plasma gas yang terionisasi di dalam tabung neon itu memancarkan radiasi ultraviolet tak terlihat yang menghantam lapisan fosfor di dinding dalamnya. Lapisan fosfor itulah yang menyerap ultraviolet itu dan memancarkannya kembali sebagai cah",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BALLAST MENSTABILKAN ARUS — Dengung halus ballast.",
+   "dateLabel": "Setelah menyala stabil",
+   "brief": "Setelah tabung menyala, ballast induktif membatasi arus yang mengalir melalui plasma gasnya agar tidak melonjak tak terkendali merusak tabungnya. Pembatasan arus itulah yang membuat tabung neon tetap menyala stabil berjam-jam tanpa redup at",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Starter memanaskan, ballast menyalakan gasnya.",
+   "dateLabel": "Pencahayaan fluoresen",
+   "brief": "Starter lampu neon memanaskan filamen tabungnya lalu ballast induktif melonjarkan tegangan tinggi mengionisasi gas argon merkuri menjadi plasma bercahaya yang menghantam fosfor dinding tabungnya. Ballast kemudian membatasi arus plasma itu s",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tabung panjang yang menyala oleh lonjakan kecilnya.",
+   "dateLabel": "Kantor sekolah",
+   "brief": "Lampu neon adalah tabung gas yang dihidupkan lonjakan ballast dan distabilkan arus induktornya sepanjang umur layannya yang panjang. Cahaya putih fosfornya menerangi ruangan-ruangan besar yang tak terhitung jumlahnya setiap hari di seluruh ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ballast lampu neon",
+   "caption": "Induktor penstabil arus lampu tabung yang menghasilkan lonjakan tegangan penyalaan gas di dalam tabung fluoresen panjangnya.",
+   "role": "STABILKAN ARUS",
+   "wikiTitle": "Ballast (lighting)",
+   "sourceUrl": "https://lamphq.com/ballast-for-led-lights/",
+   "imageUrl": "https://lamphq.com/wp-content/uploads/ballast-for-led-lights.jpg",
+   "pageTitle": "Do You Need A Ballast For LED Lights? - LampHQ",
+   "credit": "lamphq.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ballast-lampu-neon",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ballast-lampu-neon.jpg",
+   "searchQuery": "Ballast (lighting) ballast"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Starter lampu neon",
+   "caption": "Sakelar bimetal mungil yang memanaskan filamen tabung dan terputus memicu lonjakan penyalaan gasnya yang pertama kali.",
+   "role": "PICU AWAL",
+   "wikiTitle": "Fluorescent lamp starter",
+   "sourceUrl": "https://www.batteriesplus.com/productdetails/bal10275",
+   "imageUrl": "https://bpb001produe1cdne.azureedge.net/images/Product/large/662978.jpg",
+   "pageTitle": "Keystone Electronic 1-4 High Output Fluorescent Lamp Program Start Ballast - BAL10275 at Batteries Plus",
+   "credit": "www.batteriesplus.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/starter-lampu-neon",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/starter-lampu-neon.jpg",
+   "searchQuery": "Fluorescent lamp starter ballast"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruangan kantor sekolah",
+   "caption": "Tempat deretan tabung neon ballast starter-nya menerangi ruangan-ruangan besar setiap hari kerja penggunanya.",
+   "role": null,
+   "wikiTitle": "Offices classrooms",
+   "sourceUrl": "https://tr.pinterest.com/pin/382102349610902008/",
+   "imageUrl": "https://i.pinimg.com/originals/16/ca/d5/16cad5c5262b50fafe812f2d9c588e73.jpg",
+   "pageTitle": "Task Lighting for Offices, Classrooms, & Hospitals Steelcase Steelcase office furniture history, Office benching layout, Workpla",
+   "credit": "tr.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruangan-kantor-sekolah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruangan-kantor-sekolah.jpg",
+   "searchQuery": "Offices classrooms ballast"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Gas argon merkuri tabung",
+   "caption": "Campuran gas pengisi tabung neon yang terionisasi menjadi plasma bercahaya menghantam fosfor dinding dalamnya.",
+   "role": null,
+   "wikiTitle": "GAS PLASMA",
+   "sourceUrl": "https://samkun.en.ec21.com/ARA_Plasma_Ballast_Water_Treatment--6933481_6933484.html",
+   "imageUrl": "https://image.ec21.com/image/samkun/oimg_GC06933481_CA06933484/ARA_Plasma_Ballast_Water_Treatment_System_BWTS_.jpg",
+   "pageTitle": "ARA Plasma Ballast Water Treatment System(BWTS)(id:6933484) Product details - View ARA Plasma Ballast Water Treatment System(BWT",
+   "credit": "samkun.en.ec21.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gas-argon-merkuri-tabung",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gas-argon-merkuri-tabung.jpg",
+   "searchQuery": "GAS PLASMA ballast"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

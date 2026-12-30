@@ -1,0 +1,223 @@
+{
+ "slug": "sinyal-hilang-lift-faraday",
+ "channel": "excode",
+ "title": "Sinyal Hilang di Lift — Sangkar Faraday di Sekelilingmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Sinyal hilang di lift. Kabin baja lift adalah sangkar Faraday yang menahan gelombang ponsel dan radiomu keluar masuk.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BARS HILANG DI TENGAH JALAN — Panggilan terputus.",
+   "dateLabel": "Perjalanan antarlantai",
+   "brief": "Penumpang yang menelepon di lobi gedung tinggi sering kehilangan sinyal tepat saat lift mulai bergerak naik. Selama perjalanan antarlantai di dalam kabin baja itu, bars sinyal ponselnya hilang berurutan satu per satu. Begitu pintu lift terb",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BAJA MENJADI SANGKAR — Gelombang dipantulkan.",
+   "dateLabel": "Sangkar Faraday parsial",
+   "brief": "Michael Faraday membuktikan medan listrik di dalam wadah konduktif tertutup menjadi nol sempurna di percobaannya. Kabin lift baja tertutup meniru sangkar itu secara parsial terhadap gelombang radio dari luarnya. Dinding konduktifnya memantu",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BUKAN VACUUM TOTAL — Repeater gedung membantu.",
+   "dateLabel": "Lemah tetap menembus",
+   "brief": "Kabin lift bukan sangkar Faraday sempurna karena celah pintu dan ventilasinya membocorkan sebagian gelombang. Repeater sinyal khusus gedung sering dipasang untuk memastikan panggilan darurat tetap dapat tersambung. Keseimbangan antara isola",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ALAM JUGA PUNYA SANGKAR — Prinsip sama menyelamatkan.",
+   "dateLabel": "Petir dan Faraday",
+   "brief": "Prinsip sangkar yang sama melindungi mobil dari petir karena muatan mengalir di permukaan logam luarnya. Penumpang di dalam kabin logam apa pun dibatasi medan luarnya oleh rancangan konduktif yang tertutup rapat. Efek Faraday yang menggangg",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kabinya adalah sangkar gelombang.",
+   "dateLabel": "Fisika Faraday",
+   "brief": "Dinding baja lift memantulkan sinyal radio sehingga bars ponsel hilang di tengah jalan. Celah dan repeater membuat isolasinya parsial demi keselamatan darurat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pintu terbuka, gelombang kembali.",
+   "dateLabel": "Gedung tinggi",
+   "brief": "Sinyal yang hilang di lift pulang seketika begitu kabin baja terbuka di lantai tujuan. Kandang Faraday vertikal mengantar penumpang tanpa radio selama perjalanan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kabin lift baja",
+   "caption": "Ruang logam tertutup lift yang berperilaku sebagai sangkar Faraday parsial terhadap gelombang radio luar.",
+   "role": "SANGKAR FARADAY",
+   "wikiTitle": "Faraday cage",
+   "sourceUrl": "https://www.wired.com/story/the-physics-of-faraday-cages/",
+   "imageUrl": "https://media.wired.com/photos/653ad72f1915bf76e02b09ea/3:2/w_2560%2Cc_limit/faradycage-science-rhett-KR5TMR.jpg",
+   "pageTitle": "The Physics of Faraday Cages WIRED",
+   "credit": "www.wired.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kabin-lift-baja",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kabin-lift-baja.jpg",
+   "searchQuery": "Faraday cage cage"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sinyal ponsel terhalang",
+   "caption": "Gelombang radio dan seluler yang dipantulkan dinding baja kabin sehingga bars sinyal hilang di lift.",
+   "role": "BARS HILANG",
+   "wikiTitle": "Mobile signal",
+   "sourceUrl": "https://shopozz.ru/items/389119622584-5g4g-mobile-signal-repeater-compatible-with-all-carrier-band-12171325466",
+   "imageUrl": "https://i.ebayimg.com/images/g/kacAAeSwcqNpBAi5/s-l1600.jpg",
+   "pageTitle": "ÐÑÐ¿Ð¸ÑÑ Ð§ÐµÑÐ¾Ð» Ð´Ð»Ñ Ð¼Ð¾Ð±Ð¸Ð»ÑÐ½Ð¾Ð³Ð¾ ÑÐµÐ»ÐµÑÐ¾Ð½Ð° 5G/4G Mobile Signal Repeater Compatible with All Carrier Band 12/17/13/2/5/4/66, ÑÐµÐ½Ð° 12 89",
+   "credit": "shopozz.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sinyal-ponsel-terhalang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sinyal-ponsel-terhalang.jpg",
+   "searchQuery": "Mobile signal cage"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Gedung tinggi perkotaan",
+   "caption": "Bangunan bertingkat tempat lift membawa penumpang melintasi sangkar-sangkar Faraday vertikalnya.",
+   "role": null,
+   "wikiTitle": "High-rise buildings",
+   "sourceUrl": "https://www.pinterest.com/pin/a-visual-appreciation-of-hong-kongs-bamboo-scaffolding--167688786113951625/",
+   "imageUrl": "https://i.pinimg.com/originals/a1/f1/dc/a1f1dc1e42c85898feb495196a127b29.png",
+   "pageTitle": "A Visual Appreciation of Hong Kong's Bamboo Scaffolding Wired buildings, Caged wall, Giant cage",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gedung-tinggi-perkotaan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gedung-tinggi-perkotaan.jpg",
+   "searchQuery": "High-rise buildings cage"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Eksperimen sangkar Faraday",
+   "caption": "Demonstrasi klasik medan listrik berhimpit nol di dalam wadah konduktif tertutup oleh Michael Faraday.",
+   "role": null,
+   "wikiTitle": "Faraday cage experiment",
+   "sourceUrl": "https://www.livescience.com/what-is-a-faraday-cage",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/qUcnx2SdeWvG3ceXvQrawk.jpg",
+   "pageTitle": "What is a Faraday cage? Live Science",
+   "credit": "www.livescience.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/eksperimen-sangkar-faraday",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/eksperimen-sangkar-faraday.jpg",
+   "searchQuery": "Faraday cage experiment cage"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

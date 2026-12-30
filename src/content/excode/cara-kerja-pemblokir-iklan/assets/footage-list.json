@@ -1,0 +1,220 @@
+{
+ "slug": "cara-kerja-pemblokir-iklan",
+ "channel": "excode",
+ "title": "Cara Kerja Pemblokir Iklan — Daftar Larangan untuk Peramban",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Iklan hilang sebelum sempat tampil. Pemblokir iklan bekerja dengan daftar aturan yang melarang peramban meminta data iklan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DAFTAR LARANGAN — Aturan pola URL.",
+   "dateLabel": "Filter lists",
+   "brief": "Inti pemblokir iklan adalah daftar teks berisi pola alamat server iklan dan pelacak yang dikenal. Ratusan ribu aturan dalam daftar besar seperti EasyList dipelihara sukarelawan di seluruh dunia. Daftar itu diperbarui rutin mengikuti server ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · COCOKKAN SEBELUM MINTA — Tidak sempat terunduh.",
+   "dateLabel": "Keputusan lokal",
+   "brief": "Setiap kali halaman meminta sesuatu, ekstensi mencocokkannya dengan daftar larangan dalam milidetik. Permintaan yang cocok dibatalkan di dalam peramban sebelum meninggalkan perangkat pengguna. Iklan tidak pernah terunduh, sehingga halaman l",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEMBUNYIKAN SISA KOSMETIK — Ruang kosong ditutup.",
+   "dateLabel": "Aturan elemen",
+   "brief": "Sebagian iklan datang dari server yang sama dengan isi halaman sehingga tidak bisa diblokir putus. Aturan kosmetik menyembunyikan elemen halaman yang cocok dengan pola iklan yang dikenal. Gabungan blokir jaringan dan sembunyi kosmetik membu",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PERANG PERMANEN — Daftar melawan deteksi.",
+   "dateLabel": "Kucing dan tikus",
+   "brief": "Ribuan situs mendeteksi pemblokir dan meminta pengguna mematikannya agar pendapatan iklan mengalir. Daftar komunitas melawan balik dengan aturan baru untuk varian iklan yang menyamar. Ekosistem iklan dan pemblokirnya adalah evolusi berpasan",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Daftar larangan adalah otaknya.",
+   "dateLabel": "Peramban web",
+   "brief": "Filter lists sukarelawan memberi tahu peramban apa yang harus ditolak. Pemblokiran lokal terjadi sebelum iklan sempat lahir di halaman.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Halaman bersih adalah keputusan lokal.",
+   "dateLabel": "Web terbuka",
+   "brief": "Komunitas memelihara daftarnya untuk jutaan peramban setiap hari. Pertarungan daftar dan deteksi terus berevolusi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Filter list komunitas",
+   "caption": "Daftar aturan publik berisi pola URL iklan dan pelacak yang harus diblokir peramban.",
+   "role": "EASYLIST DKK",
+   "wikiTitle": "Adblock Plus",
+   "sourceUrl": "https://download-browser.ru/adblock-plus/",
+   "imageUrl": "https://download-browser.ru/wp-content/uploads/2018/06/adblock-plus-01.jpg",
+   "pageTitle": "Adblock Plus ÑÐºÐ°ÑÐ°ÑÑ Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½Ð¾ Ð½Ð¾Ð²ÑÑ Ð²ÐµÑÑÐ¸Ñ - Ð Ð°ÑÑÐ¸ÑÐµÐ½Ð¸Ñ Ð´Ð»Ñ Google Chrome",
+   "credit": "download-browser.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/filter-list-komunitas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/filter-list-komunitas.jpg",
+   "searchQuery": "Adblock Plus adblock"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ekstensi pemblokir",
+   "caption": "Perangkat lunak peramban yang mencocokkan dan membatalkan permintaan jaringan secara lokal.",
+   "role": "PEMBLOKIR LOKAL",
+   "wikiTitle": "uBlock Origin",
+   "sourceUrl": "https://www.softslot.com/software-2799-ublock-origin-for-yandex.html",
+   "imageUrl": "https://s3.twcstorage.ru/softslot-cdn/screenshots/2799_1.webp",
+   "pageTitle": "Ð¡ÐºÐ°ÑÐ°ÑÑ uBlock Origin Ð´Ð»Ñ Yandex Ð¸ Google Chrome",
+   "credit": "www.softslot.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ekstensi-pemblokir",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ekstensi-pemblokir.webp",
+   "searchQuery": "uBlock Origin adblock"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Halaman web pengguna",
+   "caption": "Tempat permintaan iklan dibatalkan sebelum sempat meninggalkan peramban sama sekali.",
+   "role": null,
+   "wikiTitle": "Web page",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_page",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/halaman-web-pengguna",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "EasyList",
+   "caption": "Daftar filter komunitas terbesar yang dipelihara sukarelawan dan dipakai jutaan peramban.",
+   "role": null,
+   "wikiTitle": "EasyList",
+   "sourceUrl": "https://forums.opera.com/topic/34225/adblock-plus/151",
+   "imageUrl": "https://forums.opera.com/assets/uploads/files/1685294231377-1.jpg",
+   "pageTitle": "Adblock Plus Opera forums",
+   "credit": "forums.opera.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/easylist",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/easylist.jpg",
+   "searchQuery": "EasyList adblock"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

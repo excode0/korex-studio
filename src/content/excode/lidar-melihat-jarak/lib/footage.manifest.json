@@ -1,0 +1,79 @@
+{
+ "slug": "lidar-melihat-jarak",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"LiDAR tidak benar-benar ‘melihat’. Ia menembakkan denyut laser, mengukur berapa lama denyut itu pulang, dan dari waktu t...\"",
+   "expectedFile": "footage/lidar-melihat-jarak/prolog.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENGUKUR DENGAN WAKTU CAHAYA — Jarak adalah waktu tempuh.",
+   "description": "Footage bab: Jarak adalah waktu tempuh. (Time-of-flight). Narasi: LiDAR menembakkan pulsa laser singkat ke arah yang ditargetkan. Cahaya pulsa memantul dari objek dan kembali ke detektor. Waktu pulang-pergi itu dikali setengah...",
+   "expectedFile": "footage/lidar-melihat-jarak/bab-1.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JUTAAN TITIK MENJADI PETA — Awan alih-alih foto.",
+   "description": "Footage bab: Awan alih-alih foto. (Point cloud). Narasi: Ribuan sampai jutaan denyut per detik menyambar ke berbagai arah. Tiap denyut menghasilkan satu titik berkoordinat tiga dimensi. Bersama-sama mereka membentuk a...",
+   "expectedFile": "footage/lidar-melihat-jarak/bab-2.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TERBANG MEMETAKAN BUMI — Menembus sela kanopi hutan.",
+   "description": "Footage bab: Menembus sela kanopi hutan. (LiDAR udara arkeologi). Narasi: Pesawat membawa LiDAR memindai medan dari udara dengan denyut ke bawah. Di hutan lebat, sebagian pulsa menyusup celah pohon hingga ke tanah. Arkeolog menemukan ...",
+   "expectedFile": "footage/lidar-melihat-jarak/bab-3.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MATA MOBIL OTONOM — Melihat tanpa lampu pun bisa.",
+   "description": "Footage bab: Melihat tanpa lampu pun bisa. (Persepsi kendaraan). Narasi: Mobil otonom memakai LiDAR memetakan jalan, pejalan, dan kendaraan sekitar dalam milidetik. Data jaraknya melengkapi kamera yang bergantung pada cahaya dan warn...",
+   "expectedFile": "footage/lidar-melihat-jarak/bab-4.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Peta dari gema, bukan dari gambar.",
+   "description": "Footage penutup jawaban: Waktu tempuh pulsa laser menjadi jarak; jutaan titik menjadi dunia tiga dimensi. LiDAR mengukur dengan cahaya apa yang kamera hanya bisa teb...",
+   "expectedFile": "footage/lidar-melihat-jarak/vonis.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Makin kecil masuk ponsel.",
+   "description": "Footage sesudahnya: LiDAR mini kini tertanam di ponsel dan tablet kelas atas untuk fokus dan pengukuran. Pengukur cahaya itu berpindah dari pesawat survei ke sa...",
+   "expectedFile": "footage/lidar-melihat-jarak/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/lidar-melihat-jarak/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

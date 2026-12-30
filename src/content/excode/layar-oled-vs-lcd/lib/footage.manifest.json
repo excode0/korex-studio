@@ -1,0 +1,79 @@
+{
+ "slug": "layar-oled-vs-lcd",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Layar LCD itu seperti jendela berpenggorden di depan lampu ruangan raksasa. Layar OLED membuang lampunya: setiap pikseln...\"",
+   "expectedFile": "footage/layar-oled-vs-lcd/prolog.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JENDELA DAN LAMPU RUANGAN — Cahaya selalu menyala di belakang.",
+   "description": "Footage bab: Cahaya selalu menyala di belakang. (LCD klasik). Narasi: LCD tidak menghasilkan cahaya sendiri sama sekali. Di belakang panelnya menyala lampu LED raksasa yang bersinar terus. Kristal cair hanya membuka dan menutup go...",
+   "expectedFile": "footage/layar-oled-vs-lcd/bab-1.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SETIAP PIKSEL LAMPU SENDIRI — Padam berarti padam.",
+   "description": "Footage bab: Padam berarti padam. (OLED emissive). Narasi: Di OLED, setiap subpiksel adalah dioda organik yang bercahaya sendiri. Piksel hitam dimatikan total, bukan hanya ditutup gordennya. Hasilnya hitam sejati dan ko...",
+   "expectedFile": "footage/layar-oled-vs-lcd/bab-2.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KEKURANGAN OLED — Ada harga untuk hitam sempurna.",
+   "description": "Footage bab: Ada harga untuk hitam sempurna. (Burn-in dan biaya). Narasi: Piksel organik OLED menua tidak merata dengan pemakaian bertahun-tahun. Gambar statis yang lama dapat meninggalkan bekas permanen (burn-in) pada panel lama. Pan...",
+   "expectedFile": "footage/layar-oled-vs-lcd/bab-3.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LCD JUGA MAJU — Gorden yang makin pintar.",
+   "description": "Footage bab: Gorden yang makin pintar. (Mini-LED lokal). Narasi: LCD modern memakai ribuan mini-LED lokal (local dimming) di belakang panel. Zona lampu latar itu bisa redup per area mendekati hitam OLED. Persaingan layar kini...",
+   "expectedFile": "footage/layar-oled-vs-lcd/bab-4.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hitam sejati lahir dari lampu yang bisa padam sendiri.",
+   "description": "Footage penutup jawaban: LCD mengatur cahaya belakang; OLED memancarkan cahaya per piksel. Dua filsafat layar yang sama-sama matang — dengan harga berbeda....",
+   "expectedFile": "footage/layar-oled-vs-lcd/vonis.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — MicroLED mengintip.",
+   "description": "Footage sesudahnya: MicroLED menjanjikan emisi per piksel tanpa kelemahan organik OLED. Layar masa depan mungkin mewarisi yang terbaik dari keduanya....",
+   "expectedFile": "footage/layar-oled-vs-lcd/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/layar-oled-vs-lcd/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

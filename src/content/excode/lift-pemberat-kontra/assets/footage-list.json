@@ -1,0 +1,220 @@
+{
+ "slug": "lift-pemberat-kontra",
+ "channel": "excode",
+ "title": "Lift Pemberat Kontra — Elevator yang Meringankan Bebannya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Lift mengangkat dirinya sendiri setengah. Pemberat kontra menyeimbangkan kabinnya sehingga motor hanya melawan selisih bebannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KABIN TERLALU BERAT DIANGKAT SENDIRI — Motor kewalahan tanpa bantuan.",
+   "dateLabel": "Masalah gravitasi",
+   "brief": "Kabin lift baja beserta isinya adalah beban sangat berat yang tidak ekonomis untuk diangkat motor dari nol setiap perjalanan. Tanpa penyeimbang, motor lift gedung tinggi harus sangat besar dan boros energi untuk setiap lantai yang ditempuhn",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PEMBERAT MENGGANTUNG SEBERANG — Seimbang separuh muatan.",
+   "dateLabel": "Di balik poros",
+   "brief": "Di ujung kabel lain di balik poros tergantung pemberat kontra beton atau baja yang beratnya telah diperhitungkan pabrikan. Berat pemberat itu dirancang menyamai kabin kosong ditambah sekitar separuh dari kapasitas muatan maksimalnya. Keseim",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · NAIK TURUN BERGANTIAN — Satu turun satu naik.",
+   "dateLabel": "Ayunan seimbang",
+   "brief": "Saat kabin bermuatan penuh naik, pemberat kontra turun bersamaan secara bergantian di sisi poros lainnya. Sebaliknya penumpang turun membuat kabin kosong naik dibantu gravitasi pemberat kontranya sendiri pula. Ayunan bergantian dua beban be",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · REM DARURAT LEBIH RINGAN — Gesekan cukup menahan.",
+   "dateLabel": "Keselamatan keseimbangan",
+   "brief": "Karena beban bersih yang harus ditahan rem darurat lift hanya selisih kecil itu, rem mekanis yang wajar cukup menahannya. Keseimbangan pemberat kontra juga membuat kabin gagal total sekalipun meluncur terkendali ke bawah porosnya. Rekayasa ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Beratnya diseimbangkan, bukan diangkat penuh.",
+   "dateLabel": "Teknik lift",
+   "brief": "Pemberat kontra menyamai kabin kosong ditambah separuh muatan sehingga motor hanya melawan selisih kecilnya. Ayunan bergantian kabin dan pemberat membuat lift gedung tinggi ekonomis dan aman direm darurat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satu naik, yang lain turun bersamanya.",
+   "dateLabel": "Gedung tinggi",
+   "brief": "Kabin dan pemberatnya adalah timbangan raksasa yang mengayunkan penumpang antarlantai. Motor lift hanya menggeser keseimbangan, bukan mengangkat seluruh gedung.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pemberat kontra lift",
+   "caption": "Blok beton baja tergantung di poros yang menyeimbangkan berat kabin dan separuh muatannya di seberang kabelnya.",
+   "role": "PENYEIMBANG BEBAN",
+   "wikiTitle": "Elevator counterweight",
+   "sourceUrl": "https://www.wikiwand.com/en/articles/Counterbalance",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9B%D0%B8%D1%84%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B2%D0%B5%D1%81.jpeg/960px-%D0%9B%D0%B8%D1%84%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B2%D0%B5%D1%81.jpeg",
+   "pageTitle": "Counterweight - Wikiwand",
+   "credit": "www.wikiwand.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemberat-kontra-lift",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemberat-kontra-lift.jpg",
+   "searchQuery": "Elevator counterweight elevator"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Motor lift penyeimbang",
+   "caption": "Motor penggerak lift yang hanya melawan selisih kecil antara kabin bermuatan dan pemberat kontranya.",
+   "role": "SELISIH KECIL",
+   "wikiTitle": "Elevator motor",
+   "sourceUrl": "https://nb-xinda.en.made-in-china.com/product/DsymeLKJAdWt/China-Wyj140-Elevator-Gearless-Traction-Machine.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00sWGfUNjghhkl/Wyj140-Elevator-Gearless-Traction-Machine.jpg",
+   "pageTitle": "Wyj140 Elevator Gearless Traction Machine - Home Elevator Motor and Elevator Motor Price",
+   "credit": "nb-xinda.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/motor-lift-penyeimbang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/motor-lift-penyeimbang.jpg",
+   "searchQuery": "Elevator motor elevator"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Poros lift gedung tinggi",
+   "caption": "Ruang vertikal tempat kabin dan pemberat kontranya naik turun bergantian menyeimbangkan bebannya.",
+   "role": null,
+   "wikiTitle": "Elevator shaft",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Elevator_shaft",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/poros-lift-gedung-tinggi",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rasio keseimbangan lift",
+   "caption": "Perbandingan berat pemberat kontra terhadap kabin kosong ditambah muatan yang dirancang pabrikan liftnya.",
+   "role": null,
+   "wikiTitle": "Elevator balance ratio",
+   "sourceUrl": "https://www.alibaba.com/product-detail/-strong-Elevator-strong-Balance-strong_60287240131.html",
+   "imageUrl": "https://sc01.alicdn.com/kf/HTB12kbbIFXXXXbzXVXXq6xXFXXXm/223700764/HTB12kbbIFXXXXbzXVXXq6xXFXXXm.jpg",
+   "pageTitle": "Elevator Balance Compensation Chain - Reliable Elevator Parts for Mechanical Balances in Hotels, Elevators & Construction Projec",
+   "credit": "www.alibaba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rasio-keseimbangan-lift",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rasio-keseimbangan-lift.jpg",
+   "searchQuery": "Elevator balance ratio elevator"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

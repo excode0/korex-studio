@@ -1,0 +1,79 @@
+{
+ "slug": "baterai-lithium-ion",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di dalam ponselmu, lithium tidak benar-benar ‘terbakar’ untuk menghasilkan listrik. Ion-ionnya digoyang bolak-balik anta...\"",
+   "expectedFile": "footage/baterai-lithium-ion/prolog.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KURSI GOYANG ION — Mengisi adalah pindah alamat.",
+   "description": "Footage bab: Mengisi adalah pindah alamat. (Bolak-balik elektroda). Narasi: Saat baterai diisi, ion lithium dipaksa menyeberang dan menetap di anoda grafit. Saat dipakai, ion itu kembali ke katoda sambil melepaskan elektron lewat sirkui...",
+   "expectedFile": "footage/baterai-lithium-ion/bab-1.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 1991 KE PASARAN — Sel yang bisa diisi ulang.",
+   "description": "Footage bab: Sel yang bisa diisi ulang. (Sony komersial pertama). Narasi: Pada 1991 Sony memasarkan sel lithium-ion komersial pertama untuk kamera video. Kepadatan energinya jauh melampaui baterai isi ulang generasi sebelumnya. Ponsel...",
+   "expectedFile": "footage/baterai-lithium-ion/bab-2.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENUA JUGA — Siklus dan panas mempercepat.",
+   "description": "Footage bab: Siklus dan panas mempercepat. (Kapasitas turun). Narasi: Setiap siklus penuh mengurangi kapasitas maksimum secara bertahap. Panas dan tegangan ekstrem mempercepat degradasi sel. Itulah sebabnya baterai lama bertahan l...",
+   "expectedFile": "footage/baterai-lithium-ion/bab-3.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN SATU KIMIA — Rasa berbeda, keluarga sama.",
+   "description": "Footage bab: Rasa berbeda, keluarga sama. (LCO, NMC, LFP). Narasi: Katoda lithium-ion hadir dalam banyak resep: LCO, NMC, LFP, dan lainnya. Masing-masing menukar kepadatan energi dengan keamanan dan umur. Mobil listrik dan pons...",
+   "expectedFile": "footage/baterai-lithium-ion/bab-4.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Energi dari bolak-balik.",
+   "description": "Footage penutup jawaban: Ion lithium bergoyang antara elektroda menyimpan dunia portabelmu. Baterai yang menua adalah harga dari goyangan yang tak pernah benar-benar...",
+   "expectedFile": "footage/baterai-lithium-ion/vonis.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Solid-state mengintip.",
+   "description": "Footage sesudahnya: Baterai dengan elektrolit padat diteliti untuk kepadatan dan keamanan lebih tinggi. Kursi goyang ion itu mungkin segera berganti lantai....",
+   "expectedFile": "footage/baterai-lithium-ion/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/baterai-lithium-ion/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

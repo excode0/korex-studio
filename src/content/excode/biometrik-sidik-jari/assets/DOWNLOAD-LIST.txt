@@ -1,0 +1,67 @@
+DOWNLOAD LIST — biometrik-sidik-jari (channel excode)
+Judul: Biometrik Sidik Jari — Pola Unik di Ujung Jarimu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Fingerprint recognition, Touch ID, Biometrik Sidik Jari
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ponsel modern tidak membaca sidik jarimu seperti polisi membaca berkas. Sensornya mengubah pola punggungan ujung jarimu menjadi template mat
+     Isi narasi:  Biometrik Sidik Jari — Pola Unik di Ujung Jarimu
+     Sumber ditemukan sebelumnya (authentic): archive.org:twitter-1041810180877545473 — Android - Peace of mind with #Android9. User @dariasteigman’s phone is kept extra safe thanks to Lockdown Mode. It disables fingerprint recognition and instead requires the use of your PIN, password, or pattern to access.
+       -> https://archive.org/download/twitter-1041810180877545473/1041810180877545473.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Identik kembar pun beda.
+     Isi narasi:  Setiap ujung jari memiliki pola punggungan dan lekukan yang khas sejak lahir. Bahkan kembar identik memiliki sidik jari yang berbeda. Keunikan biologis itulah b
+     Sumber ditemukan sebelumnya (authentic): archive.org:over200airportsacrosschinastartedusingfacerecognitiontechnologytocheckpassengers — Over 200 Airports Across China Started Using Face Recognition Technology To Check Passengers Into Flights From September 15, 2019. Travellers Holding Second Generation Chinese ID Documents And With Fingerprint
+       -> https://archive.org/download/over200airportsacrosschinastartedusingfacerecognitiontechnologytocheckpassengers/Over%20200%20airports%20across%20China%20started%20using%20face%20recognition%20technology%20to%20check%20passengers%20into%20flights%20from%20September%2015%2C%202019.%20Travellers%20holding%20second-generation%20Chinese%20ID%20documents%20and%20with%20fingerprint.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Matematika menggantikan gambar.
+     Isi narasi:  Sistem mengekstrak minutiae: ujung akhir dan titik cabang punggungan. Angka-angka itu disimpan sebagai template, bukan foto sidik jarimu. Pencocokan mencari tem
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-WhYS6fZzFlI — Apple Pay — Как платить, используя Touch ID на iPhone — Apple
+       -> https://archive.org/download/youtube-WhYS6fZzFlI/WhYS6fZzFlI.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Biometrik jadi konsumen.
+     Isi narasi:  Pada 2013 iPhone 5s membawa Touch ID ke pasar ponsel arus utama. Sensor kapasitifnya membaca sentuhan dalam sepersekian detik. Sidik jari berubah dari alat poli
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tidak bepergian ke cloud.
+     Isi narasi:  Template sidik jari modern disimpan dalam enklave aman di perangkat. Ia tidak dikirim ke server dan tidak dibandingkan sebagai gambar mentah. Keamanan biometrik
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Sentuhan yang mengenali pemiliknya.
+     Isi narasi:  Pola punggungan unik diubah menjadi template minutiae lokal yang dicocokkan tiap sentuhan. Sidik jarimu adalah kata sandi biologis yang lahir bersamamu.
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-yZgRInWaUog — Apple Pay – So bezahlst du mit Touch ID auf dem iPhone – Apple
+       -> https://archive.org/download/youtube-yZgRInWaUog/yZgRInWaUog.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bersanding dengan wajah dan PIN.
+     Isi narasi:  Biometrik kini berlapis dengan kata sandi cadangan dan deteksi kehidupan (liveness). Satu sentuhan tetap cara tercepat mengaku sebagai dirimu.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

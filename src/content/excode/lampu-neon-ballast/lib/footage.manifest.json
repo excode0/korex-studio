@@ -1,0 +1,79 @@
+{
+ "slug": "lampu-neon-ballast",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Gasnya menyala oleh starter mungilnya. Ballast lampu neon memanaskan filamen tabungnya hingga gas di dalamnya menyala te...\"",
+   "expectedFile": "footage/lampu-neon-ballast/prolog.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · FILAMEN DIPANASKAN STARTER — Lontaran elektron awal.",
+   "description": "Footage bab: Lontaran elektron awal. (Ujung tabung neon). Narasi: Starter mungil lampu neon memanaskan filamen elektroda di kedua ujung tabung kaca panjangnya dengan arus listrik kecilnya itu. Pemanas filamen itulah yang melep...",
+   "expectedFile": "footage/lampu-neon-ballast/bab-1.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BALLAST MELONJAKKAN TEGANGAN — Gas terionisasi seketika.",
+   "description": "Footage bab: Gas terionisasi seketika. (Induktor penyalaan). Narasi: Ketika starter terputus, ballast induktif rangkaian neon itu menghasilkan lonjakan tegangan tinggi sesaat yang sangat besar ke tabungnya. Lonjakan itulah yang m...",
+   "expectedFile": "footage/lampu-neon-ballast/bab-2.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PLASMA MENGHANTAM FOSFOR — Cahaya putih terang lahir.",
+   "description": "Footage bab: Cahaya putih terang lahir. (Dinding tabung bersinar). Narasi: Plasma gas yang terionisasi di dalam tabung neon itu memancarkan radiasi ultraviolet tak terlihat yang menghantam lapisan fosfor di dinding dalamnya. Lapisan fo...",
+   "expectedFile": "footage/lampu-neon-ballast/bab-3.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BALLAST MENSTABILKAN ARUS — Dengung halus ballast.",
+   "description": "Footage bab: Dengung halus ballast. (Setelah menyala stabil). Narasi: Setelah tabung menyala, ballast induktif membatasi arus yang mengalir melalui plasma gasnya agar tidak melonjak tak terkendali merusak tabungnya. Pembatasan aru...",
+   "expectedFile": "footage/lampu-neon-ballast/bab-4.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Starter memanaskan, ballast menyalakan gasnya.",
+   "description": "Footage penutup jawaban: Starter lampu neon memanaskan filamen tabungnya lalu ballast induktif melonjarkan tegangan tinggi mengionisasi gas argon merkuri menjadi pla...",
+   "expectedFile": "footage/lampu-neon-ballast/vonis.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tabung panjang yang menyala oleh lonjakan kecilnya.",
+   "description": "Footage sesudahnya: Lampu neon adalah tabung gas yang dihidupkan lonjakan ballast dan distabilkan arus induktornya sepanjang umur layannya yang panjang. Cahaya ...",
+   "expectedFile": "footage/lampu-neon-ballast/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/lampu-neon-ballast/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "slug": "blockchain-buku-besar",
+ "channel": "excode",
+ "title": "Blockchain — Buku Besar yang Salinannya di Mana-mana",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bayangkan buku yang halamannya tidak bisa dirobek, dan semua orang memegang salinannya. Mengubah satu baris butuh kesepakatan bersama — halaman baru dijahit ke yang lama dengan sidik jari digitalnya. Itulah blockchain Nakamoto 2008. Bisakah",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Blockchain",
+    "title": "File:Meet the European Blockchain Services Infrastructure EBSI.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Meet_the_European_Blockchain_Services_Infrastructure_EBSI.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BUKU YANG TIDAK BISA DIROBEK — Hapus satu, semua ketahuan.",
+   "dateLabel": "Halaman dirantai hash",
+   "brief": "Setiap blok berisi hash kriptografis blok tepat di depannya. Mengubah satu baris lama akan merusak seluruh rantai sesudahnya. Memalsukan sejarah berarti menulis ulang semua salinan sekaligus.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Blockchain",
+    "title": "File:SRF Wissen - Wie funktioniert eine Blockchain?.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SRF_Wissen_-_Wie_funktioniert_eine_Blockchain%3F.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SALINAN DI MANA-MANA — Tidak ada admin tunggal.",
+   "dateLabel": "Node terdistribusi",
+   "brief": "Ribuan komputer menyimpan salinan buku besar yang sama. Untuk menambahkan halaman baru, jaringan harus mencapai kesepakatan konsensus. Tidak ada satu server pun yang bisa memerintahkannya berubah sendirian.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 2008 SEORANG NAKAMOTO — Proposal yang mengubah keuangan digital.",
+   "dateLabel": "Makalah sembilan halaman",
+   "brief": "Pada 2008 makalah ‘Bitcoin: A Peer-to-Peer Electronic Cash System’ diunggah ke mailing list. Penulisnya memakai nama samaran Satoshi Nakamoto dan tidak pernah mengungkap identitasnya. Struktur blok berantai dalam makalah itu adalah blockcha",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH DARI MATA UANG — Aset digital sampai rantai pasok.",
+   "dateLabel": "Aplikasi catatan",
+   "brief": "Teknologi yang sama dipakai untuk catatan aset, sertifikat, dan rantai pasok. Sebagian jaringan memakai bukti kepemilikan (proof-of-stake) bukan penambangan. Blockchain kini adalah pola buku besar, bukan hanya nama satu koin.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Buku besar tanpa pustakawan tunggal.",
+   "dateLabel": "Buku Besar Terdistribusi",
+   "brief": "Blok dirantai hash dan disepakati jaringan — mengubah masa lalu praktis mustahil sepihak. Proposal sembilan halaman 2008 itu menjadi pola catatan era internet.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Identitas penciptanya tetap misteri.",
+   "dateLabel": "Sejarah Digital",
+   "brief": "Siapa Satoshi Nakamoto tetap tidak teridentifikasi resmi sampai hari ini. Makalahnya yang pendek itu terus dibaca ulang dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Satoshi Nakamoto",
+   "caption": "Nama samaran pencipta Bitcoin dan makalah blockchain 2008.",
+   "role": "2008",
+   "wikiTitle": "Satoshi Nakamoto",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg",
+   "pageTitle": "File:Bust of Satoshi Nakamoto in Budapest.jpg",
+   "credit": "Fekist",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/satoshi-nakamoto.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Satoshi_Nakamoto_in_Budapest.jpg?width=1400",
+   "existingFile": "photos/satoshi-nakamoto.jpg",
+   "sizeBytes": 641475
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Blok dan hash rantai",
+   "caption": "Unit catatan yang tertaut hash blok sebelumnya dalam rantai tak terputus.",
+   "role": "MERKLE + HASH",
+   "wikiTitle": "Blockchain",
+   "sourceUrl": "https://lectera.com/info/articles/blockchain",
+   "imageUrl": "https://lectera.com/info/storage/img/20240802/f23f19e05575d9373200_808xFull.jpg",
+   "pageTitle": "Blockchain - definition, meaning and how does it work - Glossary - Lectera educational platform",
+   "credit": "lectera.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/blok-dan-hash-rantai",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/blok-dan-hash-rantai.jpg",
+   "searchQuery": "Blockchain"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jaringan node global",
+   "caption": "Penyimpanan salinan buku besar yang tersebar di banyak komputer.",
+   "role": null,
+   "wikiTitle": "Blockchain",
+   "sourceUrl": "https://www.investopedia.com/terms/b/blockchain.asp?",
+   "imageUrl": "https://www.investopedia.com/thmb/pzT2wbISy-wNtMypVlBjr39dydg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Blockchain_final-086b5b7b9ef74ecf9f20fe627dba1e34.png",
+   "pageTitle": "Blockchain Facts: What Is It, How It Works, and How It Can Be Used",
+   "credit": "www.investopedia.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jaringan-node-global",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jaringan-node-global.png",
+   "searchQuery": "Blockchain"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rantai hash antarblok",
+   "caption": "Pengaitan kriptografis yang mengamankan urutan dan isi seluruh blok.",
+   "role": null,
+   "wikiTitle": "Blockchain",
+   "sourceUrl": "https://oqtacore.com/blog/what-is-blockchain-and-how-does-it-work/",
+   "imageUrl": "https://oqtacore.com/blog/wp-content/uploads/2025/05/3333.webp",
+   "pageTitle": "What Is Blockchain And How Does It Work? TL;DR",
+   "credit": "oqtacore.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rantai-hash-antarblok",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rantai-hash-antarblok.webp",
+   "searchQuery": "Blockchain"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

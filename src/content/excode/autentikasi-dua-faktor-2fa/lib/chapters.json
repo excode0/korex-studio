@@ -1,0 +1,102 @@
+{
+ "slug": "autentikasi-dua-faktor-2fa",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Kata sandi saja tidak cukup. Autentikasi dua faktor menambah bukti kedua yang berbeda jenis dari kata sandi.",
+ "hookHeadline": "Kata sandi saja tidak cukup",
+ "statusNote": "Penjelasan model 2FA umum; kekuatan tiap metode kedua berbeda dan SMS dinilai lemah oleh standar keamanan modern.",
+ "summary": "Kata sandi yang bocor atau ditebak membuka akun begitu saja bila menjadi satu-satunya kunci. Autentikasi dua faktor (2FA) mewajibkan jenis bukti kedua yang berbeda: kode dari aplikasi authenticator atau kunci fisik yang kau miliki, atau sidik jari yang merupakan dirimu. Kode SMS adalah bentuk yang paling lemah karena nomor bisa dibajak, sedangkan aplikasi TOTP dan kunci keamanan perangkat keras jauh lebih tahan terhadap pencurian jarak jauh.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · SATU KUNCI MUDAH DICURI",
+   "dateLabel": "Masalah kata sandi",
+   "headline": "Bocor bukan soal waktu.",
+   "art": "archive",
+   "highlight": [
+    "KATA SANDI BOCOR",
+    "SATU KUNCI"
+   ],
+   "lines": [
+    "Kata sandi dipakai ulang dan dicuri dari kebocoran basis data setiap tahun dalam skala besar.",
+    "Penyerang yang memegang kata sandimu dapat masuk dari mana pun tanpa hambatan berarti.",
+    "Satu jenis bukti saja berarti satu kegagalan membuka seluruh akunmu."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · JENIS BUKTI BERBEDA",
+   "dateLabel": "Dua faktor",
+   "headline": "Tahu, milik, diri.",
+   "art": "evidence",
+   "highlight": [
+    "TAHU",
+    "MILIK",
+    "DIRI"
+   ],
+   "lines": [
+    "Faktor pertama adalah yang kau tahu: kata sandi atau PIN hafalanmu selama ini.",
+    "Faktor kedua adalah yang kau miliki: ponsel, kode authenticator, atau kunci keamanan fisik.",
+    "Ada juga faktor ketiga: yang merupakan dirimu, seperti sidik jari dan wajah."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · TIDAK SEMUA KODE SAMA",
+   "dateLabel": "SMS vs authenticator",
+   "headline": "Nomor bisa dibajak.",
+   "art": "evidence",
+   "highlight": [
+    "SMS LEMAH",
+    "TOTP LEBIH KUAT"
+   ],
+   "lines": [
+    "Kode melalui SMS dapat dicegat lewat pembajakan nomor ponsel yang dikenal sebagai SIM swap.",
+    "Aplikasi authenticator menghasilkan kode TOTP lokal yang berganti tiap 30 detik setempat.",
+    "Kunci keamanan perangkat keras bahkan menolak situs palsu secara kriptografis sejak awal."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · MENYALAKAN DI MANA BISA",
+   "dateLabel": "Kebiasaan akun",
+   "headline": "Email dan bank dulu.",
+   "art": "archive",
+   "highlight": [
+    "EMAIL BANK DULU",
+    "AUTHENTICATOR"
+   ],
+   "lines": [
+    "Layanan email dan perbankan adalah titik awal paling penting untuk mengaktifkan dua faktor.",
+    "Authenticator lebih baik daripada SMS bila pilihan itu tersedia di akunmu.",
+    "Satu langkah pengaturan ini menutup sebagian besar serangan kata sandi curian."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Kata sandi adalah faktor pertama.",
+  "lines": [
+   "Bukti kedua dari jenis berbeda menutup celah kata sandi bocor.",
+   "Authenticator dan kunci fisik mengalahkan kode SMS."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan akun",
+  "highlight": [
+   "2FA"
+  ]
+ },
+ "aftermath": {
+  "headline": "Satu kunci hilang, dua kunci selamat.",
+  "lines": [
+   "Akun terpentingmu pantas mendapat gerbang kedua yang berbeda jenis.",
+   "Menyalakan 2FA adalah perbaikan keamanan tercepat bagi pengguna."
+  ],
+  "art": "archive",
+  "dateLabel": "Akun digital",
+  "highlight": [
+   "AKTIFKAN 2FA"
+  ]
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "slug": "smtp-email-perjalanan",
+ "title": "SMTP — Suratmu Melompat dari Server ke Server",
+ "subtitle": "Email tidak langsung sampai; ia diteruskan seperti surat berantai resmi",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "RFC 5321 Modern",
+ "eraStart": "1982-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1982",
+ "status": "historis",
+ "statusNote": "Port 25 untuk relay antar-server dan 587 untuk submission klien adalah penggunaan standar; detailnya diatur RFC 5321 dan 6409.",
+ "contentWarning": "Konten edukasi protokol email. SMTP dijelaskan sebagai sistem penerusan surat digital yang standar.",
+ "hook": "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan. Ia diserahkan ke server suratmu, yang bertanya DNS menemukan server penerima, lalu meneruskannya dari server ke server — seperti surat pos yang berganti tangan di tiap kota.",
+ "summary": "SMTP (Simple Mail Transfer Protocol, spesifikasi awal 1982 dan kini RFC 5321) adalah protokol store-and-forward untuk pengiriman email antarserver. Server pengirim menanyakan catatan MX domain penerima lewat DNS, membuka koneksi (tradisional port 25 untuk antar-server, 587 untuk submission dari klien), dan menyerahkan pesan yang kemudian disimpan server penerima hingga dibaca melalui IMAP/POP3.",
+ "cast": [
+  {
+   "label": "Server SMTP",
+   "caption": "Perantara yang menerima, meneruskan, dan menyimpan email antarserver.",
+   "role": "STORE-AND-FORWARD",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+   "wikiTitle": "Simple Mail Transfer Protocol",
+   "imageUrl": "/assets/photos/smtp-email-perjalanan/server-smtp.png",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Catatan MX",
+   "caption": "Catatan DNS yang menunjukkan server surat resmi sebuah domain.",
+   "role": "DNS MX",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/MX_record",
+   "wikiTitle": "MX record",
+   "imageUrl": "/assets/photos/smtp-email-perjalanan/catatan-mx.png",
+   "credit": "www.nu11secur1ty.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Mailbox server penerima",
+   "caption": "Tempat pesan singgah dan menunggu dibaca pemiliknya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+   "wikiTitle": "Simple Mail Transfer Protocol",
+   "imageUrl": "/assets/photos/smtp-email-perjalanan/mailbox-server-penerima.png",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Koneksi port 25/587",
+   "caption": "Gerbang standar pengiriman surat antar-server dan dari klien.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+   "wikiTitle": "Simple Mail Transfer Protocol",
+   "imageUrl": "/assets/photos/smtp-email-perjalanan/koneksi-port-25-587.png",
+   "credit": "www.educba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SURAT TIDAK TERBANG LANGSUNG",
+   "day": 0,
+   "dateLabel": "Store-and-forward",
+   "headline": "Berhenti di tiap kota.",
+   "lines": [
+    "Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima.",
+    "Server itu lalu meneruskannya ke server penerima tujuan.",
+    "Setiap lompatan dicatat sidik waktunya di header pesan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SERVER KE SERVER",
+    "HEADER"
+   ]
+  },
+  {
+   "chapter": "BAB · DNS MENUNJUKKAN KANTOR POS TUJUAN",
+   "day": 30,
+   "dateLabel": "Catatan MX",
+   "headline": "Peta server surat domain.",
+   "lines": [
+    "Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan?",
+    "Jawabannya adalah catatan MX yang menunjuk hostname server penerima.",
+    "Tanpa catatan itu, suratmu tidak tahu kantor pos mana yang harus dituju."
+   ],
+   "art": "archive",
+   "highlight": [
+    "MX RECORD",
+    "DNS"
+   ]
+  },
+  {
+   "chapter": "BAB · DITERIMA BARU DIBACA",
+   "day": 60,
+   "dateLabel": "IMAP/POP3",
+   "headline": "SMTP hanya mengantar.",
+   "lines": [
+    "Setelah tiba, pesan disimpan di mailbox server penerima.",
+    "Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman.",
+    "SMTP adalah truk posnya; mailbox adalah laci rumahnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "IMAP",
+    "POP3"
+   ]
+  },
+  {
+   "chapter": "BAB · 1982 DISTANDARKAN",
+   "day": 90,
+   "dateLabel": "RFC 821 lalu 5321",
+   "headline": "Bahasa surat yang awet.",
+   "lines": [
+    "SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini.",
+    "Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama bentuknya.",
+    "Surat digital tertua yang kita pakai setiap hari itu berumur empat dekade lebih."
+   ],
+   "art": "street",
+   "highlight": [
+    "1982",
+    "RFC 5321"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Email adalah surat berantai yang sopan.",
+  "lines": [
+   "Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS.",
+   "SMTP yang berumur 1982 itu masih mengantar suratmu hari ini."
+  ],
+  "art": "archive",
+  "dateLabel": "Protokol Email",
+  "highlight": [
+   "MX",
+   "1982"
+  ]
+ },
+ "aftermath": {
+  "headline": "Submission kini terpisah rapi.",
+  "lines": [
+   "Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi.",
+   "Truk posnya kini memakai gerbang terpisah untuk warga."
+  ],
+  "art": "archive",
+  "dateLabel": "Email Modern",
+  "highlight": [
+   "587"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Simple Mail Transfer Protocol",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 5321 — SMTP",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc5321.txt",
+   "kind": "resmi"
+  },
+  {
+   "label": "MX record",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/MX_record",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SURAT TIDAK TERBANG LANGSUNG",
+   "day": 0,
+   "dateLabel": "Store-and-forward",
+   "headline": "Berhenti di tiap kota.",
+   "lines": [
+    "Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima.",
+    "Server itu lalu meneruskannya ke server penerima tujuan.",
+    "Setiap lompatan dicatat sidik waktunya di header pesan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SERVER KE SERVER",
+    "HEADER"
+   ]
+  },
+  {
+   "chapter": "BAB · DNS MENUNJUKKAN KANTOR POS TUJUAN",
+   "day": 30,
+   "dateLabel": "Catatan MX",
+   "headline": "Peta server surat domain.",
+   "lines": [
+    "Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan?",
+    "Jawabannya adalah catatan MX yang menunjuk hostname server penerima.",
+    "Tanpa catatan itu, suratmu tidak tahu kantor pos mana yang harus dituju."
+   ],
+   "art": "archive",
+   "highlight": [
+    "MX RECORD",
+    "DNS"
+   ]
+  },
+  {
+   "chapter": "BAB · DITERIMA BARU DIBACA",
+   "day": 60,
+   "dateLabel": "IMAP/POP3",
+   "headline": "SMTP hanya mengantar.",
+   "lines": [
+    "Setelah tiba, pesan disimpan di mailbox server penerima.",
+    "Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman.",
+    "SMTP adalah truk posnya; mailbox adalah laci rumahnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "IMAP",
+    "POP3"
+   ]
+  },
+  {
+   "chapter": "BAB · 1982 DISTANDARKAN",
+   "day": 90,
+   "dateLabel": "RFC 821 lalu 5321",
+   "headline": "Bahasa surat yang awet.",
+   "lines": [
+    "SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini.",
+    "Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama bentuknya.",
+    "Surat digital tertua yang kita pakai setiap hari itu berumur empat dekade lebih."
+   ],
+   "art": "street",
+   "highlight": [
+    "1982",
+    "RFC 5321"
+   ]
+  }
+ ]
+}

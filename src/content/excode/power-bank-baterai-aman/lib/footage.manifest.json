@@ -1,0 +1,79 @@
+{
+ "slug": "power-bank-baterai-aman",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Power bank bisa terbakar. Baterai lithium padat di genggamanmu menyimpan daya besar yang menuntut perawatan benar....\"",
+   "expectedFile": "footage/power-bank-baterai-aman/prolog.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ENERGI PADAT DI GENGGAMAN — Kimia berenergi tinggi.",
+   "description": "Footage bab: Kimia berenergi tinggi. (Sel lithium-ion). Narasi: Satu sel lithium-ion kecil menyimpan energi listrik padat yang sangat besar dibanding ukurannya. Kepadatan energi itulah yang membuat power bank mungil dapat me...",
+   "expectedFile": "footage/power-bank-baterai-aman/bab-1.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PELARIAN TERMAL MENGINTAI — Panas tak terkendali.",
+   "description": "Footage bab: Panas tak terkendali. (Kerusakan sel). Narasi: Sel yang tertusuk, tertekuk, terlalu panas, atau diisi berlebih dapat mengalami pelarian termal berbahaya. Reaksi berantai di dalamnya menaikkan suhu sangat cep...",
+   "expectedFile": "footage/power-bank-baterai-aman/bab-2.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PENGAMAN MEMUTUS ARUS — Berhenti otomatis.",
+   "description": "Footage bab: Berhenti otomatis. (Sirkuit proteksi). Narasi: Power bank layak dilengkapi pengaman yang memutus aliran saat arus berlebih atau suhu melampaui batas amannya. Pemutusan otomatis itulah pagar terakhir sebelum ...",
+   "expectedFile": "footage/power-bank-baterai-aman/bab-3.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RAWAT DENGAN BENAR — Jauhi panas tusukan.",
+   "description": "Footage bab: Jauhi panas tusukan. (Aturan pengguna). Narasi: Power bank menggembung, berbau aneh, atau terlalu panas saat mengisi harus segera berhenti dipakai selamanya. Jangan tinggalkan power bank di dashboard mobil te...",
+   "expectedFile": "footage/power-bank-baterai-aman/bab-4.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Daya besar menuntut hormat baterai.",
+   "description": "Footage penutup jawaban: Sel lithium padat berisiko pelarian termal bila rusak, panas, atau diisi berlebih. Pengaman internal dan perawatan benar menjaga power bank ...",
+   "expectedFile": "footage/power-bank-baterai-aman/vonis.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pengisi cadangan yang perlu dirawat.",
+   "description": "Footage sesudahnya: Power bank menggembung adalah alarm berhenti yang tidak boleh diabaikan penggunanya. Baterai padat energi selalu menuntut perlakuan hormat d...",
+   "expectedFile": "footage/power-bank-baterai-aman/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/power-bank-baterai-aman/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

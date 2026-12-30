@@ -1,0 +1,65 @@
+DOWNLOAD LIST — docker-container-kapal (channel excode)
+Judul: Docker — Satu Kapal untuk Semua Aplikasi
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Docker (software), Containerization, Docker
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pernah dengar ‘di komputerku bisa jalan’? Container adalah jawabannya. Docker membungkus aplikasi beserta semua library dan pengaturannya ke
+     Isi narasi:  Docker — Satu Kapal untuk Semua Aplikasi
+     Sumber ditemukan sebelumnya (authentic): File:SMW DOCKER.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/8/8f/SMW_DOCKER.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lingkungan ikut terbungkus.
+     Isi narasi:  Masalah klasik pengembang: aplikasi jalan di laptop, gagal di server. Docker membungkus aplikasi beserta library dan pengaturannya dalam satu peti standar. Peti
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Open source yang meledak.
+     Isi narasi:  Docker dipublikasikan sebagai open source pada Maret 2013 oleh tim dotCloud. Dalam hitungan bulan, kontainer menjadi kosakata standar industri perangkat lunak. 
+     Sumber ditemukan sebelumnya (authentic): archive.org:navigating-the-web-server-landscape-containerization-and-microservices-impact — Navigating The Web Server Landscape Containerization And Microservices Impact
+       -> https://archive.org/download/navigating-the-web-server-landscape-containerization-and-microservices-impact/Navigating%20the%20Web%20Server%20Landscape%20Containerization%20and%20Microservices%20Impact.ia.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Satu kernel, banyak peti.
+     Isi narasi:  Container berbagi kernel sistem operasi host, bukan menjalankan OS tamu utuh. Ia jauh lebih ringan dan mulai dalam hitungan detik dibanding virtual machine. Hyp
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Satu lapis dipakai sejuta peti.
+     Isi narasi:  Image Docker tersusun dari lapisan yang dapat dibagikan antaraplikasi. Mengubah satu bagian hanya mengunduh ulang lapis yang berubah. Ekonomi berbagi lapis itul
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Satu peti, semua pelabuhan.
+     Isi narasi:  Kontainer membungkus aplikasi dengan lingkungannya dan berbagi kernel host. Docker 2013 mengubah ‘di komputerku bisa’ menjadi jaminan industri.
+     Sumber ditemukan sebelumnya (authentic): archive.org:ssfHMCONTAN — Herb Mills on Containerization
+       -> https://archive.org/download/ssfHMCONTAN/HerbMillsContainerization.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Standar runtime terbuka.
+     Isi narasi:  Runtime kontainer kini distandardisasi OCI dan dipakai Kubernetes di mana-mana. Peti Docker itu menjadi bahasa bersama cloud modern.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

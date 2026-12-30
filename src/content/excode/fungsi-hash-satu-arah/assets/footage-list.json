@@ -1,0 +1,223 @@
+{
+ "slug": "fungsi-hash-satu-arah",
+ "channel": "excode",
+ "title": "Fungsi Hash — Sidik Jari Digital Satu Arah",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dari satu huruf sampai novel, hash selalu menghasilkan sidik jari tetap. Ubah satu bit saja pada input, sidik jarinya berubah total. Dan mundur dari sidik jari ke isi aslinya, secara komputasi, hampir mustahil. Itulah satu arahnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · APAPUN MASUK, TETAP PENDEK KELUAR — Novel dan huruf sama panjang.",
+   "dateLabel": "Ukuran tetap",
+   "brief": "Masukkan satu karakter atau seluruh novel ke SHA-256. Keluaran keduanya tetap 256 bit — tepatnya 64 karakter heksadesimal. Sidik jari digital itu ukurannya tidak peduli seberapa besar isinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UBAH SATU BIT, BERUBAH TOTAL — Efek salju kriptografis.",
+   "dateLabel": "Avalanche effect",
+   "brief": "Ubah satu huruf pada data dan sidik jarinya berubah hampir seluruhnya. Tidak ada jejak kemiripan yang tersisa untuk ditebak. Karakteristik inilah yang membuat hash sangat baik untuk deteksi manipulasi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MUDAH MAJU, MUSTAHIL MUNDUR — Sidik jari tanpa jari.",
+   "dateLabel": "Satu arah komputasi",
+   "brief": "Menghitung hash dari data adalah operasi cepat. Mencari data asal dari hash-nya adalah pekerjaan komputasi raksasa. Asimetri itulah inti keamanan yang dibangun di atasnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DI MANA-MANA TANPA TERLIHAT — Di balik layar verifikasi.",
+   "dateLabel": "Integritas dan kata sandi",
+   "brief": "Pengunduhan memeriksa hash untuk memastikan file utuh dan asli. Sistem menyimpan hash kata sandi, bukan kata sandi itu sendiri. Blockchain merantai blok-bloknya dengan hash juga.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sidik jari yang tidak bisa dibuat jarinya.",
+   "dateLabel": "Kriptografi",
+   "brief": "Hash mengubah apa pun menjadi sidik tetap 256 bit yang sensitif total dan satu arah. Integritas digital modern bertumpu pada ketidakmampuan mesin untuk mundur.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Algoritma lama diteliti terus.",
+   "dateLabel": "Kriptografi",
+   "brief": "SHA-1 yang lebih tua perlahan ditinggalkan karena kelemahannya ditemukan. Sidik jari digital pun punya masa pensiun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "SHA-256",
+   "caption": "Fungsi hash populer dengan keluaran tetap 256 bit (64 karakter heksadesimal).",
+   "role": "256 BIT",
+   "wikiTitle": "SHA-2",
+   "sourceUrl": "https://www.bitcoininsider.org/article/63963/cryptographic-essence-bitcoin-part-1-what-hash-function",
+   "imageUrl": "https://cdn-images-1.medium.com/v2/resize:fit:903/1*4i89B8LzPB2oNCGHWRYrkQ.png",
+   "pageTitle": "Cryptographic essence of Bitcoin part 1: What is a Hash function? Bitcoin Insider",
+   "credit": "www.bitcoininsider.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sha-256",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sha-256.png",
+   "searchQuery": "SHA-2 cryptographic"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Avalanche effect",
+   "caption": "Sifat perubahan kecil pada input menghasilkan perubahan total pada keluaran hash.",
+   "role": "SATU BIT BERUBAH",
+   "wikiTitle": "Avalanche effect",
+   "sourceUrl": "https://crypto.stackexchange.com/questions/41752/can-the-statistical-width-of-the-avalanche-effect-be-calculated?noredirect=1&lq=1",
+   "imageUrl": "https://i.sstatic.net/yPVGo.png",
+   "pageTitle": "Can the statistical width of the avalanche effect be calculated? - Cryptography Stack Exchange",
+   "credit": "crypto.stackexchange.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/avalanche-effect",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/avalanche-effect.png",
+   "searchQuery": "Avalanche effect cryptographic"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sistem verifikasi file",
+   "caption": "Tempat hash dipakai memeriksa integritas unduhan dan data.",
+   "role": null,
+   "wikiTitle": "Cryptographic hash function",
+   "sourceUrl": "https://brainkart.com/article/Cryptographic-Hash-Functions_8445/",
+   "imageUrl": "https://img.brainkart.com/imagebk9/bKgzNGt.jpg",
+   "pageTitle": "Cryptographic Hash Functions",
+   "credit": "brainkart.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sistem-verifikasi-file",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sistem-verifikasi-file.jpg",
+   "searchQuery": "Cryptographic hash function cryptographic"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Perubahan input mengubah total",
+   "caption": "Perbedaan keluaran hash yang drastis akibat perubahan satu karakter saja.",
+   "role": null,
+   "wikiTitle": "Cryptographic hash function",
+   "sourceUrl": "https://www.geeksforgeeks.org/java/cryptographic-hash-function-in-java/",
+   "imageUrl": "https://media.geeksforgeeks.org/wp-content/uploads/20200624125530/hash.jpg",
+   "pageTitle": "Cryptographic Hash Function in Java - GeeksforGeeks",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perubahan-input-mengubah-total",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perubahan-input-mengubah-total.jpg",
+   "searchQuery": "Cryptographic hash function cryptographic"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

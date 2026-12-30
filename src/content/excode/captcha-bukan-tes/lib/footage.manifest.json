@@ -1,0 +1,79 @@
+{
+ "slug": "captcha-bukan-tes",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Klik gambar bus di CAPTCHA terasa seperti ujian. Tapi jutaan klik seperti itu juga menjadi data berlabel untuk melatih A...\"",
+   "expectedFile": "footage/captcha-bukan-tes/prolog.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BUKTIKAN KAMU MANUSIA — Bot membaca huruf secara berbeda.",
+   "description": "Footage bab: Bot membaca huruf secara berbeda. (Tes Turing publik). Narasi: CAPTCHA awalnya adalah huruf-huruf terdistorsi yang mudah bagi manusia, sulit bagi program lama. Tujuannya satu: menyingkirkan bot otomatis dari formulir dan ak...",
+   "expectedFile": "footage/captcha-bukan-tes/bab-1.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GAMBAR JADI DATA — Klikmu melatih mesin.",
+   "description": "Footage bab: Klikmu melatih mesin. (reCAPTCHA von Ahn). Narasi: Luis von Ahn membawa reCAPTCHA ke Google dan mengubah tantangan menjadi pelabelan gambar. Jutaan klik ‘ada bus di sini’ menjadi data yang melatih pengenalan obj...",
+   "expectedFile": "footage/captcha-bukan-tes/bab-2.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KINI TAK TERLIHAT — Tanpa mengeklik gambar.",
+   "description": "Footage bab: Tanpa mengeklik gambar. (Skor risiko). Narasi: CAPTCHA modern menilai perilaku browser dan konteksnya tanpa tantangan visual. Hanya interaksi yang mencurigakan yang masih diminta verifikasi eksplisit. Tesnya...",
+   "expectedFile": "footage/captcha-bukan-tes/bab-3.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LOMBA YANG TAK PERNAH SELESAI — Kucing dan tikus digital.",
+   "description": "Footage bab: Kucing dan tikus digital. (Bot belajar juga). Narasi: Bot modern dengan AI juga membaik membaca gambar dan meniru perilaku. Setiap generasi CAPTCHA memicu generasi bot berikutnya. Pagar digital ini adalah perlombaa...",
+   "expectedFile": "footage/captcha-bukan-tes/bab-4.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tes manusia yang mengajar mesin.",
+   "description": "Footage penutup jawaban: Klik gambar CAPTCHA dulu menyaring bot, kemudian melabeli jutaan gambar untuk AI. Hari ini ia lebih sering menilai diam-diam lewat skor risi...",
+   "expectedFile": "footage/captcha-bukan-tes/vonis.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terus berevolusi ke tak terlihat.",
+   "description": "Footage sesudahnya: Verifikasi modern meminimalkan gangguan pengguna sambil menjaga gerbang. Buktikan kamu manusia kini sebagian besar terjadi tanpa kamu sadari...",
+   "expectedFile": "footage/captcha-bukan-tes/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/captcha-bukan-tes/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

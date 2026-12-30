@@ -1,0 +1,223 @@
+{
+ "slug": "gembok-kombinasi-reset",
+ "channel": "excode",
+ "title": "Gembok Kombinasi Reset — Angka yang Diatur Putaran Dialnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Angka takik di dalamnya sejajar. Gembok kombinasi membuka saat tiga cakram internalnya sejajar pada sandi rahasia pemiliknya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA CAKRAM MENUNGGU DIAM — Takik tersembunyi.",
+   "dateLabel": "Di dalam bodi gembok",
+   "brief": "Di dalam bodi logam gembok kombinasi terdapat tiga cakram logam yang masing-masing memiliki satu takik pada kelilingnya. Ketiga cakram itu tetap diam pada posisinya masing-masing menunggu dial luar diputar ke angka yang benar oleh pemilikny",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PUTAR MENUJU ANGKA BENAR — Satu per satu cakram.",
+   "dateLabel": "Dial luar diputar",
+   "brief": "Memutar dial luar gembok ke angka yang benar menarik cakram pertama pada posisinya melalui poros bersama di tengahnya. Angka kedua dan ketiga yang benar kemudian juga disejajarkan takiknya pada garis yang sama oleh putaran dial berikutnya. ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KAIT JATUH KE ALUR SEJAJAR — Belenggu terlepas.",
+   "dateLabel": "Takik sejajar lurus",
+   "brief": "Begitu ketiga takik cakram sejajar pada satu garis lurus, kait pengunci di dalam gembok jatuh bebas masuk ke alur sejajar tersebut. Jatuhnya kait pengunci itulah yang membebaskan belenggu baja gembok untuk ditarik terbuka oleh pemiliknya. S",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · RESET MENGGANTI SANDI — Angka baru dipilih.",
+   "dateLabel": "Belenggu diputar khusus",
+   "brief": "Untuk mengganti kombinasi pemilik memutar belenggu gembok ke posisi reset khusus yang ditunjuk pada bodinya. Pada posisi reset itu cakram-cakram internal dapat diputar bebas ke angka sandi baru pilihan pemilik gemboknya. Setelah belenggu di",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga takik sejajar membuka gembokmu.",
+   "dateLabel": "Mekanisme gembok",
+   "brief": "Cakram internal gembok kombinasi harus disejajarkan takiknya pada satu garis lurus oleh putaran dial pemiliknya agar kait jatuh bebas. Posisi reset belenggu memungkinkan pemilik mengganti angka sandinya sendiri kapan saja diperlukan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka rahasia adalah tiga takik sejajar.",
+   "dateLabel": "Loker harian",
+   "brief": "Seluruh keamanan gembok kombinasi adalah kerahasiaan barisan tiga angka pemiliknya dari orang lain. Kait yang jatuh ke alur sejajar itulah momen belenggu baja terlepas bebas dari bodinya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Cakram kombinasi internal",
+   "caption": "Tiga cakram logam bertakik di dalam gembok yang takiknya harus sejajar pada sandi untuk membuka belenggunya.",
+   "role": "TAKIK SEJAJAR",
+   "wikiTitle": "Combination lock",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Combination_locks",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Masterpadlock.jpg/500px-Masterpadlock.jpg",
+   "pageTitle": "Combination lock - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cakram-kombinasi-internal",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cakram-kombinasi-internal.jpg",
+   "searchQuery": "Combination lock combination"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Belenggu gembok kombinasi",
+   "caption": "Borgol baja atas gembok yang terlepas bebas begitu kait internalnya jatuh ke alur takik sejajar sandinya.",
+   "role": "TERLEPAS BEBAS",
+   "wikiTitle": "Padlock shackle",
+   "sourceUrl": "https://gardeningbeyond.com/best-combination-padlock/",
+   "imageUrl": "https://m.media-amazon.com/images/I/6145pdMNERL.jpg",
+   "pageTitle": "9 Best Combination Padlock Dials That Beat the Bolt Cutters",
+   "credit": "gardeningbeyond.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/belenggu-gembok-kombinasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/belenggu-gembok-kombinasi.jpg",
+   "searchQuery": "Padlock shackle combination"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Loker sekolah dan kantor",
+   "caption": "Tempat gembok kombinasi menjaga barang pribadi penggunanya dengan tiga angka sandinya yang rahasia.",
+   "role": null,
+   "wikiTitle": "School lockers offices",
+   "sourceUrl": "https://ca.pinterest.com/pin/stylish-and-secure-office-lockers-with-combination-locks--307933693274335999/",
+   "imageUrl": "https://i.pinimg.com/originals/6f/77/16/6f77165ceeb8a1a4d9ccaf600c8883a9.jpg",
+   "pageTitle": "Stylish and Secure Office Lockers with Combination Locks",
+   "credit": "ca.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/loker-sekolah-dan-kantor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/loker-sekolah-dan-kantor.jpg",
+   "searchQuery": "School lockers offices combination"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Posisi reset kombinasi",
+   "caption": "Posisi sudut belenggu khusus yang memungkinkan pengguna mengganti angka sandi gembok kombinasinya sendiri.",
+   "role": null,
+   "wikiTitle": "Reset position",
+   "sourceUrl": "https://www.lockshop-warehouse.co.uk/acatalog/Squire-CP50-4-Resettable-Combination-Padlock.html",
+   "imageUrl": "https://www.lockshop-warehouse.co.uk/acatalog/squire-cp50-4-large.jpg",
+   "pageTitle": "Squire CP50/4 Resettable Combination Padlock Security Padlocks",
+   "credit": "www.lockshop-warehouse.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/posisi-reset-kombinasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/posisi-reset-kombinasi.jpg",
+   "searchQuery": "combination padlock reset shackle"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,323 @@
+{
+ "slug": "kanjuruhan",
+ "version": "direction-1.0-premium",
+ "note": "Storyboard per scene (PROMP Part 6.3) untuk renderer premium generik. Implementasi aktif di src/remotion/premium/scenes.tsx. Pipeline audio AKTIF (lihat field audio di media.manifest.json).",
+ "visualSystem": {
+  "name": "premium-dossier",
+  "palette": "ink #0A0D12, panel #121821, paper #E8E1D2, ivory #F4F0E8, slate #8993A3, gold #D9B44A, crimson #D83B4B (identik dossier sambo)",
+  "fonts": [
+   "DM Serif Display",
+   "Manrope",
+   "Inter",
+   "IBM Plex Mono"
+  ],
+  "principles": [
+   "Footage asli (bila berkasnya ada) adalah plate utama; foto arsip berlisensi berikutnya; ilustrasi hanya penjelas.",
+   "Semua foto berlabel konteks + kredit + lisensi di layar (PhotoPlate berpadding + sudut emas).",
+   "Tidak ada rekonstruksi peristiwa, wajah, atau dokumen palsu; kartu dokumen selalu berlabel visualisasi.",
+   "Kronologi bergilir tiga varian komposisi (foto+panel / dokumen / timeline) agar tidak monoton.",
+   "Tidak memakai gradient; kedalaman memakai scrim solid, bayangan, garis tipis, dan grid halus."
+  ],
+  "transition": "prolog: fade-from-black; bab kronologi: dip-to-black; sesudahnya/sumber: fade-to-black lewat renderer.",
+  "audio": "VO Speechify (senja) + backsound per genre + SFX per bab terintegrasi di src/remotion/scenes.tsx via src/lib/audio.ts; timing dari audio asli."
+ },
+ "scenes": [
+  {
+   "id": "prolog",
+   "act": "PROLOG",
+   "primaryAsset": "Footage asli slot prolog (public/footage/kanjuruhan/prolog.mp4) atau foto arsip konteks",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + TYPOGRAPHY",
+   "purpose": "Menegakkan pertanyaan pembuka cerita.",
+   "composition": "fullbleed-doc",
+   "camera": "slow-push",
+   "motion": "slow-push",
+   "transition": {
+    "in": "fade-from-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "soft impact"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · HookScene (premium)"
+  },
+  {
+   "id": "bab-1",
+   "act": "BAB · DERBY ITU",
+   "primaryAsset": "Footage asli slot bab-1 atau foto arsip relevan bab ini",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + ILUSTRASI PENJELAS",
+   "purpose": "Arema kalah di kandang.",
+   "composition": "cinematic-wide",
+   "camera": "static",
+   "motion": "scene-progress, photo-moments",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "tick"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · PhotoPanelScene (foto+panel)"
+  },
+  {
+   "id": "bab-2",
+   "act": "BAB · PAGINYA",
+   "primaryAsset": "Footage asli slot bab-2 atau foto arsip relevan bab ini",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + ILUSTRASI PENJELAS",
+   "purpose": "135 tidak pulang.",
+   "composition": "split-evidence",
+   "camera": "static",
+   "motion": "scene-progress",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "paper slide"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · DocumentScene (dokumen)"
+  },
+  {
+   "id": "bab-3",
+   "act": "BAB · TGIPF",
+   "primaryAsset": "Footage asli slot bab-3 atau foto arsip relevan bab ini",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + ILUSTRASI PENJELAS",
+   "purpose": "Semua lalai.",
+   "composition": "archival-sequence",
+   "camera": "static",
+   "motion": "scene-progress, photo-moments",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "tick"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · TimelineScene (tanggal besar + timeline)"
+  },
+  {
+   "id": "bab-4",
+   "act": "BAB · SIDANG",
+   "primaryAsset": "Footage asli slot bab-4 atau foto arsip relevan bab ini",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + ILUSTRASI PENJELAS",
+   "purpose": "Panpel dihukum.",
+   "composition": "split-evidence",
+   "camera": "static",
+   "motion": "scene-progress, photo-moments",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "paper slide"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · PhotoPanelScene (foto+panel)"
+  },
+  {
+   "id": "bab-5",
+   "act": "BAB · VONIS",
+   "primaryAsset": "Footage asli slot bab-5 atau foto arsip relevan bab ini",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + ILUSTRASI PENJELAS",
+   "purpose": "1,5 tahun & bebas.",
+   "composition": "split-evidence",
+   "camera": "static",
+   "motion": "scene-progress, photo-moments",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "tick"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · DocumentScene (dokumen)"
+  },
+  {
+   "id": "bab-6",
+   "act": "BAB · STADION TERTUTUP",
+   "primaryAsset": "Footage asli slot bab-6 atau foto arsip relevan bab ini",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + ILUSTRASI PENJELAS",
+   "purpose": "Kanjuruhan menunggu.",
+   "composition": "fullbleed-doc",
+   "camera": "slow-push",
+   "motion": "scene-progress, photo-moments",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "paper slide"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · TimelineScene (tanggal besar + timeline)"
+  },
+  {
+   "id": "vonis",
+   "act": "PUTUSAN",
+   "primaryAsset": "Kartu amar visualisasi + stempel PUTUSAN",
+   "supportingAssets": [],
+   "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi)",
+   "purpose": "Menyampaikan putusan pengadilan sesuai atribusi putusannya.",
+   "composition": "typography",
+   "camera": "static",
+   "motion": "verdict-stamp",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "dip-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": [
+     "gavel x2",
+     "stamp hit"
+    ]
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · PremiumVerdictScene"
+  },
+  {
+   "id": "sesudahnya",
+   "act": "SESUDAHNYA",
+   "primaryAsset": "Footage asli slot sesudahnya atau foto arsip konteks",
+   "supportingAssets": [],
+   "assetClassification": "REAL_PHOTO/FOOTAGE_ASLI + TYPOGRAPHY",
+   "purpose": "Yang tidak pulang.",
+   "composition": "fullbleed-doc",
+   "camera": "slow-push",
+   "motion": "scene-progress, photo-moments",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "fade-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": []
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · PremiumAftermathScene"
+  },
+  {
+   "id": "sumber",
+   "act": "SUMBER & RISET",
+   "primaryAsset": "Daftar sumber bacaan",
+   "supportingAssets": [],
+   "assetClassification": "TYPOGRAPHY",
+   "purpose": "Menutup video dengan sumber yang bisa diverifikasi pembaca.",
+   "composition": "typography",
+   "camera": "static",
+   "motion": "source-list-stagger",
+   "transition": {
+    "in": "dip-to-black",
+    "out": "fade-to-black"
+   },
+   "typography": "Headline serif + caption karaoke tengah (standar dossier sambo)",
+   "sound": {
+    "musicMood": "solemn-sad",
+    "ambience": "ambience halus sesuai konteks bab (lihat story.md)",
+    "sfx": []
+   },
+   "sourceRefs": [
+    "[judul langsung belum terverifikasi — URL pencarian Wikipedia]",
+    "kelalaian berlapis (2022)",
+    "PN Surabaya 2023",
+    "putusan majelis 2023"
+   ],
+   "currentImplementation": "src/remotion/premium/scenes.tsx · TimelineScene (tanggal besar + timeline)"
+  }
+ ]
+}

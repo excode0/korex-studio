@@ -1,0 +1,232 @@
+{
+ "slug": "vr-headset-dunia-lain",
+ "channel": "excode",
+ "title": "VR Headset — Dua Layar untuk Satu Dunia Maya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dua layar di depan matamu menipu otak ke ruang lain. Otakmu menerima dua gambar berbeda yang sudutnya selaras dengan gerakan nyata — dan menyimpulkan kamu berada di tempat lain. Itulah tipuan persepsi yang membuatnya terasa nyata.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DUA MATA, DUA GAMBAR — Otak menyatukan kedalaman palsu.",
+   "dateLabel": "Stereoskopik dekat",
+   "brief": "Setiap mata menerima gambarnya sendiri dari layar terpisah di headset. Kedua gambar berbeda sudut pandang seperti mata asli melihat dunia. Otak membaca bedanya sebagai kedalaman — di ruang yang tidak ada.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KEPALA DIPINDAI TERUS — Gerak menjadi sudut pandang.",
+   "dateLabel": "Pelacakan 6 derajat",
+   "brief": "Sensor headset membaca rotasi dan posisi kepalamu berkali-kali per detik. Dunia virtual digeser persis mengikuti gerakan kepalamu. Menoleh membuka ruangan yang semula tak terlihat — itu imersinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LATENSI ITU KENYAMANAN — Telat berarti mabuk.",
+   "dateLabel": "Gerak-ke-foton <20 ms",
+   "brief": "Jika gambar terlambat mengikuti kepala, otak menerima sinyal yang bertabrakan. Hasilnya mabuk gerak yang membuat VR awal terasa menyiksa. Racing melawan waktu milidetik adalah perang utama insinyur VR.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · 2016 GELOMBANG KONSUMEN — Masuk ruang keluarga.",
+   "dateLabel": "Headset modern pertama",
+   "brief": "Headset konsumen modern pertama gelombang 2016 membawa VR ke publik luas. Grafis waktu-nyata dan pelacakan luar membuat kehadirannya meyakinkan. Dua layar di wajah itu menjadi gerbang industri imersi baru.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tipuan perseptual yang jujur secara teknis.",
+   "dateLabel": "Realitas Virtual",
+   "brief": "Dua gambar stereo dan pelacakan kepala milidetik meyakinkan otak kamu berada di tempat lain. VR adalah ilusi yang dihitung dengan sangat tepat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Masuk pelatihan dan medis.",
+   "dateLabel": "Aplikasi Imersif",
+   "brief": "VR dipakai melatih pilot, dokter bedah, dan teknisi berbahaya tanpa risiko asli. Dua layar itu kini mengajar pekerjaan yang tidak bisa dilakukan langsung.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Headset VR modern",
+   "caption": "Perangkat tampilan stereoskopik dengan pelacakan kepala 6DoF.",
+   "role": "6 DoF",
+   "wikiTitle": "Virtual reality headset",
+   "sourceUrl": "https://www.geeky-gadgets.com/fove-the-first-eye-tracking-virtual-reality-headset-raises-480650-via-kickstarter-06-07-2015/",
+   "imageUrl": "https://www.geeky-gadgets.com/wp-content/uploads/2015/07/Fove-Virtual-Reality-Headset.jpg",
+   "pageTitle": "FOVE The First Eye Tracking Virtual Reality Headset Raises $480,650 Via Kickstarter (video)",
+   "credit": "www.geeky-gadgets.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/headset-vr-modern.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Collision_2024_-_VR5_3671_(53804364983).jpg?width=1400",
+   "existingFile": "photos/headset-vr-modern.jpg",
+   "sizeBytes": 396185,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/headset-vr-modern.jpg",
+   "searchQuery": "Virtual reality headset virtual"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sensor IMU",
+   "caption": "Sensor gerak kepala yang membaca rotasi dan percepatan berkali-kali per detik.",
+   "role": "PELACAKAN",
+   "wikiTitle": "Virtual reality headset",
+   "sourceUrl": "https://prostore.899themes.ru/zeiss-vr-one-plus-virtual-reality-headset-white",
+   "imageUrl": "https://prostore.899themes.ru/image/cache/catalog/demo-prostore/products/ochki-virtualnoj-realnosti/zeiss-vr-one-plus-virtual-reality-headset-white-bg_11-1000x1000.jpg",
+   "pageTitle": "ZEISS - VR One Plus Virtual Reality",
+   "credit": "prostore.899themes.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sensor-imu.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Collision_2024_-_VR5_3671_(53804364983).jpg?width=1400",
+   "existingFile": "photos/sensor-imu.jpg",
+   "sizeBytes": 396185,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sensor-imu.jpg",
+   "searchQuery": "Virtual reality headset virtual"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang bermain dan laboratorium",
+   "caption": "Lingkungan fisik tempat pengguna VR berkelana di dunia maya.",
+   "role": null,
+   "wikiTitle": "Virtual reality headset",
+   "sourceUrl": "https://www.icover.ru/catalog/product/zeiss_vr_one_virtual_reality_headset_ochki_virtualnoy_realnosti_dlya_samsung_galaxy_s6_white/",
+   "imageUrl": "https://www.icover.ru/upload/iblock/f2d/f2ddb5b72bbf6a1e4f53284ce47a0453.jpg",
+   "pageTitle": "ÐÑÐ¿Ð¸ÑÑ zeiss VR One Virtual Reality Headset - Ð¾ÑÐºÐ¸ Ð²Ð¸ÑÑÑÐ°Ð»ÑÐ½Ð¾Ð¹ ÑÐµÐ°Ð»ÑÐ½Ð¾ÑÑÐ¸ Ð´Ð»Ñ Samsung Galaxy S6 (White) Ð² ÐÐ¾ÑÐºÐ²Ðµ Ð² ÐºÐ°ÑÐ°Ð»Ð¾Ð³Ðµ vR Ñ",
+   "credit": "www.icover.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-bermain-dan-laboratorium.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Collision_2024_-_VR5_3671_(53804364983).jpg?width=1400",
+   "existingFile": "photos/ruang-bermain-dan-laboratorium.jpg",
+   "sizeBytes": 396185,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-bermain-dan-laboratorium.jpg",
+   "searchQuery": "Virtual reality headset virtual"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Gambar stereo per mata",
+   "caption": "Dua sudut pandang berbeda yang digabungkan otak menjadi kedalaman virtual.",
+   "role": null,
+   "wikiTitle": "Virtual reality headset",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Virtual_reality_headset",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR5_3671_(53804364983).jpg",
+   "pageTitle": "File:Collision 2024 - VR5 3671 (53804364983).jpg",
+   "credit": "Collision Conf",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/gambar-stereo-per-mata.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Collision_2024_-_VR5_3671_(53804364983).jpg?width=1400",
+   "existingFile": "photos/gambar-stereo-per-mata.jpg",
+   "sizeBytes": 396185
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

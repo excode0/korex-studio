@@ -1,0 +1,79 @@
+{
+ "slug": "pompa-air-sentrifugal",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Impeler melempar air keluar. Pompa sentrifugal mengubah putaran impelernya menjadi tekanan aliran air bertenaga ke rumah...\"",
+   "expectedFile": "footage/pompa-air-sentrifugal/prolog.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AIR MASUK KE TENGAH IMPELER — Tarik masuk gaya putar.",
+   "description": "Footage bab: Tarik masuk gaya putar. (Hisap tengah poros). Narasi: Impeler pompa sentrifugal menarik air masuk melalui lubang tengahnya yang tepat berada pada poros motor penggeraknya. Baling-baling melengkung impeler yang berp...",
+   "expectedFile": "footage/pompa-air-sentrifugal/bab-1.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEMPAR RADIAL KE VOLUTE — Rumah siput mengalirkan.",
+   "description": "Footage bab: Rumah siput mengalirkan. (Kecepatan jadi tekanan). Narasi: Baling-baling impeler melempar air keluar secara radial dengan kecepatan tinggi ke ruang volute siput di sekelilingnya. Rumah volute yang membesar spiral itu me...",
+   "expectedFile": "footage/pompa-air-sentrifugal/bab-2.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · NAIK KE TANGKI DAN KERAN — Rumah jauh terlayani.",
+   "description": "Footage bab: Rumah jauh terlayani. (Aliran bertekanan tinggi). Narasi: Air bertekanan hasil impeler itu didorong melalui pipa keluar menuju tangki penampungan atas dan keran-keran di rumah penggunanya. Tangki atas kemudian mengalir...",
+   "expectedFile": "footage/pompa-air-sentrifugal/bab-3.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA HISAP KERING BERISIKO — Segel rusak bila kering.",
+   "description": "Footage bab: Segel rusak bila kering. (Priming awal wajib). Narasi: Pompa sentrifugal harus terisi air pada awalnya agar impelernya dapat melempar cairan tanpa merusak segel porosnya yang rentan. Berjalan kering tanpa air membua...",
+   "expectedFile": "footage/pompa-air-sentrifugal/bab-4.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Putaran impeler menjadi tekanan air rumahmu.",
+   "description": "Footage penutup jawaban: Pompa sentrifugal menarik air ke tengah impelernya lalu melemparkannya radial ke volute yang mengubah kecepatan lemparan menjadi tekanan ali...",
+   "expectedFile": "footage/pompa-air-sentrifugal/vonis.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Roda bersudut yang melempar air naik.",
+   "description": "Footage sesudahnya: Impeler pompa adalah roda lempar yang mengubah putaran motornya menjadi tekanan air bertenaga di rumahmu. Setiap keran lantai atas yang meng...",
+   "expectedFile": "footage/pompa-air-sentrifugal/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/pompa-air-sentrifugal/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

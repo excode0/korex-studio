@@ -1,0 +1,63 @@
+DOWNLOAD LIST — cdn-konten-dekat (channel excode)
+Judul: CDN — Konten yang Tinggal di Sebelah Rumahmu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Content delivery network, Akamai, CDN
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Saat kamu membuka video dari server di benua lain, datanya mungkin tidak pernah menyeberang samudra. CDN menyalin konten populer ke server t
+     Isi narasi:  CDN — Konten yang Tinggal di Sebelah Rumahmu
+     Sumber ditemukan sebelumnya (authentic): archive.org:my-movieuw-94 — Alexandria McDonough YTV Commercial Cut Clips Akamai 5 Seconds DS September, 24, 2025
+       -> https://archive.org/download/my-movieuw-94/My%20Movieuw94.ia.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tidak perlu menyeberang samudra.
+     Isi narasi:  Konten populer disalin CDN ke server-server tepi di banyak kota. Browser-mu diarahkan ke salinan terdekat secara geografis. Video yang kamu tonton mungkin lahir
+     Sumber ditemukan sebelumnya (authentic): archive.org:mcciaz-Business_Beat_-_Akamai_Quilts_Season_1_Episode_37 — Business Beat: Akamai Quilts (Season 1, Episode 37)
+       -> https://archive.org/download/mcciaz-Business_Beat_-_Akamai_Quilts_Season_1_Episode_37/Business_Beat_-_Akamai_Quilts_Season_1_Episode_37.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ide salinan terdistribusi.
+     Isi narasi:  Akamai didirikan pada 1998 untuk memecahkan masalah konten web yang lambat dari satu server. Jaringannya menyalin konten ke puluhan ribu server di seluruh dunia
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Server asal bernapas.
+     Isi narasi:  Sebagian besar permintaan berhenti dan dijawab cache tepi. Server asal hanya mengisi ulang cache yang kedaluwarsa atau konten baru. Lonjakan trafik viral disera
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Geografi adalah performa.
+     Isi narasi:  Sinyal tidak bisa lebih cepat dari cahaya dalam serat. Satu-satunya cara mengurangi latensi adalah mendekatkan kontennya. CDN adalah jawaban fisik atas batas ke
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Konten yang tinggal di sebelah rumahmu.
+     Isi narasi:  CDN menyalin konten ke ratusan kota dan menyajikannya dari tepi terdekatmu. Origin jarang disentuh — tepi yang bekerja untuk dunia.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Komputasi ikut ke tepi.
+     Isi narasi:  Fungsi serverless kini berjalan di tepi CDN juga. Salinan di sebelah rumah itu kini ikut menghitung.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

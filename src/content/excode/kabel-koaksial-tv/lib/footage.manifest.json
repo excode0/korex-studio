@@ -1,0 +1,79 @@
+{
+ "slug": "kabel-koaksial-tv",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kabel tembaga tengah terbungkus perisai. Koaksial TV menjaga sinyalnya di dalam perisai jalin tembaga dari interferensi ...\"",
+   "expectedFile": "footage/kabel-koaksial-tv/prolog.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · INTI TEMBAGA DI TENGAH — Satu sumbu bersama.",
+   "description": "Footage bab: Satu sumbu bersama. (Konsentris sempurna). Narasi: Di pusat kabel koaksial terdapat satu konduktor tembaga yang dikelilingi secara konsentris sempurna oleh lapisan dielektrik plastiknya itu. Kesimetrisan aksial ...",
+   "expectedFile": "footage/kabel-koaksial-tv/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PERISAI MENJALIN SEKELILING — Penghantar balik sekaligus perisai.",
+   "description": "Footage bab: Penghantar balik sekaligus perisai. (Jalin logam pelindung). Narasi: Di sekeliling dielektrik kabel koaksial terdapat jalinan logam tipis yang berfungsi ganda sebagai penghantar balik sinyal dan perisai luarnya sekaligus. Perisai...",
+   "expectedFile": "footage/kabel-koaksial-tv/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 75 OHM TANPA PANTULAN — Sinyal mengalir mulus.",
+   "description": "Footage bab: Sinyal mengalir mulus. (Impedansi televisi standar). Narasi: Kabel koaksial televisi dirancang dengan impedansi karakteristik tujuh puluh lima ohm yang menyelaraskan sinyal televisinya tanpa pantulan mengganggu gambarnya....",
+   "expectedFile": "footage/kabel-koaksial-tv/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KONEKTOR F DIPUTAR KENCANG — Sambungan bersih terjaga.",
+   "description": "Footage bab: Sambungan bersih terjaga. (Ujung kabel televisi). Narasi: Konektor F ulir di ujung kabel koaksial diputar kencang pada soket televisi dan splitter rumahnya untuk sambungan sinyal yang bersih. Kekencangan konektor itula...",
+   "expectedFile": "footage/kabel-koaksial-tv/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tembaga di tengah, perisai di sekelilingnya menjaga sinyal.",
+   "description": "Footage penutup jawaban: Kabel koaksial televisi membawa sinyal melalui konduktor tembaga pusatnya yang konsentris dikelilingi dielektrik dan perisai jalin logam ber...",
+   "expectedFile": "footage/kabel-koaksial-tv/vonis.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Simetri aksial penjaga gambar televisi kabelmu.",
+   "description": "Footage sesudahnya: Kabel koaksial adalah tembaga tengah terbungkus perisai jalin yang menjaga sinyal televisi tetap bersih dari interferensi luarnya di setiap ...",
+   "expectedFile": "footage/kabel-koaksial-tv/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kabel-koaksial-tv/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

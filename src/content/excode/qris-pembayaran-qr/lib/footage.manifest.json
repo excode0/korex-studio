@@ -1,0 +1,79 @@
+{
+ "slug": "qris-pembayaran-qr",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu kode untuk semua dompet. QRIS menyatukan pembayaran Indonesia agar satu kode QR bekerja di semua aplikasi....\"",
+   "expectedFile": "footage/qris-pembayaran-qr/prolog.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DULU PULUHAN STIKER KASIR — Meja penuh kode.",
+   "description": "Footage bab: Meja penuh kode. (Era dompet terpisah). Narasi: Sebelum standar tunggal, setiap dompet digital Indonesia menerbitkan kode QR pembayaran sendiri-sendiri. Merchant kecil harus menempelkan deretan stiker berbeda...",
+   "expectedFile": "footage/qris-pembayaran-qr/bab-1.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SATU STANDAR NASIONAL — Bank Indonesia menyatukan.",
+   "description": "Footage bab: Bank Indonesia menyatukan. (QRIS 2019). Narasi: Bank Indonesia meluncurkan QRIS pada Agustus 2019 sebagai standar kode QR pembayaran nasional tunggal. Satu kode merchant kini dapat dipindai aplikasi bank dan ...",
+   "expectedFile": "footage/qris-pembayaran-qr/bab-2.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PINDAI LANGSUNG DARI APLIKASI MANA PUN — Rel sama untuk semua.",
+   "description": "Footage bab: Rel sama untuk semua. (Interoperabilitas). Narasi: Pembeli memindai stiker yang sama dari aplikasi perbankan atau dompet digital apa pun yang dimilikinya. Sistem di belakangnya menyelaraskan penyelesaian dana an...",
+   "expectedFile": "footage/qris-pembayaran-qr/bab-3.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MERCHANT KECIL JADI DIGITAL — Warung ikut modern.",
+   "description": "Footage bab: Warung ikut modern. (Inklusi pembayaran). Narasi: Warung kaki lima hingga pedagang pasar kini menerima pembayaran nontunai hanya dengan satu stiker QRIS di lapaknya. QRIS memperluas pembayaran digital jauh mela...",
+   "expectedFile": "footage/qris-pembayaran-qr/bab-4.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu stiker mengakhiri perang kode.",
+   "description": "Footage penutup jawaban: QRIS 2019 menyatukan semua dompet Indonesia dalam satu standar kode QR nasional. Interoperabilitasnya membuat satu stiker merchant diterima ...",
+   "expectedFile": "footage/qris-pembayaran-qr/vonis.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari puluhan stiker menjadi satu.",
+   "description": "Footage sesudahnya: Meja kasir Indonesia kini cukup satu kode untuk seluruh dompet digital. Warung kaki lima pun berdampingan dengan mal dalam rel yang sama....",
+   "expectedFile": "footage/qris-pembayaran-qr/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/qris-pembayaran-qr/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

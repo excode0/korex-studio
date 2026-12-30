@@ -1,0 +1,63 @@
+DOWNLOAD LIST — blockchain-buku-besar (channel excode)
+Judul: Blockchain — Buku Besar yang Salinannya di Mana-mana
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Satoshi Nakamoto, Blockchain, Blockchain
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bayangkan buku catatan yang halamannya tidak bisa dirobek, dan setiap orang di kota memegang salinannya. Untuk mengubah satu baris, semua sa
+     Isi narasi:  Blockchain — Buku Besar yang Salinannya di Mana-mana
+     Sumber ditemukan sebelumnya (authentic): File:Meet the European Blockchain Services Infrastructure EBSI.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/7/7a/Meet_the_European_Blockchain_Services_Infrastructure_EBSI.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hapus satu, semua ketahuan.
+     Isi narasi:  Setiap blok berisi hash kriptografis blok tepat di depannya. Mengubah satu baris lama akan merusak seluruh rantai sesudahnya. Memalsukan sejarah berarti menulis
+     Sumber ditemukan sebelumnya (authentic): File:SRF Wissen - Wie funktioniert eine Blockchain?.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/e/e3/SRF_Wissen_-_Wie_funktioniert_eine_Blockchain%3F.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tidak ada admin tunggal.
+     Isi narasi:  Ribuan komputer menyimpan salinan buku besar yang sama. Untuk menambahkan halaman baru, jaringan harus mencapai kesepakatan konsensus. Tidak ada satu server pun
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Proposal yang mengubah keuangan digital.
+     Isi narasi:  Pada 2008 makalah ‘Bitcoin: A Peer-to-Peer Electronic Cash System’ diunggah ke mailing list. Penulisnya memakai nama samaran Satoshi Nakamoto dan tidak pernah m
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Aset digital sampai rantai pasok.
+     Isi narasi:  Teknologi yang sama dipakai untuk catatan aset, sertifikat, dan rantai pasok. Sebagian jaringan memakai bukti kepemilikan (proof-of-stake) bukan penambangan. Bl
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Buku besar tanpa pustakawan tunggal.
+     Isi narasi:  Blok dirantai hash dan disepakati jaringan — mengubah masa lalu praktis mustahil sepihak. Proposal sembilan halaman 2008 itu menjadi pola catatan era internet.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Identitas penciptanya tetap misteri.
+     Isi narasi:  Siapa Satoshi Nakamoto tetap tidak teridentifikasi resmi sampai hari ini. Makalahnya yang pendek itu terus dibaca ulang dunia.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

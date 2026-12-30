@@ -1,0 +1,79 @@
+{
+ "slug": "weker-lonceng-pegas",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jam weker memukul loncengnya sendiri bangun. Pegas utama weker mekanik menggerakkan palunya memukul lonceng logam darura...\"",
+   "expectedFile": "footage/weker-lonceng-pegas/prolog.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEGAS DIPUTAR MANUAL MALAM — Energi disimpan spiral.",
+   "description": "Footage bab: Energi disimpan spiral. (Kunci weker diputar pengguna). Narasi: Setiap malam pengguna memutar kunci weker mekaniknya di belakang badan jam menyalurkan energi spiral ke pegas utamanya yang tegang. Energi putaran manual itulah...",
+   "expectedFile": "footage/weker-lonceng-pegas/bab-1.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RODA GIGI MENJAGA WAKTU — Jarum bergerak teratur.",
+   "description": "Footage bab: Jarum bergerak teratur. (Pelepasan perlahan presisi). Narasi: Rangkaian roda gigi waktu weker melepaskan energi pegas utamanya secara perlahan-lahan dan sangat teratur sepanjang malam yang panjang itu. Pelepasan teratur it...",
+   "expectedFile": "footage/weker-lonceng-pegas/bab-2.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ALARM MELEPAS PALU CEPAT — Lonceng dipukul berulang.",
+   "description": "Footage bab: Lonceng dipukul berulang. (Waktu diatur tercapai). Narasi: Saat jarum kecil alarm mencapai jam bangun yang telah diatur penggunanya semalam sebelumnya, roda gigi alarm melepaskan tuas palu loncengnya. Palu baja kecil it...",
+   "expectedFile": "footage/weker-lonceng-pegas/bab-3.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA LISTRIK SEMALAMAN — Bangun pagi mekanis murni.",
+   "description": "Footage bab: Bangun pagi mekanis murni. (Pegas semata tenaga). Narasi: Seluruh kerja weker mekanik semalaman itu berasal semata-mata dari energi pegas spiral yang diputar manual malam sebelumnya oleh penggunanya. Tidak ada baterai,...",
+   "expectedFile": "footage/weker-lonceng-pegas/bab-4.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pegas semalam menjadi dering pagi harimu.",
+   "description": "Footage penutup jawaban: Pegas utama weker mekanik yang diputar manual malam hari dilepaskan perlahan melalui roda gigi waktu teratur menggerakkan jarumnya semalaman...",
+   "expectedFile": "footage/weker-lonceng-pegas/vonis.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lonceng pagi yang diputar manual semalam.",
+   "description": "Footage sesudahnya: Weker lonceng klasik adalah jam pegas yang seluruh hidupnya semalam berasal dari putaran tangan pemiliknya sebelum tidur. Palu dan lonceng l...",
+   "expectedFile": "footage/weker-lonceng-pegas/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/weker-lonceng-pegas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

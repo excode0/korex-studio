@@ -1,0 +1,79 @@
+{
+ "slug": "sinyal-hilang-lift-faraday",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Sinyal hilang di lift. Kabin baja lift adalah sangkar Faraday yang menahan gelombang ponsel dan radiomu keluar masuk....\"",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/prolog.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BARS HILANG DI TENGAH JALAN — Panggilan terputus.",
+   "description": "Footage bab: Panggilan terputus. (Perjalanan antarlantai). Narasi: Penumpang yang menelepon di lobi gedung tinggi sering kehilangan sinyal tepat saat lift mulai bergerak naik. Selama perjalanan antarlantai di dalam kabin baja i...",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/bab-1.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BAJA MENJADI SANGKAR — Gelombang dipantulkan.",
+   "description": "Footage bab: Gelombang dipantulkan. (Sangkar Faraday parsial). Narasi: Michael Faraday membuktikan medan listrik di dalam wadah konduktif tertutup menjadi nol sempurna di percobaannya. Kabin lift baja tertutup meniru sangkar itu se...",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/bab-2.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BUKAN VACUUM TOTAL — Repeater gedung membantu.",
+   "description": "Footage bab: Repeater gedung membantu. (Lemah tetap menembus). Narasi: Kabin lift bukan sangkar Faraday sempurna karena celah pintu dan ventilasinya membocorkan sebagian gelombang. Repeater sinyal khusus gedung sering dipasang untu...",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/bab-3.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ALAM JUGA PUNYA SANGKAR — Prinsip sama menyelamatkan.",
+   "description": "Footage bab: Prinsip sama menyelamatkan. (Petir dan Faraday). Narasi: Prinsip sangkar yang sama melindungi mobil dari petir karena muatan mengalir di permukaan logam luarnya. Penumpang di dalam kabin logam apa pun dibatasi medan l...",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/bab-4.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kabinya adalah sangkar gelombang.",
+   "description": "Footage penutup jawaban: Dinding baja lift memantulkan sinyal radio sehingga bars ponsel hilang di tengah jalan. Celah dan repeater membuat isolasinya parsial demi k...",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/vonis.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pintu terbuka, gelombang kembali.",
+   "description": "Footage sesudahnya: Sinyal yang hilang di lift pulang seketika begitu kabin baja terbuka di lantai tujuan. Kandang Faraday vertikal mengantar penumpang tanpa ra...",
+   "expectedFile": "footage/sinyal-hilang-lift-faraday/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/sinyal-hilang-lift-faraday/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

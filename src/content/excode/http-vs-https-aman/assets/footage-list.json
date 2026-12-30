@@ -1,0 +1,239 @@
+{
+ "slug": "http-vs-https-aman",
+ "channel": "excode",
+ "title": "HTTP vs HTTPS — Huruf S yang Menjaga Rahasiamu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Huruf S di https:// itu kecil, tapi kerjanya besar. Ia berarti koneksi dienkripsi TLS sehingga orang di jaringan yang sama tidak bisa membaca isi pesanmu. Bedanya bukan soal kecepatan membuka halaman — bedanya soal siapa yang bisa mengintip",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Certificate authority",
+    "title": "archive.org:youtube-VQniOmey1tE — How to manage Certificate Authority Service with Terraform",
+    "sourceUrl": "https://archive.org/download/youtube-VQniOmey1tE/VQniOmey1tE.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HURUF S ITU KERJA — Enkripsi sepanjang jalan.",
+   "dateLabel": "TLS di balik layar",
+   "brief": "HTTPS menambahkan huruf S yang berarti Secure lewat protokol TLS. Seluruh isi halaman, kata sandi, dan cookie dienkripsi dalam perjalanan. Penyadap di Wi-Fi kopi hanya melihat kumpulan byte tak terbaca.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Certificate authority",
+    "title": "archive.org:youtube-xHJ8rOZnMqA — Using Hashicorp Vault with Google Certificate Authority Service",
+    "sourceUrl": "https://archive.org/download/youtube-xHJ8rOZnMqA/xHJ8rOZnMqA.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · JABAT TANGAN DULU — Kenalan sebelum bicara.",
+   "dateLabel": "Handshake sertifikat",
+   "brief": "Sebelum data mengalir, server menunjukkan sertifikat digitalnya. Browser memvalidasi sertifikat itu ke certificate authority tepercaya. Baru setelah identitas cocok, kunci sesi disepakati untuk enkripsi percakapan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · HTTP POLOS TERBUKA — Semua bisa membaca.",
+   "dateLabel": "Port 80",
+   "brief": "HTTP asli mengirim permintaan dan respons sebagai teks terbuka. Siapa pun di jalur jaringan dapat membaca dan bahkan mengubahnya. Karena itu browser modern menandai situs HTTP dengan peringatan tidak aman.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HAMPIR SEMUA KINI HTTPS — Web yang tersegel.",
+   "dateLabel": "443 sebagai default",
+   "brief": "Sebagian besar lalu lintas web kini terenkripsi HTTPS. Mesin pencari dan browser memberi keuntungan reputasi pada situs aman. Huruf S yang dulu opsional kini menjadi syarat kepercayaan dasar.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — S berarti tersegel.",
+   "dateLabel": "Web Publik",
+   "brief": "TLS mengenkripsi percakapanmu dari ujung ke ujung setelah sertifikat divalidasi. HTTP polos mengirim surat terbuka; HTTPS mengirim amplop tertutup.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — TLS 1.3 makin cepat.",
+   "dateLabel": "Standar Web",
+   "brief": "Versi TLS 1.3 memangkas langkah handshake dan memperbaiki keamanan default. Gembok kecil di browser itu kini menopang hampir seluruh web.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "TLS handshake",
+   "caption": "Protokol jabat tangan browser–server untuk menyepakati enkripsi.",
+   "role": "PENJAGA",
+   "wikiTitle": "Transport Layer Security",
+   "sourceUrl": "https://www.cloudflare.com/ru-ru/learning/ssl/transport-layer-security-tls/",
+   "imageUrl": "https://cf-assets.www.cloudflare.com/slt3lc6tev37/3wZIhjRIjfVSmCbVqkBKzb/4a7aa34324108c725dc25fc9e7c4ea4a/tls-ssl-handshake.png",
+   "pageTitle": "What is Transport Layer Security (TLS)? Cloudflare",
+   "credit": "www.cloudflare.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tls-handshake",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tls-handshake.png",
+   "searchQuery": "Transport Layer Security https"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Certificate authority",
+   "caption": "Otoritas penerbit sertifikat yang menjamin identitas server.",
+   "role": "CA DISTRUST LIST",
+   "wikiTitle": "Certificate authority",
+   "sourceUrl": "https://aboutssl.org/certificate-authority/",
+   "imageUrl": "https://aboutssl.org/wp-content/uploads/2014/12/public-key-graphic-design-2.jpg",
+   "pageTitle": "What is Certificate Authority (CA)? How to Get SSL from CA?",
+   "credit": "aboutssl.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/certificate-authority",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/certificate-authority.jpg",
+   "searchQuery": "Certificate authority https"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Port 443 vs 80",
+   "caption": "Gerbang jaringan tempat HTTPS dan HTTP polos lewat.",
+   "role": null,
+   "wikiTitle": "HTTPS",
+   "sourceUrl": "https://idea-promotion.ru/o-kompanii/blog/chto-takoe-protokol-https-i-kak-nastroit-pereezd-na-dannyy-protokol/",
+   "imageUrl": "https://idea-promotion.ru/upload/blog_img/32_01.png",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ Ð¿ÑÐ¾ÑÐ¾ÐºÐ¾Ð» HTTPS Ð¸ ÐºÐ°Ðº Ð½Ð°ÑÑÑÐ¾Ð¸ÑÑ Ð¿ÐµÑÐµÐµÐ·Ð´ Ð½Ð° Ð´Ð°Ð½Ð½ÑÐ¹ Ð¿ÑÐ¾ÑÐ¾ÐºÐ¾Ð»? - Idea-Promotion",
+   "credit": "idea-promotion.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/port-443-vs-80",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/port-443-vs-80.png",
+   "searchQuery": "HTTPS"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Gembok browser",
+   "caption": "Indikator visual bahwa koneksi terenkripsi dan sertifikat valid di browser modern.",
+   "role": null,
+   "wikiTitle": "HTTPS",
+   "sourceUrl": "https://seoslim.ru/seo/chto-takoe-https-protokol-i-ssl-sertifikat.html",
+   "imageUrl": "https://seoslim.ru/wp-content/uploads/2019/05/wh-ssl-3.jpg",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ HTTPS-Ð¿ÑÐ¾ÑÐ¾ÐºÐ¾Ð» Ð¸ ÑÐµÐ¼ Ð¾ÑÐ»Ð¸ÑÐ°ÐµÑÑÑ HTTP Ð¾Ñ HTTPS",
+   "credit": "seoslim.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gembok-browser",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gembok-browser.jpg",
+   "searchQuery": "HTTPS"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

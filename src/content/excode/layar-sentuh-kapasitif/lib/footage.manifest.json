@@ -1,0 +1,79 @@
+{
+ "slug": "layar-sentuh-kapasitif",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Layar sentuh ponselmu tidak merasakan tekanan. Ia merasakan listrik: pola elektroda transparan di bawah kaca menyimpan m...\"",
+   "expectedFile": "footage/layar-sentuh-kapasitif/prolog.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JARIMU ADALAH KONDUKTOR — Sentuh mengubah kapasitor.",
+   "description": "Footage bab: Sentuh mengubah kapasitor. (Medan listrik terganggu). Narasi: Di bawah kaca layar tersembunyi grid elektroda transparan. Tiap perpotongan baris-kolom menyimpan muatan listrik kecil. Jarimu yang konduktif menyerap muatan it...",
+   "expectedFile": "footage/layar-sentuh-kapasitif/bab-1.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA ARAH DIBACA SEKALIAN — Titik sentuh ditemukan.",
+   "description": "Footage bab: Titik sentuh ditemukan. (Baris dan kolom). Narasi: Pengendali mengukur perubahan kapasitansi di setiap perpotongan. Baris dan kolom dengan gangguan terbesar menunjukkan koordinat sentuh. Itulah cara layar menget...",
+   "expectedFile": "footage/layar-sentuh-kapasitif/bab-2.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 2007 MULTITOUCH MELEDAK — Dua jari kini bahasa.",
+   "description": "Footage bab: Dua jari kini bahasa. (iPhone generasi pertama). Narasi: Sebelum 2007, layar sentuh resistif dengan tekanan mendominasi ponsel biasa. iPhone generasi pertama mempopulerkan kapasitif multitouch untuk cubitan zoom. Pinc...",
+   "expectedFile": "footage/layar-sentuh-kapasitif/bab-3.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SARUNG TANGAN ADALAH MASALAH — Konduktivitas yang dibutuhkan.",
+   "description": "Footage bab: Konduktivitas yang dibutuhkan. (Kulit harus menyentuh). Narasi: Sarung tangan tebal yang insulatif memblokir gangguan listrik itu. Karena itu layar kapasitif memerlukan kulit langsung atau stylus konduktif khusus. Teknologi ...",
+   "expectedFile": "footage/layar-sentuh-kapasitif/bab-4.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sentuhan yang dibaca sebagai listrik.",
+   "description": "Footage penutup jawaban: Grid kapasitif merasakan perubahan muatan oleh jarimu, bukan tekanan tekanannya. Multitouch 2007 mengubah jari menjadi pena universal....",
+   "expectedFile": "footage/layar-sentuh-kapasitif/vonis.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Stylus dan haptik berkembang.",
+   "description": "Footage sesudahnya: Pena aktif dan umpan balik getaran kini memperhalus pengalaman sentuh. Jari konduktif itu kini punya banyak dialek....",
+   "expectedFile": "footage/layar-sentuh-kapasitif/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/layar-sentuh-kapasitif/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

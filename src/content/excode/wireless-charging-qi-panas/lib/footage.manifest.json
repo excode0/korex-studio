@@ -1,0 +1,79 @@
+{
+ "slug": "wireless-charging-qi-panas",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tanpa kabel, tambah panas. Pengisian nirkabel Qi mengorbankan efisiensi energinya menjadi panas koil yang terbuang percu...\"",
+   "expectedFile": "footage/wireless-charging-qi-panas/prolog.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANPA KABEL SAMA SEKALI — Magnet mengantar daya.",
+   "description": "Footage bab: Magnet mengantar daya. (Letakkan dan isi). Narasi: Pengguna cukup meletakkan ponselnya di atas bantalan pengisi nirkabel Qi di meja tanpa menyambungkan kabel apa pun. Kumparan tembaga pemancar di dalam bantalan ...",
+   "expectedFile": "footage/wireless-charging-qi-panas/bab-1.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEDAN MENGINDUKSI ARUS — Listrik tanpa kontak.",
+   "description": "Footage bab: Listrik tanpa kontak. (Kumparan penerima ponsel). Narasi: Medan magnet bolak-balik bantalan pengisi menginduksi arus listrik pada kumparan tembaga penerima di dalam bodi ponsel pengguna. Arus induksi itu kemudian disea...",
+   "expectedFile": "footage/wireless-charging-qi-panas/bab-2.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS ADALAH PAJAKNYA — Sebagian jadi hangat.",
+   "description": "Footage bab: Sebagian jadi hangat. (Efisiensi lebih rendah). Narasi: Sebagian energi daya yang ditransfer induksi itu hilang sebagai panas pada kumparan pemancar, penerima, dan sirkuitnya sekaligus. Kerugian panas itulah yang mem...",
+   "expectedFile": "footage/wireless-charging-qi-panas/bab-3.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KECEPATAN DINEGOSIASIKAN — Posisi menentukan penuh.",
+   "description": "Footage bab: Posisi menentukan penuh. (Watt Qi bervariasi). Narasi: Daya pengisian Qi yang dinegosiasikan kedua perangkat bervariasi dari lima watt dasar hingga belasan watt pada model cepatnya. Ketidaktepatan posisi ponsel di a...",
+   "expectedFile": "footage/wireless-charging-qi-panas/bab-4.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kemudahan tanpa kabel dibayar panas.",
+   "description": "Footage penutup jawaban: Induksi Qi mentransfer daya melalui medan magnet kumparan tanpa kontak fisik sama sekali ke penerima ponsel. Sebagian energinya hilang sebag...",
+   "expectedFile": "footage/wireless-charging-qi-panas/vonis.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Letakkan saja, panasnya urusan bantalan itu.",
+   "description": "Footage sesudahnya: Pengisian tanpa kabel adalah kemudahan yang dibayar efisiensi dan kehangatan koilnya di meja tidur penggunanya. Posisi kumparan yang tepat m...",
+   "expectedFile": "footage/wireless-charging-qi-panas/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/wireless-charging-qi-panas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

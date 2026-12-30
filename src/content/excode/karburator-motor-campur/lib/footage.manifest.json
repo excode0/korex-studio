@@ -1,0 +1,79 @@
+{
+ "slug": "karburator-motor-campur",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Karburator mencampur bensin dan udaramu. Venturi karburator motornya menghisap bensin presisi ke aliran udara masuk mesi...\"",
+   "expectedFile": "footage/karburator-motor-campur/prolog.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · UDARA DIPERCEPAT VENTURI — Tekanan turun tajam.",
+   "description": "Footage bab: Tekanan turun tajam. (Leher sempit karburator). Narasi: Udara yang dihisap piston mesin mengalir melalui leher venturi sempit di dalam badan karburator sepeda motor penggunanya. Penyempitan venturi itu mempercepat al...",
+   "expectedFile": "footage/karburator-motor-campur/bab-1.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BENSIN DIHISAP JET KECIL — Campur halus terjadi.",
+   "description": "Footage bab: Campur halus terjadi. (Mangkuk pelampung bensin). Narasi: Bensin dari mangkuk pelampung karburator dihisap keluar melalui jet-jet kecil presisi ke aliran udara bertekanan rendah di venturinya itu. Bensin yang terhisap ...",
+   "expectedFile": "footage/karburator-motor-campur/bab-2.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TUAS GAS MENGANGKAT JARUM — Campuran bertambah deras.",
+   "description": "Footage bab: Campuran bertambah deras. (Skep konis naik). Narasi: Saat pengendara memutar tuas gas di setang motornya, kabel gas mengangkat jarum skep konis di dalam karburatornya itu. Terangkatnya jarum konis itu membuka cela...",
+   "expectedFile": "footage/karburator-motor-campur/bab-3.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PELAMPUNG MENJAGA LEVEL — Jet tak pernah kering banjir.",
+   "description": "Footage bab: Jet tak pernah kering banjir. (Permukaan bensin tetap). Narasi: Pelampung kecil di mangkuk karburator naik turun menjaga permukaan bensin selalu pada level jet yang tepat untuk dihisap venturinya itu. Level yang stabil itula...",
+   "expectedFile": "footage/karburator-motor-campur/bab-4.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Venturi menghisap, jarum mengatur, pelampung menjaga levelnya.",
+   "description": "Footage penutup jawaban: Udara yang dipercepat venturi sempit karburator menurunkan tekanannya menghisap bensin dari mangkuk pelampung melalui jet kecil menjadi kabu...",
+   "expectedFile": "footage/karburator-motor-campur/vonis.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pencampur presisi pendahulu injeksi elektronik.",
+   "description": "Footage sesudahnya: Karburator motor adalah pencampur mekanis venturi, jet, jarum skep, dan pelampung yang mengatur seluruh napas mesin bensin klasik penggunany...",
+   "expectedFile": "footage/karburator-motor-campur/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/karburator-motor-campur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

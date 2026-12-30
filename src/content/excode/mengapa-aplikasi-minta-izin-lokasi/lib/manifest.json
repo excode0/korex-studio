@@ -1,0 +1,241 @@
+{
+ "slug": "mengapa-aplikasi-minta-izin-lokasi",
+ "title": "Mengapa Aplikasi Meminta Izin Lokasi",
+ "subtitle": "Aplikasi meminta lokasi untuk layanan lokal, iklan, dan keamanan — bedakan izin presisi dan perkiraan",
+ "subGenre": "privasi",
+ "channel": "excode",
+ "region": "Ponsel",
+ "yearLabel": "Android dan iOS",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan model izin Android dan iOS saat ini; nama menu dapat berubah antarversi tetapi struktur presisi/perkiraan stabil.",
+ "contentWarning": "Pembahasan izin sistem operasi; panduan privasi bersifat umum bukan nasihat hukum.",
+ "hook": "Aplikasi cuaca tahu kotamu. Izin lokasi adalah gerbang yang menentukan seberapa banyak posisi ponselmu boleh dibagikan ke aplikasi.",
+ "summary": "Aplikasi meminta izin lokasi karena banyak layanan membutuhkannya: cuaca dan peta butuh kota pengguna, transportasi butuh titik jemput, kamera butuh tag tempat foto, dan sistem keamanan butuh verifikasi perangkat. Android dan iOS membagi izin menjadi lokasi presisi (titik GPS akurat) dan lokasi perkiraan (area kasar beberapa kilometer) serta opsi hanya saat aplikasi dipakai. Memilih perkiraan bila cukup adalah langkah privasi paling sederhana.",
+ "cast": [
+  {
+   "label": "Sistem izin Android dan iOS",
+   "caption": "Dua platform yang membagi lokasi menjadi presisi GPS dan perkiraan area kasar untuk aplikasi.",
+   "role": "PRESISI VS PERKIRAAN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Location_permission",
+   "wikiTitle": "Location permission",
+   "imageUrl": "/assets/photos/mengapa-aplikasi-minta-izin-lokasi/sistem-izin-android-dan-ios.png",
+   "credit": "checkbuster.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Pengguna ponsel",
+   "caption": "Pemilik keputusan yang menentukan seberapa akurat lokasi boleh dibagikan.",
+   "role": "KEPUTUSAN PENGGUNA",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mobile_app",
+   "wikiTitle": "Mobile app",
+   "imageUrl": "/assets/photos/mengapa-aplikasi-minta-izin-lokasi/pengguna-ponsel.jpg",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Pengaturan ponsel",
+   "caption": "Tempat izin lokasi tiap aplikasi dapat ditinjau dan dicabut kapan saja.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Settings_privacy",
+   "wikiTitle": "Settings privacy",
+   "imageUrl": "/assets/photos/mengapa-aplikasi-minta-izin-lokasi/pengaturan-ponsel.webp",
+   "credit": "www.aura.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Panel izin per aplikasi",
+   "caption": "Daftar aplikasi yang memiliki akses lokasi pada pengaturan privasi ponsel.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/App_permissions_settings",
+   "wikiTitle": "App permissions settings",
+   "imageUrl": "/assets/photos/mengapa-aplikasi-minta-izin-lokasi/panel-izin-per-aplikasi.png",
+   "credit": "www.airdroid.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · LAYANAN MEMANG BUTUH",
+   "day": 0,
+   "dateLabel": "Alasan sah",
+   "headline": "Cuaca sampai ojek.",
+   "lines": [
+    "Aplikasi cuaca butuh kotamu, peta butuh posisimu, dan ojek daring butuh titik jemput yang tepat.",
+    "Kamera menambahkan koordinat pada foto agar album kenangan tertata menurut tempat.",
+    "Sebagian izin lokasi memang fungsional, bukan sekadar rasa ingin tahu pengembang."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LAYANAN LOKAL",
+    "FUNGSIONAL"
+   ]
+  },
+  {
+   "chapter": "BAB · DUA TINGKAT AKURASI",
+   "day": 30,
+   "dateLabel": "Presisi dan perkiraan",
+   "headline": "Pilih seperlunya.",
+   "lines": [
+    "Android dan iOS kini menawarkan lokasi presisi berupa titik GPS akurat hingga hitungan meter.",
+    "Ada pula lokasi perkiraan berupa area kasar beberapa kilometer yang cukup untuk cuaca dan berita lokal.",
+    "Banyak aplikasi tetap berfungsi baik dengan perkiraan, sehingga presisi adalah kemewahan yang opsional."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PRESISI GPS",
+    "PERKIRAAN AREA"
+   ]
+  },
+  {
+   "chapter": "BAB · HANYA SAAT DIPAKAI",
+   "day": 60,
+   "dateLabel": "Kontrol waktu",
+   "headline": "Latar belakang dibatasi.",
+   "lines": [
+    "Sistem modern membedakan izin saat aplikasi dipakai dan izin selalu di latar belakang.",
+    "Izin latar belakang yang luas adalah yang paling berisiko karena posisi terus terkirim diam-diam.",
+    "Indikator sistem kini menunjukkan kapan aplikasi benar-benar mengakses lokasi."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SAAT DIPAKAI",
+    "BUKAN SELALU"
+   ]
+  },
+  {
+   "chapter": "BAB · TINJAU SECARA BERKALA",
+   "day": 90,
+   "dateLabel": "Kebiasaan pengguna",
+   "headline": "Cabut yang tak perlu.",
+   "lines": [
+    "Daftar aplikasi berizin lokasi dapat ditinjau di pengaturan privasi kapan saja.",
+    "Cabut akses aplikasi yang tidak lagi terpakai atau hanya butuh perkiraan kota.",
+    "Perubahan kecil ini memutus banyak aliran data posisi diam-diam dari ponselmu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TINJAU BERKALA",
+    "CABUT TAK PERLU"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Izin lokasi adalah keran, bukan saklar.",
+  "lines": [
+   "Presisi dan waktu akses adalah dua tuas utama yang bisa diatur pengguna.",
+   "Perkiraan kota cukup untuk banyak layanan sehari-hari."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi ponsel",
+  "highlight": [
+   "PRESISI?",
+   "PERKIRAAN?"
+  ]
+ },
+ "aftermath": {
+  "headline": "Posisimu adalah data yang hidup.",
+  "lines": [
+   "Setiap aplikasi berizin lokasi dapat mencatat riwayat pergerakanmu.",
+   "Kontrol berkala adalah kebersihan digital paling sederhana."
+  ],
+  "art": "archive",
+  "dateLabel": "Pengaturan privasi",
+  "highlight": [
+   "TINJAU IZIN"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Location permissions — Android",
+   "publisher": "Google Support",
+   "url": "https://support.google.com/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Location services privacy — Apple",
+   "publisher": "Apple Support",
+   "url": "https://support.apple.com/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Mobile location privacy — EFF",
+   "publisher": "Electronic Frontier Foundation",
+   "url": "https://www.eff.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · LAYANAN MEMANG BUTUH",
+   "day": 0,
+   "dateLabel": "Alasan sah",
+   "headline": "Cuaca sampai ojek.",
+   "lines": [
+    "Aplikasi cuaca butuh kotamu, peta butuh posisimu, dan ojek daring butuh titik jemput yang tepat.",
+    "Kamera menambahkan koordinat pada foto agar album kenangan tertata menurut tempat.",
+    "Sebagian izin lokasi memang fungsional, bukan sekadar rasa ingin tahu pengembang."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LAYANAN LOKAL",
+    "FUNGSIONAL"
+   ]
+  },
+  {
+   "chapter": "BAB · DUA TINGKAT AKURASI",
+   "day": 30,
+   "dateLabel": "Presisi dan perkiraan",
+   "headline": "Pilih seperlunya.",
+   "lines": [
+    "Android dan iOS kini menawarkan lokasi presisi berupa titik GPS akurat hingga hitungan meter.",
+    "Ada pula lokasi perkiraan berupa area kasar beberapa kilometer yang cukup untuk cuaca dan berita lokal.",
+    "Banyak aplikasi tetap berfungsi baik dengan perkiraan, sehingga presisi adalah kemewahan yang opsional."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "PRESISI GPS",
+    "PERKIRAAN AREA"
+   ]
+  },
+  {
+   "chapter": "BAB · HANYA SAAT DIPAKAI",
+   "day": 60,
+   "dateLabel": "Kontrol waktu",
+   "headline": "Latar belakang dibatasi.",
+   "lines": [
+    "Sistem modern membedakan izin saat aplikasi dipakai dan izin selalu di latar belakang.",
+    "Izin latar belakang yang luas adalah yang paling berisiko karena posisi terus terkirim diam-diam.",
+    "Indikator sistem kini menunjukkan kapan aplikasi benar-benar mengakses lokasi."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SAAT DIPAKAI",
+    "BUKAN SELALU"
+   ]
+  },
+  {
+   "chapter": "BAB · TINJAU SECARA BERKALA",
+   "day": 90,
+   "dateLabel": "Kebiasaan pengguna",
+   "headline": "Cabut yang tak perlu.",
+   "lines": [
+    "Daftar aplikasi berizin lokasi dapat ditinjau di pengaturan privasi kapan saja.",
+    "Cabut akses aplikasi yang tidak lagi terpakai atau hanya butuh perkiraan kota.",
+    "Perubahan kecil ini memutus banyak aliran data posisi diam-diam dari ponselmu."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TINJAU BERKALA",
+    "CABUT TAK PERLU"
+   ]
+  }
+ ]
+}

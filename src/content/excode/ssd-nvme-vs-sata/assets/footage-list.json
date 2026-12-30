@@ -1,0 +1,223 @@
+{
+ "slug": "ssd-nvme-vs-sata",
+ "channel": "excode",
+ "title": "SSD NVMe vs SATA — Rel Cepat vs Jalan Lama Penyimpanan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Rel PCIe melawan jalan lama SATA. SSD NVMe mengakses kilatnya melalui ribuan antrian paralel jauh melampaui batas SATA lama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SATA WARISAN CAKRAM MAGNETIK — Enam ratus megabyte batas.",
+   "dateLabel": "Satu antrian lama",
+   "brief": "Antarmuka SATA lahir untuk cakram keras magnetik berputar yang hanya memiliki satu aktuator kepala baca tulis di dalamnya. Warisan satu antrian itu membatasi SSD SATA modern pada kecepatan maksimum teoretis sekitar enam ratus megabyte per d",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · NVME JALUR PCIe LEBAR — Jalan raya data komputer.",
+   "dateLabel": "Jalur khusus kilat",
+   "brief": "Protokol NVMe mengakses kilat melalui jalur PCIe komputer yang lebar dengan ribuan antrian perintah paralelnya. Setiap jalur PCIe membawa perintah baca tulis secara serentak ke kontroler SSD NVMe penggunanya tanpa antrean tunggal SATA lama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · NVME RIBUAN ANTRIAN PARALEL — PCIe khusus kilat.",
+   "dateLabel": "64 ribu antrian perintah",
+   "brief": "Protokol NVMe dirancang dari awal khusus untuk penyimpanan kilat dengan membagi aksesnya ke hingga enam puluh empat ribu antrian perintah paralel. Setiap antrian itu dapat menangani ribuan perintah baca tulis secara serentak melalui jalur P",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BOOT DETIKAN TERASA NYATA — Aplikasi membuka sekejap.",
+   "dateLabel": "Sistem operasi kilat NVMe",
+   "brief": "Komputer dengan SSD NVMe memuat sistem operasi dan membuka aplikasi berat dalam hitungan detik saja bagi penggunanya setiap pagi. Perbedaan kecepatan boot itu terasa sangat nyata dibanding SSD SATA yang masih terasa lambat pada komputer lam",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ribuan antrian melawan satu antrian warisan.",
+   "dateLabel": "Penyimpanan komputer",
+   "brief": "SSD NVMe mengakses penyimpanan kilat melalui hingga enam puluh empat ribu antrian perintah paralel PCIe mencapai kecepatan beberapa gigabita per detik jauh melampaui batas SATA satu antrian warisan cakram magnetiknya. Pembagian paralel khus",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — PCIe adalah jalan raya, SATA jalan setapak lama.",
+   "dateLabel": "Komputer modern",
+   "brief": "Meng-upgrade dari SATA ke NVMe adalah berpindah dari jalur cakram berputar warisan ke jalan raya kilat paralel ribuan antriannya. Kecepatan boot detikannya adalah bukti paling nyata perbedaan dua generasi antarmuka penyimpanan komputer mode",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Antrian NVMe PCIe paralel",
+   "caption": "Jalur PCIe berantrian ribuan perintah paralel SSD NVMe yang mengakses kilatnya jauh melampaui batas antarmuka SATA kuno penggunanya.",
+   "role": "64K ANTRIAN",
+   "wikiTitle": "NVMe",
+   "sourceUrl": "https://www.pcworld.com/article/432532/everything-you-need-to-know-about-nvme.html",
+   "imageUrl": "https://www.pcworld.com/wp-content/uploads/2025/04/wd-black-sn750-nvme-gaming-ssd-100786895-orig-1.jpg?quality=50&strip=all",
+   "pageTitle": "NVMe SSDs: Everything you need to know about this insanely fast storage PCWorld",
+   "credit": "www.pcworld.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/antrian-nvme-pcie-paralel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/antrian-nvme-pcie-paralel.webp",
+   "searchQuery": "NVMe"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Antarmuka SATA lama",
+   "caption": "Standar cakram keras magnetik warisan yang membatasi SSD SATA pada satu antrian perintah dan kecepatan maksimumnya.",
+   "role": "SATU ANTRIAN",
+   "wikiTitle": "SATA",
+   "sourceUrl": "https://ozon.kz/product/adapter-nvme-2-portovyy-sata-3-0-1-vertikalnyy-gorizontalnyy-3122169648/",
+   "imageUrl": "https://ir.ozone.ru/s3/multimedia-6/w1200/6458353266.jpg",
+   "pageTitle": "ÐÐ´Ð°Ð¿ÑÐµÑ NVMe - 2-Ð¿Ð¾ÑÑÐ¾Ð²ÑÐ¹ SATA 3.0 1 Ð²ÐµÑÑÐ¸ÐºÐ°Ð»ÑÐ½ÑÐ¹, Ð³Ð¾ÑÐ¸Ð·Ð¾Ð½ÑÐ°Ð»ÑÐ½ÑÐ¹ ÐºÑÐ¿Ð¸ÑÑ Ð½Ð° OZON Ð¿Ð¾ Ð½Ð¸Ð·ÐºÐ¾Ð¹ ÑÐµÐ½Ðµ Ð² ÐÐ°Ð·Ð°ÑÑÑÐ°Ð½Ðµ (3122169648)",
+   "credit": "ozon.kz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/antarmuka-sata-lama",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/antarmuka-sata-lama.jpg",
+   "searchQuery": "SATA nvme"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Komputer desktop laptop modern",
+   "caption": "Perangkat yang SSD NVMe PCIe-nya memuat sistem operasi dan aplikasi dalam hitungan detik penggunanya setiap hari.",
+   "role": null,
+   "wikiTitle": "Modern computers",
+   "sourceUrl": "https://au.pinterest.com/pin/dell-optiplex-3060-micro-desktop--1035968720565541685/",
+   "imageUrl": "https://i.pinimg.com/originals/be/97/49/be9749b3ae80e6d16213c08f10a40e84.png",
+   "pageTitle": "Dell OptiPlex 3060 Micro Desktop Personal computer desktop, Home office pc, Modern computer",
+   "credit": "au.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/komputer-desktop-laptop-modern",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/komputer-desktop-laptop-modern.jpg",
+   "searchQuery": "Modern computers"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Jalur PCIe SSD NVMe",
+   "caption": "Lintasan bus serial komputer berkecepatan tinggi yang menjadi jalan raya data SSD NVMe ke prosesor penggunanya.",
+   "role": null,
+   "wikiTitle": "PCIe lane",
+   "sourceUrl": "https://sabrent.com/collections/nvme-enclosures/products/ec-tfpe",
+   "imageUrl": "https://sabrent.com/cdn/shop/files/EC-TFPEMain.jpg?v=1703633664&width=1920",
+   "pageTitle": "M.2 NVMe SSD to PCIe x16 Tool-Free Add-In Card (AIC) - Sabrent",
+   "credit": "sabrent.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jalur-pcie-ssd-nvme",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jalur-pcie-ssd-nvme.jpg",
+   "searchQuery": "PCIe lane nvme"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "arpanet-paket-pertama",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"29 Oktober 1969: huruf pertama login terkirim — lalu sistem crash. Sistemnya crash setelah dua huruf. Itu adalah transmi...\"",
+   "expectedFile": "footage/arpanet-paket-pertama/prolog.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ‘LO’ SEBELUM CRASH — Login yang gagal di huruf ketiga.",
+   "description": "Footage bab: Login yang gagal di huruf ketiga. (29 Oktober 1969). Narasi: Operator UCLA mengetik L, lalu O, ke komputer Stanford. Sistem penerima crash saat huruf G berikutnya dikirim. Dua huruf itu adalah transmisi jaringan paket per...",
+   "expectedFile": "footage/arpanet-paket-pertama/bab-1.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · EMPAT NODE PERTAMA — UCLA, SRI, UCSB, Utah.",
+   "description": "Footage bab: UCLA, SRI, UCSB, Utah. (Akhir 1969). Narasi: Pada akhir 1969 empat node terhubung: UCLA, SRI, UC Santa Barbara, dan Universitas Utah. Setiap node adalah komputer riset yang sangat berbeda jenisnya. Mereka ...",
+   "expectedFile": "footage/arpanet-paket-pertama/bab-2.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PAKET, BUKAN SAMBUNGAN TELEPON — Potongan bebas merambat.",
+   "description": "Footage bab: Potongan bebas merambat. (Packet switching). Narasi: Berbeda dengan sambungan telepon khusus, ARPANET memecah data menjadi paket-paket. Paket-paket itu merambat lewat jalur yang tersedia lalu disusun ulang di tuju...",
+   "expectedFile": "footage/arpanet-paket-pertama/bab-3.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RISET YANG MENJADI INFRASTRUKTUR — Jaringan riset menjadi jaringan dunia.",
+   "description": "Footage bab: Jaringan riset menjadi jaringan dunia. (1969 ke TCP/IP). Narasi: ARPANET berkembang puluhan tahun sebagai jaringan riset terbuka antaruniversitas. Protokol TCP/IP-nya kelak diadopsi sebagai fondasi internet. Dua huruf yang cr...",
+   "expectedFile": "footage/arpanet-paket-pertama/bab-4.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Internet dimulai dengan crash.",
+   "description": "Footage penutup jawaban: Dua huruf ‘LO’ pada 1969 adalah transmisi paket pertama yang tercatat. Empat node riset itulah akar dari jaringan yang kini menopang planet....",
+   "expectedFile": "footage/arpanet-paket-pertama/vonis.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dihentikan resmi 1990.",
+   "description": "Footage sesudahnya: ARPANET resmi ditutup pada 1990 setelah penerusnya mengambil alih. Node pertamanya kini monumen museum sejarah internet....",
+   "expectedFile": "footage/arpanet-paket-pertama/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/arpanet-paket-pertama/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

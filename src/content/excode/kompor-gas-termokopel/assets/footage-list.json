@@ -1,0 +1,223 @@
+{
+ "slug": "kompor-gas-termokopel",
+ "channel": "excode",
+ "title": "Kompor Gas Termokopel — Api yang Tahu Sendiri Padam",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Api padam, gas berhenti sendiri. Termokopel kompor gas menghasilkan listrik dari panas api untuk menjaga katupnya terbuka.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PILOT YANG TAK PERNAH PADAM — Ujung logam dipanaskan.",
+   "dateLabel": "Api kecil siaga",
+   "brief": "Di belakang setiap tungku kompor gas modern menyala api pilot kecil yang biasanya tak terlihat jelas pengguna. Ujung termokopel ditempatkan tepat di lidah api pilot itu sepanjang waktu kompor siap digunakan. Pemanasan tanpa henti inilah yan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PANAS JADI MILIVOLT — Listrik dari suhu.",
+   "dateLabel": "Efek Seebeck",
+   "brief": "Perbedaan suhu antara ujung panas dan dingin termokopel menghasilkan tegangan listrik milivolt kecil berdasar efek Seebeck. Tegangan kecil itu cukup kuat untuk menarik penahan katup gas melawan gaya pegas penutupnya. Listrik api itulah yang",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · API MATI, KATUP MENUTUP — Gas berhenti sendiri.",
+   "dateLabel": "Pengaman pasif",
+   "brief": "Bila api padam karena tumpahan atau embusan angin, ujung termokopel perlahan mendingin dan tegangannya memudar. Pegas penutup kemudian mengambil alih dan menutup katup gas otomatis dalam puluhan detik saja. Gas tak terbakar berhenti mengali",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA BATERAI SELAMANYA — Panas adalah dayanya sendiri.",
+   "dateLabel": "Pengaman pasif murni",
+   "brief": "Seluruh sistem pengaman itu tidak membutuhkan baterai, colokan listrik, maupun sirkuit elektronik aktif sama sekali. Panas api itu sendiri yang menggerakkan listrik penjaganya secara langsung setiap saat digunakan. Termokopel adalah pengama",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Api menjaga katupnya sendiri.",
+   "dateLabel": "Keselamatan dapur",
+   "brief": "Panas pilot menghasilkan milivolt Seebeck yang menahan katup gas kompor tetap terbuka. Api padam membuat tegangan memudar dan katup menutup otomatis tanpa baterai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Penjaga kecil tanpa baterai di setiap tungku.",
+   "dateLabel": "Kompor gas rumah",
+   "brief": "Termokopel adalah pengaman pasif yang bekerja hanya dari panas api itu sendiri. Gas berhenti mengalir sendiri sebelum dapur dipenuhi bahayanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Termokopel kompor gas",
+   "caption": "Sensor dwilogam penghasil milivolt dari panas api pilot yang menahan katup gas kompor tetap terbuka.",
+   "role": "LISTRIK API",
+   "wikiTitle": "Thermocouple",
+   "sourceUrl": "https://www.plcacademy.com/thermocouple/",
+   "imageUrl": "https://www.plcacademy.com/wp-content/uploads/2015/05/thermocouple-type-k.jpg",
+   "pageTitle": "Thermocouple Types: Reliable Temperature Sensors",
+   "credit": "www.plcacademy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/termokopel-kompor-gas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/termokopel-kompor-gas.jpg",
+   "searchQuery": "Thermocouple"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Katup pengaman gas",
+   "caption": "Katup pegas yang menutup otomatis saat listrik termokopel memudar karena api padam tak sengaja.",
+   "role": "TUTUP OTOMATIS",
+   "wikiTitle": "Gas valve safety",
+   "sourceUrl": "https://www.gnalibocia.com/blog-en/Gas-safety-valves-with-thermocouple,-even-for-pilot-lights-222.html",
+   "imageUrl": "https://www.gnalibocia.com/files/blog/image/124c.jpeg",
+   "pageTitle": "Gas safety valves with thermocouple, even for pilot lights",
+   "credit": "www.gnalibocia.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/katup-pengaman-gas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/katup-pengaman-gas.jpg",
+   "searchQuery": "Gas valve safety thermocouple"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dapur rumah pengguna gas",
+   "caption": "Tempat termokopel menjaga setiap tungku kompor dari kebocoran gas saat api tiba-tiba padam.",
+   "role": null,
+   "wikiTitle": "Home kitchens",
+   "sourceUrl": "https://fusicompany.en.made-in-china.com/product/IdSAGKEvXsYa/China-Gas-Cooker-Gas-Oven-Thermocouple-for-Home-Kitchen-Appliance-Spare-Parts.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00imnlwIAWcBgK/Gas-Cooker-Gas-Oven-Thermocouple-for-Home-Kitchen-Appliance-Spare-Parts.webp",
+   "pageTitle": "Gas Cooker Gas Oven Thermocouple for Home Kitchen Appliance Spare Parts - Thermocouple and Oven Thermocouple",
+   "credit": "fusicompany.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dapur-rumah-pengguna-gas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dapur-rumah-pengguna-gas.webp",
+   "searchQuery": "Home kitchens thermocouple"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Efek Seebeck termokopel",
+   "caption": "Prinsip tegangan listrik dari perbedaan suhu dua logam yang menjadi dasar penjaga api kompor gas.",
+   "role": null,
+   "wikiTitle": "Seebeck effect",
+   "sourceUrl": "https://www.tech-faq.com/seebeck-effect.html",
+   "imageUrl": "https://www.tech-faq.com/wp-content/uploads/2011/01/seebeck-effect.jpg",
+   "pageTitle": "Seebeck Effect - Tech-FAQ",
+   "credit": "www.tech-faq.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/efek-seebeck-termokopel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/efek-seebeck-termokopel.jpg",
+   "searchQuery": "Seebeck effect thermocouple"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

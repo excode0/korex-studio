@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-aplikasi-minta-izin-lokasi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Aplikasi cuaca tahu kotamu. Izin lokasi adalah gerbang yang menentukan seberapa banyak posisi ponselmu boleh dibagikan k...\"",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/prolog.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LAYANAN MEMANG BUTUH — Cuaca sampai ojek.",
+   "description": "Footage bab: Cuaca sampai ojek. (Alasan sah). Narasi: Aplikasi cuaca butuh kotamu, peta butuh posisimu, dan ojek daring butuh titik jemput yang tepat. Kamera menambahkan koordinat pada foto agar album kenangan tert...",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA TINGKAT AKURASI — Pilih seperlunya.",
+   "description": "Footage bab: Pilih seperlunya. (Presisi dan perkiraan). Narasi: Android dan iOS kini menawarkan lokasi presisi berupa titik GPS akurat hingga hitungan meter. Ada pula lokasi perkiraan berupa area kasar beberapa kilometer yan...",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HANYA SAAT DIPAKAI — Latar belakang dibatasi.",
+   "description": "Footage bab: Latar belakang dibatasi. (Kontrol waktu). Narasi: Sistem modern membedakan izin saat aplikasi dipakai dan izin selalu di latar belakang. Izin latar belakang yang luas adalah yang paling berisiko karena posisi t...",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TINJAU SECARA BERKALA — Cabut yang tak perlu.",
+   "description": "Footage bab: Cabut yang tak perlu. (Kebiasaan pengguna). Narasi: Daftar aplikasi berizin lokasi dapat ditinjau di pengaturan privasi kapan saja. Cabut akses aplikasi yang tidak lagi terpakai atau hanya butuh perkiraan kota. P...",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Izin lokasi adalah keran, bukan saklar.",
+   "description": "Footage penutup jawaban: Presisi dan waktu akses adalah dua tuas utama yang bisa diatur pengguna. Perkiraan kota cukup untuk banyak layanan sehari-hari....",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/vonis.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Posisimu adalah data yang hidup.",
+   "description": "Footage sesudahnya: Setiap aplikasi berizin lokasi dapat mencatat riwayat pergerakanmu. Kontrol berkala adalah kebersihan digital paling sederhana....",
+   "expectedFile": "footage/mengapa-aplikasi-minta-izin-lokasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mengapa-aplikasi-minta-izin-lokasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

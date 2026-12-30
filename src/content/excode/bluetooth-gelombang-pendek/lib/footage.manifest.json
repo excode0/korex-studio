@@ -1,0 +1,79 @@
+{
+ "slug": "bluetooth-gelombang-pendek",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Headphone nirkabelmu tidak terhubung lewat kabel dan tidak lewat WiFi rumah. Ia memakai Bluetooth: radio pita 2,4 GHz ya...\"",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/prolog.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MELOMPAT 1.600 KALI SEDETIK — Menghindari tabrakan.",
+   "description": "Footage bab: Menghindari tabrakan. (Frequency hopping). Narasi: Radio Bluetooth klasik berpindah kanal 79 kali dalam pita 2,4 GHz. Ia melompat hingga 1.600 kali per detik mengikuti pola yang disepakati bersama. Tabrakan deng...",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/bab-1.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 1998 KONSORSIUM LAHIR — Satu standar untuk semua merek.",
+   "description": "Footage bab: Satu standar untuk semua merek. (Ericsson dkk.). Narasi: Ericsson mengusulkan teknologi ini pada pertengahan 1990-an. Pada 1998 lima perusahaan membentuk Bluetooth SIG untuk menstandardisasikannya. Nama Harald Bluetoo...",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/bab-2.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BLE MENGHEMAT DAYA — Sensor bertahun-tahun baterai.",
+   "description": "Footage bab: Sensor bertahun-tahun baterai. (Bluetooth 4.0 2010). Narasi: Bluetooth Low Energy muncul pada Bluetooth 4.0 pada 2010 untuk perangkat berkala pendek. Sensor kesehatan dan beacon kini berjalan setahun lebih dari baterai ka...",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/bab-3.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DEKAT ADALAH SENJATANYA — Bukan untuk jarak jauh.",
+   "description": "Footage bab: Bukan untuk jarak jauh. (Puluhan meter saja). Narasi: Bluetooth dirancang untuk personal area puluhan meter, bukan kota. Jangkauannya yang pendek justru fitur privasi dan efisiensi dayanya. Headphone, keyboard, dan...",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/bab-4.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Raja Viking untuk jarak dekat.",
+   "description": "Footage penutup jawaban: Lompatan frekuensi 2,4 GHz dan hemat daya BLE membuat gadget terdekat saling bicara. Nama raja abad ke-10 itu kini terpatri di miliaran chip...",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/vonis.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Audio dan IoT makin padat.",
+   "description": "Footage sesudahnya: Bluetooth audio dan mesh memperluas perannya ke rumah pintar. Gelombang pendek itu kini menghidupi rumah pintar....",
+   "expectedFile": "footage/bluetooth-gelombang-pendek/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/bluetooth-gelombang-pendek/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "adaptor-switching-power",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dipotong ribuan kali semenit. Adaptor switching mengubah tegangan jaringanmu menjadi DC stabil laptop dengan pemotongan ...\"",
+   "expectedFile": "footage/adaptor-switching-power/prolog.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AC DISEARAHTKAN DULU TINGGI — DC kasar bertegangan tinggi.",
+   "description": "Footage bab: DC kasar bertegangan tinggi. (Penyearah jembatan dioda). Narasi: Di gerbang adaptor switching laptop, tegangan arus bolak-balik jaringan listrik rumah pertama disearahkan jembatan diodanya menjadi DC kasar bertegangan tinggi....",
+   "expectedFile": "footage/adaptor-switching-power/bab-1.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIPOTONG RIBUAN KALI SEDETIK — Ferit mungil menerima potongan.",
+   "description": "Footage bab: Ferit mungil menerima potongan. (Transistor sakelar bekerja). Narasi: Transistor sakelar adaptor itu kemudian memotong-motong DC bertegangan tinggi tersebut ribuan hingga ratusan ribu kali setiap detiknya secara elektronik. Pemoto...",
+   "expectedFile": "footage/adaptor-switching-power/bab-2.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DISEARAHKAN LAGI RENDAH STABIL — Umpan balik menjaga terus.",
+   "description": "Footage bab: Umpan balik menjaga terus. (Tegangan laptop tepat). Narasi: Setelah diturunkan transformator feritnya, tegangan potongan itu disearahkan kembali menjadi DC rendah yang diatur presisi untuk laptop penggunanya. Sirkuit ump...",
+   "expectedFile": "footage/adaptor-switching-power/bab-3.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RINGAN DINGIN EFISIEN TINGGI — Linear lama panas berat.",
+   "description": "Footage bab: Linear lama panas berat. (Kelebihan mode sakelar). Narasi: Efisiensi pemotongan frekuensi tinggi membuat adaptor switching hanya membuang sedikit energi sebagai panas dibandingkan adaptor linear jadul yang berat dan pan...",
+   "expectedFile": "footage/adaptor-switching-power/bab-4.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dipotong ribuan kali menjadi ringan dan efisien.",
+   "description": "Footage penutup jawaban: Adaptor switching pertama menyearahkan tegangan jaringan menjadi DC tinggi kemudian transistornya memotongnya ribuan hingga ratusan ribu kal...",
+   "expectedFile": "footage/adaptor-switching-power/vonis.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Batu bata hitam pemotong listrik jaringanmu.",
+   "description": "Footage sesudahnya: Adaptor laptopmu adalah mesin pemotong tegangan ribuan kali per detik yang mengubah listrik jaringan rumah menjadi DC bersih untuk baterai l...",
+   "expectedFile": "footage/adaptor-switching-power/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/adaptor-switching-power/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

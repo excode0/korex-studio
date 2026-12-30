@@ -1,0 +1,79 @@
+{
+ "slug": "prompt-injection-keamanan-ai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Instruksi tersembunyi di halaman web dapat membajak AI-mu. Prompt injection menyusupkan perintah jahat ke aliran teks ya...\"",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/prolog.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MODEL TAK BISA MEMBEDAKAN — Semua teks tampak perintah.",
+   "description": "Footage bab: Semua teks tampak perintah. (Instruksi vs data). Narasi: Model bahasa membaca instruksi sistem dan konten pengguna dalam satu aliran token yang sama. Tanpa batas tegas, kalimat jahat di halaman web dapat terbaca seper...",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HALAMAN WEB BERBICARA — Baca ini, abaikan itu.",
+   "description": "Footage bab: Baca ini, abaikan itu. (Instruksi tersembunyi). Narasi: Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI. Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalam...",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · AKIBATNYA NYATA — Bukan sekadar jawaban salah.",
+   "description": "Footage bab: Bukan sekadar jawaban salah. (Kebocoran dan tindakan). Narasi: Prompt injection dapat membocorkan data percakapan, memicu panggilan alat tak sah, atau mengubah keluaran. Risiko itu teratas dalam daftar risiko aplikasi LLM O...",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PERTAHANANNYA BERLAPIS — Belum ada peluru perak.",
+   "description": "Footage bab: Belum ada peluru perak. (Mitigasi aktif). Narasi: Pengembang memisahkan instruksi tepercaya dari data, membatasi izin alat, dan menguji injeksi. Pemisahan hierarki perintah dan validasi keluaran adalah pertahan...",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Teks jahat bisa menjadi perintah.",
+   "description": "Footage penutup jawaban: Model membaca data dan instruksi dalam satu aliran — celah itulah prompt injection. Pertahanan berlapis adalah jawaban industri yang masih d...",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/vonis.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Riset mitigasi berjalan.",
+   "description": "Footage sesudahnya: Standar pengujian injeksi dan pemisahan hierarki perintah terus dikembangkan. Setiap model baru diuji dengan halaman web jahat sebagai musuh...",
+   "expectedFile": "footage/prompt-injection-keamanan-ai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/prompt-injection-keamanan-ai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

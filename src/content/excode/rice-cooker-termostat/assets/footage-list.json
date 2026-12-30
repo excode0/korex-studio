@@ -1,0 +1,223 @@
+{
+ "slug": "rice-cooker-termostat",
+ "channel": "excode",
+ "title": "Rice Cooker Termostat — Bimetal yang Tahu Nasi Matang",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Nasi matang memutus listriknya sendiri. Strip bimetal rice cooker melengkung tepat saat air habis menandakan nasi sempurna.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AIR MENJAGA SUHU 100 — Titik didih stabil.",
+   "dateLabel": "Selama memasak",
+   "brief": "Selama nasi masih dimasak dengan air, suhu dasar panci tidak pernah melebihi titik didih air yang mendidih. Kestabilan suhu 100 derajat itu adalah penanda alamiah bahwa proses pemasakan masih berlangsung. Rice cooker membaca penanda fisika ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MAGNET MENAHAN SAKELAR — Daya tetap mengalir.",
+   "dateLabel": "Selama air ada",
+   "brief": "Magnet termal di dasar panci menahan sakelar pemanasan tetap menyala selama suhu dasar tetap stabil. Arus listrik terus mengalir ke elemen pemanas mempertahankan didihan pemasakan nasi itu. Selama air belum habis, magnet suhu rendah itu tid",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · AIR HABIS SUHU MELONJAK — Lepas terjadi.",
+   "dateLabel": "Tanda nasi matang",
+   "brief": "Begitu air habis diserap nasi, suhu dasar panci melonjak cepat melampaui titik didih airnya. Lonjakan suhu itu membuat magnet termal kehilangan gaya magnetnya seketika atau bimetal melengkung. Pelepasan itulah sinyal fisika pasti bahwa nasi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BERPINDAH KE MODE HANGAT — Hangat kecil tersisa.",
+   "dateLabel": "Sakelar terputus",
+   "brief": "Sakelar yang terlepas memutus pemanas besar dan beralih ke elemen hangat berdaya kecil saja. Nasi matang tetap hangat berjam-jam tanpa terus memasak hingga hangus kering di dasar panci. Transisi otomatis mode hangat inilah otomatisasi rice ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Titik didih adalah timernya.",
+   "dateLabel": "Fisika dapur",
+   "brief": "Selama air ada suhu dasar tertahan 100 derajat dan magnet menahan sakelar. Air habis membuat suhu melonjak, magnet lepas, dan mode hangat aktif.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nasi tahu kapan ia matang sendiri.",
+   "dateLabel": "Dapur Asia",
+   "brief": "Rice cooker tidak berjam ia membaca fisika titik didih airnya saja. Keputusan mematikan pemanas adalah karya strip logam yang melengkung tepat waktu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Strip bimetal rice cooker",
+   "caption": "Strip logam dwilogam yang melengkung pada suhu titik didih terlampaui saat air habis terserap.",
+   "role": "LENGKUNG PANAS",
+   "wikiTitle": "Thermostat",
+   "sourceUrl": "https://etopcontrol.en.made-in-china.com/product/VTkpLycxOWhJ/China-Wireless-Room-Thermostat-for-Central-Heating.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00KTLCybMnlBoa/Wireless-Room-Thermostat-for-Central-Heating.webp",
+   "pageTitle": "Wireless Room Thermostat for Central Heating - Opentherm Thermostat WiFi and WiFi Opentherm Thermostat",
+   "credit": "etopcontrol.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/strip-bimetal-rice-cooker",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/strip-bimetal-rice-cooker.webp",
+   "searchQuery": "Thermostat"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Magnet termal dasar",
+   "caption": "Magnet peka suhu dasar panci yang melepaskan sakelar pemanasan saat suhu melonjak pasca air habis.",
+   "role": "LEPAS MAGNET",
+   "wikiTitle": "Rice cooker",
+   "sourceUrl": "https://www.ebay.com.au/itm/227551471973",
+   "imageUrl": "https://i.ebayimg.com/images/g/CUYAAeSwj0lqwhyM/s-l500.jpg",
+   "pageTitle": "2Pcs Rice Cooker Temperature Control Thermostat Replacement Iron Silver Part eBay Australia",
+   "credit": "www.ebay.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/magnet-termal-dasar",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/magnet-termal-dasar.jpg",
+   "searchQuery": "Rice cooker thermostat"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dapur rumah Asia",
+   "caption": "Tempat rice cooker berbasis bimetal memasak nasi keluarga setiap hari sepanjang tahun.",
+   "role": null,
+   "wikiTitle": "Asian kitchens",
+   "sourceUrl": "https://www.homeawakening.com/asian-style-kitchen-design-ideas/",
+   "imageUrl": "https://www.homeawakening.com/wp-content/uploads/2017/12/dd21689c0a10c8c0_14-8.jpg",
+   "pageTitle": "37 Remarkable Asian Kitchen Designs (Photo Gallery) - Home Awakening",
+   "credit": "www.homeawakening.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dapur-rumah-asia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dapur-rumah-asia.jpg",
+   "searchQuery": "Asian kitchens"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Titik didih air penanda matang",
+   "caption": "Prinsip fisika bahwa suhu dasar tetap 100 derajat selama air tersisa di dalam panci nasi.",
+   "role": null,
+   "wikiTitle": "Boiling point detection",
+   "sourceUrl": "https://www.lancoltesters.com/vehicle-diagnostic-tool/brake-fluid-coolant-boiling-point-detector.html",
+   "imageUrl": "https://sc04.alicdn.com/kf/Hb2a9999c7ac64cc1b0bcbf0c72f0494fy/222443684/Hb2a9999c7ac64cc1b0bcbf0c72f0494fy.jpg",
+   "pageTitle": "Customized Coolant Boiling Point Detector Suppliers - Low Price - Free Sample - Lancol",
+   "credit": "www.lancoltesters.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/titik-didih-air-penanda-matang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/titik-didih-air-penanda-matang.jpg",
+   "searchQuery": "Boiling point detection thermostat"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "sel-surya-listrik-cahaya",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Sel surya adalah persimpangan P-N yang mengubah foton menjadi elektron bergerak. Saat cahaya mengenai silikon, energi fo...\"",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/prolog.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · FOTON MEMBEBASKAN ELEKTRON — Cahaya menjadi arus.",
+   "description": "Footage bab: Cahaya menjadi arus. (Persimpangan P-N). Narasi: Saat foton mengenai silikon, energinya membebaskan elektron dari ikatan atomnya. Medan listrik di sambungan P-N langsung memisahkan elektron itu dari lubangnya....",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/bab-1.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 1954 BELL LABS — ±6% efisiensi awal.",
+   "description": "Footage bab: ±6% efisiensi awal. (Sel praktis pertama). Narasi: Pada 1954 Bell Labs mendemonstrasikan sel surya silikon dengan efisiensi sekitar 6%. Dulu cukup mahal untuk satelit, bukan untuk atap rumah. Sel sederhana itu a...",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/bab-2.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PANAS TIDAK SELALU BAIK — Ditambah radiasi penting.",
+   "description": "Footage bab: Ditambah radiasi penting. (Suhu menurunkan). Narasi: Panel yang terlalu panas justru kehilangan sebagian efisiensinya. Yang dihitung adalah radiasi cahaya yang tiba, dikurangi kerugian suhu. Panel di gurun sangat ...",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/bab-3.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DARI SATELIT KE ATAP — Listrik di atas rumah.",
+   "description": "Footage bab: Listrik di atas rumah. (Biaya turun jauh). Narasi: Dulu sel surya hanya mampu dibeli program luar angkasa. Produksi massal menurunkan biaya watt-nya selama dekade-de findings. Kini jutaan atap mengubah cahaya me...",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/bab-4.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya yang disalurkan pulang.",
+   "description": "Footage penutup jawaban: Foton membebaskan elektron; sambungan P-N menyalurkannya keluar sebagai listrik. Sel 1954 itu kini menutupi atap dunia....",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/vonis.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Efisiensi terus naik pelan.",
+   "description": "Footage sesudahnya: Sel tandem dan material baru mendorong efisiensi melampaui silikon tunggal. Cahaya yang sama kini diperas lebih rapat dari sebelumnya....",
+   "expectedFile": "footage/sel-surya-listrik-cahaya/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/sel-surya-listrik-cahaya/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

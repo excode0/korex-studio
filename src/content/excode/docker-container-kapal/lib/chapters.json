@@ -1,0 +1,102 @@
+{
+ "slug": "docker-container-kapal",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2013-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Di komputerku bisa jalan — kalimat yang menghantui pengembang puluhan tahun. Docker membungkus aplikasi beserta library dan pengaturannya ke dalam 1 peti standar yang sama di laptop, server, dan cloud, sejak 2013. Apa yang berubah dari cara kita mengemas aplikasi?",
+ "hookHeadline": "Di komputerku bisa jalan — kalimat yang menghantui pengembang puluhan ",
+ "statusNote": "Docker dipublikasikan 2013 di PyCon; teknologi kontainer Linux mendahuluinya, Docker mempopulerkan kemudahan dan ekosistem imagenya.",
+ "summary": "Docker, dirilis open source pada 2013 oleh Solomon Hykes dan tim dotCloud, mempopulerkan container Linux dengan membangun di atas namespace dan cgroups kernel. Container membagikan kernel host, jauh lebih ringan daripada virtual machine dan hypervisor utuh, dan dikemas sebagai image berlapis yang dapat dibagikan dan dijalankan di mana saja dengan runtime kontainer yang kompatibel.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · ‘DI KOMPUTERKU BISA’ SELESAI",
+   "dateLabel": "Peti untuk aplikasi",
+   "headline": "Lingkungan ikut terbungkus.",
+   "art": "evidence",
+   "highlight": [
+    "IMAGE",
+    "LINGKUNGAN IKUT"
+   ],
+   "lines": [
+    "Masalah klasik pengembang: aplikasi jalan di laptop, gagal di server.",
+    "Docker membungkus aplikasi beserta library dan pengaturannya dalam satu peti standar.",
+    "Peti itu berjalan sama persis di mana pun dibuka."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · 2013 DILUNCURKAN",
+   "dateLabel": "Solomon Hykes dotCloud",
+   "headline": "Open source yang meledak.",
+   "art": "archive",
+   "highlight": [
+    "2013",
+    "OPEN SOURCE"
+   ],
+   "lines": [
+    "Docker dipublikasikan sebagai open source pada Maret 2013 oleh tim dotCloud.",
+    "Dalam hitungan bulan, kontainer menjadi kosakata standar industri perangkat lunak.",
+    "Peti-peti kecil itu mengubah cara aplikasi dibangun dan dikirim."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · RINGAN KARENA BERBAGI KERNEL",
+   "dateLabel": "Beda dengan VM",
+   "headline": "Satu kernel, banyak peti.",
+   "art": "archive",
+   "highlight": [
+    "NAMESPACE",
+    "CGROUPS"
+   ],
+   "lines": [
+    "Container berbagi kernel sistem operasi host, bukan menjalankan OS tamu utuh.",
+    "Ia jauh lebih ringan dan mulai dalam hitungan detik dibanding virtual machine.",
+    "Hypervisor tidak tadinya ikut berlayar dalam peti ini."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · LAPISAN YANG DIBAGIKAN",
+   "dateLabel": "Image berstratifikasi",
+   "headline": "Satu lapis dipakai sejuta peti.",
+   "art": "street",
+   "highlight": [
+    "LAYERS",
+    "TERBAGI"
+   ],
+   "lines": [
+    "Image Docker tersusun dari lapisan yang dapat dibagikan antaraplikasi.",
+    "Mengubah satu bagian hanya mengunduh ulang lapis yang berubah.",
+    "Ekonomi berbagi lapis itulah yang membuat kontainer terasa ajaib cepatnya."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Satu peti, semua pelabuhan.",
+  "lines": [
+   "Kontainer membungkus aplikasi dengan lingkungannya dan berbagi kernel host.",
+   "Docker 2013 mengubah ‘di komputerku bisa’ menjadi jaminan industri."
+  ],
+  "art": "archive",
+  "dateLabel": "Virtualisasi Kontainer",
+  "highlight": [
+   "2013",
+   "IMAGE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Standar runtime terbuka.",
+  "lines": [
+   "Runtime kontainer kini distandardisasi OCI dan dipakai Kubernetes di mana-mana.",
+   "Peti Docker itu menjadi bahasa bersama cloud modern."
+  ],
+  "art": "archive",
+  "dateLabel": "Cloud Native",
+  "highlight": [
+   "OCI"
+  ]
+ }
+}

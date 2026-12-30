@@ -1,0 +1,79 @@
+{
+ "slug": "ransomware-ancaman-tebus",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ransomware tidak mencuri laptopmu. Ia mengenkripsi isi laptopmu dengan kunci yang hanya dimiliki penyerang, lalu menuntu...\"",
+   "expectedFile": "footage/ransomware-ancaman-tebus/prolog.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MASUK LEWAT PINTU BIASA — Biasanya bukan sihir.",
+   "description": "Footage bab: Biasanya bukan sihir. (Phishing dan kredensial). Narasi: Serangan sering bermula dari lampiran phishing atau kredensial yang dicuri. Penyerang lalu bergerak pelan di dalam jaringan mencuri sebelum mengenkripsi. Enkrip...",
+   "expectedFile": "footage/ransomware-ancaman-tebus/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · FILE DISANDERA MATEMATIKA — Tanpa kunci, data angka acak.",
+   "description": "Footage bab: Tanpa kunci, data angka acak. (Kunci hanya di penyerang). Narasi: Ransomware mengenkripsi file dengan kunci acak per korban. Kunci dekripsinya hanya dimiliki penyerang yang menuntut tebusan. Bagi pemilik data, file sah menjadi...",
+   "expectedFile": "footage/ransomware-ancaman-tebus/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TEBUSAN BUKAN JAMINAN — Risiko berlapis.",
+   "description": "Footage bab: Risiko berlapis. (Bayar pun belum pulih). Narasi: Tidak ada jaminan penyerang benar-benar membuka data setelah dibayar. Otoritas keamanan umumnya tidak menganjurkan membayar tebusan. Ia dapat mendanai serangan ...",
+   "expectedFile": "footage/ransomware-ancaman-tebus/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JALAN PULANG NYATA — Pertahanan yang bekerja.",
+   "description": "Footage bab: Pertahanan yang bekerja. (Cadangan offline teruji). Narasi: Cadangan yang terpisah dari jaringan dan rutin diuji adalah jalan pulih utama. Patching, MFA, dan segmentasi mempersulit masuk dan menyebar. Pencegahan membosan...",
+   "expectedFile": "footage/ransomware-ancaman-tebus/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Disandera oleh kunci sendiri.",
+   "description": "Footage penutup jawaban: Ransomware mengenkripsi aksesmu dan menjual kuncinya kembali — tanpa jaminan. Cadangan offline dan tambal-menetambal adalah pertahanan yang ...",
+   "expectedFile": "footage/ransomware-ancaman-tebus/vonis.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menjadi industri kejahatan.",
+   "description": "Footage sesudahnya: Ransomware kini dioperasikan sebagai layanan dengan afiliasi dan negosiator. Bandit digital itu punya rantai pasok sendiri....",
+   "expectedFile": "footage/ransomware-ancaman-tebus/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ransomware-ancaman-tebus/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

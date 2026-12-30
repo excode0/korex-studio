@@ -1,0 +1,223 @@
+{
+ "slug": "kompor-induksi-kumparan",
+ "channel": "excode",
+ "title": "Kompor Induksi — Panci yang Memanas Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Panci memasak dirinya sendiri. Kompor induksi menginduksi arus di dasar pancimu hingga panci itulah yang menjadi sumber panasnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KACA TETAP DINGIN — Magnet bekerja diam-diam.",
+   "dateLabel": "Tanpa elemen membara",
+   "brief": "Di bawah permukaan kaca kompor induksi yang mulus tidak ada elemen pemanas membara oranye sama sekali. Yang ada hanyalah kumparan tembaga datar yang dialiri arus listrik bolak-balik frekuensi tinggi tersembunyi. Permukaan kaca itu tetap rel",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MEDAN MAGNET BERPUTAR CEPAT — Bolak-balik ribuan kali.",
+   "dateLabel": "Kumparan tembaga",
+   "brief": "Arus bolak-balik frekuensi tinggi pada kumparan tembaga menghasilkan medan magnet yang arahnya berbalik sangat cepat. Medan bolak-balik cepat itulah yang menembus permukaan kaca menuju dasar panci di atasnya. Tidak ada panas yang diradiasik",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PANCI JADI PEMANASNYA — Dasar panci memanas sendiri.",
+   "dateLabel": "Arus eddy terinduksi",
+   "brief": "Medan magnet bolak-balik itu menginduksi arus eddy sirkular yang berputar cepat di dalam dasar panci feromagnetik. Arus eddy itu melawan resistansi logam dasar panci sehingga logamnya sendiri memanas menghasilkan kalor masak. Dengan kata la",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HANYA PANCI FEROMAGNETIK — Baja bukan aluminium.",
+   "dateLabel": "Syarat magnetik",
+   "brief": "Hanya panci dengan dasar feromagnetik seperti baja dan besi cor yang dapat diinduksi oleh medan kumparan kompor. Panci aluminium dan tembaga murni tidak memanas sama sekali di atas kompor induksi tanpa cakram magnetik tambahan. Syarat mater",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pancimu adalah elemen pemanasnya.",
+   "dateLabel": "Elektronik dapur",
+   "brief": "Kumparan tembaga menghasilkan medan bolak-balik yang menginduksi arus eddy di dasar panci feromagnetik. Arus itu memanaskan logam panci sendiri sementara permukaan kaca kompor tetap relatif dingin.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kaca dingin, panci yang memasak.",
+   "dateLabel": "Dapur modern",
+   "brief": "Kompor induksi memindahkan peran pemanas dari elemen kompor ke dasar panci itu sendiri. Medan magnet tak terlihat itulah api modern di dapur listrik masa kini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kumparan tembaga induksi",
+   "caption": "Kumparan tembaga datar di bawah kaca kompor penghasil medan magnet bolak-balik frekuensi tinggi untuk pancinya.",
+   "role": "MEDAN BOLAK",
+   "wikiTitle": "Induction cooking",
+   "sourceUrl": "https://www.frigidaire.com/en/blog/product-education/what-is-induction-cooking",
+   "imageUrl": "https://mediablob.electrolux.com/media/Frigidaire_Media/Images/Induction%20range%20HP%20Banner%20desktop.png",
+   "pageTitle": "What is Induction Cooking? - Frigidaire",
+   "credit": "www.frigidaire.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kumparan-tembaga-induksi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kumparan-tembaga-induksi.jpg",
+   "searchQuery": "Induction cooking cooking"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Panci feromagnetik",
+   "caption": "Panci berdasar baja magnetik yang dasarnya diinduksi arus eddy hingga memanas menghasilkan kalor masaknya sendiri.",
+   "role": "PANAS SENDIRI",
+   "wikiTitle": "Ferromagnetic cookware",
+   "sourceUrl": "https://rocket.en.made-in-china.com/product/BxKUSuJEhZck/China-Induction-Kitchen-Wear-Glass-Cover-Stainless-Steel-Cookware-Cooking-Pot-Set.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00ljIbtMyzAYqF/Induction-Kitchen-Wear-Glass-Cover-Stainless-Steel-Cookware-Cooking-Pot-Set.webp",
+   "pageTitle": "Induction Kitchen Wear Glass Cover Stainless Steel Cookware Cooking Pot Set - Cooking Pot Set and Non Stick Pot Set Cooking Food",
+   "credit": "rocket.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/panci-feromagnetik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/panci-feromagnetik.webp",
+   "searchQuery": "Ferromagnetic cookware cooking"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dapur modern listrik",
+   "caption": "Tempat kompor induksi memasak jauh lebih cepat dan efisien daripada kompor listrik konvensional biasa.",
+   "role": null,
+   "wikiTitle": "Modern kitchens",
+   "sourceUrl": "https://www.pinterest.com/pin/modern-home-cooking-setup--56576539061560550/",
+   "imageUrl": "https://i.pinimg.com/736x/b5/78/95/b578957d78f76f359f3409d43df96d21.jpg",
+   "pageTitle": "Modern home cooking setup Kardashian kitchen decor, Kitchen home decor, Room kitchen",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dapur-modern-listrik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dapur-modern-listrik.jpg",
+   "searchQuery": "Modern kitchens cooking"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Arus eddy dasar panci",
+   "caption": "Arus sirkular terinduksi medan kumparan yang memanaskan logam dasar panci melalui resistansinya.",
+   "role": null,
+   "wikiTitle": "Eddy current heating",
+   "sourceUrl": "https://electricalworkbook.com/eddy-current-heating/",
+   "imageUrl": "https://electricalworkbook.com/wp-content/uploads/2022/05/Eddy-Current-Heating.png",
+   "pageTitle": "What is Eddy Current Heating? Working, Diagram, Advantages & Applications - ElectricalWorkbook",
+   "credit": "electricalworkbook.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/arus-eddy-dasar-panci",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/arus-eddy-dasar-panci.png",
+   "searchQuery": "Eddy current heating cooking"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

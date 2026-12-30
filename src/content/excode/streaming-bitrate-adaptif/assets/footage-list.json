@@ -1,0 +1,223 @@
+{
+ "slug": "streaming-bitrate-adaptif",
+ "channel": "excode",
+ "title": "Streaming Bitrate Adaptif — Video yang Menyesuaikan Jaringanmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kualitas video naik turun sendiri. Streaming adaptif adalah sistem yang terus mengukur jaringanmu dan mengganti kualitas video secara diam-diam.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · VIDEO DIPOTONG KECIL — Bukan satu file utuh.",
+   "dateLabel": "HLS dan DASH",
+   "brief": "Video streaming modern dipotong menjadi segmen-segmen berdurasi beberapa detik saja. Setiap segmen tersedia dalam banyak tingkat kualitas, dari buram ringan sampai tajam penuh. Pemutar tidak mengunduh satu file raksasa; ia mengunduh segmen ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UKUR LALU PILIH — Setiap segmen memberi data.",
+   "dateLabel": "Kecepatan terukur",
+   "brief": "Pemutar mencatat berapa cepat segmen terakhir selesai terunduh dari jaringanmu. Angka throughput itulah dasar memilih kualitas segmen berikutnya secara real time. Jaringan cepat mendapat segmen tajam; jaringan padat otomatis turun ke kualit",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DUA FAMILI BESAR — Dua nama satu ide.",
+   "dateLabel": "HLS dan DASH",
+   "brief": "HLS dari Apple mempopulerkan playlist teks berisi daftar varian kualitas yang bisa dipilih pemutar. DASH dari MPEG adalah saudara standarnya dengan manifest XML yang ekuivalen fungsinya. Hampir semua layanan video besar kini berbicara dalam",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA BERHENTI DI TENGAH — Turun sesaat, bukan macet.",
+   "dateLabel": "Pengalaman pengguna",
+   "brief": "Saat jaringan melambat, kualitas turun beberapa detik alih-alih pemutaran berhenti menunggu. Saat jaringan lapang kembali, kualitas naik bertahap menuju tajam semula. Adaptasi berkelanjutan inilah yang membuat streaming terasa mulus di jari",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kualitas mengikuti jaringan, bukan sebaliknya.",
+   "dateLabel": "Streaming video",
+   "brief": "Segmen kecil dan pengukuran terus-menerus adalah inti streaming adaptif. HLS dan DASH adalah dua dialek standarnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Video modern adalah aliran keputusan.",
+   "dateLabel": "Internet video",
+   "brief": "Setiap beberapa detik pemutar memutuskan nasib kualitas berikutnya. Kelancaran yang terasa adalah hasil adaptasi yang tak terlihat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pemutar video adaptif",
+   "caption": "Perangkat lunak pemutar yang mengukur throughput dan memilih tingkat kualitas potongan video berikutnya.",
+   "role": "ALGORITMA PEMUTAR",
+   "wikiTitle": "Adaptive bitrate streaming",
+   "sourceUrl": "https://wiki2.org/en/HTTP_Dynamic_Streaming",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Adaptive_streaming_overview_daseddon_2011_07_28.png/1280px-Adaptive_streaming_overview_daseddon_2011_07_28.png",
+   "pageTitle": "Adaptive bitrate streaming - Wikipedia Republished // WIKI 2",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemutar-video-adaptif",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemutar-video-adaptif.png",
+   "searchQuery": "Adaptive bitrate streaming streaming"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server video HLS/DASH",
+   "caption": "Penyimpan potongan video multi-kualitas yang dikirim sesuai permintaan pemutar.",
+   "role": "POTONGAN MULTI-KUALITAS",
+   "wikiTitle": "HTTP Live Streaming",
+   "sourceUrl": "https://www.keycdn.com/support/http-live-streaming",
+   "imageUrl": "https://www.keycdn.com/img/support/http-live-streaming.png",
+   "pageTitle": "HTTP Live Streaming - KeyCDN Support",
+   "credit": "www.keycdn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-video-hls-dash",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-video-hls-dash.png",
+   "searchQuery": "HTTP Live Streaming streaming"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Internet rumah",
+   "caption": "Jaringan yang kecepatan efektifnya berubah-ubah dan menjadi dasar keputusan adaptif pemutar.",
+   "role": null,
+   "wikiTitle": "Home broadband",
+   "sourceUrl": "https://www.t3.com/home-living/smart-home/ee-broadband-customers-get-a-great-free-upgrade-for-stress-free-streaming",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/qXZivtHL7gPY43iWyyCqNa-1920-80.jpg",
+   "pageTitle": "EE broadband customers get a great free upgrade for stress-free streaming T3",
+   "credit": "www.t3.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/internet-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/internet-rumah.jpg",
+   "searchQuery": "Home broadband streaming"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Manifest playlist HLS/DASH",
+   "caption": "File indeks berisi daftar tingkat kualitas yang ditawarkan satu judul video.",
+   "role": null,
+   "wikiTitle": "HLS playlist",
+   "sourceUrl": "https://www.servermania.com/kb/articles/hls-streaming/",
+   "imageUrl": "https://cdn.servermania.com/kb/stream_playlists_2x.png",
+   "pageTitle": "What is HLS Streaming?",
+   "credit": "www.servermania.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/manifest-playlist-hls-dash",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/manifest-playlist-hls-dash.png",
+   "searchQuery": "HLS playlist streaming"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

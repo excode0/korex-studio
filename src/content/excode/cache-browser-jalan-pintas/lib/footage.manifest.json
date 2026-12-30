@@ -1,0 +1,79 @@
+{
+ "slug": "cache-browser-jalan-pintas",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kunjungan kedua terasa jauh lebih ringan. Itu kerja cache. Itu kerja cache. Browser menyimpan salinan gambar dan skripny...\"",
+   "expectedFile": "footage/cache-browser-jalan-pintas/prolog.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK UNDUH DARI NOL — Kunjungan kedua lebih ringan.",
+   "description": "Footage bab: Kunjungan kedua lebih ringan. (Salinan lokal). Narasi: Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya. Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache. Gambar ...",
+   "expectedFile": "footage/cache-browser-jalan-pintas/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ETAG BERTANYA DULU — Sidik jari ke server.",
+   "description": "Footage bab: Sidik jari ke server. (If-None-Match). Narasi: Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya. Server menjawab 304 Not Modified bila versinya tidak berubah. Jawaban singkat itu...",
+   "expectedFile": "footage/cache-browser-jalan-pintas/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TTL MENENTUKAN SEGAR TIDAKNYA — Jam kedaluwarsa salinan.",
+   "description": "Footage bab: Jam kedaluwarsa salinan. (Max-age). Narasi: Header Cache-Control memberi masa segar (max-age) pada setiap respons. Di dalam masa itu browser tidak perlu bertanya sama sekali. Sesudah kedaluwarsa, ia memva...",
+   "expectedFile": "footage/cache-browser-jalan-pintas/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SERVER PUN TERBANTU — Ribuan cache di antara.",
+   "description": "Footage bab: Ribuan cache di antara. (Beban berkurang). Narasi: Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung. Sebagian besar permintaan berhenti di cache terdekat, bukan server asal. Web cepat adalah web...",
+   "expectedFile": "footage/cache-browser-jalan-pintas/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Salinan lokal, pertanyaan singkat.",
+   "description": "Footage penutup jawaban: Browser menyimpan respons segar dan memvalidasinya dengan ETag untuk jawaban 304 hemat. Cache HTTP adalah alasan kunjungan kedua terasa ring...",
+   "expectedFile": "footage/cache-browser-jalan-pintas/vonis.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — RFC 9111 mengonsolidasikan.",
+   "description": "Footage sesudahnya: Spesifikasi cache modern 2022 merapikan semua aturan lama menjadi satu dokumen. Jalan pintas browser itu kini adalah infrastruktur resmi web...",
+   "expectedFile": "footage/cache-browser-jalan-pintas/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cache-browser-jalan-pintas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

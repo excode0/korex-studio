@@ -1,0 +1,79 @@
+{
+ "slug": "ssd-vs-hdd-putar",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Piringan logam ini berputar 7.200 kali per menit, dibaca lengan mekanik yang menari di atasnya. SSD membuang semua itu: ...\"",
+   "expectedFile": "footage/ssd-vs-hdd-putar/prolog.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PIRINGAN YANG MENARI — Putar dan luncur.",
+   "description": "Footage bab: Putar dan luncur. (HDD mekanik). Narasi: Di dalam HDD ada piringan magnetis yang berputar ribuan kali per menit. Lengan mekanik melayang di atasnya membaca pola magnetik. Kecepatan aksesnya dibatasi se...",
+   "expectedFile": "footage/ssd-vs-hdd-putar/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CHIP YANG DIAM — Tanpa satu pun gerak.",
+   "description": "Footage bab: Tanpa satu pun gerak. (SSD flash). Narasi: SSD menyimpan data dalam sel NAND yang menahan muatan listrik. Tidak ada piringan, tidak ada lengan, tidak ada getaran. Akses acaknya melesat karena tidak ada y...",
+   "expectedFile": "footage/ssd-vs-hdd-putar/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KECEPATAN BUKAN SEGALANYA — HDD masih menang.",
+   "description": "Footage bab: HDD masih menang. (Harga per terabyte). Narasi: SSD jauh lebih cepat, tetapi lebih mahal per terabyte di kapasitas besar. Untuk arsip video dan cadangan raksasa, HDD tetap ekonomis. Pasar membagi peran: SSD u...",
+   "expectedFile": "footage/ssd-vs-hdd-putar/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH KUAT DIJATUHKAN — Guncangan bukan masalah.",
+   "description": "Footage bab: Guncangan bukan masalah. (Tanpa piringan rapuh). Narasi: Laptop dengan HDD rusak parah saat terjatuh di piringannya. SSD yang tanpa gerak jauh lebih tahan terhadap guncangan dan getaran. Senangnya bekerja dari pangkua...",
+   "expectedFile": "footage/ssd-vs-hdd-putar/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu senyap dan kilat, satu murah dan lapang.",
+   "description": "Footage penutup jawaban: SSD mengandalkan chip tanpa gerak; HDD mengandalkan piringan ekonomis. Komputer modern sering memakai keduanya, masing-masing pada tugas ter...",
+   "expectedFile": "footage/ssd-vs-hdd-putar/vonis.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — NVMe memper lebar jurang.",
+   "description": "Footage sesudahnya: Antarmuka NVMe modern melipatgandakan lagi keunggulan SSD atas HDD. Piringan berputar kini adalah teknologi warisan yang terhormat....",
+   "expectedFile": "footage/ssd-vs-hdd-putar/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ssd-vs-hdd-putar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

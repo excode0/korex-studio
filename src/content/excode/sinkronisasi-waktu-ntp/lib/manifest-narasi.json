@@ -1,0 +1,274 @@
+{
+ "slug": "sinkronisasi-waktu-ntp",
+ "title": "Sinkronisasi Waktu NTP — Semua Jam Menyerah pada Satu Jam Atom",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3273,
+ "totalSeconds": 109.1,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "RFC 5900",
+   "headline": "Jam di semua perangkat sama.",
+   "lines": [
+    "Jam di semua perangkat sama. NTP menyelaraskan miliaran jam perangkat ke rujukan jam atom yang tak pernah meleset jauh."
+   ],
+   "audioSec": 8.39,
+   "startFrame": 0,
+   "durationFrames": 252,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Jam di semua perangkat sama. NTP menyelaraskan miliaran jam perangkat"
+    },
+    {
+     "index": 1,
+     "text": "ke rujukan jam atom yang tak pernah meleset jauh."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · JAM Ponsel BOHONG PELAN",
+   "day": 0,
+   "dateLabel": "Drift alami",
+   "headline": "Kristal meleset tiap hari.",
+   "lines": [
+    "Jam kuarsa di ponsel dan server meleset detik hingga menit seiring waktu karena presisi kristalnya terbatas.",
+    "Tanpa koreksi, log dan transaksi dari perangkat berbeda akan tercatat pada waktu yang saling bertentangan.",
+    "NTP lahir untuk membuat semua perangkat sepakat soal sekarang yang sama."
+   ],
+   "audioSec": 18.148,
+   "startFrame": 252,
+   "durationFrames": 544,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Jam kuarsa di ponsel dan server meleset"
+    },
+    {
+     "index": 1,
+     "text": "detik hingga menit seiring waktu karena presisi kristalnya terbatas."
+    },
+    {
+     "index": 2,
+     "text": "Tanpa koreksi, log dan transaksi dari perangkat"
+    },
+    {
+     "index": 3,
+     "text": "berbeda akan tercatat pada waktu yang saling bertentangan."
+    },
+    {
+     "index": 4,
+     "text": "NTP lahir untuk membuat semua perangkat sepakat soal sekarang yang sama."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · BERTINGKAT DARI ATOM",
+   "day": 30,
+   "dateLabel": "Strata waktu",
+   "headline": "Rantai kepercayaan.",
+   "lines": [
+    "Jam atom adalah sumber strata 1 yang menjadi induk rujukan waktu jaringan.",
+    "Server strata 2 menyelaraskan diri kepadanya, lalu strata 3 menyelaraskan ke strata 2.",
+    "Rantai berjenjang ini menyebar ke miliaran perangkat tanpa membebani jam atomnya."
+   ],
+   "audioSec": 16.782,
+   "startFrame": 796,
+   "durationFrames": 503,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Jam atom adalah sumber strata 1"
+    },
+    {
+     "index": 1,
+     "text": "yang menjadi induk rujukan waktu jaringan."
+    },
+    {
+     "index": 2,
+     "text": "Server strata 2 menyelaraskan diri kepadanya,"
+    },
+    {
+     "index": 3,
+     "text": "lalu strata 3 menyelaraskan ke strata 2."
+    },
+    {
+     "index": 4,
+     "text": "Rantai berjenjang ini menyebar ke miliaran perangkat tanpa membebani jam atomnya."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · MENGUKUR BOLAK-BALIK",
+   "day": 60,
+   "dateLabel": "Offset paket",
+   "headline": "Perjalanan pulang-pergi.",
+   "lines": [
+    "NTP mengirim paket bertanda waktu dan mencatat waktu kirim, tiba, balas, dan kembali.",
+    "Dari empat cap waktu itu protokol mengestimasi offset jam lokal dan keterlambatan jaringan.",
+    "Koreksi diterapkan bertahap agar jam tidak melompat kasar di tengah sistem berjalan."
+   ],
+   "audioSec": 19.342,
+   "startFrame": 1299,
+   "durationFrames": 580,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "NTP mengirim paket bertanda waktu dan mencatat"
+    },
+    {
+     "index": 1,
+     "text": "waktu kirim, tiba, balas, dan kembali."
+    },
+    {
+     "index": 2,
+     "text": "Dari empat cap waktu itu protokol"
+    },
+    {
+     "index": 3,
+     "text": "mengestimasi offset jam lokal dan keterlambatan jaringan."
+    },
+    {
+     "index": 4,
+     "text": "Koreksi diterapkan bertahap agar jam tidak melompat kasar di tengah sistem berjalan."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · TANPA DIA, SEMUA KACAU",
+   "day": 90,
+   "dateLabel": "Taruhan global",
+   "headline": "Sertifikat sampai log.",
+   "lines": [
+    "Sertifikat TLS memeriksa tanggal berlaku sehingga jam meleset bisa menolak koneksi yang sah.",
+    "Log server dari banyak negara hanya bisa diurutkan bermakna bila jamnya sepakat.",
+    "NTP adalah infrastruktur diam-diam yang menopang hampir semua sistem digital modern."
+   ],
+   "audioSec": 16.632,
+   "startFrame": 1879,
+   "durationFrames": 499,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Sertifikat TLS memeriksa tanggal berlaku sehingga jam"
+    },
+    {
+     "index": 1,
+     "text": "meleset bisa menolak koneksi yang sah."
+    },
+    {
+     "index": 2,
+     "text": "Log server dari banyak negara hanya bisa diurutkan bermakna bila jamnya sepakat."
+    },
+    {
+     "index": 3,
+     "text": "NTP adalah infrastruktur diam-diam yang menopang hampir semua sistem digital modern."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Protokol NTP",
+   "headline": "Internet sepakat soal sekarang.",
+   "lines": [
+    "Rantai strata membawa waktu jam atom ke setiap perangkat.",
+    "Koreksi bertahap menjaga jam tetap jujur tanpa lompatan."
+   ],
+   "audioSec": 8.278,
+   "startFrame": 2378,
+   "durationFrames": 248,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Rantai strata membawa waktu jam atom ke setiap perangkat."
+    },
+    {
+     "index": 1,
+     "text": "Koreksi bertahap menjaga jam tetap jujur tanpa lompatan."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Internet",
+   "headline": "Waktu adalah layanan publik tak terlihat.",
+   "lines": [
+    "Setiap koneksi aman dan log yang rapi berutang pada NTP.",
+    "Jam yang diam-diam diluruskan adalah fondasi kepercayaan digital."
+   ],
+   "audioSec": 8.352,
+   "startFrame": 2626,
+   "durationFrames": 251,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap koneksi aman dan log yang rapi berutang pada NTP."
+    },
+    {
+     "index": 1,
+     "text": "Jam yang diam-diam diluruskan adalah fondasi kepercayaan digital."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Network Time Protocol.",
+    "IETF — RFC 5900 — NTPv4.",
+    "NTP Pool Project — NTP servers — pool.ntp.org.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2877,
+   "durationFrames": 396,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Network Time Protocol."
+    },
+    {
+     "index": 2,
+     "text": "IETF — RFC 5900 — NTPv4."
+    },
+    {
+     "index": 3,
+     "text": "NTP Pool Project — NTP servers — pool.ntp.org."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

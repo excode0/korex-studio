@@ -1,0 +1,242 @@
+{
+ "slug": "jam-pintar-deteksi-jantung",
+ "title": "Jam Pintar Deteksi Jantung — Fotoplethysmography di Pergelangan",
+ "subtitle": "LED hijau dan fotodioda jam pintar mengukur denyut dari pantulan cahaya darah di pergelanganmu setiap detik",
+ "subGenre": "sensor-kesehatan",
+ "channel": "excode",
+ "region": "Wearable",
+ "yearLabel": "PPG konsumer",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan PPG umum konsumer; akurasi jam pintar bervariasi dan bukan alat diagnosis medis pengganti profesional.",
+ "contentWarning": "Pembahasan sensor wearable umum; data kesehatan jam pintar bukan diagnosis medis dan harus dikonsultasikan ke profesional bila mengkhawatirkan.",
+ "hook": "Lampu hijau membaca denyutmu. Jam pintar menyinari pergelanganmu dan mengukur pantulan darah dari denyut jantungmu.",
+ "summary": "Jam pintar mengukur denyut jantung dengan fotopletismografi (PPG): deretan LED hijau menyinari kulit pergelangan dan fotodioda membaca cahaya yang dipantulkan dari darah yang mengalir di bawahnya. Setiap denyut meningkatkan volume darah dan mengubah jumlah cahaya yang kembali ke sensor sesuai iramanya. Algoritma menyaring gerakan dan noise dari sinyal itu sepanjang hari untuk menghitung denyut, variabilitas, dan pola tidur pengguna, sementara versi jam tertentu juga merekam elektrokardiogram dari elektroda di bodinya.",
+ "cast": [
+  {
+   "label": "LED hijau PPG",
+   "caption": "Deretan lampu hijau jam pintar yang menyinari pergelangan untuk membaca aliran darah denyutnya.",
+   "role": "SINAR HIJAU",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Photoplethysmography",
+   "wikiTitle": "Photoplethysmography",
+   "imageUrl": "/assets/photos/jam-pintar-deteksi-jantung/led-hijau-ppg.png",
+   "pageTitle": "File:PPG.PNG",
+   "credit": "User:Spl4",
+   "license": "Public domain"
+  },
+  {
+   "label": "Fotodioda penerima",
+   "caption": "Sensor penerima pantulan cahaya darah yang mengubahnya menjadi sinyal denyut jantung.",
+   "role": "BACA PANTULAN",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Photoplethysmography",
+   "wikiTitle": "Photoplethysmography",
+   "imageUrl": "/assets/photos/jam-pintar-deteksi-jantung/fotodioda-penerima.jpg",
+   "pageTitle": "File:PPG.PNG",
+   "credit": "www.medit.hia.rwth-aachen.de",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Pergelangan pengguna",
+   "caption": "Tempat jam pintar mengukur denyut berdasar pantulan cahaya pada pembuluh di bawah kulitnya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wrist",
+   "wikiTitle": "Wrist",
+   "imageUrl": "/assets/photos/jam-pintar-deteksi-jantung/pergelangan-pengguna.png",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Sinyal PPG denyut",
+   "caption": "Gelombang pantulan cahaya yang diolah algoritma menjadi angka detak per menit pengguna.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pulse_waveform",
+   "wikiTitle": "Pulse waveform",
+   "imageUrl": "/assets/photos/jam-pintar-deteksi-jantung/sinyal-ppg-denyut.png",
+   "credit": "www.nature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · CAHAYA HIJAU MENEMBUS KULIT",
+   "day": 0,
+   "dateLabel": "LED di pergelangan",
+   "headline": "Darah menyerap hijau.",
+   "lines": [
+    "Jam pintar menyalakan deretan LED hijau mungil yang menembus kulit pergelangan pengguna.",
+    "Hemoglobin darah menyerap cahaya hijau jauh lebih kuat daripada jaringan di sekitarnya.",
+    "Penyerapan selektif itulah kunci sensor denyut berbasis cahaya ini bekerja."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LED HIJAU",
+    "SERAP KULIT"
+   ]
+  },
+  {
+   "chapter": "BAB · DARAH BERDENYUT MEMANTULKAN",
+   "day": 30,
+   "dateLabel": "Fotodioda membaca",
+   "headline": "Irama jadi angka.",
+   "lines": [
+    "Setiap denyut jantung mendorong gelombang darah yang mengubah volume di bawah kulit pergelangan.",
+    "Perubahan volume itu mengubah jumlah cahaya hijau yang dipantulkan kembali ke fotodioda.",
+    "Algoritma mengubah gelombang pantulan itu menjadi angka detak per menit pengguna."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "VOLUME BERUBAH",
+    "PANTUL BERUBAH"
+   ]
+  },
+  {
+   "chapter": "BAB · GERAKAN MENJADI NOISE",
+   "day": 60,
+   "dateLabel": "Saringan algoritma",
+   "headline": "Berlari vs beristirahat.",
+   "lines": [
+    "Gerakan pergelangan saat berlari menciptakan noise besar yang mengganggu pembacaan pantulan cahaya itu.",
+    "Algoritma modern memakai akselerometer untuk menyaring noise gerakan dari sinyal denyut murni.",
+    "Penyaringan itulah yang membuat angka jam tetap masuk akal selama berolahraga berat."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NOISE GERAKAN",
+    "DISARING AKSELEROMETER"
+   ]
+  },
+  {
+   "chapter": "BAB · SEPANJANG HARI TERUS MEMANTAU",
+   "day": 90,
+   "dateLabel": "Tidur dan aktivitas",
+   "headline": "Pola terbentuk total.",
+   "lines": [
+    "Jam pintar mengukur denyut terus-menerus sepanjang hari dan malam dari pergelangan pengguna.",
+    "Data itu membentuk pola tidur, istirahat, dan aktivitas yang dibaca algoritma kesehatan pengguna.",
+    "Satu sensor cahaya di pergelangan menjadi stasiun pemantau kesehatan harian modern."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TERUS-MENERUS",
+    "SEPANJANG HARI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Cahaya hijau membaca darahmu.",
+  "lines": [
+   "LED dan fotodioda mengubah pantulan denyut menjadi angka per menit.",
+   "Algoritma menyaring noise gerakan dari sinyal murninya."
+  ],
+  "art": "archive",
+  "dateLabel": "Sensor wearable",
+  "highlight": [
+   "PPG"
+  ]
+ },
+ "aftermath": {
+  "headline": "Pergelangan menjadi rumah sakit mini.",
+  "lines": [
+   "Jam pintar memantau denyutmu dari subuh hingga tidur setiap hari.",
+   "Pantulan cahaya hijau adalah stetoskop abad ini di pergelangan."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi kesehatan",
+  "highlight": [
+   "DENYUT"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Photoplethysmography",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Photoplethysmography",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Heart rate monitoring smartwatch",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Heart_rate_monitor",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Wearable PPG research — PubMed",
+   "publisher": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "kind": "jurnal"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · CAHAYA HIJAU MENEMBUS KULIT",
+   "day": 0,
+   "dateLabel": "LED di pergelangan",
+   "headline": "Darah menyerap hijau.",
+   "lines": [
+    "Jam pintar menyalakan deretan LED hijau mungil yang menembus kulit pergelangan pengguna.",
+    "Hemoglobin darah menyerap cahaya hijau jauh lebih kuat daripada jaringan di sekitarnya.",
+    "Penyerapan selektif itulah kunci sensor denyut berbasis cahaya ini bekerja."
+   ],
+   "art": "archive",
+   "highlight": [
+    "LED HIJAU",
+    "SERAP KULIT"
+   ]
+  },
+  {
+   "chapter": "BAB · DARAH BERDENYUT MEMANTULKAN",
+   "day": 30,
+   "dateLabel": "Fotodioda membaca",
+   "headline": "Irama jadi angka.",
+   "lines": [
+    "Setiap denyut jantung mendorong gelombang darah yang mengubah volume di bawah kulit pergelangan.",
+    "Perubahan volume itu mengubah jumlah cahaya hijau yang dipantulkan kembali ke fotodioda.",
+    "Algoritma mengubah gelombang pantulan itu menjadi angka detak per menit pengguna."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "VOLUME BERUBAH",
+    "PANTUL BERUBAH"
+   ]
+  },
+  {
+   "chapter": "BAB · GERAKAN MENJADI NOISE",
+   "day": 60,
+   "dateLabel": "Saringan algoritma",
+   "headline": "Berlari vs beristirahat.",
+   "lines": [
+    "Gerakan pergelangan saat berlari menciptakan noise besar yang mengganggu pembacaan pantulan cahaya itu.",
+    "Algoritma modern memakai akselerometer untuk menyaring noise gerakan dari sinyal denyut murni.",
+    "Penyaringan itulah yang membuat angka jam tetap masuk akal selama berolahraga berat."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NOISE GERAKAN",
+    "DISARING AKSELEROMETER"
+   ]
+  },
+  {
+   "chapter": "BAB · SEPANJANG HARI TERUS MEMANTAU",
+   "day": 90,
+   "dateLabel": "Tidur dan aktivitas",
+   "headline": "Pola terbentuk total.",
+   "lines": [
+    "Jam pintar mengukur denyut terus-menerus sepanjang hari dan malam dari pergelangan pengguna.",
+    "Data itu membentuk pola tidur, istirahat, dan aktivitas yang dibaca algoritma kesehatan pengguna.",
+    "Satu sensor cahaya di pergelangan menjadi stasiun pemantau kesehatan harian modern."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TERUS-MENERUS",
+    "SEPANJANG HARI"
+   ]
+  }
+ ]
+}

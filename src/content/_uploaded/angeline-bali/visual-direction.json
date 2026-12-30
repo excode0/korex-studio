@@ -1,0 +1,308 @@
+{
+  "slug": "angeline-bali",
+  "version": "direction-2.0-dossier",
+  "note": "Storyboard per scene (PROMP Part 6.3). Implementasi aktif ada di component/scenes.tsx + component/primitives.tsx. Semua sound.* adalah INTENSI desain; pipeline audio AKTIF (lihat field audio di media.manifest.json).",
+  "visualSystem": {
+    "name": "dossier",
+    "palette": "ink #091015, panel #111B21, paper #EAE2D2, ivory #F4F0E8, slate #8C99A2, gold #D6AE55, crimson #C94351, coral #E06453",
+    "fonts": [
+      "DM Serif Display",
+      "Manrope",
+      "Inter",
+      "IBM Plex Mono"
+    ],
+    "principles": [
+      "Tidak ada ilustrasi kartun atau rekonstruksi peristiwa; foto konteks berlisensi, kartu dokumen, dan timeline menjadi bahan utama.",
+      "Semua foto memakai label konteks kawasan, kredit, dan lisensi di layar; foto Sanur tidak pernah disebut sebagai rumah atau lokasi kejadian.",
+      "Dokumen putusan/akta/autopsi adalah visualisasi ringkasan, bukan salinan resmi; label tersebut tampil di kartu.",
+      "Klaim hukum diberi status eksplisit: dakwaan JPU, allegasi tersangka, atau fakta putusan.",
+      "Tidak memakai gradient; kedalaman memakai scrim solid, box-shadow, garis tipis, dan grid halus.",
+      "Tidak menampilkan foto korban, terpidana, jenazah, atau adegan kekerasan; detail seksual tidak dipakai."
+    ],
+    "transition": "prolog: fade-from-black; bab-1 sampai sesudahnya: dip-to-black; sesudahnya keluar fade-to-black lewat renderer; sumber memakai transisi spec yang sudah ada.",
+    "audio": "VO Speechify (senja) + backsound + SFX terintegrasi di src/remotion/scenes.tsx via src/lib/audio.ts; timing dari audio asli (scripts/sync-vo-timing.mjs)."
+  },
+  "scenes": [
+    {
+      "id": "prolog",
+      "act": "PROLOG",
+      "primaryAsset": "sanur-sunset.jpg - foto konteks Pantai Sanur (HK Woo, CC BY 3.0, dipotong)",
+      "supportingAssets": [
+        "Tiga kalimat hook",
+        "Garis waktu 19 Mei 2007 - 16 Mei 2015 - 6 Desember 2024"
+      ],
+      "assetClassification": "REAL_PHOTO + TYPOGRAPHY",
+      "purpose": "Membuka dengan kontras inti: laporan hilang, tubuh ditemukan di rumah sendiri, lalu vonis seumur hidup.",
+      "composition": "fullbleed-doc",
+      "camera": "slow push pada foto",
+      "motion": "foto masuk, tiga kalimat hook muncul bertahap, garis waktu muncul di akhir",
+      "transition": {
+        "in": "fade-from-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Serif 56 untuk kalimat pertama; Inter 31 untuk kalimat kedua; serif 42 emas untuk kalimat ketiga",
+      "sound": {
+        "musicMood": "dossier-low-tension",
+        "ambience": "Sanur evening, distant surf",
+        "sfx": [
+          "soft impact"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-COURT-01",
+        "SRC-COURT-02",
+        "SRC-NEWS-02",
+        "SRC-NEWS-10"
+      ],
+      "currentImplementation": "component/scenes.tsx - PrologScene"
+    },
+    {
+      "id": "bab-1",
+      "act": "ACT 01 - ASAL",
+      "primaryAsset": "PaperCard visualisasi akta pengangkatan anak 24 Mei 2007 (bukan salinan dokumen)",
+      "supportingAssets": [
+        "denpasar-bajra-sandhi.jpg - konteks kota Denpasar (trezy humanoiz, CC BY 2.0)",
+        "Stempel TANPA PENETAPAN PENGADILAN",
+        "Catatan sekolah: kelas dua SDN 12 Sanur"
+      ],
+      "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + REAL_PHOTO (konteks)",
+      "purpose": "Menunjukkan bahwa pengangkatan Engeline dimulai dari akta notaris tanpa penetapan pengadilan, lalu KPAI menyebut adopsi tidak sah.",
+      "composition": "mixed-media",
+      "camera": "static",
+      "motion": "kartu akta masuk; baris pihak, notaris, dasar muncul; stempel menghantam; foto Bajra Sandhi masuk di bawah",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Kertas terang, tinta gelap; label mono merah; nama notaris dan pihak tebal; stempel merah miring",
+      "sound": {
+        "musicMood": "formal",
+        "ambience": "notary office, paper",
+        "sfx": [
+          "paper slide",
+          "stamp hit"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-NEWS-01",
+        "SRC-NEWS-02",
+        "SRC-NEWS-04",
+        "SRC-NEWS-15",
+        "SRC-NEWS-16"
+      ],
+      "replacementRequirement": "Jangan memakai salinan akta asli atau foto anak tanpa hak; kartu tetap visualisasi berlabel. Foto Bajra Sandhi tetap konteks kota, bukan kantor notaris.",
+      "currentImplementation": "component/scenes.tsx - AktScene"
+    },
+    {
+      "id": "bab-2",
+      "act": "ACT 01 - LAPORAN",
+      "primaryAsset": "sanur-beach-sunrise.jpg - konteks kawasan Sanur (Sententiosus, CC BY-SA 4.0)",
+      "supportingAssets": [
+        "Panel kutipan laporan Ketut Sutapa 16 Mei 2015 pukul 19.30 WITA",
+        "Baris saran melapor ke Polsek Denpasar Timur"
+      ],
+      "assetClassification": "REAL_PHOTO (konteks) + TYPOGRAPHY",
+      "purpose": "Menyampaikan laporan hilang sebagai kesaksian pada waktu dan tempat yang dicatat, bukan sebagai kronologi yang sudah tuntas.",
+      "composition": "cinematic-wide",
+      "camera": "pan pelan pada foto",
+      "motion": "foto masuk; panel kutipan naik saat laporan disebut; baris saran Polsek muncul setelahnya",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Serif 46 untuk kutipan; mono untuk label dan waktu; Inter 27 untuk saran pelaporan",
+      "sound": {
+        "musicMood": "uneasy-calm",
+        "ambience": "Sanur street, distant surf",
+        "sfx": [
+          "low pulse"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-NEWS-02",
+        "SRC-NEWS-03",
+        "SRC-NEWS-05",
+        "SRC-NEWS-17",
+        "SRC-NEWS-18"
+      ],
+      "replacementRequirement": "Tidak ada foto rumah atau lokasi kejadian; foto Sanur tetap berlabel konteks kawasan.",
+      "currentImplementation": "component/scenes.tsx - HilangScene"
+    },
+    {
+      "id": "bab-3",
+      "act": "ACT 02 - PENEMUAN",
+      "primaryAsset": "PaperCard visualisasi temuan dan autopsi 10 Juni 2015",
+      "supportingAssets": [
+        "Tiga kolom ringkas: hari ke-25, lokasi dekat kandang ayam, sebab kekerasan tumpul",
+        "Stempel AGUS TAY - TERSANGKA"
+      ],
+      "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+      "purpose": "Menyampaikan penemuan 25 hari setelah laporan dan hasil autopsi tanpa gambar jenazah atau detail luka.",
+      "composition": "archival-sequence",
+      "camera": "static",
+      "motion": "kartu masuk; baris hari, lokasi, autopsi muncul; stempel tersangka menghantam; strip tiga kolom naik",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Kertas terang; angka dan label mono; isi sans; stempel merah",
+      "sound": {
+        "musicMood": "solemn",
+        "ambience": "quiet room",
+        "sfx": [
+          "stamp hit",
+          "low thud"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-COURT-01",
+        "SRC-COURT-02",
+        "SRC-NEWS-03",
+        "SRC-NEWS-07"
+      ],
+      "replacementRequirement": "Jangan memakai foto jenazah, lokasi, atau dokumen forensik asli tanpa izin; tidak ada detail luka di luar ringkasan sebab kematian.",
+      "currentImplementation": "component/scenes.tsx - TemuanScene"
+    },
+    {
+      "id": "bab-4",
+      "act": "ACT 03 - VERSI",
+      "primaryAsset": "Timeline vertikal penyidikan 10-28 Juni 2015",
+      "supportingAssets": [
+        "Empat TimelineNode: Agus tersangka, Margriet ditahan, Agus menarik pengakuan, Margriet tersangka pembunuhan",
+        "Stempel ALLEGASI - BUKAN FAKTA PUTUSAN"
+      ],
+      "assetClassification": "DATA_VISUALIZATION + TYPOGRAPHY",
+      "purpose": "Memisahkan perubahan keterangan Agus sebagai allegasi tersangka dari fakta putusan, sekaligus menunjukkan konsekuensi proses hukum bagi Margriet.",
+      "composition": "typography",
+      "camera": "static",
+      "motion": "simpul waktu muncul sesuai urutan; simpul 17 Juni menyala coral; stempel allegasi turun di bawah",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Tanggal mono; judul sans; detail mono slate; simpul aktif emas/coral",
+      "sound": {
+        "musicMood": "tense-shifting",
+        "ambience": "interrogation corridor",
+        "sfx": [
+          "tick",
+          "stamp hit"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-NEWS-06",
+        "SRC-NEWS-07",
+        "SRC-NEWS-08",
+        "SRC-NEWS-09",
+        "SRC-NEWS-14"
+      ],
+      "replacementRequirement": "Tidak ada foto tersangka atau rekaman pemeriksaan; semua versi yang belum diuji ditandai allegasi.",
+      "currentImplementation": "component/scenes.tsx - BalikScene"
+    },
+    {
+      "id": "bab-5",
+      "act": "ACT 04 - PERSIDANGAN",
+      "primaryAsset": "PaperCard ringkasan dakwaan dan tuntutan sidang pertama 22 Oktober 2015",
+      "supportingAssets": [
+        "Bagian Margriet: empat pasal dakwaan dan tanggapan membantah",
+        "Bagian Agus: dakwaan awal, tuntutan JPU 12 tahun, catatan vonis 10 tahun"
+      ],
+      "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi)",
+      "purpose": "Menunjukkan dua meja dakwaan dan membedakan dakwaan/tuntutan JPU dari amar majelis yang menyusul.",
+      "composition": "archival-sequence",
+      "camera": "static",
+      "motion": "kartu masuk; bagian Margriet lalu Agus muncul; label tuntutan 12 tahun mengunci; catatan vonis 10 tahun masuk terakhir",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Kertas terang; nama dan pasal mono; isi sans; label hitam untuk tuntutan",
+      "sound": {
+        "musicMood": "procedural-tense",
+        "ambience": "courtroom murmur",
+        "sfx": [
+          "paper slide",
+          "gavel tap"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-COURT-01",
+        "SRC-COURT-03",
+        "SRC-COURT-04",
+        "SRC-NEWS-19"
+      ],
+      "replacementRequirement": "Tidak memakai foto ruang sidang, terdakwa, atau dokumen asli tanpa hak; kartu adalah ringkasan berlabel.",
+      "currentImplementation": "component/scenes.tsx - SidangScene"
+    },
+    {
+      "id": "vonis",
+      "act": "ACT 05 - VONIS",
+      "primaryAsset": "PaperCard amar putusan PN Denpasar 29 Februari 2016",
+      "supportingAssets": [
+        "Stempel INKRAH",
+        "Dua baris vonis: seumur hidup dan 10 tahun",
+        "Strip tiga jenjang PN - PT - MA"
+      ],
+      "assetClassification": "ARCHIVAL_DOCUMENT (visualisasi) + DATA_VISUALIZATION",
+      "purpose": "Menyampaikan amar, kualifikasi, dan jalur banding-kasasi secara ringkas dan final.",
+      "composition": "archival-sequence",
+      "camera": "static",
+      "motion": "kartu masuk; stempel inkrah turun; baris vonis muncul; strip pengadilan naik",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "dip-to-black"
+      },
+      "typography": "Kertas terang; nama mono; vonis serif besar; strip gelap dengan angka sans",
+      "sound": {
+        "musicMood": "final-heavy",
+        "ambience": "courtroom hush",
+        "sfx": [
+          "stamp hit",
+          "low impact"
+        ]
+      },
+      "sourceRefs": [
+        "SRC-COURT-01",
+        "SRC-COURT-02",
+        "SRC-COURT-04",
+        "SRC-NEWS-13"
+      ],
+      "replacementRequirement": "Tidak memakai foto terpidana atau salinan putusan asli; tetap kartu ringkasan. Tanggal PT dan MA harus mengikuti dokumen/docket.",
+      "currentImplementation": "component/scenes.tsx - VonisScene"
+    },
+    {
+      "id": "sesudahnya",
+      "act": "ACT 06 - SESUDAHNYA",
+      "primaryAsset": "sanur-sunset.jpg - foto konteks Pantai Sanur (HK Woo, CC BY 3.0, dipotong)",
+      "supportingAssets": [
+        "Blok kematian Margriet 6 Desember 2024",
+        "Nama Engeline Margriet Megawe, 19 Mei 2007 - 16 Mei 2015",
+        "Kalimat tujuh tahun, tiga hari sebelum ulang tahunnya"
+      ],
+      "assetClassification": "REAL_PHOTO (konteks) + TYPOGRAPHY",
+      "purpose": "Menutup dengan kematian Margriet dan nama Engeline yang tetap tinggal, tanpa sensasionalisme.",
+      "composition": "fullbleed-doc",
+      "camera": "slow push pada foto",
+      "motion": "foto masuk pelan; judul dan blok kematian muncul; nama, tanggal, kalimat penutup naik berurutan",
+      "transition": {
+        "in": "dip-to-black",
+        "out": "fade-to-black"
+      },
+      "typography": "Serif 70 untuk judul; serif 44 untuk kematian Margriet; serif 52 untuk nama Engeline; mono emas untuk tanggal",
+      "sound": {
+        "musicMood": "solemn-tribute",
+        "ambience": "Sanur dusk, waves",
+        "sfx": []
+      },
+      "sourceRefs": [
+        "SRC-COURT-01",
+        "SRC-COURT-02",
+        "SRC-NEWS-10",
+        "SRC-NEWS-11",
+        "SRC-NEWS-15"
+      ],
+      "replacementRequirement": "Jangan memakai foto Engeline, Margriet, atau suasana pemakaman tanpa hak; foto Sanur tetap konteks kawasan dan bukan tempat kejadian.",
+      "currentImplementation": "component/scenes.tsx - SesudahScene"
+    }
+  ]
+}

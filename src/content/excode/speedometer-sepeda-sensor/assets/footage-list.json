@@ -1,0 +1,223 @@
+{
+ "slug": "speedometer-sepeda-sensor",
+ "channel": "excode",
+ "title": "Speedometer Sepeda Sensor Reed — Magnet yang Menghitung Putaran",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Magnetmu dihitung putarannya. Sensor reed speedometer sepeda menghitung lewat magnet jarimu menjadi kecepatan dan jarak kayuhanmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MAGNET MELINTAS GARPU — Kontak reed menutup.",
+   "dateLabel": "Satu putaran satu pulsa",
+   "brief": "Magnet kecil yang dibaut pada jari-jari roda depan sepeda melintasi sensor reed yang dipasang pada garpu depan sepedanya. Setiap lintasan magnet itu menutup kontak listrik reed switch sesaat mengirimkan satu denyut pulsa ke komputer speedom",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPUTER MENGHITUNG FREKUENSI — Waktu antar pulsa diukur.",
+   "dateLabel": "Denyut jadi kecepatan",
+   "brief": "Komputer speedometer di setang menghitung berapa denyut pulsa reed yang diterimanya dalam satu satuan waktu tertentu. Frekuensi denyut yang tinggi berarti roda berputar cepat dan kecepatan sepeda penggunanya pun tinggi pada saat itu juga. P",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · JUMLAH PULSA JADI JARAK — Jarak tempuh terkumpul.",
+   "dateLabel": "Keliling roda dikali putaran",
+   "brief": "Komputer speedometer menjumlahkan seluruh denyut pulsa putaran roda sepanjang perjalanan dan mengalikannya dengan keliling roda yang dikalibrasi penggunanya. Hasil perkalian itulah jarak tempuh kayuhan sepeda yang ditampilkan komputer speed",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BATERAI KECIL TAHUNAN — Hidup bertahun-tahun.",
+   "dateLabel": "Hemat daya pulsa",
+   "brief": "Sensor reed dan komputer speedometer sepeda mengonsumsi daya sangat kecil sehingga baterai koinnya bertahan bertahun-tahun lamanya. Setiap pulsa magnet yang lewat hanya sesaat mengonsumsi daya yang nyaris tidak terasa oleh baterai mungilnya",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu magnet, satu denyut, satu kecepatan.",
+   "dateLabel": "Sensor sepeda",
+   "brief": "Magnet jari roda sepeda melintasi sensor reed garpu depan setiap putaran mengirimkan denyut pulsa yang dihitung komputer speedometer setang menjadi kecepatan dan jarak kayuhan penggunanya. Kalibrasi keliling roda yang benar menentukan akura",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Putaran rodamu menjadi angka di setang.",
+   "dateLabel": "Setang sepeda",
+   "brief": "Speedometer sepeda adalah penghitung denyut magnetik yang mengubah setiap putaran rodamu menjadi kecepatan dan kilometer kayuhan yang ditampilkan layarnya. Sensor reed mungil di garpu depanmu adalah jantung penghitung seluruh perjalanan ber",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sensor reed speedometer sepeda",
+   "caption": "Sakelar magnetik sensitif pada garpu depan yang menutup sesaat setiap kali magnet jari-jari roda melintasinya berputar.",
+   "role": "PULSA PUTARAN",
+   "wikiTitle": "Reed switch",
+   "sourceUrl": "https://docs.sunfounder.com/projects/raphael-kit/en/latest/python/2.2.4_reed_switch_python.html",
+   "imageUrl": "https://docs.sunfounder.com/projects/raphael-kit/en/latest/_images/2.2.4reed_switch.JPG",
+   "pageTitle": "2.2.4 Reed Switch Module - SunFounder Ulimate Raphael Kit for Raspberry Pi documentation",
+   "credit": "docs.sunfounder.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sensor-reed-speedometer-sepeda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sensor-reed-speedometer-sepeda.jpg",
+   "searchQuery": "Reed switch wheel"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Magnet jari roda sepeda",
+   "caption": "Magnet kecil terpasang jari-jari roda depan yang melintasi sensor reed garpu setiap satu putaran penuh rodanya.",
+   "role": "TANDA PUTARAN",
+   "wikiTitle": "Wheel magnet",
+   "sourceUrl": "https://www.ebay.ca/itm/254268641365",
+   "imageUrl": "https://i.ebayimg.com/images/g/7YYAAOSwn2xdCc4x/s-l500.jpg",
+   "pageTitle": "1*Wheel Spoke Computer Magnet Speed Sensor For Sigma,Garmin,Planet,Bike Easy Use eBay",
+   "credit": "www.ebay.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/magnet-jari-roda-sepeda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/magnet-jari-roda-sepeda.jpg",
+   "searchQuery": "bicycle wheel magnet speed sensor"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Setang sepeda pengendara",
+   "caption": "Komputer speedometer kecil di setang yang menerima pulsa sensor reed setiap putaran roda sepedanya berputar.",
+   "role": null,
+   "wikiTitle": "Bicycle computers",
+   "sourceUrl": "https://bikecyclingreviews.com/best-bike-computers/",
+   "imageUrl": "https://bikecyclingreviews.com/wp-content/uploads/2021/04/7dc41bfe9cd9709a9f67b6257bb19958_original.jpg",
+   "pageTitle": "Best Bike Computers in 2023 - Bikecycling Reviews",
+   "credit": "bikecyclingreviews.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/setang-sepeda-pengendara",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/setang-sepeda-pengendara.jpg",
+   "searchQuery": "Bicycle computers"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kalibrasi lingkar roda sepeda",
+   "caption": "Pengaturan keliling roda dalam milimeter pada speedometer yang menentukan akurasi kecepatan dan jarak kayuhannya.",
+   "role": null,
+   "wikiTitle": "Wheel circumference calibration",
+   "sourceUrl": "https://www.wheel-size.com/articles/wheel-size-modifications-circumference-revs-per-mile-and-speedometer-accuracy/",
+   "imageUrl": "https://cdn.wheel-size.com/filer_public/aa/3a/aa3a5dd1-fa48-4d78-8b85-6a7d085ad9f4/circumference.jpg",
+   "pageTitle": "Wheel Size Modifications: Circumference, Revs & Speed - Wheel-Size",
+   "credit": "www.wheel-size.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kalibrasi-lingkar-roda-sepeda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kalibrasi-lingkar-roda-sepeda.jpg",
+   "searchQuery": "Wheel circumference calibration wheel"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

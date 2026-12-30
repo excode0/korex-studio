@@ -1,0 +1,220 @@
+{
+ "slug": "cara-kerja-antivirus-modern",
+ "channel": "excode",
+ "title": "Cara Kerja Antivirus — Mencari Koloni di Antara Jutaan File",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Jutaan file diperiksa diam-diam. Antivirus modern tidak hanya mencocokkan sidik malware lama — ia membaca perilaku program asing secara real-time.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SIDIK YANG DIKENAL — Katalog penjahat lama.",
+   "dateLabel": "Signature matching",
+   "brief": "Lapisan pertama antivirus mencocokkan sidik digital file dengan basis data malware yang dikenal. File yang sidiknya cocok langsung ditandai dan dikarantina. Cara ini cepat dan akurat untuk ancaman yang sudah terpetakan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MENILAI BENTUK FILE — Dugaan dari struktur.",
+   "dateLabel": "Analisis heuristik",
+   "brief": "File asing diurai strukturnya untuk mencari ciri yang lazim pada malware baru. Skor kecurigaan menentukan pemeriksaan lanjutan atau isolasinya. Heuristik menangkap kerabat yang belum punya nama di katalog.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENGINTAI PERILAKU — Aksi lebih penting dari nama.",
+   "dateLabel": "Pemantauan runtime",
+   "brief": "Lapisan perilaku mengawasi apa yang benar-benar dilakukan program saat berjalan. Enkripsi massal file atau injeksi ke proses lain memicu blokir seketika. Ancaman yang lolos sidik pun tertahan oleh perilakunya sendiri.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · AWAN MENJAGA BARU — Katalog yang bernapas.",
+   "dateLabel": "Pembelajaran mesin",
+   "brief": "Produk modern mengunggah metadata file mencurigakan ke analisis cloud vendor. Model pembelajaran mesin memperbarui deteksi untuk jutaan pengguna sekaligus. Basis data antivirus kini adalah organisme yang bernapas tiap jam.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga mata mengawasi setiap file.",
+   "dateLabel": "Keamanan Siber",
+   "brief": "Signature mengenal yang lama, heuristik menilai yang asing, perilaku menghentikan yang berbahaya. Antivirus modern adalah sistem imun yang diperbarui setiap jam.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Deteksi jadi perlombaan adaptasi.",
+   "dateLabel": "Endpoint Security",
+   "brief": "Setiap varian baru memaksa basis data dan model diperbarui lebih cepat. Batas antara file asing dan sah kini digambar oleh perilaku.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Mesin signature",
+   "caption": "Basis data sidik malware yang dikenal untuk pencocokan file.",
+   "role": "SIDIK DIKENAL",
+   "wikiTitle": "Antivirus software",
+   "sourceUrl": "https://www.freebiesdip.com/free-antivirus/",
+   "imageUrl": "https://www.freebiesdip.com/wp-content/uploads/2023/05/free-antivirus.jpg",
+   "pageTitle": "Get the Most Intuitive Free Antivirus by TotalAV",
+   "credit": "www.freebiesdip.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mesin-signature",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mesin-signature.jpg",
+   "searchQuery": "Antivirus software antivirus"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Monitor perilaku",
+   "caption": "Pengawas runtime yang menandai tindakan berbahaya program asing.",
+   "role": "REAL-TIME",
+   "wikiTitle": "Antivirus software",
+   "sourceUrl": "https://www.vpnfaqs.com/antivirus-software-applications/",
+   "imageUrl": "https://www.vpnfaqs.com/wp-content/uploads/2015/04/antivirus-program.jpg",
+   "pageTitle": "Hereâs A look over Antivirus Software Applications",
+   "credit": "www.vpnfaqs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/monitor-perilaku",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/monitor-perilaku.jpg",
+   "searchQuery": "Antivirus software antivirus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sistem endpoint pengguna",
+   "caption": "Komputer dan ponsel tempat antivirus mengawasi setiap file.",
+   "role": null,
+   "wikiTitle": "Endpoint security",
+   "sourceUrl": "https://www.goaudio.net/eset-endpoint-antivirus-6-5-free-download/",
+   "imageUrl": "https://www.goaudio.net/wp-content/uploads/2017/06/ESET-Endpoint-Antivirus-6.5-free-download.png",
+   "pageTitle": "ESET Endpoint Antivirus 6.5 Free Download Go AudiO Official",
+   "credit": "www.goaudio.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sistem-endpoint-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sistem-endpoint-pengguna.png",
+   "searchQuery": "Endpoint security antivirus"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Basis data signature",
+   "caption": "Katalog sidik digital malware yang diperbarui terus-menerus oleh vendor.",
+   "role": null,
+   "wikiTitle": "Antivirus software",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Antivirus_software",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/basis-data-signature",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

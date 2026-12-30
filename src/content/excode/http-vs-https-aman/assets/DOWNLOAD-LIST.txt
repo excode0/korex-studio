@@ -1,0 +1,63 @@
+DOWNLOAD LIST — http-vs-https-aman (channel excode)
+Judul: HTTP vs HTTPS — Huruf S yang Menjaga Rahasiamu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Transport Layer Security, Certificate authority, HTTPS, HTTP vs HTTPS
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Huruf S di https:// itu kecil, tapi kerjanya besar. Ia berarti koneksi dienkripsi TLS sehingga orang di jaringan yang sama tidak bisa membac
+     Isi narasi:  HTTP vs HTTPS — Huruf S yang Menjaga Rahasiamu
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-VQniOmey1tE — How to manage Certificate Authority Service with Terraform
+       -> https://archive.org/download/youtube-VQniOmey1tE/VQniOmey1tE.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Enkripsi sepanjang jalan.
+     Isi narasi:  HTTPS menambahkan huruf S yang berarti Secure lewat protokol TLS. Seluruh isi halaman, kata sandi, dan cookie dienkripsi dalam perjalanan. Penyadap di Wi-Fi kop
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-xHJ8rOZnMqA — Using Hashicorp Vault with Google Certificate Authority Service
+       -> https://archive.org/download/youtube-xHJ8rOZnMqA/xHJ8rOZnMqA.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kenalan sebelum bicara.
+     Isi narasi:  Sebelum data mengalir, server menunjukkan sertifikat digitalnya. Browser memvalidasi sertifikat itu ke certificate authority tepercaya. Baru setelah identitas c
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Semua bisa membaca.
+     Isi narasi:  HTTP asli mengirim permintaan dan respons sebagai teks terbuka. Siapa pun di jalur jaringan dapat membaca dan bahkan mengubahnya. Karena itu browser modern mena
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Web yang tersegel.
+     Isi narasi:  Sebagian besar lalu lintas web kini terenkripsi HTTPS. Mesin pencari dan browser memberi keuntungan reputasi pada situs aman. Huruf S yang dulu opsional kini me
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: S berarti tersegel.
+     Isi narasi:  TLS mengenkripsi percakapanmu dari ujung ke ujung setelah sertifikat divalidasi. HTTP polos mengirim surat terbuka; HTTPS mengirim amplop tertutup.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: TLS 1.3 makin cepat.
+     Isi narasi:  Versi TLS 1.3 memangkas langkah handshake dan memperbaiki keamanan default. Gembok kecil di browser itu kini menopang hampir seluruh web.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

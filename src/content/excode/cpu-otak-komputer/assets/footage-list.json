@@ -1,0 +1,226 @@
+{
+ "slug": "cpu-otak-komputer",
+ "channel": "excode",
+ "title": "CPU — Pusat Pengambilan Keputusan Komputermu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Anggap saja CPU sebagai pusat pengambilan keputusan di komputer. Setiap kali kamu membuka aplikasi atau mengetik sesuatu, ada jutaan instruksi yang harus diproses. Dan CPU harus mengerjakannya dengan sangat cepat — miliaran siklus per detik",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA LANGKAH SELALU — Siklus abadi.",
+   "dateLabel": "Fetch–decode–execute",
+   "brief": "CPU berputar dalam siklus ambil–terjemahkan–jalankan tanpa henti. Program apa pun pada akhirnya adalah deretan instruksi mungil ini. Tiga kata itu adalah seluruh hidup seorang prosesor.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MILIARAN PER DETIK — Clock yang berdetak.",
+   "dateLabel": "Gigahertz",
+   "brief": "Clock CPU diukur dalam gigahertz. Satu GHz berarti satu miliar siklus per detik. Prosesor modern berjalan beberapa GHz dengan banyak inti bekerja paralel. Kecepatan mengetikmu yang terpapah seketika adalah hasil detak itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · CACHE DI LAPIS DALAM — Meja terdekat prosesor.",
+   "dateLabel": "L1, L2, L3",
+   "brief": "Mengambil data dari RAM itu lambat dibanding kecepatan CPU. Cache L1, L2, dan L3 menyimpan data yang baru dipakai sangat dekat dengan inti. CPU seperti pekerja yang menyimpan alat favorit di meja, bukan di gudang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · 1971: PROSESOR LAHIR — Komputer dalam satu chip.",
+   "dateLabel": "Intel 4004",
+   "brief": "Pada 1971 Intel memasarkan 4004, prosesor komersial pertama dalam satu keping silikon. Ia hanya mampu beberapa ribu operasi per detik — chip kalkulator sebenarnya. Dari situlah seluruh industri komputasi pribadi bermula.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Otak yang mendetikkan miliaran keputusan.",
+   "dateLabel": "Arsitektur Komputer",
+   "brief": "Fetch–decode–execute, gigahertz, banyak inti, dan cache berlapis menopang semua yang kamu lakukan di komputer. CPU adalah pusat keputusan yang berdetak tanpa pernah kelelahan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kecepatan per inti melambat, paralelisme naik.",
+   "dateLabel": "Kemajuan Prosesor",
+   "brief": "Perang GHz mereda; pabrikan menambah inti dan akselerator khusus. Detak 1971 itu kini adalah orkestra silikon multikore.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "CPU (prosesor)",
+   "caption": "Otak komputasi yang menjalankan instruksi program miliaran kali per detik.",
+   "role": "GHz · MULTI-CORE",
+   "wikiTitle": "Central processing unit",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Central_processing_unit",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg",
+   "pageTitle": "File:Intel i9-14900KF CPU.jpg",
+   "credit": "Pstrahl",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/cpu-prosesor.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel_i9-14900KF_CPU.jpg?width=1400",
+   "existingFile": "photos/cpu-prosesor.jpg",
+   "sizeBytes": 779828
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Intel 4004",
+   "caption": "Prosesor komersial pertama yang dipasarkan pada 1971.",
+   "role": "1971",
+   "wikiTitle": "Intel 4004",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Intel_4004",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Intel_C4004.jpg",
+   "pageTitle": "File:Intel C4004.jpg",
+   "credit": "Thomas Nguyen",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/intel-4004.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel_C4004.jpg?width=1400",
+   "existingFile": "photos/intel-4004.jpg",
+   "sizeBytes": 255480
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Socket motherboard",
+   "caption": "Tempat prosesor terpasang dan terhubung ke RAM serta chipset.",
+   "role": null,
+   "wikiTitle": "Central processing unit",
+   "sourceUrl": "https://thecscience.com/central-processing-unit-computer-architecture.html",
+   "imageUrl": "https://thecscience.com/wp-content/uploads/2025/10/arithmetic-logic-unit-in-central-processing-unit.jpg",
+   "pageTitle": "Central Processing Unit (CPU) in Computer Architecture",
+   "credit": "thecscience.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/socket-motherboard.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel_i9-14900KF_CPU.jpg?width=1400",
+   "existingFile": "photos/socket-motherboard.jpg",
+   "sizeBytes": 779828,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/socket-motherboard.jpg",
+   "searchQuery": "Central processing unit unit"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Cache L1/L2/L3",
+   "caption": "Lapisan memori ultralipat di dalam CPU yang mempercepat akses data terdekat.",
+   "role": null,
+   "wikiTitle": "CPU cache",
+   "sourceUrl": "https://www.geekom.ca/what-is-cpu-cache/",
+   "imageUrl": "https://www.geekom.ca/wp-content/uploads/2026/05/what-is-cpu-cache.webp",
+   "pageTitle": "What Is A CPU Cache? L1, L2 & L3 Memory Explained Simply",
+   "credit": "www.geekom.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cache-l1-l2-l3",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cache-l1-l2-l3.webp",
+   "searchQuery": "CPU cache unit"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

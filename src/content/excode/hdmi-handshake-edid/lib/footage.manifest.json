@@ -1,0 +1,79 @@
+{
+ "slug": "hdmi-handshake-edid",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"TV memperkenalkan dirinya ke laptopmu. Jabat tangan HDMI menukar kemampuan layar agar gambar tampil pada resolusi terbai...\"",
+   "expectedFile": "footage/hdmi-handshake-edid/prolog.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MONITOR MEMPERKENALKAN DIRI — Daftar kemampuan.",
+   "description": "Footage bab: Daftar kemampuan. (EDID dibaca sumber). Narasi: Monitor mengirimkan blok data EDID melalui pin khusus kabel HDMI begitu sumber menyalakannya untuk pertama kali. Blok itu berisi daftar nama monitor, resolusi y...",
+   "expectedFile": "footage/hdmi-handshake-edid/bab-1.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · NEGOSIASI FORMAT TERBAIK — Tertinggi bersama aman.",
+   "description": "Footage bab: Tertinggi bersama aman. (Cocokkan kemampuan). Narasi: Sumber membandingkan daftar kemampuannya sendiri dengan EDID monitor untuk menemukan format tertinggi yang sama-sama didukung. Kesepakatan format itulah yang me...",
+   "expectedFile": "footage/hdmi-handshake-edid/bab-2.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HDCP MEMBERI IZIN — Sinyal diizinkan mengalir.",
+   "description": "Footage bab: Sinyal diizinkan mengalir. (Jabat tangan konten). Narasi: Setelah format disepakati, jabat tangan HDCP menegosiasikan kunci konten antara sumber dan layar penerima. Bila kunci tidak cocok, sumber menahan sinyal video s...",
+   "expectedFile": "footage/hdmi-handshake-edid/bab-3.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HITAM SESaat ADALAH NEGOSIASI — Jabat tangan berlangsung.",
+   "description": "Footage bab: Jabat tangan berlangsung. (Layar berkedip awal). Narasi: Kedipan hitam sesaat saat menyambungkan proyektor sering kali adalah proses negosiasi EDID dan HDCP yang sedang berlangsung. Layar kembali menampilkan gambar be...",
+   "expectedFile": "footage/hdmi-handshake-edid/bab-4.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Layar memperkenalkan diri dalam data.",
+   "description": "Footage penutup jawaban: EDID berisi daftar kemampuan monitor yang dibaca sumber sebelum format disepakati bersama. Jabat tangan HDCP memberi izin akhir sebelum siny...",
+   "expectedFile": "footage/hdmi-handshake-edid/vonis.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kedip hitam adalah perundingan.",
+   "description": "Footage sesudahnya: Detik awal colokan HDMI adalah negosiasi kemampuan antarperangkat yang tak terlihat. Gambar muncul hanya setelah kedua ujung mencapai kesepa...",
+   "expectedFile": "footage/hdmi-handshake-edid/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/hdmi-handshake-edid/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

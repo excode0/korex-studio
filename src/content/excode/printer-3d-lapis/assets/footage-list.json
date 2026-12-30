@@ -1,0 +1,223 @@
+{
+ "slug": "printer-3d-lapis",
+ "channel": "excode",
+ "title": "Printer 3D — Membangun Benda selapis demi Lapis",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Printer 3D tidak mencetak seperti printer kertas. Ia membangun benda dari bawah ke atas, selapis demi selapis garis plastik cair yang mengeras — seperti melukis volumenya dengan lelehan. Paten fabrikasi aditif pertamanya diajukan Chuck Hull",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DIBANGUN DARI BAWAH — Bukan diukir, ditambahkan.",
+   "dateLabel": "Selapis demi selapis",
+   "brief": "Printer 3D membaca model digital yang telah diiris menjadi ratusan lapis tipis. Setiap lapis dicetak di atas lapis sebelumnya yang sudah mengeras. Benda tumbuh ke atas seperti stalagmit buatan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1984 CHUCK HULL — Cahaya mengeras resin.",
+   "dateLabel": "Stereolithography",
+   "brief": "Chuck Hull mengajukan paten stereolithography pada Agustus 1984. Metodenya mengeraskan resin cair lapis demi lapis dengan sinar ultraviolet. Ia mendirikan 3D Systems pada 1986 untuk menjual mesin pertama itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · FILAMEN MELELEH KINI JADI RAKYAT — Plastik cair digariskan nosel.",
+   "dateLabel": "FDM konsumen",
+   "brief": "Printer rumahan melelehkan filamen plastik lewat nosel panas. Nosel menggambar tiap lapis sambil bergerak dalam koordinat yang dihitung komputer. Prototipe semalam adalah janji yang membuat teknologi ini meledak publik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TIDAK SEMUA BISA DICETAK — Bahan dan kekuatan menentukan.",
+   "dateLabel": "Batas prosesnya",
+   "brief": "Tidak semua bentuk dapat dicetak tanpa penyangga atau jatuh runtuh. Plastik hasil cetak umumnya lebih lemah daripada hasil cetakan pabrik. Printer 3D unggul pada bentuk unik dan cepat, bukan selalu kualitas massal.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Membangun dengan menambahkan, bukan mengurangi.",
+   "dateLabel": "Fabrikasi Aditif",
+   "brief": "Model diiris menjadi lapis; filamen atau resin mengerasnya satu per satu sejak 1984. Benda nyata kini bisa lahir langsung dari berkas digital di mejamu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari prototipe ke implan medis.",
+   "dateLabel": "Aplikasi Aditif",
+   "brief": "Printer 3D kini membuat panduan bedah, implan, dan perkakas produksi. Lapis demi lapis itu merambah rumah sakit dan pabrik.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chuck Hull",
+   "caption": "Penemu stereolithography dan pendiri 3D Systems dengan paten 1984.",
+   "role": "1984",
+   "wikiTitle": "Chuck Hull",
+   "sourceUrl": "https://ournationalheroes.com/chuck-hull-wanted-to-make-some-3d-printed-items/",
+   "imageUrl": "https://ournationalheroes.com/wp-content/uploads/2021/05/3D-printing-inventor-Chuck-Hull-accepts-nomination-as-winner-of-2017-Washington-Award-1024x731.png",
+   "pageTitle": "Chuck Hull 3D Printing Inventor Real World Hero",
+   "credit": "ournationalheroes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chuck-hull",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chuck-hull.png",
+   "searchQuery": "Chuck Hull printing"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "FDM filamen",
+   "caption": "Proses printer 3D konsumen yang melelehkan garis filamen plastik.",
+   "role": "LAPIS DEMI LAPIS",
+   "wikiTitle": "Fused deposition modeling",
+   "sourceUrl": "https://rocheindustry.com/fused-deposition-modeling/",
+   "imageUrl": "https://rocheindustry.com/wp-content/uploads/2020/06/222.jpeg",
+   "pageTitle": "White Paper:The Ultimate Guide to Fused Deposition Modeling(FDM)",
+   "credit": "rocheindustry.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/fdm-filamen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/fdm-filamen.jpg",
+   "searchQuery": "Fused deposition modeling printing"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Meja kerja dan laboratorium",
+   "caption": "Tempat printer 3D membangun prototipe dari model digital.",
+   "role": null,
+   "wikiTitle": "3D printing",
+   "sourceUrl": "https://www.acimaterials.com/3d-printing/",
+   "imageUrl": "https://www.acimaterials.com/wp-content/uploads/2022/12/3D-Printing.png",
+   "pageTitle": "3D Printing: History, Types, and Materials ACI Materials",
+   "credit": "www.acimaterials.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/meja-kerja-dan-laboratorium",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/meja-kerja-dan-laboratorium.png",
+   "searchQuery": "3D printing printing"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Irisan model digital",
+   "caption": "Pembagian model tiga dimensi menjadi ratusan lapis tipis untuk dicetak.",
+   "role": null,
+   "wikiTitle": "3D printing",
+   "sourceUrl": "https://www.meshy.ai/ru/blog/fdm-3d-printing",
+   "imageUrl": "https://cdn.meshy.ai/ti_w:3840,q:75/landing-assets/blog/fdm-3d-printing/fdm-printer-again.webp",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ FDM 3D-Ð¿ÐµÑÐ°ÑÑ? Ð ÑÐºÐ¾Ð²Ð¾Ð´ÑÑÐ²Ð¾ Ð´Ð»Ñ Ð½Ð°ÑÐ¸Ð½Ð°ÑÑÐ¸Ñ - ÐÐ»Ð¾Ð³ - Meshy",
+   "credit": "www.meshy.ai",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/irisan-model-digital",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/irisan-model-digital.webp",
+   "searchQuery": "3D printing printing"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,242 @@
+{
+ "slug": "enkripsi-ujung-ke-ujung-pesan",
+ "title": "Enkripsi Ujung-ke-Ujung Pesan — Hanya Dua Ujung yang Bisa Membaca",
+ "subtitle": "Pesan dikunci di gawai pengirim dan hanya dibuka di gawai penerima; server hanya membawa amplop tertutup",
+ "subGenre": "keamanan-komunikasi",
+ "channel": "excode",
+ "region": "Aplikasi pesan",
+ "yearLabel": "Protokol Signal",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan prinsip E2EE modern (Signal Protocol); fitur tiap aplikasi bervariasi termasuk enkripsi cadangan cloud.",
+ "contentWarning": "Pembahasan kriptografi komunikatif umum untuk edukasi; bukan panduan menghindari penegakan hukum.",
+ "hook": "Hanya pengirim dan penerima bisa membaca. Enkripsi ujung-ke-ujung mengunci pesan di perangkatmu sebelum server menyentuhnya.",
+ "summary": "Enkripsi ujung-ke-ujung (E2EE) pada aplikasi pesan modern mengenkripsi isi pesan di perangkat pengirim dengan kunci yang hanya dimiliki perangkat penerima, biasanya melalui protokol Signal dengan pertukaran kunci Diffie-Hellman berlapis dan kunci sesi yang berganti per pesan (forward secrecy). Server hanya meneruskan ciphertext tanpa kunci, sehingga tidak dapat membaca isi walau menyimpan pesannya. Batasannya: E2EE melindungi isi dalam perjalanan, bukan gawai yang sudah terinfeksi atau tangkapan layar penerima.",
+ "cast": [
+  {
+   "label": "Kunci privat pengguna",
+   "caption": "Kunci rahasia di perangkat penerima yang tidak pernah meninggalkan gawai pemiliknya.",
+   "role": "HANYA DI GADGET",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/End-to-end_encryption",
+   "wikiTitle": "End-to-end encryption",
+   "imageUrl": "/assets/photos/enkripsi-ujung-ke-ujung-pesan/kunci-privat-pengguna.png",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Server pesan",
+   "caption": "Pengantar ciphertext yang meneruskan pesan tanpa kemampuan membacanya.",
+   "role": "AMPLOP TERTUTUP",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Signal_Protocol",
+   "wikiTitle": "Signal Protocol",
+   "imageUrl": "/assets/photos/enkripsi-ujung-ke-ujung-pesan/server-pesan.png",
+   "credit": "signal.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Gawai pengirim menuju penerima",
+   "caption": "Dua ujung tempat pesan dikunci dan dibuka, tanpa titik baca di tengahnya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pengirim_ke_penerima",
+   "wikiTitle": "Pengirim ke penerima",
+   "imageUrl": "/assets/photos/enkripsi-ujung-ke-ujung-pesan/gawai-pengirim-menuju-penerima.webp",
+   "credit": "usa-m.banggood.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Pertukaran kunci Signal",
+   "caption": "Skema Diffie-Hellman berlapis yang menegosiasikan kunci sesi baru tiap pesan.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Signal_Protocol",
+   "wikiTitle": "Signal Protocol",
+   "imageUrl": "/assets/photos/enkripsi-ujung-ke-ujung-pesan/pertukaran-kunci-signal.png",
+   "pageTitle": "File:Double Ratchet Algorithm.png",
+   "credit": "Wikimedia Commons",
+   "license": "Public domain"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · AMPLOP TERTUTUP",
+   "day": 0,
+   "dateLabel": "Peran server",
+   "headline": "Pengantar buta.",
+   "lines": [
+    "Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya.",
+    "Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima.",
+    "Walau operator server jahat, isi percakapan tetap bukan miliknya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "SERVER BUTA",
+    "CIPHERTEXT SAJA"
+   ]
+  },
+  {
+   "chapter": "BAB · KUNCI BERTUKAR AMAN",
+   "day": 30,
+   "dateLabel": "Diffie-Hellman",
+   "headline": "Tanpa pernah bertemu fisik.",
+   "lines": [
+    "Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik.",
+    "Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslinya.",
+    "Penyerang yang menyadap seluruh negosiasi tetap tidak dapat menurunkannya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NEGOSIASI KUNCI",
+    "TANPA BERTEMU"
+   ]
+  },
+  {
+   "chapter": "BAB · KUNCI BARU TIAP PESAN",
+   "day": 60,
+   "dateLabel": "Forward secrecy",
+   "headline": "Bocor satu, lain aman.",
+   "lines": [
+    "Protokol modern seperti Signal mengganti kunci sesi pada setiap pesan atau sesi singkat.",
+    "Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat percakapan.",
+    "Inilah makna forward secrecy: masa lalu tetap terkunci walau kunci kini jatuh."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "KUNCI PER PESAN",
+    "FORWARD SECRECY"
+   ]
+  },
+  {
+   "chapter": "BAB · BATASNYA DI UJUNG",
+   "day": 90,
+   "dateLabel": "Keamanan gawai",
+   "headline": "E2EE bukan jimat.",
+   "lines": [
+    "Enkripsi melindungi isi dalam perjalanan, bukan layar yang sudah disadap perangkat lunak jahat.",
+    "Tangkapan layar penerima dan cadangan cloud yang tak terenkripsi adalah jalur baca lain.",
+    "Keamanantotal selalu ditentukan ujung terlemahnya: gawai manusia dan perangkatnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "UJUNG TERLEMAH",
+    "BUKAN JIMAT"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Dua ujung memegang kunci.",
+  "lines": [
+   "Server hanya mengantar amplop tertutup selamanya.",
+   "Forward secrecy menjaga masa lalu tetap terkunci."
+  ],
+  "art": "archive",
+  "dateLabel": "Aplikasi pesan",
+  "highlight": [
+   "E2EE",
+   "SIGNAL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Privasi adalah arsitektur, bukan janji.",
+  "lines": [
+   "Tanpa kunci di server, tidak ada yang bisa diserahkan secara paksa di sana.",
+   "Titik lemah selalu berpindah ke gawai penggunanya."
+  ],
+  "art": "archive",
+  "dateLabel": "Kriptografi pesan",
+  "highlight": [
+   "AMPLOP TERTUTUP"
+  ]
+ },
+ "sources": [
+  {
+   "label": "End-to-end encryption",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/End-to-end_encryption",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Signal Protocol",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Signal_Protocol",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Signal — resmi",
+   "publisher": "Signal",
+   "url": "https://signal.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · AMPLOP TERTUTUP",
+   "day": 0,
+   "dateLabel": "Peran server",
+   "headline": "Pengantar buta.",
+   "lines": [
+    "Server pesan meneruskan setiap pesan tanpa pernah bisa membacanya.",
+    "Yang dilihat server hanyalah ciphertext, deretan karakter tak bermakna tanpa kunci penerima.",
+    "Walau operator server jahat, isi percakapan tetap bukan miliknya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "SERVER BUTA",
+    "CIPHERTEXT SAJA"
+   ]
+  },
+  {
+   "chapter": "BAB · KUNCI BERTUKAR AMAN",
+   "day": 30,
+   "dateLabel": "Diffie-Hellman",
+   "headline": "Tanpa pernah bertemu fisik.",
+   "lines": [
+    "Dua perangkat menegosiasikan kunci sesi bersama melalui matematika pertukaran kunci publik.",
+    "Kunci bersama itu tidak pernah melintasi jaringan dalam bentuk aslinya.",
+    "Penyerang yang menyadap seluruh negosiasi tetap tidak dapat menurunkannya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NEGOSIASI KUNCI",
+    "TANPA BERTEMU"
+   ]
+  },
+  {
+   "chapter": "BAB · KUNCI BARU TIAP PESAN",
+   "day": 60,
+   "dateLabel": "Forward secrecy",
+   "headline": "Bocor satu, lain aman.",
+   "lines": [
+    "Protokol modern seperti Signal mengganti kunci sesi pada setiap pesan atau sesi singkat.",
+    "Kebocoran satu kunci hanya membuka pesan terkait, bukan seluruh riwayat percakapan.",
+    "Inilah makna forward secrecy: masa lalu tetap terkunci walau kunci kini jatuh."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "KUNCI PER PESAN",
+    "FORWARD SECRECY"
+   ]
+  },
+  {
+   "chapter": "BAB · BATASNYA DI UJUNG",
+   "day": 90,
+   "dateLabel": "Keamanan gawai",
+   "headline": "E2EE bukan jimat.",
+   "lines": [
+    "Enkripsi melindungi isi dalam perjalanan, bukan layar yang sudah disadap perangkat lunak jahat.",
+    "Tangkapan layar penerima dan cadangan cloud yang tak terenkripsi adalah jalur baca lain.",
+    "Keamanantotal selalu ditentukan ujung terlemahnya: gawai manusia dan perangkatnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "UJUNG TERLEMAH",
+    "BUKAN JIMAT"
+   ]
+  }
+ ]
+}

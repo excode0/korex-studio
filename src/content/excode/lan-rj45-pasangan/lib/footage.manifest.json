@@ -1,0 +1,79 @@
+{
+ "slug": "lan-rj45-pasangan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pilinan pasangannya meniadakan bisingnya. Empat pasang terpilin kabel LAN RJ45 membawa sinyal diferensialnya yang saling...\"",
+   "expectedFile": "footage/lan-rj45-pasangan/prolog.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · EMPAT PASANGAN DIPILIN RAPAT — Pilinan sepanjang kabel.",
+   "description": "Footage bab: Pilinan sepanjang kabel. (Kawat tembaga berpasangan). Narasi: Di dalam jaket kabel LAN RJ45 terdapat empat pasang kawat tembaga yang masing-masing dipilin erat satu sama lain sepanjang seluruh panjang kabelnya itu. Setiap ...",
+   "expectedFile": "footage/lan-rj45-pasangan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIFERENSIAL MENIADAKAN BISING — Interferensi saling hapus.",
+   "description": "Footage bab: Interferensi saling hapus. (Dua tegangan berlawanan). Narasi: Setiap pasangan kawat LAN membawa sinyal diferensial yang terdiri atas dua tegangan berlawanan polaritasnya dalam waktu yang sama persis. Interferensi elektroma...",
+   "expectedFile": "footage/lan-rj45-pasangan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KONEKTOR RJ45 MENGUNCI KLIK — Klip pengaman port.",
+   "description": "Footage bab: Klip pengaman port. (Ujung kabel jaringan komputer). Narasi: Di ujung-ujung kabel LAN terpasang konektor RJ45 plastik berklip pengunci yang menancap pada port jaringan komputer dan switch penggunanya. Bunyi klik klip peng...",
+   "expectedFile": "footage/lan-rj45-pasangan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KATEGORI MENENTUKAN KECEPATAN — Frekuensi makin tinggi.",
+   "description": "Footage bab: Frekuensi makin tinggi. (Cat5e Cat6 Cat7 Cat8). Narasi: Kabel LAN dikategorikan dari Cat5e hingga Cat8 dengan frekuensi dan kecepatan data maksimum yang semakin tinggi bertingkat-tingkat kategorinya. Kategori yang le...",
+   "expectedFile": "footage/lan-rj45-pasangan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pilinan pasangannya meniadakan bising luar.",
+   "description": "Footage penutup jawaban: Kabel LAN RJ45 membawa sinyal data diferensial melalui empat pasang kawat terpilinnya yang pembacaan selisih tegangannya di penerima saling ...",
+   "expectedFile": "footage/lan-rj45-pasangan/vonis.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pilinan rapat peniadaan bising jaringanmu.",
+   "description": "Footage sesudahnya: Setiap pasangan kawat kabel LAN dipilin erat sepanjang kabelnya agar bising luar saling meniadakan dalam pembacaan diferensial di ujung pene...",
+   "expectedFile": "footage/lan-rj45-pasangan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/lan-rj45-pasangan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

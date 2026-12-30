@@ -1,0 +1,229 @@
+{
+ "slug": "layar-sentuh-kapasitif",
+ "channel": "excode",
+ "title": "Layar Sentuh Kapasitif — Jarimu Mengubah Medan Listrik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Layar sentuh ponselmu tidak merasakan tekanan. Ia merasakan listrik: pola elektroda transparan di bawah kaca menyimpan medan kecil, dan jarimu yang konduktif mengubahnya di titik sentuh. Komputer membaca gangguan itulah — bukan seberapa ker",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JARIMU ADALAH KONDUKTOR — Sentuh mengubah kapasitor.",
+   "dateLabel": "Medan listrik terganggu",
+   "brief": "Di bawah kaca layar tersembunyi grid elektroda transparan. Tiap perpotongan baris-kolom menyimpan muatan listrik kecil. Jarimu yang konduktif menyerap muatan itu tepat di titik sentuh.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DUA ARAH DIBACA SEKALIAN — Titik sentuh ditemukan.",
+   "dateLabel": "Baris dan kolom",
+   "brief": "Pengendali mengukur perubahan kapasitansi di setiap perpotongan. Baris dan kolom dengan gangguan terbesar menunjukkan koordinat sentuh. Itulah cara layar mengetahui titik pastinya di bawah jarimu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 2007 MULTITOUCH MELEDAK — Dua jari kini bahasa.",
+   "dateLabel": "iPhone generasi pertama",
+   "brief": "Sebelum 2007, layar sentuh resistif dengan tekanan mendominasi ponsel biasa. iPhone generasi pertama mempopulerkan kapasitif multitouch untuk cubitan zoom. Pinch-to-zoom menjadi gerakan universal sejak hari itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SARUNG TANGAN ADALAH MASALAH — Konduktivitas yang dibutuhkan.",
+   "dateLabel": "Kulit harus menyentuh",
+   "brief": "Sarung tangan tebal yang insulatif memblokir gangguan listrik itu. Karena itu layar kapasitif memerlukan kulit langsung atau stylus konduktif khusus. Teknologi yang membaca tubuhmu gagal pada tubuh yang terbungkus.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sentuhan yang dibaca sebagai listrik.",
+   "dateLabel": "Antarmuka Sentuh",
+   "brief": "Grid kapasitif merasakan perubahan muatan oleh jarimu, bukan tekanan tekanannya. Multitouch 2007 mengubah jari menjadi pena universal.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Stylus dan haptik berkembang.",
+   "dateLabel": "Antarmuka Modern",
+   "brief": "Pena aktif dan umpan balik getaran kini memperhalus pengalaman sentuh. Jari konduktif itu kini punya banyak dialek.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Grid kapasitif proyektif",
+   "caption": "Susunan elektroda transparan yang kapasitansinya berubah oleh sentuhan jari.",
+   "role": "MULTITOUCH",
+   "wikiTitle": "Touchscreen",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Touchscreen",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Hear_Music_touchscreen.jpg",
+   "pageTitle": "File:Hear Music touchscreen.jpg",
+   "credit": "Thomas Duesing from Austin, TX, USA ( tfduesing )",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/grid-kapasitif-proyektif.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hear_Music_touchscreen.jpg?width=1400",
+   "existingFile": "photos/grid-kapasitif-proyektif.jpg",
+   "sizeBytes": 409164
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "iPhone 2007",
+   "caption": "Ponsel yang mempopulerkan layar sentuh kapasitif multitouch ke publik.",
+   "role": "2007",
+   "wikiTitle": "IPhone (1st generation)",
+   "sourceUrl": "https://www.ebay.com.my/itm/394817194168",
+   "imageUrl": "https://i.ebayimg.com/images/g/-ikAAOSwSS1jlZr9/s-l1600.jpg",
+   "pageTitle": "original Apple iPhone 1st Generation 8GB unlocked 2G GSM IOS 1.0 work good eBay",
+   "credit": "www.ebay.com.my",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/iphone-2007",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/iphone-2007.jpg",
+   "searchQuery": "IPhone (1st generation) touchscreen"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Permukaan ponsel dan tablet",
+   "caption": "Layar tempat komputasi sentuh bekerja ribuan kali sehari.",
+   "role": null,
+   "wikiTitle": "Touchscreen",
+   "sourceUrl": "https://keetouch.eu/fr/touchscreen/kp-133-cwps0u1",
+   "imageUrl": "https://keetouch.eu/media/catalog/product/k/p/kp-140-cp0s0u1_main_1.webp",
+   "pageTitle": "Touch Screen Keetouch GmbH 13,3\" KP-133-CWPS0U1",
+   "credit": "keetouch.eu",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/permukaan-ponsel-dan-tablet.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hear_Music_touchscreen.jpg?width=1400",
+   "existingFile": "photos/permukaan-ponsel-dan-tablet.jpg",
+   "sizeBytes": 409164,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/permukaan-ponsel-dan-tablet.webp",
+   "searchQuery": "Touchscreen"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Perubahan kapasitansi lokal",
+   "caption": "Sinyal listrik yang berubah tepat di titik kulit menyentuh kaca.",
+   "role": null,
+   "wikiTitle": "Touchscreen",
+   "sourceUrl": "https://www.alibaba.com/product-detail/Monitors-15-6-Inch-Lcd-Touch_1601585210885.html",
+   "imageUrl": "https://sc04.alicdn.com/kf/H3fb4f6720452448ab33a52fa5e735a13v/252203859/H3fb4f6720452448ab33a52fa5e735a13v.jpg",
+   "pageTitle": "Monitors 15.6 Inch Lcd Touch Screen G+G Capacitive Touchscreen for Gaming Laptop Alibaba.com",
+   "credit": "www.alibaba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perubahan-kapasitansi-lokal.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hear_Music_touchscreen.jpg?width=1400",
+   "existingFile": "photos/perubahan-kapasitansi-lokal.jpg",
+   "sizeBytes": 409164,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perubahan-kapasitansi-lokal.png",
+   "searchQuery": "Touchscreen"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,67 @@
+DOWNLOAD LIST — captcha-bukan-tes (channel excode)
+Judul: CAPTCHA — Tes Manusia yang Sekaligus Melatih AI
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): CAPTCHA, ReCAPTCHA, CAPTCHA
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Setiap kali kamu mengklik gambar lalu lintas dan bus, kamu mungkin sedang melabeli data untuk mobil otonom. CAPTCHA yang awalnya tes ‘buktik
+     Isi narasi:  CAPTCHA — Tes Manusia yang Sekaligus Melatih AI
+     Sumber ditemukan sebelumnya (authentic): File:Introducing reCAPTCHA v3.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/f/f1/Introducing_reCAPTCHA_v3.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bot membaca huruf secara berbeda.
+     Isi narasi:  CAPTCHA awalnya adalah huruf-huruf terdistorsi yang mudah bagi manusia, sulit bagi program lama. Tujuannya satu: menyingkirkan bot otomatis dari formulir dan ak
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-6_wbhXR8RP4 — how to solve captcha
+       -> https://archive.org/download/youtube-6_wbhXR8RP4/6_wbhXR8RP4.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Klikmu melatih mesin.
+     Isi narasi:  Luis von Ahn membawa reCAPTCHA ke Google dan mengubah tantangan menjadi pelabelan gambar. Jutaan klik ‘ada bus di sini’ menjadi data yang melatih pengenalan obj
+     Sumber ditemukan sebelumnya (authentic): archive.org:TikTok-7083535312542027054 — The Captcha is coming from INSIDE THE HOUSE! #technology #horrorstory #captcha #comedysketch
+       -> https://archive.org/download/TikTok-7083535312542027054/7083535312542027054.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Tanpa mengeklik gambar.
+     Isi narasi:  CAPTCHA modern menilai perilaku browser dan konteksnya tanpa tantangan visual. Hanya interaksi yang mencurigakan yang masih diminta verifikasi eksplisit. Tesnya
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kucing dan tikus digital.
+     Isi narasi:  Bot modern dengan AI juga membaik membaca gambar dan meniru perilaku. Setiap generasi CAPTCHA memicu generasi bot berikutnya. Pagar digital ini adalah perlombaa
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tes manusia yang mengajar mesin.
+     Isi narasi:  Klik gambar CAPTCHA dulu menyaring bot, kemudian melabeli jutaan gambar untuk AI. Hari ini ia lebih sering menilai diam-diam lewat skor risiko.
+     Sumber ditemukan sebelumnya (authentic): archive.org:yt-archive-4bc65601-9fa1-4ec8-a7a3-cbbb8764f0af — I HATE CAPTCHA #2 (fuck reCaptcha)
+       -> https://archive.org/download/yt-archive-4bc65601-9fa1-4ec8-a7a3-cbbb8764f0af/yt-archive-4bc65601-9fa1-4ec8-a7a3-cbbb8764f0af.ia.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terus berevolusi ke tak terlihat.
+     Isi narasi:  Verifikasi modern meminimalkan gangguan pengguna sambil menjaga gerbang. Buktikan kamu manusia kini sebagian besar terjadi tanpa kamu sadari.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

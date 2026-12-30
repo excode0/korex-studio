@@ -1,0 +1,262 @@
+{
+ "slug": "dns-buku-telepon-internet",
+ "title": "DNS — Buku Telepon Internet",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3464,
+ "totalSeconds": 115.5,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "RFC 1034/1035 · 1983",
+   "headline": "Komputer sebenarnya buta nama google.com.",
+   "lines": [
+    "Komputer sebenarnya buta nama google.com. Tanpa DNS, internet berhenti total. Sistem inilah yang menerjemahkan nama menjadi alamat IP lewat hierarki root, TLD, dan otoritatif — dan cache-nya membuat semua itu terasa instan."
+   ],
+   "audioSec": 16.241,
+   "startFrame": 0,
+   "durationFrames": 487,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Komputer sebenarnya buta nama google.com. Tanpa DNS, internet berhenti total."
+    },
+    {
+     "index": 1,
+     "text": "Sistem inilah yang menerjemahkan nama menjadi alamat IP lewat hierarki root, TLD,"
+    },
+    {
+     "index": 2,
+     "text": "dan otoritatif — dan cache-nya membuat semua itu terasa instan."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN",
+   "day": 0,
+   "dateLabel": "Alamat IP",
+   "headline": "Browser butuh nomor.",
+   "lines": [
+    "Server di internet sebenarnya ditemukan lewat alamat IP numerik.",
+    "Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka.",
+    "DNS menjembatani keduanya setiap kali kamu membuka situs."
+   ],
+   "audioSec": 14.082,
+   "startFrame": 487,
+   "durationFrames": 422,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server di internet sebenarnya ditemukan lewat alamat IP numerik."
+    },
+    {
+     "index": 1,
+     "text": "Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka."
+    },
+    {
+     "index": 2,
+     "text": "DNS menjembatani keduanya setiap kali kamu membuka situs."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · HIERARKI TIGA LAPIS",
+   "day": 30,
+   "dateLabel": "Root, TLD, otoritatif",
+   "headline": "Bertanya ke atasan.",
+   "lines": [
+    "Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id.",
+    "Ia lalu diarahkan ke server TLD, yang tahu server otoritatif domain tujuan.",
+    "Server otoritatif pemilik domain akhirnya memberi alamat IP-nya."
+   ],
+   "audioSec": 16.953,
+   "startFrame": 909,
+   "durationFrames": 509,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Resolver rekursif pertama-tama bertanya ke root server,"
+    },
+    {
+     "index": 1,
+     "text": "yang tahu siapa pengelola .com atau .id."
+    },
+    {
+     "index": 2,
+     "text": "Ia lalu diarahkan ke server TLD,"
+    },
+    {
+     "index": 3,
+     "text": "yang tahu server otoritatif domain tujuan."
+    },
+    {
+     "index": 4,
+     "text": "Server otoritatif pemilik domain akhirnya memberi alamat IP-nya."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · CACHE MEMPERCEPAT",
+   "day": 60,
+   "dateLabel": "TTL catatan",
+   "headline": "Jawaban disimpan sementara.",
+   "lines": [
+    "Setiap catatan DNS punya TTL, masa berlaku cache-nya.",
+    "Resolver dan browser menyimpan jawaban sampai TTL habis.",
+    "Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal."
+   ],
+   "audioSec": 13.228,
+   "startFrame": 1418,
+   "durationFrames": 397,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setiap catatan DNS punya TTL, masa berlaku cache-nya."
+    },
+    {
+     "index": 1,
+     "text": "Resolver dan browser menyimpan jawaban sampai TTL habis."
+    },
+    {
+     "index": 2,
+     "text": "Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · 1983 DITULIS STANDAR",
+   "day": 90,
+   "dateLabel": "RFC 1034/1035",
+   "headline": "Desain yang awet.",
+   "lines": [
+    "Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035.",
+    "Desain hierarki terdistribusi itu masih menopang internet hari ini.",
+    "Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama."
+   ],
+   "audioSec": 19.343,
+   "startFrame": 1815,
+   "durationFrames": 580,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035."
+    },
+    {
+     "index": 1,
+     "text": "Desain hierarki terdistribusi itu masih menopang internet hari ini."
+    },
+    {
+     "index": 2,
+     "text": "Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Internet Global",
+   "headline": "Nama adalah alamat sahabat, IP adalah alamat mesin.",
+   "lines": [
+    "Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa.",
+    "DNS adalah buku telepon terdistribusi terbesar yang pernah dibuat manusia."
+   ],
+   "audioSec": 13.569,
+   "startFrame": 2395,
+   "durationFrames": 407,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Resolver menelusuri root, TLD, lalu otoritatif,"
+    },
+    {
+     "index": 1,
+     "text": "dan cache membuat proses ini nyaris tak terasa."
+    },
+    {
+     "index": 2,
+     "text": "DNS adalah buku telepon terdistribusi terbesar yang pernah dibuat manusia."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Keamanan DNS",
+   "headline": "DNS‑over‑HTTPS mengubah jalur.",
+   "lines": [
+    "DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver.",
+    "Buku teleponnya sama, amplopnya kini tersegel."
+   ],
+   "audioSec": 9.156,
+   "startFrame": 2802,
+   "durationFrames": 275,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver."
+    },
+    {
+     "index": 1,
+     "text": "Buku teleponnya sama, amplopnya kini tersegel."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Domain Name System.",
+    "IETF — RFC 1034 — Domain names.",
+    "IETF — RFC 1035 — Implementation.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 3077,
+   "durationFrames": 387,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Domain Name System."
+    },
+    {
+     "index": 2,
+     "text": "IETF — RFC 1034 — Domain names."
+    },
+    {
+     "index": 3,
+     "text": "IETF — RFC 1035 — Implementation."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

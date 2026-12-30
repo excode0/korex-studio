@@ -1,0 +1,250 @@
+{
+ "slug": "cara-kerja-ssh-terminal-aman",
+ "title": "Cara Kerja SSH — Terowongan Terenkripsi ke Server Jauhmu",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3349,
+ "totalSeconds": 111.6,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "SSH-2 · RFC 4251",
+   "headline": "Terminal jarak jauh tanpa pengintai.",
+   "lines": [
+    "Terminal jarak jauh tanpa pengintai. SSH mengenkripsi seluruh sesi loginmu ke server — kata sandi dan perintahmu bepergian dalam terowongan terkunci."
+   ],
+   "audioSec": 10.78,
+   "startFrame": 0,
+   "durationFrames": 323,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Terminal jarak jauh tanpa pengintai. SSH mengenkripsi seluruh sesi loginmu"
+    },
+    {
+     "index": 1,
+     "text": "ke server — kata sandi dan perintahmu bepergian dalam terowongan terkunci."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · TELNET MEMBIARKAN SEMUA TERBACA",
+   "day": 0,
+   "dateLabel": "Era teks terbuka",
+   "headline": "Kata sandi berjalan telanjang.",
+   "lines": [
+    "Sebelum SSH, protokol seperti Telnet mengirim kata sandi dan perintah sebagai teks terbuka.",
+    "Siapa pun di jalur jaringan yang sama dapat membaca sesi administrasimu.",
+    "Kelemahan warisan itulah yang hendak dibunuh SSH sejak pertengahan 1990-an."
+   ],
+   "audioSec": 18.318,
+   "startFrame": 323,
+   "durationFrames": 550,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Sebelum SSH, protokol seperti Telnet mengirim"
+    },
+    {
+     "index": 1,
+     "text": "kata sandi dan perintah sebagai teks terbuka."
+    },
+    {
+     "index": 2,
+     "text": "Siapa pun di jalur jaringan yang sama dapat membaca sesi administrasimu."
+    },
+    {
+     "index": 3,
+     "text": "Kelemahan warisan itulah yang hendak dibunuh SSH sejak pertengahan 1990-an."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · KENALAN DENGAN FINGERPRINT",
+   "day": 30,
+   "dateLabel": "Verifikasi host",
+   "headline": "Sidik kunci server.",
+   "lines": [
+    "Pada awal sesi server menunjukkan kunci host publiknya kepada klien.",
+    "Klien memeriksa sidik kunci itu terhadap catatan yang dipercayai sebelumnya.",
+    "Bila cocok, sesi dilanjutkan dalam keyakinan berbicara dengan server yang benar."
+   ],
+   "audioSec": 14.734,
+   "startFrame": 873,
+   "durationFrames": 442,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Pada awal sesi server menunjukkan kunci host publiknya kepada klien."
+    },
+    {
+     "index": 1,
+     "text": "Klien memeriksa sidik kunci itu terhadap catatan yang dipercayai sebelumnya."
+    },
+    {
+     "index": 2,
+     "text": "Bila cocok, sesi dilanjutkan dalam keyakinan berbicara dengan server yang benar."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · KUNCI DINEGOSIASIKAN",
+   "day": 60,
+   "dateLabel": "Pertukaran kunci",
+   "headline": "Rahasia tanpa pernah berbagi rahasia.",
+   "lines": [
+    "Klien dan server menyepakati kunci sesi simetris lewat pertukaran kunci publik.",
+    "Seluruh isi sesi — perintah dan keluarannya — terenkripsi sejak titik itu.",
+    "Pengintip di tengah hanya melihat byte acak yang tak bermakna."
+   ],
+   "audioSec": 14.564,
+   "startFrame": 1315,
+   "durationFrames": 437,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Klien dan server menyepakati kunci sesi simetris lewat pertukaran kunci publik."
+    },
+    {
+     "index": 1,
+     "text": "Seluruh isi sesi — perintah dan keluarannya — terenkripsi sejak titik itu."
+    },
+    {
+     "index": 2,
+     "text": "Pengintip di tengah hanya melihat byte acak yang tak bermakna."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · STANDAR 2006",
+   "day": 90,
+   "dateLabel": "RFC 4251 SSH-2",
+   "headline": "Resmi dan awet.",
+   "lines": [
+    "Spesifikasi SSH-2 diterbitkan sebagai RFC 4251 pada Januari 2006.",
+    "Format paket dan pertukaran kuncinya menjadi standar yang diimplementasikan luas.",
+    "Hampir semua administrasi server modern berjalan di rel yang sama."
+   ],
+   "audioSec": 17.154,
+   "startFrame": 1752,
+   "durationFrames": 515,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Spesifikasi SSH-2 diterbitkan sebagai RFC 4251 pada Januari 2006."
+    },
+    {
+     "index": 1,
+     "text": "Format paket dan pertukaran kuncinya menjadi standar yang diimplementasikan luas."
+    },
+    {
+     "index": 2,
+     "text": "Hampir semua administrasi server modern berjalan di rel yang sama."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Administrasi Sistem",
+   "headline": "Terowongan untuk terminal jauh.",
+   "lines": [
+    "Verifikasi kunci host dan negosiasi kunci sesi mengenkripsi seluruh sesi SSH.",
+    "RFC 4251 tahun 2006 membuat Telnet menjadi fosil administrasi."
+   ],
+   "audioSec": 13.399,
+   "startFrame": 2267,
+   "durationFrames": 402,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Verifikasi kunci host dan negosiasi kunci sesi mengenkripsi seluruh sesi SSH."
+    },
+    {
+     "index": 1,
+     "text": "RFC 4251 tahun 2006 membuat Telnet menjadi fosil administrasi."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "DevOps Modern",
+   "headline": "Kunci publik menggantikan sandi.",
+   "lines": [
+    "Autentikasi kunci publik SSH kini menjadi praktik standar menggantikan kata sandi.",
+    "Setiap sesi baru mewarisi verifikasi yang sama."
+   ],
+   "audioSec": 9.156,
+   "startFrame": 2669,
+   "durationFrames": 275,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Autentikasi kunci publik SSH kini menjadi praktik standar menggantikan kata sandi."
+    },
+    {
+     "index": 1,
+     "text": "Setiap sesi baru mewarisi verifikasi yang sama."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Secure Shell.",
+    "IETF — RFC 4251 — SSH Protocol Architecture.",
+    "MDN Web Docs — SSH — MDN glossary.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2944,
+   "durationFrames": 405,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Secure Shell."
+    },
+    {
+     "index": 2,
+     "text": "IETF — RFC 4251 — SSH Protocol Architecture."
+    },
+    {
+     "index": 3,
+     "text": "MDN Web Docs — SSH — MDN glossary."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

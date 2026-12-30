@@ -1,0 +1,237 @@
+{
+ "slug": "cara-kerja-cd",
+ "channel": "excode",
+ "title": "Cara Kerja CD — Musik dari Cahaya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Laser mungil membaca musik dari cekungan sekecil rambut. Kalau spiral di dalam satu keping CD ditarik lurus, panjangnya bisa sampai lima kilometer. Bagaimana cahaya bisa membaca plastik sepanjang itu?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "thematic",
+    "query": "CDs",
+    "title": "File:AFN Rota Social Media- CDS (1024738).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/AFN_Rota_Social_Media-_CDS_%281024738%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SPIRAL LIMA KILOMETER — Data ditulis dalam satu spiral panjang.",
+   "dateLabel": "Satu Jalur Tanpa Putus",
+   "brief": "Permukaan CD menyimpan data dalam satu spiral tunggal yang sangat panjang. Kalau ditarik lurus, panjangnya bisa mencapai sekitar lima kilometer. Di sepanjang spiral itu ada cekungan kecil bernama pit, dan dataran halus bernama land.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · CAHAYA MENJADI ANGKA — Pantulan berbeda jadi satu dan nol.",
+   "dateLabel": "Laser Inframerah",
+   "brief": "Pemutar CD menembakkan laser inframerah ke permukaan kepingan. Titik laser itu sangat kecil, lebarnya kurang dari satu mikrometer, jauh lebih tipis dari rambut. Pit dan land memantulkan cahaya secara berbeda. Perbedaan pantulan itu diubah m",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PUTARAN YANG MELAMBAT — Cepat di tengah, pelan di tepi.",
+   "dateLabel": "CLV · 500 → 200 rpm",
+   "brief": "Agar data terbaca dengan laju yang konstan, putaran CD harus berubah. Saat laser berada di dekat tengah, kepingan berputar sekitar lima ratus putaran per menit. Semakin ke tepi, putarannya melambat sampai sekitar dua ratus putaran per menit",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · CEKUNGAN ITU TULISAN — Pit bukan kerusakan.",
+   "dateLabel": "Data = Pola",
+   "brief": "Pit bukan lecetan atau cacat. Pit adalah tulisan itu sendiri. Musik, foto, dan program disimpan sebagai pola panjang-pendek cekungan di plastik. Laser membacanya, lalu elektronika di dalam pemutar mengubahnya kembali menjadi suara dan data.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya yang membaca pola.",
+   "dateLabel": "Compact Disc",
+   "brief": "Jadi CD adalah buku yang ditulis dengan cekungan. Laser tidak melihat gambar. Ia hanya merasakan perbedaan permukaan, lalu mengubahnya kembali menjadi data.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari plastik ke awan.",
+   "dateLabel": "1982 – Kini",
+   "brief": "Hari ini musik mengalir dari cloud, tapi prinsipnya tetap sama: data adalah pola. Bedanya, dulu polanya digores permanen ke dalam plastik dan dibaca dengan cahaya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Philips dan Sony",
+   "caption": "Pengembang format Compact Disc yang diluncurkan pada 1982.",
+   "role": "Pencipta format",
+   "wikiTitle": null,
+   "sourceUrl": "https://www.youtube.com/watch?v=kDxycsd9iss",
+   "imageUrl": "https://i.ytimg.com/vi/kDxycsd9iss/maxresdefault.jpg",
+   "pageTitle": "Philips AE 3905 vs Sony ICF-SW100 High Quality Video and Audio in HD - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/philips-dan-sony",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/philips-dan-sony.jpg",
+   "searchQuery": "Philips dan Sony"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Laser pembaca",
+   "caption": "Laser inframerah yang membaca pola pit dan land menjadi data.",
+   "role": "Pembaca",
+   "wikiTitle": null,
+   "sourceUrl": "https://id.made-in-china.com/co_tousei/product_2D-Barcode-Scanner-USB-Wired-Bar-Code-Scanner-Laser-Automatic-Portable-Handheld-Qr-Code-Reader-for-POS-Drop-Shipping_uosniooriy.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00JWIulKOzkZrj/2D-Barcode-Scanner-USB-Wired-Bar-Code-Scanner-Laser-Automatic-Portable-Handheld-Qr-Code-Reader-for-POS-Drop-Shipping.jpg",
+   "pageTitle": "Laser Pemindai Kode Batang 2D Pemindai Kode Batang Berkabel Mode Otomatis Pembaca Kode QR Portabel untuk Pengiriman penurunan po",
+   "credit": "id.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laser-pembaca",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laser-pembaca.jpg",
+   "searchQuery": "Laser pembaca"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Permukaan CD",
+   "caption": "Spiral pit dan land sepanjang beberapa kilometer pada satu kepingan.",
+   "role": null,
+   "wikiTitle": null,
+   "sourceUrl": "https://id.made-in-china.com/co_szymbp/product_Custom-Metal-CD-Surface-Anodized-Aluminum-Sheet-with-3m_uoeuuhsigg.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00gyAlVFmMpZqa/Custom-Metal-CD-Surface-Anodized-Aluminum-Sheet-with-3m.webp",
+   "pageTitle": "Permukaan CD Logam Kustom Lembaran Aluminium Anodized dengan 3m - Cina Lembar Aluminium, Lembar Aluminium bersepuh",
+   "credit": "id.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/permukaan-cd",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/permukaan-cd.webp",
+   "searchQuery": "Permukaan CD"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kepingan Compact Disc",
+   "caption": "Foto tumpukan Compact Disc dari samping.",
+   "role": null,
+   "wikiTitle": "CDs, Seitenansicht -- 2017 -- 2212",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:CDs,_Seitenansicht_--_2017_--_2231.jpg",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/CDs%2C_Seitenansicht_--_2017_--_2231.jpg",
+   "pageTitle": "File:CDs, Seitenansicht -- 2017 -- 2231.jpg - Wikimedia Commons",
+   "credit": "commons.wikimedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kepingan-compact-disc",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kepingan-compact-disc.jpg",
+   "searchQuery": "CDs, Seitenansicht -- 2017 -- 2212 2017"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": [
+  {
+   "file": "photos/compact-discs.jpg",
+   "targetPath": "photos/compact-discs.jpg",
+   "sizeBytes": 299325
+  }
+ ]
+}

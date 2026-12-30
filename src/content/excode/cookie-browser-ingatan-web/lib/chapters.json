@@ -1,0 +1,102 @@
+{
+ "slug": "cookie-browser-ingatan-web",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1994-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Kenapa situs ingat kamu sudah login, bahasa pilihanmu, dan isi keranjang belanjamu? Jawabannya adalah cookie: berkas teks mungil berisi nama-nilai yang dititipkan server di browsermu, lalu dikembalikan setiap kunjungan berikutnya.",
+ "hookHeadline": "Kenapa situs ingat kamu sudah login, bahasa pilihanmu, dan isi keranja",
+ "statusNote": "Sejarah Netscape 1994 dan RFC 6265 adalah catatan standar; kebijakan cookie pihak ketiga bervariasi antar-browser.",
+ "summary": "Cookie HTTP adalah potongan kecil data nama-nilai yang dikirim server lewat header Set-Cookie dan disimpan browser, lalu dikirim balik pada permintaan berikutnya ke domain yang sama. Implementation pertama oleh Netscape pada 1994 dan kemudian distandardisasi sebagai RFC 6265. Cookie mengaktifkan sesi login, preferensi, dan keranjang; cookie pihak ketiga dari domain lain dipakai pelacakan iklan dan kini banyak dibatasi browser modern.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · SERVER MENITIPKAN CATATAN",
+   "dateLabel": "Set-Cookie",
+   "headline": "Browser menyimpan, bukan server.",
+   "art": "evidence",
+   "highlight": [
+    "SET-COOKIE",
+    "DIKIRIM BALIK"
+   ],
+   "lines": [
+    "Saat kamu login, server mengirim cookie sesi lewat header Set-Cookie.",
+    "Browser menyimpannya dan mengirimkannya balik di setiap permintaan ke situs itu.",
+    "Server membaca catatan itu dan tahu ini kamu, tanpa memeriksa ulang kata sandi."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · 1994 DARI NETSCAPE",
+   "dateLabel": "Cookie lahir",
+   "headline": "Ingatan web pertama.",
+   "art": "archive",
+   "highlight": [
+    "1994",
+    "NETSCAPE"
+   ],
+   "lines": [
+    "Netscape memperkenalkan cookie pada 1994 untuk keranjang belanja yang persisten.",
+    "Tanpa itu, setiap klik halaman akan terlihat seperti pengunjung baru.",
+    "Cookie adalah solusi sederhana untuk protokol web yang stateless."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · PIHAK KETIGA MENGINTIP",
+   "dateLabel": "Cookie pelacakan iklan",
+   "headline": "Catatan lintas situs.",
+   "art": "street",
+   "highlight": [
+    "PIHAK KETIGA",
+    "DIBATASI"
+   ],
+   "lines": [
+    "Iklan dari domain lain dapat menitipkan cookie pihak ketiga di halaman yang kamu kunjungi.",
+    "Cookie itu memetakan kebiasaanmu melintasi banyak situs milik jaringan iklan.",
+    "Browser modern kini membatasi pihak ketiga demi privasi pengguna."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · MENGHAPUSNYA AMAN",
+   "dateLabel": "Kontrol pengguna",
+   "headline": "Tidak merusak internet.",
+   "art": "archive",
+   "highlight": [
+    "HAPUS",
+    "SESI HILANG"
+   ],
+   "lines": [
+    "Menghapus cookie biasanya hanya membuatmu keluar dari sesi dan mengatur ulang preferensi.",
+    "Situs akan menitipkannya lagi saat kamu kembali dan menyetujui.",
+    "Kontrol itu adalah keseimbangan ingatan dan privasi di ujung jarimu."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Internet ingat karena catatan kecilmu.",
+  "lines": [
+   "Cookie menitipkan nama-nilai di browser dan dikembalikan di setiap kunjungan.",
+   "Tanpanya, web yang stateless akan melupakanmu di setiap halaman."
+  ],
+  "art": "archive",
+  "dateLabel": "Privat Web",
+  "highlight": [
+   "1994",
+   "SET-COOKIE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Era pasca-cookie pihak ketiga.",
+  "lines": [
+   "Browser besar membatasi cookie pelacakan lintas situs secara default.",
+   "Ingatan web kini sedang dirundingkan ulang antara kenyamanan dan privasi."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi Browser",
+  "highlight": [
+   "DIBATASI"
+  ]
+ }
+}

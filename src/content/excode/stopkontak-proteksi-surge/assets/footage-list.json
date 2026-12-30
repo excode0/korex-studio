@@ -1,0 +1,223 @@
+{
+ "slug": "stopkontak-proteksi-surge",
+ "channel": "excode",
+ "title": "Stopkontak Proteksi Surge — Penjaga Petir Elektronikmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Petir dibuang ke tanah. Protektor surge mencengkeram lonjakan tegangan mematikan perangkat elektronikmu dari kerusakan seketika.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TEGANGAN NORMAL TERISOLASI — Tak menghantarkan apa pun.",
+   "dateLabel": "MOV siaga diam",
+   "brief": "Pada tegangan jaringan listrik rumah yang normal, varistor MOV di dalam stopkontak proteksi berperilaku sebagai isolator yang hampir sempurna. Arus listrik normal mengalir langsung ke perangkat elektronik penggunanya tanpa terganggu sama se",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LONJAKAN DATANG SEKETIKA — Tegangan melonjak gila.",
+   "dateLabel": "Petir jaringan listrik",
+   "brief": "Petir yang menyambar jaringan listrik atau switching besar dapat melontarkan lonjakan tegangan berlebih yang sangat besar ke rumah-rumah di jalurnya. Lonjakan mematikan itu dapat merambat dalam nanodetik menuju perangkat elektronik yang ter",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MOV MENCENGKERAM ALIR KE TANAH — Energi dibuang aman.",
+   "dateLabel": "Resistansi anjlok drastis",
+   "brief": "Tegangan berlebih itu membuat resistansi MOV anjlok drastis sehingga komponen pengaman itu mencengkeram lonjakan tersebut mengalirkannya ke kabel tanah. Energi lonjakan mematikan itulah yang dibuang aman ke tanah alih-alih masuk merusak sir",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · UMUR PAKAI TERBATAS — Ganti segera stopkontak.",
+   "dateLabel": "Indikator padam tanda",
+   "brief": "Setiap lonjakan besar yang dicengkeram MOV menghabiskan sedikit demi sedikit umur pakai komponen pengamannya itu selamanya. Indikator lampu protektor yang padam menandakan MOV-nya telah habis kapasitas cengkeramannya dan tidak lagi melindun",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — MOV mencengkeram kilat untuk perangkatmu.",
+   "dateLabel": "Keselamatan listrik",
+   "brief": "Varistor MOV stopkontak proteksi anjlok resistansinya saat lonjakan tegangan datang mencengkeramnya mengalirkan energi mematikan itu ke tanah. Indikator padam pada protektor menandakan umur cengkeramannya habis dan perangkatmu tak lagi terl",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Penjaga kilat sekecil stopkontak.",
+   "dateLabel": "Listrik rumah",
+   "brief": "Protektor surge adalah pengorban diri elektronik yang menyerap lonjakan mematikan demi perangkat rumah tanggamu. Sekali ia mencengkeram kilat besar, umur perlindungan menipisnya mulai berkurang selamanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Varistor MOV surge",
+   "caption": "Komponen pengaman yang resistansinya anjlok mencengkeram lonjakan tegangan mengalirkannya ke tanah melindungi perangkat elektronik penggunanya.",
+   "role": "CENGKERAM LONJAKAN",
+   "wikiTitle": "Metal oxide varistor",
+   "sourceUrl": "https://www.elecinsight.com/blog/metal-oxide-varistor-mov-overview-working-and-application",
+   "imageUrl": "https://res02.elecinsight.com/res/article/20210618/Resistors-1.jpg",
+   "pageTitle": "Metal Oxide Varistor (MOV) Overview: Working and Application",
+   "credit": "www.elecinsight.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/varistor-mov-surge",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/varistor-mov-surge.jpg",
+   "searchQuery": "Metal oxide varistor oxide"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tanah listrik stopkontak",
+   "caption": "Jalur pengaman ke tanah yang mengalirkan energi lonjakan tegangan berlebih menjauhi perangkat elektronik penggunanya yang berharga.",
+   "role": "ALIR KE TANAH",
+   "wikiTitle": "Electrical grounding",
+   "sourceUrl": "http://www.electrical-knowhow.com/2013/05/Introduction-to-Grounding-System-Design.html?m=1",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYkzKcwTyXrhUxCYB3bHo3gb-i9oz9geIpdTDdPR0wj0LeBxrLxA4aM6g0Fzsz-JrUNelzlkdioB4Z7zpzXLChqPo1f_QFOLK-Vhh4HVUOMuSZmaTqTRsIsUoCCbrQTQrrzRCWSLeMjWc/s640/fig+(5)+grounding+electrode+Types.JPG",
+   "pageTitle": "Introduction to Grounding System Design - Part One Electrical Knowhow",
+   "credit": "www.electrical-knowhow.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tanah-listrik-stopkontak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tanah-listrik-stopkontak.jpg",
+   "searchQuery": "Electrical grounding oxide"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Stopkontak proteksi rumah",
+   "caption": "Colokan pelindung yang perangkat elektronik rumah tangga penggunanya aman di balik cengkeraman MOV-nya setiap hari.",
+   "role": null,
+   "wikiTitle": "Power strips",
+   "sourceUrl": "https://www.touristsecrets.com/travel-accessories/8-best-3-foot-power-strip-for-2023/",
+   "imageUrl": "https://www.touristsecrets.com/wp-content/uploads/2023/09/8-best-3-foot-power-strip-for-2023-1695533891.jpg",
+   "pageTitle": "8 Best 3 Foot Power Strip for 2023 TouristSecrets",
+   "credit": "www.touristsecrets.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/stopkontak-proteksi-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/stopkontak-proteksi-rumah.jpg",
+   "searchQuery": "Power strips"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Lonjakan tegangan jaringan",
+   "caption": "Ledakan tegangan sesaat dari petir atau switching jaringan yang dapat merusak perangkat elektronik dalam nanodetik.",
+   "role": null,
+   "wikiTitle": "Voltage surge",
+   "sourceUrl": "https://www.cncele.com/hy2-5wd-system-rated-voltage-surge-zinc-oxide-arrester-arrester-product/",
+   "imageUrl": "https://cdnus.globalso.com/cncele/HY2.5WD-Surge-Arrester-2.png",
+   "pageTitle": "HY2.5WD System Rated voltage Surge Zinc Oxide Arrester Arrester CNC Electric",
+   "credit": "www.cncele.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lonjakan-tegangan-jaringan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lonjakan-tegangan-jaringan.png",
+   "searchQuery": "Voltage surge oxide"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

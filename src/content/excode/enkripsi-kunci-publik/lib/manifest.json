@@ -1,0 +1,241 @@
+{
+ "slug": "enkripsi-kunci-publik",
+ "title": "Kunci Publik — Kotak Surat yang Hanya Pemiliknya Bisa Buka",
+ "subtitle": "Enkripsi dengan kunci umum, dekripsi hanya dengan kunci privat",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Diffie–Hellman 1976 · RSA 1977",
+ "eraStart": "1977-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1977",
+ "status": "historis",
+ "statusNote": "Tanggal konsep 1976 dan RSA 1977 adalah tonggak yangmapan; keamanan praktis bergantung implementasi dan manajemen kunci.",
+ "contentWarning": "Konten edukasi kriptografi publik. Kunci publik dijelaskan sebagai konsep matematika terbuka, bukan panduan penyembunyian aktivitas ilegal.",
+ "hook": "Ada jenis brankas yang siapa pun bisa menguncinya, tapi hanya pemiliknya yang bisa membuka. Itulah kunci publik: kotak surat tertutup yang menggantung di depan rumahmu. Siapa pun bisa mengirim surat terkunci ke dalamnya — hanya kuncinya yang membuka isinya.",
+ "summary": "Kriptografi kunci publik (diperkenalkan konsepnya Diffie–Hellman 1976 dan diwujudkan sebagai RSA oleh Rivest, Shamir, dan Adleman 1977) memakai pasangan kunci matematis: kunci publik boleh dibagikan ke siapa pun untuk mengenkripsi, sedangkan kunci privat tetap rahasia untuk mendekripsi. Pasangan asimetris inilah yang memungkinkan komunikasi aman dan tanda tangan digital tanpa pernah berbagi rahasia terlebih dahulu.",
+ "cast": [
+  {
+   "label": "Kunci publik",
+   "caption": "Kunci terbuka yang dipakai siapa pun untuk mengenkripsi pesan ke pemiliknya.",
+   "role": "BOLEH DISIARKAN",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+   "wikiTitle": "Public-key cryptography",
+   "imageUrl": "/assets/photos/enkripsi-kunci-publik/kunci-publik.png",
+   "credit": "en.m.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "RSA 1977",
+   "caption": "Sistem kunci publik pertama yang dipublikasikan Rivest, Shamir, dan Adleman.",
+   "role": "1977",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29",
+   "wikiTitle": "RSA (cryptosystem)",
+   "imageUrl": "/assets/photos/enkripsi-kunci-publik/rsa-1977.png",
+   "credit": "www.simplilearn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Browser dan email aman",
+   "caption": "Tempat kriptografi kunci publik bekerja setiap hari tanpa terlihat.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+   "wikiTitle": "Public-key cryptography",
+   "imageUrl": "/assets/photos/enkripsi-kunci-publik/browser-dan-email-aman.png",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Pasangan kunci matematis",
+   "caption": "Hubungan satu arah antara kunci publik untuk enkripsi dan kunci privat untuk dekripsi.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+   "wikiTitle": "Public-key cryptography",
+   "imageUrl": "/assets/photos/enkripsi-kunci-publik/pasangan-kunci-matematis.png",
+   "credit": "www.twilio.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · KOTAK SURAT TERTUTUP",
+   "day": 0,
+   "dateLabel": "Siapa pun bisa mengunci",
+   "headline": "Hanya pemilik membuka.",
+   "lines": [
+    "Bayangkan kotak surat logam dengan slot di depan rumah.",
+    "Siapa pun bisa memasukkan amplop terkunci lewat slot itu.",
+    "Hanya pemilik dengan kunci yang bisa mengambil dan membacanya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KOTAK SURAT",
+    "KUNCI PRIVAT"
+   ]
+  },
+  {
+   "chapter": "BAB · 1976 KONSEP, 1977 WUJUD",
+   "day": 30,
+   "dateLabel": "Diffie–Hellman dan RSA",
+   "headline": "Berbagi tanpa berbagi rahasia.",
+   "lines": [
+    "Pada 1976 Diffie dan Hellman menguraikan gagasan kunci publik.",
+    "Setahun kemudian RSA mewujudkan sistem praktis pertamanya.",
+    "Untuk pertama kalinya, orang asing bisa berkomunikasi aman tanpa pernah bertemu."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "1976",
+    "1977 RSA"
+   ]
+  },
+  {
+   "chapter": "BAB · DUA KEGUNAAN SATU PASANGAN",
+   "day": 60,
+   "dateLabel": "Enkripsi dan tanda tangan",
+   "headline": "Kunci privat juga bisa menandatangani.",
+   "lines": [
+    "Kunci publik mengenkripsi, kunci privat mendekripsi pesan rahasia.",
+    "Dibalik, kunci privat menandatangani dan semua orang bisa memverifikasi dengan kunci publik.",
+    "Satu pasangan matematis melayani kerahasiaan dan keaslian sekaligus."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI",
+    "TANDA TANGAN"
+   ]
+  },
+  {
+   "chapter": "BAB · KERJA TAK TERLIHAT TIAP HARI",
+   "day": 90,
+   "dateLabel": "Browser dan sertifikat",
+   "headline": "Di balik gembokmu.",
+   "lines": [
+    "Setiap koneksi HTTPS memakai pertukaran kunci publik di awal handshake.",
+    "Email, VPN, dan tanda tangan digital memakai pasangan yang sama.",
+    "Kotak surat 1977 itu kini mengunci seluruh internet publik."
+   ],
+   "art": "street",
+   "highlight": [
+    "HTTPS",
+    "TIAP HARI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Berbagi kunci tanpa membocorkan rahasia.",
+  "lines": [
+   "Kunci publik mengunci untuk semua, kunci privat membuka hanya untuk pemilik.",
+   "Pasangan asimetris 1977 ini adalah fondasi kepercayaan digital modern."
+  ],
+  "art": "archive",
+  "dateLabel": "Kriptografi",
+  "highlight": [
+   "1977",
+   "RSA"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kuantum mengancam, kriptografi pasca-kuantum lahir.",
+  "lines": [
+   "Komputer kuantum cukup besar dapat mengancam RSA di masa depan.",
+   "Standar kriptografi pasca-kuantum kini disiapkan sebelum hari itu tiba."
+  ],
+  "art": "archive",
+  "dateLabel": "Kriptografi Masa Depan",
+  "highlight": [
+   "PQC"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Public-key cryptography",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RSA (cryptosystem)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Diffie–Hellman — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · KOTAK SURAT TERTUTUP",
+   "day": 0,
+   "dateLabel": "Siapa pun bisa mengunci",
+   "headline": "Hanya pemilik membuka.",
+   "lines": [
+    "Bayangkan kotak surat logam dengan slot di depan rumah.",
+    "Siapa pun bisa memasukkan amplop terkunci lewat slot itu.",
+    "Hanya pemilik dengan kunci yang bisa mengambil dan membacanya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "KOTAK SURAT",
+    "KUNCI PRIVAT"
+   ]
+  },
+  {
+   "chapter": "BAB · 1976 KONSEP, 1977 WUJUD",
+   "day": 30,
+   "dateLabel": "Diffie–Hellman dan RSA",
+   "headline": "Berbagi tanpa berbagi rahasia.",
+   "lines": [
+    "Pada 1976 Diffie dan Hellman menguraikan gagasan kunci publik.",
+    "Setahun kemudian RSA mewujudkan sistem praktis pertamanya.",
+    "Untuk pertama kalinya, orang asing bisa berkomunikasi aman tanpa pernah bertemu."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "1976",
+    "1977 RSA"
+   ]
+  },
+  {
+   "chapter": "BAB · DUA KEGUNAAN SATU PASANGAN",
+   "day": 60,
+   "dateLabel": "Enkripsi dan tanda tangan",
+   "headline": "Kunci privat juga bisa menandatangani.",
+   "lines": [
+    "Kunci publik mengenkripsi, kunci privat mendekripsi pesan rahasia.",
+    "Dibalik, kunci privat menandatangani dan semua orang bisa memverifikasi dengan kunci publik.",
+    "Satu pasangan matematis melayani kerahasiaan dan keaslian sekaligus."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI",
+    "TANDA TANGAN"
+   ]
+  },
+  {
+   "chapter": "BAB · KERJA TAK TERLIHAT TIAP HARI",
+   "day": 90,
+   "dateLabel": "Browser dan sertifikat",
+   "headline": "Di balik gembokmu.",
+   "lines": [
+    "Setiap koneksi HTTPS memakai pertukaran kunci publik di awal handshake.",
+    "Email, VPN, dan tanda tangan digital memakai pasangan yang sama.",
+    "Kotak surat 1977 itu kini mengunci seluruh internet publik."
+   ],
+   "art": "street",
+   "highlight": [
+    "HTTPS",
+    "TIAP HARI"
+   ]
+  }
+ ]
+}

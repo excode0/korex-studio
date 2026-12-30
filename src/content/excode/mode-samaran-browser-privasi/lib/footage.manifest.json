@@ -1,0 +1,79 @@
+{
+ "slug": "mode-samaran-browser-privasi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Samaran bukan jubah gaib. Mode penyamaran browser hanya menghapus jejak lokal bukan menyembunyikanmu dari internet....\"",
+   "expectedFile": "footage/mode-samaran-browser-privasi/prolog.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HAPUS JEJAK DI PERANGKAT SENDIRI — Sesi berakhir bersih.",
+   "description": "Footage bab: Sesi berakhir bersih. (Riwayat lokal dibuang). Narasi: Mode samaran memerintahkan peramban tidak mencatat riwayat kunjungan, cookie, dan data formulir selama sesinya berjalan. Begitu jendela samaran ditutup, semua j...",
+   "expectedFile": "footage/mode-samaran-browser-privasi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ISP TETAP MELIHAT SEMUANYA — Alamat IP tercatat.",
+   "description": "Footage bab: Alamat IP tercatat. (Jaringan luar browser). Narasi: Penyedia layanan internetmu tetap dapat melihat setiap situs yang kau kunjungi selama mode samaran aktif sekalipun. Jaringan kantor, sekolah, dan WiFi publik ju...",
+   "expectedFile": "footage/mode-samaran-browser-privasi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SITUS JUGA MELIHATMU — Alamat dan waktu tercatat.",
+   "description": "Footage bab: Alamat dan waktu tercatat. (Tujuan kunjungan tahu). Narasi: Situs web yang kau kunjungi tetap mencatat kedatanganmu, alamat IP-mu, dan halaman yang kau buka di servernya. Mode samaran tidak mengubah apa pun yang dilihat ...",
+   "expectedFile": "footage/mode-samaran-browser-privasi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VPN ADALAH CERITA LAIN — Teknologi terpisah total.",
+   "description": "Footage bab: Teknologi terpisah total. (Anonimitas sesungguhnya). Narasi: Anonimitas jaringan yang sesungguhnya memerlukan teknologi terpisah seperti VPN atau jaringan Tor yang mengenkripsi lalu lintas. VPN menyembunyikan aktivitasmu ...",
+   "expectedFile": "footage/mode-samaran-browser-privasi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Samaran hanya untuk perangkatmu sendiri.",
+   "description": "Footage penutup jawaban: Riwayat lokal dihapus peramban tetapi ISP, jaringan, dan situs tetap melihat aktivitasmu. Anonimitas jaringan memerlukan VPN atau Tor sebaga...",
+   "expectedFile": "footage/mode-samaran-browser-privasi/vonis.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hantu lokal bukan hantu jaringan.",
+   "description": "Footage sesudahnya: Mode samaran menghapus bayanganmu di komputer sendiri bukan di internet luas. Siapa pun di jalur jaringan tetap dapat melacak kunjunganmu se...",
+   "expectedFile": "footage/mode-samaran-browser-privasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mode-samaran-browser-privasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "kabel-koaksial-tv",
+ "channel": "excode",
+ "title": "Kabel Koaksial — Tembaga Tengah Terbungkus Perisai",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kabel tembaga tengah terbungkus perisai. Koaksial TV menjaga sinyalnya di dalam perisai jalin tembaga dari interferensi luarnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · INTI TEMBAGA DI TENGAH — Satu sumbu bersama.",
+   "dateLabel": "Konsentris sempurna",
+   "brief": "Di pusat kabel koaksial terdapat satu konduktor tembaga yang dikelilingi secara konsentris sempurna oleh lapisan dielektrik plastiknya itu. Kesimetrisan aksial itulah yang membuat medan listrik sinyal televisi tertutup rapi di dalam kabel k",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PERISAI MENJALIN SEKELILING — Penghantar balik sekaligus perisai.",
+   "dateLabel": "Jalin logam pelindung",
+   "brief": "Di sekeliling dielektrik kabel koaksial terdapat jalinan logam tipis yang berfungsi ganda sebagai penghantar balik sinyal dan perisai luarnya sekaligus. Perisai jalin itulah yang memblokir interferensi elektromagnetik dari kabel listrik dan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 75 OHM TANPA PANTULAN — Sinyal mengalir mulus.",
+   "dateLabel": "Impedansi televisi standar",
+   "brief": "Kabel koaksial televisi dirancang dengan impedansi karakteristik tujuh puluh lima ohm yang menyelaraskan sinyal televisinya tanpa pantulan mengganggu gambarnya. Kesesuaian impedansi itulah yang membuat sinyal mengalir mulus dari antena atau",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KONEKTOR F DIPUTAR KENCANG — Sambungan bersih terjaga.",
+   "dateLabel": "Ujung kabel televisi",
+   "brief": "Konektor F ulir di ujung kabel koaksial diputar kencang pada soket televisi dan splitter rumahnya untuk sambungan sinyal yang bersih. Kekencangan konektor itulah yang menjaga perisai jalin tetap terhubung tanah dan sinyal pusatnya tidak boc",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tembaga di tengah, perisai di sekelilingnya menjaga sinyal.",
+   "dateLabel": "Kabel televisi",
+   "brief": "Kabel koaksial televisi membawa sinyal melalui konduktor tembaga pusatnya yang konsentris dikelilingi dielektrik dan perisai jalin logam berfungsi ganda sebagai penghantar balik dan pemblokir interferensi luarnya. Impedansi tujuh puluh lima",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Simetri aksial penjaga gambar televisi kabelmu.",
+   "dateLabel": "TV kabel rumah",
+   "brief": "Kabel koaksial adalah tembaga tengah terbungkus perisai jalin yang menjaga sinyal televisi tetap bersih dari interferensi luarnya di setiap rumah penggunanya. Konsentrisitas geometrisnya adalah prinsip yang membuat gambar kabel jernih hingg",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Konduktor pusat koaksial",
+   "caption": "Kawat tembaga tengah kabel koaksial pembawa sinyal televisi yang dikelilingi dielektrik dan perisai jalinnnya.",
+   "role": "INTI TEMBAGA",
+   "wikiTitle": "Coaxial cable",
+   "sourceUrl": "https://vericable.com/ru/what-is-coaxial-cable-and-how-to-identify-it-2/",
+   "imageUrl": "https://vericable.com/wp-content/uploads/2023/06/coaxial-cable.jpg",
+   "pageTitle": "Ð§ÑÐ¾ ÑÐ°ÐºÐ¾Ðµ ÐºÐ¾Ð°ÐºÑÐ¸Ð°Ð»ÑÐ½ÑÐ¹ ÐºÐ°Ð±ÐµÐ»Ñ Ð¸ ÐºÐ°Ðº ÐµÐ³Ð¾ Ð¸Ð´ÐµÐ½ÑÐ¸ÑÐ¸ÑÐ¸ÑÐ¾Ð²Ð°ÑÑ? - ÐÐÐ¡Ð¢ÐÐ¯Ð©ÐÐ ÐÐ°Ð±ÐµÐ»Ð¸",
+   "credit": "vericable.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konduktor-pusat-koaksial",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konduktor-pusat-koaksial.jpg",
+   "searchQuery": "Coaxial cable coaxial"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Perisai jalin koaksial",
+   "caption": "Jalin logam sekeliling kabel yang berfungsi penghantar balik sekaligus perisai interferensi sinyal tengahnya dari luar.",
+   "role": "PERISAI JALIN",
+   "wikiTitle": "Coaxial shield",
+   "sourceUrl": "https://coaxialcable.en.made-in-china.com/product/PFVTacDhauAi/China-RG6-Quad-Shield-Coaxial-Cable-Unleash-The-Power-of-Your-Digital-Signals-Coaxial-Cable.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00QkNWRCfyhdUG/RG6-Quad-Shield-Coaxial-Cable-Unleash-The-Power-of-Your-Digital-Signals-Coaxial-Cable.webp",
+   "pageTitle": "RG6 Quad Shield Coaxial Cable Unleash The Power of Your Digital Signals Coaxial Cable - Rg59 Coaxial Cable and Cable Coaxial",
+   "credit": "coaxialcable.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perisai-jalin-koaksial",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perisai-jalin-koaksial.webp",
+   "searchQuery": "Coaxial shield coaxial"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Instalasi TV kabel rumah",
+   "caption": "Jaringan kabel koaksial rumah yang membawa sinyal televisi bersih dari antena dan jaringan kabel luarnya setiap hari.",
+   "role": null,
+   "wikiTitle": "Home cable installations",
+   "sourceUrl": "https://www.soleengineering.com.my/7-tips-for-installing-coaxial-cable-wiring-beginners-guide/",
+   "imageUrl": "https://www.soleengineering.com.my/wp-content/uploads/2021/03/Simple-Work-Blog-Banner-6-1-1889x1260.png",
+   "pageTitle": "7 Tips for Installing Coaxial Cable Wiring - Beginnerâs Guide - SOLE ENGINEERING",
+   "credit": "www.soleengineering.com.my",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/instalasi-tv-kabel-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/instalasi-tv-kabel-rumah.jpg",
+   "searchQuery": "Home cable installations coaxial"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Impedansi 75 ohm koaksial",
+   "caption": "Standar tahanan karakteristik kabel koaksial televisi yang menyelaraskan sinyalnya tanpa pantulan mengganggu gambarnya.",
+   "role": null,
+   "wikiTitle": "75 Ohm standar",
+   "sourceUrl": "https://www.markertek.com/product/l-5-5cuhd-328/canare-l-5-5cuhd-12g-sdi-75-ohm-video-coaxial-cable-328-feet-boxed",
+   "imageUrl": "https://www.markertek.com/productImage/alternate-1/hi-res/L-5-5CUHD-328.JPG",
+   "pageTitle": "Canare L-5.5CUHD 12G-SDI 75 OHM Video Coaxial Cable - 328 Feet/Boxed",
+   "credit": "www.markertek.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/impedansi-75-ohm-koaksial",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/impedansi-75-ohm-koaksial.jpg",
+   "searchQuery": "75 Ohm standar coaxial"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

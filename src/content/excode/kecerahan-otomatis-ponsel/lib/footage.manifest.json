@@ -1,0 +1,79 @@
+{
+ "slug": "kecerahan-otomatis-ponsel",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Layar terang di bawah Matahari. Sensor cahaya ponsel mengukur ruangan lalu menyesuaikan kecerahan layar agar terbaca dan...\"",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/prolog.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERANG DIKUkur TERUS — Kecil tapi siaga.",
+   "description": "Footage bab: Kecil tapi siaga. (Sensor depan). Narasi: Sensor cahaya sekitar yang mungil di sisi kamera depan terus mengukur terang sekeliling ponsel. Pengukuran itu berlangsung berkali-kali dalam sedetik tanpa disa...",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · NAIK DI BAWAH MATAHARI — Terbaca atau silau.",
+   "description": "Footage bab: Terbaca atau silau. (Penyesuaian terang). Narasi: Berpindah ke bawah Matahari membuat sistem menaikkan kecerahan layar agar konten tetap terbaca. Peningkatan itu menjaga kontras layar terhadap cahaya lingkungan...",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TURUN DI RUANGAN REDUP — Mata dan baterai.",
+   "description": "Footage bab: Mata dan baterai. (Hemat dan nyaman). Narasi: Memasuki ruangan redup atau bioskop membuat layar otomatis turun jauh lebih lembut. Kecerahan rendah mengurangi silau mata sekaligus menghemat baterai secara ny...",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BELAJAR DARI GESERANMU — Preferensi direkam lokal.",
+   "description": "Footage bab: Preferensi direkam lokal. (Kecerahan adaptif). Narasi: Setiap kali pengguna menggeser kecerahan manual pada cahaya tertentu, sistem mencatatnya diam-diam. Catatan itu menjadi tebakan layar berikutnya pada tingkat ca...",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Layar mengikuti cahaya ruangan.",
+   "description": "Footage penutup jawaban: Sensor mengukur terang lalu layar menyesuaikan dalam sekejap. Kecerahan adaptif mempelajari geseranmanual pengguna....",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/vonis.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terbaca di siang, lembut di malam.",
+   "description": "Footage sesudahnya: Satu sensor kecil mengatur dua dunia cahaya yang berlawanan. Mata dan baterai sama-sama diuntungkan penyesuaian ini....",
+   "expectedFile": "footage/kecerahan-otomatis-ponsel/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kecerahan-otomatis-ponsel/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

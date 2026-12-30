@@ -1,0 +1,266 @@
+{
+ "slug": "smtp-email-perjalanan",
+ "title": "SMTP — Suratmu Melompat dari Server ke Server",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3457,
+ "totalSeconds": 115.2,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "RFC 5321 Modern",
+   "headline": "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan.",
+   "lines": [
+    "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan. Ia diserahkan ke server suratmu, yang bertanya DNS menemukan server penerima, lalu meneruskannya dari server ke server — seperti surat pos yang berganti tangan di tiap kota."
+   ],
+   "audioSec": 16.432,
+   "startFrame": 0,
+   "durationFrames": 493,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung"
+    },
+    {
+     "index": 1,
+     "text": "ke kota tujuan. Ia diserahkan ke server suratmu,"
+    },
+    {
+     "index": 2,
+     "text": "yang bertanya DNS menemukan server penerima,"
+    },
+    {
+     "index": 3,
+     "text": "lalu meneruskannya dari server ke server — seperti surat pos"
+    },
+    {
+     "index": 4,
+     "text": "yang berganti tangan di tiap kota."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · SURAT TIDAK TERBANG LANGSUNG",
+   "day": 0,
+   "dateLabel": "Store-and-forward",
+   "headline": "Berhenti di tiap kota.",
+   "lines": [
+    "Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima.",
+    "Server itu lalu meneruskannya ke server penerima tujuan.",
+    "Setiap lompatan dicatat sidik waktunya di header pesan."
+   ],
+   "audioSec": 13.54,
+   "startFrame": 493,
+   "durationFrames": 406,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima."
+    },
+    {
+     "index": 1,
+     "text": "Server itu lalu meneruskannya ke server penerima tujuan."
+    },
+    {
+     "index": 2,
+     "text": "Setiap lompatan dicatat sidik waktunya di header pesan."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · DNS MENUNJUKKAN KANTOR POS TUJUAN",
+   "day": 30,
+   "dateLabel": "Catatan MX",
+   "headline": "Peta server surat domain.",
+   "lines": [
+    "Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan?",
+    "Jawabannya adalah catatan MX yang menunjuk hostname server penerima.",
+    "Tanpa catatan itu, suratmu tidak tahu kantor pos mana yang harus dituju."
+   ],
+   "audioSec": 14.765,
+   "startFrame": 899,
+   "durationFrames": 443,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan?"
+    },
+    {
+     "index": 1,
+     "text": "Jawabannya adalah catatan MX yang menunjuk hostname server penerima."
+    },
+    {
+     "index": 2,
+     "text": "Tanpa catatan itu, suratmu tidak tahu kantor pos mana yang harus dituju."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · DITERIMA BARU DIBACA",
+   "day": 60,
+   "dateLabel": "IMAP/POP3",
+   "headline": "SMTP hanya mengantar.",
+   "lines": [
+    "Setelah tiba, pesan disimpan di mailbox server penerima.",
+    "Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman.",
+    "SMTP adalah truk posnya; mailbox adalah laci rumahnya."
+   ],
+   "audioSec": 14.755,
+   "startFrame": 1342,
+   "durationFrames": 443,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Setelah tiba, pesan disimpan di mailbox server penerima."
+    },
+    {
+     "index": 1,
+     "text": "Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman."
+    },
+    {
+     "index": 2,
+     "text": "SMTP adalah truk posnya; mailbox adalah laci rumahnya."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · 1982 DISTANDARKAN",
+   "day": 90,
+   "dateLabel": "RFC 821 lalu 5321",
+   "headline": "Bahasa surat yang awet.",
+   "lines": [
+    "SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini.",
+    "Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama bentuknya.",
+    "Surat digital tertua yang kita pakai setiap hari itu berumur empat dekade lebih."
+   ],
+   "audioSec": 21.732,
+   "startFrame": 1785,
+   "durationFrames": 652,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan"
+    },
+    {
+     "index": 1,
+     "text": "menjadi RFC 5321 yang berlaku kini."
+    },
+    {
+     "index": 2,
+     "text": "Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama bentuknya."
+    },
+    {
+     "index": 3,
+     "text": "Surat digital tertua yang kita pakai"
+    },
+    {
+     "index": 4,
+     "text": "setiap hari itu berumur empat dekade lebih."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Protokol Email",
+   "headline": "Email adalah surat berantai yang sopan.",
+   "lines": [
+    "Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS.",
+    "SMTP yang berumur 1982 itu masih mengantar suratmu hari ini."
+   ],
+   "audioSec": 12.405,
+   "startFrame": 2437,
+   "durationFrames": 372,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS."
+    },
+    {
+     "index": 1,
+     "text": "SMTP yang berumur 1982 itu masih mengantar suratmu hari ini."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Email Modern",
+   "headline": "Submission kini terpisah rapi.",
+   "lines": [
+    "Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi.",
+    "Truk posnya kini memakai gerbang terpisah untuk warga."
+   ],
+   "audioSec": 8.985,
+   "startFrame": 2809,
+   "durationFrames": 270,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi."
+    },
+    {
+     "index": 1,
+     "text": "Truk posnya kini memakai gerbang terpisah untuk warga."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Simple Mail Transfer Protocol.",
+    "IETF — RFC 5321 — SMTP.",
+    "Wikipedia EN — MX record.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 3079,
+   "durationFrames": 378,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Simple Mail Transfer Protocol."
+    },
+    {
+     "index": 2,
+     "text": "IETF — RFC 5321 — SMTP."
+    },
+    {
+     "index": 3,
+     "text": "Wikipedia EN — MX record."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "tor-bawang-berlapis",
+ "channel": "excode",
+ "title": "Tor — Bawang Berlapis untuk Anonimitas",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Pesanmu melewati 3 relay Tor, dibungkus 3 lapis enkripsi seperti bawang. Setiap relay hanya mengupas satu lapis dan hanya tahu tetangganya langsung — tak satu pun tahu asal dan tujuan sekaligus. Sejak 2004 untuk publik. Bisakah pesan punya ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA LAPIS BAWANG — Satu kupas per relay.",
+   "dateLabel": "Entry–middle–exit",
+   "brief": "Pesanmu dibungkus tiga lapis enkripsi sebelum berangkat. Relay pertama mengupas lapisan luar dan hanya tahu kamu dan relay kedua. Relay terakhir mengupas sisa lapisan dan meneruskan ke tujuan, tanpa tahu sumbernya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TAK ADA YANG TAHU KEDUANYA — Desain ketidaktahuan.",
+   "dateLabel": "Pengetahuan parsial",
+   "brief": "Relay mana pun hanya mengenal tetangga langsungnya dalam rantai. Tidak ada satu relay pun yang memegang asal dan tujuan sekaligus. Itulah jantung anonimitas Tor: ketidaktahuan yang terdistribusi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 2004 UNTUK PUBLIK — Dari lab riset jadi proyek nirlaba.",
+   "dateLabel": "The Onion Router",
+   "brief": "Tor lahir dari riset di Naval Research Laboratory pada akhir 1990-an. Pada 2004 perangkat lunaknya dirilis untuk publik dan proyeknya menjadi nirlaba. Jurnalis dan warga biasa kemudian menjadi pengguna regulernya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH LAMBAT, LEBIH AMAN — Tiga lompatan sukarelawan.",
+   "dateLabel": "Harga anonimitas",
+   "brief": "Rute tiga relay dan enkripsi berlapis menambah latensi dibanding internet langsung. Kelebihannya adalah pemisahan identitas dari tujuan pada tiap hop. Tor menukar kecepatan dengan kerahasiaan yang terdistribusi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bawang yang menjaga rahasia.",
+   "dateLabel": "Anonimitas Jaringan",
+   "brief": "Tiga relay mengupas tiga lapis, dan tak satu pun tahu asal dan tujuan sekaligus. Anonimitas Tor lahir dari ketidaktahuan yang dibagi rata.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai luas untuk jurnalisme aman.",
+   "dateLabel": "Teknologi Privasi",
+   "brief": "Tor Browser dipakai jurnalis, aktivis, dan peneliti di seluruh dunia. Bawang 2004 itu kini adalah infrastruktur kebebasan informasi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tiga relay Tor",
+   "caption": "Entry, middle, dan exit guard yang masing-masing mengupas satu lapis enkripsi.",
+   "role": "3 RELAY",
+   "wikiTitle": "Tor (network)",
+   "sourceUrl": "https://www.wordfence.com/learn/the-tor-network-faq/",
+   "imageUrl": "https://www.wordfence.com/wp-content/uploads/2015/12/HowTorWorks_1340px.png",
+   "pageTitle": "The Tor Network - FAQ",
+   "credit": "www.wordfence.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tiga-relay-tor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tiga-relay-tor.png",
+   "searchQuery": "Tor (network) network"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rilis publik 2004",
+   "caption": "Perangkat lunak Tor diluncurkan untuk publik oleh proyek Tor.",
+   "role": "2004",
+   "wikiTitle": "Tor (anonymity network)",
+   "sourceUrl": "https://www.zenarmor.com/docs/network-security-tutorials/what-is-tor",
+   "imageUrl": "https://www.zenarmor.com/docs/assets/images/how-tor-works-54c61fa805e3066ff7471dde3d058e36.png",
+   "pageTitle": "What is Tor? - zenarmor.com",
+   "credit": "www.zenarmor.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rilis-publik-2004",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rilis-publik-2004.png",
+   "searchQuery": "Tor (anonymity network) network"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Jaringan relay sukarelawan global",
+   "caption": "Infrastruktur tersebar yang mengantar lalu lintas Tor lapis demi lapis.",
+   "role": null,
+   "wikiTitle": "Tor (network)",
+   "sourceUrl": "https://gate.ac/learn/articles/what-is-the-tor-network/131",
+   "imageUrl": "https://gimg.staticimgs.com/learn/85fa04e8a68ea0e09b5e4cb3191f187be5843c08.jpg",
+   "pageTitle": "What Is the Tor Network?",
+   "credit": "gate.ac",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jaringan-relay-sukarelawan-global",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jaringan-relay-sukarelawan-global.jpg",
+   "searchQuery": "Tor (network) network"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Enkripsi berlapis bawang",
+   "caption": "Pembungkusan pesan dalam lapisan yang dikupas satu per satu oleh tiap relay.",
+   "role": null,
+   "wikiTitle": "Tor (network)",
+   "sourceUrl": "https://windscribe.com/blog/what-is-tor/",
+   "imageUrl": "https://windscribe.com/blog/content/images/2024/11/OnionRoutingDiagram_v1-1.png",
+   "pageTitle": "What is Tor? Understanding the Tor Network & How It Works",
+   "credit": "windscribe.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/enkripsi-berlapis-bawang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/enkripsi-berlapis-bawang.jpg",
+   "searchQuery": "Tor (network) network"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

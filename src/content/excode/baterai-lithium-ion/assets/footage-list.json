@@ -1,0 +1,240 @@
+{
+ "slug": "baterai-lithium-ion",
+ "channel": "excode",
+ "title": "Baterai Lithium-ion — Kursi Goyang Ion",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Di dalam ponselmu, lithium tidak benar-benar ‘terbakar’ untuk menghasilkan listrik. Ion-ionnya digoyang bolak-balik antara dua elektroda, seperti kursi goyang mikroskopis: saat mengisi daya mereka menyeberang ke grafit, saat dipakai mereka ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Lithium-ion battery",
+    "title": "archive.org:mg_0254-SPOKANE_RIVER_FORUM_PRESENTS_LITHIUM-ION_BATTERY_DISPOSAL_EVENT — SPOKANE RIVER FORUM PRESENTS LITHIUM-ION BATTERY DISPOSAL EVENT",
+    "sourceUrl": "https://archive.org/download/mg_0254-SPOKANE_RIVER_FORUM_PRESENTS_LITHIUM-ION_BATTERY_DISPOSAL_EVENT/SPOKANE_RIVER_FORUM_PRESENTS_LITHIUM-ION_BATTERY_DISPOSAL_EVENT.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KURSI GOYANG ION — Mengisi adalah pindah alamat.",
+   "dateLabel": "Bolak-balik elektroda",
+   "brief": "Saat baterai diisi, ion lithium dipaksa menyeberang dan menetap di anoda grafit. Saat dipakai, ion itu kembali ke katoda sambil melepaskan elektron lewat sirkuit luar. Listrik yang kamu pakai adalah arus dari kepulangan para ion itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1991 KE PASARAN — Sel yang bisa diisi ulang.",
+   "dateLabel": "Sony komersial pertama",
+   "brief": "Pada 1991 Sony memasarkan sel lithium-ion komersial pertama untuk kamera video. Kepadatan energinya jauh melampaui baterai isi ulang generasi sebelumnya. Ponsel dan laptop portabel yang ramping lahir dari keping ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENUA JUGA — Siklus dan panas mempercepat.",
+   "dateLabel": "Kapasitas turun",
+   "brief": "Setiap siklus penuh mengurangi kapasitas maksimum secara bertahap. Panas dan tegangan ekstrem mempercepat degradasi sel. Itulah sebabnya baterai lama bertahan lebih singkat dari barunya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN SATU KIMIA — Rasa berbeda, keluarga sama.",
+   "dateLabel": "LCO, NMC, LFP",
+   "brief": "Katoda lithium-ion hadir dalam banyak resep: LCO, NMC, LFP, dan lainnya. Masing-masing menukar kepadatan energi dengan keamanan dan umur. Mobil listrik dan ponsel memilih keseimbangan berbeda dari keluarga yang sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Energi dari bolak-balik.",
+   "dateLabel": "Elektrokimia",
+   "brief": "Ion lithium bergoyang antara elektroda menyimpan dunia portabelmu. Baterai yang menua adalah harga dari goyangan yang tak pernah benar-benar gratis.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Solid-state mengintip.",
+   "dateLabel": "Riset Baterai",
+   "brief": "Baterai dengan elektrolit padat diteliti untuk kepadatan dan keamanan lebih tinggi. Kursi goyang ion itu mungkin segera berganti lantai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ion lithium bergoyang",
+   "caption": "Pembawa muatan yang berpindah antara katoda dan anoda saat isi dan pakai.",
+   "role": "BOLAK-BALIK",
+   "wikiTitle": "Lithium-ion battery",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Li_ion_laptop_battery.jpg",
+   "pageTitle": "File:Li ion laptop battery.jpg",
+   "credit": "Kristoferb",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/ion-lithium-bergoyang.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_ion_laptop_battery.jpg?width=1400",
+   "existingFile": "photos/ion-lithium-bergoyang.jpg",
+   "sizeBytes": 590565
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sel komersial 1991",
+   "caption": "Baterai lithium-ion pertama yang dipasarkan Sony pada 1991.",
+   "role": "1991",
+   "wikiTitle": "Lithium-ion battery",
+   "sourceUrl": "https://blog.upsbatterycenter.com/lithium-ion-battery-history-functions/",
+   "imageUrl": "https://blog.upsbatterycenter.com/wp-content/uploads/2018/12/Varta-Lithium-Ion-Accumulator.jpg",
+   "pageTitle": "Lithium-Ion Battery History & Functions - News about Energy Storage, Batteries, Climate Change and the Environment",
+   "credit": "blog.upsbatterycenter.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sel-komersial-1991.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_ion_laptop_battery.jpg?width=1400",
+   "existingFile": "photos/sel-komersial-1991.jpg",
+   "sizeBytes": 590565,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sel-komersial-1991.jpg",
+   "searchQuery": "Lithium-ion battery lithium"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ponsel dan mobil listrik",
+   "caption": "Perangkat yang hidup dari goyangan ion lithium-ion.",
+   "role": null,
+   "wikiTitle": "Lithium-ion battery",
+   "sourceUrl": "https://www.thermofisher.com/blog/materials/electrolyte-materials-in-lithium-ion-batteries/",
+   "imageUrl": "https://www.thermofisher.com/blog/wp-content/uploads/sites/7/2018/11/li-ion20battery.jpg",
+   "pageTitle": "Electrolyte Materials in Lithium-Ion Batteries - Advancing Materials",
+   "credit": "www.thermofisher.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ponsel-dan-mobil-listrik.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_ion_laptop_battery.jpg?width=1400",
+   "existingFile": "photos/ponsel-dan-mobil-listrik.jpg",
+   "sizeBytes": 590565,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ponsel-dan-mobil-listrik.jpg",
+   "searchQuery": "Lithium-ion battery lithium"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kapasitas menurun per siklus",
+   "caption": "Penurunan kapasitas terukur yang terjadi bertahap setiap pengisian dan pemakaian.",
+   "role": null,
+   "wikiTitle": "Lithium-ion battery",
+   "sourceUrl": "https://www.idefix.com/bs-battery-bsli-0406-lithium-ion-battery-motosiklet-akusu-p-1768498",
+   "imageUrl": "https://image01.idefix.com/resize/1500/0/product/1768498/bs-battery-bsli-0406-lithium-ion-battery-motosiklet-akusu-66c3519c2835f.jpg",
+   "pageTitle": "BS BATTERY BSLI-04/06 Lithium-Ion Battery Motosiklet AkÃ¼sÃ¼",
+   "credit": "www.idefix.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kapasitas-menurun-per-siklus.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_ion_laptop_battery.jpg?width=1400",
+   "existingFile": "photos/kapasitas-menurun-per-siklus.jpg",
+   "sizeBytes": 590565,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kapasitas-menurun-per-siklus.jpg",
+   "searchQuery": "Lithium-ion battery lithium"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

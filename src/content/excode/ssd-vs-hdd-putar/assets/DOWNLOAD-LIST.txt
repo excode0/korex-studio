@@ -1,0 +1,59 @@
+DOWNLOAD LIST — ssd-vs-hdd-putar (channel excode)
+Judul: SSD vs HDD — Chip Senyap vs Piringan Berputar
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Solid-state drive, Hard disk drive, Flash memory, SSD vs HDD
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hard disk klasik menyimpan data di piringan logam yang berputar ribuan putaran per menit, dibaca lengan mekanik yang menari di atasnya. SSD 
+     Isi narasi:  SSD vs HDD — Chip Senyap vs Piringan Berputar
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Putar dan luncur.
+     Isi narasi:  Di dalam HDD ada piringan magnetis yang berputar ribuan kali per menit. Lengan mekanik melayang di atasnya membaca pola magnetik. Kecepatan aksesnya dibatasi se
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tanpa satu pun gerak.
+     Isi narasi:  SSD menyimpan data dalam sel NAND yang menahan muatan listrik. Tidak ada piringan, tidak ada lengan, tidak ada getaran. Akses acaknya melesat karena tidak ada y
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: HDD masih menang.
+     Isi narasi:  SSD jauh lebih cepat, tetapi lebih mahal per terabyte di kapasitas besar. Untuk arsip video dan cadangan raksasa, HDD tetap ekonomis. Pasar membagi peran: SSD u
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Guncangan bukan masalah.
+     Isi narasi:  Laptop dengan HDD rusak parah saat terjatuh di piringannya. SSD yang tanpa gerak jauh lebih tahan terhadap guncangan dan getaran. Senangnya bekerja dari pangkua
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Satu senyap dan kilat, satu murah dan lapang.
+     Isi narasi:  SSD mengandalkan chip tanpa gerak; HDD mengandalkan piringan ekonomis. Komputer modern sering memakai keduanya, masing-masing pada tugas terbaiknya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: NVMe memper lebar jurang.
+     Isi narasi:  Antarmuka NVMe modern melipatgandakan lagi keunggulan SSD atas HDD. Piringan berputar kini adalah teknologi warisan yang terhormat.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "ban-sepeda-valve-pentil",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Udara ban tak keluar kembali. Pentil Presta sepeda menahan tekanan banmu dengan jarum katup pegas satu arahnya....\"",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/prolog.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEBATANG JARUM KECIL — Pegas menahan rapat.",
+   "description": "Footage bab: Pegas menahan rapat. (Ujung pentil Presta). Narasi: Di ujung pentil Presta yang sempit dan berulir terdapat jarum pegas kecil yang menutup lubang udara ban sepeda dari dalam. Pegas jarum itu selalu mendorong jaru...",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · POMPA MENYKAN JARUM TURUN — Udara masuk mengisi.",
+   "description": "Footage bab: Udara masuk mengisi. (Tekanan dari luar). Narasi: Saat pompa menekan, tekanan udara pompa mendorong jarum pentil itu turun melawan pegasnya membuka lubang udara ban. Udara bertekanan tinggi dari pompa mengalir ...",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TEKANAN BAN MENUTUP RAPAT — Tak pernah keluar sendiri.",
+   "description": "Footage bab: Tak pernah keluar sendiri. (Dari dalam menekan). Narasi: Begitu pompa dilepaskan, tekanan udara di dalam ban sepeda yang tinggi mendorong jarum pentil itu menutup kembali rapat. Tekanan dari dalam itulah yang justru m...",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TUTUP KECIL SEKADAR PELINDUNG — Bukan penahan tekanan.",
+   "description": "Footage bab: Bukan penahan tekanan. (Di ujung pentil). Narasi: Tutup plastik atau logam kecil di ujung pentil sepeda hanya melindungi jarumnya dari kotoran dan benturan luar saja. Tutup itu sama sekali tidak menahan tekanan...",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tekanan ban menyegel pentilnya sendiri.",
+   "description": "Footage penutup jawaban: Jarum pegas Presta diturunkan tekanan pompa untuk membuka udara masuk, lalu tekanan ban dari dalam menutupnya rapat kembali. Tutup kecil di ...",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/vonis.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pentil kecil penjaga udara rodamu.",
+   "description": "Footage sesudahnya: Pentil Presta adalah katup satu arah pegas yang bekerja hanya oleh tekanan dari dua arah berlawanan saja. Udara ban sepeda tetap keras bermi...",
+   "expectedFile": "footage/ban-sepeda-valve-pentil/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ban-sepeda-valve-pentil/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "komputer-kuantum-qubit",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Qubit bisa berada di antara 0 dan 1 sekaligus — bukan nol, bukan satu. Dengan 50 qubit yang terikat, ruang keadaannya me...\"",
+   "expectedFile": "footage/komputer-kuantum-qubit/prolog.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BUKAN NOL ATAU SATU — Campuran keduanya sekaligus.",
+   "description": "Footage bab: Campuran keduanya sekaligus. (Superposisi qubit). Narasi: Bit klasik selalu tepat 0 atau 1 dalam satu waktu. Qubit dapat berada dalam campuran terukur keduanya — superposisi. Satu qubit membawa kemungkinan, bukan kepas...",
+   "expectedFile": "footage/komputer-kuantum-qubit/bab-1.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERIKAT MENJADI SATU SISTEM — Korelasi lebih dari sekadar kebetulan.",
+   "description": "Footage bab: Korelasi lebih dari sekadar kebetulan. (Entanglement). Narasi: Qubit-qubit yang terikat tidak dapat dideskripsikan sendiri-sendiri. Keadaan bersamanya tumbuh eksponensial seiring jumlah qubit. Keterikatan itulah bahan bakar...",
+   "expectedFile": "footage/komputer-kuantum-qubit/bab-2.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · INTERFERENSI, BUKAN SULAP — Kuatkan yang benar.",
+   "description": "Footage bab: Kuatkan yang benar. (Batalkan yang salah). Narasi: Gate kuantum memutar amplitudo keadaan sehingga jawaban salah saling meniadakan. Algoritma Shor (1994) memanfaatkannya untuk memfaktorkan bilangan besar. Komput...",
+   "expectedFile": "footage/komputer-kuantum-qubit/bab-3.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENGUKURAN SELALU RUNTUH — Kemungkinan menjadi kepastian.",
+   "description": "Footage bab: Kemungkinan menjadi kepastian. (Satu hasil klasik). Narasi: Saat diukur, superposisi runtuh menjadi satu hasil 0 atau 1 yang probabilistik. Karena itu algoritma kuantum diulang untuk memperkuat jawaban benar. Sihirnya bu...",
+   "expectedFile": "footage/komputer-kuantum-qubit/bab-4.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kemungkinan yang dikendalikan, bukan dicoba semua.",
+   "description": "Footage penutup jawaban: Qubit dalam superposisi dan terikat, diatur interferensi, dibaca sebagai satu hasil probabilistik. Komputer kuantum adalah mesin probabilita...",
+   "expectedFile": "footage/komputer-kuantum-qubit/vonis.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Skala masih rapuh.",
+   "description": "Footage sesudahnya: Qubit rentan derau dan decoherence sehingga koreksi kesalahan kuantum menjadi tantangan utama. Raksasa probabilitas itu masih perlu pendingi...",
+   "expectedFile": "footage/komputer-kuantum-qubit/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/komputer-kuantum-qubit/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

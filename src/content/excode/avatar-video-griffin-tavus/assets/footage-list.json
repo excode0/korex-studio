@@ -1,0 +1,223 @@
+{
+ "slug": "avatar-video-griffin-tavus",
+ "channel": "excode",
+ "title": "Griffin Tavus — 48% Mengira Lawan Bicara Manusia",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "48% tertipu dalam satu menit. Griffin dari Tavus diklaim membuat hampir separuh peserta mengira sedang video call dengan manusia asli — lolos uji video Turing.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SATU MENIT CALL — Separuh tertipu.",
+   "dateLabel": "Uji video Turing",
+   "brief": "Dalam pengujian Tavus, peserta melakukan panggilan video satu menit dengan Griffin. Sebanyak 48% peserta mengira mereka berbicara dengan manusia asli. Hampir separuh yang teruji menganggap avatar itu manusia beneran.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BICARA DUA ARAH SEKALIGUS — Tanpa giliran kaku.",
+   "dateLabel": "Full-duplex",
+   "brief": "Griffin dirancang memahami dan menghasilkan percakapan video secara real-time. Teknologi full-duplex memungkinkannya mendengar, berbicara, dan merespons bersamaan. Interaksinya tidak lagi bergiliran seperti radio amatir.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PERINGKAT PERTAMA NVIDIA — Versi perusahaan melaporkan.",
+   "dateLabel": "Benchmark video AI",
+   "brief": "Griffin dilaporkan memperoleh peringkat pertama dalam benchmark full-duplex AI video milik NVIDIA. Hasil itu adalah klaim pengukuran pada tolok ukur internal tertentu. Ia membuka jalan untuk avatar layanan pelanggan dan pendamping virtual.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · WAJAH JADI ANTARMUKA — Layar muka baru AI.",
+   "dateLabel": "Avatar kini default",
+   "brief": "Avatar video kini menjadi wajah default banyak layanan AI pelanggan. Teknologi full-duplex menekan jeda yang dulu membocorkan iktiknya mesin. Pertanyaan bergeser dari bisa tidaknya ke kapan harus diungkapkan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Separuh tertipu dalam semenit.",
+   "dateLabel": "Video AI 2026",
+   "brief": "Griffin diklaim membuat 48% peserta uji mengira lawannya manusia setelah satu menit call. Full-duplex menghapus jeda yang dulu membocorkan sifat mesinnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pengungkapan menjadi norma.",
+   "dateLabel": "Avatar AI",
+   "brief": "Layanan avatar kini dituntut menandai lawan bicara AI secara jelas. Uji Turing video menjadi tolok ukur pemasaran baru industri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Griffin (Tavus)",
+   "caption": "Model video interaktif full-duplex yang diklaim lolos uji video Turing pada 2026.",
+   "role": "48% TERTIPU",
+   "wikiTitle": "Tavus",
+   "sourceUrl": "https://tavus.mintlify.app/sections/conversational-video-interface/conversation/usecases/ai-interviewer",
+   "imageUrl": "https://mintcdn.com/tavus/mlBBb4gkXXhWTLQi/logo/light_logo.png?fit=max&auto=format&n=mlBBb4gkXXhWTLQi&q=85&s=892e020f9d0afc49e64011dcae9d3dd6",
+   "pageTitle": "AI Interviewer - Tavus",
+   "credit": "tavus.mintlify.app",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/griffin-tavus",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/griffin-tavus.png",
+   "searchQuery": "Tavus"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Full-duplex video",
+   "caption": "Kemampuan mendengar, berbicara, dan merespons video secara bersamaan.",
+   "role": "REAL-TIME",
+   "wikiTitle": "Full-duplex",
+   "sourceUrl": "https://www.everythingrf.com/community/what-is-full-duplex",
+   "imageUrl": "https://cdn.everythingrf.com/live/1679566744825_638151635411310923.png",
+   "pageTitle": "What is Full Duplex? - everything RF",
+   "credit": "www.everythingrf.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/full-duplex-video",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/full-duplex-video.png",
+   "searchQuery": "Full-duplex tavus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Panggilan video satu menit",
+   "caption": "Setting uji tempat peserta menilai lawan bicaranya manusia atau AI.",
+   "role": null,
+   "wikiTitle": "Video call",
+   "sourceUrl": "https://www.youtube.com/watch?v=OZthIm5W-yQ\\\\u0026amp",
+   "imageUrl": "https://i.ytimg.com/vi/OZthIm5W-yQ/maxresdefault.jpg",
+   "pageTitle": "Introducing: Conversational Video Interface by Tavus - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/panggilan-video-satu-menit",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/panggilan-video-satu-menit.jpg",
+   "searchQuery": "Video call tavus"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "48% peserta tertipu",
+   "caption": "Hasil uji satu menit yang dilaporkan Tavus untuk Griffin.",
+   "role": null,
+   "wikiTitle": "Tavus",
+   "sourceUrl": "https://jobs.ashbyhq.com/tavus/9b368b5a-d42f-4c2f-9152-f61c4808085a",
+   "imageUrl": "https://app.ashbyhq.com/api/images/org-theme-wordmark/44a3bf7f-cb32-4fbe-9771-ff93512ea8dd/de03d8de-8db4-43f6-841f-1759472d07f5/0df8b81b-2f6d-4b4b-ab13-ecfb65a0c9f4.png",
+   "pageTitle": "Brand & Product Designer @ Tavus",
+   "credit": "jobs.ashbyhq.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/48-peserta-tertipu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/48-peserta-tertipu.png",
+   "searchQuery": "Tavus"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

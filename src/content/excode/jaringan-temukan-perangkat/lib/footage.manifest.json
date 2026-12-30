@@ -1,0 +1,79 @@
+{
+ "slug": "jaringan-temukan-perangkat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ponsel orang asing melacak barangmu. Jaringan temukan memakai ponsel sekitar untuk melaporkan posisi barang hilmu secara...\"",
+   "expectedFile": "footage/jaringan-temukan-perangkat/prolog.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BARANG HILANG DI KOTA — Bluetooth mungil berteriak.",
+   "description": "Footage bab: Bluetooth mungil berteriak. (Kunci tertinggal). Narasi: Pelacak kecil di kunci atau tas memancarkan sinyal Bluetooth singkat secara berkala setiap hari. Sinyalnya tidak membawa posisi apa pun; ia hanya pengenal yang ...",
+   "expectedFile": "footage/jaringan-temukan-perangkat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ORANG ASING MELAPORKAN — Tanpa tahu pemiliknya.",
+   "description": "Footage bab: Tanpa tahu pemiliknya. (Jaringan sukarela). Narasi: Ponsel asing yang menerima sinyal meneruskan waktu dan perkiraan posisinya ke server jaringan. Laporan itu terenkripsi oleh kunci pemilik barang sehingga pelapo...",
+   "expectedFile": "footage/jaringan-temukan-perangkat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HANYA PEMILIK MEMBACA — Privasi di kedua sisi.",
+   "description": "Footage bab: Privasi di kedua sisi. (Kunci membuka peta). Narasi: Pemilik membuka aplikasi temukan dan hanya kuncinyalah yang dapat mendekripsi laporan posisi barangnya. Pelapor asing tidak pernah mengetahui siapa pemilik bara...",
+   "expectedFile": "footage/jaringan-temukan-perangkat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BATAS PENYALAHGUNAAN — Hukum melarang mengintai.",
+   "description": "Footage bab: Hukum melarang mengintai. (Pelacak dan stalking). Narasi: Teknologi yang sama dapat disalahgunakan memasang pelacak pada barang orang lain tanpa izin. Platform modern memperingatkan bunyi periodik dan deteksi pelacak t...",
+   "expectedFile": "footage/jaringan-temukan-perangkat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Orang asing menjadi mata barangmu.",
+   "description": "Footage penutup jawaban: Ponsel sukarela melaporkan posisi terenkripsi tanpa tahu pemiliknya. Hanya kunci pemilik yang membuka peta kembali....",
+   "expectedFile": "footage/jaringan-temukan-perangkat/vonis.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Privasi dan pencarian berbagi jalan.",
+   "description": "Footage sesudahnya: Jaringan raksasa bekerja anonim di kedua ujungnya sekaligus. Barang hilang ditemukan kembali tanpa identitas pemiliknya ikut terpapar....",
+   "expectedFile": "footage/jaringan-temukan-perangkat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/jaringan-temukan-perangkat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "http-vs-https-aman",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2015-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Huruf S di https:// itu kecil, tapi kerjanya besar. Ia berarti koneksi dienkripsi TLS sehingga orang di jaringan yang sama tidak bisa membaca isi pesanmu. Bedanya bukan soal kecepatan membuka halaman — bedanya soal siapa yang bisa mengintip di tengah jalan.",
+ "hookHeadline": "Huruf S di https:// itu kecil, tapi kerjanya besar",
+ "statusNote": "Mekanisme TLS dan sertifikat adalah standar IETF; mayoritas situs web kini memakai HTTPS secara default.",
+ "summary": "HTTPS adalah HTTP yang berjalan di atas TLS (Transport Layer Security). Sebelum data aplikasi dikirim, browser dan server melakukan handshake: memvalidasi sertifikat server yang diterbitkan certificate authority dan menyepakati kunci sesi simetris untuk mengenkripsi seluruh percakapan. HTTP polos (port 80) mengirim data sebagai teks terbuka; HTTPS default-nya port 443.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · HURUF S ITU KERJA",
+   "dateLabel": "TLS di balik layar",
+   "headline": "Enkripsi sepanjang jalan.",
+   "art": "evidence",
+   "highlight": [
+    "TLS",
+    "TERENKRIPSI"
+   ],
+   "lines": [
+    "HTTPS menambahkan huruf S yang berarti Secure lewat protokol TLS.",
+    "Seluruh isi halaman, kata sandi, dan cookie dienkripsi dalam perjalanan.",
+    "Penyadap di Wi-Fi kopi hanya melihat kumpulan byte tak terbaca."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · JABAT TANGAN DULU",
+   "dateLabel": "Handshake sertifikat",
+   "headline": "Kenalan sebelum bicara.",
+   "art": "archive",
+   "highlight": [
+    "SERTIFIKAT",
+    "VALIDASI CA"
+   ],
+   "lines": [
+    "Sebelum data mengalir, server menunjukkan sertifikat digitalnya.",
+    "Browser memvalidasi sertifikat itu ke certificate authority tepercaya.",
+    "Baru setelah identitas cocok, kunci sesi disepakati untuk enkripsi percakapan."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · HTTP POLOS TERBUKA",
+   "dateLabel": "Port 80",
+   "headline": "Semua bisa membaca.",
+   "art": "street",
+   "highlight": [
+    "PORT 80",
+    "TEKS TERBUKA"
+   ],
+   "lines": [
+    "HTTP asli mengirim permintaan dan respons sebagai teks terbuka.",
+    "Siapa pun di jalur jaringan dapat membaca dan bahkan mengubahnya.",
+    "Karena itu browser modern menandai situs HTTP dengan peringatan tidak aman."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · HAMPIR SEMUA KINI HTTPS",
+   "dateLabel": "443 sebagai default",
+   "headline": "Web yang tersegel.",
+   "art": "archive",
+   "highlight": [
+    "PORT 443",
+    "DEFAULT WEB"
+   ],
+   "lines": [
+    "Sebagian besar lalu lintas web kini terenkripsi HTTPS.",
+    "Mesin pencari dan browser memberi keuntungan reputasi pada situs aman.",
+    "Huruf S yang dulu opsional kini menjadi syarat kepercayaan dasar."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "S berarti tersegel.",
+  "lines": [
+   "TLS mengenkripsi percakapanmu dari ujung ke ujung setelah sertifikat divalidasi.",
+   "HTTP polos mengirim surat terbuka; HTTPS mengirim amplop tertutup."
+  ],
+  "art": "evidence",
+  "dateLabel": "Web Publik",
+  "highlight": [
+   "TLS",
+   "443"
+  ]
+ },
+ "aftermath": {
+  "headline": "TLS 1.3 makin cepat.",
+  "lines": [
+   "Versi TLS 1.3 memangkas langkah handshake dan memperbaiki keamanan default.",
+   "Gembok kecil di browser itu kini menopang hampir seluruh web."
+  ],
+  "art": "archive",
+  "dateLabel": "Standar Web",
+  "highlight": [
+   "TLS 1.3"
+  ]
+ }
+}

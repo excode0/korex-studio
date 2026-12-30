@@ -1,0 +1,79 @@
+{
+ "slug": "sensor-gerak-pir",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Mata_sensor membaca kehangatanmu. Sensor gerak PIR menyalakan lampu saat panas tubuhmu bergerak di bidang pandangnya....\"",
+   "expectedFile": "footage/sensor-gerak-pir/prolog.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TAK MEMANCAR APA PUN — Hanya menerima hangat.",
+   "description": "Footage bab: Hanya menerima hangat. (Pasif sejati). Narasi: Sensor gerak PIR adalah perangkat pasif yang tidak memancarkan gelombang apa pun ke ruangan sama sekali. Ia hanya menerima radiasi panas inframerah yang dipanca...",
+   "expectedFile": "footage/sensor-gerak-pir/bab-1.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LENSA MEMBAGI ZONA — Bidang pandang terpotong.",
+   "description": "Footage bab: Bidang pandang terpotong. (Fresnel plastik). Narasi: Lensa Fresnel berlekuk di depan sensor membagi ruang di depannya menjadi banyak zona pandang inframerah. Setiap zona memfokuskan radiasinya sendiri ke elemen pi...",
+   "expectedFile": "footage/sensor-gerak-pir/bab-2.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERGERAK MEMICU SINYAL — Lampu menyala otomatis.",
+   "description": "Footage bab: Lampu menyala otomatis. (Perubahan radiasi panas). Narasi: Saat manusia hangat bergerak melintasi zona-zona pandang sensor, radiasi panas yang diterimanya berubah tiba-tiba. Perubahan mendadak itulah sinyal listrik yang...",
+   "expectedFile": "footage/sensor-gerak-pir/bab-3.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIAM MEMATIKAN KEMBALI — Gelap hemat otomatis.",
+   "description": "Footage bab: Gelap hemat otomatis. (Waktu tunda sensor). Narasi: Setelah tidak ada perubahan radiasi panas terdeteksi selama waktu tunda yang diatur, sensor mematikan lampunya. Koridor yang kembali kosong menjadi gelap dan he...",
+   "expectedFile": "footage/sensor-gerak-pir/bab-4.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mata panas yang membaca gerakanmu.",
+   "description": "Footage penutup jawaban: Sensor PIR pasif hanya menerima radiasi hangat tubuh yang berubah melintasi zonanya. Lensa Fresnel membagi pandangannya agar gerakan sekecil...",
+   "expectedFile": "footage/sensor-gerak-pir/vonis.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lampu yang menyala oleh kehangatanmu.",
+   "description": "Footage sesudahnya: Tubuhmu sendiri adalah pemicu sakelar koridor yang tak terlihat itu. Tanpa pancaran apa pun, mata inframerahnya berjaga nyaris tanpa daya....",
+   "expectedFile": "footage/sensor-gerak-pir/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/sensor-gerak-pir/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "kunci-pintar-solenoid",
+ "channel": "excode",
+ "title": "Kunci Pintar Solenoid — Pintu yang Dibuka Elektromagnet",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Solenoid membuka pintumu diam diam membuka. Kunci pintar menarik bautnya secara elektrik setelah sidik jarimu terverifikasi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TANPA KUNCI LOGAM LAGI — Elektrik gantikan putar.",
+   "dateLabel": "Pengganti mekanis",
+   "brief": "Kunci pintar tidak memiliki lubang kunci logam tradisional untuk dimasuki anak kunci sama sekali. Pengguna membuktikan dirinya dengan sidik jari, kode PIN, kartu, atau aplikasi ponsel di bodi kuncinya. Seluruh proses autentikasi itu elektro",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SIDIK JARI MEMBUKA IZIN — Sirkuit memeriksa.",
+   "dateLabel": "Verifikasi pengguna",
+   "brief": "Sidik jari pengguna yang ditempelkan ke sensor kunci diperiksa sirkuitnya terhadap templat yang telah tersimpan sebelumnya. Bila cocok, sirkuit memberi izin listrik untuk mengaktifkan aktuator solenoida di dalam bodi kunci tersebut. Izin li",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SOLENOIDA MENARIK BAUT — Baut masuk bebas.",
+   "dateLabel": "Elektromagnet kecil",
+   "brief": "Solenoida yang teraliri listrik berubah menjadi elektromagnet kecil yang kuat di dalam bodi kunci pintar tersebut. Medan magnetnya menarik pin pengunci kembali ke dalam bodi kunci sehingga baut utama pintu bebas bergeser. Dalam sepersekian ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · CATATAN AKSES TERCATAT — Siapa kapan terbaca.",
+   "dateLabel": "Log elektronik",
+   "brief": "Setiap pembukaan kunci pintar tercatat otomatis dalam log elektroniknya beserta waktu dan identitas penggunanya. Pemilik rumah dapat meninjau siapa membuka pintu dan kapan saja dari aplikasi ponselnya sewaktu-waktu. Catatan akses itulah nil",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Magnet kecil membuka pintu rumahmu.",
+   "dateLabel": "Keamanan rumah",
+   "brief": "Verifikasi sidik jari atau PIN memberi izin listrik kepada solenoida untuk menarik baut pintu masuk. Seluruh akses tercatat otomatis dalam log elektronik kunci pintar penggunanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pintu tanpa anak kunci logam.",
+   "dateLabel": "Hunian modern",
+   "brief": "Baut elektroniknya digerakkan elektromagnet mungil setiap kali pemiliknya terverifikasi. Catatan siapa membuka pintu adalah jejak yang tak dimiliki kunci biasa.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Solenoide kunci pintar",
+   "caption": "Aktuator elektromagnetik kecil yang menarik baut pintu secara elektrik setelah pengguna terverifikasi sidik jarinya.",
+   "role": "TARIK ELEKTRIK",
+   "wikiTitle": "Smart lock",
+   "sourceUrl": "https://us.aqara.com/products/smart-lock-u400-2-pack",
+   "imageUrl": "https://us.aqara.com/cdn/shop/files/Mask_group_8.png?v=1766389010&width=2000",
+   "pageTitle": "Smart Lock U400 (2 Pack)- Aqara LLC",
+   "credit": "us.aqara.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/solenoide-kunci-pintar",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/solenoide-kunci-pintar.jpg",
+   "searchQuery": "Smart lock smart"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Baut pintu elektronik",
+   "caption": "Batang pengunci pintu yang ditarik solenoida masuk ke dalam bodi kunci saat akses sah terverifikasi.",
+   "role": "MASUK BEBAS",
+   "wikiTitle": "Door bolt",
+   "sourceUrl": "https://www.youtube.com/watch?v=Ma-qKIi-kbA",
+   "imageUrl": "https://i.ytimg.com/vi/Ma-qKIi-kbA/maxresdefault.jpg",
+   "pageTitle": "Meet Level Bolt - The Invisible Smart Lock - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/baut-pintu-elektronik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/baut-pintu-elektronik.jpg",
+   "searchQuery": "Door bolt smart"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pintu rumah modern",
+   "caption": "Pintu hunian yang bautnya dibuka solenoida setelah sidik jari pemiliknya terverifikasi sistem kuncinya.",
+   "role": null,
+   "wikiTitle": "Modern homes",
+   "sourceUrl": "https://grandgoldman.com/blogs/energy-utilities/daylight-harvesting-systems-smart-homes",
+   "imageUrl": "https://grandgoldman.com/cdn/shop/articles/Daylight-Harvesting-Systems-for-Smart-Homes-Comprehensive-Guide-Grand-Goldman-4954.jpg?v=1721240748",
+   "pageTitle": "Daylight Harvesting Systems for Smart Homes: Full Guide - Grand Goldman",
+   "credit": "grandgoldman.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pintu-rumah-modern",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pintu-rumah-modern.jpg",
+   "searchQuery": "Modern homes smart"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Verifikasi sidik pengguna",
+   "caption": "Pemeriksaan biometrik atau PIN yang menjadi izin solenoida kunci pintar menarik baut pintunya.",
+   "role": null,
+   "wikiTitle": "User verification",
+   "sourceUrl": "https://www.tech-wonders.com/2025/07/smart-kyc-automating-user-verification-without-killing-ux.html",
+   "imageUrl": "https://www.tech-wonders.com/wp-content/uploads/2025/07/Smart-KYC.png",
+   "pageTitle": "Smart KYC: Automating User Verification Without Killing UX",
+   "credit": "www.tech-wonders.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/verifikasi-sidik-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/verifikasi-sidik-pengguna.jpg",
+   "searchQuery": "User verification smart"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

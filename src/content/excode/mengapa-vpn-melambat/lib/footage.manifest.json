@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-vpn-melambat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi, jarak server, dan protokol tunel yang berat....\"",
+   "expectedFile": "footage/mengapa-vpn-melambat/prolog.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ENKRIPSI BUKAN GRATIS — Setiap paket diproses.",
+   "description": "Footage bab: Setiap paket diproses. (Kerja prosesor). Narasi: Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima. Perangkat lemah seperti router murah terasa paling berat menanggung kerja ...",
+   "expectedFile": "footage/mengapa-vpn-melambat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RUTE MEMUTAR JAUH — Semakin jauh semakin lambat.",
+   "description": "Footage bab: Semakin jauh semakin lambat. (Geografi server). Narasi: Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet. Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang ...",
+   "expectedFile": "footage/mengapa-vpn-melambat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PROTOKOL MEMBUAT BEDA — Ramping menang.",
+   "description": "Footage bab: Ramping menang. (WireGuard vs OpenVPN). Narasi: Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut. WireGuard yang modern memakai kriptografi ramping dengan overhead jau...",
+   "expectedFile": "footage/mengapa-vpn-melambat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SERVER PENUH PENUH SESAK — Jam sibuk terasa.",
+   "description": "Footage bab: Jam sibuk terasa. (Kapasitas bersama). Narasi: Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk. Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata. ...",
+   "expectedFile": "footage/mengapa-vpn-melambat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Perlambatan adalah harga rute aman.",
+   "description": "Footage penutup jawaban: Enkripsi, jarak, dan protokol adalah tiga pajak utamanya. Server dekat plus WireGuard meminimalkan ketiganya....",
+   "expectedFile": "footage/mengapa-vpn-melambat/vonis.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cepat atau aman adalah spesifikasi.",
+   "description": "Footage sesudahnya: VPN yang baik mengecilkan pajaknya hingga tak terasa. Pilihan server dan protokol menentukan pengalaman harianmu....",
+   "expectedFile": "footage/mengapa-vpn-melambat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mengapa-vpn-melambat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

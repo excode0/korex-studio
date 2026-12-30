@@ -1,0 +1,223 @@
+{
+ "slug": "ai-tebak-pin-gerakan-jari",
+ "channel": "excode",
+ "title": "AI Menebak PIN dari Gerakan Jari — Klaim Demo 2026",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "4 dari 5 percobaan. Sebuah demo mengklaim AI menebak PIN 4 digit hanya dari gerakan jari di webcam. Gemini disebut hanya benar 1 dari 5 — dan klaim ini belum punya paper ilmiah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · VIDEO YANG BEREDAR — Gerakan jari tanpa layar.",
+   "dateLabel": "Desember 2026",
+   "brief": "Sebuah video viral memperlihatkan model AI menebak PIN ponsel hanya dari gerakan jari pengguna. Pengujian memakai rekaman webcam MacBook yang disimulasikan sebagai perekaman diam-diam di tempat umum. Pengunggahnya adalah startup Intelligenc",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 4 DARI 5, KATANYA — Angka yang perlu diaudit.",
+   "dateLabel": "Hasil uji demo",
+   "brief": "GPT-6.3 Astra diklaim benar menebak PIN pada 4 dari 5 pengujian. Model pembanding hanya akurat 1 dari 5, dan model ketiga menolak mengikuti pengujian. Setiap pengujian memberi kesempatan maksimal 10 tebakan untuk PIN 4 digit.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BELUM ADA PAPER — Klaim tanpa uraian.",
+   "dateLabel": "Metodologi tertutup",
+   "brief": "Startup tersebut belum menerbitkan publikasi ilmiah maupun uraian metodologi pengujiannya. PIN ujinya hanya 4 digit angka, bukan kata sandi campuran yang lebih kompleks. Tanpa metodologi terbuka, tingkat keberhasilan itu belum dapat diverif",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PELAJARAN KEAMANANNYA — Privasi di ruang publik.",
+   "dateLabel": "Gerakan bisa bocor",
+   "brief": "Demonstrasi itu mengingatkan gerakan jari dan tangan dapat membocorkan informasi sensitif. Melindungi ponsel di ruang publik kini termasuk membatasi pandangan kamera orang lain. Klaim demo yang belum terverifikasi pun sudah cukup untuk meng",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Klaim demo, bukan vonis sains.",
+   "dateLabel": "Keamanan AI 2026",
+   "brief": "Angka 4 dari 5 itu datang dari video perusahaan tanpa paper pendamping. Sikap editorial yang benar: catat klaimnya, beri labelnya, tunggu verifikasinya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menunggu publikasi metodologi.",
+   "dateLabel": "AI 2026",
+   "brief": "Tanpa uraian pengujian terbuka, hasil serupa perlu diuji ulang secara independen. Sampai saat itu statusnya tetap demonstrasi, bukan pengukuran.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "GPT-6.3 Astra",
+   "caption": "Model OpenAI yang diklaim dapat menebak PIN dari gerakan jari pada demo Desember 2026.",
+   "role": "KLAIM DEMO",
+   "wikiTitle": "GPT-6.3 Astra",
+   "sourceUrl": "https://openai.com/ru-RU/index/gpt-6-astra/",
+   "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6ibCaqsoO7F6XCNCIO8zaZ/9475cdebc1f0af100414f1c85860fc4c/Hero_16x9.png?w=1600&h=900&fit=fill",
+   "pageTitle": "GPT-6 Astra: Ð½Ð¾Ð²Ð¾Ðµ Ð¿Ð¾ÐºÐ¾Ð»ÐµÐ½Ð¸Ðµ Ð¸Ð½ÑÐµÐ»Ð»ÐµÐºÑÐ° OpenAI",
+   "credit": "openai.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gpt-6-3-astra",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gpt-6-3-astra.png",
+   "searchQuery": "GPT-6.3 Astra astra"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Intelligence (startup)",
+   "caption": "Tim yang mempublikasikan demonstrasi tebakan PIN dari webcam pada Desember 2026.",
+   "role": "DEMO · DES 2026",
+   "wikiTitle": "Intelligence",
+   "sourceUrl": "https://www.ortmoragency.com/blog/project-astra",
+   "imageUrl": "https://images.ortmoragency.com/blogs/6f98b34b-706d-4904-bfed-250b052fc5f2.jpeg",
+   "pageTitle": "Introducing Project Astra: The Future of Universal AI Assistance",
+   "credit": "www.ortmoragency.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/intelligence-startup",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/intelligence-startup.jpg",
+   "searchQuery": "Intelligence astra"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kamera webcam MacBook",
+   "caption": "Kamera uji yang disimulasikan sebagai perekaman diam-diam di tempat umum.",
+   "role": null,
+   "wikiTitle": "GPT-6.3 Astra",
+   "sourceUrl": "https://flaviocopes.com/gpt-6-3-astra/",
+   "imageUrl": "https://images.flaviocopes.com/gpt-6-3-astra/drum-63.webp?v=4b2e383c",
+   "pageTitle": "A deep dive into GPT-6.3 Astra",
+   "credit": "flaviocopes.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kamera-webcam-macbook",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kamera-webcam-macbook.webp",
+   "searchQuery": "GPT-6.3 Astra astra"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Hasil demo 4 dari 5",
+   "caption": "Klaim tingkat keberhasilan tebakan PIN 4 digit dalam demonstrasi Intelligence.",
+   "role": null,
+   "wikiTitle": "GPT-6.3 Astra",
+   "sourceUrl": "https://gorogly.com/ru/ai/openai-gpt-6-3-astra/",
+   "imageUrl": "https://gorogly.com/ru/wp-content/uploads/2026/12/gpt-6.3-astra.jpg",
+   "pageTitle": "OpenAI Ð¿ÑÐµÐ´ÑÑÐ°Ð²Ð¸Ð»Ð° ÑÐ»Ð°Ð³Ð¼Ð°Ð½ÑÐºÑÑ ÐÐ-Ð¼Ð¾Ð´ÐµÐ»Ñ GPT-6.3 Astra",
+   "credit": "gorogly.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hasil-demo-4-dari-5",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hasil-demo-4-dari-5.jpg",
+   "searchQuery": "GPT-6.3 Astra astra"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

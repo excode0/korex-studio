@@ -1,0 +1,59 @@
+DOWNLOAD LIST — tor-bawang-berlapis (channel excode)
+Judul: Tor — Bawang Berlapis untuk Anonimitas
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Tor (network), Tor (anonymity network), Tor
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tor mengirimpan pesanmu melewati tiga relay sukarelawan, membungkusnya dalam tiga lapis enkripsi seperti bawang. Setiap relay hanya mengupas
+     Isi narasi:  Tor — Bawang Berlapis untuk Anonimitas
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu kupas per relay.
+     Isi narasi:  Pesanmu dibungkus tiga lapis enkripsi sebelum berangkat. Relay pertama mengupas lapisan luar dan hanya tahu kamu dan relay kedua. Relay terakhir mengupas sisa l
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Desain ketidaktahuan.
+     Isi narasi:  Relay mana pun hanya mengenal tetangga langsungnya dalam rantai. Tidak ada satu relay pun yang memegang asal dan tujuan sekaligus. Itulah jantung anonimitas Tor
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dari lab riset jadi proyek nirlaba.
+     Isi narasi:  Tor lahir dari riset di Naval Research Laboratory pada akhir 1990-an. Pada 2004 perangkat lunaknya dirilis untuk publik dan proyeknya menjadi nirlaba. Jurnalis 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tiga lompatan sukarelawan.
+     Isi narasi:  Rute tiga relay dan enkripsi berlapis menambah latensi dibanding internet langsung. Kelebihannya adalah pemisahan identitas dari tujuan pada tiap hop. Tor menuk
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bawang yang menjaga rahasia.
+     Isi narasi:  Tiga relay mengupas tiga lapis, dan tak satu pun tahu asal dan tujuan sekaligus. Anonimitas Tor lahir dari ketidaktahuan yang dibagi rata.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipakai luas untuk jurnalisme aman.
+     Isi narasi:  Tor Browser dipakai jurnalis, aktivis, dan peneliti di seluruh dunia. Bawang 2004 itu kini adalah infrastruktur kebebasan informasi.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

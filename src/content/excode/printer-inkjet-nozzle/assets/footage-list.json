@@ -1,0 +1,220 @@
+{
+ "slug": "printer-inkjet-nozzle",
+ "channel": "excode",
+ "title": "Printer Inkjet — Tinta yang Disemburkan Titik Demi Titik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Printer menyemburkan hujan titik tinta. Ratusan nozzle mungil menembakkan tetesan mikroskopis membentuk halamanmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · RATUSAN LUBANG MUNGIL — Semprotan mikroskopis.",
+   "dateLabel": "Kepala cetak inkjet",
+   "brief": "Kepala cetak printer inkjet membawa ratusan nozzle lubang sangat kecil yang tak terlihat mata telanjang. Setiap nozzle dapat menyemprotkan tetesan tinta mikroskopis ke kertas pada posisi yang diperintahkan komputer. Presisi ratusan lubang k",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TINTA DIDORONG KELUAR — Dua cara menyembur.",
+   "dateLabel": "Thermal dan piezo",
+   "brief": "Teknologi thermal memanaskan tinta sesaat hingga menguap dan mendorong tetesan keluar dari nozzle-nya dengan cepat. Teknologi piezoelektrik sebaliknya menggetarkan kristal untuk memeras tetesan yang sangat presisi keluar. Kedua cara itu men",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KEPALA BERGERAK BOLAK-BALIK — Pola titik gambar.",
+   "dateLabel": "Sapuan melintasi halaman",
+   "brief": "Kepala cetak bergerak bolak-balik melintasi halaman menyemprotkan titik-titik pola gambar digital komputer. Kertas bergerak maju selapis demi selapis setiap sapuan kepala cetak selesai melintasinya. Titik-titik kecil yang berurutan itulah y",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · JUTAAN TITIK MENJADI HALAMAN — Gambar utuh terbentuk.",
+   "dateLabel": "Dari kode ke kertas",
+   "brief": "Satu halaman foto berwarna dapat terdiri atas jutaan tetesan tinta individual yang disemprotkan nozzle-nya. Mata manusia dari jarak baca normal hanya melihat hasilnya sebagai gambar utuh yang mulus saja. Keajaiban inkjet adalah bahwa halama",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Halamanmu adalah jutaan tembakan tinta.",
+   "dateLabel": "Teknologi cetak",
+   "brief": "Ratusan nozzle menyemprotkan tetesan mikroskopis thermal atau piezo ke posisi tepat halaman. Kepala bolak-balik menjahit titik-titik itu menjadi teks dan gambar yang tajam.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hujan titik yang membentuk kata.",
+   "dateLabel": "Meja kerja",
+   "brief": "Printermu tidak mencetak huruf ia menembak titik tinta jutaan kali per halaman. Dari kejauhan titik-titik itu menyatu menjadi dokumen yang kau pegang.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Nozzle kepala cetak inkjet",
+   "caption": "Ratusan lubang penyemprot mikroskopis yang menembakkan tetesan tinta tepat ke posisi halaman yang diinginkan.",
+   "role": "SEMPROT TITIK",
+   "wikiTitle": "Inkjet printing",
+   "sourceUrl": "https://www.ever-power.net/barcoding-and-serialization-inkjet-printing-machine/",
+   "imageUrl": "https://www.ever-power.net/wp-content/uploads/2024/04/Digital-inkjet-printing-machine-select.webp",
+   "pageTitle": "Barcoding and serialization inkjet printing machine made in china - Ever-Power Industry",
+   "credit": "www.ever-power.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/nozzle-kepala-cetak-inkjet",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/nozzle-kepala-cetak-inkjet.webp",
+   "searchQuery": "Inkjet printing inkjet"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tetesan tinta mikroskopis",
+   "caption": "Butiran tinta sangat kecil yang dari jauh menyatu menjadi teks dan gambar tajam di atas kertas.",
+   "role": "JUTAAN TITIK",
+   "wikiTitle": "Inkjet printing",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Inkjet_printing",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/tetesan-tinta-mikroskopis",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Meja kerja rumahan",
+   "caption": "Tempat printer inkjet menyemprotkan jutaan tetesan membentuk dokumen dan foto keluarga setiap minggu.",
+   "role": null,
+   "wikiTitle": "Home desks",
+   "sourceUrl": "https://www.a.ubuy.com.kw/en/product/CM4TMTY-epson-expression-home-xp-4105-wireless-all-in-one-color-inkjet-printer",
+   "imageUrl": "https://i5.walmartimages.com/asr/2874d74a-ff09-4087-accb-d07874b6cd1e_1.333ef72ec5ec7cc7b294eddef712065b.jpeg",
+   "pageTitle": "Epson Expression Home XP-4105Â Wireless All-in-One Kuwait Ubuy",
+   "credit": "www.a.ubuy.com.kw",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/meja-kerja-rumahan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/meja-kerja-rumahan.jpg",
+   "searchQuery": "Home desks inkjet"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kepala cetak bolak-balik",
+   "caption": "Mekanisme penggerak kepala cetak melintasi halaman yang menyemprotkan titik-titik pola gambar digitalnya.",
+   "role": null,
+   "wikiTitle": "Print head carriage",
+   "sourceUrl": "https://www.ebay.ca/itm/282266915049",
+   "imageUrl": "https://i.ebayimg.com/images/g/RC0AAOSwOndgybNH/s-l1600.jpg",
+   "pageTitle": "PRINT HEAD CARRIAGE C7779 C7769 fits FOR HP DESIGNJET 500 800 510 PRINTER eBay",
+   "credit": "www.ebay.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kepala-cetak-bolak-balik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kepala-cetak-bolak-balik.jpg",
+   "searchQuery": "Print head carriage inkjet"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

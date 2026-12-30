@@ -1,0 +1,248 @@
+{
+ "slug": "dns-buku-telepon-internet",
+ "channel": "excode",
+ "title": "DNS — Buku Telepon Internet",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Komputer sebenarnya buta nama google.com. Tanpa DNS, internet berhenti total. Sistem inilah yang menerjemahkan nama menjadi alamat IP lewat hierarki root, TLD, dan otoritatif — dan cache-nya membuat semua itu terasa instan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "DNS",
+    "title": "archive.org:22-db-hun-y-dns-minta-ebbol-9-egyezik-az-arpadokeval — 22 db Hun Y Dns Minta Ebből 9 Egyezik Az Árpádokéval",
+    "sourceUrl": "https://archive.org/download/22-db-hun-y-dns-minta-ebbol-9-egyezik-az-arpadokeval/22%20db%20hun%20y-dns%20minta-%20ebb%C5%91l%209%20egyezik%20az%20%C3%81rp%C3%A1dok%C3%A9val.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN — Browser butuh nomor.",
+   "dateLabel": "Alamat IP",
+   "brief": "Server di internet sebenarnya ditemukan lewat alamat IP numerik. Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka. DNS menjembatani keduanya setiap kali kamu membuka situs.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "DNS",
+    "title": "archive.org:4CreacinDeLaMquinaDnsDhcp — 4 Creación De La Máquina Dns Dhcp",
+    "sourceUrl": "https://archive.org/download/4CreacinDeLaMquinaDnsDhcp/4%20Creaci%C3%B3n%20de%20la%20m%C3%A1quina%20dns-dhcp.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HIERARKI TIGA LAPIS — Bertanya ke atasan.",
+   "dateLabel": "Root, TLD, otoritatif",
+   "brief": "Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id. Ia lalu diarahkan ke server TLD, yang tahu server otoritatif domain tujuan. Server otoritatif pemilik domain akhirnya memberi alamat IP-nya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · CACHE MEMPERCEPAT — Jawaban disimpan sementara.",
+   "dateLabel": "TTL catatan",
+   "brief": "Setiap catatan DNS punya TTL, masa berlaku cache-nya. Resolver dan browser menyimpan jawaban sampai TTL habis. Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · 1983 DITULIS STANDAR — Desain yang awet.",
+   "dateLabel": "RFC 1034/1035",
+   "brief": "Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035. Desain hierarki terdistribusi itu masih menopang internet hari ini. Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Nama adalah alamat sahabat, IP adalah alamat mesin.",
+   "dateLabel": "Internet Global",
+   "brief": "Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa. DNS adalah buku telepon terdistribusi terbesar yang pernah dibuat manusia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — DNS‑over‑HTTPS mengubah jalur.",
+   "dateLabel": "Keamanan DNS",
+   "brief": "DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver. Buku teleponnya sama, amplopnya kini tersegel.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Resolver rekursif",
+   "caption": "Server yang menerima pertanyaan browser dan menelusuri hierarki DNS sampai menemukan jawaban.",
+   "role": "PENELUSUR",
+   "wikiTitle": "Domain Name System",
+   "sourceUrl": "https://www.geeksforgeeks.org/domain-name-system-dns-in-application-layer/?ref=asr29",
+   "imageUrl": "https://media.geeksforgeeks.org/wp-content/uploads/20230319113854/Types-of-DNS-768.png",
+   "pageTitle": "Domain Name System (DNS) - GeeksforGeeks",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/resolver-rekursif.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/DomainNameSystem.png?width=1400",
+   "existingFile": "photos/resolver-rekursif.png",
+   "sizeBytes": 69392,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/resolver-rekursif.png",
+   "searchQuery": "Domain Name System name"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server otoritatif",
+   "caption": "Server milik pemilik domain yang memegang catatan resmi alamatnya.",
+   "role": "CATATAN RESMI DOMAIN",
+   "wikiTitle": "Domain Name System",
+   "sourceUrl": "https://www.geeksforgeeks.org/domain-name-system-dns-in-application-layer/?ref=asr29",
+   "imageUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2017/02/DNS.png",
+   "pageTitle": "Domain Name System (DNS) - GeeksforGeeks",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-otoritatif.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/DomainNameSystem.png?width=1400",
+   "existingFile": "photos/server-otoritatif.png",
+   "sizeBytes": 69392,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-otoritatif.png",
+   "searchQuery": "Domain Name System name"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hierarki root–TLD–otoritatif",
+   "caption": "Tiga lapis sistem DNS dari root server sampai server domain asal.",
+   "role": null,
+   "wikiTitle": "Domain Name System",
+   "sourceUrl": "https://www.techtutsonline.com/domain-name-system/",
+   "imageUrl": "https://www.techtutsonline.com/wp-content/uploads/2015/08/DNS-Hierarchy2.jpg",
+   "pageTitle": "Domain Name System",
+   "credit": "www.techtutsonline.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hierarki-root-tld-otoritatif.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/DomainNameSystem.png?width=1400",
+   "existingFile": "photos/hierarki-root-tld-otoritatif.png",
+   "sizeBytes": 69392,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hierarki-root-tld-otoritatif.jpg",
+   "searchQuery": "Domain Name System name"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Catatan DNS dan TTL",
+   "caption": "Rekaman A/AAAA beserta masa berlaku cache yang mengendalikan seberapa lama jawaban disimpan.",
+   "role": null,
+   "wikiTitle": "Domain Name System",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:DomainNameSystem.png",
+   "pageTitle": "File:DomainNameSystem.png",
+   "credit": "Sakari A. Maaranen",
+   "license": "CC BY 3.0",
+   "targetPath": "photos/catatan-dns-dan-ttl.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/DomainNameSystem.png?width=1400",
+   "existingFile": "photos/catatan-dns-dan-ttl.png",
+   "sizeBytes": 69392
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

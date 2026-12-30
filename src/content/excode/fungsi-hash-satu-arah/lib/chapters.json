@@ -1,0 +1,102 @@
+{
+ "slug": "fungsi-hash-satu-arah",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2001-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Dari satu huruf sampai novel, hash selalu menghasilkan sidik jari tetap. Ubah satu bit saja pada input, sidik jarinya berubah total. Dan mundur dari sidik jari ke isi aslinya, secara komputasi, hampir mustahil. Itulah satu arahnya.",
+ "hookHeadline": "Dari satu huruf sampai novel, hash selalu menghasilkan sidik jari teta",
+ "statusNote": "SHA-256 distandardisasi sebagai bagian FIPS 180-2 pada 2002 (rancangan 2001); keamanan praktis hash bergantung pada algoritma dan cara pemakaiannya.",
+ "summary": "Fungsi hash kriptografis (mis. SHA-256 pada keluarga SHA-2, standar federal sejak 2001) memetakan data berukuran sembarang menjadi keluaran berukuran tetap dengan sifat: mudah dihitung maju, sangat sulit dibalik, dan perubahan kecil pada input menghasilkan keluaran yang tampak acak total (avalanche effect). Fungsinya menopang pemeriksaan integritas, penyimpanan kata sandi terhash (dengan salt dan fungsi lambat), dan rantai blok blockchain.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · APAPUN MASUK, TETAP PENDEK KELUAR",
+   "dateLabel": "Ukuran tetap",
+   "headline": "Novel dan huruf sama panjang.",
+   "art": "archive",
+   "highlight": [
+    "256 BIT",
+    "64 HEKS"
+   ],
+   "lines": [
+    "Masukkan satu karakter atau seluruh novel ke SHA-256.",
+    "Keluaran keduanya tetap 256 bit — tepatnya 64 karakter heksadesimal.",
+    "Sidik jari digital itu ukurannya tidak peduli seberapa besar isinya."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · UBAH SATU BIT, BERUBAH TOTAL",
+   "dateLabel": "Avalanche effect",
+   "headline": "Efek salju kriptografis.",
+   "art": "evidence",
+   "highlight": [
+    "AVALANCHE",
+    "TOTAL BERUBAH"
+   ],
+   "lines": [
+    "Ubah satu huruf pada data dan sidik jarinya berubah hampir seluruhnya.",
+    "Tidak ada jejak kemiripan yang tersisa untuk ditebak.",
+    "Karakteristik inilah yang membuat hash sangat baik untuk deteksi manipulasi."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · MUDAH MAJU, MUSTAHIL MUNDUR",
+   "dateLabel": "Satu arah komputasi",
+   "headline": "Sidik jari tanpa jari.",
+   "art": "archive",
+   "highlight": [
+    "MUDAH MAJU",
+    "SULIT MUNDUR"
+   ],
+   "lines": [
+    "Menghitung hash dari data adalah operasi cepat.",
+    "Mencari data asal dari hash-nya adalah pekerjaan komputasi raksasa.",
+    "Asimetri itulah inti keamanan yang dibangun di atasnya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · DI MANA-MANA TANPA TERLIHAT",
+   "dateLabel": "Integritas dan kata sandi",
+   "headline": "Di balik layar verifikasi.",
+   "art": "street",
+   "highlight": [
+    "INTEGRITAS",
+    "KATA SANDI"
+   ],
+   "lines": [
+    "Pengunduhan memeriksa hash untuk memastikan file utuh dan asli.",
+    "Sistem menyimpan hash kata sandi, bukan kata sandi itu sendiri.",
+    "Blockchain merantai blok-bloknya dengan hash juga."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Sidik jari yang tidak bisa dibuat jarinya.",
+  "lines": [
+   "Hash mengubah apa pun menjadi sidik tetap 256 bit yang sensitif total dan satu arah.",
+   "Integritas digital modern bertumpu pada ketidakmampuan mesin untuk mundur."
+  ],
+  "art": "archive",
+  "dateLabel": "Kriptografi",
+  "highlight": [
+   "SHA-256",
+   "SATU ARAH"
+  ]
+ },
+ "aftermath": {
+  "headline": "Algoritma lama diteliti terus.",
+  "lines": [
+   "SHA-1 yang lebih tua perlahan ditinggalkan karena kelemahannya ditemukan.",
+   "Sidik jari digital pun punya masa pensiun."
+  ],
+  "art": "archive",
+  "dateLabel": "Kriptografi",
+  "highlight": [
+   "SHA-1 PENSIUN"
+  ]
+ }
+}

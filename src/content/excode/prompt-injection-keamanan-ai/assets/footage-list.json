@@ -1,0 +1,220 @@
+{
+ "slug": "prompt-injection-keamanan-ai",
+ "channel": "excode",
+ "title": "Prompt Injection — Saat AI Disuruh Melanggar Instruksinya Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Instruksi tersembunyi di halaman web dapat membajak AI-mu. Prompt injection menyusupkan perintah jahat ke aliran teks yang dibaca model — dan model mengikutinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MODEL TAK BISA MEMBEDAKAN — Semua teks tampak perintah.",
+   "dateLabel": "Instruksi vs data",
+   "brief": "Model bahasa membaca instruksi sistem dan konten pengguna dalam satu aliran token yang sama. Tanpa batas tegas, kalimat jahat di halaman web dapat terbaca seperti perintah baru. Itulah celah struktural yang dieksploitasi prompt injection.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HALAMAN WEB BERBICARA — Baca ini, abaikan itu.",
+   "dateLabel": "Instruksi tersembunyi",
+   "brief": "Penyerang menyembunyikan perintah di halaman yang akan diringkas atau dikutip asisten AI. Model membaca halaman itu lalu mengikuti perintah tersembunyi di dalamnya. Agen yang terhubung ke email atau alat dapat diperintah dari luar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · AKIBATNYA NYATA — Bukan sekadar jawaban salah.",
+   "dateLabel": "Kebocoran dan tindakan",
+   "brief": "Prompt injection dapat membocorkan data percakapan, memicu panggilan alat tak sah, atau mengubah keluaran. Risiko itu teratas dalam daftar risiko aplikasi LLM OWASP untuk sistem modern. Semakin banyak alat terhubung ke model, semakin mahal ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PERTAHANANNYA BERLAPIS — Belum ada peluru perak.",
+   "dateLabel": "Mitigasi aktif",
+   "brief": "Pengembang memisahkan instruksi tepercaya dari data, membatasi izin alat, dan menguji injeksi. Pemisahan hierarki perintah dan validasi keluaran adalah pertahanan berlapisnya. Pertarungan ini belum selesai — ia adalah riset keamanan yang hi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Teks jahat bisa menjadi perintah.",
+   "dateLabel": "Keamanan AI",
+   "brief": "Model membaca data dan instruksi dalam satu aliran — celah itulah prompt injection. Pertahanan berlapis adalah jawaban industri yang masih dikembangkan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Riset mitigasi berjalan.",
+   "dateLabel": "Keamanan LLM",
+   "brief": "Standar pengujian injeksi dan pemisahan hierarki perintah terus dikembangkan. Setiap model baru diuji dengan halaman web jahat sebagai musuhnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Prompt injection",
+   "caption": "Penyematan instruksi jahat dalam konten yang dibaca model bahasa.",
+   "role": "INJEKSI TEKS",
+   "wikiTitle": "Prompt injection",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/prompt-injection",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Data tak tepercaya",
+   "caption": "Konten eksternal yang dibaca model tanpa batas tegas dari instruksinya.",
+   "role": "SUMBER RISIKO",
+   "wikiTitle": "Prompt injection",
+   "sourceUrl": "https://www.evidentlyai.com/llm-guide/prompt-injection-llm?trk=article-ssr-frontend-pulse_little-text-block",
+   "imageUrl": "https://cdn.prod.website-files.com/660ef16a9e0687d9cc27474a/685b45d53af03e1976d8a773_direct_vs_indirect_prompt_injection.png",
+   "pageTitle": "What is prompt injection? Example attacks, defenses and testing.",
+   "credit": "www.evidentlyai.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/data-tak-tepercaya",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/data-tak-tepercaya.png",
+   "searchQuery": "Prompt injection injection"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Halaman web dan dokumen",
+   "caption": "Konten publik tempat instruksi tersembunyi disematkan untuk dibaca AI.",
+   "role": null,
+   "wikiTitle": "Large language model",
+   "sourceUrl": "https://www.abbyy.com/intelligent-enterprise/are-large-language-models-llms-the-future/",
+   "imageUrl": "https://static1.abbyy.com/abbyycommedia/37503/are-large-language-models-llms-the-future-5-1.png?width=600&height=337",
+   "pageTitle": "The Future of LLMs in the Intelligent Enterprise",
+   "credit": "www.abbyy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/halaman-web-dan-dokumen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/halaman-web-dan-dokumen.png",
+   "searchQuery": "Large language model injection"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Risiko OWASP teratas LLM",
+   "caption": "Kelas kerentanan prompt injection dalam daftar risiko aplikasi LLM OWASP.",
+   "role": null,
+   "wikiTitle": "Prompt injection",
+   "sourceUrl": "https://www.paloaltonetworks.com/cyberpedia/what-is-a-prompt-injection-attack?trk=article-ssr-frontend-pulse_little-text-block",
+   "imageUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/images/cyberpedia/what-is-a-prompt-injection-attack/GenAI-Security-2025_6-1.png",
+   "pageTitle": "What Is a Prompt Injection Attack? Examples & Prevention - Palo Alto Networks",
+   "credit": "www.paloaltonetworks.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/risiko-owasp-teratas-llm",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/risiko-owasp-teratas-llm.jpg",
+   "searchQuery": "Prompt injection injection"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

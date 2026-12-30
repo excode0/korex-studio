@@ -1,0 +1,241 @@
+{
+ "slug": "token-llm-kara-chatgpt",
+ "title": "Token — Cara ChatGPT Memotong Kata",
+ "subtitle": "Model bahasa membaca potongan kata, bukan huruf atau kata utuh",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Transformer 2017",
+ "eraStart": "2017-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2017",
+ "status": "historis",
+ "statusNote": "Tokenisasi BPE dan transformer 2017 adalah fondasi LLM modern yangmapan; perkiraan empat karakter per token adalah pedoman kasar bahasa Inggris.",
+ "contentWarning": "Konten edukasi model bahasa. Tokenisasi dijelaskan sebagai mekanisme teknis, bukan antropomorfisme kesadaran.",
+ "hook": "Saat kamu mengetik ke ChatGPT, teksmu tidak masuk sebagai kata utuh. Ia dipotong menjadi token — kepingan kata, suku kata, bahkan potongan huruf. Model besar seperti GPT lalu menebak token berikutnya satu per satu, jutaan kali, sampai kalimatmu selesai dari tebakan beruntun itu.",
+ "summary": "Model bahasa besar modern memproses teks sebagai urutan token yang dihasilkan tokenizer, umumnya dengan algoritma subword (mis. byte-pair encoding): kata umum menjadi satu-dua token, kata langka terpotong lebih kecil, dan sebagai perkiraan kasar satu token bahasa Inggris sekitar empat karakter. Arsitektur transformer (2017, ‘Attention Is All You Need’) membaca seluruh urutan token sekaligus lewat attention, dan generasi teks dilakukan dengan memprediksi token berikutnya secara autoregresif berulang kali.",
+ "cast": [
+  {
+   "label": "Tokenizer BPE",
+   "caption": "Algoritma subword yang memotong teks menjadi token-token input model.",
+   "role": "SUBWORD",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Byte_pair_encoding",
+   "wikiTitle": "Byte pair encoding",
+   "imageUrl": "/assets/photos/token-llm-kara-chatgpt/tokenizer-bpe.png",
+   "credit": "www.gabormelli.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Transformer 2017",
+   "caption": "Arsitektur attention yang membaca seluruh konteks sekaligus.",
+   "role": "ATTENTION IS ALL YOU NEED",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Transformer_%28machine_learning_model%29",
+   "wikiTitle": "Transformer (machine learning model)",
+   "imageUrl": "/assets/photos/token-llm-kara-chatgpt/transformer-2017.png",
+   "credit": "domino.ai",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Konteks jendela model",
+   "caption": "Ruang memori token yang dapat ‘dibaca’ model dalam satu permintaan.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Large_language_model",
+   "wikiTitle": "Large language model",
+   "imageUrl": "/assets/photos/token-llm-kara-chatgpt/konteks-jendela-model.jpg",
+   "credit": "em360tech.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Prediksi token berikutnya",
+   "caption": "Mekanisme autoregresif yang melahirkan teks token demi token.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Large_language_model",
+   "wikiTitle": "Large language model",
+   "imageUrl": "/assets/photos/token-llm-kara-chatgpt/prediksi-token-berikutnya.png",
+   "credit": "www.labellerr.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · KATAMU DIPOTONG-POTONG",
+   "day": 0,
+   "dateLabel": "Token subword",
+   "headline": "Keping, bukan kata.",
+   "lines": [
+    "Teks masuk dipotong tokenizer menjadi kepingan-kepingan token.",
+    "Kata populer sering satu token; kata asing terbelah lebih kecil.",
+    "Model tidak pernah melihat huruf-hurufmu secara utuh sejak titik ini."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "BPE",
+    "SUBWORD"
+   ]
+  },
+  {
+   "chapter": "BAB · TRANSFORMER MEMBACA SEKALIAN",
+   "day": 30,
+   "dateLabel": "Attention 2017",
+   "headline": "Seluruh konteks sekaligus.",
+   "lines": [
+    "Arsitektur transformer membaca semua token dalam konteks sekaligus lewat attention.",
+    "Setiap token menimbang relevansi token-token lain di sekitarnya.",
+    "Makalah 2017 ‘Attention Is All You Need’ meletakkan fondasinya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "2017",
+    "ATTENTION"
+   ]
+  },
+  {
+   "chapter": "BAB · MENEBak SATU DEMI SATU",
+   "day": 60,
+   "dateLabel": "Autoregresif",
+   "headline": "Satu token, hasilkan berikutnya.",
+   "lines": [
+    "Model memprediksi probabilitas token berikutnya dari konteks sejauh ini.",
+    "Token terpilih ditambahkan, lalu proses diulang dari awal dengan token baru itu.",
+    "Kalimat panjang adalah ribuan tebakan beruntun yang saling mengunci."
+   ],
+   "art": "archive",
+   "highlight": [
+    "NEXT TOKEN",
+    "BERULANG"
+   ]
+  },
+  {
+   "chapter": "BAB · JENDELA ITU TERBATAS",
+   "day": 90,
+   "dateLabel": "Context window",
+   "headline": "Memori percakapan dibatasi token.",
+   "lines": [
+    "Model hanya dapat membaca sejumlah token dalam satu jendela konteks.",
+    "Percakapan panjang akhirnya memaksa potongan awal terbuang atau diringkas.",
+    "Keterbatasan jumlah token adalah batas keras fisiknya."
+   ],
+   "art": "street",
+   "highlight": [
+    "CONTEXT WINDOW",
+    "TERBATAS"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Bahasa diubah jadi kepingan tebakan.",
+  "lines": [
+   "Tokenizer memotong teks menjadi token; transformer membaca konteksnya; model menebak berikutnya berulang.",
+   "ChatGPT berbicara dengan aritmetika probabilitas, token demi token."
+  ],
+  "art": "archive",
+  "dateLabel": "Model Bahasa",
+  "highlight": [
+   "BPE",
+   "2017"
+  ]
+ },
+ "aftermath": {
+  "headline": "Anggaran token menentukan harga.",
+  "lines": [
+   "Biaya dan batas model modern kini dihitung per token.",
+   "Kepingan kecil 2017 itu kini adalah satuan ekonomi AI."
+  ],
+  "art": "archive",
+  "dateLabel": "AI Modern",
+  "highlight": [
+   "PER TOKEN"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Large language model",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Large_language_model",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Transformer (machine learning)",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Attention Is All You Need 2017",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · KATAMU DIPOTONG-POTONG",
+   "day": 0,
+   "dateLabel": "Token subword",
+   "headline": "Keping, bukan kata.",
+   "lines": [
+    "Teks masuk dipotong tokenizer menjadi kepingan-kepingan token.",
+    "Kata populer sering satu token; kata asing terbelah lebih kecil.",
+    "Model tidak pernah melihat huruf-hurufmu secara utuh sejak titik ini."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "BPE",
+    "SUBWORD"
+   ]
+  },
+  {
+   "chapter": "BAB · TRANSFORMER MEMBACA SEKALIAN",
+   "day": 30,
+   "dateLabel": "Attention 2017",
+   "headline": "Seluruh konteks sekaligus.",
+   "lines": [
+    "Arsitektur transformer membaca semua token dalam konteks sekaligus lewat attention.",
+    "Setiap token menimbang relevansi token-token lain di sekitarnya.",
+    "Makalah 2017 ‘Attention Is All You Need’ meletakkan fondasinya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "2017",
+    "ATTENTION"
+   ]
+  },
+  {
+   "chapter": "BAB · MENEBak SATU DEMI SATU",
+   "day": 60,
+   "dateLabel": "Autoregresif",
+   "headline": "Satu token, hasilkan berikutnya.",
+   "lines": [
+    "Model memprediksi probabilitas token berikutnya dari konteks sejauh ini.",
+    "Token terpilih ditambahkan, lalu proses diulang dari awal dengan token baru itu.",
+    "Kalimat panjang adalah ribuan tebakan beruntun yang saling mengunci."
+   ],
+   "art": "archive",
+   "highlight": [
+    "NEXT TOKEN",
+    "BERULANG"
+   ]
+  },
+  {
+   "chapter": "BAB · JENDELA ITU TERBATAS",
+   "day": 90,
+   "dateLabel": "Context window",
+   "headline": "Memori percakapan dibatasi token.",
+   "lines": [
+    "Model hanya dapat membaca sejumlah token dalam satu jendela konteks.",
+    "Percakapan panjang akhirnya memaksa potongan awal terbuang atau diringkas.",
+    "Keterbatasan jumlah token adalah batas keras fisiknya."
+   ],
+   "art": "street",
+   "highlight": [
+    "CONTEXT WINDOW",
+    "TERBATAS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "remote-tv-inframerah",
+ "channel": "excode",
+ "title": "Remote TV Inframerah — Cahaya yang Berbicara Diam",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Remote berbicara dengan cahaya tak terlihat. Tombol remotemu mengirimkan kode sebagai pulsa inframerah ke sensor TV.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TOMBOL JADI POLA CAHAYA — Kode dalam denyutan.",
+   "dateLabel": "Sirkuit remote",
+   "brief": "Setiap tombol yang kau tekan diubah sirkuit remote elektronik menjadi pola denyutan cahaya yang khas baginya. Pola volume naik berbeda dari pola ganti kanal dan berbeda pula dari pola daya mati yang kau tekan. Kode denyutan itulah seluruh b",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 38 KILOHERTZ PEMBAWA — Tak terlihat mata.",
+   "dateLabel": "Frekuensi inframerah",
+   "brief": "Denyutan kode itu ditumpangkan pada pembawa cahaya inframerah berfrekuensi sekitar 38 kilohertz. Frekuensi pembawa tinggi itulah yang membedakan sinyal remot dari cahaya ruangan biasa di sekelilingnya. Sensor TV menyaring hanya denyutan 38 ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · HARUS ADA GARIS PANDANG — Dinding jadi penghalang.",
+   "dateLabel": "Lurus tanpa tembus",
+   "brief": "Cahaya inframerah remot hanya bekerja dalam garis lurus pandang langsung menuju sensor penerima televisi. Ia tidak menembus dinding, pintu tertutup, atau bahkan remote yang tertutup bantal sofa sepenuhnya. Keterbatasan garis pandang itulah ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SATU REMOTE SATU TV — Tetangga aman.",
+   "dateLabel": "Keamanan relatif",
+   "brief": "Karena inframerah tidak menembus dinding apartemen, remot TV tetangga tidak akan mengendalikan TV milikmu. Hanya garis pandang langsung di ruangan yang sama yang dapat menerima perintah remotmu dengan benar. Sifat lokal itulah alasan sederh",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya tak terlihat adalah bahasanya.",
+   "dateLabel": "Elektronik konsumen",
+   "brief": "Denyutan inframerah 38 kilohertz membawa kode tombol remot ke sensor televisi. Garis pandang lurus membatasi perintah hanya untuk TV di ruangan yang sama.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sofa adalah menara pemancar cahaya.",
+   "dateLabel": "Ruang keluarga",
+   "brief": "Setiap tekanan tombol adalah kilatan inframerah tak terlihat menuju televisimu. TV memahami bahasa denyutan cahaya yang matamu tak pernah lihat itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "LED inframerah remote",
+   "caption": "Pemancar cahaya inframerah di ujung remote yang mengirimkan pola denyutan kode tombol ke TV.",
+   "role": "PULSA TAK TERLIHAT",
+   "wikiTitle": "Infrared remote control",
+   "sourceUrl": "https://makerselectronics.com/product/infrared-remote-control-and-receiver?add_to_wishlist=917&_wpnonce=d0f0db827b",
+   "imageUrl": "https://makerselectronics.com/wp-content/uploads/2016/06/Infrared-IR-Wireless-Remote-Control-Module-Kit-for-Arduino__Sharvielectronics-1084x1068.jpg",
+   "pageTitle": "Infrared Remote Control and Receiver Makers Electronics",
+   "credit": "makerselectronics.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/led-inframerah-remote",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/led-inframerah-remote.jpg",
+   "searchQuery": "Infrared remote control infrared"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sensor penerima TV",
+   "caption": "Penerima inframerah di bezel televisi yang menerjemahkan denyutan remote menjadi perintah nyata.",
+   "role": "DEKODER TV",
+   "wikiTitle": "Infrared receiver",
+   "sourceUrl": "https://electropeak.com/learn/beginners-guide-to-use-ir-remote-transmitter-receiver-arduino/",
+   "imageUrl": "https://electropeak.com/learn/wp-content/uploads/2019/07/Figure-2-IR-Receiver-Modules.jpg",
+   "pageTitle": "IR Remote Transmitter Receiver: Interface w/ Arduino Electropeak",
+   "credit": "electropeak.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sensor-penerima-tv",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sensor-penerima-tv.jpg",
+   "searchQuery": "Infrared receiver infrared"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang keluarga malam hari",
+   "caption": "Tempat remote inframerah mengendalikan televisi dari sofa dalam garis lurus pandangnya.",
+   "role": null,
+   "wikiTitle": "Living rooms",
+   "sourceUrl": "https://ru.pinterest.com/pin/697424692276392226/",
+   "imageUrl": "https://i.pinimg.com/736x/76/e7/e2/76e7e2a67b81dbc6e4cffc5b9b56d7fb.jpg",
+   "pageTitle": "White Electric Fireplace Bookcase for Cozy Living Rooms Infrared fireplace, Electric fireplace with mantel, Faux fireplaces",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-keluarga-malam-hari",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-keluarga-malam-hari.jpg",
+   "searchQuery": "Living rooms infrared"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pembawa 38 kilohertz inframerah",
+   "caption": "Frekuensi denyutan standar sinyal remote yang membedakannya dari cahaya inframerah lingkungan ruangan.",
+   "role": null,
+   "wikiTitle": "38 kHz carrier",
+   "sourceUrl": "https://www.protechtrader.com/38khz-infrared-ir-receiver-module-for-arduino-and-remote-controlled-p7515",
+   "imageUrl": "https://www.protechtrader.com/image/data/misc/38khz-infrared-ir-receiver-module-for-arduino-and-remote-controlled-electronic-circuitsir640040293164706-a26396.png",
+   "pageTitle": "38 kHz Infrared Receiver Module for Arduino ProTechTrader",
+   "credit": "www.protechtrader.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pembawa-38-kilohertz-inframerah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pembawa-38-kilohertz-inframerah.png",
+   "searchQuery": "38 kHz carrier infrared"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

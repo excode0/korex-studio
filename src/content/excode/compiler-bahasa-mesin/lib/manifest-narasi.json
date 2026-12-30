@@ -1,0 +1,254 @@
+{
+ "slug": "compiler-bahasa-mesin",
+ "title": "Compiler — Penerjemah dari Bahasamu ke Bahasa Mesin",
+ "category": "excode",
+ "fps": 30,
+ "timingSource": "audio",
+ "audioAvailable": true,
+ "totalFrames": 3279,
+ "totalSeconds": 109.3,
+ "chapters": [
+  {
+   "id": "prolog",
+   "kind": "hook",
+   "chapter": "PROLOG",
+   "day": 0,
+   "dateLabel": "Kompilasi Program",
+   "headline": "CPU tidak paham Python atau Java.",
+   "lines": [
+    "CPU tidak paham Python atau Java. Ia hanya paham instruksi mesin dalam angka biner. Compilerlah penerjemahnya: ia membaca kode manusia, memahami struktur kalimatnya, mengoptimalkannya, lalu menulisnya ulang sebagai instruksi mesin yang siap dijalankan prosesor."
+   ],
+   "audioSec": 18.65,
+   "startFrame": 0,
+   "durationFrames": 560,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "CPU tidak paham Python atau Java. Ia"
+    },
+    {
+     "index": 1,
+     "text": "hanya paham instruksi mesin dalam angka biner."
+    },
+    {
+     "index": 2,
+     "text": "Compilerlah penerjemahnya: ia membaca kode manusia, memahami struktur kalimatnya,"
+    },
+    {
+     "index": 3,
+     "text": "mengoptimalkannya, lalu menulisnya ulang sebagai instruksi mesin yang siap dijalankan prosesor."
+    }
+   ]
+  },
+  {
+   "id": "bab-1",
+   "kind": "chronology",
+   "chapter": "BAB · CPU TIDAK PAHAM BAHASAMU",
+   "day": 0,
+   "dateLabel": "Bahasa mesin saja",
+   "headline": "Angka biner untuk sakelar.",
+   "lines": [
+    "Prosesor hanya menjalankan instruksi dalam kode mesin biner.",
+    "Kode Python atau C adalah bahasa manusia yang jauh lebih tinggi tingkatannya.",
+    "Di tengahnya berdiri compiler sebagai penerjemah resmi."
+   ],
+   "audioSec": 13.369,
+   "startFrame": 560,
+   "durationFrames": 401,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Prosesor hanya menjalankan instruksi dalam kode mesin biner."
+    },
+    {
+     "index": 1,
+     "text": "Kode Python atau C adalah bahasa manusia yang jauh lebih tinggi tingkatannya."
+    },
+    {
+     "index": 2,
+     "text": "Di tengahnya berdiri compiler sebagai penerjemah resmi."
+    }
+   ]
+  },
+  {
+   "id": "bab-2",
+   "kind": "chronology",
+   "chapter": "BAB · DARI KALIMAT KE POHON",
+   "day": 30,
+   "dateLabel": "Parsing dan IR",
+   "headline": "Makna sebelum mesin.",
+   "lines": [
+    "Compiler mengurai teks sumber menjadi token dan pohon sintaks yang bermakna.",
+    "Pohon abstrak itu diubah menjadi intermediate representation yang netral.",
+    "Baru dari bentuk netral inilah instruksi mesin yang optimal ditulis."
+   ],
+   "audioSec": 13.881,
+   "startFrame": 961,
+   "durationFrames": 416,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Compiler mengurai teks sumber menjadi token dan pohon sintaks yang bermakna."
+    },
+    {
+     "index": 1,
+     "text": "Pohon abstrak itu diubah menjadi intermediate representation yang netral."
+    },
+    {
+     "index": 2,
+     "text": "Baru dari bentuk netral inilah instruksi mesin yang optimal ditulis."
+    }
+   ]
+  },
+  {
+   "id": "bab-3",
+   "kind": "chronology",
+   "chapter": "BAB · 1957 FORTRAN MENYALA",
+   "day": 60,
+   "dateLabel": "Compiler praktis pertama",
+   "headline": "Bahasa tingkat tinggi lahir.",
+   "lines": [
+    "Tim IBM merilis compiler FORTRAN pada 1957 yang sukses komersial luas.",
+    "Untuk pertama kalinya ilmuwan menulis rumus dalam bahasa dekat manusia.",
+    "Era bahasa pemrograman modern resmi dimulai dari situ."
+   ],
+   "audioSec": 16.953,
+   "startFrame": 1377,
+   "durationFrames": 509,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Tim IBM merilis compiler FORTRAN pada 1957 yang sukses komersial luas."
+    },
+    {
+     "index": 1,
+     "text": "Untuk pertama kalinya ilmuwan menulis rumus dalam bahasa dekat manusia."
+    },
+    {
+     "index": 2,
+     "text": "Era bahasa pemrograman modern resmi dimulai dari situ."
+    }
+   ]
+  },
+  {
+   "id": "bab-4",
+   "kind": "chronology",
+   "chapter": "BAB · DITERJEMAHKAN ATAU DITAFSIRKAN",
+   "day": 90,
+   "dateLabel": "Compile vs interpret",
+   "headline": "Dua strategi penerjemahan.",
+   "lines": [
+    "Compiler menerjemahkan seluruh program sebelum dijalankan menjadi executable.",
+    "Interpreter menjalankan dan menerjemahkan baris demi baris saat runtime.",
+    "Sebagian bahasa modern mencampur keduanya lewat JIT."
+   ],
+   "audioSec": 14.223,
+   "startFrame": 1886,
+   "durationFrames": 427,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Compiler menerjemahkan seluruh program sebelum dijalankan menjadi executable."
+    },
+    {
+     "index": 1,
+     "text": "Interpreter menjalankan dan menerjemahkan baris demi baris saat runtime."
+    },
+    {
+     "index": 2,
+     "text": "Sebagian bahasa modern mencampur keduanya lewat JIT."
+    }
+   ]
+  },
+  {
+   "id": "vonis",
+   "kind": "verdict",
+   "chapter": "PUTUSAN",
+   "day": 90,
+   "dateLabel": "Pemrograman",
+   "headline": "Penerjemah resmi antara dua bahasa.",
+   "lines": [
+    "Compiler mengurai sumbermu, mengoptimalkannya, dan menulis instruksi mesin sekaligus.",
+    "Setiap aplikasi yang dibuka adalah hasil terjemahan senyap itu."
+   ],
+   "audioSec": 11.009,
+   "startFrame": 2313,
+   "durationFrames": 330,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Compiler mengurai sumbermu, mengoptimalkannya, dan menulis instruksi mesin sekaligus."
+    },
+    {
+     "index": 1,
+     "text": "Setiap aplikasi yang dibuka adalah hasil terjemahan senyap itu."
+    }
+   ]
+  },
+  {
+   "id": "sesudahnya",
+   "kind": "aftermath",
+   "chapter": "SESUDAHNYA",
+   "day": 90,
+   "dateLabel": "Runtime Modern",
+   "headline": "JIT mencampur keduanya.",
+   "lines": [
+    "Kompilasi just-in-time menerjemahkan saat program berjalan dengan optimasi runtime.",
+    "Batas compile vs interpret kini adalah spektrum, bukan tembok."
+   ],
+   "audioSec": 9.156,
+   "startFrame": 2643,
+   "durationFrames": 275,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Kompilasi just-in-time menerjemahkan saat program berjalan dengan optimasi runtime."
+    },
+    {
+     "index": 1,
+     "text": "Batas compile vs interpret kini adalah spektrum, bukan tembok."
+    }
+   ]
+  },
+  {
+   "id": "sumber",
+   "kind": "sources",
+   "chapter": "SUMBER & RISET",
+   "day": 90,
+   "dateLabel": "Cek sebelum membagikan",
+   "headline": "Sumber bacaan.",
+   "lines": [
+    "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan.",
+    "Wikipedia EN — Compiler.",
+    "IBM — FORTRAN — IBM History.",
+    "Britannica — Compiler construction — Britannica.",
+    "Selengkapnya 3 sumber di deskripsi."
+   ],
+   "audioSec": null,
+   "startFrame": 2918,
+   "durationFrames": 361,
+   "chunks": [
+    {
+     "index": 0,
+     "text": "Video ini dirangkum dari sumber berikut. Bacalah sebelum membagikan."
+    },
+    {
+     "index": 1,
+     "text": "Wikipedia EN — Compiler."
+    },
+    {
+     "index": 2,
+     "text": "IBM — FORTRAN — IBM History."
+    },
+    {
+     "index": 3,
+     "text": "Britannica — Compiler construction — Britannica."
+    },
+    {
+     "index": 4,
+     "text": "Selengkapnya 3 sumber di deskripsi."
+    }
+   ]
+  }
+ ]
+}

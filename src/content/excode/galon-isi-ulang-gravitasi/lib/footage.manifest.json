@@ -1,0 +1,79 @@
+{
+ "slug": "galon-isi-ulang-gravitasi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Air turun sendiri tanpa pompa. Galon isi ulang mengalirkan air ke wadahmu semata-mata oleh gravitasi tangki atasnya....\"",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/prolog.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANGKI TINGGI DI ATAS KERAN — Air menunggu di ketinggian.",
+   "description": "Footage bab: Air menunggu di ketinggian. (Dispenser isi ulang). Narasi: Dispenser isi ulang warung menempatkan tangki air besarnya di bagian atas mesin yang tinggi jauh di atas keran pengisiannya. Ketinggian tangki itulah yang menci...",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TUAS MEMBUKA KERAN BAWAH — Tanpa pompa listrik.",
+   "description": "Footage bab: Tanpa pompa listrik. (Aliran oleh gravitasi). Narasi: Saat pelanggan menekan tuas keran dispenser, katup keran bawah itu terbuka mengalirkan air dari tangki atasnya yang bertekanan gravitasi. Air mengalir turun der...",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KOLOM AIR MENDORONG TERUS — Laju tetap selama tangki.",
+   "description": "Footage bab: Laju tetap selama tangki. (Hidrostatik bekerja). Narasi: Selama tangki atas masih berisi air, kolom cairan yang tinggi di dalamnya terus mendorong air keluar melalui keran yang terbuka itu. Laju aliran pengisian tetap...",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ISI ULANG TANPA LISTRIK — Gravitasi pelayan diam.",
+   "description": "Footage bab: Gravitasi pelayan diam. (Warung hemat energi). Narasi: Dispenser galon isi ulang adalah mesin air yang bekerja semata-mata oleh gravitasi tangki atasnya tanpa konsumsi listrik untuk memompanya. Warung-warung kecil d...",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gravitasi adalah pompanya.",
+   "description": "Footage penutup jawaban: Tekanan hidrostatik kolom tangki atas dispenser mendorong air keluar keran bawah mengalir ke wadah pelanggan tanpa pompa listrik sama sekali...",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/vonis.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Air turun karena ia ingin turun sendiri.",
+   "description": "Footage sesudahnya: Dispenser isi ulang adalah gravitasi yang disulap menjadi layanan air tanpa motor oleh warung-warung Indonesia. Tangki tingginya adalah pomp...",
+   "expectedFile": "footage/galon-isi-ulang-gravitasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/galon-isi-ulang-gravitasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

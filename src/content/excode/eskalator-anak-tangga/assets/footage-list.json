@@ -1,0 +1,223 @@
+{
+ "slug": "eskalator-anak-tangga",
+ "channel": "excode",
+ "title": "Eskalator — Tangga yang Berjalan Tanpa Henti",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Eskalator adalah tangga yang berjalan sendiri. Pijakan logamnya mendatar di bawah lalu terlipat menjadi tangga sempurna di atas.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LANTAI JADI TANGGA — Pijakan terangkat.",
+   "dateLabel": "Permukaan atas",
+   "brief": "Di permukaan atas eskalator pijakan logamnya terangkat satu per satu membentuk anak tangga sejati yang dapat diinjak. Anak tangga yang terbentuk dinamis itu bergerak membawa penumpang naik secara berkelanjutan dan tanpa henti. Pembentukan t",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RANTAI MENARIK SEMUA PIJAKAN — Lingkaran tanpa putus. berputar.",
+   "dateLabel": "Sproket raksasa ujung",
+   "brief": "Seluruh pijakan logam eskalator saling terhubung pada satu rantai baja raksasa yang berputar tanpa putus mengelilinginya. Rantai itu berputar mengelilingi sproket-sproket besar di ujung atas dan bawah eskalatornya itu sendiri. Perputaran ra",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · REL MELENGKUNG MEMAKSA BENTUK — Datar jadi tangga lagi.",
+   "dateLabel": "Pemandu internal",
+   "brief": "Rel pemandu lengkung di dalam badan eskalator memaksa rol pijakan mengikuti jalur melengkung yang telah dirancangnya. Di jalur lengkung atas pijakan terangkat terpisah membentuk tangga, lalu kembali mendatar rata di jalur bawahnya. Rel pema",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PENUMPANG BERDIRI DIAM — Tanpa melangkah sama sekali.",
+   "dateLabel": "Dibawa naik otomatis",
+   "brief": "Penumpang hanya perlu berdiri diam pada anak tangga yang terbentuk dan eskalator membawanya naik antarlantai. Tidak ada langkah naik tangga yang perlu dilakukan manusia sama sekali selama perjalanan eskalatornya. Otomasi tangga berjalan sep",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tangga yang menulis dirinya sendiri.",
+   "dateLabel": "Teknik eskalator",
+   "brief": "Rantai raksasa menarik pijakan yang dilengkungkan rel pemandu menjadi tangga sejati di permukaan atasnya. Penumpang berdiri diam dibawa antarlantai tanpa melangkah sama sekali.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Anak tangga yang lahir dari lantai datar.",
+   "dateLabel": "Mal dan stasiun",
+   "brief": "Setiap pijakan eskalator lahir mendatar lalu terlipat menjadi tangga sempurna untuk diinjak. Rel lengkungnya adalah penulis bentuk tangga yang bekerja tanpa henti setiap hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pijakan logam eskalator",
+   "caption": "Anak tangga logam saling terhubung rantai yang terlipat menjadi tangga sejati di permukaan eskalatornya.",
+   "role": "TANGGA DINAMIS",
+   "wikiTitle": "Escalator step",
+   "sourceUrl": "https://www.unilad.com/community/why-escalator-have-grooves-on-them-719020-20250219",
+   "imageUrl": "https://resizer.ladbiblegroup.com/unsafe/rs:fit:3840:0:0:0/g:sm/q:70/aHR0cHM6Ly9ldS1pbWFnZXMuY29udGVudHN0YWNrLmNvbS92My9hc3NldHMvYmx0OTQ5ZWE4ZTE2ZTQ2MzA0OS9ibHQzZTRiNjU3MjE4YWRjYWMwLzY3YjYzMTkyZGI1YWYzODcwZjkxYzI3YS9HZXR0eUltYWdlcy0yMTQ5MDMyNDYwLmpwZw.webp",
+   "pageTitle": "People are just realizing important reason why escalator steps have grooves on them",
+   "credit": "www.unilad.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pijakan-logam-eskalator",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pijakan-logam-eskalator.webp",
+   "searchQuery": "escalator steps close up mall"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rantai penggerak eskalator",
+   "caption": "Rantai baja raksasa penghubung seluruh pijakan yang berputar mengelilingi sproket ujung atas bawahnya.",
+   "role": "RANTAI RAKSASA",
+   "wikiTitle": "Escalator chain",
+   "sourceUrl": "https://syney-elevator.en.made-in-china.com/product/KbNmIHljSvUO/China-Public-Heavy-Duty-Escalator-with-30-Degree-1000mm-Aluminum-Step-XNFT-004-.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00qdHtEjsrbSpI/Public-Heavy-Duty-Escalator-with-30-Degree-1000mm-Aluminum-Step-XNFT-004-.jpg",
+   "pageTitle": "Public Heavy Duty Escalator with 30 Degree 1000mm Aluminum Step (XNFT-004) - 2026 Escalator, Metro Escalator price Made-in-china",
+   "credit": "syney-elevator.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rantai-penggerak-eskalator",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rantai-penggerak-eskalator.jpg",
+   "searchQuery": "Escalator chain escalator"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Mal dan stasiun transit",
+   "caption": "Tempat eskalator membawa kerumunan penumpang antarlantai dengan tangga berjalannya setiap hari.",
+   "role": null,
+   "wikiTitle": "Malls transit stations",
+   "sourceUrl": "https://www.antaranews.com/foto/3728121/pengembangan-kawasan-berorientasi-transit-stasiun-tanjung-barat",
+   "imageUrl": "https://cdn.antaranews.com/cache/1200x800/2023/09/15/antarafoto-pembangunan-stasiun-tanjung-barat-150923-ak-3.jpg",
+   "pageTitle": "Pengembangan kawasan berorientasi transit Stasiun Tanjung Barat - ANTARA News",
+   "credit": "www.antaranews.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mal-dan-stasiun-transit",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mal-dan-stasiun-transit.jpg",
+   "searchQuery": "Mal dan stasiun transit"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rel pemandu pijakan",
+   "caption": "Rel lengkung internal yang memaksa pijakan melengkung terangkat menjadi tangga dan mendatar kembali.",
+   "role": null,
+   "wikiTitle": "Guide rail",
+   "sourceUrl": "https://en.escalator-part.com/collections/escalator-guide-rail?page=7",
+   "imageUrl": "https://ueeshop.ly200-cdn.com/u_file/UPAK/UPAK293/2205/products/24/82ad0116da.jpg.500x500.jpg",
+   "pageTitle": "Escalator Guide Rail",
+   "credit": "en.escalator-part.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rel-pemandu-pijakan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rel-pemandu-pijakan.jpg",
+   "searchQuery": "Guide rail escalator"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

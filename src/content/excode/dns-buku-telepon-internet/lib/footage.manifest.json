@@ -1,0 +1,79 @@
+{
+ "slug": "dns-buku-telepon-internet",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Komputer sebenarnya buta nama google.com. Tanpa DNS, internet berhenti total. Sistem inilah yang menerjemahkan nama menj...\"",
+   "expectedFile": "footage/dns-buku-telepon-internet/prolog.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN — Browser butuh nomor.",
+   "description": "Footage bab: Browser butuh nomor. (Alamat IP). Narasi: Server di internet sebenarnya ditemukan lewat alamat IP numerik. Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka. DNS menjembat...",
+   "expectedFile": "footage/dns-buku-telepon-internet/bab-1.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HIERARKI TIGA LAPIS — Bertanya ke atasan.",
+   "description": "Footage bab: Bertanya ke atasan. (Root, TLD, otoritatif). Narasi: Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id. Ia lalu diarahkan ke server TLD, yang tahu server otoritatif do...",
+   "expectedFile": "footage/dns-buku-telepon-internet/bab-2.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CACHE MEMPERCEPAT — Jawaban disimpan sementara.",
+   "description": "Footage bab: Jawaban disimpan sementara. (TTL catatan). Narasi: Setiap catatan DNS punya TTL, masa berlaku cache-nya. Resolver dan browser menyimpan jawaban sampai TTL habis. Sebagian besar kunjunganmu tidak perlu menelusuri...",
+   "expectedFile": "footage/dns-buku-telepon-internet/bab-3.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · 1983 DITULIS STANDAR — Desain yang awet.",
+   "description": "Footage bab: Desain yang awet. (RFC 1034/1035). Narasi: Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035. Desain hierarki terdistribusi itu masih menopang internet hari ini. Setiap ketik...",
+   "expectedFile": "footage/dns-buku-telepon-internet/bab-4.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Nama adalah alamat sahabat, IP adalah alamat mesin.",
+   "description": "Footage penutup jawaban: Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa. DNS adalah buku telepon terdistribusi terbes...",
+   "expectedFile": "footage/dns-buku-telepon-internet/vonis.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — DNS‑over‑HTTPS mengubah jalur.",
+   "description": "Footage sesudahnya: DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver. Buku teleponnya sama, amplopnya kini tersegel....",
+   "expectedFile": "footage/dns-buku-telepon-internet/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/dns-buku-telepon-internet/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

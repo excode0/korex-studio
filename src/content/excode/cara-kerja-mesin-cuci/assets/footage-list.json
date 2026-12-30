@@ -1,0 +1,223 @@
+{
+ "slug": "cara-kerja-mesin-cuci",
+ "channel": "excode",
+ "title": "Cara Kerja Mesin Cuci — Tabung yang Berputar membersihkan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Mesin cuci memutar pakaianmu bersih. Drum berputar dan gaya sentrifugal memeras air dari kain dengan kecepatan ribuan putaran.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AIR DAN DETERJEN MASUK — Pakaian tercelup sabun.",
+   "dateLabel": "Awal siklus cuci",
+   "brief": "Mesin cuci mengisi drumnya dengan air dan melepas deterjen ke dalam rendaman pakaian kotor. Pakaian tenggelam dalam air sabun hangat yang melonggarkan kotoran dari serat kainnya. Deterjen kimiawi inilah yang mengangkat noda bersama bantuan ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DRUM BERPUTAR BOLAK-BALIK — Gosok tanpa tangan.",
+   "dateLabel": "Gesekan mekanis",
+   "brief": "Drum berputar bergantian arah utara-selatan mengangkat lalu menjatuhkan pakaian berulang kali ke dalam air sabun. Gesekan pakaian terhadap sesamanya dan dinding drum berlubang menggosok kotoran keluar secara mekanis. Gerakan mengangkat-menj",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PERAS SENTRIFUGAL — Air terlempar keluar.",
+   "dateLabel": "Putaran ribuan RPM",
+   "brief": "Setelah pembilasan, drum mempercepat putaran hingga ribuan putaran per menit dalam siklus spin. Gaya sentripetal melempar air keluar melalui lubang drum sementara pakaian menempel di dindingnya. Pakaian keluar dari mesin jauh lebih kering s",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SEIMBANG DIJAGA SENSOR — Muatan diatur merata.",
+   "dateLabel": "Anti getar liar",
+   "brief": "Sensor ketidakseimbangan memantau distribusi pakaian di dalam drum yang berputar cepat itu sepanjang siklus. Bila muatan menumpuk satu sisi, mesin memperlambat dan menyebar ulang sebelum spin penuh dilanjutkan. Penjaga keseimbangan otomatis",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Air, sabun, dan putaran membersihkan.",
+   "dateLabel": "Peralatan rumah",
+   "brief": "Drum menggosok mekanis lalu memeras sentrifugal ribuan RPM. Sensor keseimbangan menjaga tabung tetap stabil berputar cepat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Peras ribuan putaran dalam tabung kecilnya.",
+   "dateLabel": "Ruang cuci",
+   "brief": "Mesin cuci adalah drum putar yang menggantikan tangan mengucek pakaianmu. Air keluar oleh gaya, kotoran keluar oleh gesekan sabun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Drum mesin cuci berlubang",
+   "caption": "Tabung dalam berlubang yang berputar menggosok dan memeras pakaian dalam air sabun siklusnya.",
+   "role": "PUTAR PERAS",
+   "wikiTitle": "Washing machine",
+   "sourceUrl": "https://storables.com/home-appliances/laundry-appliances/what-does-spin-do-in-a-washing-machine/",
+   "imageUrl": "https://storables.com/wp-content/uploads/2024/02/what-does-spin-do-in-a-washing-machine-1708383264.jpg",
+   "pageTitle": "What Does Spin Do In A Washing Machine Storables",
+   "credit": "storables.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/drum-mesin-cuci-berlubang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/drum-mesin-cuci-berlubang.jpg",
+   "searchQuery": "Washing machine spin"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gaya sentrifugal peras",
+   "caption": "Gaya putaran ribuan RPM yang melempar air keluar lubang drum saat pemerasan pakaian.",
+   "role": "PERAS CEPAT",
+   "wikiTitle": "Spin cycle",
+   "sourceUrl": "https://www.pinterest.com/pin/cycle-1-week-15--868350371894883408/",
+   "imageUrl": "https://i.pinimg.com/originals/b0/02/95/b0029540b1db112d53cf6048a7244805.jpg?nii=t",
+   "pageTitle": "Cycle 1 week 15 Spinning class, Spin classes, Cycling",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gaya-sentrifugal-peras",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gaya-sentrifugal-peras.jpg",
+   "searchQuery": "Spin cycle spin"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang cuci rumah",
+   "caption": "Tempat mesin cuci bekerja dengan air, deterjen, dan putaran drumnya setiap minggu.",
+   "role": null,
+   "wikiTitle": "Home laundry room",
+   "sourceUrl": "https://tr.pinterest.com/pin/626070785682214484/",
+   "imageUrl": "https://i.pinimg.com/736x/c3/7b/53/c37b53ddeb4f76c444cf8d0614b40f95.jpg",
+   "pageTitle": "Pin by chetverov.semn on home decor Laundry room renovation, Small laundry rooms, Laundry room makeover",
+   "credit": "tr.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-cuci-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-cuci-rumah.jpg",
+   "searchQuery": "Home laundry room spin"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Siklus spin pengering",
+   "caption": "Putaran cepat akhir siklus yang memeras sebagian besar air dari pakaian sebelum dikeringkan.",
+   "role": null,
+   "wikiTitle": "Spin cycle",
+   "sourceUrl": "https://www.youtube.com/watch?v=EPPvDRqQn6U",
+   "imageUrl": "https://i.ytimg.com/vi/EPPvDRqQn6U/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGDkgUyhyMA8=&amp;rs=AOn4CLCgXG-1QBHXneFv1W4hhUgL8xpBNw",
+   "pageTitle": "Spin cycle silverwood - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/siklus-spin-pengering",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/siklus-spin-pengering.jpg",
+   "searchQuery": "Spin cycle spin"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

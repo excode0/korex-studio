@@ -1,0 +1,220 @@
+{
+ "slug": "microsd-flash-nand",
+ "channel": "excode",
+ "title": "MicroSD Flash NAND — Ingatan Kilat Seukuran Kuku",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Seukuran kuku menyimpan duniamu. Chip NAND microSD menjebak elektronnya mempertahankan foto dan failmu tanpa daya sama sekali.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ELEKTRON TERPERANGKAP GERBANG APUNG — Data sebagai muatan ada.",
+   "dateLabel": "Sel transistor NAND",
+   "brief": "Setiap sel penyimpan microSD adalah transistor floating gate yang gerbang apungnya terisolasi sempurna oleh lapisan-lapisan oksida di sekelilingnya. Elektron-elektron yang disuntikkan ke gerbang apung yang terisolasi itu terperangkap di san",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TANPA DAYA DATA TETAP ADA — Bertahun tanpa listrik pun.",
+   "dateLabel": "Nonvolatil penyimpanan kilat",
+   "brief": "Karena elektron-elektron itu terperangkap terisolasi sempurna di dalam gerbang apung sel NAND-nya, data microSD tetap utuh bertahun-tahun lamanya. Tidak ada baterai, colokan listrik, maupun sumber daya apa pun yang diperlukan untuk memperta",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MILLIARAN SEL SEUKURAN KUKU — Kepadatan luar biasa.",
+   "dateLabel": "Chip silikon microSD",
+   "brief": "Chip microSD yang permukaannya hanya seukuran kuku manusia itu berisi miliaran sel floating gate NAND yang tersusun dalam kisi-kisi yang sangat rapat. Miliaran sel itulah yang menyimpan ratusan gigabita foto, video, dan musik penggunanya da",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TULIS HAPUS TERBATAS UMUR — Ribuan siklus saja.",
+   "dateLabel": "Sel NAND aus bertulis",
+   "brief": "Setiap sel NAND flash microSD hanya dapat ditulis ulang dan dihapus sebanyak ribuan siklus tertentu sebelum aus dan tidak dapat diandalkan lagi menyimpan datanya. Batasan siklus tulis-hapus itulah umur pakai kartu microSD yang harus diperha",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Elektron terperangkap mengingat tanpa daya.",
+   "dateLabel": "Penyimpanan flash",
+   "brief": "Chip NAND microSD menyimpan data sebagai muatan elektron yang terperangkap terisolasi sempurna di gerbang apung miliaran sel transistornya mempertahankan foto musik dan fail video penggunanya bertahun-tahun tanpa daya listrik sama sekali. B",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ingatan seukuran kuku tanpa baterai sama sekali.",
+   "dateLabel": "Kartu memori",
+   "brief": "MicroSD adalah perpustakaan elektronik yang seluruh bukunya berupa elektron terperangkap di dalam gerbang-gerbang apung sel NAND silikonnya yang mungil itu. Cabut listriknya kapan pun datamu tetap ada karena elektron-elektronnya tidak dapat",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sel floating gate NAND",
+   "caption": "Transistor penyimpan muatan elektron microSD yang muatannya terperangkap terisolasi mempertahankan bit data fail penggunanya tanpa daya sama sekali.",
+   "role": "PERANGKAP ELEKTRON",
+   "wikiTitle": "Floating gate transistor",
+   "sourceUrl": "https://www.mdpi.com/1424-8220/20/11/3329/xml",
+   "imageUrl": "https://www.mdpi.com/sensors/sensors-20-03329/article_deploy/html/images/sensors-20-03329-g001.png",
+   "pageTitle": "Floating-Gate MOS Transistor with Dynamic Biasing as a Radiation Sensor",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sel-floating-gate-nand",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sel-floating-gate-nand.png",
+   "searchQuery": "Floating gate transistor transistor"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chip NAND microSD",
+   "caption": "Chip silikon seukuran kuku berisi miliaran sel floating gate penyimpan foto musik dan fail video penggunanya secara nonvolatil itu.",
+   "role": "INGATAN KUKU",
+   "wikiTitle": "NAND flash",
+   "sourceUrl": "https://www.eeworldonline.com/tech-refresher-basics-of-flash-nand-flash-and-nor-flash/",
+   "imageUrl": "https://www.eeworldonline.com/wp-content/uploads/2019/08/featured-4.jpg",
+   "pageTitle": "Tech refresher: Basics of flash, NAND flash, and NOR flash - Electrical Engineering News and Products",
+   "credit": "www.eeworldonline.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/chip-nand-microsd",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/chip-nand-microsd.webp",
+   "searchQuery": "NAND flash transistor"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Telepon dan kamera pengguna",
+   "caption": "Perangkat genggam yang kartu microSD NAND-nya menyimpan foto video dan musik penggunanya setiap hari tanpa daya terhubung.",
+   "role": null,
+   "wikiTitle": "Phones cameras",
+   "sourceUrl": "https://www.alezay.com/blog/best-camera-mobile-phones/",
+   "imageUrl": "https://www.alezay.com/wp-content/uploads/2024/02/Best-Camera-Mobile-Phones.webp",
+   "pageTitle": "Best Camera Mobile Phones 2026 in Kuwait, Price, Features and Specs",
+   "credit": "www.alezay.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/telepon-dan-kamera-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/telepon-dan-kamera-pengguna.webp",
+   "searchQuery": "Phones cameras"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Retensi data tanpa daya",
+   "caption": "Kemampuan sel floating gate mempertahankan muatan elektronnya bertahun-tahun lamanya tanpa sumber listrik eksternal apa pun.",
+   "role": null,
+   "wikiTitle": "Data retention",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Data_retention",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/retensi-data-tanpa-daya",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

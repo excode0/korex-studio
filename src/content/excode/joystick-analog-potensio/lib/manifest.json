@@ -1,0 +1,240 @@
+{
+ "slug": "joystick-analog-potensio",
+ "title": "Joystick Analog Potensio — Tuas yang Mengubah Resistansi",
+ "subtitle": "Stik analog memakai potensiometer putar yang resistansinya berubah sesuai kemiringan tuas menjadi sinyal arah bagi gimmu",
+ "subGenre": "periferal-gim",
+ "channel": "excode",
+ "region": "Kontroler konsol",
+ "yearLabel": "Potensiometer analog",
+ "eraStart": "2026-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2026",
+ "status": "historis",
+ "statusNote": "Penjelasan potensiometer analog joystick klasik umum; stik modern Hall effect memakai magnet tanpa kontak geser yang aus.",
+ "contentWarning": "Pembahasan periferal gim umum; potensiometer aus dapat menyebabkan drift stik yang diperbaiki dengan pembersihan atau penggantian sensornya.",
+ "hook": "Tuismu menggeser resistansi listrik. Potensiometer joystick analog mengubah kemiringan tuasmu menjadi sinyal arah gim.",
+ "summary": "Joystick analog klasik memakai potensiometer putar yang porosnya terhubung langsung ke tuasnya. Saat tuas dimiringkan ke kiri, poros potensiometer berputar ke satu arah sehingga titik kontak gesernya bergerak sepanjang elemen resistif menghasilkan nilai resistansi yang berubah proporsional dengan kemiringan tuas tersebut. Sirkuit gim membaca nilai resistansi yang berubah itu sebagai input arah kontinu dari nol hingga maksimum, berbeda dengan tombol digital yang hanya mengenal dua keadaan tekan-lepas yang tegas baginya.",
+ "cast": [
+  {
+   "label": "Potensiometer joystick analog",
+   "caption": "Resistor variabel putar yang porosnya terhubung tuas dan resistansinya berubah sesuai kemiringan tuas gimnya.",
+   "role": "GESER RESISTANSI",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Potentiometer",
+   "wikiTitle": "Potentiometer",
+   "imageUrl": "/assets/photos/joystick-analog-potensio/potensiometer-joystick-analog.jpg",
+   "credit": "circuitstoday.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Kontak geser potensiometer",
+   "caption": "Penyapu kontak yang bergerak sepanjang elemen resistif untuk menghasilkan resistansi proporsional kemiringan tuasnya.",
+   "role": "SINYAL PROPORSIONAL",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wiper_contact",
+   "wikiTitle": "Wiper contact",
+   "imageUrl": "/assets/photos/joystick-analog-potensio/kontak-geser-potensiometer.png",
+   "credit": "electronics.stackexchange.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Kontroler gim konsol",
+   "caption": "Perangkat tempat joystick analog potensiometernya membaca kemiringan tuas menjadi arah gerak karakter gimnya.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Game_controllers",
+   "wikiTitle": "Game controllers",
+   "imageUrl": "/assets/photos/joystick-analog-potensio/kontroler-gim-konsol.jpg",
+   "credit": "thichcacanh.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Titik tengah netral stik analog",
+   "caption": "Nilai resistansi tengah potensiometer yang menjadi posisi diam tuas sebelum digerakkan pemain gimnya.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Neutral_center",
+   "wikiTitle": "Neutral center",
+   "imageUrl": "/assets/photos/joystick-analog-potensio/titik-tengah-netral-stik-analog.jpg",
+   "credit": "storage.googleapis.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · TUAS MEMUTAR POROSNYA",
+   "day": 0,
+   "dateLabel": "Potensiometer terhubung",
+   "headline": "Putaran kecil tuas.",
+   "lines": [
+    "Poros potensiometer joystick terhubung mekanis langsung ke batang tuas yang dipegang pemain gim di tangannya.",
+    "Setiap kemiringan tuas ke arah mana pun memutar poros potensiometer itu sebesar sudut kemiringannya pula.",
+    "Hubungan mekanis langsung itulah yang mengubah gerakan tangan pemain menjadi putaran sensor resistifnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POROS TUAS",
+    "TERHUBUNG LANGSUNG"
+   ]
+  },
+  {
+   "chapter": "BAB · PENYAPU BERGESER RESISTANSI",
+   "day": 30,
+   "dateLabel": "Kontak geser bergerak",
+   "headline": "Nilai berubah proporsional.",
+   "lines": [
+    "Penyapu kontak di dalam potensiometer bergerak sepanjang elemen resistif karbon mengikuti putaran poros tuasnya.",
+    "Pergerakan penyapu itu mengubah resistansi total yang terbaca sirkuit gim secara proporsional dengan kemiringan tuasnya.",
+    "Resistansi kontinu itulah sinyal analog yang membedakan miring kecil dari miring penuh tuasnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "GESER PROPORSIONAL",
+    "RESISTANSI BERUBAH"
+   ]
+  },
+  {
+   "chapter": "BAB · TENGAH NETRAL DUA ARAH",
+   "day": 60,
+   "dateLabel": "Titik nol stik",
+   "headline": "Tidak ada arah dipilih.",
+   "lines": [
+    "Potensiometer ganda di kedua sumbu joystick masing-masing memiliki titik tengah resistansi netralnya sendiri.",
+    "Pada titik tengah itulah karakter gim tetap diam tidak bergerak ke arah mana pun oleh stik analognya.",
+    "Akurasi titik tengah itulah yang paling terasa oleh pemain saat stik mulai mengalami drift karena aus."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NETRAL TENGAH",
+    "DUA SUMBU"
+   ]
+  },
+  {
+   "chapter": "BAB · AUS PENYEBAB DRIFT STIK",
+   "day": 90,
+   "dateLabel": "Kontak aus lama",
+   "headline": "Karakter bergerak sendiri.",
+   "lines": [
+    "Elemen resistif dan penyapu kontak potensiometer joystick aus seiring ribuan gerakan tuas pemain gim bertahun-tahun.",
+    "Keausan itu membuat titik tengahnya bergeser sehingga karakter gim bergerak sendiri tanpa tuas disentuh pemainnya.",
+    "Drift stik yang mengganggu itulah penyakit usia tua potensiometer analog yang paling dikenal para pemain gim."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DRIFT STIK",
+    "PENYAKIT AUS"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Kemiringan tuas menjadi resistansi.",
+  "lines": [
+   "Potensiometer putar joystick mengubah sudut kemiringan tuas menjadi nilai resistansi kontinu yang dibaca sirkuit gim.",
+   "Titik tengah netral kedua sumbunya adalah posisi diam seluruh karakter gim penggunanya."
+  ],
+  "art": "archive",
+  "dateLabel": "Periferal gim",
+  "highlight": [
+   "POTENSIO"
+  ]
+ },
+ "aftermath": {
+  "headline": "Stik analog yang aus menari sendiri.",
+  "lines": [
+   "Penyapu aus membuat karakter gim bergerak tanpa disentuh tuasnya sama sekali oleh pemain.",
+   "Resistansi tuas yang berubah itulah bahasa arah yang dipahami seluruh konsol gim modern."
+  ],
+  "art": "archive",
+  "dateLabel": "Kontroler gim",
+  "highlight": [
+   "ANALOG"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Potentiometer",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Potentiometer",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Joystick analog stick",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Joystick",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Game controller analog stick — history",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Analog_stick",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · TUAS MEMUTAR POROSNYA",
+   "day": 0,
+   "dateLabel": "Potensiometer terhubung",
+   "headline": "Putaran kecil tuas.",
+   "lines": [
+    "Poros potensiometer joystick terhubung mekanis langsung ke batang tuas yang dipegang pemain gim di tangannya.",
+    "Setiap kemiringan tuas ke arah mana pun memutar poros potensiometer itu sebesar sudut kemiringannya pula.",
+    "Hubungan mekanis langsung itulah yang mengubah gerakan tangan pemain menjadi putaran sensor resistifnya."
+   ],
+   "art": "archive",
+   "highlight": [
+    "POROS TUAS",
+    "TERHUBUNG LANGSUNG"
+   ]
+  },
+  {
+   "chapter": "BAB · PENYAPU BERGESER RESISTANSI",
+   "day": 30,
+   "dateLabel": "Kontak geser bergerak",
+   "headline": "Nilai berubah proporsional.",
+   "lines": [
+    "Penyapu kontak di dalam potensiometer bergerak sepanjang elemen resistif karbon mengikuti putaran poros tuasnya.",
+    "Pergerakan penyapu itu mengubah resistansi total yang terbaca sirkuit gim secara proporsional dengan kemiringan tuasnya.",
+    "Resistansi kontinu itulah sinyal analog yang membedakan miring kecil dari miring penuh tuasnya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "GESER PROPORSIONAL",
+    "RESISTANSI BERUBAH"
+   ]
+  },
+  {
+   "chapter": "BAB · TENGAH NETRAL DUA ARAH",
+   "day": 60,
+   "dateLabel": "Titik nol stik",
+   "headline": "Tidak ada arah dipilih.",
+   "lines": [
+    "Potensiometer ganda di kedua sumbu joystick masing-masing memiliki titik tengah resistansi netralnya sendiri.",
+    "Pada titik tengah itulah karakter gim tetap diam tidak bergerak ke arah mana pun oleh stik analognya.",
+    "Akurasi titik tengah itulah yang paling terasa oleh pemain saat stik mulai mengalami drift karena aus."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NETRAL TENGAH",
+    "DUA SUMBU"
+   ]
+  },
+  {
+   "chapter": "BAB · AUS PENYEBAB DRIFT STIK",
+   "day": 90,
+   "dateLabel": "Kontak aus lama",
+   "headline": "Karakter bergerak sendiri.",
+   "lines": [
+    "Elemen resistif dan penyapu kontak potensiometer joystick aus seiring ribuan gerakan tuas pemain gim bertahun-tahun.",
+    "Keausan itu membuat titik tengahnya bergeser sehingga karakter gim bergerak sendiri tanpa tuas disentuh pemainnya.",
+    "Drift stik yang mengganggu itulah penyakit usia tua potensiometer analog yang paling dikenal para pemain gim."
+   ],
+   "art": "archive",
+   "highlight": [
+    "DRIFT STIK",
+    "PENYAKIT AUS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "autofill-formulir-browser",
+ "channel": "excode",
+ "title": "Autofill Formulir Browser — Tanggal Lahir yang Terisi Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Formulir terisi sebelum mengetik. Autofill browser mengingat nama dan alamatmu agar formulir panjang selesai dalam sekejap.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KETIK SEKALI, INGAT SELAMANYA — Profil tersimpan lokal.",
+   "dateLabel": "Data formulir",
+   "brief": "Setiap kali kau mengisi nama, alamat, dan nomor telepon ke formulir web, browser menyimpan salinannya. Data itu disimpan terenkripsi di perangkatmu sendiri sebagai profil autofill pribadi. Kau tidak perlu mengetik ulang data yang sama untuk",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TAWARAN MELENGKAPI INSTAN — Formulir selesai sekejap.",
+   "dateLabel": "Satu klik jadi",
+   "brief": "Saat formulir dengan kolom serupa terbuka di situs lain, browser menawarkan mengisinya dari profilmu. Satu klik atau ketukan mengisi semua kolom yang cocok secara serentak dalam sekejap mata. Checkout yang semula dua menit menjadi hitungan ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KARTU DIJAGA BIOMETRIK — Sidik jari jadi gerbang.",
+   "dateLabel": "Perlindungan ekstra",
+   "brief": "Nomor kartu pembayaran yang disimpan autofill dijaga gerbang sidik jari atau wajah perangkat. Tanpa verifikasi biometrik itu, kartu tersimpan tidak akan pernah ditawarkan untuk diisi. Perlindungan berlapis ini memisahkan data kontak biasa d",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PRIVASI PERLU DITINJAU — Bersihkan berkala.",
+   "dateLabel": "Profil lama tertinggal",
+   "brief": "Profil autofill yang lama dapat berisi alamat usang dan nomor yang sudah tidak terpakai lagi. Data itu dapat diisi browser ke formulir yang kurang tepat bila tidak pernah ditinjau pemiliknya. Panel pengaturan autofill adalah tempat membersi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ketik sekali untuk selamanya.",
+   "dateLabel": "Peramban web",
+   "brief": "Profil terenkripsi lokal mengisi ulang formulir serupa dalam sekejap. Kartu pembayaran dijaga biometrik di peramban modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kenyamanan yang perlu dirawat.",
+   "dateLabel": "Privasi browser",
+   "brief": "Data tersimpan yang usang mengisi formulir dengan informasi basi bila dibiarkan. Membersihkan profil berkala menjaga autofill tetap membantu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Profil autofill tersimpan",
+   "caption": "Data nama, alamat, dan kontak pengguna yang disimpan terenkripsi di perangkat untuk melengkapi formulir.",
+   "role": "TERISI INSTAN",
+   "wikiTitle": "Autofill",
+   "sourceUrl": "https://techterms.com/definition/autofill",
+   "imageUrl": "https://techterms.com/img/xl/autofill_1399.png",
+   "pageTitle": "Autofill Definition",
+   "credit": "techterms.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/profil-autofill-tersimpan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/profil-autofill-tersimpan.png",
+   "searchQuery": "Autofill"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gerbang biometrik kartu",
+   "caption": "Sidik jari atau wajah yang menjaga kartu pembayaran tersimpan sebelum autofill dijalankan.",
+   "role": "JAGA KARTU",
+   "wikiTitle": "Biometric authentication",
+   "sourceUrl": "https://sydneycbd.repair/google-autofill-on-android-now-supports-biometric-authentication/",
+   "imageUrl": "https://sydneycbd.repair/wp-content/uploads/2020/08/Google-Autofill-Input-Method-1024x673-1.jpg",
+   "pageTitle": "â¤ Google Autofill on Android now supports biometric authentication Sydney CBD Repair Centre",
+   "credit": "sydneycbd.repair",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gerbang-biometrik-kartu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gerbang-biometrik-kartu.jpg",
+   "searchQuery": "Biometric authentication autofill"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Halaman checkout web",
+   "caption": "Formulir e-commerce tempat autofill paling dramatis memangkas waktu pengisian belanja online.",
+   "role": null,
+   "wikiTitle": "Checkout pages",
+   "sourceUrl": "https://www.youtube.com/watch?v=xpGU7mhZAz8",
+   "imageUrl": "https://i.ytimg.com/vi/xpGU7mhZAz8/maxresdefault.jpg",
+   "pageTitle": "Using Autofill to expedite the Checkout Process using All in 1 Sneaker Bot - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/halaman-checkout-web",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/halaman-checkout-web.jpg",
+   "searchQuery": "Checkout pages autofill"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pengaturan profil autofill",
+   "caption": "Panel peramban tempat data formulir tersimpan ditinjau, diubah, dan dihapus penggunanya.",
+   "role": null,
+   "wikiTitle": "Autofill settings",
+   "sourceUrl": "https://citizenside.com/technology/how-to-manage-android-autofill-settings/",
+   "imageUrl": "https://citizenside.com/wp-content/uploads/2023/08/how-to-manage-android-autofill-settings-1691324651.jpg",
+   "pageTitle": "How to Manage Android Autofill Settings CitizenSide",
+   "credit": "citizenside.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengaturan-profil-autofill",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengaturan-profil-autofill.jpg",
+   "searchQuery": "Autofill settings autofill"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

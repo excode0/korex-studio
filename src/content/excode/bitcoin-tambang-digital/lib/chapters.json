@@ -1,0 +1,102 @@
+{
+ "slug": "bitcoin-tambang-digital",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2009-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Penambang Bitcoin pada dasarnya berlomba menebak angka yang membuat hash bloknya berawalan banyak nol. Siapa yang berhasil duluan mengunggah blok baru, ia mendapat hadiah koin baru dan biaya transaksi. Lomba itu sengaja dibuat sulit — dan kesulitannya menyesuaikan otomatis tiap sekitar dua minggu.",
+ "hookHeadline": "Penambang Bitcoin pada dasarnya berlomba menebak angka yang membuat ha",
+ "statusNote": "Mekanisme PoW dan penyesuaian kesulitan adalah protokol Bitcoin yangmapan; imbalan blok berkurang melalui halving berkala.",
+ "summary": "Penambangan Bitcoin adalah proses proof-of-work: penambang mengubah nilai nonce berulang kali sampai hash SHA-256 blok kandidat memenuhi target kesulitan jaringan (awalan nol yang dituntut). Blok pertama yang memenuhi syarat disiarkan dan ditambahkan ke rantai, penambangnya menerima imbalan blok dan biaya transaksi. Kesulitan disesuaikan ulang secara berkala (sekitar tiap 2.016 blok, kira-kira dua minggu) agar waktu blok rata-rata tetap sekitar sepuluh menit.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · LOMBA TEBAK ANGKA",
+   "dateLabel": "Nonce berputar",
+   "headline": "Hash berawalan nol dicari.",
+   "art": "archive",
+   "highlight": [
+    "NONCE",
+    "AWALAN NOL"
+   ],
+   "lines": [
+    "Setiap percobaan mengubah satu angka kecil bernama nonce dalam blok kandidat.",
+    "Hash SHA-256-nya dihitung ulang dari awal setiap kali.",
+    "Penambang mengulang jutaan sampai triliunan kali sampai menemukan awalan nol yang dituntut."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · PEMENANG DIBERIKAN KOIN",
+   "dateLabel": "Imbalan blok",
+   "headline": "Lomba yang dibayar protokol.",
+   "art": "evidence",
+   "highlight": [
+    "BLOK BARU",
+    "IMBALAN"
+   ],
+   "lines": [
+    "Blok pertama yang menemukan hash yang sah disiarkan ke jaringan.",
+    "Jaringan memvalidasi dan menerimanya sebagai blok berikutnya.",
+    "Penambang pemenang menerima imbalan blok baru plus biaya transaksi di blok itu."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · SULITNYA MENYESUAIKAN DIRI",
+   "dateLabel": "Tiap ±2.016 blok",
+   "headline": "Rata-rata tetap sepuluh menit.",
+   "art": "archive",
+   "highlight": [
+    "±10 MENIT",
+    "OTOMATIS"
+   ],
+   "lines": [
+    "Jika penambang bertambah cepat, kesulitan naik otomatis pada penyesuaian berikutnya.",
+    "Jika melambat, kesulitan turun agar blok tetap sekitar sepuluh menit.",
+    "Termometer jaringan itu menjaga ritme apapun jumlah pesertanya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · HADIAH BERKURANG",
+   "dateLabel": "Halving berkala",
+   "headline": "Pasokan yang mengecil terjadwal.",
+   "art": "street",
+   "highlight": [
+    "HALVING",
+    "21 JUTA"
+   ],
+   "lines": [
+    "Imbalan blok Bitcoin dipotong dua melalui peristiwa halving tiap 210.000 blok.",
+    "Pasokan akhirnya mendekati batas 21 juta koin yang ditetapkan protokol.",
+    "Penambangan adalah penerbitan terkendali, bukan pencetakan bebas."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Lomba hash yang menjaga ritme.",
+  "lines": [
+   "Penambang berlomba menemukan hash berawalan nol dan pemenangnya menerbitkan blok berikutnya.",
+   "Kesulitan otomatis menjaga ritme sepuluh menit selamanya."
+  ],
+  "art": "archive",
+  "dateLabel": "Proof-of-Work",
+  "highlight": [
+   "NONCE",
+   "10 MENIT"
+  ]
+ },
+ "aftermath": {
+  "headline": "Konsumsi energi menjadi debat.",
+  "lines": [
+   "Kebutuhan energi penambangan PoW menjadi topik kebijakan publik yang hidup.",
+   "Lomba hash itu kini juga lomba legitimasi di mata dunia."
+  ],
+  "art": "archive",
+  "dateLabel": "Kebijakan Energi",
+  "highlight": [
+   "DEBAT"
+  ]
+ }
+}

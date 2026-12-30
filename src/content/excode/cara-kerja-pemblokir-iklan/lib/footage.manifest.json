@@ -1,0 +1,79 @@
+{
+ "slug": "cara-kerja-pemblokir-iklan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Iklan hilang sebelum sempat tampil. Pemblokir iklan bekerja dengan daftar aturan yang melarang peramban meminta data ikl...\"",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/prolog.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DAFTAR LARANGAN — Aturan pola URL.",
+   "description": "Footage bab: Aturan pola URL. (Filter lists). Narasi: Inti pemblokir iklan adalah daftar teks berisi pola alamat server iklan dan pelacak yang dikenal. Ratusan ribu aturan dalam daftar besar seperti EasyList dipeli...",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · COCOKKAN SEBELUM MINTA — Tidak sempat terunduh.",
+   "description": "Footage bab: Tidak sempat terunduh. (Keputusan lokal). Narasi: Setiap kali halaman meminta sesuatu, ekstensi mencocokkannya dengan daftar larangan dalam milidetik. Permintaan yang cocok dibatalkan di dalam peramban sebelum ...",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEMBUNYIKAN SISA KOSMETIK — Ruang kosong ditutup.",
+   "description": "Footage bab: Ruang kosong ditutup. (Aturan elemen). Narasi: Sebagian iklan datang dari server yang sama dengan isi halaman sehingga tidak bisa diblokir putus. Aturan kosmetik menyembunyikan elemen halaman yang cocok deng...",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PERANG PERMANEN — Daftar melawan deteksi.",
+   "description": "Footage bab: Daftar melawan deteksi. (Kucing dan tikus). Narasi: Ribuan situs mendeteksi pemblokir dan meminta pengguna mematikannya agar pendapatan iklan mengalir. Daftar komunitas melawan balik dengan aturan baru untuk vari...",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Daftar larangan adalah otaknya.",
+   "description": "Footage penutup jawaban: Filter lists sukarelawan memberi tahu peramban apa yang harus ditolak. Pemblokiran lokal terjadi sebelum iklan sempat lahir di halaman....",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/vonis.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Halaman bersih adalah keputusan lokal.",
+   "description": "Footage sesudahnya: Komunitas memelihara daftarnya untuk jutaan peramban setiap hari. Pertarungan daftar dan deteksi terus berevolusi....",
+   "expectedFile": "footage/cara-kerja-pemblokir-iklan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-pemblokir-iklan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

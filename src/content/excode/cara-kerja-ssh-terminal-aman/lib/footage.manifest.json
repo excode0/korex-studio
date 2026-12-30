@@ -1,0 +1,79 @@
+{
+ "slug": "cara-kerja-ssh-terminal-aman",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Terminal jarak jauh tanpa pengintai. SSH mengenkripsi seluruh sesi loginmu ke server — kata sandi dan perintahmu bepergi...\"",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/prolog.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TELNET MEMBIARKAN SEMUA TERBACA — Kata sandi berjalan telanjang.",
+   "description": "Footage bab: Kata sandi berjalan telanjang. (Era teks terbuka). Narasi: Sebelum SSH, protokol seperti Telnet mengirim kata sandi dan perintah sebagai teks terbuka. Siapa pun di jalur jaringan yang sama dapat membaca sesi administras...",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KENALAN DENGAN FINGERPRINT — Sidik kunci server.",
+   "description": "Footage bab: Sidik kunci server. (Verifikasi host). Narasi: Pada awal sesi server menunjukkan kunci host publiknya kepada klien. Klien memeriksa sidik kunci itu terhadap catatan yang dipercayai sebelumnya. Bila cocok, se...",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KUNCI DINEGOSIASIKAN — Rahasia tanpa pernah berbagi rahasia.",
+   "description": "Footage bab: Rahasia tanpa pernah berbagi rahasia. (Pertukaran kunci). Narasi: Klien dan server menyepakati kunci sesi simetris lewat pertukaran kunci publik. Seluruh isi sesi — perintah dan keluarannya — terenkripsi sejak titik itu. Pengi...",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · STANDAR 2006 — Resmi dan awet.",
+   "description": "Footage bab: Resmi dan awet. (RFC 4251 SSH-2). Narasi: Spesifikasi SSH-2 diterbitkan sebagai RFC 4251 pada Januari 2006. Format paket dan pertukaran kuncinya menjadi standar yang diimplementasikan luas. Hampir semua...",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terowongan untuk terminal jauh.",
+   "description": "Footage penutup jawaban: Verifikasi kunci host dan negosiasi kunci sesi mengenkripsi seluruh sesi SSH. RFC 4251 tahun 2006 membuat Telnet menjadi fosil administrasi....",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/vonis.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kunci publik menggantikan sandi.",
+   "description": "Footage sesudahnya: Autentikasi kunci publik SSH kini menjadi praktik standar menggantikan kata sandi. Setiap sesi baru mewarisi verifikasi yang sama....",
+   "expectedFile": "footage/cara-kerja-ssh-terminal-aman/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-ssh-terminal-aman/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

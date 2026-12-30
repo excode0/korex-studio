@@ -1,0 +1,79 @@
+{
+ "slug": "kompor-induksi-kumparan",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Panci memasak dirinya sendiri. Kompor induksi menginduksi arus di dasar pancimu hingga panci itulah yang menjadi sumber ...\"",
+   "expectedFile": "footage/kompor-induksi-kumparan/prolog.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KACA TETAP DINGIN — Magnet bekerja diam-diam.",
+   "description": "Footage bab: Magnet bekerja diam-diam. (Tanpa elemen membara). Narasi: Di bawah permukaan kaca kompor induksi yang mulus tidak ada elemen pemanas membara oranye sama sekali. Yang ada hanyalah kumparan tembaga datar yang dialiri aru...",
+   "expectedFile": "footage/kompor-induksi-kumparan/bab-1.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEDAN MAGNET BERPUTAR CEPAT — Bolak-balik ribuan kali.",
+   "description": "Footage bab: Bolak-balik ribuan kali. (Kumparan tembaga). Narasi: Arus bolak-balik frekuensi tinggi pada kumparan tembaga menghasilkan medan magnet yang arahnya berbalik sangat cepat. Medan bolak-balik cepat itulah yang menemb...",
+   "expectedFile": "footage/kompor-induksi-kumparan/bab-2.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PANCI JADI PEMANASNYA — Dasar panci memanas sendiri.",
+   "description": "Footage bab: Dasar panci memanas sendiri. (Arus eddy terinduksi). Narasi: Medan magnet bolak-balik itu menginduksi arus eddy sirkular yang berputar cepat di dalam dasar panci feromagnetik. Arus eddy itu melawan resistansi logam dasar ...",
+   "expectedFile": "footage/kompor-induksi-kumparan/bab-3.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HANYA PANCI FEROMAGNETIK — Baja bukan aluminium.",
+   "description": "Footage bab: Baja bukan aluminium. (Syarat magnetik). Narasi: Hanya panci dengan dasar feromagnetik seperti baja dan besi cor yang dapat diinduksi oleh medan kumparan kompor. Panci aluminium dan tembaga murni tidak memanas...",
+   "expectedFile": "footage/kompor-induksi-kumparan/bab-4.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pancimu adalah elemen pemanasnya.",
+   "description": "Footage penutup jawaban: Kumparan tembaga menghasilkan medan bolak-balik yang menginduksi arus eddy di dasar panci feromagnetik. Arus itu memanaskan logam panci send...",
+   "expectedFile": "footage/kompor-induksi-kumparan/vonis.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kaca dingin, panci yang memasak.",
+   "description": "Footage sesudahnya: Kompor induksi memindahkan peran pemanas dari elemen kompor ke dasar panci itu sendiri. Medan magnet tak terlihat itulah api modern di dapur...",
+   "expectedFile": "footage/kompor-induksi-kumparan/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/kompor-induksi-kumparan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

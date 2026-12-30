@@ -1,0 +1,79 @@
+{
+ "slug": "fotografi-malam-komputasi",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Foto malam dari kegelapan. Ponsel menggabungkan selusin frame gelap menjadi satu foto terang dengan komputasi cahayanya....\"",
+   "expectedFile": "footage/fotografi-malam-komputasi/prolog.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATU FRAME TERLALU GELAP — Kecil dan haus cahaya.",
+   "description": "Footage bab: Kecil dan haus cahaya. (Keterbatasan sensor). Narasi: Sensor kamera ponsel yang mungil menangkap sangat sedikit cahaya pada adegan malam yang gelap. Satu jepretan biasa hasilnya gelap, berderau, dan kabur hampir ti...",
+   "expectedFile": "footage/fotografi-malam-komputasi/bab-1.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BANYAK FRAME SEKALIGUS — Selusin jepretan beruntun.",
+   "description": "Footage bab: Selusin jepretan beruntun. (Burst malam). Narasi: Mode malam modern menangkap rangkaian belasan frame berurutan selama beberapa detik pemotretan. Setiap frame membawa potongan informasi cahaya terbaik dari adeg...",
+   "expectedFile": "footage/fotografi-malam-komputasi/bab-2.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ALGORITMA MENJAHIT CAHAYA — Terbaik dari tiap frame.",
+   "description": "Footage bab: Terbaik dari tiap frame. (Penggabungan cerdas). Narasi: Algoritma menyelaraskan semua frame lalu menjahit bagian terbaik tiap frame menjadi satu gambar utuh. Area terang diambil dari frame terekam terbaik dan derau d...",
+   "expectedFile": "footage/fotografi-malam-komputasi/bab-3.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GUNCANGAN MASIH MAMPUS — Tahan sedikit goyang.",
+   "description": "Footage bab: Tahan sedikit goyang. (Batasan gerak). Narasi: Penggabungan multi-frame menoleransi guncangan tangan kecil yang biasanya merusak foto malam. Gerakan subjek yang cepat tetap menjadi tantangan algoritma karena...",
+   "expectedFile": "footage/fotografi-malam-komputasi/bab-4.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Selusin gelap menjadi satu terang.",
+   "description": "Footage penutup jawaban: Mode malam menggabungkan terbaik banyak frame menjadi satu foto akhir. Sensor kecil kalah oleh komputasi multi-frame di malam hari....",
+   "expectedFile": "footage/fotografi-malam-komputasi/vonis.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kegelapan kini bukan akhir foto.",
+   "description": "Footage sesudahnya: Algoritma menjahit cahaya dari belasan frame gelap berurutan. Ponsel melihat jauh melampaui mata pemiliknya di malam hari....",
+   "expectedFile": "footage/fotografi-malam-komputasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/fotografi-malam-komputasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

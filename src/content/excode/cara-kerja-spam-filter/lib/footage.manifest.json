@@ -1,0 +1,79 @@
+{
+ "slug": "cara-kerja-spam-filter",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata di email dan menimbangnya — kata yang terlalu sering...\"",
+   "expectedFile": "footage/cara-kerja-spam-filter/prolog.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KATA PUNYA BOBOT — Mayat kata di korpus.",
+   "description": "Footage bab: Mayat kata di korpus. (Naive Bayes). Narasi: Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah. Kata hadiah besar kini dan klik di sini menaikkan skor spam p...",
+   "expectedFile": "footage/cara-kerja-spam-filter/bab-1.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ASAL PENGIRIM DIPERIKSA — Sidik asal resmi.",
+   "description": "Footage bab: Sidik asal resmi. (SPF DKIM DMARC). Narasi: Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya. Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal. Email d...",
+   "expectedFile": "footage/cara-kerja-spam-filter/bab-2.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAUTAN DAN LAMPIRAN — Bentuk pesan ikut dinilai.",
+   "description": "Footage bab: Bentuk pesan ikut dinilai. (Pola berbahaya). Narasi: URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko. Struktur pesan dan perilaku pengirim massal ikut masuk hitungan. Filter membaca surat it...",
+   "expectedFile": "footage/cara-kerja-spam-filter/bab-3.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MODEL BELAJAR DARI LABELMU — Korpus yang bernapas.",
+   "description": "Footage bab: Korpus yang bernapas. (Ham dan spam tertandai). Narasi: Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru. Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari. Kotak m...",
+   "expectedFile": "footage/cara-kerja-spam-filter/bab-4.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Spam adalah skor, bukan vonis satu kata.",
+   "description": "Footage penutup jawaban: Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya. Model yang belajar dari label pengguna itulah penjaga kotak ...",
+   "expectedFile": "footage/cara-kerja-spam-filter/vonis.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Autentikasi jadi syarat tak terlihat.",
+   "description": "Footage sesudahnya: Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam. Label yang kamu berikan hari ini melatih filter esok hari....",
+   "expectedFile": "footage/cara-kerja-spam-filter/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/cara-kerja-spam-filter/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

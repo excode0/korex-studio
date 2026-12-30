@@ -1,0 +1,223 @@
+{
+ "slug": "joystick-analog-potensio",
+ "channel": "excode",
+ "title": "Joystick Analog Potensio — Tuas yang Mengubah Resistansi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Tuismu menggeser resistansi listrik. Potensiometer joystick analog mengubah kemiringan tuasmu menjadi sinyal arah gim.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TUAS MEMUTAR POROSNYA — Putaran kecil tuas.",
+   "dateLabel": "Potensiometer terhubung",
+   "brief": "Poros potensiometer joystick terhubung mekanis langsung ke batang tuas yang dipegang pemain gim di tangannya. Setiap kemiringan tuas ke arah mana pun memutar poros potensiometer itu sebesar sudut kemiringannya pula. Hubungan mekanis langsun",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PENYAPU BERGESER RESISTANSI — Nilai berubah proporsional.",
+   "dateLabel": "Kontak geser bergerak",
+   "brief": "Penyapu kontak di dalam potensiometer bergerak sepanjang elemen resistif karbon mengikuti putaran poros tuasnya. Pergerakan penyapu itu mengubah resistansi total yang terbaca sirkuit gim secara proporsional dengan kemiringan tuasnya. Resist",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TENGAH NETRAL DUA ARAH — Tidak ada arah dipilih.",
+   "dateLabel": "Titik nol stik",
+   "brief": "Potensiometer ganda di kedua sumbu joystick masing-masing memiliki titik tengah resistansi netralnya sendiri. Pada titik tengah itulah karakter gim tetap diam tidak bergerak ke arah mana pun oleh stik analognya. Akurasi titik tengah itulah ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · AUS PENYEBAB DRIFT STIK — Karakter bergerak sendiri.",
+   "dateLabel": "Kontak aus lama",
+   "brief": "Elemen resistif dan penyapu kontak potensiometer joystick aus seiring ribuan gerakan tuas pemain gim bertahun-tahun. Keausan itu membuat titik tengahnya bergeser sehingga karakter gim bergerak sendiri tanpa tuas disentuh pemainnya. Drift st",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kemiringan tuas menjadi resistansi.",
+   "dateLabel": "Periferal gim",
+   "brief": "Potensiometer putar joystick mengubah sudut kemiringan tuas menjadi nilai resistansi kontinu yang dibaca sirkuit gim. Titik tengah netral kedua sumbunya adalah posisi diam seluruh karakter gim penggunanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Stik analog yang aus menari sendiri.",
+   "dateLabel": "Kontroler gim",
+   "brief": "Penyapu aus membuat karakter gim bergerak tanpa disentuh tuasnya sama sekali oleh pemain. Resistansi tuas yang berubah itulah bahasa arah yang dipahami seluruh konsol gim modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Potensiometer joystick analog",
+   "caption": "Resistor variabel putar yang porosnya terhubung tuas dan resistansinya berubah sesuai kemiringan tuas gimnya.",
+   "role": "GESER RESISTANSI",
+   "wikiTitle": "Potentiometer",
+   "sourceUrl": "https://circuitstoday.com/potentiometer/comment-page-1",
+   "imageUrl": "https://circuitstoday.com/wp-content/uploads/2017/09/Potentiometer.jpg",
+   "pageTitle": "Potentiometer - Working, Circuit Diagram, Construction & Types",
+   "credit": "circuitstoday.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/potensiometer-joystick-analog",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/potensiometer-joystick-analog.jpg",
+   "searchQuery": "Potentiometer"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kontak geser potensiometer",
+   "caption": "Penyapu kontak yang bergerak sepanjang elemen resistif untuk menghasilkan resistansi proporsional kemiringan tuasnya.",
+   "role": "SINYAL PROPORSIONAL",
+   "wikiTitle": "Wiper contact",
+   "sourceUrl": "https://electronics.stackexchange.com/questions/647166/compensate-potentiometer-wiper-resistance-with-negative-resistance-lm358?noredirect=1",
+   "imageUrl": "https://i.sstatic.net/nNEhZ.png",
+   "pageTitle": "operational amplifier - Compensate potentiometer wiper resistance with negative resistance (LM358) - Electrical Engineering Stac",
+   "credit": "electronics.stackexchange.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kontak-geser-potensiometer",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kontak-geser-potensiometer.png",
+   "searchQuery": "Wiper contact potentiometer"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kontroler gim konsol",
+   "caption": "Perangkat tempat joystick analog potensiometernya membaca kemiringan tuas menjadi arah gerak karakter gimnya.",
+   "role": null,
+   "wikiTitle": "Game controllers",
+   "sourceUrl": "https://thichcacanh.com/gaming-controllers-input/best-potentiometer-for-ps5-controller/",
+   "imageUrl": "https://m.media-amazon.com/images/I/41rAEnmClPL._SL500_.jpg",
+   "pageTitle": "Best Potentiometer For Ps5 Controller Updated On: August 2026",
+   "credit": "thichcacanh.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kontroler-gim-konsol",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kontroler-gim-konsol.jpg",
+   "searchQuery": "Game controllers potentiometer"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Titik tengah netral stik analog",
+   "caption": "Nilai resistansi tengah potensiometer yang menjadi posisi diam tuas sebelum digerakkan pemain gimnya.",
+   "role": null,
+   "wikiTitle": "Neutral center",
+   "sourceUrl": "https://storage.googleapis.com/disgfyosbeogye/what-is-center-detent-potentiometer.html",
+   "imageUrl": "https://www.engineersgarage.com/wp-content/uploads/2019/07/Internal-Mechanism-Potentiometer.jpg",
+   "pageTitle": "What Is Center Detent Potentiometer at Mark Cristobal blog",
+   "credit": "storage.googleapis.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/titik-tengah-netral-stik-analog",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/titik-tengah-netral-stik-analog.jpg",
+   "searchQuery": "Neutral center potentiometer"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

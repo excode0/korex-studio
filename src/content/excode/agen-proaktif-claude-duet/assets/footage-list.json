@@ -1,0 +1,223 @@
+{
+ "slug": "agen-proaktif-claude-duet",
+ "channel": "excode",
+ "title": "Claude Duet — Agen AI yang Menunggumu di Pagi Hari",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "150 negara. Agen AI baru Anthropic ini membuka general availability pada 10 Desember 2026 — dan meminta konfirmasi sepertiga lebih jarang dari versi pratinjau. Ia bekerja sebelum kamu menyuruhnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 10 DESEMBER 2026 — Keluar dari preview.",
+   "dateLabel": "150 negara",
+   "brief": "Anthropic melepas Claude Duet dari research preview menjadi umum pada 10 Desember 2026. Akses dibuka untuk langganan Pro, Max, Ultra, dan Team di lebih dari 150 negara. Wilayah Eropa Ekonomi, Inggris, dan Swiss masih menunggu dukungan regio",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BEKERJA SEBELUM DISURUH — Asisten yang membuka hari.",
+   "dateLabel": "Proaktif, bukan reaktif",
+   "brief": "Berbeda dari chat biasa, Duet memantau email dan kalender yang terhubung. Setiap pagi ia mengirim ringkasan prioritas dan menyusun draf balasan atau presentasi. Ia bahkan dapat memicu sesi pemrograman di latar belakang tanpa diminta langsun",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LEBIH JARANG MINTA IZIN — Kepercayaan yang bertumbuh.",
+   "dateLabel": "Konfirmasi sepertiga lebih jarang",
+   "brief": "Anthropic mencatat Duet meminta persetujuan sekitar sepertiga lebih jarang daripada pratinjau. Pengguna tetap dimintai konfirmasi sebelum aksi berisiko seperti mengirim email. Izin permanen ditawarkan untuk aksi rutin oleh penggunanya sendi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KOMPUTER AWAN SENDIRI — Di atas Opus 5.5.",
+   "dateLabel": "Infrastruktur agen",
+   "brief": "Duet berjalan dengan komputer awan dan peramban sendiri. Di atasnya bekerja model Claude Opus 5.5 sebagai mesin penalarannya. Asisten itu kini adalah tim kecil digital yang tinggal di cloud.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Asisten yang membuka hari untukmu.",
+   "dateLabel": "Agen AI 2026",
+   "brief": "Rilis 10 Desember 2026 membawa agen proaktif ke 150 negara. Konfirmasi yang berkurang adalah ukuran kepercayaan yang sedang dirakit.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Izin permanen jadi norma baru.",
+   "dateLabel": "AI Agent",
+   "brief": "Pengguna kini dapat menstandarkan izin untuk tugas rutin agennya. Batas antara asisten dan rekan kerja digital terus menipis.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Claude Duet",
+   "caption": "Agen proaktif Anthropic yang dirilis umum 10 Desember 2026 di 150 negara.",
+   "role": "10 DES 2026",
+   "wikiTitle": "Claude Duet",
+   "sourceUrl": "https://postium.ru/claude-duet-vyshel-iz-bety/",
+   "imageUrl": "https://postium.ru/wp-content/uploads/2026/12/Claude-Duet.webp",
+   "pageTitle": "Claude Duet Ð²ÑÑÐµÐ» Ð¸Ð· Ð±ÐµÑÑ - ÐÐ-Ð°Ð³ÐµÐ½Ñ ÑÐ¶Ðµ Ð´Ð¾ÑÑÑÐ¿ÐµÐ½ Ð´Ð»Ñ ÑÐºÐ°ÑÐ¸Ð²Ð°Ð½Ð¸Ñ Postium",
+   "credit": "postium.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/claude-duet",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/claude-duet.webp",
+   "searchQuery": "Claude Duet claude"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Claude Opus 5.5",
+   "caption": "Model dasar yang menjalankan agen proaktif Duet dengan komputer awan sendiri.",
+   "role": "MODEL DASAR",
+   "wikiTitle": "Claude Opus 5.5",
+   "sourceUrl": "https://mobidevices.com/claude-opus-5-5",
+   "imageUrl": "https://mobidevices.com/images/2026/09/claude-opus-5-5.jpeg",
+   "pageTitle": "Anthropic Ð¿ÑÐµÐ´ÑÑÐ°Ð²Ð¸Ð»Ð° Claude Opus 5.5 - Ð½Ð° 30% Ð±ÑÑÑÑÐµÐµ Ð¸ Ð½Ð° 40% Ð´ÐµÑÐµÐ²Ð»Ðµ",
+   "credit": "mobidevices.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/claude-opus-5-5",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/claude-opus-5-5.jpg",
+   "searchQuery": "Claude Opus 5.5 claude"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Email dan kalender terhubung",
+   "caption": "Sumber data yang dipantau Duet untuk ringkasan pagi penggunanya.",
+   "role": null,
+   "wikiTitle": "Claude Duet",
+   "sourceUrl": "https://lasvegasnews.co/newswire/story/the-verge/claudes-duet-agent-is-a-little-neurotic-and-surprisingly-helpful/",
+   "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04398_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "pageTitle": "Claudeâs Duet agent is a little neurotic and surprisingly helpful",
+   "credit": "lasvegasnews.co",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/email-dan-kalender-terhubung",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/email-dan-kalender-terhubung.jpg",
+   "searchQuery": "Claude Duet claude"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Konfirmasi sepertiga lebih jarang",
+   "caption": "Laporan penurunan frekuensi permintaan konfirmasi dibanding versi pratinjau Duet.",
+   "role": null,
+   "wikiTitle": "Claude Duet",
+   "sourceUrl": "https://www.youtube.com/watch?v=F6aLFEqkYNI",
+   "imageUrl": "https://i.ytimg.com/vi/F6aLFEqkYNI/maxresdefault.jpg",
+   "pageTitle": "ÐÐ°Ðº Ð¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÑÑÑ Claude Duet (ÑÑÐºÐ¾Ð²Ð¾Ð´ÑÑÐ²Ð¾ Ð´Ð»Ñ Ð½Ð°ÑÐ¸Ð½Ð°ÑÑÐ¸Ñ, Ð±Ð¾Ð»ÑÑÐµ Ð½ÐµÑ ÑÐ¿Ð¸ÑÐºÐ° Ð¾Ð¶Ð¸Ð´Ð°Ð½Ð¸Ñ) - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/konfirmasi-sepertiga-lebih-jarang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/konfirmasi-sepertiga-lebih-jarang.jpg",
+   "searchQuery": "Claude Duet claude"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

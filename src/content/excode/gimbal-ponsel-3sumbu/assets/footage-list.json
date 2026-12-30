@@ -1,0 +1,220 @@
+{
+ "slug": "gimbal-ponsel-3sumbu",
+ "channel": "excode",
+ "title": "Gimbal Ponsel 3 Sumbu — Kamera yang Berjalan Tak Goyang",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Video berjalanmu sehalus melayang. Gimbal tiga sumbu menstabilkan kamera ponsel melawan goyangan langkah kakimu seketika.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TANGAN ITU BERGETAR — Kamera ikut berguncang.",
+   "dateLabel": "Goyangan manusiawi",
+   "brief": "Tangan manusia yang memegang ponsel tidak pernah benar-benar diam bahkan saat berusaha perlahan menahan kameranya. Berjalan kaki menambahkan guncangan naik turun berirama pada setiap langkah pemegang kamera ponselnya. Tanpa penstabil mekani",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SENSOR MERASAKAN KEMIRINGAN — Deteksi setiap saat.",
+   "dateLabel": "Giroskop cepat",
+   "brief": "Giroskop dan akselerometer di dalam pegangan gimbal mengukur kemiringan dan putaran kamera ribuan kali per detik. Setiap deviasi kecil dari posisi stabil yang diinginkan langsung terdeteksi sensor-sensor cepat tersebut. Deteksi real time it",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MOTOR BERLAWANAN KOREKSI — Pan tilt roll melawan.",
+   "dateLabel": "Tiga sumbu brushless",
+   "brief": "Motor brushless tanpa sikat pada poros pan, tilt, dan roll masing-masing berputar kecil berlawanan arah untuk menahan kamera. Koreksi berlawanan itu terjadi seketika setiap kali sensor mendeteksi goyangan tangan penggunanya di pegangan gimb",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MELUNCUR SEPERTI REL TAK TERLIHAT — Sihir pegangan gimbal.",
+   "dateLabel": "Hasil video mulus",
+   "brief": "Dengan gimbal aktif, video berjalan kaki yang berguncang parah berubah menjadi rekaman meluncur mulus seperti di rel kamera profesional. Penonton tidak lagi merasakan setiap langkah pemegang kamera dalam hasil videonya sama sekali. Penstabi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga motor melawan satu tangan berguncang.",
+   "dateLabel": "Videografi ponsel",
+   "brief": "Giroskop mendeteksi kemiringan ribuan kali per detik dan motor brushless tiga sumbu mengoreksinya berlawanan seketika. Video berjalan berubah mulus melayang seolah di rel kamera profesional yang mahal.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kamera yang berjalan lebih tenang dari pemegangnya.",
+   "dateLabel": "Ponsel pintar",
+   "brief": "Gimbal menahan setiap guncangan langkah manusia dengan koreksi motor seketika tiga sumbunya. Video amatir pun terasa sinematik berkat pegangan penstabil bermotornya itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Motor brushless gimbal",
+   "caption": "Motor tanpa sikat tiga poros penstabil kamera yang berputar berlawanan mengoreksi goyangan tangan penggunanya.",
+   "role": "KOREKSI REAL TIME",
+   "wikiTitle": "Gimbal (photography)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gimbal_%28photography%29",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/motor-brushless-gimbal",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Giroskop penstabil gimbal",
+   "caption": "Sensor kecepatan sudut yang mendeteksi kemiringan kamera setiap saat untuk dikoreksi motor tiga sumbu gimbalnya.",
+   "role": "DETEKSI GOYANG",
+   "wikiTitle": "Gyroscope",
+   "sourceUrl": "https://offthegridsun.com/BRUSHLESS-GIMBALS/Digital-SLR/Nebula-4200-5-Axis-Brushless-Gimbal-Gyroscope-Stabilizer",
+   "imageUrl": "https://offthegridsun.com/images/pic-3%20(1).jpg",
+   "pageTitle": "Nebula 4200 5-Axis brushless gimbal Gyroscope Stabilizer 4200 5-Axis - $999.99 : RC UAS systems offthegridsun.com, offthegridsun",
+   "credit": "offthegridsun.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/giroskop-penstabil-gimbal",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/giroskop-penstabil-gimbal.jpg",
+   "searchQuery": "Gyroscope gimbal"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Video berjalan pengguna",
+   "caption": "Rekaman berjalan kaki yang biasanya berguncang parah menjadi mulus melayang berkat gimbal tiga sumbunya.",
+   "role": null,
+   "wikiTitle": "Walking videos",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=bsjFItkyc7I",
+   "imageUrl": "https://i.ytimg.com/vi/bsjFItkyc7I/maxresdefault.jpg",
+   "pageTitle": "LONDON HDR 4K Walking Central London On Ultra Wide Lens London Walk-Oct 2021 - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/video-berjalan-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/video-berjalan-pengguna.jpg",
+   "searchQuery": "Walking videos"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kalibrasi sumbu gimbal",
+   "caption": "Penyelarasan nol motor-motor gimbal yang dilakukan berkala agar penstabilan kameranya tetap akurat terus.",
+   "role": null,
+   "wikiTitle": "Gimbal calibration",
+   "sourceUrl": "https://www.droneblog.com/dji-air-3-calibrate-gimbal-imu-compass/",
+   "imageUrl": "https://www.droneblog.com/wp-content/uploads/2024/01/GimbalCalibration.png",
+   "pageTitle": "DJI Air 3: How to Calibrate Gimbal, IMU, and Compass (Explained with Video) - Droneblog",
+   "credit": "www.droneblog.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kalibrasi-sumbu-gimbal",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kalibrasi-sumbu-gimbal.png",
+   "searchQuery": "Gimbal calibration gimbal"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

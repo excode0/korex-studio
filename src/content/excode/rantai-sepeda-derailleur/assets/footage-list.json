@@ -1,0 +1,223 @@
+{
+ "slug": "rantai-sepeda-derailleur",
+ "channel": "excode",
+ "title": "Rantai Sepeda Derailleur — Gir yang Berpindah Sendiri",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Rantai berpindah gir dengan sendirinya. Derailleur memindahkan rantaimu antar gir menyesuaikan beban kayuhan kakimu menanjak.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · RANTAI TAK TETAP SATU GIR — Besar kecil bergantian.",
+   "dateLabel": "Kaset belakang bertingkat",
+   "brief": "Di roda belakang sepeda terpasang kaset sproket bertingkat yang gir-girnya berukuran dari kecil hingga besar berjajar rapat. Rantai sepeda dapat dipindahkan melintasi semua gir belakang itu selama pengendara mengayuh di jalanan yang berubah",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LENGAN PEGAS MENDORONG RANTAI — Pindah satu gir demi gir.",
+   "dateLabel": "Derailleur lateral",
+   "brief": "Lengan derailleur belakang yang berpegas mendorong rantai secara lateral menyamping dari satu sproket gir ke sproket sebelahnya saat tuas shifter digerakkan. Dorongan menyamping yang tepat waktu saat rantai bergerak itu memindahkan rantai m",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TANJAKAN BUTUH GIR BESAR — Rantai ke belakang besar.",
+   "dateLabel": "Kayuhan jadi ringan",
+   "brief": "Saat jalan menanjak pengendara memindahkan rantai ke gir belakang yang jauh lebih besar melalui derailleur sepedanya. Gir belakang besar itu membuat satu putaran pedal kaki menghasilkan kayuhan yang jauh lebih ringan melawan gravitasi tanja",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DATAR BUTUH GIR KECIL — Satu putaran jauh melaju.",
+   "dateLabel": "Jarak per kayuhan panjang",
+   "brief": "Di jalan datar pengendara memindahkan rantai kembali ke gir belakang yang kecil melalui derailleur sepedanya yang sama. Gir kecil itu membuat satu putaran pedal kaki menghasilkan jarak tempuh roda yang jauh lebih panjang melaju cepat di dat",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu rantai, banyak rasio kayuhan.",
+   "dateLabel": "Teknik sepeda",
+   "brief": "Derailleur mendorong rantai lateral antar sproket kaset belakang berukuran bertingkat menyesuaikan tanjakan dan dataran jalan pengendara sepedanya. Gir besar meringankan tanjakan sementara gir kecil memperpanjang jarak tempuh per satu putar",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rantai yang berpindah mengikuti jalanmu.",
+   "dateLabel": "Sepeda harian",
+   "brief": "Di tanjakan rantaimu naik gir besar dan di dataran ia turun gir kecil secara otomatis oleh tuas shifter pengendara. Derailleur kecil berpegas di belakang rodamu adalah pengubah rasio kayuhan paling cerdas di sepeda modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Derailleur belakang sepeda",
+   "caption": "Lengan pegas pemindah rantai yang mendorong rantai antar sproket kaset belakang mengubah rasio gir kayuhan pengendaranya.",
+   "role": "GESER RANTAI",
+   "wikiTitle": "Derailleur",
+   "sourceUrl": "https://biketips.com/bike-derailleur/",
+   "imageUrl": "https://biketips.com/wp-content/uploads/2022/06/The-Bike-Derailleur-Explained-2.jpg",
+   "pageTitle": "Bike Derailleur Explained: How It Works & When to Adjust",
+   "credit": "biketips.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/derailleur-belakang-sepeda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/derailleur-belakang-sepeda.jpg",
+   "searchQuery": "Derailleur"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kaset sproket belakang",
+   "caption": "Tumpukan gir belakang berukuran bertingkat tempat rantai dipindahkan derailleur untuk rasio kayuhannya yang berbeda-beda.",
+   "role": "GIR BERTINGKAT",
+   "wikiTitle": "Bicycle cassette",
+   "sourceUrl": "https://www.alibaba.com/product-detail/Mountain-Bike-Freewheel-Groupset-Shifter-Rear_1601265129376.html",
+   "imageUrl": "https://sc04.alicdn.com/kf/H0fb1aa14dc9e47e99abebf61d4c038dcQ/Mountain-Bike-Freewheel-Groupset-Shifter-Rear-Derailleur-Shift-Chain-12S-Kits-Sprocket-36/40/42/46/50/52t-Bicycle-Cassette.jpg",
+   "pageTitle": "Mountain Bike Freewheel Groupset Shifter Rear Derailleur Shift Chain 12S Kits Sprocket 36/40/42/46/50/52t Bicycle Cassette Aliba",
+   "credit": "www.alibaba.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kaset-sproket-belakang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kaset-sproket-belakang.jpg",
+   "searchQuery": "Bicycle cassette derailleur"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sepeda jalanan dan gunung",
+   "caption": "Kendaraan dua roda yang rantainya berpindah gir oleh derailleur menyesuaikan tanjakan dan dataran jalannya.",
+   "role": null,
+   "wikiTitle": "Road mountain bikes",
+   "sourceUrl": "https://zenbicyclefabrication.com/best-derailleur-for-touring-bikes/",
+   "imageUrl": "https://m.media-amazon.com/images/I/41H5NAOzv-L._SL500_.jpg",
+   "pageTitle": "10 Best Derailleurs for Touring Bikes in 2026: Smooth Shifting Picks for Loaded Rides - zenbicyclefabrication.com",
+   "credit": "zenbicyclefabrication.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sepeda-jalanan-dan-gunung",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sepeda-jalanan-dan-gunung.jpg",
+   "searchQuery": "Road mountain bikes derailleur"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rasio gir sepeda",
+   "caption": "Perbandingan jumlah gigi gir depan terhadap belakang yang menentukan ringan-beratnya kayuhan sepeda penggunanya.",
+   "role": null,
+   "wikiTitle": "Gear ratio",
+   "sourceUrl": "https://carbiketech.com/gear-box-transmission-gearbox/",
+   "imageUrl": "http://carbiketech.com/wp-content/uploads/2016/02/Gear-Ratio.jpg",
+   "pageTitle": "How A Gearbox (Transmission) Works? What's Gear Ratio? - CarBikeTech",
+   "credit": "carbiketech.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rasio-gir-sepeda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rasio-gir-sepeda.jpg",
+   "searchQuery": "Gear ratio derailleur"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

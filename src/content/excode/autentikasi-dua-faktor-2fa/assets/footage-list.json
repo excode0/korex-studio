@@ -1,0 +1,223 @@
+{
+ "slug": "autentikasi-dua-faktor-2fa",
+ "channel": "excode",
+ "title": "Autentikasi Dua Faktor — Kata Sandi Saja Tidak Cukup",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kata sandi saja tidak cukup. Autentikasi dua faktor menambah bukti kedua yang berbeda jenis dari kata sandi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SATU KUNCI MUDAH DICURI — Bocor bukan soal waktu.",
+   "dateLabel": "Masalah kata sandi",
+   "brief": "Kata sandi dipakai ulang dan dicuri dari kebocoran basis data setiap tahun dalam skala besar. Penyerang yang memegang kata sandimu dapat masuk dari mana pun tanpa hambatan berarti. Satu jenis bukti saja berarti satu kegagalan membuka seluru",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · JENIS BUKTI BERBEDA — Tahu, milik, diri.",
+   "dateLabel": "Dua faktor",
+   "brief": "Faktor pertama adalah yang kau tahu: kata sandi atau PIN hafalanmu selama ini. Faktor kedua adalah yang kau miliki: ponsel, kode authenticator, atau kunci keamanan fisik. Ada juga faktor ketiga: yang merupakan dirimu, seperti sidik jari dan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TIDAK SEMUA KODE SAMA — Nomor bisa dibajak.",
+   "dateLabel": "SMS vs authenticator",
+   "brief": "Kode melalui SMS dapat dicegat lewat pembajakan nomor ponsel yang dikenal sebagai SIM swap. Aplikasi authenticator menghasilkan kode TOTP lokal yang berganti tiap 30 detik setempat. Kunci keamanan perangkat keras bahkan menolak situs palsu ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENYALAKAN DI MANA BISA — Email dan bank dulu.",
+   "dateLabel": "Kebiasaan akun",
+   "brief": "Layanan email dan perbankan adalah titik awal paling penting untuk mengaktifkan dua faktor. Authenticator lebih baik daripada SMS bila pilihan itu tersedia di akunmu. Satu langkah pengaturan ini menutup sebagian besar serangan kata sandi cu",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kata sandi adalah faktor pertama.",
+   "dateLabel": "Keamanan akun",
+   "brief": "Bukti kedua dari jenis berbeda menutup celah kata sandi bocor. Authenticator dan kunci fisik mengalahkan kode SMS.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satu kunci hilang, dua kunci selamat.",
+   "dateLabel": "Akun digital",
+   "brief": "Akun terpentingmu pantas mendapat gerbang kedua yang berbeda jenis. Menyalakan 2FA adalah perbaikan keamanan tercepat bagi pengguna.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kode TOTP authenticator",
+   "caption": "Kode enam digit berganti tiap 30 detik dari aplikasi authenticator di ponsel pengguna.",
+   "role": "KODE BERGANTI",
+   "wikiTitle": "Two-factor authentication",
+   "sourceUrl": "https://doubleoctopus.com/security-wiki/authentication/what-is-2fa/",
+   "imageUrl": "https://doubleoctopus.com/wp-content/uploads/2021/08/2FA-1-1-1-1.webp",
+   "pageTitle": "What is Two Factor Authentication (2FA)? Security Wiki",
+   "credit": "doubleoctopus.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kode-totp-authenticator",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kode-totp-authenticator.webp",
+   "searchQuery": "Two-factor authentication authentication"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kata sandi bocor",
+   "caption": "Kata sandi yang dicuri dari kebocoran basis data dan tidak lagi cukup membuka akun sendirian.",
+   "role": "TIDAK CUKUP LAGI",
+   "wikiTitle": "Password",
+   "sourceUrl": "https://dzone.com/articles/password-authentication-how-to-do-it-correctly",
+   "imageUrl": "https://dz2cdn1.dzone.com/storage/temp/15876067-auth.png",
+   "pageTitle": "Password Authentication: How to Correctly Do It",
+   "credit": "dzone.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kata-sandi-bocor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kata-sandi-bocor.png",
+   "searchQuery": "Password authentication"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Layar masuk akun",
+   "caption": "Tempat pengguna diminta bukti kedua setelah memasukkan kata sandinya dengan benar.",
+   "role": null,
+   "wikiTitle": "Halaman login",
+   "sourceUrl": "https://www.youtube.com/watch?v=TFsU94JMS_Y",
+   "imageUrl": "https://i.ytimg.com/vi/TFsU94JMS_Y/maxresdefault.jpg",
+   "pageTitle": "Halaman Login Laravel - Dasar Membuat Fitur Login / Auth Laravel Manual PART 1 - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/layar-masuk-akun",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/layar-masuk-akun.jpg",
+   "searchQuery": "Halaman login authentication"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Panduan 2FA NIST",
+   "caption": "Rekomendasi autentikasi resmi yang menilai kekuatan tiap jenis faktor bukti.",
+   "role": null,
+   "wikiTitle": "NIST SP 800-63B",
+   "sourceUrl": "https://www.commandprompt.com/blog/why-you-should-review-your-authentication-strategy/",
+   "imageUrl": "https://www.commandprompt.com/media/images/5_key_changes_graphic-digital_identity_r4.original.png",
+   "pageTitle": "NIST SP 800-63-4: Review Your Authentication Strategy Now",
+   "credit": "www.commandprompt.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/panduan-2fa-nist",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/panduan-2fa-nist.png",
+   "searchQuery": "NIST SP 800-63B authentication"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

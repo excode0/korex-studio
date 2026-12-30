@@ -1,0 +1,101 @@
+{
+ "slug": "atm-tarik-tunai",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Mesin mengeluarkan uangmu. ATM memverifikasi PIN dan saldo lalu dispensernya menyerahkan rupiah melalui slot depannya.",
+ "hookHeadline": "Mesin mengeluarkan uangmu",
+ "statusNote": "Penjelasan proses ATM umum; batas tarik dan biaya mengikuti kebijakan bank penerbit masing-masing.",
+ "summary": "Saat kartu dimasukkan dan PIN benar, ATM menghubungi bank penerbit untuk memeriksa saldo dan memvalidasi transaksi secara real time. Bila disetujui, perintah dikirim ke dispenser internal yang memilih dan menghitung jumlah lembaran uang yang diminta dari kaset-kaset denominasinya, menumpuknya, lalu mendorongnya keluar melalui slot shutter di depan mesin untuk diambil pengguna dalam jendela waktu singkat sebelum ditarik kembali otomatis demi keamanan.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · KARTU DAN PIN DIVERIFIKASI",
+   "dateLabel": "Jaringan bank penerbit",
+   "headline": "Saldo diperiksa.",
+   "art": "archive",
+   "highlight": [
+    "PIN BENAR",
+    "SALDO DIPERIKSA"
+   ],
+   "lines": [
+    "Kartu dimasukkan dan PIN dimasukkan pengguna untuk memulai setiap transaksi tarik tunai di mesin ATM.",
+    "Mesin menghubungi bank penerbit kartu secara jaringan real time memeriksa saldo dan keabsahan PIN itu.",
+    "Tanpa persetujuan bank penerbit, dispenser uang di dalam mesin tidak akan pernah diperintahkan bergerak."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · DISPENSER MEMILIH LEMBARAN",
+   "dateLabel": "Kaset denominasi",
+   "headline": "Hitung pecahan tepat.",
+   "art": "evidence",
+   "highlight": [
+    "PILIH PECAHAN",
+    "HITUNG TEPAT"
+   ],
+   "lines": [
+    "Dispenser internal memilih lembaran-lembaran uang dari kaset denominasinya sesuai jumlah yang diminta pengguna.",
+    "Lembaran terpilih itu dihitung, ditumpuk, dan diperiksa sensornya sebelum dikeluarkan ke slot depan mesin.",
+    "Mekanisme mekanis presisi inilah yang menyerahkan uang tunai yang tepat jumlahnya ke tangan pengguna."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · SLOT DIBUKA SESAAT",
+   "dateLabel": "Jendela pengambilan",
+   "headline": "Ambil segera uangnya.",
+   "art": "evidence",
+   "highlight": [
+    "AMBIL SEGERA",
+    "DITARIK KEMBALI"
+   ],
+   "lines": [
+    "Slot shutter depan terbuka dan tumpukan uang didorong keluar untuk diambil pengguna dengan cepat.",
+    "Bila uang tidak diambil dalam jendela waktu singkat, mesin menariknya kembali secara otomatis demi keamanan.",
+    "Jendela pengambilan singkat itulah pengaman agar uang tak tertinggal terbuka untuk orang berikutnya."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · CATATAN TRANSAKSI TERCETAK",
+   "dateLabel": "Jejak saldo berkurang",
+   "headline": "Bukti di tangan.",
+   "art": "archive",
+   "highlight": [
+    "SALDO BERKURANG",
+    "BUKTI CATATAN"
+   ],
+   "lines": [
+    "Transaksi yang berhasil mengurangi saldo rekening pengguna pada bank penerbitnya secara real time tercatat.",
+    "Struk atau layar konfirmasi menjadi bukti jumlah yang berhasil ditarik dari mesin ATM tersebut.",
+    "Seluruh proses mekanis dan jaringan itu selesai dalam hitungan menit di depan pengguna."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "PIN membuka, dispenser menyerahkan.",
+  "lines": [
+   "Verifikasi jaringan real time mendahului pilihan lembaran dispenser internal.",
+   "Uang keluar slot hanya dalam jendela pengambilan singkat yang aman."
+  ],
+  "art": "archive",
+  "dateLabel": "Perbankan ritel",
+  "highlight": [
+   "ATM"
+  ]
+ },
+ "aftermath": {
+  "headline": "Uang kertas berjalan atas perintah jaringan.",
+  "lines": [
+   "Kaset denominasi dan dispenser mengubah persetujuan bank menjadi rupiah fisik.",
+   "Slot singkatnya menjaga tunai dari tangan yang salah berikutnya."
+  ],
+  "art": "archive",
+  "dateLabel": "Anjungan publik",
+  "highlight": [
+   "TUNAI"
+  ]
+ }
+}

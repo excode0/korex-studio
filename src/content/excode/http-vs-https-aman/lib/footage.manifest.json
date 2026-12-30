@@ -1,0 +1,79 @@
+{
+ "slug": "http-vs-https-aman",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Huruf S di https:// itu kecil, tapi kerjanya besar. Ia berarti koneksi dienkripsi TLS sehingga orang di jaringan yang sa...\"",
+   "expectedFile": "footage/http-vs-https-aman/prolog.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HURUF S ITU KERJA — Enkripsi sepanjang jalan.",
+   "description": "Footage bab: Enkripsi sepanjang jalan. (TLS di balik layar). Narasi: HTTPS menambahkan huruf S yang berarti Secure lewat protokol TLS. Seluruh isi halaman, kata sandi, dan cookie dienkripsi dalam perjalanan. Penyadap di Wi-Fi kop...",
+   "expectedFile": "footage/http-vs-https-aman/bab-1.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JABAT TANGAN DULU — Kenalan sebelum bicara.",
+   "description": "Footage bab: Kenalan sebelum bicara. (Handshake sertifikat). Narasi: Sebelum data mengalir, server menunjukkan sertifikat digitalnya. Browser memvalidasi sertifikat itu ke certificate authority tepercaya. Baru setelah identitas c...",
+   "expectedFile": "footage/http-vs-https-aman/bab-2.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HTTP POLOS TERBUKA — Semua bisa membaca.",
+   "description": "Footage bab: Semua bisa membaca. (Port 80). Narasi: HTTP asli mengirim permintaan dan respons sebagai teks terbuka. Siapa pun di jalur jaringan dapat membaca dan bahkan mengubahnya. Karena itu browser modern mena...",
+   "expectedFile": "footage/http-vs-https-aman/bab-3.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HAMPIR SEMUA KINI HTTPS — Web yang tersegel.",
+   "description": "Footage bab: Web yang tersegel. (443 sebagai default). Narasi: Sebagian besar lalu lintas web kini terenkripsi HTTPS. Mesin pencari dan browser memberi keuntungan reputasi pada situs aman. Huruf S yang dulu opsional kini me...",
+   "expectedFile": "footage/http-vs-https-aman/bab-4.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — S berarti tersegel.",
+   "description": "Footage penutup jawaban: TLS mengenkripsi percakapanmu dari ujung ke ujung setelah sertifikat divalidasi. HTTP polos mengirim surat terbuka; HTTPS mengirim amplop te...",
+   "expectedFile": "footage/http-vs-https-aman/vonis.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — TLS 1.3 makin cepat.",
+   "description": "Footage sesudahnya: Versi TLS 1.3 memangkas langkah handshake dan memperbaiki keamanan default. Gembok kecil di browser itu kini menopang hampir seluruh web....",
+   "expectedFile": "footage/http-vs-https-aman/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/http-vs-https-aman/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "slug": "cara-kerja-pemblokir-iklan",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Iklan hilang sebelum sempat tampil. Pemblokir iklan bekerja dengan daftar aturan yang melarang peramban meminta data iklan.",
+ "hookHeadline": "Iklan hilang sebelum sempat tampil",
+ "statusNote": "Penjelasan model filter list umum (Adblock Plus, uBlock Origin); daftar komunitas utama dipelihara publik.",
+ "summary": "Pemblokir iklan bekerja dengan filter lists: daftar aturan teks yang cocok dengan URL server iklan, pelacak, atau elemen halaman tertentu. Ekstensi mencocokkan setiap permintaan jaringan halaman terhadap daftar itu dan membatalkannya sebelum terunduh, atau menyembunyikan elemen yang sudah cocok dengan aturan kosmetik. Daftar komunitas seperti EasyList dipelihara ribuan sukarelawan; pemblokiran terjadi lokal di peramban sehingga halaman tidak perlu menunggu iklan yang tidak pernah datang.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · DAFTAR LARANGAN",
+   "dateLabel": "Filter lists",
+   "headline": "Aturan pola URL.",
+   "art": "archive",
+   "highlight": [
+    "EASYLIST",
+    "Pola URL DILARANG"
+   ],
+   "lines": [
+    "Inti pemblokir iklan adalah daftar teks berisi pola alamat server iklan dan pelacak yang dikenal.",
+    "Ratusan ribu aturan dalam daftar besar seperti EasyList dipelihara sukarelawan di seluruh dunia.",
+    "Daftar itu diperbarui rutin mengikuti server iklan baru yang muncul setiap minggu."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · COCOKKAN SEBELUM MINTA",
+   "dateLabel": "Keputusan lokal",
+   "headline": "Tidak sempat terunduh.",
+   "art": "evidence",
+   "highlight": [
+    "SEBELUM UNDUH",
+    "DIBATALKAN LOKAL"
+   ],
+   "lines": [
+    "Setiap kali halaman meminta sesuatu, ekstensi mencocokkannya dengan daftar larangan dalam milidetik.",
+    "Permintaan yang cocok dibatalkan di dalam peramban sebelum meninggalkan perangkat pengguna.",
+    "Iklan tidak pernah terunduh, sehingga halaman lebih cepat dan lebih hemat data."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · SEMBUNYIKAN SISA KOSMETIK",
+   "dateLabel": "Aturan elemen",
+   "headline": "Ruang kosong ditutup.",
+   "art": "archive",
+   "highlight": [
+    "BLOKIR JARINGAN",
+    "SEMBUNYI KOSMETIK"
+   ],
+   "lines": [
+    "Sebagian iklan datang dari server yang sama dengan isi halaman sehingga tidak bisa diblokir putus.",
+    "Aturan kosmetik menyembunyikan elemen halaman yang cocok dengan pola iklan yang dikenal.",
+    "Gabungan blokir jaringan dan sembunyi kosmetik membuat halaman bersih dari sisa iklan."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · PERANG PERMANEN",
+   "dateLabel": "Kucing dan tikus",
+   "headline": "Daftar melawan deteksi.",
+   "art": "archive",
+   "highlight": [
+    "DETEKSI BLOKIR",
+    "EVOLUSI PASANGAN"
+   ],
+   "lines": [
+    "Ribuan situs mendeteksi pemblokir dan meminta pengguna mematikannya agar pendapatan iklan mengalir.",
+    "Daftar komunitas melawan balik dengan aturan baru untuk varian iklan yang menyamar.",
+    "Ekosistem iklan dan pemblokirnya adalah evolusi berpasangan yang tidak pernah selesai."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Daftar larangan adalah otaknya.",
+  "lines": [
+   "Filter lists sukarelawan memberi tahu peramban apa yang harus ditolak.",
+   "Pemblokiran lokal terjadi sebelum iklan sempat lahir di halaman."
+  ],
+  "art": "archive",
+  "dateLabel": "Peramban web",
+  "highlight": [
+   "FILTER LIST"
+  ]
+ },
+ "aftermath": {
+  "headline": "Halaman bersih adalah keputusan lokal.",
+  "lines": [
+   "Komunitas memelihara daftarnya untuk jutaan peramban setiap hari.",
+   "Pertarungan daftar dan deteksi terus berevolusi."
+  ],
+  "art": "archive",
+  "dateLabel": "Web terbuka",
+  "highlight": [
+   "EASYLIST"
+  ]
+ }
+}

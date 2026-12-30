@@ -1,0 +1,79 @@
+{
+ "slug": "autofill-formulir-browser",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Formulir terisi sebelum mengetik. Autofill browser mengingat nama dan alamatmu agar formulir panjang selesai dalam sekej...\"",
+   "expectedFile": "footage/autofill-formulir-browser/prolog.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KETIK SEKALI, INGAT SELAMANYA — Profil tersimpan lokal.",
+   "description": "Footage bab: Profil tersimpan lokal. (Data formulir). Narasi: Setiap kali kau mengisi nama, alamat, dan nomor telepon ke formulir web, browser menyimpan salinannya. Data itu disimpan terenkripsi di perangkatmu sendiri seba...",
+   "expectedFile": "footage/autofill-formulir-browser/bab-1.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TAWARAN MELENGKAPI INSTAN — Formulir selesai sekejap.",
+   "description": "Footage bab: Formulir selesai sekejap. (Satu klik jadi). Narasi: Saat formulir dengan kolom serupa terbuka di situs lain, browser menawarkan mengisinya dari profilmu. Satu klik atau ketukan mengisi semua kolom yang cocok seca...",
+   "expectedFile": "footage/autofill-formulir-browser/bab-2.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KARTU DIJAGA BIOMETRIK — Sidik jari jadi gerbang.",
+   "description": "Footage bab: Sidik jari jadi gerbang. (Perlindungan ekstra). Narasi: Nomor kartu pembayaran yang disimpan autofill dijaga gerbang sidik jari atau wajah perangkat. Tanpa verifikasi biometrik itu, kartu tersimpan tidak akan pernah ...",
+   "expectedFile": "footage/autofill-formulir-browser/bab-3.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PRIVASI PERLU DITINJAU — Bersihkan berkala.",
+   "description": "Footage bab: Bersihkan berkala. (Profil lama tertinggal). Narasi: Profil autofill yang lama dapat berisi alamat usang dan nomor yang sudah tidak terpakai lagi. Data itu dapat diisi browser ke formulir yang kurang tepat bila ti...",
+   "expectedFile": "footage/autofill-formulir-browser/bab-4.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ketik sekali untuk selamanya.",
+   "description": "Footage penutup jawaban: Profil terenkripsi lokal mengisi ulang formulir serupa dalam sekejap. Kartu pembayaran dijaga biometrik di peramban modern....",
+   "expectedFile": "footage/autofill-formulir-browser/vonis.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kenyamanan yang perlu dirawat.",
+   "description": "Footage sesudahnya: Data tersimpan yang usang mengisi formulir dengan informasi basi bila dibiarkan. Membersihkan profil berkala menjaga autofill tetap membantu...",
+   "expectedFile": "footage/autofill-formulir-browser/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/autofill-formulir-browser/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

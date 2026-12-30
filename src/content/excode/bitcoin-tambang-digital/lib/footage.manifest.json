@@ -1,0 +1,79 @@
+{
+ "slug": "bitcoin-tambang-digital",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Penambang Bitcoin pada dasarnya berlomba menebak angka yang membuat hash bloknya berawalan banyak nol. Siapa yang berhas...\"",
+   "expectedFile": "footage/bitcoin-tambang-digital/prolog.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LOMBA TEBAK ANGKA — Hash berawalan nol dicari.",
+   "description": "Footage bab: Hash berawalan nol dicari. (Nonce berputar). Narasi: Setiap percobaan mengubah satu angka kecil bernama nonce dalam blok kandidat. Hash SHA-256-nya dihitung ulang dari awal setiap kali. Penambang mengulang jutaan ...",
+   "expectedFile": "footage/bitcoin-tambang-digital/bab-1.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PEMENANG DIBERIKAN KOIN — Lomba yang dibayar protokol.",
+   "description": "Footage bab: Lomba yang dibayar protokol. (Imbalan blok). Narasi: Blok pertama yang menemukan hash yang sah disiarkan ke jaringan. Jaringan memvalidasi dan menerimanya sebagai blok berikutnya. Penambang pemenang menerima imbal...",
+   "expectedFile": "footage/bitcoin-tambang-digital/bab-2.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SULITNYA MENYESUAIKAN DIRI — Rata-rata tetap sepuluh menit.",
+   "description": "Footage bab: Rata-rata tetap sepuluh menit. (Tiap ±2.016 blok). Narasi: Jika penambang bertambah cepat, kesulitan naik otomatis pada penyesuaian berikutnya. Jika melambat, kesulitan turun agar blok tetap sekitar sepuluh menit. Termo...",
+   "expectedFile": "footage/bitcoin-tambang-digital/bab-3.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HADIAH BERKURANG — Pasokan yang mengecil terjadwal.",
+   "description": "Footage bab: Pasokan yang mengecil terjadwal. (Halving berkala). Narasi: Imbalan blok Bitcoin dipotong dua melalui peristiwa halving tiap 210.000 blok. Pasokan akhirnya mendekati batas 21 juta koin yang ditetapkan protokol. Penambang...",
+   "expectedFile": "footage/bitcoin-tambang-digital/bab-4.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lomba hash yang menjaga ritme.",
+   "description": "Footage penutup jawaban: Penambang berlomba menemukan hash berawalan nol dan pemenangnya menerbitkan blok berikutnya. Kesulitan otomatis menjaga ritme sepuluh menit ...",
+   "expectedFile": "footage/bitcoin-tambang-digital/vonis.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Konsumsi energi menjadi debat.",
+   "description": "Footage sesudahnya: Kebutuhan energi penambangan PoW menjadi topik kebijakan publik yang hidup. Lomba hash itu kini juga lomba legitimasi di mata dunia....",
+   "expectedFile": "footage/bitcoin-tambang-digital/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/bitcoin-tambang-digital/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "remote-tv-inframerah",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Remote berbicara dengan cahaya tak terlihat. Tombol remotemu mengirimkan kode sebagai pulsa inframerah ke sensor TV....\"",
+   "expectedFile": "footage/remote-tv-inframerah/prolog.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TOMBOL JADI POLA CAHAYA — Kode dalam denyutan.",
+   "description": "Footage bab: Kode dalam denyutan. (Sirkuit remote). Narasi: Setiap tombol yang kau tekan diubah sirkuit remote elektronik menjadi pola denyutan cahaya yang khas baginya. Pola volume naik berbeda dari pola ganti kanal dan...",
+   "expectedFile": "footage/remote-tv-inframerah/bab-1.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 38 KILOHERTZ PEMBAWA — Tak terlihat mata.",
+   "description": "Footage bab: Tak terlihat mata. (Frekuensi inframerah). Narasi: Denyutan kode itu ditumpangkan pada pembawa cahaya inframerah berfrekuensi sekitar 38 kilohertz. Frekuensi pembawa tinggi itulah yang membedakan sinyal remot da...",
+   "expectedFile": "footage/remote-tv-inframerah/bab-2.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HARUS ADA GARIS PANDANG — Dinding jadi penghalang.",
+   "description": "Footage bab: Dinding jadi penghalang. (Lurus tanpa tembus). Narasi: Cahaya inframerah remot hanya bekerja dalam garis lurus pandang langsung menuju sensor penerima televisi. Ia tidak menembus dinding, pintu tertutup, atau bahkan...",
+   "expectedFile": "footage/remote-tv-inframerah/bab-3.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATU REMOTE SATU TV — Tetangga aman.",
+   "description": "Footage bab: Tetangga aman. (Keamanan relatif). Narasi: Karena inframerah tidak menembus dinding apartemen, remot TV tetangga tidak akan mengendalikan TV milikmu. Hanya garis pandang langsung di ruangan yang sama yan...",
+   "expectedFile": "footage/remote-tv-inframerah/bab-4.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Cahaya tak terlihat adalah bahasanya.",
+   "description": "Footage penutup jawaban: Denyutan inframerah 38 kilohertz membawa kode tombol remot ke sensor televisi. Garis pandang lurus membatasi perintah hanya untuk TV di ruan...",
+   "expectedFile": "footage/remote-tv-inframerah/vonis.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sofa adalah menara pemancar cahaya.",
+   "description": "Footage sesudahnya: Setiap tekanan tombol adalah kilatan inframerah tak terlihat menuju televisimu. TV memahami bahasa denyutan cahaya yang matamu tak pernah li...",
+   "expectedFile": "footage/remote-tv-inframerah/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/remote-tv-inframerah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

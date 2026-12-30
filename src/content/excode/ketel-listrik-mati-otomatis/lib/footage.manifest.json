@@ -1,0 +1,79 @@
+{
+ "slug": "ketel-listrik-mati-otomatis",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Uap mematikan ketelnya sendiri. Ketel listrik mendeteksi didihan lewat uap yang menekan strip bimetalnya terputus....\"",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/prolog.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AIR MENGAJAK MENDIDIH — Uap mulai naik.",
+   "description": "Footage bab: Uap mulai naik. (100 derajat tercapai). Narasi: Elemen pemanas ketel menaikkan air di dalamnya hingga mencapai titik didih seratus derajat selsius. Didihan pertama menghasilkan uap panas yang meluap keluar me...",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/bab-1.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UAP MENCARI CERAT — Strip bimetal menunggu.",
+   "description": "Footage bab: Strip bimetal menunggu. (Saluran uap ketel). Narasi: Uap mendidih mengalir melalui saluran khusus di sekitar cerat menuju strip bimetal yang ditempatkan di sana. Strip dwilogam itu memanas dengan cepat berdasar pe...",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/bab-2.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LENGKUNG MEMUTUS SAKELAR — Api listrik berhenti.",
+   "description": "Footage bab: Api listrik berhenti. (Klik ketel berbunyi). Narasi: Kelengkungan strip bimetal mendorong tuas sakelar hingga kontak listrik pemanas terputus dengan bunyi klik. Putusnya kontak itu segera menghentikan elemen peman...",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/bab-3.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DINGIN MELURUSKAN KEMBALI — Bimetal kembali datar.",
+   "description": "Footage bab: Bimetal kembali datar. (Siap dipakai lagi). Narasi: Begitu strip mendingin setelah dipakai, kelengkungannya melurus dan sakelar siap disambungkan kembali. Pengguna dapat menyalakan ketel lagi dengan tombol manual...",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/bab-4.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Uap adalah tombol mati ketelmu.",
+   "description": "Footage penutup jawaban: Uap didihan melengkungkan strip bimetal hingga sakelar pemanas terputus dengan klik. Pendinginan meluruskan strip dan ketel siap dipakai lag...",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/vonis.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Klik didihan yang selalu tepat waktu.",
+   "description": "Footage sesudahnya: Ketel listrik tidak berjam ia membaca uap titik didih airnya sendiri. Mekanisme bimetal mungilnya adalah penjaga didihan yang tak pernah lal...",
+   "expectedFile": "footage/ketel-listrik-mati-otomatis/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/ketel-listrik-mati-otomatis/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

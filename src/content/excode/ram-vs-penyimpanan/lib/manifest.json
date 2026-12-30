@@ -1,0 +1,243 @@
+{
+ "slug": "ram-vs-penyimpanan",
+ "title": "RAM vs Penyimpanan — Meja Kerja vs Gudang Arsip",
+ "subtitle": "Yang satu volatile dan kilat, yang lain permanen dan sabar",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Memori Komputer",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Perbedaan volatil vs non-volatil adalah definisi standar; rasio kecepatan bervariasi antar-generasi perangkat.",
+ "contentWarning": "Konten edukasi memori komputer. RAM vs penyimpanan dijelaskan sebagai dua peran berbeda, bukan saingan.",
+ "hook": "RAM itu meja kerja: begitu listrik mati, mejanya kosong. Penyimpanan adalah gudangnya: lebih lambat dijangkau, tapi file dan foto berhargamu aman menginap bertahun-tahun. Keduanya memori, kenapa mereka begitu berbeda?",
+ "summary": "RAM adalah memori volatil yang cepat untuk data dan program yang sedang berjalan; isinya hilang saat daya mati. Penyimpanan (SSD/HDD) bersifat non-volatil dan mempertahankan data tanpa daya, tetapi jauh lebih lambat dari RAM. Komputer menukarkan file antara keduanya: sistem operasi memuat program dari penyimpanan ke RAM saat dibuka, karena CPU hanya bekerja langsung dengan data di RAM dan cache-nya.",
+ "cast": [
+  {
+   "label": "RAM",
+   "caption": "Meja kerja volatil tempat program berjalan saat ini juga.",
+   "role": "CEPAT · VOLATIL",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "wikiTitle": "Random-access memory",
+   "imageUrl": "/assets/photos/ram-vs-penyimpanan/ram.jpg",
+   "credit": "www.learncomputerscienceonline.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Memory paging",
+   "caption": "Mekanisme sistem operasi menukar data antara RAM dan penyimpanan saat RAM penuh.",
+   "role": "SWAPPING",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Memory_paging",
+   "wikiTitle": "Memory paging",
+   "imageUrl": "/assets/photos/ram-vs-penyimpanan/memory-paging.jpg",
+   "credit": "www.tutorialspoint.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Slot DIMM motherboard",
+   "caption": "Tempat modul RAM terpasang di dekat prosesor.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "wikiTitle": "Random-access memory",
+   "imageUrl": "/assets/photos/ram-vs-penyimpanan/slot-dimm-motherboard.png",
+   "pageTitle": "File:Swissbit 2GB PC2-5300U-555.jpg",
+   "credit": "www.testingdocs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Hilang saat mati daya",
+   "caption": "Sifat volatil RAM yang mengosongkan isinya seketika listrik padam.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "wikiTitle": "Random-access memory",
+   "imageUrl": "/assets/photos/ram-vs-penyimpanan/hilang-saat-mati-daya.jpg",
+   "pageTitle": "File:Swissbit 2GB PC2-5300U-555.jpg",
+   "credit": "An-d",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · MEJA YANG KOSONG SAAT LAMPU MATI",
+   "day": 0,
+   "dateLabel": "Volatile",
+   "headline": "RAM tidak menyimpan apa pun.",
+   "lines": [
+    "RAM menyimpan program dan data yang sedang bekerja.",
+    "Begitu komputer mati, seluruh isi RAM lenyap seketika.",
+    "Itulah sebabnya pekerjaan yang belum disimpan bisa hilang saat listrik padam."
+   ],
+   "art": "archive",
+   "highlight": [
+    "VOLATIL",
+    "LISTRIK MATI = KOSONG"
+   ]
+  },
+  {
+   "chapter": "BAB · GUDANG YANG SABAR",
+   "day": 30,
+   "dateLabel": "Non-volatil",
+   "headline": "File menginap bertahun-tahun.",
+   "lines": [
+    "SSD dan HDD menyimpan file tanpa membutuhkan daya.",
+    "Foto, dokumen, dan sistem operasi tinggal di sana dengan aman.",
+    "Harganya: jauh lebih lambat dijangkau daripada RAM."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NON-VOLATIL",
+    "TETAP ADA"
+   ]
+  },
+  {
+   "chapter": "BAB · CPU HANYA BEKERJA DI MEJA",
+   "day": 60,
+   "dateLabel": "Dimuat dulu baru jalan",
+   "headline": "RAM adalah lantai kerjanya.",
+   "lines": [
+    "CPU tidak menjalankan program langsung dari penyimpanan.",
+    "Sistem operasi memuatnya ke RAM terlebih dahulu.",
+    "RAM penuh membuat komputer mulai menukar data ke penyimpanan — terasa melambat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "MUAT KE RAM",
+    "SWAPPING"
+   ]
+  },
+  {
+   "chapter": "BAB · LEBIH BANYAK MEJA, LEBIH LAPANG",
+   "day": 90,
+   "dateLabel": "Kapasitas RAM",
+   "headline": "Terasa di multitasking.",
+   "lines": [
+    "RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret.",
+    "Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat.",
+    "Dua angka itu menjawab dua pertanyaan berbeda."
+   ],
+   "art": "street",
+   "highlight": [
+    "MULTITASKING",
+    "BUKAN PENGGANTI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Meja untuk bekerja, gudang untuk menyimpan.",
+  "lines": [
+   "RAM volatile dan kilat, penyimpanan permanen dan lambat.",
+   "Komputer membutuhkan keduanya persis karena mereka berbeda."
+  ],
+  "art": "archive",
+  "dateLabel": "Memori Komputer",
+  "highlight": [
+   "VOLATIL",
+   "NON-VOLATIL"
+  ]
+ },
+ "aftermath": {
+  "headline": "Hibrida makin canggih.",
+  "lines": [
+   "NVMe dan RAM generasi baru mempersempit jurang kecepatan keduanya.",
+   "Meja dan gudang kini dihubungkan jalan tol serat optik digital."
+  ],
+  "art": "archive",
+  "dateLabel": "Teknologi Memori",
+  "highlight": [
+   "NVMe"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Random-access memory",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Memory hierarchy",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Memory_hierarchy",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Volatile memory — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · MEJA YANG KOSONG SAAT LAMPU MATI",
+   "day": 0,
+   "dateLabel": "Volatile",
+   "headline": "RAM tidak menyimpan apa pun.",
+   "lines": [
+    "RAM menyimpan program dan data yang sedang bekerja.",
+    "Begitu komputer mati, seluruh isi RAM lenyap seketika.",
+    "Itulah sebabnya pekerjaan yang belum disimpan bisa hilang saat listrik padam."
+   ],
+   "art": "archive",
+   "highlight": [
+    "VOLATIL",
+    "LISTRIK MATI = KOSONG"
+   ]
+  },
+  {
+   "chapter": "BAB · GUDANG YANG SABAR",
+   "day": 30,
+   "dateLabel": "Non-volatil",
+   "headline": "File menginap bertahun-tahun.",
+   "lines": [
+    "SSD dan HDD menyimpan file tanpa membutuhkan daya.",
+    "Foto, dokumen, dan sistem operasi tinggal di sana dengan aman.",
+    "Harganya: jauh lebih lambat dijangkau daripada RAM."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "NON-VOLATIL",
+    "TETAP ADA"
+   ]
+  },
+  {
+   "chapter": "BAB · CPU HANYA BEKERJA DI MEJA",
+   "day": 60,
+   "dateLabel": "Dimuat dulu baru jalan",
+   "headline": "RAM adalah lantai kerjanya.",
+   "lines": [
+    "CPU tidak menjalankan program langsung dari penyimpanan.",
+    "Sistem operasi memuatnya ke RAM terlebih dahulu.",
+    "RAM penuh membuat komputer mulai menukar data ke penyimpanan — terasa melambat."
+   ],
+   "art": "archive",
+   "highlight": [
+    "MUAT KE RAM",
+    "SWAPPING"
+   ]
+  },
+  {
+   "chapter": "BAB · LEBIH BANYAK MEJA, LEBIH LAPANG",
+   "day": 90,
+   "dateLabel": "Kapasitas RAM",
+   "headline": "Terasa di multitasking.",
+   "lines": [
+    "RAM lebih besar membuat lebih banyak aplikasi terbuka sekaligus tanpa terseret.",
+    "Penyimpanan besar tidak menggantinya: gudang penuh tetap gudang yang lambat.",
+    "Dua angka itu menjawab dua pertanyaan berbeda."
+   ],
+   "art": "street",
+   "highlight": [
+    "MULTITASKING",
+    "BUKAN PENGGANTI"
+   ]
+  }
+ ]
+}

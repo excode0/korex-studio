@@ -1,0 +1,102 @@
+{
+ "slug": "cara-kerja-antivirus-modern",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2000-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Jutaan file diperiksa diam-diam. Antivirus modern tidak hanya mencocokkan sidik malware lama — ia membaca perilaku program asing secara real-time.",
+ "hookHeadline": "Jutaan file diperiksa diam-diam",
+ "statusNote": "Lapisan signature-heuristik-perilaku adalah arsitektur umum produk antivirus modern; efektivitasnya bervariasi antarproduk dan jenis ancaman.",
+ "summary": "Antivirus modern bekerja berlapis: pencocokan signature terhadap basis data malware yang dikenal, analisis heuristik/statis terhadap struktur file yang mencurigakan, dan pemantauan perilaku runtime yang menandai tindakan berbahaya seperti enkripsi massal atau injeksi proses. Kombinasi cloud-assisted dan pembelajaran mesin pada produk terkini memperluas deteksi terhadap varian baru, dengan biaya berupa kebutuhan pembaruan basis data yang terus-menerus.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · SIDIK YANG DIKENAL",
+   "dateLabel": "Signature matching",
+   "headline": "Katalog penjahat lama.",
+   "art": "evidence",
+   "highlight": [
+    "SIGNATURE",
+    "KARANTINA"
+   ],
+   "lines": [
+    "Lapisan pertama antivirus mencocokkan sidik digital file dengan basis data malware yang dikenal.",
+    "File yang sidiknya cocok langsung ditandai dan dikarantina.",
+    "Cara ini cepat dan akurat untuk ancaman yang sudah terpetakan."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · MENILAI BENTUK FILE",
+   "dateLabel": "Analisis heuristik",
+   "headline": "Dugaan dari struktur.",
+   "art": "archive",
+   "highlight": [
+    "HEURISTIK",
+    "SKOR CURIGA"
+   ],
+   "lines": [
+    "File asing diurai strukturnya untuk mencari ciri yang lazim pada malware baru.",
+    "Skor kecurigaan menentukan pemeriksaan lanjutan atau isolasinya.",
+    "Heuristik menangkap kerabat yang belum punya nama di katalog."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · MENGINTAI PERILAKU",
+   "dateLabel": "Pemantauan runtime",
+   "headline": "Aksi lebih penting dari nama.",
+   "art": "street",
+   "highlight": [
+    "PERILAKU",
+    "BLOKIR"
+   ],
+   "lines": [
+    "Lapisan perilaku mengawasi apa yang benar-benar dilakukan program saat berjalan.",
+    "Enkripsi massal file atau injeksi ke proses lain memicu blokir seketika.",
+    "Ancaman yang lolos sidik pun tertahan oleh perilakunya sendiri."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · AWAN MENJAGA BARU",
+   "dateLabel": "Pembelajaran mesin",
+   "headline": "Katalog yang bernapas.",
+   "art": "archive",
+   "highlight": [
+    "CLOUD",
+    "TERBARU"
+   ],
+   "lines": [
+    "Produk modern mengunggah metadata file mencurigakan ke analisis cloud vendor.",
+    "Model pembelajaran mesin memperbarui deteksi untuk jutaan pengguna sekaligus.",
+    "Basis data antivirus kini adalah organisme yang bernapas tiap jam."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Tiga mata mengawasi setiap file.",
+  "lines": [
+   "Signature mengenal yang lama, heuristik menilai yang asing, perilaku menghentikan yang berbahaya.",
+   "Antivirus modern adalah sistem imun yang diperbarui setiap jam."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Siber",
+  "highlight": [
+   "3 LAPIS",
+   "REAL-TIME"
+  ]
+ },
+ "aftermath": {
+  "headline": "Deteksi jadi perlombaan adaptasi.",
+  "lines": [
+   "Setiap varian baru memaksa basis data dan model diperbarui lebih cepat.",
+   "Batas antara file asing dan sah kini digambar oleh perilaku."
+  ],
+  "art": "archive",
+  "dateLabel": "Endpoint Security",
+  "highlight": [
+   "TERBARU"
+  ]
+ }
+}

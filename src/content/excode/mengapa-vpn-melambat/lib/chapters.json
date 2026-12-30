@@ -1,0 +1,101 @@
+{
+ "slug": "mengapa-vpn-melambat",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "VPN justru membuat internet lambat. Tiga penyebab utamanya adalah enkripsi, jarak server, dan protokol tunel yang berat.",
+ "hookHeadline": "VPN justru membuat internet lambat",
+ "statusNote": "Penjelasan faktor teknis umum; besar perlambatan nyata berbeda per penyedia, server, dan jaringan pengguna.",
+ "summary": "VPN memperlambat koneksi melalui tiga mekanisme utama: enkripsi dan dekripsi di setiap paket menambah kerja prosesor; lalu lintas diputar melalui server VPN yang sering lebih jauh daripada tujuan asli; dan protokol lama seperti OpenVPN dapat menambah overhead dan fragmentasi paket. Pemilihan server terdekat yang kosong, protokol modern WireGuard yang ramping, dan perangkat keras bertenaga dapat meminimalkan perlambatan hingga nyaris tak terasa untuk sebagian besar pemakaian.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · ENKRIPSI BUKAN GRATIS",
+   "dateLabel": "Kerja prosesor",
+   "headline": "Setiap paket diproses.",
+   "art": "archive",
+   "highlight": [
+    "ENKRIPSI BERBIAYA",
+    "CPU KERJA"
+   ],
+   "lines": [
+    "Setiap paket dalam tunel VPN harus dienkripsi di pengirim dan didekripsi di penerima.",
+    "Perangkat lemah seperti router murah terasa paling berat menanggung kerja kriptografi ekstra ini.",
+    "CPU yang bekerja lebih keras berarti waktu tempuh tiap paket ikut bertambah."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · RUTE MEMUTAR JAUH",
+   "dateLabel": "Geografi server",
+   "headline": "Semakin jauh semakin lambat.",
+   "art": "evidence",
+   "highlight": [
+    "SERVER JAUH",
+    "LATENSI NAIK"
+   ],
+   "lines": [
+    "Lalu lintas VPN berbelok ke server penyedia sebelum menuju tujuan akhir di internet.",
+    "Server di kota lain atau benua lain menambah waktu tempuh bolak-balik yang nyata.",
+    "Server terdekat biasanya memberi perlambatan paling kecil dibanding server jauh."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · PROTOKOL MEMBUAT BEDA",
+   "dateLabel": "WireGuard vs OpenVPN",
+   "headline": "Ramping menang.",
+   "art": "evidence",
+   "highlight": [
+    "WireGuard RINGAN",
+    "OVERHEAD KECIL"
+   ],
+   "lines": [
+    "Protokol lama dapat menambah header besar dan fragmentasi sehingga paket efektif menyusut.",
+    "WireGuard yang modern memakai kriptografi ramping dengan overhead jauh lebih kecil.",
+    "Memilih protokol yang tepat sering lebih berdampak daripada mengganti penyedia."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · SERVER PENUH PENUH SESAK",
+   "dateLabel": "Kapasitas bersama",
+   "headline": "Jam sibuk terasa.",
+   "art": "archive",
+   "highlight": [
+    "JAM SIBUK",
+    "SERVER PENUH"
+   ],
+   "lines": [
+    "Server VPN populer menanggung ribuan pengguna bersamaan terutama pada jam sibuk.",
+    "Antrean di server yang penuh menambah latensi dan menurunkan throughput nyata.",
+    "Server kosong di luar jam ramai dapat terasa jauh lebih cepat pada penyedia yang sama."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Perlambatan adalah harga rute aman.",
+  "lines": [
+   "Enkripsi, jarak, dan protokol adalah tiga pajak utamanya.",
+   "Server dekat plus WireGuard meminimalkan ketiganya."
+  ],
+  "art": "archive",
+  "dateLabel": "Jaringan pribadi",
+  "highlight": [
+   "3 PENYEBAB"
+  ]
+ },
+ "aftermath": {
+  "headline": "Cepat atau aman adalah spesifikasi.",
+  "lines": [
+   "VPN yang baik mengecilkan pajaknya hingga tak terasa.",
+   "Pilihan server dan protokol menentukan pengalaman harianmu."
+  ],
+  "art": "archive",
+  "dateLabel": "Privasi jaringan",
+  "highlight": [
+   "PILIH TEPAT"
+  ]
+ }
+}

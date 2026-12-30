@@ -1,0 +1,78 @@
+{
+ "slug": "christchurch-shootings",
+ "version": "footage-1.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri lalu menaruhnya di expectedFile dan menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik atau rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI peristiwa yang dibahas pada slot ini — bukan stok generik, bukan rekonstruksi.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 akan di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis seperti expectedFile (huruf kecil, .mp4).",
+  "Suara asli footage dibisukan di render (VO adalah audio utama) — ubah di src/remotion/premium/primitives.tsx bila perlu."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — pembuka",
+   "description": "Footage asli pembuka untuk hook: \"Jumat 15 Maret 2019, penyerang masuk Masjid Al Noor saat salat. 51 orang dari berbagai negara tidak pulang ke …\"",
+   "expectedFile": "footage/christchurch-shootings/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JUMAT ITU — 15 Maret 2019 · 13.40",
+   "description": "Footage asli peristiwa bab ini: Dua masjid diserang. (15 Maret 2019 · 13.40). Narasi: Jumat 15 Maret 2019 pukul 13.40, Brenton Tarrant membuka tembakan di Masjid Al Noor, Christchurch. Serangan kedua menyusul di Masjid Linwood…",
+   "expectedFile": "footage/christchurch-shootings/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGKAP HIDUP — 16 Maret 2019",
+   "description": "Footage asli peristiwa bab ini: Penangkapan di jalan. (16 Maret 2019). Narasi: Tarrant ditangkap hidup tak jauh dari lokasi kedua oleh polisi yang berpatroli. Perdana Menteri Jacinda Ardern menyebutnya aksi terorisme ek…",
+   "expectedFile": "footage/christchurch-shootings/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAKU BERSALAH — 2020",
+   "description": "Footage asli peristiwa bab ini: Seumur hidup tanpa parole. (2020). Narasi: Tarrant mengaku bersalah atas 51 pembunuhan dan 40 percobaan pembunuhan. Hakim menjatuhkan seumur hidup tanpa parole — yang pertama dalam se…",
+   "expectedFile": "footage/christchurch-shootings/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KOMISI KEBENARAN — Desember 2020",
+   "description": "Footage asli peristiwa bab ini: Royal Commission bicara. (Desember 2020). Narasi: Laporan Royal Commission menyatakan agensi mengabaikan ancaman supremasi kulit putih di internet. Banyak mata menuntut reformasi pengawasan …",
+   "expectedFile": "footage/christchurch-shootings/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · ‘KINDNESS’ — 2019 – kini",
+   "description": "Footage asli peristiwa bab ini: Selandia Baru mengingat. (2019 – kini). Narasi: Perdana Menteri Ardern memeluk komunitas Muslim korban dalam kunjungan — ikon ‘kindness’ nasional. Masjid-masjid itu dibangun kembali dan di…",
+   "expectedFile": "footage/christchurch-shootings/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "PUTUSAN — ",
+   "description": "Footage asli persidangan/putusan: Seumur hidup tanpa parole — yang pertama di NZ.",
+   "expectedFile": "footage/christchurch-shootings/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — ",
+   "description": "Footage asli sesudahnya: 51 nama, tiap 15 Maret.",
+   "expectedFile": "footage/christchurch-shootings/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

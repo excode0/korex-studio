@@ -1,0 +1,101 @@
+{
+ "slug": "charger-cepat-usb-pd",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "2026-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Charger bernegosiasi watt. USB Power Delivery membuat charger dan ponsel sepakat soal daya aman sebelum mengisi cepat.",
+ "hookHeadline": "Charger bernegosiasi watt",
+ "statusNote": "Penjelasan USB-PD umum (USB-IF); profil watt spesifik bervariasi per charger, kabel, dan perangkat.",
+ "summary": "Pengisian cepat modern tidak sekadar menyambungkan kabel berkabel tebal. USB Power Delivery (USB-PD) melakukan negosiasi digital antara charger dan perangkat: keduanya saling bertanya tentang profil tegangan dan arus yang didukung, lalu sepakat pada tingkat aman tertinggi yang dapat diterima baterai. Negosiasi itu terjadi dalam sepersekian detik setelah colok dan dapat berubah lagi sewaktu suhu baterai naik. Kabel bersertifikat dan chip pengaman memastikan daya besar hanya mengalir bila kedua ujung benar-benar menyepakatinya.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · COLOK TIDAK LANGSUNG BESAR",
+   "dateLabel": "Negosiasi awal",
+   "headline": "Sepakat dulu soal watt.",
+   "art": "archive",
+   "highlight": [
+    "NEGO DISI",
+    "SEPAKAT DULU"
+   ],
+   "lines": [
+    "Saat kabel dicolokkan, charger dan ponsel tidak langsung mengalirkan daya besar begitu saja.",
+    "Keduanya bertukar profil tegangan dan arus yang didukung melalui protokol USB-PD digital.",
+    "Baru setelah sepakat pada tingkat bersama yang aman, aliran daya besar diizinkan mengalir."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · TINGKAT AMAN TERTINGGI",
+   "dateLabel": "Profil bersama",
+   "headline": "Baterai menentukan batas.",
+   "art": "evidence",
+   "highlight": [
+    "PILIH PROFIL",
+    "AMAN BERSAMA"
+   ],
+   "lines": [
+    "Ponsel memilih profil tegangan dan arus tertinggi yang masih aman untuk baterainya dari tawaran charger.",
+    "Profil yang lebih rendah dipilih otomatis bila baterai atau kabel tidak mendukung yang tinggi.",
+    "Kesepakatan dua arah inilah yang membuat charger 65 watt aman untuk ponsel kecil sekalipun."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · PANAS MENURUNKAN DAYA",
+   "dateLabel": "Pengaman suhu",
+   "headline": "Negosiasi ulang terus.",
+   "art": "evidence",
+   "highlight": [
+    "PANAS TURUN",
+    "DAYA DISESUAIKAN"
+   ],
+   "lines": [
+    "Selama mengisi, perangkat terus memantau suhu baterai dan dapat menegosiasikan daya turun sewaktu-waktu.",
+    "Pengisian yang melambat pada persen akhir adalah hasil negosiasi pengaman suhu yang sama itu.",
+    "Sistem ini melindungi baterai dari kerusakan panas berkepanjangan pengisian cepat."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · KABEL IKUT BERBICARA",
+   "dateLabel": "Chip kabel e-marker",
+   "headline": "Kabel cerdas bersertifikat.",
+   "art": "archive",
+   "highlight": [
+    "E-MARKER KABEL",
+    "PESERTA KETIGA"
+   ],
+   "lines": [
+    "Kabel USB-C bersertifikat membawa chip e-marker yang memberi tahu charger kemampuan dayanya sendiri.",
+    "Tanpa chip itu, daya besar di atas batas aman kabel tidak akan pernah dinegosiasikan kedua ujung.",
+    "Kabel adalah peserta ketiga dalam negosiasi watt yang menentukan keselamatan pengisianmu."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Watt adalah hasil kesepakatan.",
+  "lines": [
+   "Charger, ponsel, dan kabel menegosiasikan daya aman melalui USB-PD.",
+   "Pengaman suhu menurunkan daya otomatis demi baterai."
+  ],
+  "art": "archive",
+  "dateLabel": "Pengisian daya",
+  "highlight": [
+   "USB-PD"
+  ]
+ },
+ "aftermath": {
+  "headline": "Colok cepat yang dinegosiasikan.",
+  "lines": [
+   "Sepersekian detik perundingan digital sebelum puluhan watt mengalir.",
+   "Mengisi cepat adalah diplomasi tegangan dan arus yang aman."
+  ],
+  "art": "archive",
+  "dateLabel": "USB-C modern",
+  "highlight": [
+   "NEGO WATT"
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "hairdryer-elemen-kipas",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Rambut kering oleh angin panasnya. Hair dryer meniupkan udara melewati elemen nichromenya mengeringkan rambut basahmu ce...\"",
+   "expectedFile": "footage/hairdryer-elemen-kipas/prolog.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KIPAS MENARIK UDARA MASUK — Dari kisi belakang bodi.",
+   "description": "Footage bab: Dari kisi belakang bodi. (Motor kecil hair dryer). Narasi: Motor kipas kecil di dalam badan hair dryer mulai berputar menarik udara ruangan masuk melalui kisi-kisi belakangnya yang berpori-pori halus itu. Aliran udara m...",
+   "expectedFile": "footage/hairdryer-elemen-kipas/bab-1.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · NICHROME MEMANASKAN ALIRAN — Udara keluar hangat.",
+   "description": "Footage bab: Udara keluar hangat. (Elemen berpendar panas). Narasi: Kumparan nichrome di dalam jalur udara hair dryer itu memanas berpendar oleh arus listriknya sehingga menghangatkan aliran udara yang melaluinya dengan cepat. U...",
+   "expectedFile": "footage/hairdryer-elemen-kipas/bab-2.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ANGIN PANAS MENGUAPKAN AIR — Batang rambut cepat kering.",
+   "description": "Footage bab: Batang rambut cepat kering. (Rambut basah dikeringkan). Narasi: Hembusan udara panas dari nosel hair dryer itu menguapkan air dari permukaan batang-batang rambut basah penggunanya secara bertahap selama pengeringan. Penguapa...",
+   "expectedFile": "footage/hairdryer-elemen-kipas/bab-3.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENGATUR SUHU KECEPATAN — Lembut sampai kencang panas.",
+   "description": "Footage bab: Lembut sampai kencang panas. (Tombol variable hair dryer model). Narasi: Hair dryer modern menyediakan pengaturan suhu dan kecepatan kipasnya melalui tombol geser pada gagangnya untuk disesuaikan kebutuhan rambut penggunanya. Pengatu...",
+   "expectedFile": "footage/hairdryer-elemen-kipas/bab-4.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kipas menarik, nichrome memanaskan, rambut kering.",
+   "description": "Footage penutup jawaban: Motor kipas hair dryer menarik udara ruangan masuk melalui kisi belakangnya mendorongnya melewati kumparan nichrome panas di dalam bodi geng...",
+   "expectedFile": "footage/hairdryer-elemen-kipas/vonis.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angin panas pengering rambut pagimu.",
+   "description": "Footage sesudahnya: Hair dryer adalah kipas dan elemen nichrome dalam satu genggaman yang mengeringkan rambut basahmu dalam hitungan menit setiap pagi. Udara ru...",
+   "expectedFile": "footage/hairdryer-elemen-kipas/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/hairdryer-elemen-kipas/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

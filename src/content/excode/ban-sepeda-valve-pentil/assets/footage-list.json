@@ -1,0 +1,220 @@
+{
+ "slug": "ban-sepeda-valve-pentil",
+ "channel": "excode",
+ "title": "Ban Sepeda Valve Pentil — Katup Satu Arah Bertekanan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Udara ban tak keluar kembali. Pentil Presta sepeda menahan tekanan banmu dengan jarum katup pegas satu arahnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SEBATANG JARUM KECIL — Pegas menahan rapat.",
+   "dateLabel": "Ujung pentil Presta",
+   "brief": "Di ujung pentil Presta yang sempit dan berulir terdapat jarum pegas kecil yang menutup lubang udara ban sepeda dari dalam. Pegas jarum itu selalu mendorong jarumnya menutup rapat setiap kali tidak ada tekanan dari luar yang menekannya. Penu",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · POMPA MENYKAN JARUM TURUN — Udara masuk mengisi.",
+   "dateLabel": "Tekanan dari luar",
+   "brief": "Saat pompa menekan, tekanan udara pompa mendorong jarum pentil itu turun melawan pegasnya membuka lubang udara ban. Udara bertekanan tinggi dari pompa mengalir masuk melalui lubang yang terbuka itu mengisi ban sepeda penggunanya. Pembukaan ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TEKANAN BAN MENUTUP RAPAT — Tak pernah keluar sendiri.",
+   "dateLabel": "Dari dalam menekan",
+   "brief": "Begitu pompa dilepaskan, tekanan udara di dalam ban sepeda yang tinggi mendorong jarum pentil itu menutup kembali rapat. Tekanan dari dalam itulah yang justru menyegel pentil semakin rapat, bukan membukanya keluar melepaskan udara. Penyegel",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TUTUP KECIL SEKADAR PELINDUNG — Bukan penahan tekanan.",
+   "dateLabel": "Di ujung pentil",
+   "brief": "Tutup plastik atau logam kecil di ujung pentil sepeda hanya melindungi jarumnya dari kotoran dan benturan luar saja. Tutup itu sama sekali tidak menahan tekanan udara ban sepeda yang sesungguhnya ditahan jarum pegas internalnya. Pembedaan t",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tekanan ban menyegel pentilnya sendiri.",
+   "dateLabel": "Teknik sepeda",
+   "brief": "Jarum pegas Presta diturunkan tekanan pompa untuk membuka udara masuk, lalu tekanan ban dari dalam menutupnya rapat kembali. Tutup kecil di ujungnya hanya pelindung kotoran dan sama sekali bukan penahan tekanan udara ban sepeda.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pentil kecil penjaga udara rodamu.",
+   "dateLabel": "Roda harian",
+   "brief": "Pentil Presta adalah katup satu arah pegas yang bekerja hanya oleh tekanan dari dua arah berlawanan saja. Udara ban sepeda tetap keras berminggu-minggu berkat segel jarum internalnya yang rapat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jarum pentil Presta",
+   "caption": "Jarum pegas kecil di ujung pentil sepeda yang menutup rapat menahan udara ban dari dalam selalu keluar kembali.",
+   "role": "TUTUP PEGAS",
+   "wikiTitle": "Presta valve",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Presta_valve",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/jarum-pentil-presta",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Udara bertekanan ban",
+   "caption": "Udara terkompresi di dalam ban dalam sepeda yang tekanannya sendiri menutup jarum pentilnya rapat-rapat.",
+   "role": "TEKANAN PENUTUP",
+   "wikiTitle": "Bicycle tire pressure",
+   "sourceUrl": "https://sanliang.en.made-in-china.com/product/TekQNpiunChy/China-Bicycle-Tyre-Valve-VFR-.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00bBIaTzPHYJqc/Bicycle-Tyre-Valve-VFR-.jpg",
+   "pageTitle": "Bicycle Tyre Valve (VFR) - Tube Valve and Tyre Valve",
+   "credit": "sanliang.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/udara-bertekanan-ban",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/udara-bertekanan-ban.jpg",
+   "searchQuery": "Bicycle tire pressure valve"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Roda sepeda harian",
+   "caption": "Tempat pentil Presta menahan udara ban dalam perjalanan bersepeda penggunanya setiap hari.",
+   "role": null,
+   "wikiTitle": "Bicycle wheels",
+   "sourceUrl": "https://cyclingsell.com/products/bicycle-1pair-40-60-80-100-120mm-presta-valve-for-road-tubeless-rim-alloy-or-brass-stem-brass-core-w-cap-tool",
+   "imageUrl": "https://ae01.alicdn.com/kf/H881357de794a49afbdaa6d06e27274b4d.jpg",
+   "pageTitle": "Bicycle 1Pair 40/60/80/100/120mm Presta Valve for Road Tubeless Rim A - cyclings",
+   "credit": "cyclingsell.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/roda-sepeda-harian",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/roda-sepeda-harian.jpg",
+   "searchQuery": "Bicycle wheels valve"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Klep satu arah ban",
+   "caption": "Mekanisme katup searah yang hanya membuka saat udara pompa menekan jarumnya dari luar masuk ke ban.",
+   "role": null,
+   "wikiTitle": "One-way valve",
+   "sourceUrl": "https://bigamart.com/product/variosan-one-way-valve-brass-pn-25-ig-4/",
+   "imageUrl": "https://m.media-amazon.com/images/I/81ffC4uHloL._AC_SL1500_.jpg",
+   "pageTitle": "VARIOSAN One-Way Valve, Brass, PN 25, IG, 3/4\" - BigaMart",
+   "credit": "bigamart.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/klep-satu-arah-ban",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/klep-satu-arah-ban.jpg",
+   "searchQuery": "One-way valve valve"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

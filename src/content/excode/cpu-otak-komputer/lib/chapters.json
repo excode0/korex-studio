@@ -1,0 +1,104 @@
+{
+ "slug": "cpu-otak-komputer",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1971-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Anggap saja CPU sebagai pusat pengambilan keputusan di komputer. Setiap kali kamu membuka aplikasi atau mengetik sesuatu, ada jutaan instruksi yang harus diproses. Dan CPU harus mengerjakannya dengan sangat cepat — miliaran siklus per detik.",
+ "hookHeadline": "Anggap saja CPU sebagai pusat pengambilan keputusan di komputer",
+ "statusNote": "Angka GHz dan jumlah inti bervariasi antar-generasi prosesor; siklus fetch-decode-execute adalah model konseptual standar.",
+ "summary": "CPU menjalankan siklus fetch–decode–execute: mengambil instruksi dari memori, menerjemahkannya, lalu mengeksekusinya di ALU dan register. Kecepatan clock diukur gigahertz (miliaran siklus per detik) dan performa modern ditopang banyak inti (core), pipeline, serta cache berlapis L1/L2/L3 yang menyimpan data terdekat. Intel 4004 pada 1971 umumnya disebut prosesor komersial pertama.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · TIGA LANGKAH SELALU",
+   "dateLabel": "Fetch–decode–execute",
+   "headline": "Siklus abadi.",
+   "art": "evidence",
+   "highlight": [
+    "FETCH",
+    "DECODE",
+    "EXECUTE"
+   ],
+   "lines": [
+    "CPU berputar dalam siklus ambil–terjemahkan–jalankan tanpa henti.",
+    "Program apa pun pada akhirnya adalah deretan instruksi mungil ini.",
+    "Tiga kata itu adalah seluruh hidup seorang prosesor."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · MILIARAN PER DETIK",
+   "dateLabel": "Gigahertz",
+   "headline": "Clock yang berdetak.",
+   "art": "archive",
+   "highlight": [
+    "GHz",
+    "MILYARAN CYCLE"
+   ],
+   "lines": [
+    "Clock CPU diukur dalam gigahertz. Satu GHz berarti satu miliar siklus per detik.",
+    "Prosesor modern berjalan beberapa GHz dengan banyak inti bekerja paralel.",
+    "Kecepatan mengetikmu yang terpapah seketika adalah hasil detak itu."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · CACHE DI LAPIS DALAM",
+   "dateLabel": "L1, L2, L3",
+   "headline": "Meja terdekat prosesor.",
+   "art": "archive",
+   "highlight": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "lines": [
+    "Mengambil data dari RAM itu lambat dibanding kecepatan CPU.",
+    "Cache L1, L2, dan L3 menyimpan data yang baru dipakai sangat dekat dengan inti.",
+    "CPU seperti pekerja yang menyimpan alat favorit di meja, bukan di gudang."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · 1971: PROSESOR LAHIR",
+   "dateLabel": "Intel 4004",
+   "headline": "Komputer dalam satu chip.",
+   "art": "archive",
+   "highlight": [
+    "1971",
+    "4004"
+   ],
+   "lines": [
+    "Pada 1971 Intel memasarkan 4004, prosesor komersial pertama dalam satu keping silikon.",
+    "Ia hanya mampu beberapa ribu operasi per detik — chip kalkulator sebenarnya.",
+    "Dari situlah seluruh industri komputasi pribadi bermula."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Otak yang mendetikkan miliaran keputusan.",
+  "lines": [
+   "Fetch–decode–execute, gigahertz, banyak inti, dan cache berlapis menopang semua yang kamu lakukan di komputer.",
+   "CPU adalah pusat keputusan yang berdetak tanpa pernah kelelahan."
+  ],
+  "art": "archive",
+  "dateLabel": "Arsitektur Komputer",
+  "highlight": [
+   "GHz",
+   "MULTI-CORE"
+  ]
+ },
+ "aftermath": {
+  "headline": "Kecepatan per inti melambat, paralelisme naik.",
+  "lines": [
+   "Perang GHz mereda; pabrikan menambah inti dan akselerator khusus.",
+   "Detak 1971 itu kini adalah orkestra silikon multikore."
+  ],
+  "art": "archive",
+  "dateLabel": "Kemajuan Prosesor",
+  "highlight": [
+   "MULTI-CORE"
+  ]
+ }
+}

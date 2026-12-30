@@ -1,0 +1,79 @@
+{
+ "slug": "websocket-vs-polling",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Server menunggumu bertanya terus. Polling membuat klien bertanya berulang, WebSocket membuka satu jalur dua arah yang te...\"",
+   "expectedFile": "footage/websocket-vs-polling/prolog.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERTANYA TAK HENTI — Sudah ada yang baru?",
+   "description": "Footage bab: Sudah ada yang baru? (Polling klasik). Narasi: Polling bekerja dengan klien mengirim permintaan HTTP berulang pada interval tertentu. Setiap jawaban kosong membuang sumber daya jaringan dan baterai ponsel pe...",
+   "expectedFile": "footage/websocket-vs-polling/bab-1.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SATU SALURAN DUA ARAH — Server bisa menyapa duluan.",
+   "description": "Footage bab: Server bisa menyapa duluan. (WebSocket). Narasi: WebSocket membuka satu koneksi TCP persisten yang kedua ujungnya bisa mengirim kapan pun. Server tidak perlu menunggu ditanya; ia menyapa klien seketika saat ad...",
+   "expectedFile": "footage/websocket-vs-polling/bab-2.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENJAGA JALUR TETAP HIDUP — Biaya persisten.",
+   "description": "Footage bab: Biaya persisten. (Ping dan reconnect). Narasi: Koneksi persisten butuh pesan ping berkala agar tidak diputus diam-diam oleh perantara jaringan. Klien harus menangani putus sambung dan menyambung ulang dengan...",
+   "expectedFile": "footage/websocket-vs-polling/bab-3.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KAPAN MEMILIH MANA — Sederhana vs seketika.",
+   "description": "Footage bab: Sederhana vs seketika. (Keputusan arsitek). Narasi: Polling cukup untuk kabar yang toleran tertunda beberapa detik seperti pembaruan berkala. WebSocket menang untuk chat, harga bergerak, dan notifikasi yang harus...",
+   "expectedFile": "footage/websocket-vs-polling/bab-4.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bertanya terus atau dijaga terhubung.",
+   "description": "Footage penutup jawaban: Polling menawar kesederhanaan dengan biaya pertanyaan kosong. WebSocket menawar keseketikaan dengan biaya koneksi persisten....",
+   "expectedFile": "footage/websocket-vs-polling/vonis.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Keduanya masih hidup berdampingan.",
+   "description": "Footage sesudahnya: Web bukan medan satu pemenang. Kebutuhan data menentukan pola yang dipilih arsitek....",
+   "expectedFile": "footage/websocket-vs-polling/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/websocket-vs-polling/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "slug": "bug-pertama-ngengat",
+ "channel": "excode",
+ "title": "Bug Pertama — Ngengat di Komputer Harvard",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "9 September 1947: ngengat sungguhan terjebak di relai Mark II. Mereka menempelkannya di buku catatan dengan tulisan ‘first actual case of bug being found’. Itu bukan awal istilah bug secara mutlak — tapi foto ngengat inilah yang membuatnya ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Grace Hopper",
+    "title": "archive.org:aetvva-Apply_to_the_Grace_Hopper_Center_2026-27 — Apply to the Grace Hopper Center 2026-27",
+    "sourceUrl": "https://archive.org/download/aetvva-Apply_to_the_Grace_Hopper_Center_2026-27/Apply_to_the_Grace_Hopper_Center_2026-27.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 9 SEPTEMBER 1947 — Serangga sungguhan masuk buku log.",
+   "dateLabel": "Relai No. 70",
+   "brief": "Teknisi memeriksa relai komputer Harvard Mark II yang mogok. Di dalamnya tersangkut ngengat sungguhan sebesar sekitar lima sentimeter. Mereka menempelkannya di halaman log hari itu dengan lakban.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · ‘FIRST ACTUAL CASE’ — Bug yang sebenarnya bug.",
+   "dateLabel": "Tulisan di log",
+   "brief": "Di sebelah ngengat itu tertulis ‘first actual case of bug being found’. Lelucon teknisi itulah yang menjadikan foto ini abadi dalam sejarah komputasi. Halaman log aslinya kini disimpan Smithsonian sampai hari ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KATA BUG LEBIH TUA — Teknik elektro sudah memakainya.",
+   "dateLabel": "Bukan ciptaan 1947",
+   "brief": "Insinyur elektro sudah menyebut kerusakan teknis sebagai bug jauh sebelum komputer elektronik. Ngengat Harvard bukan asal-usul kata itu secara historis. Ia adalah bukti fotonya yang paling terkenal — bukan akta lahir istilahnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HOPPER DAN DEBUGGING — Memperbaiki dengan humor dan catatan rapi.",
+   "dateLabel": "Grace Hopper",
+   "brief": "Grace Hopper termasuk operator awal Mark II yang kemudian menjadi laksamana dan pionir compiler. Kisah ngengat itu sering dikaitkan dengannya dalam budaya populer. Debugging sejak itu adalah ritual menemukan ngengat — harfiah atau metaforis",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bug pertama yang berfoto.",
+   "dateLabel": "Sejarah Komputasi",
+   "brief": "Ngengat sungguhan 1947 itu membuktikan kata bug punya bukti visual paling awal yang ikonik. Istilahnya lebih tua — serangganya yang membuat kita terus mengingatnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Log aslinya dipamerkan.",
+   "dateLabel": "Museum Sejarah",
+   "brief": "Halaman log dengan ngengat kini adalah koleksi museum Smithsonian. Serangga kecil itu mengawasi setiap debug yang dilakukan dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ngengat Harvard 1947",
+   "caption": "Serangga sungguhan yang terjebak di relai dan ditempel di log Mark II.",
+   "role": "9 SEP 1947",
+   "wikiTitle": "Harvard Mark II",
+   "sourceUrl": "https://www.classictrainers.cz/en/aircraft/harvard/",
+   "imageUrl": "https://www.classictrainers.cz/uws_images/letouny/nahledy/Harvard_.jpg",
+   "pageTitle": "Harvard Mk.II Classic Trainers",
+   "credit": "www.classictrainers.cz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ngengat-harvard-1947",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ngengat-harvard-1947.jpg",
+   "searchQuery": "Harvard Mark II harvard"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Grace Hopper",
+   "caption": "Pionir pemrograman yang bekerja pada Mark II dan mempopulerkan anekdot ngengat itu.",
+   "role": "MARK II",
+   "wikiTitle": "Grace Hopper",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Hopper",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg",
+   "pageTitle": "File:Commodore Grace M. Hopper, USN (covered).jpg",
+   "credit": "James S. Davis",
+   "license": "Public domain",
+   "targetPath": "photos/grace-hopper.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Commodore_Grace_M._Hopper,_USN_(covered).jpg?width=1400",
+   "existingFile": "photos/grace-hopper.jpg",
+   "sizeBytes": 903667
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Harvard Computation Laboratory",
+   "caption": "Tempat komputer Mark II bekerja saat ngengat legendaris ditemukan.",
+   "role": null,
+   "wikiTitle": "Harvard Mark II",
+   "sourceUrl": "https://vintageaviationnews.com/warbird-articles/flying-north-american-harvard-mk-ii.html",
+   "imageUrl": "https://vintageaviationnews.com/wp-content/uploads/taxiing_in_on_bravo_2.jpg",
+   "pageTitle": "Flying The North American Harvard Mk II",
+   "credit": "vintageaviationnews.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/harvard-computation-laboratory",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/harvard-computation-laboratory.jpg",
+   "searchQuery": "Harvard Mark II harvard"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Foto log ngengat asli",
+   "caption": "Halaman buku catatan September 1947 dengan serangga tertempel di Smithsonian.",
+   "role": null,
+   "wikiTitle": "Harvard Mark II",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Harvard_Computation_Laboratory",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Harvard_University_coat_of_arms.svg/1280px-Harvard_University_coat_of_arms.svg.png",
+   "pageTitle": "Harvard University - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/foto-log-ngengat-asli",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/foto-log-ngengat-asli.png",
+   "searchQuery": "Harvard Mark II harvard"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

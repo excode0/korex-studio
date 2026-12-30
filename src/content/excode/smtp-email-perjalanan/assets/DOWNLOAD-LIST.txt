@@ -1,0 +1,59 @@
+DOWNLOAD LIST — smtp-email-perjalanan (channel excode)
+Judul: SMTP — Suratmu Melompat dari Server ke Server
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Simple Mail Transfer Protocol, MX record, SMTP
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Saat kamu menekan ‘kirim’, emailmu tidak terbang langsung ke kota tujuan. Ia diserahkan ke server suratmu, yang bertanya DNS menemukan serve
+     Isi narasi:  SMTP — Suratmu Melompat dari Server ke Server
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Berhenti di tiap kota.
+     Isi narasi:  Emailmu pertama-tama diserahkan ke server surat penyedia layananmu, bukan ke penerima. Server itu lalu meneruskannya ke server penerima tujuan. Setiap lompatan 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Peta server surat domain.
+     Isi narasi:  Server pengirim bertanya DNS: server surat apa yang resmi untuk domain tujuan? Jawabannya adalah catatan MX yang menunjuk hostname server penerima. Tanpa catata
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: SMTP hanya mengantar.
+     Isi narasi:  Setelah tiba, pesan disimpan di mailbox server penerima. Klien emailmu mengambilnya lewat IMAP atau POP3 — protokol berbeda dari pengiriman. SMTP adalah truk po
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Bahasa surat yang awet.
+     Isi narasi:  SMTP distandardisasi pada 1982 (RFC 821) dan disempurnakan menjadi RFC 5321 yang berlaku kini. Perintah teks sederhananya seperti HELO dan MAIL FROM masih sama 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Email adalah surat berantai yang sopan.
+     Isi narasi:  Server meneruskan pesanmu dari lompatan ke lompatan setelah menanyakan DNS. SMTP yang berumur 1982 itu masih mengantar suratmu hari ini.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Submission kini terpisah rapi.
+     Isi narasi:  Port 587 khusus untuk klien yang mengirim dengan autentikasi dan enkripsi. Truk posnya kini memakai gerbang terpisah untuk warga.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

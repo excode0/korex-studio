@@ -1,0 +1,223 @@
+{
+ "slug": "penguat-sinyal-wifi-repeater",
+ "channel": "excode",
+ "title": "Penguat Sinyal WiFi Repeater — Jembatan Sinyal Rumahmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Zona mati sinyalmu dijangkau ulang. Repeater WiFi memancarkan ulang sinyal router utamanya ke sudut mati rumahmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SUDUT RUMAH MATI SINYAL — Perangkat terputus total.",
+   "dateLabel": "Zona tanpa WiFi router",
+   "brief": "Di sudut-sudut jauh dan lantai lain rumah penggunanya, sinyal WiFi router utama yang diletakkan di ruang tengah sering hilang total sama sekali. Perangkat-perangkat di zona mati sinyal itu terputus dari internet rumah mereka meski router ut",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · REPEATER MENERIMA SEBAGAI KLIEN — Sinyal lemah diterima.",
+   "dateLabel": "Terhubung ke router utama",
+   "brief": "Repeater WiFi pertama-tama terhubung sebagai klien nirkabel menerima sinyal WiFi router utama rumah penggunanya dari posisinya yang strategis di tengah rumah itu. Penerimaan repeater itulah babak pertama seluruh rantai perluasan sinyal WiFi",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MEMANCAR ULANG DAYA SENDIRI — Zona mati terjangkau kini.",
+   "dateLabel": "Titik akses lanjutan jadi",
+   "brief": "Secara serentak repeater WiFi itu kemudian memancarkan ulang sinyal yang diterimanya dengan dayanya sendiri sebagai titik akses lanjutan berkode nama yang sama rumah penggunanya. Perangkat-perangkat di zona mati sinyal yang sebelumnya terpu",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SALAH TEMPAT PERLUASAN GAGAL — Hanya memperkuat kelemahannya.",
+   "dateLabel": "Terlalu jauh dari router",
+   "brief": "Repeater WiFi yang ditempatkan terlalu jauh dari router utama rumah penggunanya hanya memperkuat sinyal lemah yang diterimanya sendiri tanpa manfaat nyata. Penempatan yang salah itulah kesalahan paling umum pengguna repeater WiFi rumah tang",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jembatan sinyal ke zona mati rumahmu.",
+   "dateLabel": "Jaringan rumah",
+   "brief": "Repeater WiFi menerima sinyal router utama rumah penggunanya sebagai klien nirkabelnya dari posisi tengah strategis lalu secara serentak memancarkan ulangnya dengan dayanya sendiri sebagai titik akses lanjutan ke zona-zona mati sinyal di su",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Titik tengah penentu jangkauan rumahmu.",
+   "dateLabel": "Rumah bertingkat",
+   "brief": "Repeater WiFi yang baik ditempatkan persis di tengah antara router utama dan zona mati sinyal rumah penggunanya untuk penerimaan kuat dan pancaran ulang bermanfaat. Sudut-sudut rumah yang semula mati sinyal kini terhubung internet kembali b",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Repeater WiFi jembatan sinyal",
+   "caption": "Perangkat penguat nirkabel yang menerima sinyal router utama memancarkannya ulang dengan dayanya sendiri ke zona mati rumah penggunanya.",
+   "role": "PANCAR ULANG",
+   "wikiTitle": "WiFi repeater",
+   "sourceUrl": "https://aliexpress.ru/popular/ac--wifi--repeater-price",
+   "imageUrl": "https://st.aestatic.net/items-img-5/R/4/J/L/Ad04f91927df24c68965acd0f1ac67155v.jpeg_480x480.jpg",
+   "pageTitle": "Ac-wifi-repeater price - ÐºÑÐ¿Ð¸ÑÑ Ð½ÐµÐ´Ð¾ÑÐ¾Ð³Ð¾ AliExpress",
+   "credit": "aliexpress.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/repeater-wifi-jembatan-sinyal",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/repeater-wifi-jembatan-sinyal.jpg",
+   "searchQuery": "WiFi repeater wifi"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Zona mati sinyal rumah",
+   "caption": "Sudut-sudut rumah yang sinyal WiFi router utamanya tidak terjangkau atau sangat lemah bagi perangkat penggunanya di sana.",
+   "role": "Dead zone",
+   "wikiTitle": "WiFi dead zone",
+   "sourceUrl": "https://www.teknogadyet.com/2018/07/how-to-eliminate-wifi-dead-zones-at-home.html",
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjV9Y0IfGaNHlMHDIVy4IaLU7mUu_dXPNtCkX7LIARYzyjVWWIVkwbfjRx4VPZSt-em0c3xXWMkaF7KlzJxluy2PQiv69OZUxd3pU7tnc2YkEYfnUdFrRIAl-_X9tLiPv9V4n5sBK47BXiu/s1600/wifi-dead-zone-pldt-home.jpg",
+   "pageTitle": "WiFi Dead Zones at Home and What You Can Do About Them",
+   "credit": "www.teknogadyet.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/zona-mati-sinyal-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/zona-mati-sinyal-rumah.jpg",
+   "searchQuery": "WiFi dead zone wifi"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Rumah bertingkat pengguna WiFi",
+   "caption": "Rumah-rumah tempat repeater WiFi-nya menjembatani sinyal router utama ke lantai dan sudut jauh yang mati sinyalnya.",
+   "role": null,
+   "wikiTitle": "Multi-storey homes",
+   "sourceUrl": "https://ru.pinterest.com/pin/multiresidential-apartments-australia--739153357595527518/",
+   "imageUrl": "https://i.pinimg.com/originals/79/8c/a5/798ca56515262fdf33c82fc41c60d184.jpg",
+   "pageTitle": "Modern Apartment Building at Dusk Multi storey residential building design, Multi residential apartments plans, Luxury midrise a",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rumah-bertingkat-pengguna-wifi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rumah-bertingkat-pengguna-wifi.jpg",
+   "searchQuery": "Multi-storey homes wifi"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Titik tengah penempatan repeater",
+   "caption": "Posisi optimal repeater di antara router dan zona mati yang sinyalnya masih kuat diterima dan dipancarkan ulangnya.",
+   "role": null,
+   "wikiTitle": "Repeater placement",
+   "sourceUrl": "https://www.youtube.com/watch?v=vrnMCdmWlwg",
+   "imageUrl": "https://i.ytimg.com/vi/vrnMCdmWlwg/maxresdefault.jpg",
+   "pageTitle": "D-Link Router Setup As Wireless Repeater/Wireless Range Extender (Using WiFi/Without Ethernet Cable) - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/titik-tengah-penempatan-repeater",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/titik-tengah-penempatan-repeater.jpg",
+   "searchQuery": "Repeater placement wifi"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

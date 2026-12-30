@@ -1,0 +1,223 @@
+{
+ "slug": "pompa-air-sentrifugal",
+ "channel": "excode",
+ "title": "Pompa Air Sentrifugal — Impeler yang Melempar Air",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Impeler melempar air keluar. Pompa sentrifugal mengubah putaran impelernya menjadi tekanan aliran air bertenaga ke rumahmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AIR MASUK KE TENGAH IMPELER — Tarik masuk gaya putar.",
+   "dateLabel": "Hisap tengah poros",
+   "brief": "Impeler pompa sentrifugal menarik air masuk melalui lubang tengahnya yang tepat berada pada poros motor penggeraknya. Baling-baling melengkung impeler yang berputar cepat itu menangkap air yang masuk dan mempercepat gerakannya radial keluar",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LEMPAR RADIAL KE VOLUTE — Rumah siput mengalirkan.",
+   "dateLabel": "Kecepatan jadi tekanan",
+   "brief": "Baling-baling impeler melempar air keluar secara radial dengan kecepatan tinggi ke ruang volute siput di sekelilingnya. Rumah volute yang membesar spiral itu mengubah energi kinetik lemparan air menjadi tekanan aliran yang dapat diteruskan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · NAIK KE TANGKI DAN KERAN — Rumah jauh terlayani.",
+   "dateLabel": "Aliran bertekanan tinggi",
+   "brief": "Air bertekanan hasil impeler itu didorong melalui pipa keluar menuju tangki penampungan atas dan keran-keran di rumah penggunanya. Tangki atas kemudian mengalirkan airnya ke seluruh rumah secara gravitasi sepanjang hari setelah pompa dimati",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA HISAP KERING BERISIKO — Segel rusak bila kering.",
+   "dateLabel": "Priming awal wajib",
+   "brief": "Pompa sentrifugal harus terisi air pada awalnya agar impelernya dapat melempar cairan tanpa merusak segel porosnya yang rentan. Berjalan kering tanpa air membuat segel mekanisnya panas berlebihan dan rusak dalam waktu yang sangat singkat se",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Putaran impeler menjadi tekanan air rumahmu.",
+   "dateLabel": "Teknik pompa",
+   "brief": "Pompa sentrifugal menarik air ke tengah impelernya lalu melemparkannya radial ke volute yang mengubah kecepatan lemparan menjadi tekanan aliran ke tangki dan keran rumah penggunanya. Priming air awalnya mencegah segel poros rusak akibat ber",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Roda bersudut yang melempar air naik.",
+   "dateLabel": "Sumur tandon rumah",
+   "brief": "Impeler pompa adalah roda lempar yang mengubah putaran motornya menjadi tekanan air bertenaga di rumahmu. Setiap keran lantai atas yang mengalir berutang pada lemparan radial impelernya yang berputar cepat itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Impeler pompa sentrifugal",
+   "caption": "Roda bersudut berputar pompa yang melempar air keluar radial mengubah putarannya menjadi tekanan aliran rumahnya.",
+   "role": "LEMPAR RADIAL",
+   "wikiTitle": "Centrifugal pump impeller",
+   "sourceUrl": "https://www.cdrpompe.com/en/centrifugal-pump-impeller/",
+   "imageUrl": "https://www.cdrpompe.com/wp-content/uploads/2024/11/girante-uts-scaled.jpg",
+   "pageTitle": "Centrifugal Pump Impeller: Types and Characteristics",
+   "credit": "www.cdrpompe.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/impeler-pompa-sentrifugal",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/impeler-pompa-sentrifugal.jpg",
+   "searchQuery": "Centrifugal pump impeller centrifugal"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rumah volute pompa",
+   "caption": "Ruang siput logam sekeliling impeler yang mengubah kecepatan lemparan air menjadi tekanan alirannya ke saluran keluar.",
+   "role": "UBAH TEKANAN",
+   "wikiTitle": "Volute casing",
+   "sourceUrl": "https://dghydroblue.en.made-in-china.com/product/ZpVrXcsOpuhd/China-Martensitic-Cast-Steel-Alloy-Steel-Centrifugal-Pump-Volute-Casing.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00UjRvNAKrAQoP/Martensitic-Cast-Steel-Alloy-Steel-Centrifugal-Pump-Volute-Casing.webp",
+   "pageTitle": "Martensitic Cast Steel Alloy Steel Centrifugal Pump Volute Casing - Centrifugal Pump Volute Casing and Pump Volute Casing",
+   "credit": "dghydroblue.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rumah-volute-pompa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rumah-volute-pompa.webp",
+   "searchQuery": "Volute casing centrifugal"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sumur dan tandon rumah",
+   "caption": "Sumber air yang pompanya sentrifugal naikkan ke tangki atas dan keran rumah penggunanya setiap hari.",
+   "role": null,
+   "wikiTitle": "Home water tanks",
+   "sourceUrl": "https://www.electricmotorwaterpump.com/quality-8661461-centrifugal-domestic-water-pumps-dtm-18-big-capacity-flow-up-to-500-l-min",
+   "imageUrl": "https://www.electricmotorwaterpump.com/photo/ps13518792-centrifugal_domestic_water_pumps_dtm_18_big_capacity_flow_up_to_500_l_min.jpg",
+   "pageTitle": "Centrifugal Domestic Water Pumps DTM-18 Big Capacity Flow Up To 500 L/min",
+   "credit": "www.electricmotorwaterpump.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sumur-dan-tandon-rumah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sumur-dan-tandon-rumah.jpg",
+   "searchQuery": "Home water tanks centrifugal"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Prinsip sentrifugal pompa",
+   "caption": "Hukum kecepatan radial impeler yang mengubah energi putar motor menjadi tekanan aliran air keluarnya.",
+   "role": null,
+   "wikiTitle": "Centrifugal principle",
+   "sourceUrl": "https://www.mechstudies.com/centrifugal-compressors-basics-parts-working-applications/",
+   "imageUrl": "https://www.mechstudies.com/wp-content/uploads/2021/10/centrifugal-compressors-working-principle.jpg",
+   "pageTitle": "Centrifugal Compressors: Parts, Working, Applications, Pros & Cons - www.mechstudies.com",
+   "credit": "www.mechstudies.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/prinsip-sentrifugal-pompa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/prinsip-sentrifugal-pompa.jpg",
+   "searchQuery": "Centrifugal principle centrifugal"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

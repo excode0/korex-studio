@@ -1,0 +1,220 @@
+{
+ "slug": "cara-kerja-spam-filter",
+ "channel": "excode",
+ "title": "Cara Kerja Spam Filter — Bayes di Kotak Masukmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Probabilitas kata memilah sampahmu. Filter spam membaca setiap kata di email dan menimbangnya — kata yang terlalu sering muncul di spam menurunkan nilainya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KATA PUNYA BOBOT — Mayat kata di korpus.",
+   "dateLabel": "Naive Bayes",
+   "brief": "Setiap kata dalam emailmu diberi bobot dari seberapa sering ia muncul di spam dibanding pesan sah. Kata hadiah besar kini dan klik di sini menaikkan skor spam pesan itu. Satu kata saja tidak menghukum — akumulasi bobotlah yang memutuskan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · ASAL PENGIRIM DIPERIKSA — Sidik asal resmi.",
+   "dateLabel": "SPF DKIM DMARC",
+   "brief": "Filter juga memeriksa apakah pengirim benar berhak mengirim atas nama domainnya. Catatan SPF, tanda DKIM, dan kebijakan DMARC di DNS menjadi bukti asal. Email dengan asal mencurigakan turun nilainya bahkan sebelum isinya dibaca.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TAUTAN DAN LAMPIRAN — Bentuk pesan ikut dinilai.",
+   "dateLabel": "Pola berbahaya",
+   "brief": "URL yang baru dibuat dan lampiran yang tak biasa menaikkan skor risiko. Struktur pesan dan perilaku pengirim massal ikut masuk hitungan. Filter membaca surat itu sebagai sidik jari utuh, bukan hanya isinya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MODEL BELAJAR DARI LABELMU — Korpus yang bernapas.",
+   "dateLabel": "Ham dan spam tertandai",
+   "brief": "Setiap penandaanmu sebagai spam atau bukan spam memberi label latih baru. Model penyedia memperbarui bobotnya dari jutaan label semacam itu setiap hari. Kotak masukmu adalah kelas latih yang tidak pernah libur.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Spam adalah skor, bukan vonis satu kata.",
+   "dateLabel": "Keamanan Email",
+   "brief": "Bayes menimbang kata, autentikasi memeriksa asal, pola menilai bentuk pesannya. Model yang belajar dari label pengguna itulah penjaga kotak masuk modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Autentikasi jadi syarat tak terlihat.",
+   "dateLabel": "Email Modern",
+   "brief": "Domain tanpa pengaturan autentikasi makin mudah tersisih ke spam. Label yang kamu berikan hari ini melatih filter esok hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Klasifier Bayes",
+   "caption": "Model statistik yang menimbang kata berdasarkan frekuensi spam vs ham.",
+   "role": "PROBABILITAS",
+   "wikiTitle": "Naive Bayes spam filtering",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=B1y1g4S9RQg",
+   "imageUrl": "https://i.ytimg.com/vi/B1y1g4S9RQg/maxresdefault.jpg",
+   "pageTitle": "Spam Classifier using Naive Bayes !! NLP Project !! Natural Language Processing Project - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/klasifier-bayes",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/klasifier-bayes.jpg",
+   "searchQuery": "Naive Bayes spam filtering spam"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Autentikasi SPF/DKIM/DMARC",
+   "caption": "Pemeriksaan asal pengiriman sah di DNS dan tanda kriptografis email.",
+   "role": "ORIGIN RESMI",
+   "wikiTitle": "Email authentication",
+   "sourceUrl": "https://oddstyle.ru/wordpress-2/stati-wordpress/email-autentifikaciya-ne-pozvolte-vashim-pismam-popast-v-spam.html?",
+   "imageUrl": "https://oddstyle.ru/wp-content/uploads/2017/05/send-verification-email.png",
+   "pageTitle": "Email-Ð°ÑÑÐµÐ½ÑÐ¸ÑÐ¸ÐºÐ°ÑÐ¸Ñ - Ð½Ðµ Ð¿Ð¾Ð·Ð²Ð¾Ð»ÑÑÐµ Ð²Ð°ÑÐ¸Ð¼ Ð¿Ð¸ÑÑÐ¼Ð°Ð¼ Ð¿Ð¾Ð¿Ð°ÑÑÑ Ð² ÑÐ¿Ð°Ð¼ OddStyle.ru: Ð½ÐµÐ·Ð°Ð²Ð¸ÑÐ¸Ð¼ÑÐ¹ Ð¶ÑÑÐ½Ð°Ð», Ð¿Ð¾ÑÐ²ÑÑÐµÐ½Ð½ÑÐ¹ Ð²ÑÐµÐ»ÐµÐ½Ð½Ð¾Ð¹ WordPres",
+   "credit": "oddstyle.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/autentikasi-spf-dkim-dmarc",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/autentikasi-spf-dkim-dmarc.png",
+   "searchQuery": "Email authentication spam"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Server email penyedia",
+   "caption": "Gerbang tempat setiap pesan dinilai sebelum masuk kotak masukmu.",
+   "role": null,
+   "wikiTitle": "Email",
+   "sourceUrl": "https://www.britannica.com/topic/spam",
+   "imageUrl": "https://cdn.britannica.com/12/280012-050-6C32D1AB/A-hand-icon-hovering-over-the-word-SPAM-on-a-computer-screen.jpg",
+   "pageTitle": "Spam Unsolicited Email, Phishing, Scams, & Malware Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-email-penyedia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-email-penyedia.jpg",
+   "searchQuery": "Email spam"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Skor probabilitas kata",
+   "caption": "Penimbangan frekuensi kata pada korpus spam dan ham dalam klasifikasi Bayes.",
+   "role": null,
+   "wikiTitle": "Spam filtering",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Spam_filtering",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/skor-probabilitas-kata",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

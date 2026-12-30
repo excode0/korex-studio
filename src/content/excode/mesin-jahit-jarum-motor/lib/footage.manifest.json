@@ -1,0 +1,79 @@
+{
+ "slug": "mesin-jahit-jarum-motor",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jarum menari bolak-balik. Mesin jahit memutar rodanya menggerakkan jarum menusuk kain beratus-ratus kali semenitnya....\"",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/prolog.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RODA TANGAN BERPUTAR — Engkol mengubah gerak.",
+   "description": "Footage bab: Engkol mengubah gerak. (Motor penggerak mesin). Narasi: Motor listrik mesin jahit memutar roda tangan besar di sisi kanan mesin dengan kecepatan yang diatur pedal kakinya. Roda tangan yang berputar itu menggerakkan p...",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/bab-1.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JARUM NAIK TURUN CEPAT — Tusukan beratus kali.",
+   "description": "Footage bab: Tusukan beratus kali. (Engkol jarum bekerja). Narasi: Mekanisme engkol mengubah putaran roda tangan yang melingkar itu menjadi gerakan jarum yang naik turun vertikal sangat cepat. Setiap satu putaran roda tangan me...",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/bab-2.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KAIT MENGUNCI SETIAP TUSUKAN — Loop benang tertangkap.",
+   "description": "Footage bab: Loop benang tertangkap. (Sekoci di bawah jarum). Narasi: Saat jarum naik setelah menusuk kain, loop benang atasnya membuka sesaat di bawah permukaan bahan yang dijahit penggunanya. Kait berputar pada sekoci di bawah j...",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/bab-3.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KAIN BERGERAK SENDIRI — Jahitan maju otomatis.",
+   "description": "Footage bab: Jahitan maju otomatis. (Pengumpan gigi mesin). Narasi: Gigi pengumpan di bawah jarum bergerak maju mundur menggeser kain selangkah setiap jarum menyelesaikan satu tusukannya. Pengguna cukup memandu kain mengikuti ga...",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/bab-4.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Putaran menjadi tusukan menjadi jahitan.",
+   "description": "Footage penutup jawaban: Roda tangan motor menggerakkan engkol jarum yang menusuk kain beratus-ratus kali semenit dan kait sekoci mengunci setiap loop benangnya. Gig...",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/vonis.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jarum menari lebih cepat dari tangan manusia.",
+   "description": "Footage sesudahnya: Mesin jahit adalah roda tangan, engkol, dan kait kecil yang bekerja serempak membentuk pakaian dari kain datar penggunanya. Seribu tusukan s...",
+   "expectedFile": "footage/mesin-jahit-jarum-motor/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/mesin-jahit-jarum-motor/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "slug": "cdn-konten-dekat",
+ "channel": "excode",
+ "title": "CDN — Konten yang Tinggal di Sebelah Rumahmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Saat kamu membuka video dari server di benua lain, datanya mungkin tidak pernah menyeberang samudra. CDN menyalin konten populer ke server tepi di kota terdekatmu, lalu menyajikannya dari sana. Akamai yang didirikan 1998 adalah pelopor jari",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Akamai",
+    "title": "archive.org:my-movieuw-94 — Alexandria McDonough YTV Commercial Cut Clips Akamai 5 Seconds DS September, 24, 2025",
+    "sourceUrl": "https://archive.org/download/my-movieuw-94/My%20Movieuw94.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SALINAN TINGGAL DI SEBELAH — Tidak perlu menyeberang samudra.",
+   "dateLabel": "Edge terdekat",
+   "brief": "Konten populer disalin CDN ke server-server tepi di banyak kota. Browser-mu diarahkan ke salinan terdekat secara geografis. Video yang kamu tonton mungkin lahir dari gedung beberapa kilometer jauhnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Akamai",
+    "title": "archive.org:mcciaz-Business_Beat_-_Akamai_Quilts_Season_1_Episode_37 — Business Beat: Akamai Quilts (Season 1, Episode 37)",
+    "sourceUrl": "https://archive.org/download/mcciaz-Business_Beat_-_Akamai_Quilts_Season_1_Episode_37/Business_Beat_-_Akamai_Quilts_Season_1_Episode_37.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 1998 AKAMAI DIMULAI — Ide salinan terdistribusi.",
+   "dateLabel": "CDN komersial pertama",
+   "brief": "Akamai didirikan pada 1998 untuk memecahkan masalah konten web yang lambat dari satu server. Jaringannya menyalin konten ke puluhan ribu server di seluruh dunia sejak awal. CDN menjadi tulang punggung halaman web dan streaming modern.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ORIGIN JARANG DISENTUH — Server asal bernapas.",
+   "dateLabel": "Cache tepi melayani",
+   "brief": "Sebagian besar permintaan berhenti dan dijawab cache tepi. Server asal hanya mengisi ulang cache yang kedaluwarsa atau konten baru. Lonjakan trafik viral diserap tepi, bukan melumpuhkan asal.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LATENSI ADALAH JARINGAN — Geografi adalah performa.",
+   "dateLabel": "Kecepatan cahaya terbatas",
+   "brief": "Sinyal tidak bisa lebih cepat dari cahaya dalam serat. Satu-satunya cara mengurangi latensi adalah mendekatkan kontennya. CDN adalah jawaban fisik atas batas kecepatan cahaya itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Konten yang tinggal di sebelah rumahmu.",
+   "dateLabel": "Infrastruktur Web",
+   "brief": "CDN menyalin konten ke ratusan kota dan menyajikannya dari tepi terdekatmu. Origin jarang disentuh — tepi yang bekerja untuk dunia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Komputasi ikut ke tepi.",
+   "dateLabel": "Edge Computing",
+   "brief": "Fungsi serverless kini berjalan di tepi CDN juga. Salinan di sebelah rumah itu kini ikut menghitung.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Server tepi (edge)",
+   "caption": "Salinan konten di kota terdekat pengguna yang disajikan cepat.",
+   "role": "RATUSAN KOTA",
+   "wikiTitle": "Content delivery network",
+   "sourceUrl": "https://directiveconsulting.com/resources/glossary/content-deliver-network-cdn/",
+   "imageUrl": "https://directiveconsulting.com/wp-content/uploads/2022/02/CDN.png",
+   "pageTitle": "What is a Content Delivery Network (CDN)? - Directive",
+   "credit": "directiveconsulting.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/server-tepi-edge",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/server-tepi-edge.png",
+   "searchQuery": "Content delivery network network"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Akamai 1998",
+   "caption": "Perusahaan CDN komersial pionir yang didirikan pada 1998.",
+   "role": "1998",
+   "wikiTitle": "Akamai",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Akamai",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Akamai%27s_headquarters_in_Cambridge,_Massachusetts.jpg",
+   "pageTitle": "File:Akamai's headquarters in Cambridge, Massachusetts.jpg",
+   "credit": "Billykamenides, on behalf of Akamai Technologies",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/akamai-1998.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Akamai's_headquarters_in_Cambridge,_Massachusetts.jpg?width=1400",
+   "existingFile": "photos/akamai-1998.jpg",
+   "sizeBytes": 1771162
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ratusan kota dunia",
+   "caption": "Lokasi point-of-presence CDN yang melayani konten paling dekat.",
+   "role": null,
+   "wikiTitle": "Content delivery network",
+   "sourceUrl": "https://skillbox.ru/media/code/chto-takoe-cdn/",
+   "imageUrl": "https://skillbox.ru/upload/setka_images/16324601112025_6896a8696b8038f4fc8989ab005e4fccc3b90047.jpg",
+   "pageTitle": "CDN: ÑÑÐ¾ ÑÑÐ¾, Ð·Ð°ÑÐµÐ¼ Ð¾Ð½Ð° Ð½ÑÐ¶Ð½Ð°, ÐºÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ content delivery network / Skillbox Media",
+   "credit": "skillbox.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ratusan-kota-dunia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ratusan-kota-dunia.jpg",
+   "searchQuery": "Content delivery network network"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pengarahan anycast",
+   "caption": "Mekanisme routing yang mengirim permintaan pengguna ke tepi terdekat secara otomatis.",
+   "role": null,
+   "wikiTitle": "Content delivery network",
+   "sourceUrl": "https://www.hostwinds.com/blog/what-is-a-content-delivery-network-cdn",
+   "imageUrl": "https://hw-images.hostwinds.com/strapi-images/how_cdn_works_detailed_485e7b5625.webp",
+   "pageTitle": "What is a Content Delivery Network (CDN)? How Does it Work? Hostwinds",
+   "credit": "www.hostwinds.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengarahan-anycast",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengarahan-anycast.webp",
+   "searchQuery": "Content delivery network network"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

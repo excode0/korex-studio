@@ -1,0 +1,243 @@
+{
+ "slug": "cara-kerja-antivirus-modern",
+ "title": "Cara Kerja Antivirus — Mencari Koloni di Antara Jutaan File",
+ "subtitle": "Signature, heuristik, dan perilaku: tiga mata yang mengawasi sistemmu",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "Keamanan Endpoint",
+ "eraStart": "2000-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 2000",
+ "status": "historis",
+ "statusNote": "Lapisan signature-heuristik-perilaku adalah arsitektur umum produk antivirus modern; efektivitasnya bervariasi antarproduk dan jenis ancaman.",
+ "contentWarning": "Konten edukasi keamanan defensif. Antivirus dijelaskan sebagai sistem deteksi, bukan panduan menghindari deteksinya.",
+ "hook": "Jutaan file diperiksa diam-diam. Antivirus modern tidak hanya mencocokkan sidik malware lama — ia membaca perilaku program asing secara real-time.",
+ "summary": "Antivirus modern bekerja berlapis: pencocokan signature terhadap basis data malware yang dikenal, analisis heuristik/statis terhadap struktur file yang mencurigakan, dan pemantauan perilaku runtime yang menandai tindakan berbahaya seperti enkripsi massal atau injeksi proses. Kombinasi cloud-assisted dan pembelajaran mesin pada produk terkini memperluas deteksi terhadap varian baru, dengan biaya berupa kebutuhan pembaruan basis data yang terus-menerus.",
+ "cast": [
+  {
+   "label": "Mesin signature",
+   "caption": "Basis data sidik malware yang dikenal untuk pencocokan file.",
+   "role": "SIDIK DIKENAL",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Antivirus_software",
+   "wikiTitle": "Antivirus software",
+   "imageUrl": "/assets/photos/cara-kerja-antivirus-modern/mesin-signature.jpg",
+   "credit": "www.freebiesdip.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Monitor perilaku",
+   "caption": "Pengawas runtime yang menandai tindakan berbahaya program asing.",
+   "role": "REAL-TIME",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Antivirus_software",
+   "wikiTitle": "Antivirus software",
+   "imageUrl": "/assets/photos/cara-kerja-antivirus-modern/monitor-perilaku.jpg",
+   "pageTitle": "File:ClamTk 6.18.1 screenshot.webp",
+   "credit": "www.vpnfaqs.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Sistem endpoint pengguna",
+   "caption": "Komputer dan ponsel tempat antivirus mengawasi setiap file.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Endpoint_security",
+   "wikiTitle": "Endpoint security",
+   "imageUrl": "/assets/photos/cara-kerja-antivirus-modern/sistem-endpoint-pengguna.png",
+   "credit": "www.goaudio.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Basis data signature",
+   "caption": "Katalog sidik digital malware yang diperbarui terus-menerus oleh vendor.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Antivirus_software",
+   "wikiTitle": "Antivirus software",
+   "imageUrl": "/assets/photos/cara-kerja-antivirus-modern/basis-data-signature.webp",
+   "pageTitle": "File:ClamTk 6.18.1 screenshot.webp",
+   "credit": "Software: Cisco Talos and dave_m Screenshot: VulcanSphere",
+   "license": "Artistic 1.0"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · SIDIK YANG DIKENAL",
+   "day": 0,
+   "dateLabel": "Signature matching",
+   "headline": "Katalog penjahat lama.",
+   "lines": [
+    "Lapisan pertama antivirus mencocokkan sidik digital file dengan basis data malware yang dikenal.",
+    "File yang sidiknya cocok langsung ditandai dan dikarantina.",
+    "Cara ini cepat dan akurat untuk ancaman yang sudah terpetakan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SIGNATURE",
+    "KARANTINA"
+   ]
+  },
+  {
+   "chapter": "BAB · MENILAI BENTUK FILE",
+   "day": 30,
+   "dateLabel": "Analisis heuristik",
+   "headline": "Dugaan dari struktur.",
+   "lines": [
+    "File asing diurai strukturnya untuk mencari ciri yang lazim pada malware baru.",
+    "Skor kecurigaan menentukan pemeriksaan lanjutan atau isolasinya.",
+    "Heuristik menangkap kerabat yang belum punya nama di katalog."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HEURISTIK",
+    "SKOR CURIGA"
+   ]
+  },
+  {
+   "chapter": "BAB · MENGINTAI PERILAKU",
+   "day": 60,
+   "dateLabel": "Pemantauan runtime",
+   "headline": "Aksi lebih penting dari nama.",
+   "lines": [
+    "Lapisan perilaku mengawasi apa yang benar-benar dilakukan program saat berjalan.",
+    "Enkripsi massal file atau injeksi ke proses lain memicu blokir seketika.",
+    "Ancaman yang lolos sidik pun tertahan oleh perilakunya sendiri."
+   ],
+   "art": "street",
+   "highlight": [
+    "PERILAKU",
+    "BLOKIR"
+   ]
+  },
+  {
+   "chapter": "BAB · AWAN MENJAGA BARU",
+   "day": 90,
+   "dateLabel": "Pembelajaran mesin",
+   "headline": "Katalog yang bernapas.",
+   "lines": [
+    "Produk modern mengunggah metadata file mencurigakan ke analisis cloud vendor.",
+    "Model pembelajaran mesin memperbarui deteksi untuk jutaan pengguna sekaligus.",
+    "Basis data antivirus kini adalah organisme yang bernapas tiap jam."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CLOUD",
+    "TERBARU"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Tiga mata mengawasi setiap file.",
+  "lines": [
+   "Signature mengenal yang lama, heuristik menilai yang asing, perilaku menghentikan yang berbahaya.",
+   "Antivirus modern adalah sistem imun yang diperbarui setiap jam."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan Siber",
+  "highlight": [
+   "3 LAPIS",
+   "REAL-TIME"
+  ]
+ },
+ "aftermath": {
+  "headline": "Deteksi jadi perlombaan adaptasi.",
+  "lines": [
+   "Setiap varian baru memaksa basis data dan model diperbarui lebih cepat.",
+   "Batas antara file asing dan sah kini digambar oleh perilaku."
+  ],
+  "art": "archive",
+  "dateLabel": "Endpoint Security",
+  "highlight": [
+   "TERBARU"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Antivirus software",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Antivirus_software",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "Endpoint security — CISA",
+   "publisher": "CISA (AS)",
+   "url": "https://www.cisa.gov/",
+   "kind": "resmi"
+  },
+  {
+   "label": "Antivirus — Britannica",
+   "publisher": "Britannica",
+   "url": "https://www.britannica.com/",
+   "kind": "ensiklopedia"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · SIDIK YANG DIKENAL",
+   "day": 0,
+   "dateLabel": "Signature matching",
+   "headline": "Katalog penjahat lama.",
+   "lines": [
+    "Lapisan pertama antivirus mencocokkan sidik digital file dengan basis data malware yang dikenal.",
+    "File yang sidiknya cocok langsung ditandai dan dikarantina.",
+    "Cara ini cepat dan akurat untuk ancaman yang sudah terpetakan."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "SIGNATURE",
+    "KARANTINA"
+   ]
+  },
+  {
+   "chapter": "BAB · MENILAI BENTUK FILE",
+   "day": 30,
+   "dateLabel": "Analisis heuristik",
+   "headline": "Dugaan dari struktur.",
+   "lines": [
+    "File asing diurai strukturnya untuk mencari ciri yang lazim pada malware baru.",
+    "Skor kecurigaan menentukan pemeriksaan lanjutan atau isolasinya.",
+    "Heuristik menangkap kerabat yang belum punya nama di katalog."
+   ],
+   "art": "archive",
+   "highlight": [
+    "HEURISTIK",
+    "SKOR CURIGA"
+   ]
+  },
+  {
+   "chapter": "BAB · MENGINTAI PERILAKU",
+   "day": 60,
+   "dateLabel": "Pemantauan runtime",
+   "headline": "Aksi lebih penting dari nama.",
+   "lines": [
+    "Lapisan perilaku mengawasi apa yang benar-benar dilakukan program saat berjalan.",
+    "Enkripsi massal file atau injeksi ke proses lain memicu blokir seketika.",
+    "Ancaman yang lolos sidik pun tertahan oleh perilakunya sendiri."
+   ],
+   "art": "street",
+   "highlight": [
+    "PERILAKU",
+    "BLOKIR"
+   ]
+  },
+  {
+   "chapter": "BAB · AWAN MENJAGA BARU",
+   "day": 90,
+   "dateLabel": "Pembelajaran mesin",
+   "headline": "Katalog yang bernapas.",
+   "lines": [
+    "Produk modern mengunggah metadata file mencurigakan ke analisis cloud vendor.",
+    "Model pembelajaran mesin memperbarui deteksi untuk jutaan pengguna sekaligus.",
+    "Basis data antivirus kini adalah organisme yang bernapas tiap jam."
+   ],
+   "art": "archive",
+   "highlight": [
+    "CLOUD",
+    "TERBARU"
+   ]
+  }
+ ]
+}

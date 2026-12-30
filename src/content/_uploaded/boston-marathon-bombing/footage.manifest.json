@@ -1,0 +1,78 @@
+{
+ "slug": "boston-marathon-bombing",
+ "version": "footage-1.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri lalu menaruhnya di expectedFile dan menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik atau rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI peristiwa yang dibahas pada slot ini — bukan stok generik, bukan rekonstruksi.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 akan di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis seperti expectedFile (huruf kecil, .mp4).",
+  "Suara asli footage dibisukan di render (VO adalah audio utama) — ubah di src/remotion/premium/primitives.tsx bila perlu."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — pembuka",
+   "description": "Footage asli pembuka untuk hook: \"Hari Patriot, Senin 15 April 2013. Di garis finis Maraton Boston, dua bom panci presto meledak 12 detik terpis…\"",
+   "expectedFile": "footage/boston-marathon-bombing/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GARIS FINIS — 15 April 2013 · 14.49",
+   "description": "Footage asli peristiwa bab ini: Dua ledakan, 12 detik. (15 April 2013 · 14.49). Narasi: 15 April 2013 pukul 14.49, bom pertama meledak di garis finis Boston Marathon. 12 detik kemudian bom kedua — di antara penonton yang tidak b…",
+   "expectedFile": "footage/boston-marathon-bombing/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · WAJAHNYA ADA — 18 April 2013",
+   "description": "Footage asli peristiwa bab ini: FBI merilis foto tersangka. (18 April 2013). Narasi: Tiga hari kemudian FBI merilis foto dua pria bertopi dari video pengawasan. Jeff Bauman — yang kehilangan kedua kaki — adalah saksi kunci id…",
+   "expectedFile": "footage/boston-marathon-bombing/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · WATERTOWN — 19 April 2013",
+   "description": "Footage asli peristiwa bab ini: Kakak tewas, adik buron. (19 April 2013). Narasi: Malam 19 April: baku tembak sengit di Watertown; Tamerlan Tsarnaev tewas. Dzhokhar kabur dengan mobil curian dan bersembunyi dalam perahu di…",
+   "expectedFile": "footage/boston-marathon-bombing/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · VONIS MATI — 2015",
+   "description": "Footage asli peristiwa bab ini: Dzhokhar dijatuhi mati. (2015). Narasi: Juri federal memvonis Dzhokhar Tsarnaev mati atas pembunuhan empat orang (3 korban bom + 1 polisi MIT). Vonis itu sempat dibatalkan pengadil…",
+   "expectedFile": "footage/boston-marathon-bombing/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-5",
+   "chapterId": "bab-5",
+   "title": "BAB · BOSTON STRONG — 2013 – kini",
+   "description": "Footage asli peristiwa bab ini: Kota yang berlari lagi. (2013 – kini). Narasi: Setahun kemudian Boston Marathon digelar lagi — dengan garis finis yang sama, penonton yang lebih banyak. Slogan ‘Boston Strong’ menjadi pen…",
+   "expectedFile": "footage/boston-marathon-bombing/bab-5.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "PUTUSAN — ",
+   "description": "Footage asli persidangan/putusan: Vonis mati dipulihkan MA (2022).",
+   "expectedFile": "footage/boston-marathon-bombing/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — ",
+   "description": "Footage asli sesudahnya: Garis finis yang sama.",
+   "expectedFile": "footage/boston-marathon-bombing/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

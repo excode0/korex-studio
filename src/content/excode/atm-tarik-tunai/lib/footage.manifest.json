@@ -1,0 +1,79 @@
+{
+ "slug": "atm-tarik-tunai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Mesin mengeluarkan uangmu. ATM memverifikasi PIN dan saldo lalu dispensernya menyerahkan rupiah melalui slot depannya....\"",
+   "expectedFile": "footage/atm-tarik-tunai/prolog.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KARTU DAN PIN DIVERIFIKASI — Saldo diperiksa.",
+   "description": "Footage bab: Saldo diperiksa. (Jaringan bank penerbit). Narasi: Kartu dimasukkan dan PIN dimasukkan pengguna untuk memulai setiap transaksi tarik tunai di mesin ATM. Mesin menghubungi bank penerbit kartu secara jaringan real...",
+   "expectedFile": "footage/atm-tarik-tunai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DISPENSER MEMILIH LEMBARAN — Hitung pecahan tepat.",
+   "description": "Footage bab: Hitung pecahan tepat. (Kaset denominasi). Narasi: Dispenser internal memilih lembaran-lembaran uang dari kaset denominasinya sesuai jumlah yang diminta pengguna. Lembaran terpilih itu dihitung, ditumpuk, dan di...",
+   "expectedFile": "footage/atm-tarik-tunai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SLOT DIBUKA SESAAT — Ambil segera uangnya.",
+   "description": "Footage bab: Ambil segera uangnya. (Jendela pengambilan). Narasi: Slot shutter depan terbuka dan tumpukan uang didorong keluar untuk diambil pengguna dengan cepat. Bila uang tidak diambil dalam jendela waktu singkat, mesin men...",
+   "expectedFile": "footage/atm-tarik-tunai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · CATATAN TRANSAKSI TERCETAK — Bukti di tangan.",
+   "description": "Footage bab: Bukti di tangan. (Jejak saldo berkurang). Narasi: Transaksi yang berhasil mengurangi saldo rekening pengguna pada bank penerbitnya secara real time tercatat. Struk atau layar konfirmasi menjadi bukti jumlah yan...",
+   "expectedFile": "footage/atm-tarik-tunai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — PIN membuka, dispenser menyerahkan.",
+   "description": "Footage penutup jawaban: Verifikasi jaringan real time mendahului pilihan lembaran dispenser internal. Uang keluar slot hanya dalam jendela pengambilan singkat yang ...",
+   "expectedFile": "footage/atm-tarik-tunai/vonis.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Uang kertas berjalan atas perintah jaringan.",
+   "description": "Footage sesudahnya: Kaset denominasi dan dispenser mengubah persetujuan bank menjadi rupiah fisik. Slot singkatnya menjaga tunai dari tangan yang salah berikutn...",
+   "expectedFile": "footage/atm-tarik-tunai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/atm-tarik-tunai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

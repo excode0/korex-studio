@@ -1,0 +1,220 @@
+{
+ "slug": "fotokopi-xerografi-drum",
+ "channel": "excode",
+ "title": "Fotokopi Xerografi — Listrik Statis yang Menggambar",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Listrik menarik serbuk gambarnya. Drum fotokopi bermuatan elektrostatik menarik toner membentuk salinan halaman aslinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DRUM DIMUATKAN SERAGAM — Seluruh permukaan siap.",
+   "dateLabel": "Muatan elektrostatik awal",
+   "brief": "Drum logam berlapis fotosensitif mesin fotokopi terlebih dahulu diberi muatan listrik statis seragam oleh kawat korona di permukaannya. Muatan seragam itulah kanvas kosong yang siap kehilangan muatannya di bagian terang gambar dokumen asli ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · CAHAYA MENGHAPUS SEBAGIAN MUATAN — Pola gelap bertahan.",
+   "dateLabel": "Lensa memantulkan halaman",
+   "brief": "Cahaya hasil pantulan halaman dokumen asli difokuskan lensa mesin tepat ke permukaan drum yang telah dimuatkan seragam itu. Bagian drum yang terkena cahaya terang kehilangan muatan listriknya sedangkan bagian gelap gambar mempertahankannya ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TONER MENEMPEL PADA MUATAN — Pola jadi kasat mata.",
+   "dateLabel": "Serbuk bermuatan lawan",
+   "brief": "Serbuk toner hitam bermuatan listrik berlawanan kemudian ditaburkan melintasi drum yang membawa pola muatan laten gambar itu. Toner menempel persis hanya pada bagian bermuatan gambar dan terlepas dari bagian drum yang telah kehilangan muata",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ROLLER MELEBUR KE KERTAS — Salinan permanen lahir.",
+   "dateLabel": "Fuser panas bertekanan",
+   "brief": "Kertas kosong ditarik melintasi drum sehingga gambar serbuk toner berpindah dari drum ke permukaan kertas salinannya. Roller fuser yang sangat panas dan bertekanan kemudian melebur serbuk toner itu permanen menempel ke serat kertas. Hasil l",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Muatan gambar yang tak terlihat menjadi salinan.",
+   "dateLabel": "Xerografi fotokopi",
+   "brief": "Cahaya menghapus muatan drum di bagian terang gambar dan mempertahankannya di bagian gelap membentuk pola laten. Toner bermuatan lawan menempel pada pola itu lalu dilebur roller fuser panas ke kertas menjadi salinan permanen.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Listrik statis yang menggambar halamanmu.",
+   "dateLabel": "Kantor fotokopi",
+   "brief": "Mesin fotokopi adalah mesin muatan listrik yang menggambar ulang dokumen dengan serbuk toner hitamnya. Setiap salinan adalah pola muatan drum yang dilebur permanen ke serat kertas oleh panas roller fusernya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Drum fotosensitif fotokopi",
+   "caption": "Silinder logam berlapis cahaya yang pola muatannya hilang di bagian terang gambar dan bertahan di bagian gelapnya.",
+   "role": "MUATAN LATEN",
+   "wikiTitle": "Xerography",
+   "sourceUrl": "https://br.pinterest.com/pin/original-xerography-by-bruno-munari-1969--33143747241632420/",
+   "imageUrl": "https://i.pinimg.com/originals/bb/d3/76/bbd376e16368c924f1db35d3ca2c3465.jpg",
+   "pageTitle": "Original Xerography by Bruno Munari, 1969 Moire effect design, Moire art examples, Xerography art",
+   "credit": "br.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/drum-fotosensitif-fotokopi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/drum-fotosensitif-fotokopi.jpg",
+   "searchQuery": "Xerography"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Roller fuser panas",
+   "caption": "Rol bertekanan panas yang melebur serbuk toner permanen ke serat kertas salinan halaman fotokopinya.",
+   "role": "LEBUR PERMANEN",
+   "wikiTitle": "Fuser roller",
+   "sourceUrl": "https://jessica0634.en.made-in-china.com/product/lENYIjZvlUhB/China-A9jt730400-Upper-Fuser-Roller-for-Konica-Minolta-1200-1250-6120-6136-Heat-Roller.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00GgeoClySrubv/A9jt730400-Upper-Fuser-Roller-for-Konica-Minolta-1200-1250-6120-6136-Heat-Roller.webp",
+   "pageTitle": "A9jt730400 Upper Fuser Roller for Konica Minolta 1200/1250/6120/6136 Heat Roller - 2026 6120 Upper Fuser Roller, Minolta Fuser R",
+   "credit": "jessica0634.en.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/roller-fuser-panas",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/roller-fuser-panas.webp",
+   "searchQuery": "Fuser roller xerography"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kantor dan toko fotokopi",
+   "caption": "Tempat mesin xerografi menyalin dokumen berlembar-lembar setiap hari kerja perkantoran dan pendidikan.",
+   "role": null,
+   "wikiTitle": "Offices copy shops",
+   "sourceUrl": "https://blog.ofix.com/fotokopi-cekmek/?v=1.0.21",
+   "imageUrl": "https://blog.ofix.com/wp-content/uploads/2019/04/fotokopi_cekmek_ofix_blog-768x480.jpg",
+   "pageTitle": "Fotokopi Ã§ekmek iÃ§in faydalÄ± bilgileri blog sayfamÄ±zda bulabilirsiniz.",
+   "credit": "blog.ofix.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kantor-dan-toko-fotokopi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kantor-dan-toko-fotokopi.jpg",
+   "searchQuery": "Fotokopi Xerografi"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Muatan laten drum",
+   "caption": "Pola muatan listrik tak terlihat pada drum yang menjadi cetakan gambar sebelum toner menempel padanya.",
+   "role": null,
+   "wikiTitle": "Latent image",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Latent_image",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/muatan-laten-drum",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

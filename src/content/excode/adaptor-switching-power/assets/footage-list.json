@@ -1,0 +1,223 @@
+{
+ "slug": "adaptor-switching-power",
+ "channel": "excode",
+ "title": "Adaptor Switching Power — Tegangan Tinggi Dipotong Cepat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dipotong ribuan kali semenit. Adaptor switching mengubah tegangan jaringanmu menjadi DC stabil laptop dengan pemotongan frekuensinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AC DISEARAHTKAN DULU TINGGI — DC kasar bertegangan tinggi.",
+   "dateLabel": "Penyearah jembatan dioda",
+   "brief": "Di gerbang adaptor switching laptop, tegangan arus bolak-balik jaringan listrik rumah pertama disearahkan jembatan diodanya menjadi DC kasar bertegangan tinggi. DC berdenyut bertegangan tinggi itulah bahan mentah yang akan dipotong-potong t",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIPOTONG RIBUAN KALI SEDETIK — Ferit mungil menerima potongan.",
+   "dateLabel": "Transistor sakelar bekerja",
+   "brief": "Transistor sakelar adaptor itu kemudian memotong-motong DC bertegangan tinggi tersebut ribuan hingga ratusan ribu kali setiap detiknya secara elektronik. Pemotongan frekuensi tinggi itulah yang memungkinkan transformator ferit mungilnya men",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DISEARAHKAN LAGI RENDAH STABIL — Umpan balik menjaga terus.",
+   "dateLabel": "Tegangan laptop tepat",
+   "brief": "Setelah diturunkan transformator feritnya, tegangan potongan itu disearahkan kembali menjadi DC rendah yang diatur presisi untuk laptop penggunanya. Sirkuit umpan balik adaptor terus memantau tegangan keluarnya itu menyesuaikan lebar denyut",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · RINGAN DINGIN EFISIEN TINGGI — Linear lama panas berat.",
+   "dateLabel": "Kelebihan mode sakelar",
+   "brief": "Efisiensi pemotongan frekuensi tinggi membuat adaptor switching hanya membuang sedikit energi sebagai panas dibandingkan adaptor linear jadul yang berat dan panas. Dingin dan ringannya adaptor switching laptop modern itulah hasil langsung d",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dipotong ribuan kali menjadi ringan dan efisien.",
+   "dateLabel": "Catu daya switching",
+   "brief": "Adaptor switching pertama menyearahkan tegangan jaringan menjadi DC tinggi kemudian transistornya memotongnya ribuan hingga ratusan ribu kali per detik ke transformator ferit mungil yang menurunkannya menjadi DC rendah diatur stabil untuk l",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Batu bata hitam pemotong listrik jaringanmu.",
+   "dateLabel": "Laptop harian",
+   "brief": "Adaptor laptopmu adalah mesin pemotong tegangan ribuan kali per detik yang mengubah listrik jaringan rumah menjadi DC bersih untuk baterai laptop penggunanya. Transformator ferit mungilnya adalah alasan ia ringan di tasmu dibandingkan batu ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Transistor switching adaptor",
+   "caption": "Sakelar elektronik adaptor yang memotong-motong tegangan DC tinggi ribuan kali per detik ke transformator ferit mungilnya.",
+   "role": "POTONG RIBUAN KALI",
+   "wikiTitle": "Switching transistor",
+   "sourceUrl": "https://www.elprocus.com/using-transistor-as-a-switch/",
+   "imageUrl": "https://www.elprocus.com/wp-content/uploads/Transistor-as-a-Switch-in-Cut-Off-Mode-768x425.png",
+   "pageTitle": "How to Use Transistor as a Switch : Its Operating Modes & Its Working",
+   "credit": "www.elprocus.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/transistor-switching-adaptor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/transistor-switching-adaptor.png",
+   "searchQuery": "Switching transistor switching"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Transformator ferit adaptor",
+   "caption": "Inti ferit mungil adaptor switching yang menurunkan tegangan potongan tinggi menjadi DC rendah stabil laptop penggunanya.",
+   "role": "TURUN EFISIEN",
+   "wikiTitle": "Ferrite transformer",
+   "sourceUrl": "https://www.vigortronix.com/product/rm-ferrite-core-transformer/",
+   "imageUrl": "https://www.vigortronix.com/wp-content/uploads/2021/09/Img1_d315c03d-7207-4d7e-8edb-a9b34aca4394.jpg",
+   "pageTitle": "RM Ferrite Core Transformer - Vigortronix Ltd",
+   "credit": "www.vigortronix.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/transformator-ferit-adaptor",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/transformator-ferit-adaptor.jpg",
+   "searchQuery": "Ferrite transformer"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Adaptor laptop harian pengguna",
+   "caption": "Batu bata hitam pengisi daya laptop yang switching frekuensi tingginya mengubah listrik jaringan menjadi DC stabil setiap hari.",
+   "role": null,
+   "wikiTitle": "Laptop adapters",
+   "sourceUrl": "https://www.jaycar.com.au/90w-universal-auto-switching-laptop-power-supply/p/MP3326",
+   "imageUrl": "https://media.jaycar.com.au/product/images/MP3332_90w-slimline-universal-laptop-adaptor-19vdc_51587.jpg",
+   "pageTitle": "90W Universal Auto-Switching Laptop Power Supply Jaycar Australia",
+   "credit": "www.jaycar.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/adaptor-laptop-harian-pengguna",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/adaptor-laptop-harian-pengguna.jpg",
+   "searchQuery": "Laptop adapters switching"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Umpan balik tegangan keluar",
+   "caption": "Sirkuit pengatur otomatis yang menjaga tegangan DC keluar adaptor tetap stabil pada nilai nominal laptop penggunanya.",
+   "role": null,
+   "wikiTitle": "Output regulation",
+   "sourceUrl": "https://www.powersystemsdesign.com/articles/-c2-adlow-noise-switching-regulation-for-low-frequencies/149/21462",
+   "imageUrl": "https://www.powersystemsdesign.com/images/articles/1711552321_silent%20switcher%203.jpg",
+   "pageTitle": "Low-Noise Switching Regulators Throughout The Frequency Range",
+   "credit": "www.powersystemsdesign.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/umpan-balik-tegangan-keluar",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/umpan-balik-tegangan-keluar.jpg",
+   "searchQuery": "Output regulation switching"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

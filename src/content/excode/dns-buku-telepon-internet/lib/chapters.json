@@ -1,0 +1,105 @@
+{
+ "slug": "dns-buku-telepon-internet",
+ "version": "editorial-2.0-mass150",
+ "editorialNote": "Naskah ditulis khusus konten ini mengikuti panduan channel. Fakta mengikuti sumber di bab SUMBER; kalimat bervariasi per bab agar tidak terasa template.",
+ "eraStart": "1983-01-01",
+ "verificationDate": "2026-12-26",
+ "hook": "Komputer sebenarnya buta nama google.com. Tanpa DNS, internet berhenti total. Sistem inilah yang menerjemahkan nama menjadi alamat IP lewat hierarki root, TLD, dan otoritatif — dan cache-nya membuat semua itu terasa instan.",
+ "hookHeadline": "Komputer sebenarnya buta nama google",
+ "statusNote": "Mekanisme hierarkis dan caching DNS adalah standar RFC; implementasi resolver bervariasi antarPenyedia.",
+ "summary": "DNS (Domain Name System) adalah hierarki server yang menerjemahkan nama domain yang mudah diingat manusia menjadi alamat IP numerik. Browser bertanya ke resolver rekursif, yang menelusuri root server, server TLD (.com, .id), lalu server otoritatif domain asal sambil memanfaatkan cache dengan TTL. Spesifikasi dasarnya RFC 1034 dan 1035 pada 1983.",
+ "chapters": [
+  {
+   "id": "bab-1",
+   "chapter": "BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN",
+   "dateLabel": "Alamat IP",
+   "headline": "Browser butuh nomor.",
+   "art": "map",
+   "highlight": [
+    "NAMA",
+    "→ IP"
+   ],
+   "lines": [
+    "Server di internet sebenarnya ditemukan lewat alamat IP numerik.",
+    "Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka.",
+    "DNS menjembatani keduanya setiap kali kamu membuka situs."
+   ]
+  },
+  {
+   "id": "bab-2",
+   "chapter": "BAB · HIERARKI TIGA LAPIS",
+   "dateLabel": "Root, TLD, otoritatif",
+   "headline": "Bertanya ke atasan.",
+   "art": "evidence",
+   "highlight": [
+    "ROOT",
+    "TLD",
+    "OTORITATIF"
+   ],
+   "lines": [
+    "Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id.",
+    "Ia lalu diarahkan ke server TLD, yang tahu server otoritatif domain tujuan.",
+    "Server otoritatif pemilik domain akhirnya memberi alamat IP-nya."
+   ]
+  },
+  {
+   "id": "bab-3",
+   "chapter": "BAB · CACHE MEMPERCEPAT",
+   "dateLabel": "TTL catatan",
+   "headline": "Jawaban disimpan sementara.",
+   "art": "archive",
+   "highlight": [
+    "TTL",
+    "QUERY TAMBAH CEPAT"
+   ],
+   "lines": [
+    "Setiap catatan DNS punya TTL, masa berlaku cache-nya.",
+    "Resolver dan browser menyimpan jawaban sampai TTL habis.",
+    "Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal."
+   ]
+  },
+  {
+   "id": "bab-4",
+   "chapter": "BAB · 1983 DITULIS STANDAR",
+   "dateLabel": "RFC 1034/1035",
+   "headline": "Desain yang awet.",
+   "art": "archive",
+   "highlight": [
+    "1983",
+    "RFC 1034/1035"
+   ],
+   "lines": [
+    "Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035.",
+    "Desain hierarki terdistribusi itu masih menopang internet hari ini.",
+    "Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama."
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Nama adalah alamat sahabat, IP adalah alamat mesin.",
+  "lines": [
+   "Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa.",
+   "DNS adalah buku telepon terdistribusi terbesar yang pernah dibuat manusia."
+  ],
+  "art": "map",
+  "dateLabel": "Internet Global",
+  "highlight": [
+   "ROOT",
+   "TLD",
+   "OTORITATIF"
+  ]
+ },
+ "aftermath": {
+  "headline": "DNS‑over‑HTTPS mengubah jalur.",
+  "lines": [
+   "DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver.",
+   "Buku teleponnya sama, amplopnya kini tersegel."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan DNS",
+  "highlight": [
+   "DoH",
+   "DoT"
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "gergaji-mesin-rantai",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Rantai giginya memotong berputar. Gergaji mesin rantai chainsaw memotong kayumu dengan mata rantai berputar mengelilingi...\"",
+   "expectedFile": "footage/gergaji-mesin-rantai/prolog.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RANTAI MELINGKAR PALANG PANJANG — Gigi miring berputar.",
+   "description": "Footage bab: Gigi miring berputar. (Tanpa putus baja). Narasi: Rantai baja chainsaw melingkari palang pemandu logamnya yang panjang dalam satu lingkaran tertutup tanpa putus sama sekali. Setiap mata rantai baja itu memiliki...",
+   "expectedFile": "footage/gergaji-mesin-rantai/bab-1.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SPROKET MEMUTAR RANTAI CEPAT — Gigi menyambar kayu.",
+   "description": "Footage bab: Gigi menyambar kayu. (Motor chainsaw menyala). Narasi: Sproket penggerak chainsaw yang diputar motor bensin atau listriknya yang kuat itu memutar rantai baja mengelilingi palang pemandunya dengan kecepatan sangat ti...",
+   "expectedFile": "footage/gergaji-mesin-rantai/bab-2.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SERPIHAN KAYU BETERBANGAN KELUAR — Serat tercabik halus.",
+   "description": "Footage bab: Serat tercabik halus. (Alur potongan kayu). Narasi: Serat-serat kayu log yang dicabik gigi rantai berputar itu beterbangan keluar dari alur potongannya sebagai serpihan-serpihan halus yang berserakan. Alur potong...",
+   "expectedFile": "footage/gergaji-mesin-rantai/bab-3.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KICKBACK BAHAYA TAK TERDUGA — Pelindung lengkap wajib dipakai.",
+   "description": "Footage bab: Pelindung lengkap wajib dipakai. (Ujung palang menyentak). Narasi: Ujung palang pemandu chainsaw yang menyentuh kayu secara tak terduga dapat menimbulkan kickback yang menyentakkan gergaji mesin rantai itu ke arah penggunanya d...",
+   "expectedFile": "footage/gergaji-mesin-rantai/bab-4.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Rantai bergigi berputar mengelilingi palangnya.",
+   "description": "Footage penutup jawaban: Chainsaw memutar rantai baja tanpa putusnya yang bergigi miring mengelilingi palang pemandu logamnya dengan sproket penggerak motornya sehin...",
+   "expectedFile": "footage/gergaji-mesin-rantai/vonis.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Palang pemandu mata rantai berputar pemotong log.",
+   "description": "Footage sesudahnya: Gergaji mesin rantai adalah lingkaran baja bergigi tanpa putus yang berputar mengelilingi palangnya mencabik kayu log penggunanya menjadi se...",
+   "expectedFile": "footage/gergaji-mesin-rantai/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/gergaji-mesin-rantai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

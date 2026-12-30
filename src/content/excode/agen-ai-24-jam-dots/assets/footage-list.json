@@ -1,0 +1,220 @@
+{
+ "slug": "agen-ai-24-jam-dots",
+ "channel": "excode",
+ "title": "Dots — Agen AI yang Bekerja 24 Jam Sehari",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "24 jam sehari, 7 hari seminggu. Dots adalah agen AI dengan komputer cloud sendiri yang menyelesaikan tugas pekerjaan tanpa menunggu perintah berulang.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK PERNAH TIDUR — Kerja tanpa perintah ulang.",
+   "dateLabel": "24/7 berkelanjutan",
+   "brief": "Dots dirancang bekerja berkelanjutan 24 jam sehari tujuh hari seminggu. Ia memiliki lingkungan komputer berbasis cloud sendiri untuk menjalankan tugas. Pengguna memberi tujuan — agen yang mengerjakannya sepanjang waktu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 4.000 APLIKASI TERHUBUNG — Satu agen, ribuan alat.",
+   "dateLabel": "Ekosistem plugin",
+   "brief": "Melalui plugin, Dots terhubung dengan lebih dari 4.000 aplikasi. Ia mempelajari preferensi kerja penggunanya dari waktu ke waktu. Email, dokumen, dan kalender menjadi tangan-tangannya di cloud.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LAPORAN TANPA DISURUH — Koordinasi operasional.",
+   "dateLabel": "Otomatisasi kerja",
+   "brief": "Pengelolaan informasi dan pembuatan laporan dapat berjalan lebih otomatis. Koordinasi operasional sehari-hari adalah target langsung agen semacam ini. Beban pekerjaan rutin berpindah dari manusia ke agennya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · IZIN TETAP PENJAGA — Keputusan penting tetap dikonfirmasi.",
+   "dateLabel": "Pengawasan manusia",
+   "brief": "Dots tetap memerlukan pengaturan izin dan pengawasan untuk keputusan penting. Otonomi agen dibatasi gerbang persetujuan penggunanya. Batas itulah yang membedakan agen dari autopilot liar.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Agen yang tidak pernah pulang.",
+   "dateLabel": "Agen AI 2026",
+   "brief": "Dots bekerja 24/7 di komputer cloud sendiri dengan 4.000+ plugin aplikasi. Izin manusia tetap menjadi gerbang untuk keputusan pentingnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Preferensi dipelajari mesin.",
+   "dateLabel": "AI Agent",
+   "brief": "Agen semacam ini mempelajari pola kerja penggunanya untuk tugas berikutnya. Batas antara asisten dan rekan kerja digital makin tipis.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Dots",
+   "caption": "Agen AI cloud 24/7 dengan komputer sendiri dan 4.000+ plugin aplikasi.",
+   "role": "24/7 · 4000+ APLIKASI",
+   "wikiTitle": "Dots (AI agent)",
+   "sourceUrl": "https://www.blockchaingamer.biz/news/39754/esport-team-dignitas-digi-ai-agent-theta-lab-edgecloud-infra/",
+   "imageUrl": "https://www.blockchaingamer.biz/wp-content/uploads/2025/07/dignitas-digi-logo.jpg",
+   "pageTitle": "Esport team Dignitas launches its Digi AI agent on Theta Lab' EdgeCloud infra - BlockchainGamerBiz",
+   "credit": "www.blockchaingamer.biz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dots",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dots.jpg",
+   "searchQuery": "Dots (AI agent)"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Computer-use agent",
+   "caption": "Kategori agen yang mengoperasikan komputer virtual untuk menyelesaikan tugas.",
+   "role": "AGEN KOMPUTER",
+   "wikiTitle": "AI agent",
+   "sourceUrl": "https://en.wikipedia.org/wiki/AI_agent",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/computer-use-agent",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Komputer cloud agen",
+   "caption": "Mesin virtual tempat Dots bekerja tanpa tergantung perangkat pengguna.",
+   "role": null,
+   "wikiTitle": "Cloud computing",
+   "sourceUrl": "https://www.mdpi.com/2076-3417/10/12/4361",
+   "imageUrl": "https://www.mdpi.com/applsci/applsci-10-04361/article_deploy/html/images/applsci-10-04361-g004.png",
+   "pageTitle": "An Intelligent Approach to Allocating Resources within an Agent-Based Cloud Computing Platform",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/komputer-cloud-agen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/komputer-cloud-agen.png",
+   "searchQuery": "Cloud computing agent"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "4.000 aplikasi plugin",
+   "caption": "Cakupan integrasi yang dilaporkan untuk agen Dots.",
+   "role": null,
+   "wikiTitle": "Dots (AI agent)",
+   "sourceUrl": "https://labs.invenglobal.com/articles/20213/g2-esports-theta-labs-launch-ai-agent-to-enhance-fan-engagement",
+   "imageUrl": "https://static.invenglobal.com/upload/image/2026/02/18/i1771436184891130.jpeg",
+   "pageTitle": "G2 Esports, Theta Labs Launch AI Agent to Enhance Fan Engagement - Inven Global",
+   "credit": "labs.invenglobal.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/4-000-aplikasi-plugin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/4-000-aplikasi-plugin.jpg",
+   "searchQuery": "Dots (AI agent)"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

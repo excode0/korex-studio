@@ -1,0 +1,223 @@
+{
+ "slug": "neural-network-belajar",
+ "channel": "excode",
+ "title": "Neural Network — Belajar dengan Salah yang Dibenahi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Neural network tidak belajar seperti manusia membaca buku. Ia menebak, diukur seberapa salah tebakannya, lalu menyesuaikan jutaan tombol kecil bernama bobot ke arah yang mengurangi kesalahan — berulang jutaan kali. Kesalahan yang dibenahi i",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TEBAK, UKUR SALAH, SESUAIKAN — Kesalahan adalah guru.",
+   "dateLabel": "Loop belajar",
+   "brief": "Model diberi contoh dan diminta menebak jawabannya. Selisih tebakannya dengan jawaban benar dihitung sebagai loss. Bobot-bobotnya lalu digeser sedikit ke arah yang mengurangi loss itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · JUTAAN TOMBOL KECIL — Setiap sambungan punya angka.",
+   "dateLabel": "Bobot koneksi",
+   "brief": "Neuron buatan saling terhubung lewat koneksi berbobot. Menyesuaikan satu bobot saja tidak mengubah keluaran banyak. Kekuatan jaringan lahir dari penyesuaian serentak jutaan bobotnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BACKPROPAGATION MENJALANKAN — Siapa bersalah berapa.",
+   "dateLabel": "Rantai kesalahan",
+   "brief": "Backpropagation menghitung berapa besar andil tiap bobot terhadap kesalahan total. Gradient descent menggerakkannya menuruni lereng loss. Iterasi kecil yang diulang itulah pelatihan sebenarnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN OTAK, TAPI BERGUNA — Model, bukan makhluk.",
+   "dateLabel": "Generalisasi pola",
+   "brief": "Setelah cukup contoh, jaringan menebak pola pada data yang belum pernah dilihat. Keberhasilan ini adalah matematika statistik, bukan pemahaman ala manusia. Ia meniru pencapaian belajar tanpa meniru biologinya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Salah yang dibenahi jutaan kali adalah belajar.",
+   "dateLabel": "Machine Learning",
+   "brief": "Bobot disesuaikan dari kesalahan lewat backpropagation sampai pola mengkristal. Neural network adalah fungsi yang belajar bentuknya dari contoh — bukan otak tiruan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Skala model meledak.",
+   "dateLabel": "AI Modern",
+   "brief": "Model modern mencapai ratusan miliar sampai triliunan parameter. Tombol kecil 2012 itu kini menjadi mesin terbesar di pusat data.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bobot jaringan",
+   "caption": "Angka pengatur setiap koneksi yang disesuaikan dari kesalahan prediksi.",
+   "role": "JUTAAN–TRILIUNAN",
+   "wikiTitle": "Neural network",
+   "sourceUrl": "https://www.ibm.com/think/topics/neural-networks?ref=thinkml.ai",
+   "imageUrl": "https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/cdp/cf/ul/g/3a/b8/ICLH_Diagram_Batch_01_03-DeepNeuralNetwork.png?width=320&smartcrop=1x1",
+   "pageTitle": "What Is a Neural Network? IBM",
+   "credit": "www.ibm.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bobot-jaringan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bobot-jaringan.png",
+   "searchQuery": "Neural network neural"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Backpropagation",
+   "caption": "Algoritma yang menghitung kontribusi tiap bobot terhadap kesalahan keseluruhan.",
+   "role": "GRADIENT DESCENT",
+   "wikiTitle": "Backpropagation",
+   "sourceUrl": "https://serokell.io/blog/understanding-backpropagation",
+   "imageUrl": "https://serokell.io/files/a0/a05ov1m.Backpropagation_in_NN_pic1.jpg",
+   "pageTitle": "What is backpropagation in neural networks?",
+   "credit": "serokell.io",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/backpropagation",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/backpropagation.jpg",
+   "searchQuery": "Backpropagation neural"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "GPU pusat data",
+   "caption": "Arena pelatihan model besar yang mengulang penyesuaian bobot jutaan kali.",
+   "role": null,
+   "wikiTitle": "Neural network",
+   "sourceUrl": "https://heimdalsecurity.com/blog/ai-neural-network/",
+   "imageUrl": "https://heimdalsecurity.com/blog/wp-content/uploads/ai-artificial-neural-network-alex-castrounis.png",
+   "pageTitle": "On AI Neural Network - How It Works, History, Application, Learning Strategies",
+   "credit": "heimdalsecurity.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gpu-pusat-data",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gpu-pusat-data.png",
+   "searchQuery": "Neural network neural"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penurunan kesalahan latih",
+   "caption": "Kurva loss yang menurun seiring iterasi pelatihan menunjukkan bobot membaik.",
+   "role": null,
+   "wikiTitle": "Neural network",
+   "sourceUrl": "https://techvidvan.com/tutorials/artificial-neural-network/?amp=1",
+   "imageUrl": "https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/05/Architecture.jpg",
+   "pageTitle": "Artificial Neural Network - Applications, Algorithms and Examples - TechVidvan",
+   "credit": "techvidvan.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penurunan-kesalahan-latih",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penurunan-kesalahan-latih.jpg",
+   "searchQuery": "Neural network neural"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

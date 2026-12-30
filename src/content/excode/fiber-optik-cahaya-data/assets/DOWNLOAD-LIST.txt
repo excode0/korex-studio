@@ -1,0 +1,65 @@
+DOWNLOAD LIST — fiber-optik-cahaya-data (channel excode)
+Judul: Fiber Optik — Data yang Bepergian sebagai Cahaya
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Optical fiber, Total internal reflection, Fiber Optik
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Internet antarbenua-mu tidak merambat sebagai listrik, melainkan sebagai kedipan cahaya dalam serat kaca setipis rambut. Cahaya itu memantul
+     Isi narasi:  Fiber Optik — Data yang Bepergian sebagai Cahaya
+     Sumber ditemukan sebelumnya (authentic): File:Fiber optic cables — How they work.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/b/b3/Fiber_optic_cables_%E2%80%94_How_they_work.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sekali masuk, terus memantul.
+     Isi narasi:  Pulsa cahaya ditembakkan ke inti serat kaca setipis rambut. Karena indeks bias inti lebih tinggi, cahaya memantul total di batasnya. Ia berkelok ribuan kilomete
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-GVakZh1PfOc — WOW! Amazing DIY Led Lamp with Optical Fiber
+       -> https://archive.org/download/youtube-GVakZh1PfOc/Mr._Inventor-WOW_Amazing_DIY_Led_Lamp_with_Optical_Fiber-GVakZh1PfOc.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: WDM membagi warna.
+     Isi narasi:  Sistem modern mengirim banyak panjang gelombang cahaya sekaligus dalam satu serat. Teknik ini disebut wavelength division multiplexing (WDM). Satu helai kaca se
+     Sumber ditemukan sebelumnya (authentic): archive.org:KA-converted-WRuatAcd2WY — Total Internal Reflection
+       -> https://archive.org/download/KA-converted-WRuatAcd2WY/WRuatAcd2WY.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Serat bawah laut masif.
+     Isi narasi:  Kabel TAT-8 mulai beroperasi 1988, kabel serat transatlantik pertama. Ia menggantikan kabel tembaga koaksial yang jauh lebih lambat dan tipis kapasitasnya. Inte
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Kebal derau elektromagnetik.
+     Isi narasi:  Karena pembawanya cahaya, bukan arus listrik, serat kebal interferensi elektromagnetik. Sinyalnya dapat menempuh jarak jauh dengan penguat optik di tengah jalan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Internet adalah cahaya yang terperangkap.
+     Isi narasi:  Pantulan dalam total menjaga pulsa laser di dalam serat kaca melintasi samudra. Takdir data globalmu adalah berkelok sebagai cahaya dalam gelas tipis.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terabit menjadi norma.
+     Isi narasi:  Kabel modern membawa puluhan terabit per detik melalui banyak pasangan serat. Serat setipis rambut itu kini menanggung peradaban digital.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,223 @@
+{
+ "slug": "ketel-listrik-mati-otomatis",
+ "channel": "excode",
+ "title": "Ketel Listrik Mati Otomatis — Uap yang Memutuskan Sakelar",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Uap mematikan ketelnya sendiri. Ketel listrik mendeteksi didihan lewat uap yang menekan strip bimetalnya terputus.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · AIR MENGAJAK MENDIDIH — Uap mulai naik.",
+   "dateLabel": "100 derajat tercapai",
+   "brief": "Elemen pemanas ketel menaikkan air di dalamnya hingga mencapai titik didih seratus derajat selsius. Didihan pertama menghasilkan uap panas yang meluap keluar melalui cerat ketel yang sempit itu. Uap itulah utusan pertama yang membawa kabar ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UAP MENCARI CERAT — Strip bimetal menunggu.",
+   "dateLabel": "Saluran uap ketel",
+   "brief": "Uap mendidih mengalir melalui saluran khusus di sekitar cerat menuju strip bimetal yang ditempatkan di sana. Strip dwilogam itu memanas dengan cepat berdasar pelepasan uap yang deras dari air mendidih penuh. Kedua logam strip itu berbeda la",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LENGKUNG MEMUTUS SAKELAR — Api listrik berhenti.",
+   "dateLabel": "Klik ketel berbunyi",
+   "brief": "Kelengkungan strip bimetal mendorong tuas sakelar hingga kontak listrik pemanas terputus dengan bunyi klik. Putusnya kontak itu segera menghentikan elemen pemanas ketel tepat pada didihan penuhnya. Bunyi klik khas ketel listrik adalah suara",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DINGIN MELURUSKAN KEMBALI — Bimetal kembali datar.",
+   "dateLabel": "Siap dipakai lagi",
+   "brief": "Begitu strip mendingin setelah dipakai, kelengkungannya melurus dan sakelar siap disambungkan kembali. Pengguna dapat menyalakan ketel lagi dengan tombol manual bila masih menginginkan air lebih panas. Respons siklus panas-dingin bimetal in",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Uap adalah tombol mati ketelmu.",
+   "dateLabel": "Fisika dapur",
+   "brief": "Uap didihan melengkungkan strip bimetal hingga sakelar pemanas terputus dengan klik. Pendinginan meluruskan strip dan ketel siap dipakai lagi seketika.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Klik didihan yang selalu tepat waktu.",
+   "dateLabel": "Dapur pagi",
+   "brief": "Ketel listrik tidak berjam ia membaca uap titik didih airnya sendiri. Mekanisme bimetal mungilnya adalah penjaga didihan yang tak pernah lalai.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Strip bimetal ketel listrik",
+   "caption": "Strip dwilogam peka uap yang melengkung memutuskan sakelar pemanas tepat saat air mendidih penuh.",
+   "role": "LENGKUNG UAP",
+   "wikiTitle": "Bimetallic strip",
+   "sourceUrl": "https://www.fictiv.com/articles/the-bimetallic-strip-explained",
+   "imageUrl": "https://www.fictiv.com/wp-content/uploads/2023/03/bimetallic-strip.jpeg.webp",
+   "pageTitle": "The Bimetallic Strip Explained Fictiv",
+   "credit": "www.fictiv.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/strip-bimetal-ketel-listrik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/strip-bimetal-ketel-listrik.webp",
+   "searchQuery": "Bimetallic strip steam"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Uap titik didih ketel",
+   "caption": "Uap air 100 derajat dari cerat ketel yang memanaskan strip bimetal hingga sakelar terputus otomatis.",
+   "role": "UAP PENANDA",
+   "wikiTitle": "Steam",
+   "sourceUrl": "https://app2top.ru/news/sluh-steam-mozhet-razreshit-pol-zovatelyam-sortirovat-vishlisty-242103.html",
+   "imageUrl": "https://app2top.ru/wp-content/uploads/2026/07/steam-1024x538.png",
+   "pageTitle": "Ð¡Ð»ÑÑ: Steam Ð¼Ð¾Ð¶ÐµÑ ÑÐ°Ð·ÑÐµÑÐ¸ÑÑ Ð¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÐµÐ»ÑÐ¼ ÑÐ¾ÑÑÐ¸ÑÐ¾Ð²Ð°ÑÑ Ð²Ð¸ÑÐ»Ð¸ÑÑÑ App2top",
+   "credit": "app2top.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/uap-titik-didih-ketel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/uap-titik-didih-ketel.png",
+   "searchQuery": "Steam"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dapur rumah pagi hari",
+   "caption": "Tempat ketel listrik memanaskan air untuk teh kopi keluarga setiap pagi dengan bunyi klik matinya.",
+   "role": null,
+   "wikiTitle": "Morning kitchens",
+   "sourceUrl": "https://www.pinterest.com/pin/cabin-aesthetic-stove-top-with-steam--420312577748151225/",
+   "imageUrl": "https://i.pinimg.com/originals/5b/fc/72/5bfc722a959a9fd916211d4894b88ee2.jpg",
+   "pageTitle": "Cabin Aesthetic: Stove Top with Steam Cozy kitchen photography, Cozy kitchen morning light, Cozy kitchen with sunlight streaming",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dapur-rumah-pagi-hari",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dapur-rumah-pagi-hari.jpg",
+   "searchQuery": "Morning kitchens steam"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sakelar bimetal uap ketel",
+   "caption": "Mekanisme tuas bimetal yang terpicu uap cerat untuk memutuskan elemen pemanas ketel listrik.",
+   "role": null,
+   "wikiTitle": "Steam switch",
+   "sourceUrl": "https://www.techradar.com/news/unlike-the-nintendo-switch-valves-steam-deck-wont-get-boosted-performance-when-docked",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/zhVcxdUvAdDpHEk6RDcGXL.jpg",
+   "pageTitle": "Unlike the Nintendo Switch, Valve's Steam Deck won't get boosted performance when docked TechRadar",
+   "credit": "www.techradar.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sakelar-bimetal-uap-ketel",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sakelar-bimetal-uap-ketel.jpg",
+   "searchQuery": "Steam switch steam"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

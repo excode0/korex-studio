@@ -1,0 +1,67 @@
+DOWNLOAD LIST — drone-terbang-propeller (channel excode)
+Judul: Drone — Terbang dengan Miring dan Imbang
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Quadcopter, PID controller, Unmanned aerial vehicle, Drone
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Drone quadcopter tidak punya sayap dan tidak mengepak. Ia terbang dengan memiringkan badannya ke arah tujuan — dua propeller depan berputar 
+     Isi narasi:  Drone — Terbang dengan Miring dan Imbang
+     Sumber ditemukan sebelumnya (authentic): File:Demonstration of Unmanned aerial vehicle during Makers Party 2013, Bangalore.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/d/d2/Demonstration_of_Unmanned_aerial_vehicle_during_Makers_Party_2013%2C_Bangalore.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Miring untuk maju.
+     Isi narasi:  Untuk bergerak maju, drone memiringkan badan ke depan. Komponen gaya angkat yang miring itu kini punya arah horizontal. Kemiringan kecil menentukan kecepatan da
+     Sumber ditemukan sebelumnya (authentic): File:IDF unmanned combat aerial vehicle during Operation Breaking Dawn.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/6/66/IDF_unmanned_combat_aerial_vehicle_during_Operation_Breaking_Dawn.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Cepat di satu sisi, lambat di lawannya.
+     Isi narasi:  Memutar lebih cepat motor depan dan melambatkan belakang membuat drone maju. Membedakan putaran diagonal mengendalikan yaw tanpa ekor vertikal. Seluruh manuvern
+     Sumber ditemukan sebelumnya (authentic): File:Armed Cobalt 110 G-VTOL Drone.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/3/36/Armed_Cobalt_110_G-VTOL_Drone.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Guncangan dibetulkan instan.
+     Isi narasi:  Giroskop dan akselerometer membaca kemiringan dan guncangan terus-menerus. Algoritma PID memerintahkan koreksi motor sebelum manusia sempat bereaksi. Drone yang
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Komputer adalah stabilisatornya.
+     Isi narasi:  Berbeda pesawat bersayap, multirotor secara alami tidak stabil di udara. Stabilitasnya murni aktif: tanpa komputer, ia langsung jungkir. Drone adalah software y
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terbang dengan miring yang dihitung.
+     Isi narasi:  Empat motor memperdagangkan kecepatan untuk miring, maju, dan berputar. Komputer imbanglah yang membuat miring menjadi terbang.
+     Sumber ditemukan sebelumnya (authentic): File:Percepto Autonomous Drone Landing in Strong Winds.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/a/ae/Percepto_Autonomous_Drone_Landing_in_Strong_Winds.webm
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pengiriman dan survei nyata.
+     Isi narasi:  Drone kini mengantar paket kecil, memetakan lahan, dan memeriksa infrastruktur. Miring terhitung itu menjadi kendaraan kerja harian.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

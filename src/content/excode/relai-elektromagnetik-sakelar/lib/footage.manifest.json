@@ -1,0 +1,79 @@
+{
+ "slug": "relai-elektromagnetik-sakelar",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Arus kecil mengendalikan beban raksasa. Relai elektromagnetik membiarkan sinyal mini menggeser kontak daya besarnya....\"",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/prolog.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ARUS KECIL MASUK KUMPARAN — Daya sangat kecil.",
+   "description": "Footage bab: Daya sangat kecil. (Sinyal kontrol komputer). Narasi: Arus listrik kecil dari sirkuit kontrol komputer atau sensor mengalir melalui lilitan kumparan tembaga relai elektromagnetiknya itu. Arus kecil itu tidak pernah...",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/bab-1.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KUMPARAN JADI ELEKTROMAGNET — Armature bergerak mendekat.",
+   "description": "Footage bab: Armature bergerak mendekat. (Lilitan menarik besi). Narasi: Arus kecil yang mengalir membuat kumparan relai itu menjadi elektromagnet yang kuat menarik armature besi lunak di dekatnya dengan cepat. Armature yang tertarik...",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/bab-2.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KONTAK BESAR MENUTUP SIRKUIT — Sirkuit beban mengalir.",
+   "description": "Footage bab: Sirkuit beban mengalir. (Daya terpisah total). Narasi: Kontak-kontak logam relai yang terpisah sama sekali dari sirkuit kumparannya itu menutup menghubungkan beban listrik bertegangan besar di luarnya. Arus daya bes...",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/bab-3.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PUTUS SAAT ARUS HILANG — Aman gagal tertutup.",
+   "description": "Footage bab: Aman gagal tertutup. (Pegas mengembalikan kontak). Narasi: Begitu arus kecil kumparan relai berhenti mengalir, medan magnetnya hilang dan pegas pengembali mendorong armature menjauh dari kumparannya. Kontak daya besarny...",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/bab-4.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kecil mengendalikan besar dengan isolasi total.",
+   "description": "Footage penutup jawaban: Arus kecil kumparan relai membuat elektromagnet menarik armature menggerakkan kontak daya besar di sirkuit terpisah sama sekali dari kontrol...",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/vonis.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sakelar kuat yang digerakkan bisikan arus.",
+   "description": "Footage sesudahnya: Relai elektromagnetik adalah penerjemah antara sirkuit kecil komputer dan beban listrik raksasa panel kontrol penggunanya. Isolasi kontak da...",
+   "expectedFile": "footage/relai-elektromagnetik-sakelar/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/relai-elektromagnetik-sakelar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

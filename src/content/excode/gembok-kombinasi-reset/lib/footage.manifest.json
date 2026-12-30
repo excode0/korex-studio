@@ -1,0 +1,79 @@
+{
+ "slug": "gembok-kombinasi-reset",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Angka takik di dalamnya sejajar. Gembok kombinasi membuka saat tiga cakram internalnya sejajar pada sandi rahasia pemili...\"",
+   "expectedFile": "footage/gembok-kombinasi-reset/prolog.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA CAKRAM MENUNGGU DIAM — Takik tersembunyi.",
+   "description": "Footage bab: Takik tersembunyi. (Di dalam bodi gembok). Narasi: Di dalam bodi logam gembok kombinasi terdapat tiga cakram logam yang masing-masing memiliki satu takik pada kelilingnya. Ketiga cakram itu tetap diam pada posis...",
+   "expectedFile": "footage/gembok-kombinasi-reset/bab-1.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PUTAR MENUJU ANGKA BENAR — Satu per satu cakram.",
+   "description": "Footage bab: Satu per satu cakram. (Dial luar diputar). Narasi: Memutar dial luar gembok ke angka yang benar menarik cakram pertama pada posisinya melalui poros bersama di tengahnya. Angka kedua dan ketiga yang benar kemudia...",
+   "expectedFile": "footage/gembok-kombinasi-reset/bab-2.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KAIT JATUH KE ALUR SEJAJAR — Belenggu terlepas.",
+   "description": "Footage bab: Belenggu terlepas. (Takik sejajar lurus). Narasi: Begitu ketiga takik cakram sejajar pada satu garis lurus, kait pengunci di dalam gembok jatuh bebas masuk ke alur sejajar tersebut. Jatuhnya kait pengunci itula...",
+   "expectedFile": "footage/gembok-kombinasi-reset/bab-3.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RESET MENGGANTI SANDI — Angka baru dipilih.",
+   "description": "Footage bab: Angka baru dipilih. (Belenggu diputar khusus). Narasi: Untuk mengganti kombinasi pemilik memutar belenggu gembok ke posisi reset khusus yang ditunjuk pada bodinya. Pada posisi reset itu cakram-cakram internal dapat ...",
+   "expectedFile": "footage/gembok-kombinasi-reset/bab-4.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga takik sejajar membuka gembokmu.",
+   "description": "Footage penutup jawaban: Cakram internal gembok kombinasi harus disejajarkan takiknya pada satu garis lurus oleh putaran dial pemiliknya agar kait jatuh bebas. Posis...",
+   "expectedFile": "footage/gembok-kombinasi-reset/vonis.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Angka rahasia adalah tiga takik sejajar.",
+   "description": "Footage sesudahnya: Seluruh keamanan gembok kombinasi adalah kerahasiaan barisan tiga angka pemiliknya dari orang lain. Kait yang jatuh ke alur sejajar itulah m...",
+   "expectedFile": "footage/gembok-kombinasi-reset/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/gembok-kombinasi-reset/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

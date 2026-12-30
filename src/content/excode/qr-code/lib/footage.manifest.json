@@ -1,0 +1,79 @@
+{
+ "slug": "qr-code",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Coba lihat kode QR di layar ponselmu. Tiga kotak besar di sudutnya bukan hiasan. Tiga kotak itulah yang membuat kamera l...\"",
+   "expectedFile": "footage/qr-code/prolog.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LAHIR DI PABRIK — Dari pelacak komponen jadi kode universal.",
+   "description": "Footage bab: Dari pelacak komponen jadi kode universal. (1994 · Denso Wave). Narasi: QR Code diciptakan Masahiro Hara di Denso Wave, Jepang, pada 1994. Tugas awalnya sederhana: melacak suku cadang mobil di lini perakitan. Barcode lama hanya bisa...",
+   "expectedFile": "footage/qr-code/bab-1.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIGA KOTAK PENEMU — Kamera mencari tiga titik dulu.",
+   "description": "Footage bab: Kamera mencari tiga titik dulu. (Finder Pattern). Narasi: Sebelum membaca isinya, kamera mencari tiga kotak besar di sudut kode. Namanya finder pattern. Dari tiga titik itu, kamera tahu di mana posisi kode dan ke mana ...",
+   "expectedFile": "footage/qr-code/bab-2.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAHAN RUSAK — Sebagian rusak, tetap terbaca.",
+   "description": "Footage bab: Sebagian rusak, tetap terbaca. (Koreksi Kesalahan). Narasi: Data di dalam QR dilindungi mekanisme koreksi kesalahan. Pada level koreksi tertinggi, kode masih bisa dibaca walau sekitar tiga puluh persen areanya rusak atau...",
+   "expectedFile": "footage/qr-code/bab-3.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KENAPA BERTAHAN — Murah, cepat, dan sulit dikalahkan.",
+   "description": "Footage bab: Murah, cepat, dan sulit dikalahkan. (1994 – Kini). Narasi: QR bertahan lebih dari tiga dekade karena tiga hal: murah dibuat, bisa dipindai dari banyak sudut, dan tetap terbaca saat kotor. Satu kotak kecil bisa membawa t...",
+   "expectedFile": "footage/qr-code/bab-4.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Penemu plus pengoreksi.",
+   "description": "Footage penutup jawaban: Jadi tiga kotak di sudut dan koreksi kesalahan bekerja sebagai satu tim. Finder pattern memastikan kamera menemukan kodenya. Koreksi kesalah...",
+   "expectedFile": "footage/qr-code/vonis.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari kertas ke ponsel.",
+   "description": "Footage sesudahnya: Hari ini QR membuka pembayaran, menu restoran, dan tiket di seluruh dunia. Kode dari pabrik tahun 1994 itu kini menjadi jembatan antara bend...",
+   "expectedFile": "footage/qr-code/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/qr-code/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

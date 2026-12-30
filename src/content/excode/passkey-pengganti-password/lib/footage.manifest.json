@@ -1,0 +1,79 @@
+{
+ "slug": "passkey-pengganti-password",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tidak ada kata sandi untuk dicuri. Passkey menyimpan kunci privat di perangkatmu; server hanya menyimpan kunci publik ya...\"",
+   "expectedFile": "footage/passkey-pengganti-password/prolog.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK ADA YANG DICURI SERVER — Rahasia tinggal di rumah.",
+   "description": "Footage bab: Rahasia tinggal di rumah. (Kunci publik saja). Narasi: Saat kamu membuat passkey, perangkatmu membuat pasangan kunci khusus untuk situs itu. Kunci privat tetap di perangkat dan hanya terbuka dengan sidik jari atau w...",
+   "expectedFile": "footage/passkey-pengganti-password/bab-1.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PHISHING GAGAL STRUKTUR — Situs palsu ditolak.",
+   "description": "Footage bab: Situs palsu ditolak. (Terikat origin). Narasi: Respons passkey terikat pada alamat situs yang sebenarnya tempat ia dibuat. Situs tiruan dengan alamat mirip menerima jawaban untuk origin yang salah. Karena it...",
+   "expectedFile": "footage/passkey-pengganti-password/bab-2.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 2019 STANDAR, 2022 MASSAL — Dari spesifikasi ke saku.",
+   "description": "Footage bab: Dari spesifikasi ke saku. (WebAuthn ke passkey). Narasi: WebAuthn distandardisasi W3C pada 2019 sebagai fondasi passkey. Sejak 2022 platform besar merilis passkey sinkron untuk pengguna umum. Kredensial tanpa kata san...",
+   "expectedFile": "footage/passkey-pengganti-password/bab-3.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SIDIK JARI TIDAK PERNAH KELUAR — Membuka kunci, bukan dikirim.",
+   "description": "Footage bab: Membuka kunci, bukan dikirim. (Biometrik lokal). Narasi: Sidik jari atau wajahmu hanya membuka kunci privat di perangkat secara lokal. Data biometrik itu tidak pernah dikirim ke server situs. Yang menyeberang jaringan...",
+   "expectedFile": "footage/passkey-pengganti-password/bab-4.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Server tidak punya rahasiamu untuk dicuri.",
+   "description": "Footage penutup jawaban: Passkey menyimpan kunci publik di server dan kunci privat di perangkatmu. Phishing runtuh karena respons terikat origin situs yang sebenarny...",
+   "expectedFile": "footage/passkey-pengganti-password/vonis.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kata sandi perlahan mundur.",
+   "description": "Footage sesudahnya: Layanan besar kini menawarkan passkey sebagai metode utama masuk akun. Kebocoran basis data kehilangan bahan bakarnya yang paling berharga....",
+   "expectedFile": "footage/passkey-pengganti-password/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/passkey-pengganti-password/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

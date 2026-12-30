@@ -1,0 +1,79 @@
+{
+ "slug": "rice-cooker-termostat",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Nasi matang memutus listriknya sendiri. Strip bimetal rice cooker melengkung tepat saat air habis menandakan nasi sempur...\"",
+   "expectedFile": "footage/rice-cooker-termostat/prolog.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · AIR MENJAGA SUHU 100 — Titik didih stabil.",
+   "description": "Footage bab: Titik didih stabil. (Selama memasak). Narasi: Selama nasi masih dimasak dengan air, suhu dasar panci tidak pernah melebihi titik didih air yang mendidih. Kestabilan suhu 100 derajat itu adalah penanda alami...",
+   "expectedFile": "footage/rice-cooker-termostat/bab-1.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MAGNET MENAHAN SAKELAR — Daya tetap mengalir.",
+   "description": "Footage bab: Daya tetap mengalir. (Selama air ada). Narasi: Magnet termal di dasar panci menahan sakelar pemanasan tetap menyala selama suhu dasar tetap stabil. Arus listrik terus mengalir ke elemen pemanas mempertahanka...",
+   "expectedFile": "footage/rice-cooker-termostat/bab-2.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · AIR HABIS SUHU MELONJAK — Lepas terjadi.",
+   "description": "Footage bab: Lepas terjadi. (Tanda nasi matang). Narasi: Begitu air habis diserap nasi, suhu dasar panci melonjak cepat melampaui titik didih airnya. Lonjakan suhu itu membuat magnet termal kehilangan gaya magnetnya s...",
+   "expectedFile": "footage/rice-cooker-termostat/bab-3.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERPINDAH KE MODE HANGAT — Hangat kecil tersisa.",
+   "description": "Footage bab: Hangat kecil tersisa. (Sakelar terputus). Narasi: Sakelar yang terlepas memutus pemanas besar dan beralih ke elemen hangat berdaya kecil saja. Nasi matang tetap hangat berjam-jam tanpa terus memasak hingga hang...",
+   "expectedFile": "footage/rice-cooker-termostat/bab-4.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Titik didih adalah timernya.",
+   "description": "Footage penutup jawaban: Selama air ada suhu dasar tertahan 100 derajat dan magnet menahan sakelar. Air habis membuat suhu melonjak, magnet lepas, dan mode hangat ak...",
+   "expectedFile": "footage/rice-cooker-termostat/vonis.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nasi tahu kapan ia matang sendiri.",
+   "description": "Footage sesudahnya: Rice cooker tidak berjam ia membaca fisika titik didih airnya saja. Keputusan mematikan pemanas adalah karya strip logam yang melengkung tep...",
+   "expectedFile": "footage/rice-cooker-termostat/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/rice-cooker-termostat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

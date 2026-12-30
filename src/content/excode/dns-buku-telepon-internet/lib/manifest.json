@@ -1,0 +1,247 @@
+{
+ "slug": "dns-buku-telepon-internet",
+ "title": "DNS — Buku Telepon Internet",
+ "subtitle": "Mengetik nama, komputer menanyakan nomornya ke hierarki",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "RFC 1034/1035 · 1983",
+ "eraStart": "1983-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1983",
+ "status": "historis",
+ "statusNote": "Mekanisme hierarkis dan caching DNS adalah standar RFC; implementasi resolver bervariasi antarPenyedia.",
+ "contentWarning": "Konten edukasi jaringan. DNS dijelaskan sebagai infrastruktur publik, bukan alat intrusi.",
+ "hook": "Komputer sebenarnya buta nama google.com. Tanpa DNS, internet berhenti total. Sistem inilah yang menerjemahkan nama menjadi alamat IP lewat hierarki root, TLD, dan otoritatif — dan cache-nya membuat semua itu terasa instan.",
+ "summary": "DNS (Domain Name System) adalah hierarki server yang menerjemahkan nama domain yang mudah diingat manusia menjadi alamat IP numerik. Browser bertanya ke resolver rekursif, yang menelusuri root server, server TLD (.com, .id), lalu server otoritatif domain asal sambil memanfaatkan cache dengan TTL. Spesifikasi dasarnya RFC 1034 dan 1035 pada 1983.",
+ "cast": [
+  {
+   "label": "Resolver rekursif",
+   "caption": "Server yang menerima pertanyaan browser dan menelusuri hierarki DNS sampai menemukan jawaban.",
+   "role": "PENELUSUR",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "wikiTitle": "Domain Name System",
+   "imageUrl": "/assets/photos/dns-buku-telepon-internet/resolver-rekursif.png",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "Server otoritatif",
+   "caption": "Server milik pemilik domain yang memegang catatan resmi alamatnya.",
+   "role": "CATATAN RESMI DOMAIN",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "wikiTitle": "Domain Name System",
+   "imageUrl": "/assets/photos/dns-buku-telepon-internet/server-otoritatif.png",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Hierarki root–TLD–otoritatif",
+   "caption": "Tiga lapis sistem DNS dari root server sampai server domain asal.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "wikiTitle": "Domain Name System",
+   "imageUrl": "/assets/photos/dns-buku-telepon-internet/hierarki-root-tld-otoritatif.jpg",
+   "pageTitle": "File:DomainNameSystem.png",
+   "credit": "www.techtutsonline.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Catatan DNS dan TTL",
+   "caption": "Rekaman A/AAAA beserta masa berlaku cache yang mengendalikan seberapa lama jawaban disimpan.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "wikiTitle": "Domain Name System",
+   "imageUrl": "/assets/photos/dns-buku-telepon-internet/catatan-dns-dan-ttl.png",
+   "pageTitle": "File:DomainNameSystem.png",
+   "credit": "Sakari A. Maaranen",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN",
+   "day": 0,
+   "dateLabel": "Alamat IP",
+   "headline": "Browser butuh nomor.",
+   "lines": [
+    "Server di internet sebenarnya ditemukan lewat alamat IP numerik.",
+    "Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka.",
+    "DNS menjembatani keduanya setiap kali kamu membuka situs."
+   ],
+   "art": "map",
+   "highlight": [
+    "NAMA",
+    "→ IP"
+   ]
+  },
+  {
+   "chapter": "BAB · HIERARKI TIGA LAPIS",
+   "day": 30,
+   "dateLabel": "Root, TLD, otoritatif",
+   "headline": "Bertanya ke atasan.",
+   "lines": [
+    "Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id.",
+    "Ia lalu diarahkan ke server TLD, yang tahu server otoritatif domain tujuan.",
+    "Server otoritatif pemilik domain akhirnya memberi alamat IP-nya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "ROOT",
+    "TLD",
+    "OTORITATIF"
+   ]
+  },
+  {
+   "chapter": "BAB · CACHE MEMPERCEPAT",
+   "day": 60,
+   "dateLabel": "TTL catatan",
+   "headline": "Jawaban disimpan sementara.",
+   "lines": [
+    "Setiap catatan DNS punya TTL, masa berlaku cache-nya.",
+    "Resolver dan browser menyimpan jawaban sampai TTL habis.",
+    "Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TTL",
+    "QUERY TAMBAH CEPAT"
+   ]
+  },
+  {
+   "chapter": "BAB · 1983 DITULIS STANDAR",
+   "day": 90,
+   "dateLabel": "RFC 1034/1035",
+   "headline": "Desain yang awet.",
+   "lines": [
+    "Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035.",
+    "Desain hierarki terdistribusi itu masih menopang internet hari ini.",
+    "Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "1983",
+    "RFC 1034/1035"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Nama adalah alamat sahabat, IP adalah alamat mesin.",
+  "lines": [
+   "Resolver menelusuri root, TLD, lalu otoritatif, dan cache membuat proses ini nyaris tak terasa.",
+   "DNS adalah buku telepon terdistribusi terbesar yang pernah dibuat manusia."
+  ],
+  "art": "map",
+  "dateLabel": "Internet Global",
+  "highlight": [
+   "ROOT",
+   "TLD",
+   "OTORITATIF"
+  ]
+ },
+ "aftermath": {
+  "headline": "DNS‑over‑HTTPS mengubah jalur.",
+  "lines": [
+   "DNS-over-HTTPS dan DNS-over-TLS mengenkripsi pertanyaanmu ke resolver.",
+   "Buku teleponnya sama, amplopnya kini tersegel."
+  ],
+  "art": "archive",
+  "dateLabel": "Keamanan DNS",
+  "highlight": [
+   "DoH",
+   "DoT"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Domain Name System",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 1034 — Domain names",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc1034.txt",
+   "kind": "resmi"
+  },
+  {
+   "label": "RFC 1035 — Implementation",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc1035.txt",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · NAMA UNTUK MANUSIA, ANGKA UNTUK MESIN",
+   "day": 0,
+   "dateLabel": "Alamat IP",
+   "headline": "Browser butuh nomor.",
+   "lines": [
+    "Server di internet sebenarnya ditemukan lewat alamat IP numerik.",
+    "Manusia jauh lebih mudah mengingat nama seperti contoh.id daripada deretan angka.",
+    "DNS menjembatani keduanya setiap kali kamu membuka situs."
+   ],
+   "art": "map",
+   "highlight": [
+    "NAMA",
+    "→ IP"
+   ]
+  },
+  {
+   "chapter": "BAB · HIERARKI TIGA LAPIS",
+   "day": 30,
+   "dateLabel": "Root, TLD, otoritatif",
+   "headline": "Bertanya ke atasan.",
+   "lines": [
+    "Resolver rekursif pertama-tama bertanya ke root server, yang tahu siapa pengelola .com atau .id.",
+    "Ia lalu diarahkan ke server TLD, yang tahu server otoritatif domain tujuan.",
+    "Server otoritatif pemilik domain akhirnya memberi alamat IP-nya."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "ROOT",
+    "TLD",
+    "OTORITATIF"
+   ]
+  },
+  {
+   "chapter": "BAB · CACHE MEMPERCEPAT",
+   "day": 60,
+   "dateLabel": "TTL catatan",
+   "headline": "Jawaban disimpan sementara.",
+   "lines": [
+    "Setiap catatan DNS punya TTL, masa berlaku cache-nya.",
+    "Resolver dan browser menyimpan jawaban sampai TTL habis.",
+    "Sebagian besar kunjunganmu tidak perlu menelusuri hierarki dari awal."
+   ],
+   "art": "archive",
+   "highlight": [
+    "TTL",
+    "QUERY TAMBAH CEPAT"
+   ]
+  },
+  {
+   "chapter": "BAB · 1983 DITULIS STANDAR",
+   "day": 90,
+   "dateLabel": "RFC 1034/1035",
+   "headline": "Desain yang awet.",
+   "lines": [
+    "Pada 1983 Paul Mockapetris menerbitkan spesifikasi DNS dalam RFC 1034 dan 1035.",
+    "Desain hierarki terdistribusi itu masih menopang internet hari ini.",
+    "Setiap ketikan alamatmu sejak itu melewati buku telepon yang sama."
+   ],
+   "art": "archive",
+   "highlight": [
+    "1983",
+    "RFC 1034/1035"
+   ]
+  }
+ ]
+}

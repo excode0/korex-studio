@@ -1,0 +1,223 @@
+{
+ "slug": "antena-uhf-tulang-ikan",
+ "channel": "excode",
+ "title": "Antena UHF Tulang Ikan — Batang yang Menangkap Siaran",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Tulang ikannya menangkap siaranmu. Antena Yagi televisi menangkap gelombang udara melalui direktur-direktur paralel berjenjangnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TULANG IKAN DI ATAP RUMAH — Direktur berjenjang ke depan.",
+   "dateLabel": "Antena Yagi-Uda klasik",
+   "brief": "Antena televisi luar ruangan berbentuk tulang ikan terdiri atas deretan batang logam paralel yang panjangnya menurun bertahap ke arah depannya. Di belakang deretan direktur itu terpasang elemen penggerak yang terhubung kabel koaksial ke tel",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RESONANSI MENANGKAP SIARAN — Frekuensi UHF disetelkan.",
+   "dateLabel": "Panjang setengah gelombang",
+   "brief": "Panjang elemen penggerak antena Yagi disetelkan khusus agar beresonansi tepat pada frekuensi siaran televisi UHF yang diterimanya dari menara pemancar jauh. Resonansi itu membuat elemen penggerak antena menyerap energi gelombang siaran maks",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DIREKTUR MEMFOKUSKAN ARAH — Ke menara pemancar jauh.",
+   "dateLabel": "Jenjang memendek",
+   "brief": "Direktur-direktur paralel antena yang panjangnya memendek berjenjang ke depannya itu memfokuskan tangkapan gelombang siaran ke satu arah presisi. Fokus arah itulah yang membuat antena Yagi harus dirahkan tepat ke menara pemancar televisi di",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · REFLEKTOR DI BELAKANG MENJAGA — Pantulan ikut memperkuat.",
+   "dateLabel": "Batang terpanjang belakang",
+   "brief": "Di belakang elemen penggerak antena Yagi terpasang reflektor tunggal terpanjang yang memantulkan gelombang siaran dari belakang kembali ke elemen penggeraknya itu. Pantulan reflektor itulah yang memperkuat tangkapan antena dan menekan tangk",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Direktur berjenjang memfokuskan siaran jauh.",
+   "dateLabel": "Antena televisi",
+   "brief": "Antena Yagi tulang ikan menangkap gelombang siaran televisi UHF melalui elemen penggerak resonannya yang terhubung kabel koaksial ke televisi penggunanya. Direktur-direktur paralel berjenjang memfokuskan tangkapannya ke menara pemancar jauh",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tulang ikan di atas atap penangkap siaran jauh.",
+   "dateLabel": "Atap rumah",
+   "brief": "Setiap antena televisi luar ruangan adalah jajaran direktur berjenjang yang mengarahkan tangkapannya presisi ke menara pemancar di cakrawala kota penggunanya. Resonansi elemen penggeraknya yang disetelkan membuat siaran lemah dari menara ja",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Elemen penggerak antena Yagi",
+   "caption": "Batang tengah antena televisi yang terhubung kabel koaksial menangkap gelombang siaran UHF dari menara pemancar jauhnya.",
+   "role": "TANGKAP UTAMA",
+   "wikiTitle": "Yagi antenna driven element",
+   "sourceUrl": "https://ru.pinterest.com/pin/a-2-element-direct-feed-yagi-for-multiple-bands-by-wb2vuo--603060206323353233/",
+   "imageUrl": "https://i.pinimg.com/736x/12/17/83/121783ae166cf1894d263a63a56119c2.jpg",
+   "pageTitle": "2 Element Yagi Direct Feed Antenna 2 element yagi antenna, Build your yagi antenna, Diagram of a yagi antenna",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/elemen-penggerak-antena-yagi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/elemen-penggerak-antena-yagi.jpg",
+   "searchQuery": "Yagi antenna driven element yagi"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Direktur paralel antena televisi",
+   "caption": "Batang-batang paralel berjenjang memendek ke depan antena yang memfokuskan tangkapan arah gelombang siaran menara pemancarnya.",
+   "role": "FOKUS ARAH",
+   "wikiTitle": "Yagi directors",
+   "sourceUrl": "https://lbbonline.com/news/How-Art-Directors-Can-Stay-Original-in-the-Age-of-AI-with-Yoshihiro-Yagi",
+   "imageUrl": "https://d3q27bh1u24u2o.cloudfront.net/news/2026-05/Yoshihiro-Yagi-dentsu.t4fK_tk3.png",
+   "pageTitle": "How Art Directors Can Stay Original in the Age of AI with Yoshihiro Yagi LBBOnline",
+   "credit": "lbbonline.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/direktur-paralel-antena-televisi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/direktur-paralel-antena-televisi.png",
+   "searchQuery": "Yagi directors yagi"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Atap rumah penonton TV",
+   "caption": "Tempat antena tulang ikan dipasang menghadap menara pemancar televisi terdekat di kota-kota penggunanya setiap hari.",
+   "role": null,
+   "wikiTitle": "Rooftop antennas",
+   "sourceUrl": "https://ru.pinterest.com/pin/yagi-antennas-with-a-biquad-arrangement-at-the-top--492510909230157067/",
+   "imageUrl": "https://i.pinimg.com/736x/e7/af/0c/e7af0cb02b4bb48a9d783a4b3e48dc28.jpg",
+   "pageTitle": "Yagi Antennas: Boost Your Signal Strength Rooftop antenna installation tips, Roof antenna installation tips, Variable length dip",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/atap-rumah-penonton-tv",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/atap-rumah-penonton-tv.jpg",
+   "searchQuery": "Rooftop antennas yagi"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Resonansi elemen antena Yagi",
+   "caption": "Prinsip panjang elemen setengah gelombang yang menangkap frekuensi siaran televisi UHF tertentu secara efisien di antenanya.",
+   "role": null,
+   "wikiTitle": "Yagi resonance",
+   "sourceUrl": "https://id.made-in-china.com/co_jiasida/product_Dual-Band-144-430MHz-Yagi-Antenna-8-Elements_rurnergug.html",
+   "imageUrl": "https://image.made-in-china.com/2f0j00AbqcoktaZFoE/Dual-Band-144-430MHz-Yagi-Antenna-8-Elements.jpg",
+   "pageTitle": "Antena Yagi dua Band 144/430MHz, 8 elemen - 2026 Antena Yagi, Antena Band Ganda price Made-in-china.com",
+   "credit": "id.made-in-china.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/resonansi-elemen-antena-yagi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/resonansi-elemen-antena-yagi.jpg",
+   "searchQuery": "Resonansi elemen antena Yagi"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

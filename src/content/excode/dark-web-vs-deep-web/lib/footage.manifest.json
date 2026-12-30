@@ -1,0 +1,79 @@
+{
+ "slug": "dark-web-vs-deep-web",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Deep web bukan tempat jahat. Email dan akun bankmu hidup di deep web yang tak terindeks mesin pencari mana pun....\"",
+   "expectedFile": "footage/dark-web-vs-deep-web/prolog.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · EMAILMU DI LAPISAN DALAM — Tak terindeks pencari.",
+   "description": "Footage bab: Tak terindeks pencari. (Deep web privat). Narasi: Inbox email, akun bank, dan riwayat belanja berlanggananmu tidak pernah muncul di hasil pencarian. Semua itu hidup di deep web: web privat berlogin yang mesin p...",
+   "expectedFile": "footage/dark-web-vs-deep-web/bab-1.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DARK WEB IRISAN KECIL — Sengaja disembunyikan.",
+   "description": "Footage bab: Sengaja disembunyikan. (Adress .onion Tor). Narasi: Dark web adalah irisan kecil di dalam deep web yang hanya dapat dicapai melalui jaringan anonimitas seperti Tor. Alamatnya berakhiran .onion dan tidak muncul di...",
+   "expectedFile": "footage/dark-web-vs-deep-web/bab-2.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ANONIMITAS PUNYA DUA WAJAH — Alat sama, tujuan beda.",
+   "description": "Footage bab: Alat sama, tujuan beda. (Jurnalis dan pasar gelap). Narasi: Jaringan Tor yang menopang dark web dipakai jurnalis dan aktivis untuk menghindari sensor negara otoriter. Di sisi sangat kecil lainnya, anonimitas yang sama di...",
+   "expectedFile": "footage/dark-web-vs-deep-web/bab-3.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KEBANYAKAN GELAP ITU BIASA — Privasi bukan kejahatan.",
+   "description": "Footage bab: Privasi bukan kejahatan. (Loser sensasi). Narasi: Liputan sensasional membuat dark web terdengar seperti satu dunia bawah tanah raksasa yang seragam. Kenyataannya sebagian terbesar internet yang tak terindeks a...",
+   "expectedFile": "footage/dark-web-vs-deep-web/bab-4.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua gelap, dua arti berbeda.",
+   "description": "Footage penutup jawaban: Deep web adalah privat berlogin yang tak terindeks untuk miliaran pengguna. Dark web adalah irisan anonimitas kecil beralamat .onion....",
+   "expectedFile": "footage/dark-web-vs-deep-web/vonis.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Privasi ukuran raksasa, anonimitas ukuran kecil.",
+   "description": "Footage sesudahnya: Email dan bankmu sudah berada jauh di lapisan dalam sejak hari pertama. Dark web yang disembunyikan hanyalah pojok kecil di dalamnya....",
+   "expectedFile": "footage/dark-web-vs-deep-web/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/dark-web-vs-deep-web/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

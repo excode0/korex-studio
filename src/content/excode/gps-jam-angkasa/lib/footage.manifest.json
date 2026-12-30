@@ -1,0 +1,79 @@
+{
+ "slug": "gps-jam-angkasa",
+ "channel": "excode",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ponselmu tahu lokasimu sampai hitungan meter — dari jam di langit. Bukan kamera, bukan peta. Jam. Kok bisa?...\"",
+   "expectedFile": "footage/gps-jam-angkasa/prolog.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JAM DI LANGIT — Satelit hanya terus menyiarkan waktu.",
+   "description": "Footage bab: Satelit hanya terus menyiarkan waktu. (Satelit GPS). Narasi: GPS bekerja dengan puluhan satelit yang mengorbit Bumi. Setiap satelit membawa jam atom dan terus menyiarkan dua hal: waktu saat ini, dan posisinya sendiri. Sin...",
+   "expectedFile": "footage/gps-jam-angkasa/bab-1.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · IRISAN LINGKARAN — Satu satelit, satu lingkaran jarak.",
+   "description": "Footage bab: Satu satelit, satu lingkaran jarak. (Trilaterasi). Narasi: Dari satu satelit, ponselmu hanya tahu satu hal: jaraknya ke satelit itu. Di permukaan Bumi, jarak yang sama membentuk lingkaran. Dengan tiga satelit, tiga ling...",
+   "expectedFile": "footage/gps-jam-angkasa/bab-2.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · EFEK RELATIVITAS — Jam di orbit tidak sama dengan jam di Bumi.",
+   "description": "Footage bab: Jam di orbit tidak sama dengan jam di Bumi. (38 Mikrodetik per Hari). Narasi: Di ketinggian orbit, jam satelit berjalan berbeda dibanding jam di permukaan Bumi. Gabungan efek kecepatan dan gravitasi membuat jam satelit bergeser sekitar 38...",
+   "expectedFile": "footage/gps-jam-angkasa/bab-3.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SIAPA YANG MENGHITUNG — Satelit tidak tahu kamu di mana.",
+   "description": "Footage bab: Satelit tidak tahu kamu di mana. (Di Ponselmu). Narasi: Satelit tidak menghitung posisimu. Ia hanya mengumumkan: sekarang jam sekian, dan aku ada di koordinat ini. Semua perhitungan jarak, irisan lingkaran, dan korek...",
+   "expectedFile": "footage/gps-jam-angkasa/bab-4.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Waktu adalah posisi.",
+   "description": "Footage penutup jawaban: Pada dasarnya GPS adalah soal waktu: jam atom di angkasa, sinyal secepat cahaya, dan satu koreksi relativitas. Semua itu bekerja bersamaan a...",
+   "expectedFile": "footage/gps-jam-angkasa/vonis.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Einstein di saku.",
+   "description": "Footage sesudahnya: Tanpa koreksi 38 mikrodetik per hari, navigasi modern bisa meleset kilometer hanya dalam sehari. Jadi setiap kali kamu membuka peta, teori r...",
+   "expectedFile": "footage/gps-jam-angkasa/sesudahnya.mp4",
+   "sourceAsset": "src/content/excode/gps-jam-angkasa/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

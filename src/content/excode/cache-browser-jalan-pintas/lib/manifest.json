@@ -1,0 +1,241 @@
+{
+ "slug": "cache-browser-jalan-pintas",
+ "title": "Cache Browser — Jalan Pintas Tanpa Mengambil Buku Lagi",
+ "subtitle": "Salinan halaman disimpan lokal agar kunjungan berikutnya kilat",
+ "subGenre": "teknologi",
+ "channel": "excode",
+ "region": "Dunia",
+ "yearLabel": "HTTP Caching",
+ "eraStart": "1999-01-01",
+ "dayCounterLabel": "HARI KE-N SEJAK 1999",
+ "status": "historis",
+ "statusNote": "RFC 9111 (2022) mengonsolidasikan spesifikasi cache HTTP; header Cache-Control adalah mekanisme utama modern.",
+ "contentWarning": "Konten edukasi kinerja web. Cache browser dijelaskan sebagai penyimpanan salinan respons yang sah.",
+ "hook": "Kunjungan kedua terasa jauh lebih ringan. Itu kerja cache. Itu kerja cache. Browser menyimpan salinan gambar dan skripnya, lalu bertanya satu hal ke server lewat ETag: masih sama? Jawabannya singkat saja, 304, bukan halaman utuh yang diunduh ulang.",
+ "summary": "Cache HTTP memungkinkan browser dan cache perantara menyimpan respons sesuai header kendali cache (mis. Cache-Control max-age) dan memvalidasinya dengan validator seperti ETag atau Last-Modified (If-None-Match / If-Modified-Since) untuk menerima 304 Not Modified hemat bandwidth. Mekanisme ini distandardisasi dalam RFC 9111 dan membuat web cepat tanpa membebani server.",
+ "cast": [
+  {
+   "label": "ETag validator",
+   "caption": "Sidik jari versi respons yang dipakai browser menanyakan ‘masih sama?’ ke server.",
+   "role": "304 NOT MODIFIED",
+   "color": "#E51B2B",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_cache",
+   "wikiTitle": "Web cache",
+   "imageUrl": "/assets/photos/cache-browser-jalan-pintas/etag-validator.png",
+   "credit": "www.keycdn.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  },
+  {
+   "label": "RFC 9111",
+   "caption": "Spesifikasi cache HTTP modern dari IETF.",
+   "role": "2022",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_cache",
+   "wikiTitle": "Web cache",
+   "imageUrl": "/assets/photos/cache-browser-jalan-pintas/rfc-9111.png",
+   "credit": "kinsta.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "places": [
+  {
+   "label": "Penyimpanan lokal browser",
+   "caption": "Tempat salinan respons web disimpan untuk dipakai ulang.",
+   "color": "#278BFF",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_cache",
+   "wikiTitle": "Web cache",
+   "imageUrl": "/assets/photos/cache-browser-jalan-pintas/penyimpanan-lokal-browser.webp",
+   "credit": "www.geeksforgeeks.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "evidence": [
+  {
+   "label": "Respons 304",
+   "caption": "Jawaban server ‘tidak berubah’ yang membuat browser memakai salinan lokalnya.",
+   "color": "#F5F5F5",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_cache",
+   "wikiTitle": "Web cache",
+   "imageUrl": "/assets/photos/cache-browser-jalan-pintas/respons-304.png",
+   "credit": "surfshark.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi"
+  }
+ ],
+ "milestones": [
+  {
+   "chapter": "BAB · TIDAK UNDUH DARI NOL",
+   "day": 0,
+   "dateLabel": "Salinan lokal",
+   "headline": "Kunjungan kedua lebih ringan.",
+   "lines": [
+    "Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya.",
+    "Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache.",
+    "Gambar dan skrip yang sama tidak perlu menyeberangi internet dua kali."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "CACHE HIT",
+    "SEGAR"
+   ]
+  },
+  {
+   "chapter": "BAB · ETAG BERTANYA DULU",
+   "day": 30,
+   "dateLabel": "If-None-Match",
+   "headline": "Sidik jari ke server.",
+   "lines": [
+    "Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya.",
+    "Server menjawab 304 Not Modified bila versinya tidak berubah.",
+    "Jawaban singkat itu menghemat seluruh isi halaman."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ETAG",
+    "304"
+   ]
+  },
+  {
+   "chapter": "BAB · TTL MENENTUKAN SEGAR TIDAKNYA",
+   "day": 60,
+   "dateLabel": "Max-age",
+   "headline": "Jam kedaluwarsa salinan.",
+   "lines": [
+    "Header Cache-Control memberi masa segar (max-age) pada setiap respons.",
+    "Di dalam masa itu browser tidak perlu bertanya sama sekali.",
+    "Sesudah kedaluwarsa, ia memvalidasi ulang ke server."
+   ],
+   "art": "archive",
+   "highlight": [
+    "MAX-AGE",
+    "EXPIRES"
+   ]
+  },
+  {
+   "chapter": "BAB · SERVER PUN TERBANTU",
+   "day": 90,
+   "dateLabel": "Beban berkurang",
+   "headline": "Ribuan cache di antara.",
+   "lines": [
+    "Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung.",
+    "Sebagian besar permintaan berhenti di cache terdekat, bukan server asal.",
+    "Web cepat adalah web yang jarang mengambil buku yang sama berulang kali."
+   ],
+   "art": "street",
+   "highlight": [
+    "CDN",
+    "TERDISTRIBUSI"
+   ]
+  }
+ ],
+ "verdict": {
+  "headline": "Salinan lokal, pertanyaan singkat.",
+  "lines": [
+   "Browser menyimpan respons segar dan memvalidasinya dengan ETag untuk jawaban 304 hemat.",
+   "Cache HTTP adalah alasan kunjungan kedua terasa ringan."
+  ],
+  "art": "archive",
+  "dateLabel": "HTTP Caching",
+  "highlight": [
+   "ETAG",
+   "304"
+  ]
+ },
+ "aftermath": {
+  "headline": "RFC 9111 mengonsolidasikan.",
+  "lines": [
+   "Spesifikasi cache modern 2022 merapikan semua aturan lama menjadi satu dokumen.",
+   "Jalan pintas browser itu kini adalah infrastruktur resmi web."
+  ],
+  "art": "archive",
+  "dateLabel": "Standar IETF",
+  "highlight": [
+   "RFC 9111"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Web cache",
+   "publisher": "Wikipedia EN",
+   "url": "https://en.wikipedia.org/wiki/Web_cache",
+   "kind": "ensiklopedia"
+  },
+  {
+   "label": "RFC 9111 — HTTP Caching",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc9111.txt",
+   "kind": "resmi"
+  },
+  {
+   "label": "HTTP caching — MDN",
+   "publisher": "MDN Web Docs",
+   "url": "https://developer.mozilla.org/",
+   "kind": "resmi"
+  }
+ ],
+ "premiumChapters": [
+  {
+   "chapter": "BAB · TIDAK UNDUH DARI NOL",
+   "day": 0,
+   "dateLabel": "Salinan lokal",
+   "headline": "Kunjungan kedua lebih ringan.",
+   "lines": [
+    "Pada kunjungan pertama browser menyimpan salinan halaman dan asetnya.",
+    "Kunjungan berikutnya ia memakai salinan itu bila masih segar menurut header cache.",
+    "Gambar dan skrip yang sama tidak perlu menyeberangi internet dua kali."
+   ],
+   "art": "evidence",
+   "highlight": [
+    "CACHE HIT",
+    "SEGAR"
+   ]
+  },
+  {
+   "chapter": "BAB · ETAG BERTANYA DULU",
+   "day": 30,
+   "dateLabel": "If-None-Match",
+   "headline": "Sidik jari ke server.",
+   "lines": [
+    "Sebelum memakai salinan lama, browser dapat bertanya dengan ETag tersimpannya.",
+    "Server menjawab 304 Not Modified bila versinya tidak berubah.",
+    "Jawaban singkat itu menghemat seluruh isi halaman."
+   ],
+   "art": "archive",
+   "highlight": [
+    "ETAG",
+    "304"
+   ]
+  },
+  {
+   "chapter": "BAB · TTL MENENTUKAN SEGAR TIDAKNYA",
+   "day": 60,
+   "dateLabel": "Max-age",
+   "headline": "Jam kedaluwarsa salinan.",
+   "lines": [
+    "Header Cache-Control memberi masa segar (max-age) pada setiap respons.",
+    "Di dalam masa itu browser tidak perlu bertanya sama sekali.",
+    "Sesudah kedaluwarsa, ia memvalidasi ulang ke server."
+   ],
+   "art": "archive",
+   "highlight": [
+    "MAX-AGE",
+    "EXPIRES"
+   ]
+  },
+  {
+   "chapter": "BAB · SERVER PUN TERBANTU",
+   "day": 90,
+   "dateLabel": "Beban berkurang",
+   "headline": "Ribuan cache di antara.",
+   "lines": [
+    "Cache perantara dan CDN menyimpan salinan untuk banyak pengunjung.",
+    "Sebagian besar permintaan berhenti di cache terdekat, bukan server asal.",
+    "Web cepat adalah web yang jarang mengambil buku yang sama berulang kali."
+   ],
+   "art": "street",
+   "highlight": [
+    "CDN",
+    "TERDISTRIBUSI"
+   ]
+  }
+ ]
+}
