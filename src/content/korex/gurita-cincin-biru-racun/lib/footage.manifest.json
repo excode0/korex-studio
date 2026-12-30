@@ -1,0 +1,79 @@
+{
+ "slug": "gurita-cincin-biru-racun",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Seribu kali lebih mematikan dari sianida. Gurita cincin biru kecil Australia membawa racun tetrodotoksin dalam gigitanny...\"",
+   "expectedFile": "footage/gurita-cincin-biru-racun/prolog.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEBESAR BOLA GOLF MEMATIKAN — Cincin biru elektrik.",
+   "description": "Footage bab: Cincin biru elektrik. (Kecilnya menyesatkan). Narasi: Gurita cincin biru dewasa hanya sebesar bola golf hingga dua puluh sentimeter dengan lengan-lengannya yang pendek. Ukuran mungilnya yang tidak mengancam itu men...",
+   "expectedFile": "footage/gurita-cincin-biru-racun/bab-1.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TETRODOTOKSIN RIBUAN KALI — Gigitan nyaris tak terasa.",
+   "description": "Footage bab: Gigitan nyaris tak terasa. (Lebih kuat dari sianida). Narasi: Air liur gurita cincin biru mengandung tetrodotoksin neurotoksin kuat yang ribuan kali lebih mematikan daripada sianida menurut toksikologi perbandingan. Gigita...",
+   "expectedFile": "footage/gurita-cincin-biru-racun/bab-2.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CINCIN MENYALA SAAT TERANCAM — Jangan sentuh aku.",
+   "description": "Footage bab: Jangan sentuh aku. (Sinyal aposematik terang). Narasi: Ketika terancam atau dipegang, gelang-gelang biru elektrik pada kulit gurita cincin biru menyala jauh lebih terang mencolok. Nyala cincin itulah peringatan apos...",
+   "expectedFile": "footage/gurita-cincin-biru-racun/bab-3.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA PENAWAR KHUSUS — Menit-menit kritis korban.",
+   "description": "Footage bab: Menit-menit kritis korban. (Pertolongan napas darurat). Narasi: Tidak ada penawar racun khusus untuk gigitan gurita cincin biru sehingga pertolongan pertama berfokus pada bantuan pernapasan korban segera. Korban yang keracun...",
+   "expectedFile": "footage/gurita-cincin-biru-racun/bab-4.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Golf kecil, racun ribuan kali sianida.",
+   "description": "Footage penutup jawaban: Gurita cincin biru seukuran bola golf membawa tetrodotoksin ribuan kali lebih kuat daripada sianida dalam gigitan nyaris tak terasa dari air...",
+   "expectedFile": "footage/gurita-cincin-biru-racun/vonis.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Cincin elektrik pemegang racun terumbu.",
+   "description": "Footage sesudahnya: Di terumbu karang dangkal Australia gurita mungil bercincin biru itu adalah salah satu hewan paling mematikan per sentimeter tubuhnya mana p...",
+   "expectedFile": "footage/gurita-cincin-biru-racun/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/gurita-cincin-biru-racun/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

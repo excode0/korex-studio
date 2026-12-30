@@ -1,0 +1,79 @@
+{
+ "slug": "jaringan-jamur-pohon-mikoriza",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pohon terhubung di bawah tanah. Jaringan jamur mikoriza menghubungkan akar-akar hutan dalam pertukaran nutrisi yang tak ...\"",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/prolog.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JARIAN DI BAWAH TANAH — Hutan punya urat kedua.",
+   "description": "Footage bab: Hutan punya urat kedua. (Simbiosis akar jamur). Narasi: Akar hampir semua pohon darat bermitra dengan jamur mikoriza di tanah hutan. Benang jamur itu memperluas jangkauan akar hingga meteran dan menghubungkan banyak ...",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/bab-1.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TUKAR GULA DENGAN NUTRISI — Kedua pihak untung.",
+   "description": "Footage bab: Kedua pihak untung. (Pertukaran timbal balik). Narasi: Pohon menyerahkan sebagian gula hasil fotosintesisnya kepada jamur mitra akarnya. Jamur membalasnya dengan air dan mineral tanah yang diserap lebih efisien untu...",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/bab-2.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · POHON INUK DIPERTANYAKAN — Klaim melebihi bukti?",
+   "description": "Footage bab: Klaim melebihi bukti? (Perdebatan sains). Narasi: Buku populer menggambarkan pohon induk mengasuh anakan melalui jaringan jamur yang sama. Studi pelacakan terkini menemukan transfer antarpohon dewasa jauh lebih...",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/bab-3.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JARINGAN NYATA, CERITA LEBIH JAUH — Apa yang terbukti.",
+   "description": "Footage bab: Apa yang terbukti. (Pembedaan penting). Narasi: Jaringan mikoriza dan pertukaran nutrisi antarpohon muda terbukti dalam banyak eksperimen lapangan. Klaim komunikasi sosial dan pengasuhan antarpohon dewasa mas...",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/bab-4.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terhubung nyata, bersosial masih debat.",
+   "description": "Footage penutup jawaban: Jaringan mikoriza menghubungkan akar hutan dalam pertukaran nutrisi. Cerita pohon pengasuh masih diperdebatkan bukti mutakhirnya....",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/vonis.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Di bawah hutan ada internet jamur.",
+   "description": "Footage sesudahnya: Urat kedua hutan ini mengangkut air dan mineral antarpohon. Menjaga tanah hutan berarti menjaga jaringannya tetap utuh....",
+   "expectedFile": "footage/jaringan-jamur-pohon-mikoriza/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/jaringan-jamur-pohon-mikoriza/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

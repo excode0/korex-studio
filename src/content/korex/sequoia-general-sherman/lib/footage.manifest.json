@@ -1,0 +1,79 @@
+{
+ "slug": "sequoia-general-sherman",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"83 meter ke langit. General Sherman sequoia raksasa adalah organisme tunggal terbesar di Bumi berdasarkan volume batangn...\"",
+   "expectedFile": "footage/sequoia-general-sherman/prolog.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · RAKSASA 83 METER — Lingkar 31 meter.",
+   "description": "Footage bab: Lingkar 31 meter. (Volume terbesar Bumi). Narasi: General Sherman tumbuh setinggi sekitar 83 meter dengan lingkar batang lebih dari 31 meter di permukaan tanah. Volume batang kayunya mencapai sekitar 1.487 mete...",
+   "expectedFile": "footage/sequoia-general-sherman/bab-1.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEBIH DARI DUA MILENIUM — Selamat dari api.",
+   "description": "Footage bab: Selamat dari api. (Usia purba sequoia). Narasi: General Sherman diperkirakan berusia lebih dari dua ribu tahun berdasarkan lingkar tahun pertumbuhan sebandingnya. Kulit kayunya yang tebal dan berserat telah m...",
+   "expectedFile": "footage/sequoia-general-sherman/bab-2.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · lolos era penebangan — Taman nasional menyelamatkan.",
+   "description": "Footage bab: Taman nasional menyelamatkan. (Hampir punah raksasa). Narasi: Banyak sequoia raksasa raksasa sebayanya ditebang pada era penebangan abad ke-19 yang masif di California. General Sherman selamat dan kawasan Giant Forest akhi...",
+   "expectedFile": "footage/sequoia-general-sherman/bab-3.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BESARNYA TAK TERGANTI — Satu batang hidup.",
+   "description": "Footage bab: Satu batang hidup. (Organisme terbesar). Narasi: General Sherman bukan hutan melainkan satu pohon tunggal yang tumbuh terus sejak sebelum Romawi kuno runtuh. Cabang-cabangnya yang masif menampung ekosistem pen...",
+   "expectedFile": "footage/sequoia-general-sherman/bab-4.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu pohon, terbesar di Bumi.",
+   "description": "Footage penutup jawaban: Volume batang General Sherman sekitar 1.487 meter kubik menetapkannya sebagai organisme terbesar. Usia dua milenium dan kulit tahan apinya a...",
+   "expectedFile": "footage/sequoia-general-sherman/vonis.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa yang lebih tua dari republik di sekelilingnya.",
+   "description": "Footage sesudahnya: General Sherman telah tumbuh kira-kira sejak sebelum Kekaisaran Romawi runtuh. Taman nasional menjaganya sebagai pohon tunggal terbesar plan...",
+   "expectedFile": "footage/sequoia-general-sherman/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/sequoia-general-sherman/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

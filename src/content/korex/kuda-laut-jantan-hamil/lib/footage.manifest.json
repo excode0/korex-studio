@@ -1,0 +1,79 @@
+{
+ "slug": "kuda-laut-jantan-hamil",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jantan yang mengandung anak. Kuda laut jantan menyimpan ratusan anak dalam kantung perutnya hingga menetas sempurna....\"",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/prolog.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BETINA MENITIPKAN TELUR — Tari ekor terjalin.",
+   "description": "Footage bab: Tari ekor terjalin. (Ritual kawin). Narasi: Pasangan kuda laut menari dengan ekor saling terjalin sebelum kawin selama beberapa menit lamanya. Betina kemudian memindahkan telurnya ke dalam kantung pengera...",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · AYAH MENGANDUNG — Kantung memberi makan.",
+   "description": "Footage bab: Kantung memberi makan. (Minggu-minggu kehamilan). Narasi: Selama berminggu-minggu jantan mengandung ratusan telur di dalam kantung pengeramannya yang kaya pembuluh darah. Kantung itu memberi oksigen dan nutrisi yang di...",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LAHIR SEBAGAI MINIATUR — Langsung berenang.",
+   "description": "Footage bab: Langsung berenang. (Hari kelahiran). Narasi: Saat menetas, anak kuda laut keluar sebagai miniatur sempurna dari kantung ayahnya. Mereka langsung berenang dan berburu makanan sendiri tanpa fase larva melaya...",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATU-SATUNYA KEHAMILAN JANTAN — Ikan yang terbalik.",
+   "description": "Footage bab: Ikan yang terbalik. (Keunikan evolusi). Narasi: Kuda laut adalah satu-satunya kelompok hewan yang jantannya mengandung anak secara nyata hingga lahir. Betina yang memilih-milih jantan dengan kantung terbaik a...",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ayah yang mengandung adalah ikan.",
+   "description": "Footage penutup jawaban: Betina menitipkan telur ke kantung khusus perut jantan. Anak lahir sebagai miniatur sempurna yang langsung berenang....",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/vonis.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perut jantan adalah rumah anaknya.",
+   "description": "Footage sesudahnya: Kantung pengeraman memberi makan dan oksigen ratusan anak sekaligus. Evolusi menulis kehamilan dalam versi ayah di padang lamun....",
+   "expectedFile": "footage/kuda-laut-jantan-hamil/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kuda-laut-jantan-hamil/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

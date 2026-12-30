@@ -1,0 +1,79 @@
+{
+ "slug": "belalang-sembah-predator",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Berdoa ternyata menyambar. Belalang sembah memegang kaki depannya berdoa lalu menyambar korbannya dalam milidetik kilat....\"",
+   "expectedFile": "footage/belalang-sembah-predator/prolog.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERDOA ADALAH PENYAMARAN — Menipu korbannya.",
+   "description": "Footage bab: Menipu korbannya. (Kaki terlipat rapat). Narasi: Belalang sembah duduk diam di dedaunan dengan kaki depan berduri terlipat rapat di depannya menyerupai orang yang sedang berdoa khusyuk. Postur berdoa itu adala...",
+   "expectedFile": "footage/belalang-sembah-predator/bab-1.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MATA SEGITIGA MENILAI JARAK — Kepala menoleh bebas.",
+   "description": "Footage bab: Kepala menoleh bebas. (Stereoskopik langka serangga). Narasi: Kepala segitiga belalang sembah dapat menoleh berputar bebas memandang ke belakangnya seperti kepala burung hantu yang berputar. Dua mata majemuk besarnya membe...",
+   "expectedFile": "footage/belalang-sembah-predator/bab-2.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SAMBARAN MILIDETIK KAKI DURI — Korban tak sempat lari.",
+   "description": "Footage bab: Korban tak sempat lari. (Terbuka menutup mengunci). Narasi: Ketika korbannya mendekati jangkauan tangkapnya, kaki depan berengsel belalang sembah itu terbuka menyambar menutup dalam hitungan milidetik kilat yang tak terl...",
+   "expectedFile": "footage/belalang-sembah-predator/bab-3.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIAM BERJAM-JAM MENUNGGU — Satu serangan menentukan.",
+   "description": "Footage bab: Satu serangan menentukan. (Kesabaran penyergap total). Narasi: Belalang sembah dapat berdiam tak bergerak berjam-jam penuh di dedaunan menunggu satu serangga korban yang lewat dalam jangkauannya. Seluruh hidup penyergapnya ...",
+   "expectedFile": "footage/belalang-sembah-predator/bab-4.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Berdoa untuk menyergap dalam milidetik.",
+   "description": "Footage penutup jawaban: Belalang sembah duduk berpose berdoa dengan kaki depan berduri terlipatnya lalu menyambar terbuka menutup dalam hitungan milidetik kilat men...",
+   "expectedFile": "footage/belalang-sembah-predator/vonis.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Predator berdoa yang tak pernah meleset jaraknya.",
+   "description": "Footage sesudahnya: Tidak ada serangga lain yang pose berdoanya lebih menipu daripada belalang sembah berdiam berjam-jam menunggu korbannya mendekat sendiri kep...",
+   "expectedFile": "footage/belalang-sembah-predator/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/belalang-sembah-predator/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

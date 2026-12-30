@@ -1,0 +1,79 @@
+{
+ "slug": "baobab-simpan-air",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ribuan liter dalam batangnya. Baobab Afrika menyimpan air musim hujan dalam batang botol raksasanya untuk musim kemarau....\"",
+   "expectedFile": "footage/baobab-simpan-air/prolog.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BOTOL RAKSASA SABANA — Ciri baobab terkenal.",
+   "description": "Footage bab: Ciri baobab terkenal. (Batang menggembung). Narasi: Batang baobab menggembung sangat besar membentuk profil botol raksasa yang khas di cakrawala sabana Afrika. Ukuran batangnya yang luar biasa itu bukan tanpa fun...",
+   "expectedFile": "footage/baobab-simpan-air/bab-1.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENYIMPAN MUSIM HUJAN — Spons kayu raksasa.",
+   "description": "Footage bab: Spons kayu raksasa. (Ribuan liter air). Narasi: Pada musim hujan baobab menyerap air sebanyak-banyaknya dan menyimpannya dalam jaringan parenkim batangnya yang lunak. Jaringan spons raksasa itu dapat menampun...",
+   "expectedFile": "footage/baobab-simpan-air/bab-2.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · GUGUR DAUN SAAT KERING — Hemat air total.",
+   "description": "Footage bab: Hemat air total. (Strategi kemarau). Narasi: Pada puncak musim kemarau baobab menggugurkan daunnya untuk menghentikan penguapan air dari tajuknya sama sekali. Tanpa daun pohon itu hidup semata-mata dari si...",
+   "expectedFile": "footage/baobab-simpan-air/bab-3.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HIDUP RIBUAN TAHUN KERING — Umur milenium.",
+   "description": "Footage bab: Umur milenium. (Pohon purba sabana). Narasi: Baobab dapat hidup ribuan tahun di sabana kering berkat simpanan air dan ketahanan batangnya yang luar biasa itu. Batangnya yang berongga sebagian bahkan menjad...",
+   "expectedFile": "footage/baobab-simpan-air/bab-4.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Batangnya adalah tangki musim hujannya.",
+   "description": "Footage penutup jawaban: Baobab menyimpan ribuan liter air dalam jaringan spons batangnya yang raksasa untuk kemarau panjang. Menggugurkan daun di puncak kering meng...",
+   "expectedFile": "footage/baobab-simpan-air/vonis.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pohon yang minum dari tabungnya sendiri.",
+   "description": "Footage sesudahnya: Selama ribuan tahun baobab bertahan sabana kering dengan air simpanan batangnya sendiri. Profil botol raksasanya adalah arsitektur bertahan ...",
+   "expectedFile": "footage/baobab-simpan-air/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/baobab-simpan-air/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

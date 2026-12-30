@@ -1,0 +1,79 @@
+{
+ "slug": "bersin-awam-kecepatan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bersin bukan semprotan lurus seperti pistol air. Penelitian pencitraan cepat 2014 menunjukkan udara bersin membentuk awa...\"",
+   "expectedFile": "footage/bersin-awam-kecepatan/prolog.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BUKAN SEMPROTAN LURUS — Awan, bukan garis.",
+   "description": "Footage bab: Awan, bukan garis. (Model lama ditantang). Narasi: Model lama membayangkan tetesan besar meluncur lalu jatuh dalam satu-dua meter. Pengamatan baru menunjukkan udara bersin membentuk awan turbulen yang terus berg...",
+   "expectedFile": "footage/bersin-awam-kecepatan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SAMPAI TUJUH METER — Lebih jauh dari dugaan.",
+   "description": "Footage bab: Lebih jauh dari dugaan. (Pencitraan 2014). Narasi: Tim MIT 2014 merekam batuk dan bersin dengan pencitraan kecepatan tinggi. Awan turbulennya teramati merambat hingga sekitar tujuh sampai delapan meter. Sebagian...",
+   "expectedFile": "footage/bersin-awam-kecepatan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TETESAN KECIL MELAYANG — Ringan dan bertahan.",
+   "description": "Footage bab: Ringan dan bertahan. (Puluhan mikrometer). Narasi: Tetesan besar memang jatuh cepat karena gravitasi dan inersia. Tetesan kecil puluhan mikrometer terbawa arus awan dan melayang lama. Dua populasi tetesan berper...",
+   "expectedFile": "footage/bersin-awam-kecepatan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MODEL BARU SEDANG DIBANGUN — Detailnya terus diperbaiki.",
+   "description": "Footage bab: Detailnya terus diperbaiki. (Fisika fluida populer). Narasi: Hasil 2014 memicu riset baru tentang ventilasi ruangan dan sebaran aerosol. Para fisikawan masih memodelkan suhu, kelembapan, dan ukuran tetesan secara rinci. B...",
+   "expectedFile": "footage/bersin-awam-kecepatan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bukan angin, melainkan awan.",
+   "description": "Footage penutup jawaban: Bersin menciptakan awan turbulen yang meluncur bermeter-meter membawa tetesan melayang. Model dua meter yang lama kini dianggap terlalu sede...",
+   "expectedFile": "footage/bersin-awam-kecepatan/vonis.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mempengaruhi studi ventilasi.",
+   "description": "Footage sesudahnya: Temuan ini membentuk kembali cara ilmuwan memodelkan sebaran udara dalam ruangan. Kamera kecepatan tinggi mengajarkan hal baru dari reflex p...",
+   "expectedFile": "footage/bersin-awam-kecepatan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/bersin-awam-kecepatan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

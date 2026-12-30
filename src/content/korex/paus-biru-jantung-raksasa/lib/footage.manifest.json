@@ -1,0 +1,79 @@
+{
+ "slug": "paus-biru-jantung-raksasa",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jantung paus biru bisa seberat mobil kecil. Aortanya cukup lebar untuk manusia berenang di dalamnya — itu bukan hiperbol...\"",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/prolog.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERBESAR YANG PERNAH HIDUP — Lebih panjang dari pesawat Boeing 737.",
+   "description": "Footage bab: Lebih panjang dari pesawat Boeing 737. (±30 meter). Narasi: Paus biru dewasa dapat mencapai panjang sekitar 30 meter. Itu lebih panjang daripada pesawat penumpang Boeing 737. Beratnya sendiri melebihi 170 ton — hewan ter...",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/bab-1.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JANTUNG SEBESAR MOBIL — Aorta selebar terowongan.",
+   "description": "Footage bab: Aorta selebar terowongan. (±180 kilogram). Narasi: Jantung paus biru dilaporkan berbobot sekitar 180 kilogram. Pembuluh aortanya cukup lebar untuk manusia masuk — perbandingan anatomi yang sering dikutip. Setiap...",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/bab-2.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DETAK DIREM — Turun sampai ±8 per menit.",
+   "description": "Footage bab: Turun sampai ±8 per menit. (Saat menyelam dalam). Narasi: Studi 2019 memasang sensor pada paus biru bebas di Monterey Bay. Saat menyelam dalam, detak jantungnya turun hingga sekitar 8 kali per menit. Itu mode hemat oks...",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/bab-3.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LIDAH SEBERAT GAJAH — Satu organ, satu gajah.",
+   "description": "Footage bab: Satu organ, satu gajah. (Di dalam mulutnya). Narasi: Lidah paus biru saja beratnya disebut setara seekor gajah dewasa. Mulutnya yang sangat besar menelan air samudra penuh kril dalam sekali teguk. Raksasa ini sebe...",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/bab-4.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Raksasa dengan pompa raksasa.",
+   "description": "Footage penutup jawaban: Paus biru adalah hewan terberat yang pernah hidup, jantungnya sebesar mobil kecil. Di kedalaman, denyutnya melambat hingga setara detak sipu...",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/vonis.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Populasinya pulih pelan-pelan.",
+   "description": "Footage sesudahnya: Setelah diburu besar-besaran abad lalu, populasi paus biru kini dilindungi dan tumbuh perlahan. Raksasa ini adalah bukti pemulihan spesies m...",
+   "expectedFile": "footage/paus-biru-jantung-raksasa/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/paus-biru-jantung-raksasa/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

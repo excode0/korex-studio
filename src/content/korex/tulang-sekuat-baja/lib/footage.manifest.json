@@ -1,0 +1,79 @@
+{
+ "slug": "tulang-sekuat-baja",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Per gram beratnya, tulang menahan beban setara baja. Rahasianya bukan bahan tunggal, melainkan komposit — mineral keras ...\"",
+   "expectedFile": "footage/tulang-sekuat-baja/prolog.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LEBIH RINGAN, SAMA KUAT — Perbandingan yang adil memakai massa.",
+   "description": "Footage bab: Perbandingan yang adil memakai massa. (Per satuan berat). Narasi: Sebatang baja tentu lebih kuat daripada sebatang tulang yang sama volumenya. Tapi per gram beratnya, kisahnya berbalik: tulang menahan beban tekan sangat indruk...",
+   "expectedFile": "footage/tulang-sekuat-baja/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPOSIT HIDUP — Keras dan lentur sekaligus.",
+   "description": "Footage bab: Keras dan lentur sekaligus. (Mineral plus protein). Narasi: Sebagian besar tulang adalah mineral kalsium fosfat yang keras dan rapuh sendirian. Kolagen yang lentur mengikat mineral itu menjadi satu kesatuan tangguh. Hasi...",
+   "expectedFile": "footage/tulang-sekuat-baja/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RETAK TIDAK LANGSUNG PECAH — Serat menahan retakan.",
+   "description": "Footage bab: Serat menahan retakan. (Ketangguhan fraktur). Narasi: Saat retakan mulai terbentuk, serat kolagen menahan ujungnya. Energi retak diserap, bukan diteruskan menjadi patahan besar. Tulang patah memang, tapi jauh lebih...",
+   "expectedFile": "footage/tulang-sekuat-baja/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TULANG MEMPERBAIKI DIRI — Baja tidak bisa.",
+   "description": "Footage bab: Baja tidak bisa. (Remodeling terus). Narasi: Tulang adalah jaringan hidup yang terus-menerus dirombak dan diperbaiki sel-selnya. Bagian lemah diganti, kepadatan disesuaikan dengan beban harian. Baja buatan...",
+   "expectedFile": "footage/tulang-sekuat-baja/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Beton bertulang versi kehidupan.",
+   "description": "Footage penutup jawaban: Mineral keras plus kolagen lentur membuat tulang tangguh per beratnya. Ia bukan sekadar penyangga — ia material komposit yang hidup dan memp...",
+   "expectedFile": "footage/tulang-sekuat-baja/vonis.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ditiru rekayasa material.",
+   "description": "Footage sesudahnya: Struktur komposit tulang menginspirasi material rekayasa tangguh dan ringan. Kerangka 200 juta tahun evolusi itu masih memimpin kelasnya....",
+   "expectedFile": "footage/tulang-sekuat-baja/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tulang-sekuat-baja/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

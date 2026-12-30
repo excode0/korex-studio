@@ -1,0 +1,223 @@
+{
+ "slug": "hiu-gergaji-paruh",
+ "channel": "korex",
+ "title": "Hiu Gergaji — Paruh Gergaji Pemangsa Dasar Laut",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Paruhnya adalah gergaji. Hiu gergaji sawfish mengayunkan paruh bergiginya menyambar ikan-ikan dasar laut tropis.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PARUH SEPERTI GERGAJI KAYU — Gigi lateral berjejer.",
+   "dateLabel": "Moncong datar memanjang",
+   "brief": "Moncong sawfish memanjang menjadi paruh datar panjang yang kedua sisinya berjejer gigi-gigi lateral tajam menyerupai gergaji kayu. Paruh gergaji yang luar biasa itu adalah struktur kepala paling khas di antara semua ikan bertulang rawan par",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · AYUNAN MENYAMBAR MANGSA — Ikan dasar lumpur.",
+   "dateLabel": "Kanan kiri mematikan",
+   "brief": "Sawfish mengayunkan paruh gergajinya menyambar ke kanan dan kiri dengan kecepatan kilat di air dangkal berlumpur habitatnya itu. Ayunan paruh itu melumpuhkan ikan-ikan kecil dan krustasea dasar laut yang menjadi mangsa utamanya di dasar lum",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SENSOR LISTRIK DI PARUH — Melihat dengan listrik.",
+   "dateLabel": "Mendeteksi mangsa terkubur",
+   "brief": "Paruh gergaji sawfish dipenuhi pori-pori sensori yang mendeteksi medan listrik lemah mangsa yang terkubur di bawah lumpur laut dangkalnya. Deteksi listrik itulah yang memungkinkannya menemukan mangsa yang tidak terlihat sama sekali di dasar",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TERANCAM PUNAH KRITIS — Muara hilang sirip diburu.",
+   "dateLabel": "Semua spesies sawfish",
+   "brief": "Seluruh spesies sawfish yang masih hidup kini diklasifikasikan terancam punah secara kritis oleh daftar merah IUCN dunia. Perburuan siripnya yang berharga dan hilangnya habitat muara tropisnya telah memusnahkan sebagian besar populasinya di",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gergaji hidup yang mendeteksi listrik mangsanya.",
+   "dateLabel": "Iktiologi sawfish",
+   "brief": "Paruh datar sawfish berjejer gigi lateral berfungsi ganda sebagai sensor medan listrik mangsa dan senjata ayunan serang dasar laut tropisnya. Seluruh spesies hiu gergaji kini terancam punah kritis oleh perburuan sirip dan hilangnya habitat ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Paruh gergaji yang hampir hilang dari laut.",
+   "dateLabel": "Muara tropis",
+   "brief": "Tidak ada ikan lain yang berparuh gergaji datar bergigi lateral yang mendeteksi listrik dan menyerang mangsanya sekaligus di dasar lumpur tropis. Sawfish kritis terancam itu adalah fosil hidup berparuh gergaji yang nyaris lenyap dari lautan",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Paruh gergaji sawfish",
+   "caption": "Moncong datar memanjang bergigi lateral yang berfungsi sensor listrik sekaligus senjata serang dasar laut tropisnya.",
+   "role": "GERGAJI HIDUP",
+   "wikiTitle": "Sawfish",
+   "sourceUrl": "https://www.discoverwildlife.com/animal-facts/fish/sawfish-of-the-world",
+   "imageUrl": "https://c02.purpledshub.com/uploads/sites/62/2019/04/David-Morgan-largetooth-sawfish-4e5b5f9.png?webp=1&w=1200",
+   "pageTitle": "Sawfish of the world - Discover Wildlife",
+   "credit": "www.discoverwildlife.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/paruh-gergaji-sawfish",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/paruh-gergaji-sawfish.webp",
+   "searchQuery": "Sawfish"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gigi lateral paruh sawfish",
+   "caption": "Deretan gigi tajam sepanjang paruh gergaji yang menusuk mangsa saat paruh itu diayunkan menyambar ikan dasarnya.",
+   "role": "GIGI TAJAM",
+   "wikiTitle": "Sawfish rostrum",
+   "sourceUrl": "https://www.australiangeographic.com.au/nature-wildlife/2017/08/gallery-the-endangered-sawfish/",
+   "imageUrl": "https://www.australiangeographic.com.au/wp-content/uploads/2018/06/IMG_7176-AD.jpg?quality=75",
+   "pageTitle": "Gallery: The endangered sawfish - Australian Geographic",
+   "credit": "www.australiangeographic.com.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gigi-lateral-paruh-sawfish",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gigi-lateral-paruh-sawfish.jpg",
+   "searchQuery": "Sawfish rostrum sawfish"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Muara dan dasar laut tropis",
+   "caption": "Perairan dangkal tropis berlumpur tempat sawfish berparuh gergaji berburu ikan dasar lautnya setiap hari.",
+   "role": null,
+   "wikiTitle": "Tropical estuaries",
+   "sourceUrl": "https://www.pinterest.com/pin/palms-in-2024--365636063513212655/",
+   "imageUrl": "https://i.pinimg.com/736x/9f/39/bc/9f39bcdb0a04758c192c0512715a60ae.jpg",
+   "pageTitle": "Mangrove Palm (Nypa fruticans) in Indian & Pacific Ocean Estuaries Nipa palm, Tropical mangrove forest, Mangrove plants",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/muara-dan-dasar-laut-tropis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/muara-dan-dasar-laut-tropis.jpg",
+   "searchQuery": "Tropical estuaries"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Fungsi paruh sawfish ganda",
+   "caption": "Penelitian sensorik yang membuktikan paruh gergaji sawfish mendeteksi medan listrik mangsa sekaligus menyerangnya.",
+   "role": null,
+   "wikiTitle": "Sawfish rostrum function",
+   "sourceUrl": "https://de.pinterest.com/pin/science-and-natural-history--526428643921155921/",
+   "imageUrl": "https://i.pinimg.com/originals/85/bc/16/85bc16b320138c7a71f3c13009bae788.jpg",
+   "pageTitle": "Antique Sawfish Rostrum on Turned Ebonized Wood Stand Esporas, Animales prehistÃ³ricos, Craneo",
+   "credit": "de.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/fungsi-paruh-sawfish-ganda",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/fungsi-paruh-sawfish-ganda.jpg",
+   "searchQuery": "Sawfish rostrum function"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

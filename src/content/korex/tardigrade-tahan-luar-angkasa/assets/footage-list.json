@@ -1,0 +1,229 @@
+{
+ "slug": "tardigrade-tahan-luar-angkasa",
+ "channel": "korex",
+ "title": "Tardigrade — Hewan yang Bertahan di Luar Angkasa",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bertahan di luar angkasa. Tardigrade mikroskopis bertahan hidup dalam vakum antariksa dalam keadaan kriptobiotik keringnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENGERING MENJADI TUN — Metabolisme berhenti.",
+   "dateLabel": "Kriptobiosis kering",
+   "brief": "Saat lingkungannya mengering tardigrade mengerutkan tubuhnya dan memasuki keadaan tun yang nyaris tanpa air sama sekali. Metabolismenya berhenti total seperti benih kering yang menunggu hujan membangunkannya kembali sewaktu-waktu. Keadaan t",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TERPAPAR VAKUM ORBIT — FOTON luar angkasa Eropa.",
+   "dateLabel": "Eksperimen 2007–2008",
+   "brief": "Pada 2007 dan 2008 misi luar angkasa Eropa memaparkan tardigrade kering ke vakum ruang terbuka di orbit rendah Bumi. Di luar sana tidak ada udara, tidak ada tekanan, dan radiasi kosmik penuh menghantam tubuh kering mereka. Eksperimen ekstre",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BANYAK BERTAHAN HIDUP — Bangun setelah orbit.",
+   "dateLabel": "Kembali bereproduksi",
+   "brief": "Setelah kembali ke Bumi, banyak tardigrade kering yang terpapar vakum itu bangun hidup kembali dalam air. Mereka kemudian bergerak, makan, dan bereproduksi normal seperti tidak pernah pergi ke luar angkasa sama sekali. Kelangsungan hidup pa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · EXTREMOFIL PALING TANGGUH — Tidak terkalahkan kering.",
+   "dateLabel": "Beruang air mikro",
+   "brief": "Tardigrade kini dianggap salah satu hewan ekstremofil paling tangguh yang diketahui sains di Bumi dan luar angkasa. Kemampuannya bertahan vakum, radiasi, dan kekeringan ekstrem bertahun-tahun melampaui semua hewan multiseluler lain. Beruang",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hewan kecil yang menaklukkan vakum.",
+   "dateLabel": "Astrobiologi tardigrade",
+   "brief": "Tardigrade kering bertahan hidup terpapar vakum luar angkasa pada eksperimen 2007–2008 dan bereproduksi kembali. Tun kriptobiotiknya menghentikan metabolisme total menunggu air kembali membangunkannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tun kering yang pergi ke luar angkasa.",
+   "dateLabel": "Air mikro",
+   "brief": "Beruang air mikroskopis itu tidur kering bertahun-tahun lalu bangun di lingkungannya yang basah. Ekstremofil paling tangguh Bumi itu tersembunyi dalam setetes air lumut mana pun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tardigrade kriptobiotik",
+   "caption": "Beruang air mikroskopis dalam keadaan kering tun yang bertahan bertahun-tahun tanpa metabolisme aktif sama sekali.",
+   "role": "TUN KERING",
+   "wikiTitle": "Tardigrade",
+   "sourceUrl": "https://thetwinpost.wordpress.com/2019/04/12/the-tardigrade/",
+   "imageUrl": "https://thetwinpost.wordpress.com/wp-content/uploads/2019/04/tardigrade-animal.jpg",
+   "pageTitle": "Hereâs What You Need To Know About This Creature- The Tardigrade - The Twin Post",
+   "credit": "thetwinpost.wordpress.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tardigrade-kriptobiotik.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png?width=1400",
+   "existingFile": "photos/tardigrade-kriptobiotik.png",
+   "sizeBytes": 903974,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tardigrade-kriptobiotik.jpg",
+   "searchQuery": "Tardigrade"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Vakum luar angkasa orbit",
+   "caption": "Ruang hampa udara luar atmosfer tempat tardigrade kering diuji bertahan hidup pada eksperimen 2007.",
+   "role": "VAKUM ORBIT",
+   "wikiTitle": "Space vacuum",
+   "sourceUrl": "https://uk.pinterest.com/ideas/tardigrade-in-space/900603280939/",
+   "imageUrl": "https://i.pinimg.com/originals/fe/b2/95/feb29511e8cc0ceff23faa3f2afd659a.jpg?nii=t",
+   "pageTitle": "Tardigrade in Space",
+   "credit": "uk.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vakum-luar-angkasa-orbit.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolbenluftpumpe_hg.jpg?width=1400",
+   "existingFile": "photos/vakum-luar-angkasa-orbit.jpg",
+   "sizeBytes": 480973,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vakum-luar-angkasa-orbit.jpg",
+   "searchQuery": "Space vacuum tardigrade"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Lapisan lumut dan air mikro",
+   "caption": "Habitat mikro tempat tardigrade hidup dan mengering melindungi dirinya dari kekeringan lingkungannya.",
+   "role": null,
+   "wikiTitle": "Moss water films",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=TgIRzdFvaO0",
+   "imageUrl": "https://i.ytimg.com/vi/TgIRzdFvaO0/maxresdefault.jpg",
+   "pageTitle": "March of the Tardigrade (Moss Piglet, Water Bear) - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lapisan-lumut-dan-air-mikro",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lapisan-lumut-dan-air-mikro.jpg",
+   "searchQuery": "Moss water films tardigrade"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Eksperimen FOTON tardigrade",
+   "caption": "Misi luar angkasa Eropa yang memaparkan tardigrade kering ke vakum orbit rendah pada 2007 hingga 2008.",
+   "role": null,
+   "wikiTitle": "FOTON tardigrade experiment",
+   "sourceUrl": "https://ru.pinterest.com/skeleking_/tardigrades/",
+   "imageUrl": "https://i.pinimg.com/originals/34/3c/3c/343c3c60e2e1ecff4e411cc68091fcb0.jpg",
+   "pageTitle": "85 Tardigrades ideas in 2025 tardigrade, moss piglet, water bear",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/eksperimen-foton-tardigrade",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/eksperimen-foton-tardigrade.jpg",
+   "searchQuery": "Tardigrade"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

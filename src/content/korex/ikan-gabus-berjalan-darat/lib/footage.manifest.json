@@ -1,0 +1,79 @@
+{
+ "slug": "ikan-gabus-berjalan-darat",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Berjalan di darat dengan siripnya. Ikan gabus snakehead berjalan di darat dan bernapas udara langsung seperti amfibi....\"",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/prolog.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SIRIP MENJADI KAKI — Melompat dan merayap.",
+   "description": "Footage bab: Melompat dan merayap. (Berjalan di lumpur darat). Narasi: Sirip dada dan anal gabus snakehead yang berotot memungkinkannya gerakan merayap melompat di lumpur dan darat yang terbuka. Di darat ikan gabus bergerak dengan ...",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/bab-1.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERNAPAS UDARA LANGSUNG — Di atas insang biasa.",
+   "description": "Footage bab: Di atas insang biasa. (Organ suprabrankial). Narasi: Di atas insangnya gabus snakehead memiliki organ suprabrankial khusus yang kaya pembuluh darah untuk menyerap udara atmosfer langsung. Organ tambahan itulah yan...",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/bab-2.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERTAHAN DI KOLAM MENGUAP — Menunggu hujan kembali.",
+   "description": "Footage bab: Menunggu hujan kembali. (Musim kemarau tropis). Narasi: Saat kolam habitatnya menguap kering di musim kemarau tropis, gabus snakehead bertahan hidup di lumpur lembab berhari-hari lamanya. Ia membenamkan diri di lumpu...",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/bab-3.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MIGRASI DARAT MUSIM HUJAN — Koloni baru ditumbuhi.",
+   "description": "Footage bab: Koloni baru ditumbuhi. (Berjalan antar kolam). Narasi: Pada musim hujan gabus-gabus snakehead berjalan darat bermigrasi dari kolam yang satu ke kolam lain yang terisi air barunya. Perjalanan darat bermeter-meter ant...",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/bab-4.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ikan yang berjalan keluar airnya sendiri.",
+   "description": "Footage penutup jawaban: Gabus snakehead berjalan di darat dengan sirip ototnya dan bernapas udara atmosfer langsung melalui organ suprabrankial di atas insangnya. K...",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/vonis.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Amfibi berkepala ular di lumpur tropis.",
+   "description": "Footage sesudahnya: Ikan gabus adalah ikan air tawar Asia yang berjalan di daratan lumpur dan bernapas udara seperti hewan darat sepenuhnya. Organ insang tambah...",
+   "expectedFile": "footage/ikan-gabus-berjalan-darat/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/ikan-gabus-berjalan-darat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

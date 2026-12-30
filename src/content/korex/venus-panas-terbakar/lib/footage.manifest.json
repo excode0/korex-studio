@@ -1,0 +1,79 @@
+{
+ "slug": "venus-panas-terbakar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Merkurius paling dekat Matahari, tapi bukan yang terpanas. Venus yang lebih jauh justru membakar pada lebih dari 460 der...\"",
+   "expectedFile": "footage/venus-panas-terbakar/prolog.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LEBIH JAUH, LEBIH PANAS — Jarak bukan satu-satunya variabel.",
+   "description": "Footage bab: Jarak bukan satu-satunya variabel. (Merkurius kalah). Narasi: Merkurius mengorbit paling dekat Matahari. Namun suhu rata-rata Venus jauh melampaui Merkurius. Atmosfer tebal Venus memerangkap panas jauh lebih efektif daripa...",
+   "expectedFile": "footage/venus-panas-terbakar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RUMAH KACA KABUR — Tekanan 92 kali Bumi.",
+   "description": "Footage bab: Tekanan 92 kali Bumi. (CO2 tebal 92 bar). Narasi: Atmosfer Venus hampir seluruhnya karbon dioksida dengan tekanan permukaan sekitar 92 bar. Gas itu memerangkap radiasi inframerah yang terpantul dari permukaan. ...",
+   "expectedFile": "footage/venus-panas-terbakar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HUJAN YANG MENGUAP — Tak sampai menyentuh tanah.",
+   "description": "Footage bab: Tak sampai menyentuh tanah. (Awan asam sulfat). Narasi: Awan Venus mengandung asam sulfat yang membentuk hujan asam. Setetes pun menguap jauh sebelum mencapai permukaan yang membara. Hujan paling dramatis di tata sur...",
+   "expectedFile": "footage/venus-panas-terbakar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HARI LEBIH PANJANG DARI TAHUN — Satu hari > satu tahun di sana.",
+   "description": "Footage bab: Satu hari > satu tahun di sana. (Rotasi mundur lambat). Narasi: Venus berotasi sangat lambat dan mundur, berlawanan dengan planet lain. Satu hari sideris Venus lebih panjang daripada satu tahun orbitnya mengelilingi Matahari...",
+   "expectedFile": "footage/venus-panas-terbakar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terpanas karena terperangkap.",
+   "description": "Footage penutup jawaban: Atmosfer CO2 raksasa membuat Venus lebih panas dari Merkurius. 464 derajat dan hujan yang menguap adalah fisika yang dibawa ke ekstrem....",
+   "expectedFile": "footage/venus-panas-terbakar/vonis.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipetakan radar menembus awan.",
+   "description": "Footage sesudahnya: Wahana pemetaan radar menembus awan tebal Venus dan memetakan permukaannya. Planet terpanas itu kini dibaca dari orbit, selapis demi selapis...",
+   "expectedFile": "footage/venus-panas-terbakar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/venus-panas-terbakar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

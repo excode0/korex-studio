@@ -1,0 +1,79 @@
+{
+ "slug": "katak-hutan-beku",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jantungnya berhenti. Napasnya berhenti. Tubuhnya membeku padat sampai 7 bulan di musim dingin Alaska. Lalu musim semi da...\"",
+   "expectedFile": "footage/katak-hutan-beku/prolog.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MEMBEKU ADALAH STRATEGI — Berhenti total berbulan-bulan.",
+   "description": "Footage bab: Berhenti total berbulan-bulan. (Musim dingin Alaska). Narasi: Saat musim dingin tiba, katak hutan menggali ke serasah daun lalu membiarkan dirinya membeku. Hingga dua pertiga air tubuhnya dapat membeku di luar sel. Jantung...",
+   "expectedFile": "footage/katak-hutan-beku/bab-1.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GULA SEBAGAI ANTIBEKU — Pelindung sel alami.",
+   "description": "Footage bab: Pelindung sel alami. (Glukosa darah naik). Narasi: Sebelum membeku total, hati katak membanjiri darahnya dengan glukosa. Gula itu menarik air keluar sel dan melindungi jaringan dari kerusakan kristal es. Manusia...",
+   "expectedFile": "footage/katak-hutan-beku/bab-2.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CAIR DAN MELOMPAT LAGI — Seperti tidak mati.",
+   "description": "Footage bab: Seperti tidak mati. (Musim semi). Narasi: Saat suhu naik, katak mencair dari luar ke dalam. Jantungnya berdenyut kembali, darah berputar, dan ia melompat mencari pasangan. Seluruh proses pembekuan dan p...",
+   "expectedFile": "footage/katak-hutan-beku/bab-3.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN SATU-SATUNYA — Hewan pembeku lainnya.",
+   "description": "Footage bab: Hewan pembeku lainnya. (Rekor ketahanan). Narasi: Selain katak hutan, beberapa serangga dan ular garter juga bertahan dari pembekuan sebagian. Namun katak hutan adalah vertebrata darat paling dikenal yang membe...",
+   "expectedFile": "footage/katak-hutan-beku/bab-4.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hidup dengan berhenti hidup.",
+   "description": "Footage penutup jawaban: Katak hutan membeku, jantungnya diam, lalu mencair dan melompat lagi. Antibekunya bukan kimia lab — ia gula di darahnya sendiri....",
+   "expectedFile": "footage/katak-hutan-beku/vonis.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menginspirasi pengawetan organ.",
+   "description": "Footage sesudahnya: Mekanisme krioproteksi katak diteliti untuk pengawetan jaringan medis. Es batu kecil musim dingin itu mengajar sains tentang bertahan....",
+   "expectedFile": "footage/katak-hutan-beku/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/katak-hutan-beku/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

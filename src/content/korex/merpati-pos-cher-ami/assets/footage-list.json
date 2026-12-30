@@ -1,0 +1,223 @@
+{
+ "slug": "merpati-pos-cher-ami",
+ "channel": "korex",
+ "title": "Cher Ami — Merpati yang Menyelamatkan Batalion",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Merpati menyelamatkan satu batalion. Cher Ami terbang puluhan kilometer membawa pesan yang menyelamatkan 194 prajurit Amerika pada 1918.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BATALION TERKEPUNG — Tanpa komunikasi keluar.",
+   "dateLabel": "Argonne 1918",
+   "brief": "Ratusan prajurit Amerika terkepung pasukan Jerman di Hutan Argonne pada Oktober 1918. Berbekal merpati pos sebagai satu-satunya komunikasi keluar yang tersisa. Dua merpati pertama yang dikirim tertembak jatuh oleh tembakan musuh.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TERBANG 40 KILOMETER — Yang ketiga berhasil.",
+   "dateLabel": "Cher Ami berangkat",
+   "brief": "Cher Ami dilepaskan membawa pesan berisi koordinat batalion yang terkepung itu dari hutan. Ia terbang lebih dari 40 kilometer melintasi zona tembak menuju markas Amerika. Ia tiba dalam keadaan mata terluka dan kaki nyaris putus oleh tembaka",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · 194 SELAMAT — Artileri diarahkan.",
+   "dateLabel": "Pesan tersampaikan",
+   "brief": "Isi pesan di kaki Cher Ami langsung mengarahkan artileri Amerika ke posisi penyelamatan. Sekitar 194 prajurit batalion terkepung berhasil diselamatkan dari posisi itu. Penerbangan satu merpati mengubah nasib ratusan manusia di hutan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MEDALI UNTUK MERPATI — Croix de Guerre.",
+   "dateLabel": "Penghargaan perang",
+   "brief": "Cher Ami dirawat hingga pulih dan dianugerahi Croix de Guerre atas jasanya. Ia adalah salah satu dari puluhan merpati pos penerima Dickin Medal kelak. Namanya abadi sebagai merpati paling termasyhur dalam sejarah militer modern.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu terbang, 194 selamat.",
+   "dateLabel": "Argonne 1918",
+   "brief": "Cher Ami mencapai markas membawa koordinat penyelamatan batalion. Dua pendahulunya gugur dalam misi yang sama.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Makhluk kecil, misi raksasa.",
+   "dateLabel": "Sejarah militer",
+   "brief": "Merpati pos adalah jaringan komunikasi perang sebelum radio portabel. Cher Ami membuktikan seekor burung dapat mengubah pertempuran.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Cher Ami",
+   "caption": "Merpati pos AS pembawa pesan penyelamatan Batalion Lost pada Oktober 1918.",
+   "role": "MEDALI 1918",
+   "wikiTitle": "Cher Ami",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cher_Ami",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Cher_Ami_cropped.jpg",
+   "pageTitle": "File:Cher Ami cropped.jpg",
+   "credit": "United States Signal Corps derivative work: Trizek here or on fr:wp",
+   "license": "Public domain",
+   "targetPath": "photos/cher-ami.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Cher_Ami_cropped.jpg?width=1400",
+   "existingFile": "photos/cher-ami.jpg",
+   "sizeBytes": 63111
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Batalion Lost",
+   "caption": "Satuan Amerika terkepung di Argonne yang diselamatkan berkat pesan Cher Ami.",
+   "role": "194 SELAMAT",
+   "wikiTitle": "Lost Battalion (World War I)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lost_Battalion_%28World_War_I%29",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:LostBattalionMonument.JPG",
+   "pageTitle": "File:LostBattalionMonument.JPG",
+   "credit": "Wilson44691",
+   "license": "Public domain",
+   "targetPath": "photos/batalion-lost.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/LostBattalionMonument.JPG?width=1400",
+   "existingFile": "photos/batalion-lost.jpg",
+   "sizeBytes": 1035180
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan Argonne, Prancis",
+   "caption": "Medan Perang Dunia I tempat Cher Ami terbang membawa pesan penyelamatannya.",
+   "role": null,
+   "wikiTitle": "Argonne Forest",
+   "sourceUrl": "https://au.pinterest.com/pin/abandoned-church-and-german-observation-post-at-montfaucondargonne--28569778879915128/",
+   "imageUrl": "https://i.pinimg.com/originals/84/8c/89/848c8954d07da3f02fde4206e97922fb.jpg",
+   "pageTitle": "Abandoned Church and German Observation Post at Montfaucon-d'Argonne Forest church ruins, Ancient roman ruins in forest, Medieva",
+   "credit": "au.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-argonne-prancis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-argonne-prancis.jpg",
+   "searchQuery": "Argonne Forest cher"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pesan terakhir Cher Ami",
+   "caption": "Catatan kecil di kaki merpati yang berisi koordinat pasukan terkepung.",
+   "role": null,
+   "wikiTitle": "Cher Ami message",
+   "sourceUrl": "https://ifunny.co/picture/a-homing-pigeon-named-cher-ami-received-the-croix-de-I285WUU78?gallery=user&query=even_dankmememaster",
+   "imageUrl": "https://imageproxy.ifunny.co/crop:x-20,resize:640x,quality:90x75/images/006e93407d309868fe8b79c5b66ae58d655dd55a58dddd0e5500784ef953aca2_1.jpg",
+   "pageTitle": "A homing pigeon named Cher Ami received the Croix de Guerre for saving about 200 men in WWI. She delivered a message even though",
+   "credit": "ifunny.co",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pesan-terakhir-cher-ami",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pesan-terakhir-cher-ami.jpg",
+   "searchQuery": "Cher Ami message"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

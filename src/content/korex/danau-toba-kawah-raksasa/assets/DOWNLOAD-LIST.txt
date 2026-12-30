@@ -1,0 +1,69 @@
+DOWNLOAD LIST — danau-toba-kawah-raksasa (channel korex)
+Judul: Danau Toba — Kawah Raksasa Seluas Pulau
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Youngest Toba Tuff, Samosir Island, Lake Toba, Danau Toba
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Danau ini terlalu besar untuk disebut danau biasa. Permukaannya membentang sekitar 100 kilometer panjangnya — seukuran negara kecil. Dan pul
+     Isi narasi:  Danau Toba — Kawah Raksasa Seluas Pulau
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-QFD3Cu6E7Sk — AirAsia | Lake Toba - It's more than just a lake
+       -> https://archive.org/download/youtube-QFD3Cu6E7Sk/QFD3Cu6E7Sk.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pulau di tengah danau, danau di atas pulau.
+     Isi narasi:  Di tengah Danau Toba ada Pulau Samosir, salah satu pulau vulkanik besar di dalam danau. Di atas Samosir sendiri ada danau-danau kecil, termasuk Danau Sidihoni. 
+     Sumber ditemukan sebelumnya (authentic): archive.org:filmcollectief-1443-indonesia-toba-lake-1987 — Filmcollectief-1443 Indonesia, Sumatra around the Toba-lake
+       -> https://archive.org/download/filmcollectief-1443-indonesia-toba-lake-1987/1443-indonesia-toba-lake-1987_512kb.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ledakan yang mengguncang iklim.
+     Isi narasi:  Sekitar 74.000 tahun lalu, gunung purba di lokasi ini meletus luar biasa besar. Lapisan abunya, Youngest Toba Tuff, tersebar luas sampai ke India dan Laut Arab.
+     Sumber ditemukan sebelumnya (authentic): archive.org:hero-section-jetski-danau-toba-samosir_202506 — Hero Section Jetski Danau Toba Samosir
+       -> https://archive.org/download/hero-section-jetski-danau-toba-samosir_202506/Hero%20Section%20Jetski%20Danau%20Toba%20Samosir.ia.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Cekungan raksasa terisi air.
+     Isi narasi:  Setelah letusan, atap dapur magma runtuh membentuk kaldera luas sekitar seratus kilometer. Air hujan dan sungai perlahan mengisinya selama ribuan tahun. Lama-la
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Masih ada aktivitas geologi.
+     Isi narasi:  Toba bukan danau mati: di sekitarnya masih ada mata air panas dan aktivitas tektonik. Kedalaman airnya mencapai ratusan meter, dan dasarnya masih jauh di bawah 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bukan sekadar danau yang besar.
+     Isi narasi:  Toba adalah kaldera letusan super yang terisi air — bekas gunung purba yang kini menampung danau terluas di dunia. Dan di tengahnya, Samosir menambahkan satu la
+     Sumber ditemukan sebelumnya (authentic): archive.org:hero-section-jetski-danau-toba-samosir-1 — Hero Section Jetski Danau Toba Samosir ( 1)
+       -> https://archive.org/download/hero-section-jetski-danau-toba-samosir-1/Hero%20Section%20Jetski%20Danau%20Toba%20Samosir%20%281%29.ia.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dijaga sebagai taman bumi dan destinasi.
+     Isi narasi:  Kawasan Toba kini menjadi bagian Geopark dan tujuan wisata, dengan masyarakat Batak yang tinggal di tepinya. Di permukaan yang tenang itu, geolog tetap membaca 
+     Sumber ditemukan sebelumnya (authentic): File:Sunset in Lake Toba.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/f/f1/Sunset_in_Lake_Toba.webm
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

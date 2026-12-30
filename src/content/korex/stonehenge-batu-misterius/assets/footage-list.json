@@ -1,0 +1,232 @@
+{
+ "slug": "stonehenge-batu-misterius",
+ "channel": "korex",
+ "title": "Stonehenge — Lingkaran Batu yang Belum Selesai Dibaca",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Batu Stonehenge berasal dari Wales, 240 kilometer jauhnya. Untuk apa lingkaran ini dibangun masih diperdebatkan: kuburan, kalender astronomi, tempat penyembuhan, atau semuanya sekaligus.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BATU DARI SEBERANG PULAU — Perjalanan batu yang mustahil mudah.",
+   "dateLabel": "±240 km dari Wales",
+   "brief": "Batu biru Stonehenge berasal dari Pegunungan Preseli di Wales barat. Jaraknya ke Wiltshire sekitar 240 kilometer. Mengangkutnya tanpa roda besi dan mesin adalah prestasi logistik purba.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIBANGUN BERABAD-ABAD — Lima generasi proyek.",
+   "dateLabel": "±3000–2000 SM",
+   "brief": "Stonehenge dibangun bertahap selama sekitar seribu tahun. Parit dan lingkaran kayu pertama, kemudian lingkaran batu besar-besar. Situs ini adalah catedral ala Neolitikum yang tak pernah ‘selesai’ dalam satu masa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · UNTUK APA SEBENARNYA? — Kubur, langit, sembuh.",
+   "dateLabel": "Tiga hipotesis utama",
+   "brief": "Penggalian menemukan kuburan kremasi orang-orang penting di awal situs. Keselarasan solstis musim panas menguatkan tafsir astronomi. Batu birunya juga dikaitkan dengan tradisi penyembuhan — ketiganya belum terputuskan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MASIH DIPERDEBATKAN — Tidak ada jawaban final.",
+   "dateLabel": "Ilmuwan hari ini",
+   "brief": "Teknologi pemindaian dan analisis DNA terbaru terus menambah data. Namun fungsi utamanya tetap diperdebatkan di jurnal arkeologi. Stonehenge adalah contoh terbaik bahwa situs terkenal pun bisa tetap misterius.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Batu jauh, fungsi jauh lebih jauh.",
+   "dateLabel": "Wiltshire, Inggris",
+   "brief": "Bluestone datang 240 km dari Wales untuk alasan yang belum disepakati. Stonehenge tetap membaca kita — bukan sebaliknya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ikon Inggris yang dijaga UNESCO.",
+   "dateLabel": "Warisan Dunia",
+   "brief": "Stonehenge kini Situs Warisan Dunia dan dilindungi ketat. Lingkaran batunya tetap mengumpulkan solstis setiap tahun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Batu biru Preseli",
+   "caption": "Batu kecil Stonehenge yang berasal dari Wales, ±240 km jauhnya.",
+   "role": "240 KM DARI WALES",
+   "wikiTitle": "Stonehenge",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+   "pageTitle": "File:Stonehenge2007 07 30.jpg",
+   "credit": "garethwiscombe",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/batu-biru-preseli.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007_07_30.jpg?width=1400",
+   "existingFile": "photos/batu-biru-preseli.jpg",
+   "sizeBytes": 604800
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lingkaran trilithon",
+   "caption": "Rangka batu raksasa berbentuk dua tegak dan satu atas khas Stonehenge.",
+   "role": "±3000–2000 SM",
+   "wikiTitle": "Stonehenge",
+   "sourceUrl": "https://www.nationalgeographic.com/travel/world-heritage/article/how-to-see-stonehenge-everything-you-need-to-know?cmpid=org=ngp::mc=social::src=twitter::cmp=editorial::add=tw20220725travel-howtoseestonehenge&linkId=174746877",
+   "imageUrl": "https://i.natgeofe.com/n/cf7dd39d-8eff-46cf-95df-03a9db5cd021/92750.jpg",
+   "pageTitle": "How to see Stonehenge: Everything you need to know National Geographic",
+   "credit": "www.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lingkaran-trilithon.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007_07_30.jpg?width=1400",
+   "existingFile": "photos/lingkaran-trilithon.jpg",
+   "sizeBytes": 604800,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lingkaran-trilithon.jpg",
+   "searchQuery": "Stonehenge"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Wiltshire, Inggris",
+   "caption": "Dataran Salisbury tempat Stonehenge berdiri sejak ribuan tahun lalu.",
+   "role": null,
+   "wikiTitle": "Stonehenge",
+   "sourceUrl": "https://www.trip.com/travel-guide/destination/wiltshire-13657/?fromAmp=1",
+   "imageUrl": "https://ak-d.tripcdn.com/images/0100x1200082iip26C15B_D_1180_558.jpg",
+   "pageTitle": "Wiltshire Travel Guide 2026: Top Cities, Places to Visit & Itineraries Trip.com",
+   "credit": "www.trip.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wiltshire-inggris.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007_07_30.jpg?width=1400",
+   "existingFile": "photos/wiltshire-inggris.jpg",
+   "sizeBytes": 604800,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wiltshire-inggris.jpg",
+   "searchQuery": "Wiltshire, Inggris"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Analisis geologi bluestones",
+   "caption": "Bukti asal batuan Preseli di Wales untuk batu biru Stonehenge.",
+   "role": null,
+   "wikiTitle": "Stonehenge",
+   "sourceUrl": "https://www.nationalgeographic.com/travel/article/world-heritage-site-pictures-stonehenge?cmpid=int_org=ngp::int_mc=website::int_src=ngp::int_cmp=amp::int_add=amp_readtherest",
+   "imageUrl": "https://i.natgeofe.com/n/81627ebe-2957-4fd1-b473-4062dbae7e29/92760_16x9.jpg?w=1200",
+   "pageTitle": "World Heritage Site Pictures: Stonehenge -- National Geographic Travel National Geographic",
+   "credit": "www.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/analisis-geologi-bluestones.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007_07_30.jpg?width=1400",
+   "existingFile": "photos/analisis-geologi-bluestones.jpg",
+   "sizeBytes": 604800,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/analisis-geologi-bluestones.jpg",
+   "searchQuery": "Stonehenge"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

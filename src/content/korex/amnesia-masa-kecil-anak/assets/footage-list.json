@@ -1,0 +1,261 @@
+{
+ "slug": "amnesia-masa-kecil-anak",
+ "channel": "korex",
+ "title": "Kenapa Kamu Tak Ingat Masa Kecilmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Hampir semua dewasa tak ingat apa pun sebelum usia 3–4 tahun. Fenomena itu bernama amnesia masa kecil, dan ia menyimpan petunjuk tentang cara ingatan dibentuk.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SEBELUM 3–4 TAHUN KOSONG — Tidak ada narasi, bukan tidak ada pengalaman.",
+   "dateLabel": "Ingatan terawal",
+   "brief": "Kebanyakan orang dewasa tidak dapat mengingat peristiwa apa pun sebelum usia tiga sampai empat tahun. Padahal anak usia itu belajar berjalan, berbicara, dan mengenal dunianya setiap hari. Pengalaman itu nyata — tetapi tidak tersimpan sebaga",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MESIN MEMORI BELUM JADI — Konsolidasi belum sempurna.",
+   "dateLabel": "Hippocampus muda",
+   "brief": "Hippocampus, mesin pengunci memori episodik, masih berkembang pada tahun-tahun pertama. Tanpa konsolidasi dewasa, pengalaman awal tidak berubah menjadi ingatan jangka panjang yang dapat dipanggil. Halaman-halaman awal itu ditulis dengan tin",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BAHASA BELUM MENJAHIT — Cerita butuh kata.",
+   "dateLabel": "Narasi diri",
+   "brief": "Ingatan yang dapat diceritakan membutuhkan bahasa untuk menyusun sebab-akibat. Anak di bawah empat tahun belum memiliki perbendaharaan naratif itu. Tanpa jahitan bahasa, pengalaman tinggal sebagai kesan, bukan episodik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ANAK TETAP BELAJAR — Tubuh mengingat yang otak lupa.",
+   "dateLabel": "Implisit bertahan",
+   "brief": "Pengalaman awal tetap membentuk kebiasaan, emosi, dan keterampilan implisit. Yang hilang adalah ingatan ceritanya, bukan seluruh bekas pengalamannya. Otak kecil belajar dengan baik — ia hanya tidak mengarsipkannya sebagai dongeng.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kosong naratif, kaya kesan.",
+   "dateLabel": "Psikologi Perkembangan",
+   "brief": "Sebelum 3–4 tahun, mesin memori dan bahasa belum mampu mengarsipkan cerita. Kamu tidak melupakan masa kecilmu — kamu belum pernah mencatatnya sebagai cerita.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Foto keluarga mengisi celah.",
+   "dateLabel": "Psikologi Memori",
+   "brief": "Foto dan cerita orang tua membangun ingatan semu tentang tahun-tahun awal itu. Sebagian ingatan terawalmu justru adalah pinjaman dari album keluarga.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Amnesia masa kecil",
+   "caption": "Ketidakmampuan dewasa mengingat peristiwa sebelum usia 3–4 tahun.",
+   "role": "3–4 TAHUN",
+   "wikiTitle": "Childhood amnesia",
+   "sourceUrl": "https://www.newsweek.com/2016/08/19/path-understanding-childhood-amnesia-488886.html?ref=driverlayer.com",
+   "imageUrl": "https://d.newsweek.com/en/full/487747/06-24-memories-01.jpg",
+   "pageTitle": "Childhood Amnesia: Understanding the Symptoms and Causes - Newsweek",
+   "credit": "www.newsweek.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/amnesia-masa-kecil",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/amnesia-masa-kecil.jpg",
+   "searchQuery": "Childhood amnesia childhood"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hippocampus",
+   "caption": "Struktur otak pengonsolidasi memori yang belum matang pada anak dini.",
+   "role": "MEMORI EPISODIK",
+   "wikiTitle": "Hippocampus",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hippocampus",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png",
+   "pageTitle": "File:Gray739-emphasizing-hippocampus.png",
+   "credit": "Henry Vandyke Carter",
+   "license": "Public domain",
+   "targetPath": "photos/hippocampus.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray739-emphasizing-hippocampus.png?width=1400",
+   "existingFile": "photos/hippocampus.png",
+   "sizeBytes": 269207
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "O",
+   "caption": "t",
+   "role": null,
+   "wikiTitle": "a",
+   "sourceUrl": "https://www.britannica.com/science/childhood?trk=article-ssr-frontend-pulse_little-text-block",
+   "imageUrl": "https://cdn.britannica.com/94/145394-050-46134D2F/Children-preschool.jpg",
+   "pageTitle": "Childhood Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/o",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/o.jpg",
+   "searchQuery": "a childhood"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "S",
+   "caption": "i",
+   "role": null,
+   "wikiTitle": "s",
+   "sourceUrl": "https://ca.pinterest.com/pin/315885361355072669/",
+   "imageUrl": "https://i.pinimg.com/736x/45/48/98/45489882f92456feaaa970425f937143.jpg",
+   "pageTitle": "22 Pictures Of Celebrities When They Were Young. Can You Recognize All Of Them? Leonardo dicaprio 90s, Childhood pictures, Child",
+   "credit": "ca.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/s",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/s.jpg",
+   "searchQuery": "s childhood"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "C",
+   "caption": "h",
+   "role": null,
+   "wikiTitle": "i",
+   "sourceUrl": "https://www.pinterest.com/pin/top-50-childhood-memories-revealed--158470480628472343/",
+   "imageUrl": "https://i.pinimg.com/originals/af/9c/e2/af9ce214b7d3480c2198829965f9a99f.jpg",
+   "pageTitle": "Can childhood memories shape who we are? Plus, what are core memories and how to make them Happy childhood memories, Simple chil",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/c",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/c.jpg",
+   "searchQuery": "i childhood"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Ingatan terawal dewasa",
+   "caption": "Usia ingatan episodis tertua yang dilaporkan orang dewasa dalam survei umum.",
+   "role": null,
+   "wikiTitle": "Childhood amnesia",
+   "sourceUrl": "https://englishpluspodcast.com/childhood-amnesia-why-your-earliest-memories-are-missing/?et_blog",
+   "imageUrl": "https://englishpluspodcast.com/wp-content/uploads/2024/05/Childhood-amnesia.jpg",
+   "pageTitle": "Childhood Amnesia: Why Your Earliest Memories Are Missing - English Plus Podcast",
+   "credit": "englishpluspodcast.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ingatan-terawal-dewasa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ingatan-terawal-dewasa.jpg",
+   "searchQuery": "Childhood amnesia childhood"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

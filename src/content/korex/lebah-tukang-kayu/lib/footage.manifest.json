@@ -1,0 +1,79 @@
+{
+ "slug": "lebah-tukang-kayu",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Menggalinya sendiri rumah kayunya. Lebah tukang kayu menggali galeri di kayu mati untuk sarang telurnya sendirian solite...\"",
+   "expectedFile": "footage/lebah-tukang-kayu/prolog.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SOLITER TANPA KOLONI RATU — Betina sendiri mengurusnya.",
+   "description": "Footage bab: Betina sendiri mengurusnya. (Hidup sendiri lebah kayu). Narasi: Lebah tukang kayu hidup soliter tanpa ratu koloni, tanpa pekerja pembantu, dan tanpa sarang bersama yang diatur ratu mana pun. Setiap betina lebah tukang kayu s...",
+   "expectedFile": "footage/lebah-tukang-kayu/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENGGALI DENGAN MANDIBULA KUAT — Terowongan demi terowongan.",
+   "description": "Footage bab: Terowongan demi terowongan. (Memahat kayu mati). Narasi: Betina lebah tukang kayu menggerogoti kayu mati dan batang lapuk dengan mandibula kuatnya membuat terowongan galeri lurus ke dalamnya. Galeri kayu yang digaliny...",
+   "expectedFile": "footage/lebah-tukang-kayu/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JANTAN PENJAGA PALSU — Lesung... tanpa bisa.",
+   "description": "Footage bab: Lesung... tanpa bisa. (Sengatnya palsu belaka). Narasi: Jantan lebah tukang kayu mendengung agresif di sekitar sarang betina seolah penjaga bersengat yang sangat berbahaya bagi pengganggu. Kenyataannya jantan lebah t...",
+   "expectedFile": "footage/lebah-tukang-kayu/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TUKANG KAYU GLOBAL SOLITER — Galeri tiap benua.",
+   "description": "Footage bab: Galeri tiap benua. (Seluruh dunia kayu mati). Narasi: Lebah-lebah tukang kayu genus Xylocopa dan kerabatnya ditemukan menggali galeri kayunya di kayu mati hampir di setiap benua di dunia. Dari hutan tropis hingga p...",
+   "expectedFile": "footage/lebah-tukang-kayu/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Soliter yang memahat rumah kayunya sendiri.",
+   "description": "Footage penutup jawaban: Lebah tukang kayu betina menggali galeri di kayu mati dengan mandibula kuatnya menyimpan telur dan perbekalan larvanya tanpa koloni ratu pem...",
+   "expectedFile": "footage/lebah-tukang-kayu/vonis.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Apartemen kayu dibangun rahang sendiri.",
+   "description": "Footage sesudahnya: Setiap betina lebah tukang kayu adalah tukang kayu sekaligus ibu soliter yang mengurus seluruh keturunannya sendiri di galeri kayunya. Kayu ...",
+   "expectedFile": "footage/lebah-tukang-kayu/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lebah-tukang-kayu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "cegukan-diafragma-kejang",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Terdengar lucu, sebabnya kejang. Diafragmamu berkedut tanpa izin, glotis menutup tiba-tiba: hik! Cegukan biasanya hilang...\"",
+   "expectedFile": "footage/cegukan-diafragma-kejang/prolog.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KEJANG KECIL DI DIAFRAGMA — Tanpa aba-aba.",
+   "description": "Footage bab: Tanpa aba-aba. (Otot napas berkedut). Narasi: Diafragmamu tiba-tiba berkedut berulang tanpa kendalimu. Setiap kedutan menarik napas masuk secara mendadak. Rangkaian kedutan itulah seluruh bunyi dan sensasi ...",
+   "expectedFile": "footage/cegukan-diafragma-kejang/bab-1.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HIK DARI GLOTIS — Bunyi lahir di tenggorokan.",
+   "description": "Footage bab: Bunyi lahir di tenggorokan. (Penutupan mendadak). Narasi: Tepat setelah kedutan, celah di antara pita suara menutup tiba-tiba. Penutupan itu menekan aliran napas dan menghasilkan bunyi hik. Tanpa penutupan glotis, cegu...",
+   "expectedFile": "footage/cegukan-diafragma-kejang/bab-2.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BIASANYA PERGI SENDIRI — Episode akut umum.",
+   "description": "Footage bab: Episode akut umum. (<48 jam). Narasi: Sebagian besar episode cegukan berhenti sendiri dalam hitungan menit sampai jam. Ambang 48 jam dipakai literatur untuk membedakan episode akut dan persisten. Ma...",
+   "expectedFile": "footage/cegukan-diafragma-kejang/bab-3.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEWAT 48 JAM, PERIKSAKAN — Sinyal untuk dokter.",
+   "description": "Footage bab: Sinyal untuk dokter. (Cegukan persisten). Narasi: Cegukan yang bertahan melebihi 48 jam disebut persisten dan perlu evaluasi. Penyebabnya dapat berupa iritasi saraf vagus atau frenikus hingga kondisi lain. Dokt...",
+   "expectedFile": "footage/cegukan-diafragma-kejang/bab-4.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kedutan kecil, bunyi besar.",
+   "description": "Footage penutup jawaban: Diafragma kejang dan glotis menutup adalah seluruh resep hik itu. Lewat 48 jam, cegukan berubah dari lucu menjadi gejala yang diperiksa....",
+   "expectedFile": "footage/cegukan-diafragma-kejang/vonis.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hilang sendiri hampir selalu.",
+   "description": "Footage sesudahnya: Sebuah episode tertahan biasanya berakhir tanpa intervensi apa pun. Tubuhmu mengembalikan ritmenya seperti semula....",
+   "expectedFile": "footage/cegukan-diafragma-kejang/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/cegukan-diafragma-kejang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

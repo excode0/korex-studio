@@ -1,0 +1,229 @@
+{
+ "slug": "otak-86-miliar-neuron",
+ "channel": "korex",
+ "title": "Otakmu — 86 Miliar Neuron, Bukan 100 Miliar",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kamu pasti pernah mendengar otak manusia punya 100 miliar neuron. Angka bulat yang enak itu ternyata cara lama yang kasar. Pada 2009 Suzana Herculano-Houzel menghitung ulang dengan cara baru dan mendapatkan 86 miliar — lengkap dengan rincia",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MITOS SERATUS MILIAR — Enak didengar, salah hitung.",
+   "dateLabel": "Angka bulat lama",
+   "brief": "Selama puluhan tahun buku teks menyebut 100 miliar neuron sebagai fakta. Angka itu hasil ekstrapolasi kasar dari potongan kecil jaringan otak. Terlalu bulat untuk menjadi hasil hitung yang cermat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · CARA BARU MENGHITUNG — Homogenkan, lalu hitung inti.",
+   "dateLabel": "Fraksionator isotropik 2009",
+   "brief": "Herculano-Houzel melarutkan otak menjadi suspensi homogen. Inti sel dihitung dari sampel-sampel representatif di bawah mikroskop. Hasilnya jauh lebih dapat dipertanggungjawabkan daripada ekstrapolasi lama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ANGKA BARUNYA — Plus ±85 miliar glia.",
+   "dateLabel": "±86 miliar neuron",
+   "brief": "Otak dewasa rata-rata kini ditaksir sekitar 86 miliar neuron. Jumlah sel glia pendukungnya kira-kira sebanding, bukan sepuluh kali lipat seperti mitos lama. Rasio neuron terhadap glia mendekati satu banding satu secara keseluruhan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MAYORITAS DI OTak KECIL — Korteks hanya 16 miliar.",
+   "dateLabel": "Serebelum 69 miliar",
+   "brief": "Dari 86 miliar itu, sekitar 69 miliar neuron berada di serebelum — otak kecil di belakang kepala. Korteks serebri yang kita asosiasikan dengan berpikir hanya memuat sekitar 16 miliar. Otak kecil ternyata menyimpan gudang neuron terbesar man",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 86, bukan 100.",
+   "dateLabel": "Neurosains",
+   "brief": "Fraksionator isotropik membetulkan mitos seratus miliar menjadi sekitar 86 miliar neuron. Dan mayoritasnya tinggal di serebelum, bukan korteks.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Metode dipakai di banyak spesies.",
+   "dateLabel": "Neurosains Komparatif",
+   "brief": "Hitungan yang sama diterapkan pada otak berbagai hewan dan merevisi pohon keluarga evolusi otak. Angka bulat yang salah itu kini tinggal sejarah lisan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "86 miliar neuron",
+   "caption": "Jumlah sel saraf otak manusia dewasa menurut hitungan fraksionator isotropik 2009.",
+   "role": "±86 MILIAR",
+   "wikiTitle": "Human brain",
+   "sourceUrl": "https://www.thestatesman.com/technology/science/human-brains-hotter-thought-particularly-womens-study-1503081069.html",
+   "imageUrl": "https://www.thestatesman.com/wp-content/uploads/2022/06/brain-1.jpg",
+   "pageTitle": "Human brains are hotter than thought, particularly women's: Study - The Statesman",
+   "credit": "www.thestatesman.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/86-miliar-neuron.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain_autopsy_lateral_view.jpg?width=1400",
+   "existingFile": "photos/86-miliar-neuron.jpg",
+   "sizeBytes": 397350,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/86-miliar-neuron.jpg",
+   "searchQuery": "Human brain human"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Suzana Herculano-Houzel",
+   "caption": "Neuroscientist yang memimpin penghitungan ulang neuron manusia 2009.",
+   "role": "2009",
+   "wikiTitle": "Suzana Herculano-Houzel",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Suzana_Herculano-Houzel",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:As_Conex%C3%B5es_e_Desconex%C3%B5es_do_Amor_-_Suzana_Herculano-Houzel_em_Sorocaba.jpg",
+   "pageTitle": "File:As Conexões e Desconexões do Amor - Suzana Herculano-Houzel em Sorocaba.jpg",
+   "credit": "CPFL Cultura",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/suzana-herculano-houzel.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/As_Conexões_e_Desconexões_do_Amor_-_Suzana_Herculano-Houzel_em_Sorocaba.jpg?width=1400",
+   "existingFile": "photos/suzana-herculano-houzel.jpg",
+   "sizeBytes": 459949
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Otak manusia dewasa",
+   "caption": "Organ yang dihitung neuronnya dalam studi fraksionator isotropik.",
+   "role": null,
+   "wikiTitle": "Human brain",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Human_brain",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg",
+   "pageTitle": "File:Brain autopsy lateral view.jpg",
+   "credit": "Jensflorian",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/otak-manusia-dewasa.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain_autopsy_lateral_view.jpg?width=1400",
+   "existingFile": "photos/otak-manusia-dewasa.jpg",
+   "sizeBytes": 397350
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Fraksionator isotropik",
+   "caption": "Metode menghomogenkan jaringan otak lalu menghitung inti sel di bawah mikroskop.",
+   "role": null,
+   "wikiTitle": "Human brain",
+   "sourceUrl": "https://scitechdaily.com/is-intelligence-genetic-scientists-discover-heritable-brain-state-that-powers-cognitive-flexibility/",
+   "imageUrl": "https://scitechdaily.com/images/Human-Brain-Memories-Neurons.jpg",
+   "pageTitle": "Is Intelligence Genetic? Scientists Discover Heritable Brain State That Powers Cognitive Flexibility",
+   "credit": "scitechdaily.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/fraksionator-isotropik.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain_autopsy_lateral_view.jpg?width=1400",
+   "existingFile": "photos/fraksionator-isotropik.jpg",
+   "sizeBytes": 397350,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/fraksionator-isotropik.jpg",
+   "searchQuery": "Human brain human"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

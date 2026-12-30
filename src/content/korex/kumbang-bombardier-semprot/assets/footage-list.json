@@ -1,0 +1,226 @@
+{
+ "slug": "kumbang-bombardier-semprot",
+ "channel": "korex",
+ "title": "Kumbang Bombardier — Meriam Kimia di Ekornya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Meriam kimia di ekornya. Kumbang bombardier menyemprotkan ledakan mendidih berbunyi letupan untuk mengusir predator mana pun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DUA BAHAN TERPISAH — Tidak bercampur dulu.",
+   "dateLabel": "Ruang penyimpanan",
+   "brief": "Kumbang bombardier menyimpan dua kelompok bahan kimia berbeda di kantong-kantong terpisah perutnya. Kedua bahan itu tidak berbahaya selama tetap terpisah di dalam tubuh kumbangnya. Pencampuran adalah kunci ledakan yang hanya terjadi saat pe",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MELEDAK DI RUANG KHUSUS — Letupan keras terjadi.",
+   "dateLabel": "Ruang reaksi ujung perut",
+   "brief": "Saat terancam, kedua bahan itu didorong masuk ke ruang reaksi khusus di ujung perutnya. Di sana enzim memicu ledakan kimiawi yang menghangat hingga mendidih dalam sekejap. Letupan keras yang dihasilkan memberi peringatan bunyi sebelum sempr",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEMPROTAN MENGUSIR PREDATOR — Panas dan kimia menyerang.",
+   "dateLabel": "Tembakan defensif",
+   "brief": "Semprotan panas mendidih itu disemburkan langsung ke wajah atau tubuh predator yang mendekat. Predator yang terkena serangan kimiawi itu mundur dan membatalkan serangannya seketika. Kumbang kecil ini selamat tanpa harus berlari lebih cepat ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BISA DIULANG BERKALI — Ledakan berkali-kali.",
+   "dateLabel": "Cadangan kimia",
+   "brief": "Selama cadangan kedua bahan kimianya masih tersisa, kumbang dapat menembakkan meriamnya berulang kali. Pengulangan itulah yang membuat pertahanan ini efektif melawan predator yang gigih sekalipun. Meriam kimia mini ini adalah salah satu sis",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ledakan kecil penyelamat nyawa.",
+   "dateLabel": "Entomologi kimia",
+   "brief": "Dua bahan terpisah meledak hanya di ruang reaksi ujung perutnya. Semprotan mendidih mengusir predator mana pun yang mendekat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perut kecil, meriam besar.",
+   "dateLabel": "Dunia serangga",
+   "brief": "Kumbang bombardier membawa pabrik ledakan kimia mini di ekornya. Letupannya yang keras adalah bahasa peringatan yang tak terlupakan predator.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kumbang bombardier",
+   "caption": "Kumbang kecil pemilik meriam kimia perut yang meledak saat terancam predator.",
+   "role": "MERIAM KIMIA",
+   "wikiTitle": "Bombardier beetle",
+   "sourceUrl": "https://www.nhm.ac.uk/discover/bombardier-beetles-and-their-caustic-chemical-cannon.html",
+   "imageUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/bombardier-beetles/bombardier-brachinus-two-column.jpg",
+   "pageTitle": "Bombardier beetles and their caustic chemical cannon Natural History Museum",
+   "credit": "www.nhm.ac.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kumbang-bombardier.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Brachinus_spPCCA20060328-2821B.jpg?width=1400",
+   "existingFile": "photos/kumbang-bombardier.jpg",
+   "sizeBytes": 36501,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kumbang-bombardier.jpg",
+   "searchQuery": "Bombardier beetle beetle"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ruang reaksi perut",
+   "caption": "Ruang khusus ujung perut tempat dua bahan kimia bercampur meledak sebelum disemprotkan.",
+   "role": "RUANG LEDAK",
+   "wikiTitle": "Bombardier beetle",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Brachinus_spPCCA20060328-2821B.jpg",
+   "pageTitle": "File:Brachinus spPCCA20060328-2821B.jpg",
+   "credit": "Patrick Coin ( Patrick Coin )",
+   "license": "CC BY-SA 2.5",
+   "targetPath": "photos/ruang-reaksi-perut.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Brachinus_spPCCA20060328-2821B.jpg?width=1400",
+   "existingFile": "photos/ruang-reaksi-perut.jpg",
+   "sizeBytes": 36501
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Lantai hutan dan bebatuan",
+   "caption": "Habitat temuan kumbang bombardier berlindung di bawah batu saat predator mendekat.",
+   "role": null,
+   "wikiTitle": "Forest floor rocks",
+   "sourceUrl": "https://www.nps.gov/romo/learn/nature/mtn_pine_beetle_background.htm",
+   "imageUrl": "https://www.nps.gov/romo/learn/nature/images/ForestHealth_MPB_Banner_688x250.jpg",
+   "pageTitle": "Forest Health: Mountain Pine Beetle - Rocky Mountain National Park (U.S. National Park Service)",
+   "credit": "www.nps.gov",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lantai-hutan-dan-bebatuan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lantai-hutan-dan-bebatuan.jpg",
+   "searchQuery": "Forest floor rocks beetle"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Analisis kimia semprotan bombardier",
+   "caption": "Pengukuran laboratorium atas komposisi dan suhu semprotan defensif kumbang bombardier.",
+   "role": null,
+   "wikiTitle": "Bombardier beetle chemistry",
+   "sourceUrl": "https://hive.blog/hive-196387/@madridbg/applied-chemistry-brachinus-crepitans-the-bombardier-beetle",
+   "imageUrl": "https://images.hive.blog/DQmcSFQsktfAByDKRzZfoSrAqbtpqydEnmyr7DXGXpCxN7M/imagen%208%20esta.png",
+   "pageTitle": "APPLIED CHEMISTRY// Brachinus crepitans, The Bombardier Beetle - Hive",
+   "credit": "hive.blog",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/analisis-kimia-semprotan-bombardier",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/analisis-kimia-semprotan-bombardier.png",
+   "searchQuery": "Bombardier beetle chemistry beetle"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

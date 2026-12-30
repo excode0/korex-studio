@@ -1,0 +1,79 @@
+{
+ "slug": "hiu-gergaji-paruh",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Paruhnya adalah gergaji. Hiu gergaji sawfish mengayunkan paruh bergiginya menyambar ikan-ikan dasar laut tropis....\"",
+   "expectedFile": "footage/hiu-gergaji-paruh/prolog.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PARUH SEPERTI GERGAJI KAYU — Gigi lateral berjejer.",
+   "description": "Footage bab: Gigi lateral berjejer. (Moncong datar memanjang). Narasi: Moncong sawfish memanjang menjadi paruh datar panjang yang kedua sisinya berjejer gigi-gigi lateral tajam menyerupai gergaji kayu. Paruh gergaji yang luar biasa...",
+   "expectedFile": "footage/hiu-gergaji-paruh/bab-1.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · AYUNAN MENYAMBAR MANGSA — Ikan dasar lumpur.",
+   "description": "Footage bab: Ikan dasar lumpur. (Kanan kiri mematikan). Narasi: Sawfish mengayunkan paruh gergajinya menyambar ke kanan dan kiri dengan kecepatan kilat di air dangkal berlumpur habitatnya itu. Ayunan paruh itu melumpuhkan ik...",
+   "expectedFile": "footage/hiu-gergaji-paruh/bab-2.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SENSOR LISTRIK DI PARUH — Melihat dengan listrik.",
+   "description": "Footage bab: Melihat dengan listrik. (Mendeteksi mangsa terkubur). Narasi: Paruh gergaji sawfish dipenuhi pori-pori sensori yang mendeteksi medan listrik lemah mangsa yang terkubur di bawah lumpur laut dangkalnya. Deteksi listrik itula...",
+   "expectedFile": "footage/hiu-gergaji-paruh/bab-3.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TERANCAM PUNAH KRITIS — Muara hilang sirip diburu.",
+   "description": "Footage bab: Muara hilang sirip diburu. (Semua spesies sawfish). Narasi: Seluruh spesies sawfish yang masih hidup kini diklasifikasikan terancam punah secara kritis oleh daftar merah IUCN dunia. Perburuan siripnya yang berharga dan h...",
+   "expectedFile": "footage/hiu-gergaji-paruh/bab-4.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gergaji hidup yang mendeteksi listrik mangsanya.",
+   "description": "Footage penutup jawaban: Paruh datar sawfish berjejer gigi lateral berfungsi ganda sebagai sensor medan listrik mangsa dan senjata ayunan serang dasar laut tropisnya...",
+   "expectedFile": "footage/hiu-gergaji-paruh/vonis.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Paruh gergaji yang hampir hilang dari laut.",
+   "description": "Footage sesudahnya: Tidak ada ikan lain yang berparuh gergaji datar bergigi lateral yang mendeteksi listrik dan menyerang mangsanya sekaligus di dasar lumpur tr...",
+   "expectedFile": "footage/hiu-gergaji-paruh/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/hiu-gergaji-paruh/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

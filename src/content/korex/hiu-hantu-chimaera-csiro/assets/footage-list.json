@@ -1,0 +1,226 @@
+{
+ "slug": "hiu-hantu-chimaera-csiro",
+ "channel": "korex",
+ "title": "Chimaera Baru CSIRO — Ikan Bermata Cermin Laut Dalam",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ukuran tubuhnya lebih dari 1,8 meter. Chimaera baru dari laut dalam Australia membuat ilmuwan CSIRO dideskripsikan sebagai spesies tersendiri pada 2026.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LAUT DALAM YANG GELAP — Kerabat hiu yang terlupakan.",
+   "dateLabel": "Australia",
+   "brief": "Chimaera adalah ikan bertulang rawan yang berkerabat jauh dengan hiu dan pari. Mereka hidup di kedalaman ratusan meter tempat cahaya matahari nyaris tak sampai. Spesimennya sering terbawa jaring sebagai tangkapan sampingan tanpa pernah dide",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MATA BERCAHAYA CERMIN — Cermin di dalam mata.",
+   "dateLabel": "Adaptasi gelap",
+   "brief": "Mata chimaera memiliki lapisan reflektif yang memantulkan cahaya kembali ke retina. Adaptasi itu menggandakan peluang menangkap foton langka di kedalaman gelap. Hasilnya tampak bersinar saat tersorot lampu kapal riset di malam hari.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DIANTARA JUTAAN SPESIES — Baru diakui sains.",
+   "dateLabel": "Deskripsi 2026",
+   "brief": "Pada 2026 ilmuwan CSIRO mendeskripsikan satu spesies chimaera dari perairan Australia sebagai spesies baru. Deskripsi itu berdasar gabungan morfologi tubuh dan bukti genetik spesimennya. Pengakuan formalnya menutup puluhan tahun status meng",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LAUT MASIH MENYIMPAN NAMA — Daftar terus bertambah.",
+   "dateLabel": "Status taksonomi",
+   "brief": "Laut dalam diperkirakan masih menyimpan jutaan spesies yang belum dideskripsikan sains. Setiap spesies baru mengubah peta keragaman dan rantai makanan di sana. Chimaera CSIRO ini adalah pengingat betapa muda pengetahuan kita tentang kedalam",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Baru di atas kertas, lama di laut.",
+   "dateLabel": "Australia",
+   "brief": "Chimaera ini hidup jauh sebelum namanya ditulis manusia. Ilmuwan CSIRO baru pada 2026 yang memberinya pengakuan formal.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Laut dalam masih berbisik nama.",
+   "dateLabel": "Laut dalam Australia",
+   "brief": "Spesies lain di kedalaman Australia menunggu dideskripsikan serupa. Setiap nama baru adalah satu cabang pohon kehidupan yang terpetakan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ilmuwan CSIRO",
+   "caption": "Tim yang mendeskripsikan spesies chimaera baru berdasar spesimen perairan Australia.",
+   "role": "DESKRIPSI 2026",
+   "wikiTitle": "Chimaera",
+   "sourceUrl": "https://www.orental.ru/men-woman/tiziana-terenzi/chimaera/",
+   "imageUrl": "https://www.orental.ru/upload/catalog/tiziana-terenzi/chimaera-4.jpg",
+   "pageTitle": "ÐÑÐ¿Ð¸ÑÑ Ð´ÑÑÐ¸ Tiziana Terenzi Chimaera. ÐÑÐ¸Ð³Ð¸Ð½Ð°Ð»ÑÐ½Ð°Ñ Ð¿Ð°ÑÑÑÐ¼ÐµÑÐ¸Ñ, ÑÑÐ°Ð»ÐµÑÐ½Ð°Ñ Ð²Ð¾Ð´Ð° Ñ Ð´Ð¾ÑÑÐ°Ð²ÐºÐ¾Ð¹ ÐºÑÑÑÐµÑÐ¾Ð¼ Ð¿Ð¾ Ð Ð¾ÑÑÐ¸Ð¸. ÐÑÐ·ÑÐ²Ñ.",
+   "credit": "www.orental.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ilmuwan-csiro.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hydrolagus_colliei.jpg?width=1400",
+   "existingFile": "photos/ilmuwan-csiro.jpg",
+   "sizeBytes": 713724,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ilmuwan-csiro.jpg",
+   "searchQuery": "Chimaera"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Chimaera",
+   "caption": "Kelompok ikan bertulang rawan kerabat hiu yang hidup di laut dalam dan gelap.",
+   "role": "LAUT DALAM",
+   "wikiTitle": "Chimaera",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chimaera",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Hydrolagus_colliei.jpg",
+   "pageTitle": "File:Hydrolagus colliei.jpg",
+   "credit": "Linda Snook / MBNMS",
+   "license": "Public domain",
+   "targetPath": "photos/chimaera.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hydrolagus_colliei.jpg?width=1400",
+   "existingFile": "photos/chimaera.jpg",
+   "sizeBytes": 713724
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Perairan dalam Australia",
+   "caption": "Lingkungan laut dalam tempat spesimen chimaera baru dikumpulkan.",
+   "role": null,
+   "wikiTitle": "Australia deep sea",
+   "sourceUrl": "https://www.nationalgeographic.com/animals/article/100831-deep-sea-animals-nature-pictures-science-world?cmpid=int_org=ngp::int_mc=website::int_src=ngp::int_cmp=amp::int_add=amp_readtherest",
+   "imageUrl": "https://i.natgeofe.com/n/ed5cae30-7b11-45ae-8336-c2d73eda9f7f/25277.jpg",
+   "pageTitle": "New Deep-Sea Pictures: Chimaera, Ten-armed Starfish, More National Geographic",
+   "credit": "www.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perairan-dalam-australia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perairan-dalam-australia.jpg",
+   "searchQuery": "Australia deep sea chimaera"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Deskripsi spesies CSIRO",
+   "caption": "Publikasi resmi CSIRO atas spesies chimaera baru dari perairan Australia 2026.",
+   "role": null,
+   "wikiTitle": "CSIRO chimaera",
+   "sourceUrl": "https://www.learnaboutnature.com/fish/chimaera-ghost-shark/",
+   "imageUrl": "https://www.learnaboutnature.com/wp-content/uploads/Chimaera-The-Ghost-Shark.jpg",
+   "pageTitle": "Chimaera: The Ghost Shark",
+   "credit": "www.learnaboutnature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/deskripsi-spesies-csiro",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/deskripsi-spesies-csiro.jpg",
+   "searchQuery": "CSIRO chimaera chimaera"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

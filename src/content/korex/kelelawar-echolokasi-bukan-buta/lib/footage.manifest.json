@@ -1,0 +1,79 @@
+{
+ "slug": "kelelawar-echolokasi-bukan-buta",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kelelawar tidak buta. Matanya berfungsi — dan banyak spesies memandangnya sebagai cadangan. Alat utamanya adalah suara u...\"",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/prolog.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MITOS DARI BAHASA — Bukan fakta anatomi.",
+   "description": "Footage bab: Bukan fakta anatomi. (Buta sebagai idiom). Narasi: Ungkapan buta seperti kelelawar lahir dari perilaku nokturnalnya yang tampak acak bagi kita. Kenyataannya semua spesies kelelawar memiliki mata yang berfungsi. ...",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERTERIAK TANPA SUARA KITA — Di atas dengar manusia.",
+   "description": "Footage bab: Di atas dengar manusia. (20–100 kHz). Narasi: Kelelawar pemakan serangga memancarkan panggilan ultrasonik sekitar 20 sampai 100 kilohertz. Frekuensi itu jauh di atas batas pendengaran manusia normal. Di sit...",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PETA DARI GEMA — Jarak menjadi suara.",
+   "description": "Footage bab: Jarak menjadi suara. (Membaca pantulan). Narasi: Panggilan yang memantul dari mangsa dan rintangan kembali ke telinga kelelawar. Dari jeda dan arah gema, otak kelelawar menyusun peta tiga dimensi malam. Serang...",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MATANYA BUKAN CADANGAN MATI — Penglihatan dan sonar.",
+   "description": "Footage bab: Penglihatan dan sonar. (Dua sistem bekerja). Narasi: Kelelawar buah besar lebih mengandalkan mata dan hidung daripada sonar. Pemakan serangga menggabungkan keduanya sesuai cahaya dan kebutuhan. Taksonomi indra kel...",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Melihat dengan suara, bukan tanpa mata.",
+   "description": "Footage penutup jawaban: Echolokasi 20–100 kHz memetakan malam, sementara mata tetap berfungsi. Kelelawar buta adalah mitos bahasa, bukan anatomi....",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/vonis.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sonar buatan meniru kelelawar.",
+   "description": "Footage sesudahnya: Teknologi sonar dan navigasi robotik belajar dari sistem gema kelelawar. Mitos buta itu kini dibaca ulang sebagai rekayasa sensorik....",
+   "expectedFile": "footage/kelelawar-echolokasi-bukan-buta/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kelelawar-echolokasi-bukan-buta/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

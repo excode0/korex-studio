@@ -1,0 +1,79 @@
+{
+ "slug": "kiwi-penciuman-burung",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Burung ini mengendus makanan. Kiwi mencium tanah dengan lubang hidung di ujung paruhnya panjangnya....\"",
+   "expectedFile": "footage/kiwi-penciuman-burung/prolog.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HIDUNG DI TEMPAT ANEH — Bukan pangkal.",
+   "description": "Footage bab: Bukan pangkal. (Ujung paruh). Narasi: Lubang hidung kiwi berada tepat di ujung paruhnya yang panjang, keunikan yang tak dimiliki burung lain. Burung pada umumnya bernapas tepat di pangkal paruhnya y...",
+   "expectedFile": "footage/kiwi-penciuman-burung/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERBURU LEWAT HIDUNG — Mata kecil kurang guna.",
+   "description": "Footage bab: Mata kecil kurang guna. (Malam hutan). Narasi: Mata kiwi kecil dan kurang berperan dalam perburuan malamnya di lantai hutan gelap. Sebaliknya penciumannya yang kuat mengendus cacing dan serangga jauh di dala...",
+   "expectedFile": "footage/kiwi-penciuman-burung/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PARUH SEBAGAI INDERA — Alat multi fungsi.",
+   "description": "Footage bab: Alat multi fungsi. (Sentuh dan bau gabung). Narasi: Paruh panjang kiwi juga dipenuhi sensor sentuh yang meraba tanah saat ia mengendus. Sentuhan dan penciuman bekerja bersama memetakan mangsa tak terlihat di kege...",
+   "expectedFile": "footage/kiwi-penciuman-burung/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NOKTURNAL SEJATI — Hidup lewat hidung.",
+   "description": "Footage bab: Hidup lewat hidung. (Malang gelap). Narasi: Kiwi adalah burung malam sejati yang beraktivitas hampir sepenuhnya dalam kegelapan lantai hutan. Tanpa penglihatan tajam, warisan penciumannya menjadi kunci be...",
+   "expectedFile": "footage/kiwi-penciuman-burung/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hidung di ujung paruh dunia burung.",
+   "description": "Footage penutup jawaban: Kiwi mengendus mangsa tanahnya lewat lubang hidung di ujung paruh. Indra gabungan sentuh-bau menggantikan matanya yang kecil....",
+   "expectedFile": "footage/kiwi-penciuman-burung/vonis.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Burung yang hidup lewat hidungnya.",
+   "description": "Footage sesudahnya: Hutan malam Selandia Baru dibaca kiwi lewat bau tanahnya. Ujung paruh adalah rumah indra terkuatnya....",
+   "expectedFile": "footage/kiwi-penciuman-burung/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kiwi-penciuman-burung/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

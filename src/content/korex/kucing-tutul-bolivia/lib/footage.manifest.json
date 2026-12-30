@@ -1,0 +1,79 @@
+{
+ "slug": "kucing-tutul-bolivia",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu kucing, lima spesies. Kucing tutul liar Bolivia yang terlihat seragam ternyata mungkin terdiri atas lima spesies be...\"",
+   "expectedFile": "footage/kucing-tutul-bolivia/prolog.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SERAGAM DI MATA KITA — Mirip, ternyata berbeda.",
+   "description": "Footage bab: Mirip, ternyata berbeda. (Tiger cat). Narasi: Kucing tutul Bolivia berukuran seperti kucing peliharaan dan berpola bintik yang mirip. Selama ini mereka digolongkan sebagai satu kelompok tiger cat yang serag...",
+   "expectedFile": "footage/kucing-tutul-bolivia/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GENETIK MEMBICARAKAN — Lima spesies mungkin.",
+   "description": "Footage bab: Lima spesies mungkin. (Studi 2026). Narasi: Studi terbaru menelaah bukti genetik dan geografis kelompok tiger cat. Hasilnya menunjukkan kelompok itu mungkin mencakup hingga lima spesies berbeda. Angka lim...",
+   "expectedFile": "footage/kucing-tutul-bolivia/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU NAMA, BANYAK HEWAN — Peta spesies digambar ulang.",
+   "description": "Footage bab: Peta spesies digambar ulang. (Taksonomi direvisi). Narasi: Apa yang dulu satu nama kini dipecah mengikuti garis genetik dan sebaran geografisnya. Cada pecahan berhak atas status konservasi dan wilayah jelajahnya sendiri...",
+   "expectedFile": "footage/kucing-tutul-bolivia/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BINTIK YANG MENIPU — Pelajaran spesies kriptik.",
+   "description": "Footage bab: Pelajaran spesies kriptik. (Penampilan vs DNA). Narasi: Kasus kucing tutul ini mengajarkan penampilan bisa menyembunyikan keragaman. Spesies kriptik — terlihat sama, berbeda secara genetik — tersebar di alam. Hutan t...",
+   "expectedFile": "footage/kucing-tutul-bolivia/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu bintik, lima nama.",
+   "description": "Footage penutup jawaban: Genetik memecah tiger cat Bolivia menjadi hingga lima spesies berbeda. Penampilan seragam ternyata menyembunyikan keragaman yang harus dilin...",
+   "expectedFile": "footage/kucing-tutul-bolivia/vonis.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Prioritas konservasi berubah.",
+   "description": "Footage sesudahnya: Tiap pecahan spesies kini dinilai populasinya secara terpisah oleh konservasionis. Hutan yang sama kini menjaga lima garis keturunan sekalig...",
+   "expectedFile": "footage/kucing-tutul-bolivia/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kucing-tutul-bolivia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

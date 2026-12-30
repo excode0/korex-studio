@@ -1,0 +1,61 @@
+DOWNLOAD LIST — ingatan-palsu-saran (channel korex)
+Judul: Ingatan Palsu — Saat Saran Menjadi Kenangan
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): False memory, Ingatan Palsu
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dalam eksperimen klasik Elizabeth Loftus, satu kata mengubah ingatan saksi. Mobil yang ‘saling menghantam’ diingat lebih cepat daripada yang
+     Isi narasi:  Ingatan Palsu — Saat Saran Menjadi Kenangan
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-_Mn6bgiPBGk — False Memory Syndrome
+       -> https://archive.org/download/youtube-_Mn6bgiPBGk/_Mn6bgiPBGk.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Film yang sama, kata berbeda.
+     Isi narasi:  Subjek menonton film kecelakaan mobil yang sama. Satu kelompok ditanya dengan kata ‘smashed’, kelompok lain dengan ‘hit’. Kelompok smashed mengestimasi kecepata
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Detail yang ditambahkan saran.
+     Isi narasi:  Seminggu kemudian subjek ditanya apakah ada pecahan kaca di film itu. Padahal tidak ada pecahan kaca sama sekali di filmnya. Kelompok yang mendengar kata kerja 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Pasca-kejadian masuk rekaman.
+     Isi narasi:  Informasi setelah kejadian dapat menyatu dengan ingatan asli. Saksi kemudian tidak bisa membedakan mana yang dilihat dan mana yang disarankan. Ingatan saksi mat
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Interogasi bisa mencemari.
+     Isi narasi:  Temuan ini mengubah cara hukum menilai kesaksian saksi mata. Pertanyaan yang mengarahkan kini dihindari dalam praktik terbaik. Keadilan mendapat pelajaran dari 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Ingatan bukan arsip yang terkunci.
+     Isi narasi:  Saran pasca-kejadian dapat ditulis ulang menjadi ‘ingatan’ yang diyakini tulus. Saksi yang jujur tetap bisa keliru — dan eksperimen 1974 membuktikannya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Menjadi standar litigasi.
+     Isi narasi:  Profesi hukum dan kepolisian kini melatih interogasi tanpa sugesti. Satu kata kerja mengubah cara saksi diperiksa di seluruh dunia.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

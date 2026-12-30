@@ -1,0 +1,79 @@
+{
+ "slug": "orca-budaya-kawanan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Budayanya diwariskan ibu. Kawanan orca matrilineal mewariskan dialek dan teknik berburunya kepada anak-anaknya di lautan...\"",
+   "expectedFile": "footage/orca-budaya-kawanan/prolog.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · INDUK MEMIMPIN KAWANAN — Budaya diwariskan turun.",
+   "description": "Footage bab: Budaya diwariskan turun. (Matrilineal seumur hidup). Narasi: Kawanan orca dipimpin oleh induk betina tertua yang memimpin kelompoknya dan anak-anaknya sepanjang umur hidupnya yang panjang. Anak-anak orca belajar segala se...",
+   "expectedFile": "footage/orca-budaya-kawanan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIALEK KHUSUS TIAP KAWANAN — Bahasa lokal lautan.",
+   "description": "Footage bab: Bahasa lokal lautan. (Bunyi berbeda antar kelompok). Narasi: Setiap kawanan orca memiliki dialek vokalisasi khasnya sendiri yang berbeda dari dialek kawanan-kawanan orca lain di samudra yang sama. Dialek itu dipelajari an...",
+   "expectedFile": "footage/orca-budaya-kawanan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TEKNIK BERBURU DIPELAJARI — Anak meniru induknya.",
+   "description": "Footage bab: Anak meniru induknya. (Khusus tiap populasi). Narasi: Populasi-populasi orca yang berbeda mengembangkan teknik berburu khusus masing-masing yang dipelajari anak-anaknya dari anggota tertua kawanannya. Teknik-teknik...",
+   "expectedFile": "footage/orca-budaya-kawanan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HIDUP KOSMOPOLITAN GLOBAL — Budaya berbeda di mana-mana.",
+   "description": "Footage bab: Budaya berbeda di mana-mana. (Semua samudra Bumi). Narasi: Orca ditemukan hidup di seluruh samudra Bumi dari perairan Arktik yang membeku hingga tropis yang hangat sepanjang tahunnya. Di setiap wilayah populasi-populasi...",
+   "expectedFile": "footage/orca-budaya-kawanan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Budaya orca melintasi samudra.",
+   "description": "Footage penutup jawaban: Kawanan matrilineal orca mewariskan dialek vokalisasi khas dan teknik berburu khusus kelompoknya dari induk kepada anak-anaknya di seluruh s...",
+   "expectedFile": "footage/orca-budaya-kawanan/vonis.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bahasa lokal lautan yang diwariskan ibu.",
+   "description": "Footage sesudahnya: Di setiap samudra kawanan orca berbicara dengan dialek khasnya sendiri yang dipelajari anak-anaknya dari induk pemimpinnya. Budaya orca adal...",
+   "expectedFile": "footage/orca-budaya-kawanan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/orca-budaya-kawanan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "stonehenge-batu-misterius",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Batu Stonehenge berasal dari Wales, 240 kilometer jauhnya. Untuk apa lingkaran ini dibangun masih diperdebatkan: kuburan...\"",
+   "expectedFile": "footage/stonehenge-batu-misterius/prolog.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BATU DARI SEBERANG PULAU — Perjalanan batu yang mustahil mudah.",
+   "description": "Footage bab: Perjalanan batu yang mustahil mudah. (±240 km dari Wales). Narasi: Batu biru Stonehenge berasal dari Pegunungan Preseli di Wales barat. Jaraknya ke Wiltshire sekitar 240 kilometer. Mengangkutnya tanpa roda besi dan mesin adalah...",
+   "expectedFile": "footage/stonehenge-batu-misterius/bab-1.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIBANGUN BERABAD-ABAD — Lima generasi proyek.",
+   "description": "Footage bab: Lima generasi proyek. (±3000–2000 SM). Narasi: Stonehenge dibangun bertahap selama sekitar seribu tahun. Parit dan lingkaran kayu pertama, kemudian lingkaran batu besar-besar. Situs ini adalah catedral ala N...",
+   "expectedFile": "footage/stonehenge-batu-misterius/bab-2.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · UNTUK APA SEBENARNYA? — Kubur, langit, sembuh.",
+   "description": "Footage bab: Kubur, langit, sembuh. (Tiga hipotesis utama). Narasi: Penggalian menemukan kuburan kremasi orang-orang penting di awal situs. Keselarasan solstis musim panas menguatkan tafsir astronomi. Batu birunya juga dikaitkan...",
+   "expectedFile": "footage/stonehenge-batu-misterius/bab-3.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MASIH DIPERDEBATKAN — Tidak ada jawaban final.",
+   "description": "Footage bab: Tidak ada jawaban final. (Ilmuwan hari ini). Narasi: Teknologi pemindaian dan analisis DNA terbaru terus menambah data. Namun fungsi utamanya tetap diperdebatkan di jurnal arkeologi. Stonehenge adalah contoh terba...",
+   "expectedFile": "footage/stonehenge-batu-misterius/bab-4.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Batu jauh, fungsi jauh lebih jauh.",
+   "description": "Footage penutup jawaban: Bluestone datang 240 km dari Wales untuk alasan yang belum disepakati. Stonehenge tetap membaca kita — bukan sebaliknya....",
+   "expectedFile": "footage/stonehenge-batu-misterius/vonis.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ikon Inggris yang dijaga UNESCO.",
+   "description": "Footage sesudahnya: Stonehenge kini Situs Warisan Dunia dan dilindungi ketat. Lingkaran batunya tetap mengumpulkan solstis setiap tahun....",
+   "expectedFile": "footage/stonehenge-batu-misterius/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/stonehenge-batu-misterius/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

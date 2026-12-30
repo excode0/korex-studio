@@ -1,0 +1,232 @@
+{
+ "slug": "tulang-sekuat-baja",
+ "channel": "korex",
+ "title": "Tulangmu Lebih Kuat dari Baja per Berat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Per gram beratnya, tulang menahan beban setara baja. Rahasianya bukan bahan tunggal, melainkan komposit — mineral keras ditopang serat protein lentur, seperti beton bertulang yang hidup.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LEBIH RINGAN, SAMA KUAT — Perbandingan yang adil memakai massa.",
+   "dateLabel": "Per satuan berat",
+   "brief": "Sebatang baja tentu lebih kuat daripada sebatang tulang yang sama volumenya. Tapi per gram beratnya, kisahnya berbalik: tulang menahan beban tekan sangat indruk. Itulah arti frasa lebih kuat per berat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KOMPOSIT HIDUP — Keras dan lentur sekaligus.",
+   "dateLabel": "Mineral plus protein",
+   "brief": "Sebagian besar tulang adalah mineral kalsium fosfat yang keras dan rapuh sendirian. Kolagen yang lentur mengikat mineral itu menjadi satu kesatuan tangguh. Hasilnya bahan yang keras namun tidak mudah pecah berkeping.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · RETAK TIDAK LANGSUNG PECAH — Serat menahan retakan.",
+   "dateLabel": "Ketangguhan fraktur",
+   "brief": "Saat retakan mulai terbentuk, serat kolagen menahan ujungnya. Energi retak diserap, bukan diteruskan menjadi patahan besar. Tulang patah memang, tapi jauh lebih sulit daripada mineral murninya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TULANG MEMPERBAIKI DIRI — Baja tidak bisa.",
+   "dateLabel": "Remodeling terus",
+   "brief": "Tulang adalah jaringan hidup yang terus-menerus dirombak dan diperbaiki sel-selnya. Bagian lemah diganti, kepadatan disesuaikan dengan beban harian. Baja buatan manusia tidak punya kemampuan memperbaiki diri seperti itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Beton bertulang versi kehidupan.",
+   "dateLabel": "Kerangka Manusia",
+   "brief": "Mineral keras plus kolagen lentur membuat tulang tangguh per beratnya. Ia bukan sekadar penyangga — ia material komposit yang hidup dan memperbaiki diri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ditiru rekayasa material.",
+   "dateLabel": "Biomaterial",
+   "brief": "Struktur komposit tulang menginspirasi material rekayasa tangguh dan ringan. Kerangka 200 juta tahun evolusi itu masih memimpin kelasnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tulang kortikal",
+   "caption": "Lapisan tulang keras dengan kuat tekan sekitar 170 MPa.",
+   "role": "±170 MPa",
+   "wikiTitle": "Bone",
+   "sourceUrl": "https://www.magnific.com/ru/free-photos-vectors/bone/2",
+   "imageUrl": "https://img.magnific.com/premium-photo/d-render-animal-leg-bone-isolated-white_361767-500.jpg?semt=ais_hybrid&w=740&q=80",
+   "pageTitle": "Ð¡ÑÑÐ°Ð½Ð¸ÑÐ° 2 Bone Ð¸Ð·Ð¾Ð±ÑÐ°Ð¶ÐµÐ½Ð¸Ñ - ÐÐµÑÐ¿Ð»Ð°ÑÐ½Ð°Ñ Ð·Ð°Ð³ÑÑÐ·ÐºÐ° Ð½Ð° Magnific (ÑÐ°Ð½ÐµÐµ Freepik)",
+   "credit": "www.magnific.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tulang-kortikal.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Left_femur_of_extinct_elephant,_Alaska,_Ice_Age_Wellcome_L0057714.jpg?width=1400",
+   "existingFile": "photos/tulang-kortikal.jpg",
+   "sizeBytes": 352884,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tulang-kortikal.jpg",
+   "searchQuery": "Bone"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hidroksiapatit + kolagen",
+   "caption": "Komposit mineral keras dan protein lentur pembentuk tulang.",
+   "role": "KOMPOSIT ALAMI",
+   "wikiTitle": "Bone",
+   "sourceUrl": "https://www.turbosquid.com/3d-models/bone-3d-model-2252441",
+   "imageUrl": "https://p.turbosquid.com/ts-thumb/9N/DyxtuE/4M/bone/png/1720457546/1920x1080/fit_q87/6192639b2f46e5563311c8bdfd69470cf5bad1ee/bone.jpg",
+   "pageTitle": "Bone 3D Model - TurboSquid 2252441",
+   "credit": "www.turbosquid.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hidroksiapatit-kolagen.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Left_femur_of_extinct_elephant,_Alaska,_Ice_Age_Wellcome_L0057714.jpg?width=1400",
+   "existingFile": "photos/hidroksiapatit-kolagen.jpg",
+   "sizeBytes": 352884,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hidroksiapatit-kolagen.jpg",
+   "searchQuery": "Bone"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kerangka manusia",
+   "caption": "Struktur tulang yang menopang tubuh dengan massa relatif ringan.",
+   "role": null,
+   "wikiTitle": "Bone",
+   "sourceUrl": "https://steemit.com/hive-168205/@ahmneska/bone-health?sort=trending",
+   "imageUrl": "https://cdn.steemitimages.com/DQmbLHVzQEV25zFsLLyWLirHkDzJ4ccpbeyHxnScuBdeewg/premium_photo-1677507322117-0a3ff1132626.jpeg",
+   "pageTitle": "BONE HEALTH - Steemit",
+   "credit": "steemit.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kerangka-manusia.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Left_femur_of_extinct_elephant,_Alaska,_Ice_Age_Wellcome_L0057714.jpg?width=1400",
+   "existingFile": "photos/kerangka-manusia.jpg",
+   "sizeBytes": 352884,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kerangka-manusia.jpg",
+   "searchQuery": "Bone"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Uji kuat tekan tulang",
+   "caption": "Pengukuran laboratorium terhadap sampel tulang kortikal manusia.",
+   "role": null,
+   "wikiTitle": "Bone",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bone",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Left_femur_of_extinct_elephant,_Alaska,_Ice_Age_Wellcome_L0057714.jpg",
+   "pageTitle": "File:Left femur of extinct elephant, Alaska, Ice Age Wellcome L0057714.jpg",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/b3/24/aea0b12af6c09e6c500e389e5565.jpg Gallery: https://wellcomeimages.org/indexplus/image/L",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/uji-kuat-tekan-tulang.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Left_femur_of_extinct_elephant,_Alaska,_Ice_Age_Wellcome_L0057714.jpg?width=1400",
+   "existingFile": "photos/uji-kuat-tekan-tulang.jpg",
+   "sizeBytes": 352884
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

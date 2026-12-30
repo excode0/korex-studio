@@ -1,0 +1,79 @@
+{
+ "slug": "makaw-hyacinth-paruh",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kacang terkeras dipecahkannya. Makaw hyacinth memecahkan kacang palma terkeras Amerika Selatan dengan gigitan paruh terk...\"",
+   "expectedFile": "footage/makaw-hyacinth-paruh/prolog.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BEO TERBESAR DI DUNIA — Paruh hitam raksasa.",
+   "description": "Footage bab: Paruh hitam raksasa. (Hyacinth biru Brasil). Narasi: Makaw hyacinth adalah burung beo terbesar di dunia dengan panjang tubuh mencapai lebih dari satu meter penuh. Paruh hitamnya yang melengkung dan raksasa mendomi...",
+   "expectedFile": "footage/makaw-hyacinth-paruh/bab-1.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PEMECAH PALMA TERKERAS — Tak dapat dibuka lain.",
+   "description": "Footage bab: Tak dapat dibuka lain. (Kacang Amerika Selatan). Narasi: Makaw hyacinth secara khusus berevolusi untuk memecahkan kacang-kacang palma yang sangat keras di hutan Brasil tempatnya hidup. Kacang palma itu begitu keras se...",
+   "expectedFile": "footage/makaw-hyacinth-paruh/bab-2.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · GIGITAN PARUH TERKUAT — Rekor kekuatan paruh.",
+   "description": "Footage bab: Rekor kekuatan paruh. (Di antara burung beo). Narasi: Paruh hyacinth memiliki kekuatan gigitan terkuat yang diketahui di antara semua spesies burung beo di dunia. Kekuatan itu memungkinkannya memecahkan kacang palm...",
+   "expectedFile": "footage/makaw-hyacinth-paruh/bab-3.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BIRU ELEKTRIK TERANCAM — Perdagangan dan habitat.",
+   "description": "Footage bab: Perdagangan dan habitat. (Populasi menyusut). Narasi: Populasi makaw hyacinth liar kini terancam oleh perdagangan hewan peliharaan dan hilangnya hutan palma habitatnya di Brasil. Paruh terkuatnya yang menjadi keban...",
+   "expectedFile": "footage/makaw-hyacinth-paruh/bab-4.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Paruh terkuat memecahkan yang tak terpecahkan.",
+   "description": "Footage penutup jawaban: Makaw hyacinth adalah burung beo terbesar dunia dengan gigitan paruh terkuat yang memecahkan kacang palma terkeras Amerika Selatan. Monopoli...",
+   "expectedFile": "footage/makaw-hyacinth-paruh/vonis.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Biru elektrik pemecah palma raksasa.",
+   "description": "Footage sesudahnya: Paruh hitam hyacinth memecahkan kacang yang tidak dapat dibuka hewan hutan lain mana pun sama sekali. Kekuatan gigitan terbesar burung beo i...",
+   "expectedFile": "footage/makaw-hyacinth-paruh/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/makaw-hyacinth-paruh/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "tuatara-tiga-mata",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Matanya tiga di kepalanya. Tuatara Selandia Baru memiliki mata parietal ketiga di atas kepalanya dari zaman dinosaurus....\"",
+   "expectedFile": "footage/tuatara-tiga-mata/prolog.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MATA KETIGA DI PUNCAK KEPALA — Terang dari atas.",
+   "description": "Footage bab: Terang dari atas. (Organ parietal tuatara). Narasi: Di puncak tengkorak tuatara terdapat mata parietal ketiga yang sederhana dan tertutup sisik di atas kepalanya selama hidupnya. Organ fotosensitif itu bereaksi t...",
+   "expectedFile": "footage/tuatara-tiga-mata/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SISA ORDO DINOSAURUS — Sendiri tersisa hidup.",
+   "description": "Footage bab: Sendiri tersisa hidup. (Dua ratus juta tahun). Narasi: Tuatara adalah satu-satunya spesies hidup dari ordo reptil Rhynchocephalia yang dahulu beragam pada zaman dinosaurus purba. Seluruh kerabat ordo purbanya telah ...",
+   "expectedFile": "footage/tuatara-tiga-mata/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SERATUS TAHUN HIDUP LAMBAT — Telur menetas bertahun.",
+   "description": "Footage bab: Telur menetas bertahun. (Bereproduksi sangat lambat). Narasi: Tuatara dapat hidup lebih dari seratus tahun di pulau-pulau dingin Selandia Baru tempatnya berburu serangga dan cacing pada malam hari. Reproduksinya sangat lam...",
+   "expectedFile": "footage/tuatara-tiga-mata/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DILINDUNGI PULAU SUAKA — Selandia Baru menjaga.",
+   "description": "Footage bab: Selandia Baru menjaga. (Bebas predator mamalia). Narasi: Tuatara kini dilindungi ketat dan dipulihkan di pulau-pulau suaka bebas predator di sekitar Selandia Baru tempatnya asalnya diburu tikus dan musang pendatang. P...",
+   "expectedFile": "footage/tuatara-tiga-mata/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mata ketiga dari zaman dinosaurus.",
+   "description": "Footage penutup jawaban: Tuatara adalah satu-satunya anggota ordo reptil purba Rhynchocephalia yang masih hidup dengan mata parietal ketiga di puncak kepalanya. Tiga...",
+   "expectedFile": "footage/tuatara-tiga-mata/vonis.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Reptil dinosaurus bermata tiga Selandia Baru.",
+   "description": "Footage sesudahnya: Di pulau-pulau dingin Selandia Baru tuatara purba itu hidup seratus tahun dengan mata ketiganya menghadap langit di atas kepalanya. Tidak ad...",
+   "expectedFile": "footage/tuatara-tiga-mata/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tuatara-tiga-mata/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

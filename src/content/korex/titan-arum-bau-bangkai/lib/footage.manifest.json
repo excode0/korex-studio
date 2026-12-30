@@ -1,0 +1,79 @@
+{
+ "slug": "titan-arum-bau-bangkai",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 meter dan bau bangkai. Titan arum Sumatera mekar setinggi tiga meter menarik kumbang dengan aroma daging busuknya....\"",
+   "expectedFile": "footage/titan-arum-bau-bangkai/prolog.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA METER KE LANGIT — Raksasa Sumatera.",
+   "description": "Footage bab: Raksasa Sumatera. (Bunga tertinggi dunia). Narasi: Titan arum dapat menjulang setinggi sekitar tiga meter ketika perbungaannya yang raksasa penuh mekar di hutan hujan Sumatera. Tidak ada bunga lain di dunia tumb...",
+   "expectedFile": "footage/titan-arum-bau-bangkai/bab-1.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BAU BANGKAI MENYENGAT — Daging busuk palsu.",
+   "description": "Footage bab: Daging busuk palsu. (Menarik kumbang bangkai). Narasi: Bunga titan arum yang mekar mengeluarkan bau daging membusuk sangat kuat yang menyebar ratusan meter di hutan sekitarnya. Kumbang bangkai dan lalat datang terti...",
+   "expectedFile": "footage/titan-arum-bau-bangkai/bab-2.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MEKAR HANYA DUA HARI — Bertahun-tahun menanti.",
+   "description": "Footage bab: Bertahun-tahun menanti. (Langka dan singkat). Narasi: Perbungaan titan arum yang mekar penuh hanya bertahan dua hingga tiga hari saja sebelum layu dan runtuh. Setiap pembungaan penuhnya dapat menanti bertahun-tahun...",
+   "expectedFile": "footage/titan-arum-bau-bangkai/bab-3.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UMBI RAKSASA DI BAWAH — Seratus kilogram umbi.",
+   "description": "Footage bab: Seratus kilogram umbi. (Energi bertahun-tahun). Narasi: Seluruh energi mekar raksasa itu datang dari umbi bawah tanah titan arum yang beratnya dapat mencapai seratus kilogram lebih. Umbi raksasa itu mengumpulkan ener...",
+   "expectedFile": "footage/titan-arum-bau-bangkai/bab-4.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tiga meter bau bangkai dari Sumatera.",
+   "description": "Footage penutup jawaban: Titan arum adalah bunga tertinggi dunia setinggi tiga meter dengan bau daging busuk penarik kumbang bangkai. Mekar langkanya hanya bertahan ...",
+   "expectedFile": "footage/titan-arum-bau-bangkai/vonis.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bunga tertinggi berbau paling busuk.",
+   "description": "Footage sesudahnya: Menara bunga titan arum Sumatera adalah tontonan botanis paling dramatis di hutan hujan tropis. Bau bangkainya adalah undangan palsu paling ...",
+   "expectedFile": "footage/titan-arum-bau-bangkai/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/titan-arum-bau-bangkai/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

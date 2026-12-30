@@ -1,0 +1,223 @@
+{
+ "slug": "kakapo-booming-kawin",
+ "channel": "korex",
+ "title": "Kakapo — Burung Nokturnal yang Berdengung Kawin",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Berdengung bermil-mil tanpa terbang. Kakapo jantan tak bisa terbang berdengung booming rendah memanggil betina dari jauhnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BEO TAK BISA TERBANG — Berjalan dan memanjat saja.",
+   "dateLabel": "Nokturnal Selandia Baru",
+   "brief": "Kakapo adalah satu-satunya burung beo di dunia yang sama sekali tidak dapat terbang dan hidup nokturnal sepenuhnya. Sayap pendeknya hanya membantunya meluncur turun dari pohon, bukan terbang horizontal sama sekali seperti burung beo lainnya",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BOOMING BERKILOMETER JAUH — Betina mendengar jauh.",
+   "dateLabel": "Dengung frekuensi rendah",
+   "brief": "Pada musim kawin yang langka jantan kakapo berdengung booming frekuensi sangat rendah dari arena lek bukit mereka di malam hari. Dengung rendah itu merambat bermil-mil jauhnya melintasi lembah hutan Selandia Baru dan didengar betina yang ja",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ARENA LEK PUNCAK BUKIT — Jantan berkumpul berdengung.",
+   "dateLabel": "Mangsa... arena kawin",
+   "brief": "Jantan-jantan kakapo berkumpul di arena lek yang sama di puncak-puncak bukit hutan pada musim kawin langkanya itu. Dari mangkuk-mangkuk dangkal galiannya mereka melantunkan booming beruntun semalaman penuh memanggil betina di sekitarnya. Ar",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DUA RATUS EKOR TERAKHIR — Pemulihan pulau aman.",
+   "dateLabel": "Kritis terancam punah",
+   "brief": "Populasi kakapo kini hanya sekitar dua ratus ekor yang dijaga ketat di pulau-pulau bebas predator Selandia Baru oleh program pemulihannya. Setiap individu kakapo dipantau, diberi nama, dan dilindungi program konservasi nasional Selandia Bar",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Booming bermil-mil dari beo tak terbang.",
+   "dateLabel": "Konservasi kakapo",
+   "brief": "Kakapo jantan berdengung frekuensi rendah bermil-mil jauhnya dari arena lek mereka untuk memanggil betina yang berjalan mendekat di hutan malam Selandia Baru. Sekitar dua ratus ekor terakhirnya kini dipulihkan ketat di pulau-pulau bebas pre",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Burung beo terakhir yang berdengung di hutan.",
+   "dateLabel": "Selandia Baru",
+   "brief": "Kakapo adalah satu-satunya beo tak terbang dan nokturnal yang kawin dengan dengungan bermil-mil jauhnya di hutan Selandia Baru. Dua ratus ekor sisanya adalah seluruh masa depan spesies paling unik itu dari kepunahan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kakapo jantan booming",
+   "caption": "Burung beo tak bisa terbang Selandia Baru yang berdengung booming frekuensi rendah bermil-mil memanggil betinanya.",
+   "role": "BOOMING JAUH",
+   "wikiTitle": "Kakapo",
+   "sourceUrl": "https://www.ixbt.com/live/flora_and_fauna/kak-zhivut-ne-umeyuschie-letat-popugai-kakapo-chya-populyaciya-naschityvaet-menee-300-osobey.html",
+   "imageUrl": "https://img.ixbt.site/live/images/original/31/86/00/2026/06/15/6e5ae8112a.png",
+   "pageTitle": "ÐÐ°Ðº Ð¶Ð¸Ð²ÑÑ Ð½Ðµ ÑÐ¼ÐµÑÑÐ¸Ðµ Ð»ÐµÑÐ°ÑÑ Ð¿Ð¾Ð¿ÑÐ³Ð°Ð¸ ÐºÐ°ÐºÐ°Ð¿Ð¾, ÑÑÑ Ð¿Ð¾Ð¿ÑÐ»ÑÑÐ¸Ñ Ð½Ð°ÑÑÐ¸ÑÑÐ²Ð°ÐµÑ Ð¼ÐµÐ½ÐµÐµ 300 Ð¾ÑÐ¾Ð±ÐµÐ¹ / Ð¤Ð»Ð¾ÑÐ° Ð¸ ÑÐ°ÑÐ½Ð° / iXBT Live",
+   "credit": "www.ixbt.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kakapo-jantan-booming.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Kakapo2.jpg?width=1400",
+   "existingFile": "photos/kakapo-jantan-booming.jpg",
+   "sizeBytes": 273220,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kakapo-jantan-booming.png",
+   "searchQuery": "Kakapo"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Arena lek kakapo",
+   "caption": "Arena kawin jantan-jantan kakapo di puncuk... bukit tempat booming kawin mereka menggema jauh setiap musimnya yang langka.",
+   "role": "ARENA KAWIN",
+   "wikiTitle": "Kakapo lek",
+   "sourceUrl": "https://br.pinterest.com/pin/693765517577284596/",
+   "imageUrl": "https://i.pinimg.com/736x/47/10/dd/4710dd9970b78ddb8a65baf0106600d9.jpg",
+   "pageTitle": "Kakapo - A Critically Endangered Parrot of New Zealand Baby kakapo, Kea parrot new zealand, Kaka parrot new zealand",
+   "credit": "br.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/arena-lek-kakapo",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/arena-lek-kakapo.jpg",
+   "searchQuery": "Kakapo lek kakapo"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan dan pulau Selandia Baru",
+   "caption": "Habitat pulau bebas predator tempat kakapo terakhir bertahan dipulihkan program konservasi nasionalnya.",
+   "role": null,
+   "wikiTitle": "New Zealand islands",
+   "sourceUrl": "https://en.wikipedia.org/wiki/New_Zealand_islands",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/hutan-dan-pulau-selandia-baru",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Program pemulihan kakapo",
+   "caption": "Upaya konservasi Selandia Baru yang menjaga sekitar dua ratus ekor kakapo terakhir di pulau-pulau amannya.",
+   "role": null,
+   "wikiTitle": "Kakapo Recovery Programme",
+   "sourceUrl": "https://www.doc.govt.nz/our-work/kakapo-recovery/get-involved/partner-with-us/externalContentView/b8fe3ac4-105a-464b-933a-c23b9fe7bd30?preview_generated=true",
+   "imageUrl": "https://www.doc.govt.nz/thumbs/hero/contentassets/e0bfb60058cd4a32920afb802c613d67/kakapo-chicks-fingers-sam-oleary-hero.jpg",
+   "pageTitle": "Partner with us: KÄkÄpÅ Recovery",
+   "credit": "www.doc.govt.nz",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/program-pemulihan-kakapo",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/program-pemulihan-kakapo.jpg",
+   "searchQuery": "Kakapo Recovery Programme kakapo"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

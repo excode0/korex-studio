@@ -1,0 +1,79 @@
+{
+ "slug": "platipus-indra-listrik",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1799, ilmuwan mengira platipus itu bohongan: bebek jahitan berang-berang. Ternyata itu hewan asli: mamalia yang bertelur...\"",
+   "expectedFile": "footage/platipus-indra-listrik/prolog.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DITUDUH PALSU — Bebek jahit ekor berang?",
+   "description": "Footage bab: Bebek jahit ekor berang? (1799). Narasi: Spesimen platipus pertama tiba di Inggris pada 1799. Beberapa ilmuwan awalnya mengira itu hewan buatan: paruh bebek dijahit ke tubuh berang-berang. Ternyata hew...",
+   "expectedFile": "footage/platipus-indra-listrik/bab-1.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MATA LISTRIK — Membaca otot mangsa.",
+   "description": "Footage bab: Membaca otot mangsa. (±40.000 reseptor). Narasi: Paruh platipus adalah antena listrik sensitif dengan puluhan ribu elektroreseptor. Saat berburu di air keruh, ia menutup mata, telinga, dan hidung. Ia menavigas...",
+   "expectedFile": "footage/platipus-indra-listrik/bab-2.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERTELUR TAPI MENYUSUI — Mamalia yang melanggar aturan.",
+   "description": "Footage bab: Mamalia yang melanggar aturan. (Monotremata). Narasi: Platipus betina bertelur seperti reptil. Anaknya kemudian menjilat susu yang keluar dari kulit perutnya — tanpa puting. Ia mamalia sejati, tapi memakai cara rep...",
+   "expectedFile": "footage/platipus-indra-listrik/bab-3.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TAJI BERBISA — Senjata musim kawin.",
+   "description": "Footage bab: Senjata musim kawin. (Jantan saja). Narasi: Platipus jantan dewasa memiliki taji di pergelangan kaki belakang. Taji itu terhubung ke kelenjar yang menghasilkan bisa, terutama saat musim kawin. Sangat meny...",
+   "expectedFile": "footage/platipus-indra-listrik/bab-4.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hewan yang melanggar semua aturan.",
+   "description": "Footage penutup jawaban: Bertelur, menyusui, berbisa, dan berburu dengan mata listrik. Platipus adalah bukti evolusi tidak pernah kehabisan ide aneh....",
+   "expectedFile": "footage/platipus-indra-listrik/vonis.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap misterius bagi sains.",
+   "description": "Footage sesudahnya: Genom platipus menunjukkan campuran gen reptil, burung, dan mamalia. Hewan aneh 1799 itu kini menjadi kunci memahami evolusi mamalia....",
+   "expectedFile": "footage/platipus-indra-listrik/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/platipus-indra-listrik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

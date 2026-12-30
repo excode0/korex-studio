@@ -1,0 +1,65 @@
+DOWNLOAD LIST — es-mengapung-anomali-air (channel korex)
+Judul: Kenapa Es Mengapung — Anomali Air
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Water properties, Ice Ih, Kenapa Es Mengapung
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kebanyakan benda menyusut saat membeku. Air justru mengembang — karena itu es mengapung, bukan tenggelam. Tanpa keanehan ini, danau akan mem
+     Isi narasi:  Kenapa Es Mengapung — Anomali Air
+     Sumber ditemukan sebelumnya (authentic): archive.org:tohsnc-Water_Properties — Water Properties
+       -> https://archive.org/download/tohsnc-Water_Properties/Water_Properties.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Es menolak tenggelam.
+     Isi narasi:  Umumnya zat menyusut saat dingin dan membeku. Air melakukan sebaliknya: ia mengembang saat menjadi es. Volume es lebih besar daripada air yang sama — karena itu
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-6xzusSrFDNA — Bromine part 2 - Preparation and properties of bromine water
+       -> https://archive.org/download/youtube-6xzusSrFDNA/6xzusSrFDNA.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Air terberat di 4°C.
+     Isi narasi:  Saat didinginkan dari panas, air terus menyusut sampai sekitar 4°C. Aturan itu berbalik di bawah 4°C: air mulai mengembang lagi. Di titik 4 derajat itulah air b
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-RVgFGmpd9Tw — Watch Now, 5 Properties of Water
+       -> https://archive.org/download/youtube-RVgFGmpd9Tw/RVgFGmpd9Tw.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Ruang kosong di dalam es.
+     Isi narasi:  Saat membeku, molekul air menyusun diri menjadi kisi heksagonal terbuka. Kisi itu menyimpan ruang kosong sehingga massa per volumenya turun. Hasil akhirnya es l
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Bawah tetap cair.
+     Isi narasi:  Es yang mengapung menutupi permukaan danau dan mengisolasi air di bawahnya. Air bawah tetap dekat 4°C dan cair sepanjang musim dingin. Ikan dan makhluk air lain
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Es mengapung karena ia cacat dengan sengaja.
+     Isi narasi:  Struktur heksagonal terbuka mengembang saat membeku dan mencegah danau membeku total. Anomali kecil air adalah penyesuaian besar bagi kehidupan.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Diukur di segala es.
+     Isi narasi:  Sifat anomali air dipelajari dalam klimatologi, hidrologi, dan astrobiologi es. Satu kekhasan molekul menyelamatkan ekosistem beku di seluruh planet.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

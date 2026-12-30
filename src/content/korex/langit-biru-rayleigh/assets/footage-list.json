@@ -1,0 +1,232 @@
+{
+ "slug": "langit-biru-rayleigh",
+ "channel": "korex",
+ "title": "Kenapa Langit Biru — Rayleigh Scattering",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Langit biru bukan pantulan laut. Cahaya Matahari yang putih dilempar molekul udara kecil ke segala arah — biru dihamburkan sekitar 5 kali lebih kuat daripada merah. Fenomena itu bernama hamburan Rayleigh. Lalu kenapa senja justru merah?",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PUTIH YANG BERISI SEMUA WARNA — Bukan biru sejak awal.",
+   "dateLabel": "Spektrum Matahari",
+   "brief": "Sinar Matahari di luar atmosfer tampak putih bersih. Putih itu sebenarnya campuran semua warna pelangi. Birunya langit lahir setelah cahaya masuk atmosfer.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MOLEKUL MELEMPAR BIRU — Biru tersebar ke mana-mana.",
+   "dateLabel": "Hamburan Rayleigh",
+   "brief": "Molekul udara jauh lebih kecil daripada panjang gelombang cahaya. Benda sekecil itu menghamburkan biru jauh lebih kuat daripada merah. Ke mana pun kamu menoleh, cahaya biru yang tersebar itulah yang sampai ke matamu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KENAPA TIDAK UNGU? — Mata dan Matahari berperan.",
+   "dateLabel": "Ungu lebih tersebar lagi",
+   "brief": "Secara teknis ungu dihamburkan lebih kuat daripada biru. Tapi cahaya Matahari mengandung lebih sedikit ungu, dan mata kita kurang peka padanya. Kombinasi itu membuat langit terasa biru, bukan ungu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SENJA MERAH — Biru habis di tengah jalan.",
+   "dateLabel": "Jalan lebih panjang",
+   "brief": "Saat Matahari rendah, cahayanya menempuh lapisan udara jauh lebih panjang. Biru yang tersebar habis di tengah jalan, merah yang lolos menjadi dominan. Itulah mengapa senja merah dan fajar sama-sama dramatis.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Biru adalah cahaya yang tersesat.",
+   "dateLabel": "Atmosfer Bumi",
+   "brief": "Langit biru karena molekul udara melempar biru ke segala arah. Senja merah membalik logikanya: hanya merah yang selamat menempuh perjalanan panjang.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dihitung untuk satelit dan iklim.",
+   "dateLabel": "Fisika Atmosfer",
+   "brief": "Hamburan Rayleigh diperhitungkan dalam penginderaan jauh satelit dan model iklim. Fenomena langit sehari-hari itu adalah hukum fisika yang bekerja terus.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hamburan Rayleigh",
+   "caption": "Fenomena fisika yang menghamburkan cahaya biru lebih kuat di atmosfer.",
+   "role": "PANGKAT EMPAT",
+   "wikiTitle": "Rayleigh scattering",
+   "sourceUrl": "https://www.sciencefacts.net/rayleigh-scattering.html",
+   "imageUrl": "https://www.sciencefacts.net/wp-content/uploads/2023/08/Rayleigh-Scattering-Formula.jpg",
+   "pageTitle": "Rayleigh Scattering: Definition and Formula",
+   "credit": "www.sciencefacts.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hamburan-rayleigh.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_clouds_against_a_blue_sky.jpg?width=1400",
+   "existingFile": "photos/hamburan-rayleigh.jpg",
+   "sizeBytes": 173904,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hamburan-rayleigh.jpg",
+   "searchQuery": "Rayleigh scattering rayleigh"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lord Rayleigh",
+   "caption": "Fisikawan yang menjelaskan mengapa langit biru dan senja merah.",
+   "role": "1871–1899",
+   "wikiTitle": "Lord Rayleigh",
+   "sourceUrl": "https://www.thefamouspeople.com/profiles/lord-rayleigh-4947.php",
+   "imageUrl": "https://www.thefamouspeople.com/profiles/images/lord-rayleigh-1.jpg",
+   "pageTitle": "Lord Rayleigh Biography - Childhood, Life Achievements & Timeline",
+   "credit": "www.thefamouspeople.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lord-rayleigh.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/John_William_Strutt.jpg?width=1400",
+   "existingFile": "photos/lord-rayleigh.jpg",
+   "sizeBytes": 507818,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lord-rayleigh.jpg",
+   "searchQuery": "Lord Rayleigh rayleigh"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Atmosfer Bumi",
+   "caption": "Lapisan udara tempat cahaya Matahari dihamburkan molekul gas.",
+   "role": null,
+   "wikiTitle": "Rayleigh scattering",
+   "sourceUrl": "https://www.sciencefacts.net/rayleigh-scattering.html",
+   "imageUrl": "https://www.sciencefacts.net/wp-content/uploads/2023/08/Rayleigh-Scattering.jpg",
+   "pageTitle": "Rayleigh Scattering: Definition and Formula",
+   "credit": "www.sciencefacts.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/atmosfer-bumi.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_clouds_against_a_blue_sky.jpg?width=1400",
+   "existingFile": "photos/atmosfer-bumi.jpg",
+   "sizeBytes": 173904,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/atmosfer-bumi.jpg",
+   "searchQuery": "Rayleigh scattering rayleigh"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Hukum pangkat empat",
+   "caption": "Hubungan intensitas hamburan terhadap panjang gelombang cahaya.",
+   "role": null,
+   "wikiTitle": "Rayleigh scattering",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Golden_clouds_against_a_blue_sky.jpg",
+   "pageTitle": "File:Golden clouds against a blue sky.jpg",
+   "credit": "Goose Green Photography",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/hukum-pangkat-empat.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_clouds_against_a_blue_sky.jpg?width=1400",
+   "existingFile": "photos/hukum-pangkat-empat.jpg",
+   "sizeBytes": 173904
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

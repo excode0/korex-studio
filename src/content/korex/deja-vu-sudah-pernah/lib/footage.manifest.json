@@ -1,0 +1,79 @@
+{
+ "slug": "deja-vu-sudah-pernah",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kamu masuk ke ruangan yang jelas-jelas baru, tapi rasa akrab menyergap: sepertinya ini pernah terjadi. Itulah déjà vu — ...\"",
+   "expectedFile": "footage/deja-vu-sudah-pernah/prolog.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BARU TAPI AKRAB — Kenalan tanpa kenangan.",
+   "description": "Footage bab: Kenalan tanpa kenangan. (Rasa yang kontradiktif). Narasi: Déjà vu terjadi saat situasi yang jelas baru terasa sangat akrab. Kamu tahu ini belum pernah terjadi, tapi rasa familiarnya kuat. Kontradiksi itulah ciri khasny...",
+   "expectedFile": "footage/deja-vu-sudah-pernah/bab-1.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA SISTEM BERBEDA — Sinyal yang tidak sejalan.",
+   "description": "Footage bab: Sinyal yang tidak sejalan. (Familiaritas vs ingatan). Narasi: Otak punya rasa familiaritas yang terpisah dari ingatan peristiwa. Pada déjà vu, sinyal pertama menyala sedangkan ingatan episodisnya tidak. Hasilnya akrab tanp...",
+   "expectedFile": "footage/deja-vu-sudah-pernah/bab-2.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MIRIP TAPI TAK SAMA — Pemicu pola tersembunyi.",
+   "description": "Footage bab: Pemicu pola tersembunyi. (Konfigurasi ruang). Narasi: Satu teori: tata letak ruangan mirip ruangan lain yang pernah kamu lihat. Otak mengenali pola spasialnya, tapi tidak mengenali tempatnya. Kemiripan setengah itu...",
+   "expectedFile": "footage/deja-vu-sudah-pernah/bab-3.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UMUM DAN SEMENTARA — Lebih sering saat muda.",
+   "description": "Footage bab: Lebih sering saat muda. (±60–70% orang). Narasi: Survei umum menemukan sekitar dua pertiga orang pernah mengalaminya. Frekuensinya cenderung menurun seiring bertambahnya usia. Saat lelah, stres, atau kurang ti...",
+   "expectedFile": "footage/deja-vu-sudah-pernah/bab-4.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Akrab tanpa alasan.",
+   "description": "Footage penutup jawaban: Déjà vu adalah familiaritas yang menyala tanpa ingatan pendukung. Sistem memori yang bekerja separuh — dan itu normal bagi kebanyakan orang....",
+   "expectedFile": "footage/deja-vu-sudah-pernah/vonis.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap misteri kecil yang ramah.",
+   "description": "Footage sesudahnya: Déjà vu terus diteliti dengan rangsangan listrik dan paradigma laboratorium. Perasaan aneh beberapa detik itu kini punya peta otaknya sendir...",
+   "expectedFile": "footage/deja-vu-sudah-pernah/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/deja-vu-sudah-pernah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

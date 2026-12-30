@@ -1,0 +1,79 @@
+{
+ "slug": "platipus-deteksi-listrik",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Paruhnya mendeteksi listrik. Platipus berburu mangsa tertutup mata dan telinganya dengan sensor listrik di paruh bebekny...\"",
+   "expectedFile": "footage/platipus-deteksi-listrik/prolog.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERBURU DENGAN MATA TERTUTUP — Indra lain bekerja.",
+   "description": "Footage bab: Indra lain bekerja. (Di bawah air). Narasi: Saat menyelam platipus menutup mata, telinga, dan lubang hidungnya rapat-rapat. Ia berburu sepenuhnya buta dan tuli di air sungai yang keruh itu. Paruhnya yang ...",
+   "expectedFile": "footage/platipus-deteksi-listrik/bab-1.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LISTRIK OTOT MANGSA — Medan kecil terdeteksi.",
+   "description": "Footage bab: Medan kecil terdeteksi. (Elektrosensitivitas). Narasi: Otot udang dan larva mangsa menghasilkan medan listrik lemah yang merambat di air sungai. Ribuan sensor elektrosensitif di kulit paruh platipus menangkap medan ...",
+   "expectedFile": "footage/platipus-deteksi-listrik/bab-2.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SENTUHAN DAN LISTRIK BERSAMA — Dua sistem satu paruh.",
+   "description": "Footage bab: Dua sistem satu paruh. (Indra ganda). Narasi: Di samping sensor listrik, paruh platipus juga penuh sensor mekanis untuk sentuhan dan tekanan. Kedua sistem itu bersama-sama memetakan posisi dan gerakan mangs...",
+   "expectedFile": "footage/platipus-deteksi-listrik/bab-3.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MAMALIA BERTELUR ANEH — Satu-satunya jenisnya.",
+   "description": "Footage bab: Satu-satunya jenisnya. (Ornithorhynchus paradoxus). Narasi: Platipus adalah mamalia yang bertelur dan menyusui anaknya — kombinasi yang membingungkan sains awalnya. Paruh bebek, ekor berang-berang, dan kaki berkaki renan...",
+   "expectedFile": "footage/platipus-deteksi-listrik/bab-4.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Paruh yang membaca listrik.",
+   "description": "Footage penutup jawaban: Platipus berburu buta memakai ribuan sensor listrik di paruhnya. Indra ganda sentuh-listrik itu tak dimiliki mamalia lain....",
+   "expectedFile": "footage/platipus-deteksi-listrik/vonis.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mamalia paling aneh tetap yang paling canggih.",
+   "description": "Footage sesudahnya: Dari telur hingga listrik paruh, platipus membangkang kategori sains. Sungai keruh Australia adalah laboratorium indra alaminya....",
+   "expectedFile": "footage/platipus-deteksi-listrik/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/platipus-deteksi-listrik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

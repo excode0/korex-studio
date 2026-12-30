@@ -1,0 +1,79 @@
+{
+ "slug": "es-mengapung-anomali-air",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kebanyakan benda menyusut saat membeku. Air justru mengembang — karena itu es mengapung, bukan tenggelam. Tanpa keanehan...\"",
+   "expectedFile": "footage/es-mengapung-anomali-air/prolog.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KEBALIKAN DARI BIASA — Es menolak tenggelam.",
+   "description": "Footage bab: Es menolak tenggelam. (Mengembang saat beku). Narasi: Umumnya zat menyusut saat dingin dan membeku. Air melakukan sebaliknya: ia mengembang saat menjadi es. Volume es lebih besar daripada air yang sama — karena itu...",
+   "expectedFile": "footage/es-mengapung-anomali-air/bab-1.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PUNCAK 4 DERAJAT — Air terberat di 4°C.",
+   "description": "Footage bab: Air terberat di 4°C. (Densitas maksimum). Narasi: Saat didinginkan dari panas, air terus menyusut sampai sekitar 4°C. Aturan itu berbalik di bawah 4°C: air mulai mengembang lagi. Di titik 4 derajat itulah air b...",
+   "expectedFile": "footage/es-mengapung-anomali-air/bab-2.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KISI TERBUKA — Ruang kosong di dalam es.",
+   "description": "Footage bab: Ruang kosong di dalam es. (Ikatan hidrogen). Narasi: Saat membeku, molekul air menyusun diri menjadi kisi heksagonal terbuka. Kisi itu menyimpan ruang kosong sehingga massa per volumenya turun. Hasil akhirnya es l...",
+   "expectedFile": "footage/es-mengapung-anomali-air/bab-3.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENYELAMAT DANAU — Bawah tetap cair.",
+   "description": "Footage bab: Bawah tetap cair. (Isolasi musim dingin). Narasi: Es yang mengapung menutupi permukaan danau dan mengisolasi air di bawahnya. Air bawah tetap dekat 4°C dan cair sepanjang musim dingin. Ikan dan makhluk air lain...",
+   "expectedFile": "footage/es-mengapung-anomali-air/bab-4.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Es mengapung karena ia cacat dengan sengaja.",
+   "description": "Footage penutup jawaban: Struktur heksagonal terbuka mengembang saat membeku dan mencegah danau membeku total. Anomali kecil air adalah penyesuaian besar bagi kehidu...",
+   "expectedFile": "footage/es-mengapung-anomali-air/vonis.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Diukur di segala es.",
+   "description": "Footage sesudahnya: Sifat anomali air dipelajari dalam klimatologi, hidrologi, dan astrobiologi es. Satu kekhasan molekul menyelamatkan ekosistem beku di seluru...",
+   "expectedFile": "footage/es-mengapung-anomali-air/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/es-mengapung-anomali-air/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

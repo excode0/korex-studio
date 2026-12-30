@@ -1,0 +1,79 @@
+{
+ "slug": "bambu-berbunga-massal",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Berbunga sekali lalu mati semua. Bambu tropis berbunga serentak seumur hidupnya lalu mati massal di hutan Asia....\"",
+   "expectedFile": "footage/bambu-berbunga-massal/prolog.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DEKADE TANPA BUNGA SEKALI — Rumpun bambu menunggu.",
+   "description": "Footage bab: Rumpun bambu menunggu. (Tumbuh vegetatif puluhan tahun). Narasi: Tegakan-tegakan bambu tropis tumbuh vegetatif selama puluhan tahun tanpa pernah berbunga sama sekali sepanjang hidupnya itu. Selama dekade-dekade itu rumpun bam...",
+   "expectedFile": "footage/bambu-berbunga-massal/bab-1.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEKAR SERENTAK SELURUH HUTAN — Satu tahun luar biasa.",
+   "description": "Footage bab: Satu tahun luar biasa. (Gregarious flowering terjadi). Narasi: Pada satu tahun tertentu yang telah ditentukan jam biologisnya seluruh populasi bambu satu spesies itu berbunga serentak di seluruh hutan tropis habitatnya. Pem...",
+   "expectedFile": "footage/bambu-berbunga-massal/bab-2.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SETELAH BERBUNGA SEMUA MATI — Energi habis berbiji.",
+   "description": "Footage bab: Energi habis berbiji. (Kematian massal tegakan). Narasi: Setelah menghasilkan biji dalam jumlah raksasa itu seluruh tegakan bambu yang berbunga massal kemudian mati secara serentak di hutan tropisnya. Kematian massal ...",
+   "expectedFile": "footage/bambu-berbunga-massal/bab-3.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENGERAT MELEDAK POPULASINYA — Ledakan ekologis sesudahnya.",
+   "description": "Footage bab: Ledakan ekologis sesudahnya. (Biji melimpah mengundang). Narasi: Ledakan biji bambu yang melimpah itu kemudian mendatangkan ledakan populasi hewan pengerat pemakan biji di hutan-hutan tropis yang terdampak pembungaan massal i...",
+   "expectedFile": "footage/bambu-berbunga-massal/bab-4.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sekali berbunga, hutan berubah total.",
+   "description": "Footage penutup jawaban: Bambu gregarious flowering mekar serentak seumur hidupnya puluhan tahun sekali menghasilkan biji raksasa lalu seluruh tegakannya mati massal...",
+   "expectedFile": "footage/bambu-berbunga-massal/vonis.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hutan yang berbunga lalu lenyap bersamaan.",
+   "description": "Footage sesudahnya: Tidak ada pohon lain yang menunggu puluhan tahun untuk sekali berbunga lalu mati serentak seperti bambu gregarious flowering tropis itu. Sin...",
+   "expectedFile": "footage/bambu-berbunga-massal/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/bambu-berbunga-massal/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

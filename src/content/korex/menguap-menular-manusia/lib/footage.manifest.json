@@ -1,0 +1,79 @@
+{
+ "slug": "menguap-menular-manusia",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Menguapmu menular ke teman. Melihat satu orang menguap sering membuat ruangan ikut menguap berurutan tanpa disadari....\"",
+   "expectedFile": "footage/menguap-menular-manusia/prolog.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATU MULUT MEMBUKA — Lainnya mengikuti.",
+   "description": "Footage bab: Lainnya mengikuti. (Di ruangan bersama). Narasi: Satu orang menguap lebar di ruangan dan dalam detik berikutnya orang lain ikut menguap. Prosesnya refleks dan nyaris tak disadari oleh yang mengalaminya sendiri...",
+   "expectedFile": "footage/menguap-menular-manusia/bab-1.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEKITAR 60 PERSEN — Lebih dari separuh ikut.",
+   "description": "Footage bab: Lebih dari separuh ikut. (Dewasa diuji). Narasi: Eksperimen laboratorium menemukan sekitar 60 persen orang dewasa ikut menguap setelah menonton video menguap. Anak di bawah usia empat tahun menunjukkan penular...",
+   "expectedFile": "footage/menguap-menular-manusia/bab-2.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · EMPATI ATAU PENDINGINAN — Belum ada pemenang.",
+   "description": "Footage bab: Belum ada pemenang. (Dua hipotesis besar). Narasi: Hipotesis empati menghubungkan penularan dengan kemampuan membaca keadaan sosial orang lain. Hipotesis pendinginan otak mengaitkannya dengan suplai udara segar ...",
+   "expectedFile": "footage/menguap-menular-manusia/bab-3.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GUNA PASTINYA BELUM FINAL — Masih misteri berguna.",
+   "description": "Footage bab: Masih misteri berguna. (Fungsi menguap). Narasi: Mengapa manusia menguap pada dasarnya pun belum selesai dijelaskan sains hingga sekarang. Penularannya mungkin adalah efek samping cermin sosial dari refleks ya...",
+   "expectedFile": "footage/menguap-menular-manusia/bab-4.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sekitar 60 persen mudah tertular.",
+   "description": "Footage penutup jawaban: Melihat orang menguap cukup untuk membuat mulut ikut membuka. Mekanisme evolutifnya masih diperdebatkan....",
+   "expectedFile": "footage/menguap-menular-manusia/vonis.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ruangan menguap adalah cermin sosial.",
+   "description": "Footage sesudahnya: Satu penguapan asli dapat menyapu seisi ruangan berurutan. Refleks kecil ini masih menyimpan misteri besarnya....",
+   "expectedFile": "footage/menguap-menular-manusia/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/menguap-menular-manusia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

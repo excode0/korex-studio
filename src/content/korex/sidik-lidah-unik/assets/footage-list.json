@@ -1,0 +1,223 @@
+{
+ "slug": "sidik-lidah-unik",
+ "channel": "korex",
+ "title": "Lidahmu Juga Punya Sidik — dan Itu Unik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Lidahmu juga punya sidik jari — pola unik di permukaannya. Peneliti sejak 1990-an menyebutnya tongue print, sidik lidah, dan mengusulkan lidah sebagai alat identifikasi karena sulit dipalsukan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LIDAH PUNYA POLA — Tekstur yang berbeda-beda.",
+   "dateLabel": "Permukaan lidah",
+   "brief": "Permukaan lidah ditutupi papila-papila kecil dengan susunan yang berbeda pada setiap orang. Bentuk dan teksturnya lebih khas daripada yang terlihat sekilas. Itulah dasar gagasan sidik lidah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIPINDAI 3D — Dari foto ke model volume.",
+   "dateLabel": "Penelitian 1990-an ke atas",
+   "brief": "Para peneliti mulai memotret dan memindai lidah secara tiga dimensi sejak akhir 1990-an. Pola dari pemindaian dapat dibandingkan antarwaktu pada orang yang sama dan tetap cocok. Sementara antarorang berbeda jelas.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TERLINDUNGI ALAMI — Sulit diubah atau dipalsu.",
+   "dateLabel": "Di dalam mulut",
+   "brief": "Lidah berada di dalam mulut yang tertutup, terlindungi dari goresan dan paparan luar. Pola permukaannya tidak mudah diubah tanpa intervensi besar. Keamanan alami inilah yang membuat lidah menarik sebagai biometrik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BELUM JADI STANDAR — Harapan di depan sidik jari.",
+   "dateLabel": "Masih penelitian",
+   "brief": "Sidik lidah belum menjadi alat identifikasi standar kepolisian di mana pun. Data besar dan standardisasi perekaman masih menjadi pekerjaan rumah. Sidik jari tetap raja identifikasi — lidah adalah penantang teoritisnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ujung lidahmu punya tanda tangan.",
+   "dateLabel": "Anatomi Forensik",
+   "brief": "Pola lidah unik seperti sidik jari dan relatif terlindungi di mulut. Tongue print masih janji riset — sidik jari masih juaranya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terus diteliti sebagai biometrik.",
+   "dateLabel": "Biometrik",
+   "brief": "Pemindaian lidah tiga dimensi terus disempurnakan dalam literatur biometrik. Bagian tubuh yang paling terlihat saat menjilat itu ternyata menyimpan sidik tersembunyi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sidik lidah (tongue print)",
+   "caption": "Pola permukaan lidah manusia yang unik untuk setiap individu.",
+   "role": "USUL BIOMETRIK",
+   "wikiTitle": "Tongue print",
+   "sourceUrl": "https://id.pinterest.com/pin/leopard-print-tongue-sticker--70437488054143/",
+   "imageUrl": "https://i.pinimg.com/originals/ab/ae/18/abae186994adcb9916706abe5bc42103.jpg",
+   "pageTitle": "Leopard Print Tongue Sticker Cow print wallpaper, Diy screen printing, Lip wallpaper",
+   "credit": "id.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sidik-lidah-tongue-print",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sidik-lidah-tongue-print.jpg",
+   "searchQuery": "Tongue print tongue"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pemindaian lidah 3D",
+   "caption": "Teknologi pencitraan yang merekam tekstur lidah untuk perbandingan pola.",
+   "role": "PENELITIAN 1990-AN+",
+   "wikiTitle": "Tongue print",
+   "sourceUrl": "https://ru.pinterest.com/pin/667658713523430044/",
+   "imageUrl": "https://i.pinimg.com/736x/9b/3c/4b/9b3c4b4e24debdcf44939bb58286030c.jpg",
+   "pageTitle": "Tongue pattern Colorful tongue design, Retro lip design print, Tongue sticker",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemindaian-lidah-3d",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemindaian-lidah-3d.jpg",
+   "searchQuery": "Tongue print tongue"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dalam rongga mulut",
+   "caption": "Lidah yang relatif terlindungi dan sulit diubah polanya.",
+   "role": null,
+   "wikiTitle": "Tongue print",
+   "sourceUrl": "https://www.pinterest.com/pin/899312619372192936/",
+   "imageUrl": "https://i.pinimg.com/originals/4e/e2/81/4ee281062a0249e5cd241b1b12bb8091.jpg",
+   "pageTitle": "The Rolling Stones Tongue Art Print Grafitis faciles",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dalam-rongga-mulut",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dalam-rongga-mulut.jpg",
+   "searchQuery": "Tongue print tongue"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Studi pemindaian lidah",
+   "caption": "Penelitian pola lidah tiga dimensi yang menunjukkan keunikan antar-individu.",
+   "role": null,
+   "wikiTitle": "Tongue print",
+   "sourceUrl": "https://www.pinterest.com/pin/leopard-rolling-stones-tongue-print--423479171216875638/",
+   "imageUrl": "https://i.pinimg.com/736x/72/53/72/725372231573a00d1588c4abc6ef3b08.jpg",
+   "pageTitle": "Leopard Rolling Stones Tongue Print Leopard Print Rolling Stones Tongue Print 8x10 Print Wall Decor Print Coll. Custom window de",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/studi-pemindaian-lidah",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/studi-pemindaian-lidah.jpg",
+   "searchQuery": "Tongue print tongue"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "artemis-ii-keliling-bulan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"9 hari mengelilingi Bulan. Empat astronaut Artemis II menjadi manusia yang berpergian paling jauh dari Bumi dalam misi A...\"",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/prolog.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEMBILAN HARI DI ANTARIKSA — Keliling Bulan, bukan landing.",
+   "description": "Footage bab: Keliling Bulan, bukan landing. (April 2026). Narasi: Empat astronaut Artemis II diluncurkan pada April 2026 untuk penerbangan sembilan hari mengelilingi Bulan. Mereka menjadi manusia yang berpergian paling jauh da...",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SISI YANG TAK TERLIHAT — Pemutusan kontak singkat.",
+   "description": "Footage bab: Pemutusan kontak singkat. (Sisi jauh Bulan). Narasi: Lintasan Artemis II membawa kru melewati sisi jauh Bulan yang tidak pernah terlihat langsung dari Bumi. Selama di balik Bulan, komunikasi langsung dengan Bumi s...",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KAPSUL SEUKURAN MINIBUS — Rumah sembilan hari.",
+   "description": "Footage bab: Rumah sembilan hari. (Orion). Narasi: Kru tinggal dan bekerja dalam kapsul Orion yang berukuran seperti minibus kecil. Semua sistem pendukung kehidupan diuji untuk penerbangan berawak terjauh itu. K...",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JALAN MENUJU PENDARATAN — Sistem dibuktikan manusia.",
+   "description": "Footage bab: Sistem dibuktikan manusia. (Uji untuk Artemis berikutnya). Narasi: Keberhasilan Artemis II menguji sistem yang akan dipakai pendaratan berawak berikutnya. Setiap data dari sembilan hari itu menjadi kurikulum misi turun berikutn...",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Manusia terjauh dari Bumi lagi.",
+   "description": "Footage penutup jawaban: Sembilan hari Artemis II membawa empat astronaut melewati sisi jauh Bulan. Orion membuktikan dirinya siap untuk pendaratan berikutnya....",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/vonis.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pendaratan menyusul.",
+   "description": "Footage sesudahnya: Data Artemis II menjadi fondasi teknis untuk misi Artemis pendaratan berikutnya. Lintasan kelilingnya kini adalah jalan yang sudah pernah di...",
+   "expectedFile": "footage/artemis-ii-keliling-bulan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/artemis-ii-keliling-bulan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

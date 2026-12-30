@@ -1,0 +1,69 @@
+DOWNLOAD LIST — bersin-awam-kecepatan (channel korex)
+Judul: Bersin — Awan Gas yang Meluncur Bermeter-meter
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Sneeze, Lydia Bourouiba, Bersin
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bersin bukan semprotan lurus seperti pistol air. Penelitian pencitraan cepat 2014 menunjukkan udara bersin membentuk awan turbulen hangat ya
+     Isi narasi:  Bersin — Awan Gas yang Meluncur Bermeter-meter
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-nTiQQg8Q6JI — Napolitano, Reyes, Bersin Won't Watch Illegal Border Crossing Video
+       -> https://archive.org/download/youtube-nTiQQg8Q6JI/nTiQQg8Q6JI.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Awan, bukan garis.
+     Isi narasi:  Model lama membayangkan tetesan besar meluncur lalu jatuh dalam satu-dua meter. Pengamatan baru menunjukkan udara bersin membentuk awan turbulen yang terus berg
+     Sumber ditemukan sebelumnya (authentic): File:Edison kinetoscopic record of a sneeze, January 7, 1894.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/3/3d/Edison_kinetoscopic_record_of_a_sneeze%2C_January_7%2C_1894.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lebih jauh dari dugaan.
+     Isi narasi:  Tim MIT 2014 merekam batuk dan bersin dengan pencitraan kecepatan tinggi. Awan turbulennya teramati merambat hingga sekitar tujuh sampai delapan meter. Sebagian
+     Sumber ditemukan sebelumnya (authentic): File:Fred Ott's Sneeze (1894).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/3/35/Fred_Ott%27s_Sneeze_%281894%29.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Ringan dan bertahan.
+     Isi narasi:  Tetesan besar memang jatuh cepat karena gravitasi dan inersia. Tetesan kecil puluhan mikrometer terbawa arus awan dan melayang lama. Dua populasi tetesan berper
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Detailnya terus diperbaiki.
+     Isi narasi:  Hasil 2014 memicu riset baru tentang ventilasi ruangan dan sebaran aerosol. Para fisikawan masih memodelkan suhu, kelembapan, dan ukuran tetesan secara rinci. B
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bukan angin, melainkan awan.
+     Isi narasi:  Bersin menciptakan awan turbulen yang meluncur bermeter-meter membawa tetesan melayang. Model dua meter yang lama kini dianggap terlalu sederhana.
+     Sumber ditemukan sebelumnya (authentic): File:Edison kinetoscopic record of a sneeze, January 7, 1894 (Harper's Weekly version).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/1/11/Edison_kinetoscopic_record_of_a_sneeze%2C_January_7%2C_1894_%28Harper%27s_Weekly_version%29.webm
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Mempengaruhi studi ventilasi.
+     Isi narasi:  Temuan ini membentuk kembali cara ilmuwan memodelkan sebaran udara dalam ruangan. Kamera kecepatan tinggi mengajarkan hal baru dari reflex paling kuno.
+     Sumber ditemukan sebelumnya (authentic): File:Fred Ott Sneeze 1894 remastered.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/e/e1/Fred_Ott_Sneeze_1894_remastered.webm
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "jantung-berdetak-sendiri",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jantungmu tidak menunggu perintah otak untuk berdetak. Di ruang kanan atasnya ada simpul kecil bernama simpul sinoatrial...\"",
+   "expectedFile": "footage/jantung-berdetak-sendiri/prolog.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PEMACU KECIL DI ATAS — Percik listrik pertama.",
+   "description": "Footage bab: Percik listrik pertama. (Atrium kanan). Narasi: Di dinding atrium kanan ada simpul kecil bernama simpul sinoatrial. Sel-selnya dapat terdepolarisasi sendiri tanpa rangsangan luar. Percik kecil itulah pemicu s...",
+   "expectedFile": "footage/jantung-berdetak-sendiri/bab-1.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LISTRIK MENYEBAR — Dari atas ke bawah bertahap.",
+   "description": "Footage bab: Dari atas ke bawah bertahap. (Urutan terkoordinasi). Narasi: Impulse dari simpul SA menyebar ke atrium lalu tertahan sebentar di simpul AV. Penundaan singkat itu memberi waktu ventrikel terisi darah. Baru kemudian sinyal ...",
+   "expectedFile": "footage/jantung-berdetak-sendiri/bab-2.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · OTAK HANYA MENGATUR TEMPO — Gas dan rem, bukan sakelar.",
+   "description": "Footage bab: Gas dan rem, bukan sakelar. (Saraf otonom). Narasi: Saraf simpatik mempercepat laju SA node saat kamu berolahraga atau takut. Saraf vagus parasimpatik memperlambatnya saat istirahat dan tidur. Namun pencetus deny...",
+   "expectedFile": "footage/jantung-berdetak-sendiri/bab-3.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERDENYUT DI LUAR TUBUH — Asal teroksigenasi.",
+   "description": "Footage bab: Asal teroksigenasi. (Eksperimen terisolasi). Narasi: Jantung yang dipotong dari tubuh dapat berdenyut berjam-jam dalam larutan teroksigenasi. Irisan kecil otot ventrikel pun dapat berdenyut sendiri. Bukti langsung...",
+   "expectedFile": "footage/jantung-berdetak-sendiri/bab-4.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pacemaker bawaan di dalam dada.",
+   "description": "Footage penutup jawaban: Simpul sinoatrial menyala sendiri dan otak hanya mengatur tempo. Jantung adalah mesin listrik yang membawa baterai dan percikannya sendiri....",
+   "expectedFile": "footage/jantung-berdetak-sendiri/vonis.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Alat pacu jantung meniru SA node.",
+   "description": "Footage sesudahnya: Pacemaker buatan meniru ritme simpul sinoatrial saat simpul alami gagal. Teknik medis modern belajar dari percik kecil di atrium kanan....",
+   "expectedFile": "footage/jantung-berdetak-sendiri/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/jantung-berdetak-sendiri/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

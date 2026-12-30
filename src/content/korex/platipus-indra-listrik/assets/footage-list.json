@@ -1,0 +1,220 @@
+{
+ "slug": "platipus-indra-listrik",
+ "channel": "korex",
+ "title": "Platipus — Mamalia yang Berparuh Listrik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "1799, ilmuwan mengira platipus itu bohongan: bebek jahitan berang-berang. Ternyata itu hewan asli: mamalia yang bertelur, menyusui anaknya dengan susu, dan punya taji beracun. Belum lagi paruhnya bisa membaca listrik.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DITUDUH PALSU — Bebek jahit ekor berang?",
+   "dateLabel": "1799",
+   "brief": "Spesimen platipus pertama tiba di Inggris pada 1799. Beberapa ilmuwan awalnya mengira itu hewan buatan: paruh bebek dijahit ke tubuh berang-berang. Ternyata hewan itu asli — dan jauh lebih aneh dari dugaan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MATA LISTRIK — Membaca otot mangsa.",
+   "dateLabel": "±40.000 reseptor",
+   "brief": "Paruh platipus adalah antena listrik sensitif dengan puluhan ribu elektroreseptor. Saat berburu di air keruh, ia menutup mata, telinga, dan hidung. Ia menavigasi sepenuhnya dengan medan listrik kecil dari otot udang dan larva di dasar sunga",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BERTELUR TAPI MENYUSUI — Mamalia yang melanggar aturan.",
+   "dateLabel": "Monotremata",
+   "brief": "Platipus betina bertelur seperti reptil. Anaknya kemudian menjilat susu yang keluar dari kulit perutnya — tanpa puting. Ia mamalia sejati, tapi memakai cara reptil untuk lahir.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TAJI BERBISA — Senjata musim kawin.",
+   "dateLabel": "Jantan saja",
+   "brief": "Platipus jantan dewasa memiliki taji di pergelangan kaki belakang. Taji itu terhubung ke kelenjar yang menghasilkan bisa, terutama saat musim kawin. Sangat menyakitkan bagi manusia, tapi tidak mematikan — perang antarjantan adalah fungsi ut",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hewan yang melanggar semua aturan.",
+   "dateLabel": "Australia Timur",
+   "brief": "Bertelur, menyusui, berbisa, dan berburu dengan mata listrik. Platipus adalah bukti evolusi tidak pernah kehabisan ide aneh.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap misterius bagi sains.",
+   "dateLabel": "Australia",
+   "brief": "Genom platipus menunjukkan campuran gen reptil, burung, dan mamalia. Hewan aneh 1799 itu kini menjadi kunci memahami evolusi mamalia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Paruh elektris",
+   "caption": "Paruh platipus dipenuhi elektroreseptor untuk berburu dalam air keruh.",
+   "role": "±40.000 ELEKTROReseptor",
+   "wikiTitle": "Platypus",
+   "sourceUrl": "https://australian.museum/learn/animals/mammals/platypus/?utm_source=chatgpt.com",
+   "imageUrl": "https://media.australian.museum/media/dd/images/deborod_some_rights_reserved_CC_BY-NC.24ad14f.width-1600.39f3ba1.jpg",
+   "pageTitle": "Platypus - The Australian Museum",
+   "credit": "australian.museum",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/paruh-elektris",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/paruh-elektris.jpg",
+   "searchQuery": "Platypus"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Taji berbisa",
+   "caption": "Platipus jantan memiliki taji di kaki belakang yang dapat menghasilkan bisa.",
+   "role": "HANYA JANTAN",
+   "wikiTitle": "Platypus",
+   "sourceUrl": "https://kids.nationalgeographic.com/animals/mammals/facts/platypus",
+   "imageUrl": "https://i.natgeofe.com/k/eaa6bca3-beef-4238-a5b4-f1908bd27f3d/platypus-diving_16x9.jpg?w=1200",
+   "pageTitle": "Duck-Billed Platypus National Geographic Kids",
+   "credit": "kids.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/taji-berbisa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/taji-berbisa.jpg",
+   "searchQuery": "Platypus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sungai Australia timur",
+   "caption": "Habitat air tawar platipus di Australia timur dan Tasmania.",
+   "role": null,
+   "wikiTitle": "Platypus",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Platypus",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/sungai-australia-timur",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Monotremata",
+   "caption": "Kelompok mamalia unik yang bertelur namun menyusui anaknya.",
+   "role": null,
+   "wikiTitle": "Monotreme",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monotreme",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Monotreme_collage.jpg",
+   "pageTitle": "File:Monotreme collage.jpg",
+   "credit": "Ypna",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/monotremata.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Monotreme_collage.jpg?width=1400",
+   "existingFile": "photos/monotremata.jpg",
+   "sizeBytes": 634059
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

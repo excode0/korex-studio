@@ -1,0 +1,79 @@
+{
+ "slug": "kakatua-menari-musik",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Burung ini menari mengikuti musik. Kakatua meniru ketukan lagu dengan gerakan kepala dan badannya yang bervariasi....\"",
+   "expectedFile": "footage/kakatua-menari-musik/prolog.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · VIRAL MENARI DI RUMAH — Kepala mengangguk ketukan.",
+   "description": "Footage bab: Kepala mengangguk ketukan. (Snowball 2009). Narasi: Pada 2009 rekaman Snowball berjoget mengikuti musik di rumah pemiliknya menyebar luas di internet. Kakatua jambul kuning itu menganggukkan kepala dan menggoyang...",
+   "expectedFile": "footage/kakatua-menari-musik/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEBIH DARI SATU GERAKAN — Bukan robot pelatihan.",
+   "description": "Footage bab: Bukan robot pelatihan. (Variasi sukarela). Narasi: Penelitian lanjutan menunjukkan Snowball menciptakan variasi gerakan tariannya sendiri yang beragam. Ia tidak hanya mengulang satu gerakan tetap hasil pelatihan...",
+   "expectedFile": "footage/kakatua-menari-musik/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGIKUTI TEMPO BERBEDA — Ketukan baru tetap diikuti.",
+   "description": "Footage bab: Ketukan baru tetap diikuti. (Sinkronisasi irama). Narasi: Snowball terbukti mampu menyesuaikan tariannya mengikuti lagu-lagu dengan tempo ketukan yang berbeda-beda. Kemampuan mengikuti tempo baru itu disebut sinkronisa...",
+   "expectedFile": "footage/kakatua-menari-musik/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KENAPA BEO BISA BERIRAMA — Belajar meniru alatnya.",
+   "description": "Footage bab: Belajar meniru alatnya. (Hewan sosial vokal). Narasi: Spesies burung beo seperti kakatua adalah pelajar vokal sosial yang otaknya terhubung untuk meniru bunyi. Sirkuit belajar peniruan bunyi yang sama itu kemungkin...",
+   "expectedFile": "footage/kakatua-menari-musik/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Menari spontan bukan monopoli manusia.",
+   "description": "Footage penutup jawaban: Snowball menari selaras ketukan dengan variasi gerakan ciptaannya sendiri yang bervariasi. Penelitian perilaku membuktikan sinkronisasi iram...",
+   "expectedFile": "footage/kakatua-menari-musik/vonis.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kakatua mendengar musik dengan seluruh badannya.",
+   "description": "Footage sesudahnya: Tarian Snowball adalah irama yang diterjemahkan menjadi gerakan sukarela. Bukti kamera rumah tangga mengubah pemahaman ilmiah tentang irama ...",
+   "expectedFile": "footage/kakatua-menari-musik/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kakatua-menari-musik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

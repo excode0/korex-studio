@@ -1,0 +1,79 @@
+{
+ "slug": "coelacanth-ikan-purba",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1938, nelayan mengangkat ikan biru baja bersirip daging dari laut Afrika Selatan. Ikan ini dikenal dari fosil — dan fosi...\"",
+   "expectedFile": "footage/coelacanth-ikan-purba/prolog.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 1938, JARING NELAYAN — Ikan biru yang tak dikenal.",
+   "description": "Footage bab: Ikan biru yang tak dikenal. (Sungai Chalumna). Narasi: Pada Desember 1938 sebuah jaring di lepas Afrika Selatan mengangkat ikan besar berwarna biru baja. Siripnya berdaging seperti lengan kecil, bukan seperti sirip ...",
+   "expectedFile": "footage/coelacanth-ikan-purba/bab-1.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PUNAH 66 JUTA TAHUN? — Hilang dari batu, hidup di laut.",
+   "description": "Footage bab: Hilang dari batu, hidup di laut. (Catatan fosil). Narasi: Fosil coelacanth terakhir dalam catatan berusia puluhan juta tahun, sezaman kepunahan dinosaurus. Sains menyimpulkan kelompok ini sudah punah total. 1938 membuk...",
+   "expectedFile": "footage/coelacanth-ikan-purba/bab-2.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIRIP SEPERTI LENGAN — Jembatan ke darat purba.",
+   "description": "Footage bab: Jembatan ke darat purba. (Sirip lobus). Narasi: Coelacanth memiliki sirip berpasangan berisi tulang dan otot — sirip lobus. Struktur ini berkerabat jauh dengan anggota badan hewan darat pertama. Ia perenang l...",
+   "expectedFile": "footage/coelacanth-ikan-purba/bab-3.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DARI SULAWESI JUGA — Spesies kedua di Indonesia.",
+   "description": "Footage bab: Spesies kedua di Indonesia. (1997). Narasi: Pada 1997 seekor coelacanth tertangkap di perairan Sulawesi, Indonesia. Analisis DNA menunjukkan itu spesies berbeda: Latimeria menadoensis. Fosil hidup ini ter...",
+   "expectedFile": "footage/coelacanth-ikan-purba/bab-4.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Fosil yang berenang.",
+   "description": "Footage penutup jawaban: Coelacanth membuktikan kepunahan dalam catatan tidak selalu final. Dua kali ia muncul dari laut dalam — 1938 dan 1997 — dan mengubah buku te...",
+   "expectedFile": "footage/coelacanth-ikan-purba/vonis.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap langka dan dijaga.",
+   "description": "Footage sesudahnya: Kedua spesies coelacanth hidup di laut dalam dan populasinya kecil serta rentan. Mereka berenang lambat, seperti nenek moyang yang menolak p...",
+   "expectedFile": "footage/coelacanth-ikan-purba/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/coelacanth-ikan-purba/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

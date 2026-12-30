@@ -1,0 +1,67 @@
+DOWNLOAD LIST — burung-hantu-putar-kepala (channel korex)
+Judul: Burung Hantu Memutar Kepala 270 Derajat
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Owl, Burung Hantu Memutar Kepala 270 Derajat
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Burung hantu tidak bisa menggerakkan bola matanya. Jadi ia memutar seluruh kepalanya — sampai 270 derajat. Kedengarannya seperti patah leher
+     Isi narasi:  Burung Hantu Memutar Kepala 270 Derajat
+     Sumber ditemukan sebelumnya (authentic): archive.org:MyMirrorIsnTStoppingMyOwlFromReachingTuduhtennekOv3mvyjkbla — My #mirror isn't #stopping my #owl from reaching #tudUhtenneK -OV3MvYjKBLa
+       -> https://archive.org/download/MyMirrorIsnTStoppingMyOwlFromReachingTuduhtennekOv3mvyjkbla/MyMirrorIsnTStoppingMyOwlFromReachingTuduhtennekOv3mvyjkbla.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kepala harus yang bergerak.
+     Isi narasi:  Mata burung hantu berbentuk tabung panjang, bukan bola bebas. Karena itu matanya tidak bisa menoleh di dalam soketnya. Satu-satunya cara melihat ke samping adal
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-EAOxoeX22AQ — ไฮเปอร์คาร์ไฟฟ้าญี่ปุ่น Owl SP600 ทำสถิติวิ่งเร็วที่สุดในโลก ! | TNN Tech Reports
+       -> https://archive.org/download/youtube-EAOxoeX22AQ/EAOxoeX22AQ.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hampir penuh.
+     Isi narasi:  Kepala burung hantu dapat berputar sampai 270 derajat ke satu sisi. Itu tiga perempat lingkaran penuh — jauh melampaui manusia. Banyak spesies rutin memutar 180
+     Sumber ditemukan sebelumnya (authentic): archive.org:mewarnaiburunghantu — Mewarnai Burung Hantu
+       -> https://archive.org/download/mewarnaiburunghantu/Mewarnai%20Burung%20Hantu.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Sendi putar ganda.
+     Isi narasi:  Manusia dan kebanyakan mamalia punya tujuh tulang leher. Burung hantu punya empat belas, dengan sendi pivot khusus di pangkal dan puncak leher. Kombinasi itulah
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Cadangan khusus leher.
+     Isi narasi:  Kajian 2013 menemukan pembuluh leher burung hantu punya ruang longgar saat berputar. Ada pula kantong darah di bawah rahang yang menyuplai otak selama rotasi. S
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Leher tanpa kompromi.
+     Isi narasi:  Mata terfiksasi memaksa kepala berputar; 14 tulang dan cadangan darah membuat putaran itu aman. Burung hantu melihat ke belakang tanpa bergerak dari tempatnya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Ditiru dalam desain leher robot.
+     Isi narasi:  Anatomi leher burung hantu menginspirasi desain sendi putar robot. Trik kuno burung malam itu kini menjadi pelajaran mekanik.
+     Sumber ditemukan sebelumnya (authentic): archive.org:5mwwNa0QWQ — G4TVESports - 2021.04.27 - Outlaws Danteh Twists Testicle, Misses OWL Match | G4TVEsports
+       -> https://archive.org/download/5mwwNa0QWQ/Outlaws%20Danteh%20Twists%20Testicle%2C%20Misses%20OWL%20Match%20-%20G4TVEsports%20%5B5mww-Na0QWQ%5D.mp4
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

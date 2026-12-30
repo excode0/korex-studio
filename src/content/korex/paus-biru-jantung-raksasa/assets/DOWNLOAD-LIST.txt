@@ -1,0 +1,59 @@
+DOWNLOAD LIST — paus-biru-jantung-raksasa (channel korex)
+Judul: Paus Biru — Jantung Sebesar Mobil Kecil
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Blue whale, Paus Biru
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Jantung paus biru bisa seberat mobil kecil. Aortanya cukup lebar untuk manusia berenang di dalamnya — itu bukan hiperbola, itu anatomi. Dan 
+     Isi narasi:  Paus Biru — Jantung Sebesar Mobil Kecil
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lebih panjang dari pesawat Boeing 737.
+     Isi narasi:  Paus biru dewasa dapat mencapai panjang sekitar 30 meter. Itu lebih panjang daripada pesawat penumpang Boeing 737. Beratnya sendiri melebihi 170 ton — hewan ter
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Aorta selebar terowongan.
+     Isi narasi:  Jantung paus biru dilaporkan berbobot sekitar 180 kilogram. Pembuluh aortanya cukup lebar untuk manusia masuk — perbandingan anatomi yang sering dikutip. Setiap
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Turun sampai ±8 per menit.
+     Isi narasi:  Studi 2019 memasang sensor pada paus biru bebas di Monterey Bay. Saat menyelam dalam, detak jantungnya turun hingga sekitar 8 kali per menit. Itu mode hemat oks
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Satu organ, satu gajah.
+     Isi narasi:  Lidah paus biru saja beratnya disebut setara seekor gajah dewasa. Mulutnya yang sangat besar menelan air samudra penuh kril dalam sekali teguk. Raksasa ini sebe
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Raksasa dengan pompa raksasa.
+     Isi narasi:  Paus biru adalah hewan terberat yang pernah hidup, jantungnya sebesar mobil kecil. Di kedalaman, denyutnya melambat hingga setara detak siput manusia tidur dala
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Populasinya pulih pelan-pelan.
+     Isi narasi:  Setelah diburu besar-besaran abad lalu, populasi paus biru kini dilindungi dan tumbuh perlahan. Raksasa ini adalah bukti pemulihan spesies masih mungkin.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

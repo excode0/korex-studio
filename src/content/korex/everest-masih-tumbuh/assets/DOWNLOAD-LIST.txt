@@ -1,0 +1,65 @@
+DOWNLOAD LIST — everest-masih-tumbuh (channel korex)
+Judul: Everest Masih Tumbuh — Gunung yang Tidak Diam
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Mount Everest, Indian Plate, Himalaya, Everest Masih Tumbuh
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Everest bukan gunung yang sudah selesai. Setiap tahun ia naik beberapa milimeter karena lempeng India masih terus menabrak Asia. Jadi rekor 
+     Isi narasi:  Everest Masih Tumbuh — Gunung yang Tidak Diam
+     Sumber ditemukan sebelumnya (authentic): File:Mount Everest from a plane.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/b/b8/Mount_Everest_from_a_plane.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Benua masih bergerak.
+     Isi narasi:  Lempeng India bergerak ke utara beberapa sentimeter setiap tahun. Ia menabrak lempeng Eurasia dan mengangkat dasar laut purba menjadi Himalaya. Everest adalah h
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Puncak yang bergerak naik.
+     Isi narasi:  Stasiun GPS di sekitar Himalaya mencatat puncak-puncak naik beberapa milimeter per tahun. Penyebabnya dorongan tektonik ditambah pantulan kerak setelah beban es
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-2ER1aI_5p8E — The complicated way climbers go to the bathroom on Mount Everest
+       -> https://archive.org/download/youtube-2ER1aI_5p8E/2ER1aI_5p8E.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Gunung juga terkikis.
+     Isi narasi:  Bersamaan dengan naiknya, permukaan Everest terus tererosi oleh es, angin, dan longsor. Ada perdebatan ilmiah soal seberapa besar erosi sungai di sekitarnya mem
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Diukur berdua, Nepal–Tiongkok.
+     Isi narasi:  Pada 2020 Nepal dan Tiongkok mengumumkan angka bersama 8.848,86 meter. Pengukuran ini menggabungkan survei darat, GPS, dan data satelit. Rekor tertinggi Bumi it
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Rekor yang masih bergerak.
+     Isi narasi:  Everest naik walau terkikis, karena tabrakan lempengnya belum berhenti. Jadi 8.848,86 m itu potret sesaat dari gunung yang hidup.
+     Sumber ditemukan sebelumnya (authentic): archive.org:youtube-XqLORbCPYg4 — Former British soldier to become first double above-knee amputee to climb Mount Everest |Lisa Hartle
+       -> https://archive.org/download/youtube-XqLORbCPYg4/XqLORbCPYg4.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Diukur terus oleh teknologi.
+     Isi narasi:  Stasiun pemantau dan satelit terus merekam perubahan kecil Himalaya. Gunung tertinggi di Bumi adalah gunung yang tidak pernah benar-benar diam.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

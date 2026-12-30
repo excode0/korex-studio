@@ -1,0 +1,79 @@
+{
+ "slug": "burung-hantu-putar-kepala",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Burung hantu tidak bisa menggerakkan bola matanya. Jadi ia memutar seluruh kepalanya — sampai 270 derajat. Kedengarannya...\"",
+   "expectedFile": "footage/burung-hantu-putar-kepala/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MATA YANG TIDAK BERGERAK — Kepala harus yang bergerak.",
+   "description": "Footage bab: Kepala harus yang bergerak. (Tabung terfiksasi). Narasi: Mata burung hantu berbentuk tabung panjang, bukan bola bebas. Karena itu matanya tidak bisa menoleh di dalam soketnya. Satu-satunya cara melihat ke samping adal...",
+   "expectedFile": "footage/burung-hantu-putar-kepala/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 270 DERAJAT — Hampir penuh.",
+   "description": "Footage bab: Hampir penuh. (Tiga perempat lingkaran). Narasi: Kepala burung hantu dapat berputar sampai 270 derajat ke satu sisi. Itu tiga perempat lingkaran penuh — jauh melampaui manusia. Banyak spesies rutin memutar 180...",
+   "expectedFile": "footage/burung-hantu-putar-kepala/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 14 TULANG LEHER — Sendi putar ganda.",
+   "description": "Footage bab: Sendi putar ganda. (Dua kali manusia). Narasi: Manusia dan kebanyakan mamalia punya tujuh tulang leher. Burung hantu punya empat belas, dengan sendi pivot khusus di pangkal dan puncak leher. Kombinasi itulah...",
+   "expectedFile": "footage/burung-hantu-putar-kepala/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TIDAK STROKE — Cadangan khusus leher.",
+   "description": "Footage bab: Cadangan khusus leher. (Reservoir darah). Narasi: Kajian 2013 menemukan pembuluh leher burung hantu punya ruang longgar saat berputar. Ada pula kantong darah di bawah rahang yang menyuplai otak selama rotasi. S...",
+   "expectedFile": "footage/burung-hantu-putar-kepala/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Leher tanpa kompromi.",
+   "description": "Footage penutup jawaban: Mata terfiksasi memaksa kepala berputar; 14 tulang dan cadangan darah membuat putaran itu aman. Burung hantu melihat ke belakang tanpa berge...",
+   "expectedFile": "footage/burung-hantu-putar-kepala/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ditiru dalam desain leher robot.",
+   "description": "Footage sesudahnya: Anatomi leher burung hantu menginspirasi desain sendi putar robot. Trik kuno burung malam itu kini menjadi pelajaran mekanik....",
+   "expectedFile": "footage/burung-hantu-putar-kepala/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-putar-kepala/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

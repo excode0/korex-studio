@@ -1,0 +1,79 @@
+{
+ "slug": "kupu-kupu-kaki-pengecap",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kupu-kupu tidak punya lidah seperti kita. Cara ia mencicipi daun — calon makanan anaknya — adalah menginjaknya. Di ujung...\"",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/prolog.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LANGKAH = CICIP — Injak dulu, nilai kemudian.",
+   "description": "Footage bab: Injak dulu, nilai kemudian. (Ujung kaki). Narasi: Saat kupu-kupu hinggap di daun, ia tidak langsung tahu daun itu aman. Ujung kakinya mencicipi permukaan daun dan membaca senyawa kimianya. Langkah pertama kupu-...",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEMILIH RUMAH ANAK — Satu daun bisa menentukan hidup.",
+   "description": "Footage bab: Satu daun bisa menentukan hidup. (Betina selektif). Narasi: Kupu-kupu betina menghabiskan banyak waktu memilih daun untuk telurnya. Ulat yang menetas umumnya hanya bisa makan satu jenis tumbuhan inang. Salah pilih daun b...",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RASA BERBEDA BENAR — Gula terbaca jauh lebih kuat.",
+   "description": "Footage bab: Gula terbaca jauh lebih kuat. (Sangat sensitif). Narasi: Reseptor kaki kupu-kupu sangat peka terhadap gula dibanding lidah manusia. Ia juga membaca senyawa pahit dan khas tumbuhan inang. Kaki mungil ini adalah panel i...",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENGETUK SEBELUM BERTELUR — Ketuk, cicip, putuskan.",
+   "description": "Footage bab: Ketuk, cicip, putuskan. (Perilaku khas). Narasi: Banyak kupu-kupu mengetuk daun berulang kali sebelum bertelur. Setiap ketukan adalah sampel kimia baru yang dibaca kakinya. Baru setelah cocok, telur diletakkan...",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kaki adalah lidah.",
+   "description": "Footage penutup jawaban: Kupu-kupu mencicipi dunia dengan kakinya, bukan mulutnya. Setiap langkah di daun adalah keputusan hidup-mati bagi keturunannya....",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/vonis.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menjadi inspirasi sensor kimia.",
+   "description": "Footage sesudahnya: Reseptor pengecap kupu-kupu diteliti untuk sensor kimia mini. Panel rasa paling sensitif di alam ternyata berukuran sepersekian milimeter....",
+   "expectedFile": "footage/kupu-kupu-kaki-pengecap/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kupu-kupu-kaki-pengecap/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

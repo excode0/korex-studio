@@ -1,0 +1,79 @@
+{
+ "slug": "paus-budaya-lagu",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lagu paus bisa viral. Paus bungkuk menyalin lagu tetangganya antarsamudra — budaya menyebar di bawah laut tanpa satu sek...\"",
+   "expectedFile": "footage/paus-budaya-lagu/prolog.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LAGU YANG BERUBAH — Tidak pernah statis.",
+   "description": "Footage bab: Tidak pernah statis. (Musim ke musim). Narasi: Paus bungkuk jantan menyanyikan lagu panjang yang rumit selama musim kawin. Lagu itu berubah dari musim ke musim — ditambah dan dibuang elemennya. Tidak ada dua...",
+   "expectedFile": "footage/paus-budaya-lagu/bab-1.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENYEBAR ANTARPOPULASI — Mode bawah laut.",
+   "description": "Footage bab: Mode bawah laut. (Gelombang Pasifik). Narasi: Varian lagu baru muncul di satu populasi lalu menular ke populasi tetangga di samudra yang sama. Penyebaran itu bergerak bertahap melintasi Pasifik dari musim k...",
+   "expectedFile": "footage/paus-budaya-lagu/bab-2.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIALEK SAMUDRA BERBEDA — Aksen berisi lagu.",
+   "description": "Footage bab: Aksen berisi lagu. (Wilayah berbeda). Narasi: Populasi di samudra berbeda mempertahankan dialek lagu yang berbeda satu sama lain. Perbatasan dialek itu bergerak mengikuti arah penyebaran musimnya. Peta lagu...",
+   "expectedFile": "footage/paus-budaya-lagu/bab-3.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA SEKOLAH, TETAP BELAJAR — Budaya tanpa guru formal.",
+   "description": "Footage bab: Budaya tanpa guru formal. (Pembelajaran sosial). Narasi: Paus muda mempelajari lagu dengan mendengarkan paus dewasa di sekitarnya. Tidak ada sekolah paus — hanya telinga yang terbuka di lautan. Budaya vokal itu membuk...",
+   "expectedFile": "footage/paus-budaya-lagu/bab-4.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lagu yang menjadi mode samudra.",
+   "description": "Footage penutup jawaban: Varian lagu paus bungkuk menyebar antarpopulasi Pasifik dari musim ke musim. Budaya vokal bergerak di bawah gelombang tanpa satu pun sekolah...",
+   "expectedFile": "footage/paus-budaya-lagu/vonis.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dialek terus bergerak.",
+   "description": "Footage sesudahnya: Lagu musim berikutnya akan kembali berubah dan menyebar dengan pola yang sama. Samudra terus menjadi radio budaya terbesar di planet ini....",
+   "expectedFile": "footage/paus-budaya-lagu/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/paus-budaya-lagu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

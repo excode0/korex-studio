@@ -1,0 +1,226 @@
+{
+ "slug": "bintang-laut-regenerasi",
+ "channel": "korex",
+ "title": "Bintang Laut Menumbuhkan Kembali Lengannya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Satu lengan bisa tumbuh jadi bintang utuh. Bintang laut menumbuhkan kembali anggota tubuh yang hilang — dan pada beberapa spesies, potongan lengan itu sendiri menjadi individu baru.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LENGAN HILANG BUKAN AKHIR — Tumbuh kembali.",
+   "dateLabel": "Cedera predator",
+   "brief": "Bintang laut yang kehilangan lengan oleh predator atau kecelakaan tidak serta-merta mati. Dari lokasi luka, jaringan baru mulai tumbuh kembali secara bertahap. Lengan pengganti itu tumbuh hingga berfungsi penuh seperti semula.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SATU LENGAN JADI SATU INDIVIDU — Potongan yang hidup sendiri.",
+   "dateLabel": "Spesies tertentu",
+   "brief": "Pada beberapa spesies, potongan lengan yang membawa sebagian cakram pusat dapat menumbuhkan tubuh utuh. Potongan itu menjadi individu bintang laut baru yang mandiri. Satu cedera dapat berakhir menjadi dua kehidupan di spesies tertentu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BLASTEMA MEMULAI — Titik tumbuh ulang.",
+   "dateLabel": "Sel di luka",
+   "brief": "Di lokasi luka terbentuk blastema, massa sel yang mengatur pertumbuhan kembali. Sel-sel itu membelah dan berdiferensiasi menjadi jaringan lengan baru. Mekanisme yang sama dipakai dalam regenerasi banyak hewan laut lainnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PERTAHANAN YANG LENTUR — Kehilangan sebagian, selamat utuh.",
+   "dateLabel": "Strategi hidup",
+   "brief": "Kemampuan regenerasi adalah pertahanan: predator mendapat sepotong, bintang laut selamat. Biaya energi pertumbuhan ulang itu sepadan dengan kelangsungan hidupnya. Lenturnya tubuh bintang laut adalah kunci bertahan di dasar laut.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Potongan bisa menjadi utuh.",
+   "dateLabel": "Biologi Kelautan",
+   "brief": "Blastema di lokasi luka menumbuhkan lengan pengganti hingga berfungsi penuh. Pada spesies tertentu, satu lengan bahkan menjadi satu individu baru.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipelajari untuk kedokteran regeneratif.",
+   "dateLabel": "Riset Regenerasi",
+   "brief": "Mekanisme blastema bintang laut diteliti untuk memahami pertumbuhan jaringan pada hewan. Luka kecil di dasar laut itu mengajar sains tentang pemulihan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Regenerasi bintang laut",
+   "caption": "Kemampuan menumbuhkan kembali lengan dan organ yang hilang setelah cedera.",
+   "role": "TUMBUH KEMBALI",
+   "wikiTitle": "Starfish regeneration",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Starfish_regeneration?show=original",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Simple_Sea_Star_Body_Plan.png/500px-Simple_Sea_Star_Body_Plan.png",
+   "pageTitle": "Starfish regeneration - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/regenerasi-bintang-laut",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/regenerasi-bintang-laut.png",
+   "searchQuery": "Starfish regeneration starfish"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Blastema",
+   "caption": "Massa sel di lokasi luka yang memulai pertumbuhan ulang lengan.",
+   "role": "TUMBUH DARI LUKA",
+   "wikiTitle": "Blastema",
+   "sourceUrl": "https://www.nature.com/articles/srep38693?error=cookies_not_supported&code=0c9e9562-ff30-48c7-8967-9987dd8930b5",
+   "imageUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fsrep38693/MediaObjects/41598_2016_Article_BFsrep38693_Fig3_HTML.jpg",
+   "pageTitle": "Tissue Extract Fractions from Starfish Undergoing Regeneration Promote Wound Healing and Lower Jaw Blastema Regeneration of Zebr",
+   "credit": "www.nature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/blastema",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/blastema.jpg",
+   "searchQuery": "Blastema starfish"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dasar laut dangkal",
+   "caption": "Habitat bintang laut yang lentur menghadapi predator dan cedera.",
+   "role": null,
+   "wikiTitle": "Starfish",
+   "sourceUrl": "https://www.thefactsite.com/starfish-facts/",
+   "imageUrl": "https://www.thefactsite.com/wp-content/uploads/2025/06/starfish-not-fish-728x413.jpg",
+   "pageTitle": "13 Fun Facts About Starfish That Youâve Probably Never Heard - The Fact Site",
+   "credit": "www.thefactsite.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dasar-laut-dangkal.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Starfish_montage.png?width=1400",
+   "existingFile": "photos/dasar-laut-dangkal.png",
+   "sizeBytes": 1423330,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dasar-laut-dangkal.jpg",
+   "searchQuery": "Starfish"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Blastema di lokasi luka",
+   "caption": "Mekanisme seluler pertumbuhan ulang lengan pada bintang laut yang cedera.",
+   "role": null,
+   "wikiTitle": "Starfish regeneration",
+   "sourceUrl": "https://scitechdaily.com/regeneration-and-beyond-scientists-discover-starfish-secrets-to-limb-loss-and-regrowth/",
+   "imageUrl": "https://scitechdaily.com/images/Asterias-rubens-Regenerating-Arm.jpg",
+   "pageTitle": "Regeneration and Beyond: Scientists Discover Starfish Secrets to Limb Loss and Regrowth",
+   "credit": "scitechdaily.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/blastema-di-lokasi-luka",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/blastema-di-lokasi-luka.jpg",
+   "searchQuery": "Starfish regeneration starfish"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

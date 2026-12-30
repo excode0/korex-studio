@@ -1,0 +1,232 @@
+{
+ "slug": "petir-lebih-panas-matahari",
+ "channel": "korex",
+ "title": "Petir Lebih Panas dari Permukaan Matahari",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "30.000 Kelvin. Suhu inti sambaran petir mencapai lima kali permukaan Matahari — dalam sepersejuta detik, udara di jalurnya menjadi plasma.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LIMA KALI LEBIH PANAS — Permukaan Matahari kalah.",
+   "dateLabel": "30.000 vs 5.500 K",
+   "brief": "Suhu kanal petir mencapai sekitar 30.000 Kelvin pada puncaknya. Permukaan Matahari yang kita lihat hanya sekitar 5.500 Kelvin. Sambaran sesaat di atmosfer kita mengalahkan bola pijar terbesar tata surya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UDARA JADI PLASMA — Gelombang kejut lahir.",
+   "dateLabel": "Ionisasi sesaat",
+   "brief": "Panas ekstrem itu mengionisasi udara di sepanjang jalur sambaran seketika. Udara yang mengembang mendadak menciptakan gelombang kejut bunyi. Guntur adalah bunyi ledakan termal dari ekspansi itu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEPERSERATUS DETIK — Ekstrem yang singkat.",
+   "dateLabel": "Durasi sambaran",
+   "brief": "Suhu setinggi itu hanya bertahan sepersekian milidetik selama arus mengalir. Setelah sambaran lewat, kanal mendingin kembali dalam sekejap. Ekstremnya energi petir terkonsentrasi dalam waktu yang nyaris tak terbaca.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH BESAR DARI BAHAYA — Listrik langit ke tanah.",
+   "dateLabel": "Arus raksasa",
+   "brief": "Sambaran mengalirkan muatan listrik raksasa antara petir awan dan permukaan bumi. Kekuatannya cukup untuk melelehkan pasir menjadi tabung kaca fulgurit di tanah. Energi sesaat itulah yang membuat petir sekecil apa pun harus dihormati.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 30.000 Kelvin dalam sepersekian detik.",
+   "dateLabel": "Fisika Atmosfer",
+   "brief": "Kanal petir mengalahkan suhu permukaan Matahari sekitar lima kali lipat. Panas ekstremnya hanya hidup sepersekian milidetik — cukup untuk guntur dan kaca leleh.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kamera kilat membacanya.",
+   "dateLabel": "Atmosfer Bumi",
+   "brief": "Instrumentasi modern mengukur suhu dan spektrum sambaran dengan presisi waktu nanodetik. Setiap sambaran adalah laboratorium plasma alami yang berulang.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kanal petir",
+   "caption": "Jalur udara terionisasi bersuhu sekitar 30.000 Kelvin selama sambaran.",
+   "role": "±30.000 K",
+   "wikiTitle": "Lightning",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lightning_(Apple_connector)",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Apple_Lightning_Connector.webp/1280px-Apple_Lightning_Connector.webp.png",
+   "pageTitle": "Lightning (connector) - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kanal-petir.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?width=1400",
+   "existingFile": "photos/kanal-petir.jpg",
+   "sizeBytes": 297197,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kanal-petir.png",
+   "searchQuery": "Lightning"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Permukaan Matahari",
+   "caption": "Bidang pijar berjuta kilometer jauhnya yang suhunya sekitar 5.500 Kelvin.",
+   "role": "±5.500 K",
+   "wikiTitle": "Sun",
+   "sourceUrl": "https://factsc.com/facts-that-sounds-wrong/lightning-sun-surface/",
+   "imageUrl": "https://factsc.com/wp-content/uploads/2018/08/lightning-Sun-surface.jpg",
+   "pageTitle": "lightning, Sun surface - Facts Catalogue",
+   "credit": "factsc.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/permukaan-matahari.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_in_white_light.jpg?width=1400",
+   "existingFile": "photos/permukaan-matahari.jpg",
+   "sizeBytes": 625589,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/permukaan-matahari.jpg",
+   "searchQuery": "Sun lightning"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Antara awan dan tanah",
+   "caption": "Kolom udara tempat sambaran petir mengalirkan arus raksasa.",
+   "role": null,
+   "wikiTitle": "Lightning",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lightning",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
+   "pageTitle": "File:Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg",
+   "credit": "Maxime Raynal from France",
+   "license": "CC BY 2.0",
+   "targetPath": "photos/antara-awan-dan-tanah.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?width=1400",
+   "existingFile": "photos/antara-awan-dan-tanah.jpg",
+   "sizeBytes": 297197
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Suhu kanal ±30.000 K",
+   "caption": "Pengukuran spektroskopi suhu plasma di dalam sambaran petir.",
+   "role": null,
+   "wikiTitle": "Lightning",
+   "sourceUrl": "https://bestreviews.com/phone/iphone/best-lightning-cables",
+   "imageUrl": "https://cdn20.bestreviews.com/images/v4desktop/chubby/adobestock_328307145-20a1cf.jpg?p=r780-274_z1.6",
+   "pageTitle": "5 Best Lightning Cables - Sept. 2026 - BestReviews",
+   "credit": "bestreviews.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/suhu-kanal-30-000-k.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?width=1400",
+   "existingFile": "photos/suhu-kanal-30-000-k.jpg",
+   "sizeBytes": 297197,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/suhu-kanal-30-000-k.jpg",
+   "searchQuery": "Lightning"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

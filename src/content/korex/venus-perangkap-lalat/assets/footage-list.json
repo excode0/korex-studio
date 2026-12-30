@@ -1,0 +1,226 @@
+{
+ "slug": "venus-perangkap-lalat",
+ "channel": "korex",
+ "title": "Venus Flytrap — Jebakan Rambut Pemicu Berdaun",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Menjepret dalam sepersepuluh detik. Venus flytrap menjepret daun perangkapnya setelah serangga menyentuh rambut pemicunya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DAUN MENJADI PERANGKAP — Rambut pemicu di dalam.",
+   "dateLabel": "Dua belah bergigi buku",
+   "brief": "Setiap daun Venus flytrap termodifikasi menjadi perangkap dua belah yang terbuka seperti buku dengan gigi-gigi tepi yang saling mengunci. Di permukaan dalam tiap belahan daun itu berdiri enam rambut pemicu sensitif yang menunggu sentuhan se",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DUA SENTUHAN MEMICU JEPRET — Sepersepuluh detik menutup.",
+   "dateLabel": "Serangga berjalan masuk",
+   "brief": "Serangga yang berjalan melintasi permukaan dalam perangkap menyentuh rambut-rambut pemicunya secara tidak sengaja berulang kali. Dua sentuhan rambut pemicu dalam waktu singkat memicu sel-sel daun mengubah tekanan turgornya dan perangkap men",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENCERNA HIDUP-HIDUP DI DALAM — Nitrogen dari mangsa tanah miskin.",
+   "dateLabel": "Enzim pencernaan perangkap",
+   "brief": "Setelah terjepret tertutup rapat, perangkap Venus flytrap mengeluarkan enzim pencernaan yang melarutkan tubuh serangga mangsanya di dalamnya. Nitrogen dan nutrisi dari mangsa serangga yang dicerna itulah yang melengkapi kekurangan tanah raw",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANAH MISKIN KARNIVORA LAHIR — Tumbuhan jadi pemburu.",
+   "dateLabel": "Rawa Carolina miskin",
+   "brief": "Venus flytrap liar hanya tumbuh alami di tanah rawa Carolina Utara yang sangat miskin nutrisi dan asam luar biasa sepanjang tahun. Tanah miskin itulah tekanan seleksi yang menulis evolusi tumbuhan karnivora berdaun perangkap penjepret ini d",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Daun yang menjepret dalam sepersepuluh detik.",
+   "dateLabel": "Fisiologi flytrap",
+   "brief": "Venus flytrap menjepret daun perangkapnya menutup setelah serangga menyentuh rambut pemicunya dua kali dalam waktu singkat. Perangkap itu mencerna mangsanya dengan enzim untuk memperoleh nitrogen dari tanah rawa Carolina Utara yang sangat m",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Buku bergigi yang membaca sentuhan serangga.",
+   "dateLabel": "Rawa Carolina",
+   "brief": "Setiap daun Venus flytrap adalah buku perangkap hidup dengan enam rambut pemicu menunggu langkah serangga mangsanya yang lewat. Tanah miskin Carolina Utara menulis evolusi tumbuhan menjadi pemburu serangga yang menjepret itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Perangkap lalat Venus Dionaea",
+   "caption": "Tumbuhan karnivora rawa Carolina dengan daun perangkap dua belah bergigi dan rambut pemicu yang menjepret menutup mangsanya.",
+   "role": "JEPRET CEPAT",
+   "wikiTitle": "Venus flytrap",
+   "sourceUrl": "https://www.epicgardening.com/venus-flytrap/",
+   "imageUrl": "https://www.epicgardening.com/wp-content/uploads/2023/10/Venus-flytrap-close-up.jpeg",
+   "pageTitle": "How to Plant, Grow, and Care for Venus Flytrap",
+   "credit": "www.epicgardening.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perangkap-lalat-venus-dionaea.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus_Flytrap_showing_trigger_hairs.jpg?width=1400",
+   "existingFile": "photos/perangkap-lalat-venus-dionaea.jpg",
+   "sizeBytes": 780177,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perangkap-lalat-venus-dionaea.jpg",
+   "searchQuery": "Venus flytrap flytrap"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rambut pemicu perangkap",
+   "caption": "Enam rambut sensitif di permukaan dalam daun perangkap yang dua sentuhannya memicu jepretan penutup perangkapnya.",
+   "role": "DUA SENTUHAN",
+   "wikiTitle": "Trigger hair",
+   "sourceUrl": "https://www.mdpi.com/2076-3417/14/13/5937",
+   "imageUrl": "https://pub.mdpi-res.com/applsci/applsci-14-05937/article_deploy/html/images/applsci-14-05937-g001-550.jpg?1720421838",
+   "pageTitle": "Characterization and Theoretical Analysis of the Venus Flytrap Trigger Hair",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rambut-pemicu-perangkap",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rambut-pemicu-perangkap.jpg",
+   "searchQuery": "Trigger hair flytrap"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Rawa pinus Carolina Utara",
+   "caption": "Habitat tanah miskin nutrisi rawa Carolina tempat Venus flytrap liar tumbuh menangkap serangganya untuk nitrogen.",
+   "role": null,
+   "wikiTitle": "North Carolina wetlands",
+   "sourceUrl": "https://www.touristsecrets.com/destinations/hidden-habitats-of-north-carolinas-venus-flytraps/",
+   "imageUrl": "https://www.touristsecrets.com/wp-content/uploads/2024/10/hidden-habitats-of-north-carolinas-venus-flytraps-1730196031.jpg",
+   "pageTitle": "Hidden Habitats Of North Carolina's Venus Flytraps TouristSecrets",
+   "credit": "www.touristsecrets.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rawa-pinus-carolina-utara",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rawa-pinus-carolina-utara.jpg",
+   "searchQuery": "North Carolina wetlands flytrap"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Mekanisme jepretan flytrap",
+   "caption": "Pengukuran laboratorium atas kecepatan penutupan perangkap dan pemicu rambut sentuhnya pada Dionaea muscipula.",
+   "role": null,
+   "wikiTitle": "Flytrap snap mechanism",
+   "sourceUrl": "https://scitechdaily.com/how-venus-flytraps-snap-sophisticated-trapping-mechanism-revealed-in-new-research/",
+   "imageUrl": "https://scitechdaily.com/images/Flytrap-Microrobotic-System-scaled.jpg",
+   "pageTitle": "How Venus Flytraps Snap: Sophisticated Trapping Mechanism Revealed in New Research",
+   "credit": "scitechdaily.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mekanisme-jepretan-flytrap",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mekanisme-jepretan-flytrap.jpg",
+   "searchQuery": "Flytrap snap mechanism flytrap"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "mimpi-tidur-rem",
+ "channel": "korex",
+ "title": "Mimpi — Bioskop Malam di Tidur REM",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Setiap 90 menit, otakmu memasuki tidur REM yang aneh. Fase ini ditemukan pada 1953 — dan untuk apa persisnya kita bermimpi, sains masih memperdebatkannya dengan seru.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · 1953, MATA BERGERAK — Tanda di balik kelopak.",
+   "dateLabel": "Aserinsky & Kleitman",
+   "brief": "Pada 1953 Eugene Aserinsky dan Nathaniel Kleitman melaporkan gerakan mata cepat saat tidur. Subjek yang dibangunkan pada fase itu melaporkan mimpi vivid. Fase baru itu dinamai REM — rapid eye movement.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TUBUH LUMPUH SEMENTARA — Aman dalam mimpi.",
+   "dateLabel": "Atonia otot",
+   "brief": "Selama REM, otot rangka-Volunter praktis lumpuh. Kelumpuhan sementara ini mencegah tubuh memeragakan mimpi. Otak yang aktif di tengah tubuh yang diam adalah paradoks REM.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SIKLUS SEMBILAN PULUH MENIT — Porsi REM membesar ke pagi.",
+   "dateLabel": "Berulang semalaman",
+   "brief": "Tidur manusia berputar melalui fase-fasenya kira-kira tiap sembilan puluh menit. Episode REM pertama singkat; yang dekat pagi jauh lebih panjang. Karena itu mimpi paling panjang sering terjadi menjelang bangun.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · UNTUK APA BERMIMPI? — Emosi, memori, atau sampingan?",
+   "dateLabel": "Pertanyaan terbuka",
+   "brief": "Teori mengaitkan mimpi dengan pemrosesan emosi dan konsolidasi memori. Teori lain menganggap mimpi sekadar produk samping aktivitas otak REM. Sains belum mengunci jawaban — mimpi adalah bioskop yang tiketnya belum selesai dijelaskan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bioskop malam tanpa proyektor.",
+   "dateLabel": "Neurosains Tidur",
+   "brief": "REM adalah fase otak aktif dengan tubuh lumpuh, berputar tiap ±90 menit. Mimpinya vivid, fungsinya masih misteri yang produktif.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Diteliti di semua lab tidur.",
+   "dateLabel": "Lab Tidur",
+   "brief": "Elektroensefalografi modern memetakan REM dengan presisi jauh melampaui 1953. Mata yang bergerak di balik kelopak itu masih menyimpan pertanyaan besar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tidur REM",
+   "caption": "Fase tidur dengan gerakan mata cepat dan mimpi vivid.",
+   "role": "±TIAP 90 MENIT",
+   "wikiTitle": "Rapid eye movement sleep",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sleep,_rem",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleep_EEG_REM.png",
+   "pageTitle": "Rapid eye movement sleep - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tidur-rem",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tidur-rem.png",
+   "searchQuery": "Rapid eye movement sleep movement"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Aserinsky & Kleitman",
+   "caption": "Duo peneliti yang menemukan dan menamai fase REM pada 1953.",
+   "role": "1953",
+   "wikiTitle": "Rapid eye movement sleep",
+   "sourceUrl": "https://www.epainassist.com/sleep-disorders/rapid-eye-movement-or-sleep-behavior-disorder",
+   "imageUrl": "https://www.epainassist.com/images/rapid-eye-movement.jpg?v=2",
+   "pageTitle": "Rapid Eye Movement (REM) Sleep Behavior Disorder Tests Treatment",
+   "credit": "www.epainassist.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/aserinsky-kleitman",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/aserinsky-kleitman.jpg",
+   "searchQuery": "Rapid eye movement sleep movement"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Otak yang sedang tidur",
+   "caption": "Panggung bioskop malam tempat mimpi REM diputar.",
+   "role": null,
+   "wikiTitle": "Rapid eye movement sleep",
+   "sourceUrl": "https://wiki2.org/en/Stage-2_sleep",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sleep_Hypnogram.svg/1280px-Sleep_Hypnogram.svg.png",
+   "pageTitle": "Non-rapid eye movement sleep - Wikipedia Republished // WIKI 2",
+   "credit": "wiki2.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/otak-yang-sedang-tidur",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/otak-yang-sedang-tidur.png",
+   "searchQuery": "Rapid eye movement sleep movement"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penemuan REM 1953",
+   "caption": "Pengamatan gerakan mata cepat saat tidur yang membuka riset mimpi modern.",
+   "role": null,
+   "wikiTitle": "Rapid eye movement sleep",
+   "sourceUrl": "https://sleepopolis.com/education/n1-sleep/",
+   "imageUrl": "https://i.sleepopolis.com/118/183/272/4/SO_N1Graphics_SleepCycle.webp",
+   "pageTitle": "N1: Non Rapid-Eye Movement Sleep, Stage 1 Sleepopolis",
+   "credit": "sleepopolis.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penemuan-rem-1953",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penemuan-rem-1953.webp",
+   "searchQuery": "Rapid eye movement sleep movement"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

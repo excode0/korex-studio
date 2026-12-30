@@ -1,0 +1,79 @@
+{
+ "slug": "moa-raksasa-punah",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3,6 meter burung yang punah. Moa Selandia Baru adalah burung terbesar yang pernah hidup hingga punah total pada abad kel...\"",
+   "expectedFile": "footage/moa-raksasa-punah/prolog.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA KOMMA ENAM METER TINGGINYA — Leher terjulur penuh.",
+   "description": "Footage bab: Leher terjulur penuh. (Burung terbesar pernah hidup). Narasi: Moa spesies terbesar Dinornis dapat berdiri setinggi sekitar tiga koma enam meter dengan lehernya terjulur penuh ke atas. Tidak ada burung lain dalam sejarah ke...",
+   "expectedFile": "footage/moa-raksasa-punah/bab-1.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TANPA PREDATOR ALAMI AWAL — Raksasa damai pulau.",
+   "description": "Footage bab: Raksasa damai pulau. (Selandia Baru purba). Narasi: Selama jutaan tahun moa raksasa hidup bebas tanpa predator mamalia apa pun di kepulauan Selandia Baru yang terisolasi itu. Satu-satunya pemangsa alaminya adalah...",
+   "expectedFile": "footage/moa-raksasa-punah/bab-2.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PEMUKIM POLINESIA MEMBURUNYA — Abad demi abad diburu.",
+   "description": "Footage bab: Abad demi abad diburu. (Kedatangan manusia awal). Narasi: Pemukim-pemim Polinesia awal tiba di Selandia Baru dan mulai memburu moa raksasa yang tidak dapat terbang itu untuk daging dan bulunya. Perburuan manusia yang i...",
+   "expectedFile": "footage/moa-raksasa-punah/bab-3.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PUNAH TOTAL ABAD KELIMA BELAS — Tulang tersisa gua rawa.",
+   "description": "Footage bab: Tulang tersisa gua rawa. (Seluruh spesies lenyap). Narasi: Seluruh sembilan spesies moa punah total pada sekitar abad kelima belas setelah perburuan manusia dan perubahan habitatnya secara besar-besaran melanda Selandia...",
+   "expectedFile": "footage/moa-raksasa-punah/bab-4.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Burung terbesar yang pernah hidup, kini fosil.",
+   "description": "Footage penutup jawaban: Moa Dinornis setinggi tiga koma enam meter adalah burung terbesar yang pernah diketahui hidup di Bumi hingga punah total pada abad kelima be...",
+   "expectedFile": "footage/moa-raksasa-punah/vonis.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa leher panjang yang lenyap dari langit.",
+   "description": "Footage sesudahnya: Moa Selandia Baru yang setinggi tiga koma enam meter itu adalah monumen kepunahan burung terbesar yang pernah berjalan di Bumi. Tulang-tulan...",
+   "expectedFile": "footage/moa-raksasa-punah/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/moa-raksasa-punah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

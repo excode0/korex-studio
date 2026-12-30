@@ -1,0 +1,79 @@
+{
+ "slug": "bintang-laut-regenerasi",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu lengan bisa tumbuh jadi bintang utuh. Bintang laut menumbuhkan kembali anggota tubuh yang hilang — dan pada beberap...\"",
+   "expectedFile": "footage/bintang-laut-regenerasi/prolog.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LENGAN HILANG BUKAN AKHIR — Tumbuh kembali.",
+   "description": "Footage bab: Tumbuh kembali. (Cedera predator). Narasi: Bintang laut yang kehilangan lengan oleh predator atau kecelakaan tidak serta-merta mati. Dari lokasi luka, jaringan baru mulai tumbuh kembali secara bertahap. ...",
+   "expectedFile": "footage/bintang-laut-regenerasi/bab-1.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SATU LENGAN JADI SATU INDIVIDU — Potongan yang hidup sendiri.",
+   "description": "Footage bab: Potongan yang hidup sendiri. (Spesies tertentu). Narasi: Pada beberapa spesies, potongan lengan yang membawa sebagian cakram pusat dapat menumbuhkan tubuh utuh. Potongan itu menjadi individu bintang laut baru yang man...",
+   "expectedFile": "footage/bintang-laut-regenerasi/bab-2.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BLASTEMA MEMULAI — Titik tumbuh ulang.",
+   "description": "Footage bab: Titik tumbuh ulang. (Sel di luka). Narasi: Di lokasi luka terbentuk blastema, massa sel yang mengatur pertumbuhan kembali. Sel-sel itu membelah dan berdiferensiasi menjadi jaringan lengan baru. Mekanisme...",
+   "expectedFile": "footage/bintang-laut-regenerasi/bab-3.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PERTAHANAN YANG LENTUR — Kehilangan sebagian, selamat utuh.",
+   "description": "Footage bab: Kehilangan sebagian, selamat utuh. (Strategi hidup). Narasi: Kemampuan regenerasi adalah pertahanan: predator mendapat sepotong, bintang laut selamat. Biaya energi pertumbuhan ulang itu sepadan dengan kelangsungan hidupny...",
+   "expectedFile": "footage/bintang-laut-regenerasi/bab-4.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Potongan bisa menjadi utuh.",
+   "description": "Footage penutup jawaban: Blastema di lokasi luka menumbuhkan lengan pengganti hingga berfungsi penuh. Pada spesies tertentu, satu lengan bahkan menjadi satu individu...",
+   "expectedFile": "footage/bintang-laut-regenerasi/vonis.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipelajari untuk kedokteran regeneratif.",
+   "description": "Footage sesudahnya: Mekanisme blastema bintang laut diteliti untuk memahami pertumbuhan jaringan pada hewan. Luka kecil di dasar laut itu mengajar sains tentang...",
+   "expectedFile": "footage/bintang-laut-regenerasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/bintang-laut-regenerasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

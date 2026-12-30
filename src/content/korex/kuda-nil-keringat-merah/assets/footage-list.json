@@ -1,0 +1,226 @@
+{
+ "slug": "kuda-nil-keringat-merah",
+ "channel": "korex",
+ "title": "Kuda Nil — Keringat Merah Muda Tabir Suryanya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kulitnya mengeluarkan tabir surya sendiri. Kuda nil merembeskan cairan kemerahan berbau dari kulitnya saat berjemur di sungai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BERDARAH TAPI BUKAN LUKA — IluSi pengamat awam.",
+   "dateLabel": "Keringat merah muda",
+   "brief": "Pada hari-hari terik kuda nil yang berjemur di tepi sungai tampak mengeluarkan cairan kemerahan dari sekujur kulitnya yang luas. Pengamat awam sering menyalahartikan rembesan merah muda itu sebagai darah dari luka-luka tubuh kuda nil yang t",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TABIR SURYA KULIT SENDIRI — Melindungi sengatan matahari.",
+   "dateLabel": "Pigmen merah muda",
+   "brief": "Pigmen merah muda dalam sekresi kulit kuda nil menyerap radiasi ultraviolet Matahari yang merusak kulitnya yang sensitif. Lapisan tabir surya alami itulah yang melindungi kuda nil berjemur berjam-jam di bawah Matahari Afrika yang terik meny",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ANTIBAKTERI PENYEMBUH LUKA — Hipposudoric acid bekerja.",
+   "dateLabel": "Sifat penyembuh sekresi",
+   "brief": "Penelitian fisiologi menemukan pigmen merah muda sekresi kuda nil memiliki sifat antibakteri yang kuat melawan infeksi luka. Luka-luka pertarungan antar jantan kuda nil di sungai-sungai Afrika dibantu sembuh oleh sekresi kulitnya sendiri it",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KULIT TEBAL TANPA BULU — Tabir surya wajib ada.",
+   "dateLabel": "Hampir gundul besar",
+   "brief": "Kulit kuda nil yang sangat tebal itu nyaris tanpa bulu pelindung sehingga sangat rentan terhadap sengatan Matahari terik Afrika. Sekresi kemerahan dari kelenjar kulitnya adalah kompensasi evolusi atas ketiadaan bulu pelindung di tubuh raksa",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tabir surya kemerahan dari kulitnya sendiri.",
+   "dateLabel": "Fisiologi kuda nil",
+   "brief": "Sekresi merah muda berminyak kuda nil berfungsi sebagai tabir surya alami dan antibiotik penyembuh luka kulitnya yang hampir tanpa bulu. Cairan kemerahan itu bukan darah melainkan pigmen hipposudoric pelindung Matahari Afrika yang terik men",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Keringat merah yang menyelamatkan kulitnya.",
+   "dateLabel": "Sungai Afrika",
+   "brief": "Di bawah Matahari Afrika kuda nil merembeskan tabir suryanya sendiri dari kelenjar-kelenjar kulit yang luas di tubuhnya. Ilusi darah itu adalah perlindungan alami paling jenius dari mamalia sungai terbesar Afrika itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sekresi kemerahan kuda nil",
+   "caption": "Cairan merah muda berminyak dari kelenjar kulit kuda nil berfungsi tabir surya dan antibiotik alaminya.",
+   "role": "TABIR SURYA ALAMI",
+   "wikiTitle": "Hippopotamus",
+   "sourceUrl": "https://www.philadelphiazoo.org/animals/hippopotamus/",
+   "imageUrl": "https://www.philadelphiazoo.org/wp-content/uploads/2022/02/Hippo_Unna_2541.jpg",
+   "pageTitle": "Hippopotamus: Habitat, Diet, Social Structure, Physical Description - Philadelphia Zoo",
+   "credit": "www.philadelphiazoo.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sekresi-kemerahan-kuda-nil.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_Hippopotamus_in_the_water.jpg?width=1400",
+   "existingFile": "photos/sekresi-kemerahan-kuda-nil.jpg",
+   "sizeBytes": 611567,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sekresi-kemerahan-kuda-nil.jpg",
+   "searchQuery": "Hippopotamus"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tabir surya Afrika kuda nil",
+   "caption": "Perlindungan kulit kuda nil dari Matahari terik oleh pigmen merah muda sekresi kelenjar kulitnya sendiri.",
+   "role": "ANTI MATAHARI",
+   "wikiTitle": "Sunscreen skin",
+   "sourceUrl": "https://nl.pinterest.com/pin/171840542021266924/",
+   "imageUrl": "https://i.pinimg.com/originals/97/d0/cb/97d0cb6c5d85ece8fc0745bc30ab452f.jpg",
+   "pageTitle": "Hippo's Red Sweat: A Natural Sunscreen and Antibiotic Fun facts about zoo animals, Hippopotamus facts, Facts about hippos",
+   "credit": "nl.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tabir-surya-afrika-kuda-nil",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tabir-surya-afrika-kuda-nil.jpg",
+   "searchQuery": "Sunscreen skin hippopotamus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sungai dan danau Afrika",
+   "caption": "Perairan Afrika tempat kuda nil menghabiskan siang terendam dan berjemur di tepinya setiap hari.",
+   "role": null,
+   "wikiTitle": "African rivers lakes",
+   "sourceUrl": "https://ru.pinterest.com/pin/752312312735331867/",
+   "imageUrl": "https://i.pinimg.com/736x/fb/2d/bf/fb2dbf468591b5bb02066103cc921804.jpg",
+   "pageTitle": "Beautiful Animals Safaris: Africa River Horses: Hippopotamus trails towards the Nile Rivers Planet zoo hippo habitat, Okapi habi",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sungai-dan-danau-afrika",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sungai-dan-danau-afrika.jpg",
+   "searchQuery": "African rivers lakes hippopotamus"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pigmen hipposudorik kuda nil",
+   "caption": "Penelitian fisiologi yang mengidentifikasi pigmen merah muda sekresi kulit kuda nil sebagai antibakteri tabir surya alaminya.",
+   "role": null,
+   "wikiTitle": "Hipposudoric acid study",
+   "sourceUrl": "https://en.wikipedia.org/wiki/C16H8O8",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Hipposudoric.png/500px-Hipposudoric.png",
+   "pageTitle": "Hipposudoric acid - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pigmen-hipposudorik-kuda-nil",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pigmen-hipposudorik-kuda-nil.png",
+   "searchQuery": "Hipposudoric acid study"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

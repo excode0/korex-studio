@@ -1,0 +1,79 @@
+{
+ "slug": "gajah-afrika-infrasonik",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Berbicara dalam gemuruh tak terdengar. Gajah Afrika berkomunikasi infrasonik yang merambat bermil-mil melalui tanah saba...\"",
+   "expectedFile": "footage/gajah-afrika-infrasonik/prolog.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GEMURUH DI BAWAH DENGAR — Manusia tak mendengarnya.",
+   "description": "Footage bab: Manusia tak mendengarnya. (Di bawah 20 hertz). Narasi: Panggilan infrasonik gajah Afrika berfrekuensi di bawah dua puluh hertz jauh di bawah ambang pendengaran manusia normal mana pun. Manusia yang berdiri dekat gaj...",
+   "expectedFile": "footage/gajah-afrika-infrasonik/bab-1.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KOTAK SUARA RAKSASA — Getaran dari dalam tubuh.",
+   "description": "Footage bab: Getaran dari dalam tubuh. (Tenggorok gajah Afrika). Narasi: Panggilan infrasonik itu dihasilkan dari kotak suara raksasa di tenggorokan gajah yang bergetar sangat lambat dan dalam. Getaran lambat kotak suara itu menghasi...",
+   "expectedFile": "footage/gajah-afrika-infrasonik/bab-2.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TANAH MENJADI TELEPON — Kaki mendengar kejauhan.",
+   "description": "Footage bab: Kaki mendengar kejauhan. (Gelombang seismik sabana). Narasi: Sebagian energi panggilan infrasonik gajah merambat sebagai gelombang seismik melalui tanah sabana Afrika yang kering dan padat itu. Kaki-kaki gajah pendengar m...",
+   "expectedFile": "footage/gajah-afrika-infrasonik/bab-3.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KAWANAN TERHUBUNG TAK TERLIHAT — Satu kawanan sosial tetap.",
+   "description": "Footage bab: Satu kawanan sosial tetap. (Bermil-mil terpisah). Narasi: Kawanan-kawanan gajah Afrika yang tersebar bermil-mil di sabana luas tetap terhubung sosial melalui panggilan infrasonik itu. Induk gajah dapat memanggil anakny...",
+   "expectedFile": "footage/gajah-afrika-infrasonik/bab-4.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gemuruh bawah tanah yang menghubungkan kawanan.",
+   "description": "Footage penutup jawaban: Panggilan infrasonik gajah Afrika merambat bermil-mil melalui tanah sabana dan diterima kaki serta telinga kawanan-kawannya yang jauh. Freku...",
+   "expectedFile": "footage/gajah-afrika-infrasonik/vonis.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tanah sabana adalah telepon raksasanya.",
+   "description": "Footage sesudahnya: Gajah Afrika berbicara melalui tanah kepada kawannya yang bermil-mil jauhnya tanpa terlihat satu sama lain sama sekali. Getaran seismik kaki...",
+   "expectedFile": "footage/gajah-afrika-infrasonik/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/gajah-afrika-infrasonik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

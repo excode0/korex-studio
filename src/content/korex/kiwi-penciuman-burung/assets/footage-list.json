@@ -1,0 +1,223 @@
+{
+ "slug": "kiwi-penciuman-burung",
+ "channel": "korex",
+ "title": "Kiwi — Burung yang Mencium dengan Ujung Paruhnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Burung ini mengendus makanan. Kiwi mencium tanah dengan lubang hidung di ujung paruhnya panjangnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HIDUNG DI TEMPAT ANEH — Bukan pangkal.",
+   "dateLabel": "Ujung paruh",
+   "brief": "Lubang hidung kiwi berada tepat di ujung paruhnya yang panjang, keunikan yang tak dimiliki burung lain. Burung pada umumnya bernapas tepat di pangkal paruhnya yang dekat dengan mata. Kiwi membalik tata letak itu dan meletakkan hidungnya di ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BERBURU LEWAT HIDUNG — Mata kecil kurang guna.",
+   "dateLabel": "Malam hutan",
+   "brief": "Mata kiwi kecil dan kurang berperan dalam perburuan malamnya di lantai hutan gelap. Sebaliknya penciumannya yang kuat mengendus cacing dan serangga jauh di dalam tanah. Bau mangsa di tanah itulah kompas utama perburuan malam kiwi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PARUH SEBAGAI INDERA — Alat multi fungsi.",
+   "dateLabel": "Sentuh dan bau gabung",
+   "brief": "Paruh panjang kiwi juga dipenuhi sensor sentuh yang meraba tanah saat ia mengendus. Sentuhan dan penciuman bekerja bersama memetakan mangsa tak terlihat di kegelapan tanah. Paruhnya adalah indra gabungan yang menggantikan mata yang lemah it",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NOKTURNAL SEJATI — Hidup lewat hidung.",
+   "dateLabel": "Malang gelap",
+   "brief": "Kiwi adalah burung malam sejati yang beraktivitas hampir sepenuhnya dalam kegelapan lantai hutan. Tanpa penglihatan tajam, warisan penciumannya menjadi kunci bertahan hidupnya. Burung yang mencium dengan paruhnya ini tak ada duanya di dunia",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hidung di ujung paruh dunia burung.",
+   "dateLabel": "Ornitologi kiwi",
+   "brief": "Kiwi mengendus mangsa tanahnya lewat lubang hidung di ujung paruh. Indra gabungan sentuh-bau menggantikan matanya yang kecil.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Burung yang hidup lewat hidungnya.",
+   "dateLabel": "Selandia Baru",
+   "brief": "Hutan malam Selandia Baru dibaca kiwi lewat bau tanahnya. Ujung paruh adalah rumah indra terkuatnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kiwi",
+   "caption": "Burung tak bisa terbang Selandia Baru yang berburu malam lewat penciuman ujung paruhnya.",
+   "role": "HIDUNG DI UJUNG",
+   "wikiTitle": "Kiwi",
+   "sourceUrl": "https://www.learnaboutnature.com/plants/fruits/kiwi-fruit/",
+   "imageUrl": "https://www.learnaboutnature.com/wp-content/uploads/kiwi-fruit.jpg",
+   "pageTitle": "Kiwi Fruit - Learn About Nature",
+   "credit": "www.learnaboutnature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kiwi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kiwi.jpg",
+   "searchQuery": "Kiwi"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lubang hidung ujung paruh",
+   "caption": "Satu-satunya lubang hidung burung yang berada di ujung paruh, bukan di pangkalnya.",
+   "role": "UNIK KIWI",
+   "wikiTitle": "Kiwi",
+   "sourceUrl": "https://www.luberaedibles.com/en/collections/kiwi-jungpflanzen",
+   "imageUrl": "https://www.luberaedibles.com/cdn/shop/collections/Kiwi-algae5-AdobeStock_101164814_1.jpg?v=1670926898",
+   "pageTitle": "Kiwi Young Plants",
+   "credit": "www.luberaedibles.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lubang-hidung-ujung-paruh",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lubang-hidung-ujung-paruh.jpg",
+   "searchQuery": "Kiwi"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan malam Selandia Baru",
+   "caption": "Habitat lantai hutan tempat kiwi mengendus mangsa tanahnya di malam hari.",
+   "role": null,
+   "wikiTitle": "New Zealand forests",
+   "sourceUrl": "https://ar.pinterest.com/pin/1037516832928111021/",
+   "imageUrl": "https://i.pinimg.com/736x/80/df/3e/80df3e6e94d201cabe254288372bf135.jpg",
+   "pageTitle": "Kiwi bird ð¦ â¬ New zealand forest animals, New zealand animal photography, Real kiwi bird",
+   "credit": "ar.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-malam-selandia-baru",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-malam-selandia-baru.jpg",
+   "searchQuery": "New Zealand forests kiwi"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Anatomi penciuman kiwi",
+   "caption": "Dokumentasi ornitologi atas lubang hidung ujung paruh dan perilaku berburu malam kiwi.",
+   "role": null,
+   "wikiTitle": "Kiwi olfaction",
+   "sourceUrl": "https://www.magnific.com/ru/photos/kiwi-isolated",
+   "imageUrl": "https://img.magnific.com/free-photo/several-brown-kiwis-fresh-ripe-juicy-mellow-half-cut-isolated-dark-desk_179666-714.jpg?semt=ais_hybrid&w=740&q=80",
+   "pageTitle": "Kiwi isolated ÑÐ¾ÑÐ¾Ð³ÑÐ°ÑÐ¸Ð¸ - Ð¡ÐºÐ°ÑÐ°ÑÑ Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½ÑÐµ Ð²ÑÑÐ¾ÐºÐ¾ÐºÐ°ÑÐµÑÑÐ²ÐµÐ½Ð½ÑÐµ Ð¸Ð·Ð¾Ð±ÑÐ°Ð¶ÐµÐ½Ð¸Ñ Magnific (ÑÐ°Ð½ÐµÐµ Freepik)",
+   "credit": "www.magnific.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/anatomi-penciuman-kiwi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/anatomi-penciuman-kiwi.jpg",
+   "searchQuery": "Kiwi"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

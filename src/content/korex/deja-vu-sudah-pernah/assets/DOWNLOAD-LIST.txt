@@ -1,0 +1,61 @@
+DOWNLOAD LIST — deja-vu-sudah-pernah (channel korex)
+Judul: Déjà Vu — Merasa Pernah Mengalami yang Baru Terjadi
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Déjà vu, Déjà Vu
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kamu masuk ke ruangan yang jelas-jelas baru, tapi rasa akrab menyergap: sepertinya ini pernah terjadi. Itulah déjà vu — sinyal familiaritas 
+     Isi narasi:  Déjà Vu — Merasa Pernah Mengalami yang Baru Terjadi
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kenalan tanpa kenangan.
+     Isi narasi:  Déjà vu terjadi saat situasi yang jelas baru terasa sangat akrab. Kamu tahu ini belum pernah terjadi, tapi rasa familiarnya kuat. Kontradiksi itulah ciri khasny
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sinyal yang tidak sejalan.
+     Isi narasi:  Otak punya rasa familiaritas yang terpisah dari ingatan peristiwa. Pada déjà vu, sinyal pertama menyala sedangkan ingatan episodisnya tidak. Hasilnya akrab tanp
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Pemicu pola tersembunyi.
+     Isi narasi:  Satu teori: tata letak ruangan mirip ruangan lain yang pernah kamu lihat. Otak mengenali pola spasialnya, tapi tidak mengenali tempatnya. Kemiripan setengah itu
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Lebih sering saat muda.
+     Isi narasi:  Survei umum menemukan sekitar dua pertiga orang pernah mengalaminya. Frekuensinya cenderung menurun seiring bertambahnya usia. Saat lelah, stres, atau kurang ti
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Akrab tanpa alasan.
+     Isi narasi:  Déjà vu adalah familiaritas yang menyala tanpa ingatan pendukung. Sistem memori yang bekerja separuh — dan itu normal bagi kebanyakan orang.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tetap misteri kecil yang ramah.
+     Isi narasi:  Déjà vu terus diteliti dengan rangsangan listrik dan paradigma laboratorium. Perasaan aneh beberapa detik itu kini punya peta otaknya sendiri.
+     Sumber ditemukan sebelumnya (authentic): File:2024 Kashmar earthquake - SNN TV.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/b/bb/2024_Kashmar_earthquake_-_SNN_TV.webm
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

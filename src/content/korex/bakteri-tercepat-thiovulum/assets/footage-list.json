@@ -1,0 +1,223 @@
+{
+ "slug": "bakteri-tercepat-thiovulum",
+ "channel": "korex",
+ "title": "Bakteri Tercepat — Berenang Nyaris Mach 2",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "2 milimeter per detik. Bakteri ini berenang dua kali lebih cepat dari rekor sebelumnya — setara mobil yang melaju nyaris Mach 2. Namanya Thiovulum citatum ST-3.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DUA KALI REKOR LAMA — Setara nyaris Mach 2.",
+   "dateLabel": "±2 milimeter per detik",
+   "brief": "Thiovulum citatum ST-3 berenang dengan kecepatan sekitar dua milimeter per detik. Itu kira-kira dua kali lipat kecepatan bakteri tercepat sebelumnya. Dibandingkan ukurannya, ekivalensinya disebut nyaris Mach 2 seperti mobil sportsupersonic.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · 900 CAMBUK — Mesin multi-baling.",
+   "dateLabel": "Flagela ST-3",
+   "brief": "Di sekeliling selnya tertanam sekitar 900 flagela cambuk penggerak. Flagela-flagela itu dipukulkan serempak untuk mendorongnya melesat. Jumlahnya jauh melampaui bakteri perenang pada umumnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MEMBRAN BERLIPAT — Permukaan diperluas dari dalam.",
+   "dateLabel": "Mesin metabolisme",
+   "brief": "Di dalam selnya membentang membran berlipat yang memperluas area serap. Permukaan besar itu menyerap oksigen dan sulfur untuk bahan bakar gerak. Metabolisme yang diserbu itulah yang membiayai kecepatannya yang frenetik.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENARI SEKAWANAN — Seperti kawanan ikan.",
+   "dateLabel": "Tirai kolektif raksasa",
+   "brief": "Bakteri ini menyusun diri menjadi tirai besar yang bergerak terkoordinasi. Gerakannya menyerupai kawanan ikan atau gerombolan burung di perbatasan zona oksigen. Struktur kolektifnya dapat membentang lebih dari setengah meter perairan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tercepat di dunia mikroba.",
+   "dateLabel": "Mikrobiologi 2026",
+   "brief": "900 flagela dan membran berlipat membuat ST-3 melesat 2 mm per detik. Bakteri sekecil apa pun bisa menjadi kawanan yang bergerak seperti ikan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ditelaah kolega sains.",
+   "dateLabel": "bioRxiv 2026",
+   "brief": "Hasil pracetak 2026 itu kini menunggu telaah sejawat formal. Rekor kecepatan mikroba itu mungkin segera dikejar galur berikutnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Thiovulum citatum ST-3",
+   "caption": "Bakteri laut tercepat yang dilaporkan pada 2026 dengan 900 flagela.",
+   "role": "±2 MM/DETIK",
+   "wikiTitle": "Thiovulum",
+   "sourceUrl": "https://www.microbiologiaitalia.it/batteriologia/thiovulum-majus-cristalli-viventi/",
+   "imageUrl": "https://www.microbiologiaitalia.it/wp-content/uploads/2018/05/Thiovulum-majus.png",
+   "pageTitle": "Thiovulum majus: cristalli viventi - Microbiologia Italia",
+   "credit": "www.microbiologiaitalia.it",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/thiovulum-citatum-st-3",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/thiovulum-citatum-st-3.png",
+   "searchQuery": "Thiovulum"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Flagela bakteri",
+   "caption": "Cambuk mikroskopis penggerak yang jumlahnya sekitar 900 pada ST-3.",
+   "role": "±900 BUAH",
+   "wikiTitle": "Flagellum",
+   "sourceUrl": "https://www.sciencephoto.com/media/215043/view",
+   "imageUrl": "https://media.sciencephoto.com/image/g4700055/800wm/G4700055-Flagellum.jpg",
+   "pageTitle": "Flagellum - Stock Image - G470/0055 - Science Photo Library",
+   "credit": "www.sciencephoto.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/flagela-bakteri",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/flagela-bakteri.jpg",
+   "searchQuery": "Flagellum Thiovulum"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Perairan laut mikroba",
+   "caption": "Habitat bakteri laut pada lapisan batas oksigen dan sulfur.",
+   "role": null,
+   "wikiTitle": "Thiovulum",
+   "sourceUrl": "https://www.nature.com/articles/s41396-022-01350-4?error=cookies_not_supported&code=371480da-569e-469f-93dc-2e30a75c8315",
+   "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41396-022-01350-4/MediaObjects/41396_2022_1350_Fig1_HTML.png",
+   "pageTitle": "Cave Thiovulum (Candidatus Thiovulum stygium) differs metabolically and genomically from marine species The ISME Journal",
+   "credit": "www.nature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perairan-laut-mikroba",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perairan-laut-mikroba.png",
+   "searchQuery": "Thiovulum"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pracetak Schaible 2026",
+   "caption": "Laporan bioRxiv tentang kecepatan dan perilaku kolektif Thiovulum citatum ST-3.",
+   "role": null,
+   "wikiTitle": "Thiovulum",
+   "sourceUrl": "https://ar.pinterest.com/pin/beautiful-bacteria--20688479515001736/",
+   "imageUrl": "https://i.pinimg.com/originals/f3/ff/d0/f3ffd04900912e3073eec207068f2ec3.jpg",
+   "pageTitle": "Colossal Beautiful bacteria, Microscopic bacterial growth, Lichen cross-section under microscope",
+   "credit": "ar.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pracetak-schaible-2026",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pracetak-schaible-2026.jpg",
+   "searchQuery": "Thiovulum majus bacteria microscope"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "migrasi-kupu-monarch",
+ "channel": "korex",
+ "title": "Migrasi Kupu Monarch — Perjalanan Ribuan Kilometer Lintas Generasi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Empat generasi, satu perjalanan. Kupu monarch bermigrasi ribuan kilometer lintas generasi dalam satu musim.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · RIBUAN KILOMETER — Perjalanan musim dingin.",
+   "dateLabel": "Kanada ke Meksiko",
+   "brief": "Setiap musim gugur monarch dari Kanada dan timur AS terbang ribuan kilometer ke selatan. Tujuan akhirnya hutan oyamel di pegunungan Meksiko yang sejuk dan stabil. Di sana jutaan kupu berkerumun di cabang-cabang pohon melewati musim dingin.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BUKAN YANG BERANGKAT — Cucu yang tiba.",
+   "dateLabel": "Lintas generasi",
+   "brief": "Perjalanan selatan memakan hingga empat generasi kupu yang silih berganti. Kupu yang tiba di Meksiko adalah keturunan jauh dari kupu yang memulai migrasi. Tidak satu pun dari mereka yang masih hidup saat generasi pulang dimulai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KOMPAS DAN PETA — Matahari dan magnet Bumi.",
+   "dateLabel": "Navigasi biologis",
+   "brief": "Monarch menavigasi dengan kompas Matahari yang dikalibrasi jam internal antenanya. Mereka juga diduga membaca medan magnet Bumi sebagai peta kasar arah. Gabungan itu membawa generasi yang tak pernah diajari menuju tujuan yang sama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PULANG KE UTARA — Generasi baru ke Kanada.",
+   "dateLabel": "Musim semi",
+   "brief": "Pada musim semi generasi baru terbang kembali ke utara untuk berkembang biak di milkweed. Siklus tahunan itu berulang selama yang dapat dilacak pencatat konservasi. Hilangnya hutan musim dingin atau milkweed memutus rantai generasi-generasi",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Anak cucu menyelesaikan perjalanan.",
+   "dateLabel": "Amerika Utara–Meksiko",
+   "brief": "Migrasi monarch adalah warisan yang diwariskan tanpa guru. Empat generasi berbagi satu tiket selatan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sayap kecil, peta benua.",
+   "dateLabel": "Meksiko tengah",
+   "brief": "Kupu seberat klip kertas membawa koordinat dua negara di otaknya. Musim dingin Meksiko adalah rumah sekaligus masa depan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kupu monarch",
+   "caption": "Kupu oranye-hitam Amerika Utara pelaku migrasi ribuan kilometer lintas generasi.",
+   "role": "4 GENERASI",
+   "wikiTitle": "Monarch (butterfly)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monarch_%28butterfly%29",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
+   "pageTitle": "File:Monarch Butterfly Danaus plexippus Male 2664px.jpg",
+   "credit": "Photo by and (c)2007 Derek Ramsey ( Ram-Man )",
+   "license": "GFDL 1.2",
+   "targetPath": "photos/kupu-monarch.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg?width=1400",
+   "existingFile": "photos/kupu-monarch.jpg",
+   "sizeBytes": 523164
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hutan oyamel Meksiko",
+   "caption": "Hutan pegunungan tempat jutaan monarch berkerumun melewati musim dingin.",
+   "role": "RESERVASI MUSIM DINGIN",
+   "wikiTitle": "Monarch butterfly biosphere reserve",
+   "sourceUrl": "https://mail.lacgeo.com/monarch-butterfly-biosphere-reserve",
+   "imageUrl": "https://mail.lacgeo.com/sites/default/files/monarch_butterfly_opt%20%281%29.jpg",
+   "pageTitle": "Monarch Butterfly Biosphere Reserve: Sanctuary for Nature's Winged Wonders LAC Geo",
+   "credit": "mail.lacgeo.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-oyamel-meksiko",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-oyamel-meksiko.jpg",
+   "searchQuery": "Monarch butterfly biosphere reserve monarch"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kanada ke Meksiko",
+   "caption": "Koridor migrasi utara-selatan yang ditempuh monarch setiap tahun.",
+   "role": null,
+   "wikiTitle": "Eastern monarch migration",
+   "sourceUrl": "https://ca.pinterest.com/pin/5-monarch-migration-facts--203295370675101500/",
+   "imageUrl": "https://i.pinimg.com/originals/91/7d/3a/917d3a44bf5961955c0f43b021a0604c.jpg",
+   "pageTitle": "5 Monarch Migration Facts Fall monarch migration map, Monarch butterfly migration route map, Monarch migration activities",
+   "credit": "ca.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kanada-ke-meksiko",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kanada-ke-meksiko.jpg",
+   "searchQuery": "Eastern monarch migration monarch"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pemantauan reservasi Meksiko",
+   "caption": "Data tahunan luas koloni monarch musim dingin di Meksiko oleh otoritas konservasi.",
+   "role": null,
+   "wikiTitle": "Monarch overwintering monitoring",
+   "sourceUrl": "https://monarchjointventure.org/blog/eastern-monarch-overwintering-population-numbers-announced",
+   "imageUrl": "https://mjv.nyc3.cdn.digitaloceanspaces.com/general/_1200x630_crop_center-center_82_none/img_2235_cropped_small.jpg?mtime=1660239979",
+   "pageTitle": "Eastern Monarch Overwintering Population. * Monarch Joint Venture",
+   "credit": "monarchjointventure.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pemantauan-reservasi-meksiko",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pemantauan-reservasi-meksiko.jpg",
+   "searchQuery": "Monarch overwintering monitoring monarch"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

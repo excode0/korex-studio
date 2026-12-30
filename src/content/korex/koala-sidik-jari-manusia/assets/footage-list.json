@@ -1,0 +1,226 @@
+{
+ "slug": "koala-sidik-jari-manusia",
+ "channel": "korex",
+ "title": "Koala — Sidik Jari yang Menipu/forensik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Sidik jarinya mirip manusia. Koala memiliki pola sidik jari yang secara mikroskopis sulit dibedakan dari manusia.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · JARI PEMANJAT EUKALIPTUS — Cengkeraman khusus.",
+   "dateLabel": "Kehidupan di pohon",
+   "brief": "Koala menghabiskan hampir seluruh hidupnya memanjat dan bertengger di cabang pohon eukaliptus Australia. Jari-jarinya yang kuat dan berlawanan arah mencengkeram kulit kayu yang licin dengan aman. Cengkeraman pemanjat ekstrem itulah yang mem",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PUSARAN DI SETIAP JARI — Seperti manusia.",
+   "dateLabel": "Sidik jari unik",
+   "brief": "Setiap ujung jari koala memiliki pola guratan pusaran sidik jari yang unik bagi individu hewan tersebut. Pola itu berfungsi persis seperti sidik jari manusia: meningkatkan gesekan cengkeraman pada permukaan licin. Belum ada mamalia nonprima",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TAK TERBEDAKAN MIKROSKOPIS — Ahli pun tertipu?",
+   "dateLabel": "Di bawah mikroskop",
+   "brief": "Di bawah mikroskop pola sidik jari koala sulit dibedakan dari sidik jari manusia oleh ahli sekalipun. Struktur guratan, pori, dan pola lekuknya mengikuti rancangan yang sama persis secara mengejutkan. Persamaan evolusi konvergen inilah yang",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · KACAUN FORENSIK TEORETIS — Cetakan menyesatkan?",
+   "dateLabel": "Jika koala di TKP",
+   "brief": "Jika koala menyentuh permukaan di tempat kejadian perkara, cetakan jarinya dapat mengacaukan sidik jari manusia. Skenario itu bersifat teoretis dalam literatur forensik dan belum menjadi kasus nyata terdokumentasi. Namun kemungkinannya saja",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sidik jari imposter dari pohon.",
+   "dateLabel": "Anatomi koala",
+   "brief": "Pola pusaran koala nyaris tak terbedakan dari sidik jari manusia di mikroskop. Evolusi konvergen menulis sidik jari dua kali secara independen.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pemanjat yang menyamar sebagai manusia.",
+   "dateLabel": "Australia",
+   "brief": "Jari koala membawa pola identik manusia di hutan eukaliptus Australia. Forensik pun harus belajar membedakan pemanjat dari primata.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Koala",
+   "caption": "Marsupial pemanjat eukaliptus Australia yang jari-jarinya memiliki sidik jari unik mirip manusia.",
+   "role": "SIDIK JARI KOALA",
+   "wikiTitle": "Koala",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Koala?show=original",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/A_koala_at_Featherdale_Wildlife_Park_2025_%286%29.jpg/960px-A_koala_at_Featherdale_Wildlife_Park_2025_%286%29.jpg",
+   "pageTitle": "Koala - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/koala.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Koala_climbing_tree.jpg?width=1400",
+   "existingFile": "photos/koala.jpg",
+   "sizeBytes": 480938,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/koala.jpg",
+   "searchQuery": "Koala"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pola pusaran sidik jari",
+   "caption": "Guratan pusaran unik ujung jari koala yang nyaris tak terbedakan dari sidik jari manusia.",
+   "role": "MIRIP MANUSIA",
+   "wikiTitle": "Koala",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Koala",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+   "pageTitle": "File:Koala climbing tree.jpg",
+   "credit": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/pola-pusaran-sidik-jari.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Koala_climbing_tree.jpg?width=1400",
+   "existingFile": "photos/pola-pusaran-sidik-jari.jpg",
+   "sizeBytes": 480938
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan eukaliptus Australia",
+   "caption": "Habitat pohon tempat koala memanjat dan meninggalkan cetakan jarinya pada kulit kayu.",
+   "role": null,
+   "wikiTitle": "Eucalyptus forests",
+   "sourceUrl": "https://www.pinterest.com/pin/koala-sitting-on-eucalyptus-tree-in-australia--700309810778453435/",
+   "imageUrl": "https://i.pinimg.com/originals/76/97/f2/7697f27983c8846d4dfda6a9b093adf2.jpg",
+   "pageTitle": "Koala Sitting on Eucalyptus Tree in Australia Animaux, Arbre d'eucalyptus",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-eukaliptus-australia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-eukaliptus-australia.jpg",
+   "searchQuery": "Eucalyptus forests koala"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Studi sidik jari koala",
+   "caption": "Penelitian anatomi dan mikroskopi yang membandingkan pola sidik jari koala dan manusia.",
+   "role": null,
+   "wikiTitle": "Koala fingerprints study",
+   "sourceUrl": "https://awesomestuff365.com/koala-fingerprints-human-like/",
+   "imageUrl": "https://awesomestuff365.com/wp-content/uploads/2025/11/koala-paw.webp",
+   "pageTitle": "Are There Documented Cases of Koala Fingerprints Confusing Crime-Scene Investigators?",
+   "credit": "awesomestuff365.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/studi-sidik-jari-koala",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/studi-sidik-jari-koala.webp",
+   "searchQuery": "Koala fingerprints study koala"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

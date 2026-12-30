@@ -1,0 +1,79 @@
+{
+ "slug": "kumbang-badak-angkat-beban",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"850 kali berat tubuhnya. Kumbang badak jantan mengangkat beban yang olehnya setara manusia mengangkat sembilan gajah sek...\"",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/prolog.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERBERAT DI ANTARA SERANGGA — Tanduk bercabang.",
+   "description": "Footage bab: Tanduk bercabang. (Kumbang badak raksasa). Narasi: Kumbang badak jantan dewasa adalah salah satu serangga terberat di Bumi dengan tubuh kekar dan padat. Di kepalanya tumbuh tanduk panjang bercabang yang menjadi ...",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 850 KALI BERAT TUBUH — Manusia sembilan gajah.",
+   "description": "Footage bab: Manusia sembilan gajah. (Uji laboratorium). Narasi: Dalam uji laboratorium kumbang badak jantan terbukti mengangkat beban sekitar 850 kali berat tubuhnya sendiri. Setara manusia dewasa mengangkat beban lebih dari...",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TANDUK UNTUK BERTARUNG — Pengungkit pejantan.",
+   "description": "Footage bab: Pengungkit pejantan. (Perebutan betina). Narasi: Jantan-jantan kumbang badak menggunakan tanduk bercabangnya untuk mengungkit rival dari batang pohon. Kemenangan dalam duel pengungkit tanduk itu menentukan aks...",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KEKUATAN RELATIF SERANGGA — Fisika tubuh kecil.",
+   "description": "Footage bab: Fisika tubuh kecil. (Skala kecil kuat). Narasi: Pada skala tubuh serangga otot dan rangka luarnya sangat efisien mengangkat beban relatif terhadap beratnya. Hukum skala membuat hewan kecil secara proporsional...",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 850 kali beratnya di tanduknya.",
+   "description": "Footage penutup jawaban: Kumbang badak jantan mengangkat beban 850 kali tubuhnya dalam uji laboratorium. Tanduk pengungkitnya adalah senjata sekaligus alat angkatnya...",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/vonis.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Manusia gajah sembilan dibayangkan.",
+   "description": "Footage sesudahnya: Ekuivalensi beban kumbang badak membuat manusia mengangkat sembilan gajah sekaligus. Serangga terberat Bumi adalah pengangkat terkuat relati...",
+   "expectedFile": "footage/kumbang-badak-angkat-beban/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kumbang-badak-angkat-beban/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

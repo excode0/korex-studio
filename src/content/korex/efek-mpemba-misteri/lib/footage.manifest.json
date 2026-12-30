@@ -1,0 +1,79 @@
+{
+ "slug": "efek-mpemba-misteri",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Es krim panas siswa Tanzania ini membeku lebih cepat dari yang dingin. Pengamatan Erasto Mpemba itu diterbitkan pada 196...\"",
+   "expectedFile": "footage/efek-mpemba-misteri/prolog.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ES KRIM SEKOLAH — Pengamatan dari dapur sekolah.",
+   "description": "Footage bab: Pengamatan dari dapur sekolah. (Tanzania, 1960-an). Narasi: Erasto Mpemba, siswa sekolah di Tanzania, membuat es krim dari campuran susu panas. Ia memperhatikan campurannya membeku lebih cepat daripada campuran dingin te...",
+   "expectedFile": "footage/efek-mpemba-misteri/bab-1.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERBIT 1969 — Dari anekdot ke jurnal.",
+   "description": "Footage bab: Dari anekdot ke jurnal. (Mpemba & Osborne). Narasi: Pada 1969 kedua nama itu menerbitkan artikel di Physics Education. Mereka melaporkan kondisi di mana air panas memang membeku lebih dulu. Sejak itulah fenomena ...",
+   "expectedFile": "footage/efek-mpemba-misteri/bab-2.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KANDIDAT PENJELASAN — Evaporasi, konveksi, kontak.",
+   "description": "Footage bab: Evaporasi, konveksi, kontak. (Banyak, belum final). Narasi: Para peneliti mengusulkan banyak mekanisme: penguapan mengurangi massa air panas. Konveksi mengaduk air panas sehingga dingin lebih merata. Kontak termal dengan...",
+   "expectedFile": "footage/efek-mpemba-misteri/bab-3.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MASIH DIPERDEBATKAN — Sangat bergantung kondisi.",
+   "description": "Footage bab: Sangat bergantung kondisi. (Eksperimen modern). Narasi: Eksperimen 2010-an–2020-an menunjukkan efek ini muncul hanya pada jendela kondisi sempit. Mengubah volume, wadah, atau pendinginan dapat menghapus atau membalik...",
+   "expectedFile": "footage/efek-mpemba-misteri/bab-4.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pengamatan nyata, penjelasan terbuka.",
+   "description": "Footage penutup jawaban: Air panas kadang membeku lebih cepat dalam kondisi khusus. Efek Mpemba masih menjadi contoh bagus bagaimana sains bekerja: amati, uji, perde...",
+   "expectedFile": "footage/efek-mpemba-misteri/vonis.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terus diuji ulang.",
+   "description": "Footage sesudahnya: Setiap dekade, laboratorium baru menguji ulang Mpemba dengan instrumen lebih baik. Es krim sekolah Tanzania itu belum selesai dijelaskan....",
+   "expectedFile": "footage/efek-mpemba-misteri/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/efek-mpemba-misteri/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

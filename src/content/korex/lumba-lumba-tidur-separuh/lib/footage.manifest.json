@@ -1,0 +1,79 @@
+{
+ "slug": "lumba-lumba-tidur-separuh",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lumba-lumba tidak pernah benar-benar tidur penuh. Ia menidurkan separuh otaknya secara bergantian, membiarkan separuhnya...\"",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/prolog.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK PERNAH PADAM PENUH — Separuh selalu siaga.",
+   "description": "Footage bab: Separuh selalu siaga. (Bergantian tiap sisi). Narasi: Saat satu hemisfer otak lumba-lumba tidur, hemisfer lainnya tetap terjaga. Setelah beberapa jam, giliran sisi itu yang beristirahat. Kesadaran total tidak perna...",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERNAPAS DENGAN SADAR — Harus diingat, bukan refleks.",
+   "description": "Footage bab: Harus diingat, bukan refleks. (Naik ke permukaan). Narasi: Berbeda dengan kita, napas lumba-lumba dikendalikan secara sadar. Hemisfer yang terjaga memastikan ia naik ke permukaan untuk bernapas. Tidur penuh akan berbaha...",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MATA SEBELAH — Mengintip sambil tidur.",
+   "description": "Footage bab: Mengintip sambil tidur. (Mata sisi siaga terbuka). Narasi: Mata di sisi hemisfer yang terjaga tetap terbuka. Yang di sisi tidur menutup. Lumba-lumba praktis tidur dengan satu mata mengintip....",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERENANG DALAM MIMPI — Tetap sosial dan reaktif.",
+   "description": "Footage bab: Tetap sosial dan reaktif. (Aktif separuh). Narasi: Selama tidur separuh, lumba-lumba tetap berenang dan mengikuti kelompoknya. Ia merespons ancaman dan kontak sosial dengan normal. Istirahat total digantikan ist...",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tidur bergiliran.",
+   "description": "Footage penutup jawaban: Separuh otak tidur, separuh berjaga — bernapas, mengawasi, berenang. Lumba-lumba menemukan kompromi sempurna antara istirahat dan siaga....",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/vonis.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Juga pada burung bermigrasi.",
+   "description": "Footage sesudahnya: Tidur unihemisferik juga dipakai burung dalam migrasi dan ikan hiu tertentu. Evolusi menemukan solusi tidur terbagi di banyak cabang pohon k...",
+   "expectedFile": "footage/lumba-lumba-tidur-separuh/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-tidur-separuh/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

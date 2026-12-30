@@ -1,0 +1,79 @@
+{
+ "slug": "grizzly-salmon-terjun",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Melompat ditangkap di udara. Beruang grizzly menangkap salmon yang melompat di air terjun Brooks Alaska dengan rahangnya...\"",
+   "expectedFile": "footage/grizzly-salmon-terjun/prolog.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SALMON MELAWAN ARUS — 38 meter terjun.",
+   "description": "Footage bab: 38 meter terjun. (Musim panas Alaska). Narasi: Setiap musim panas jutaan salmon merah Pasifik berenang ke hulu Sungai Brooks melawan arus yang deras menuju tempat pemijahannya. Di ujung perjalanannya mereka ...",
+   "expectedFile": "footage/grizzly-salmon-terjun/bab-1.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GRIZZLY MENUNGGU DI BAWAH — Mulut terbuka sabar.",
+   "description": "Footage bab: Mulut terbuka sabar. (Berdiri di batu basah). Narasi: Beruang grizzly cokelat raksasa berdiri tak bergerak di batu-batu basah di dasar air terjun Brooks Alaska itu. Dengan mulut terbuka lebar dan mata tertuju pada ...",
+   "expectedFile": "footage/grizzly-salmon-terjun/bab-2.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU GIGITAN DI UDARA — Presisi rahang grizzly.",
+   "description": "Footage bab: Presisi rahang grizzly. (Tangkap loncat salmon). Narasi: Saat salmon melompat keluar air menuju puncak terjun, beruang grizzly menyambarnya di udara dalam satu gigitan presisi. Rahang kuatnya mencengkeram ikan yang me...",
+   "expectedFile": "footage/grizzly-salmon-terjun/bab-3.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENONTON MANUSIA MENONTON — Tontonan satwa termasyhur.",
+   "description": "Footage bab: Tontonan satwa termasyhur. (Platform pengamatan Brooks). Narasi: Manusia penonton mengamati perburuan grizzly-salmon itu dari platform kayu aman di Taman Nasional Katmai setiap musim panas. Kamera-kamera siaran langsung Brook...",
+   "expectedFile": "footage/grizzly-salmon-terjun/bab-4.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ditagkap di udara di atas terjun.",
+   "description": "Footage penutup jawaban: Beruang grizzly Katmai menunggu tak bergerak menangkap salmon yang melompat menaiki air terjun Brooks dengan gigitan presisi di udara. Jutaa...",
+   "expectedFile": "footage/grizzly-salmon-terjun/vonis.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terjun yang mempertemukan raksasa dan lompatan.",
+   "description": "Footage sesudahnya: Setiap musim panas Sungai Brooks menjadi panggung perburuan grizzly-salmon paling termasyhur di dunia. Lompatan salmon melawan arus dibalas ...",
+   "expectedFile": "footage/grizzly-salmon-terjun/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/grizzly-salmon-terjun/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

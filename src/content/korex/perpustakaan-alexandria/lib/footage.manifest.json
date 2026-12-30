@@ -1,0 +1,79 @@
+{
+ "slug": "perpustakaan-alexandria",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Terbakar sekali lalu hilang? Itu cerita populernya. Kenyataannya perpustakaan terbesar dunia kuno itu merosot selama ±70...\"",
+   "expectedFile": "footage/perpustakaan-alexandria/prolog.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENGUMPULKAN SELURUH DUNIA — Ambisinya mustahil dan indah.",
+   "description": "Footage bab: Ambisinya mustahil dan indah. (Awal abad ke-3 SM). Narasi: Penguasa Ptolemeus membangun perpustakaan untuk mengumpulkan salinan setiap buku di dunia beradab. Kapal yang merapat diperiksa dan gulungannya disalin, kadang ...",
+   "expectedFile": "footage/perpustakaan-alexandria/bab-1.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UNIVERSITAS PERTAMA — Pemikir tinggal dan meneliti.",
+   "description": "Footage bab: Pemikir tinggal dan meneliti. (Mouseion). Narasi: Perpustakaan adalah jantung Mouseion, kompleks tempat ilmuwan tinggal dan dibiayai negara. Astronom, matematikawan, dan ahli bahasa bekerja di sini bersama. Ale...",
+   "expectedFile": "footage/perpustakaan-alexandria/bab-2.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · API CAESAR BUKAN AKHIR — Gudang terbakar, induk selamat sebagian.",
+   "description": "Footage bab: Gudang terbakar, induk selamat sebagian. (48 SM dan sesudahnya). Narasi: Kebakaran masa kampanye Caesar pada 48 SM membakar gudang buku di pelabuhan. Perpustakaan induknya rusak namun tidak lenyap seketika. Kemunduran sesungguhnya be...",
+   "expectedFile": "footage/perpustakaan-alexandria/bab-3.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEGENDA PEMBAKARAN TUNGGAL — Sejarawan menilai belakangan.",
+   "description": "Footage bab: Sejarawan menilai belakangan. (642 M yang populer). Narasi: Kisah pembakaran total oleh penakluk Arab pada 642 M baru muncul berabad kemudian. Sejarawan modern umumnya menilai itu legenda belakangan. Kenyataannya institu...",
+   "expectedFile": "footage/perpustakaan-alexandria/bab-4.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hilangnya pelan, bukan sekejap.",
+   "description": "Footage penutup jawaban: Perpustakaan terbesar kuno itu mengering selama berabad-abad oleh politik, api gudang, dan dana. Legenda satu api besar adalah cerita yang t...",
+   "expectedFile": "footage/perpustakaan-alexandria/vonis.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nama besarnya hidup lagi.",
+   "description": "Footage sesudahnya: Bibliotheca Alexandrina modern dibuka 2002 di dekat lokasi lamanya. Mimpi mengumpulkan pengetahuan dunia itu belum selesai di zaman kita....",
+   "expectedFile": "footage/perpustakaan-alexandria/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/perpustakaan-alexandria/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

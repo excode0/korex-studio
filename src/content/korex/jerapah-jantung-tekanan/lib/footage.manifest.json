@@ -1,0 +1,79 @@
+{
+ "slug": "jerapah-jantung-tekanan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jantungnya memompa ke awan. Jerapah melawan gravitasi dua meter dengan tekanan darah tertinggi di antara mamalia darat....\"",
+   "expectedFile": "footage/jerapah-jantung-tekanan/prolog.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · OTAK DI KETINGGIAN — Leher enam meter.",
+   "description": "Footage bab: Leher enam meter. (Dua meter gravitasi). Narasi: Otak jerapah terletak sekitar dua meter di atas jantungnya di puncak leher yang sangat panjang. Darah harus dipompa melawan gravitasi sejauh itu pada setiap den...",
+   "expectedFile": "footage/jerapah-jantung-tekanan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JANTUNG TERKUAT DARAT — Dinding otot tebal.",
+   "description": "Footage bab: Dinding otot tebal. (Tekanan ganda manusia). Narasi: Jantung jerapah berotot sangat tebal dan berdenyut dengan tekanan darah sekitar dua kali tekanan manusia. Tekanan ekstrem itulah yang memungkinkan darah mencapa...",
+   "expectedFile": "footage/jerapah-jantung-tekanan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KATUP DAN KULIT KETAT — Stoking alami tubuh.",
+   "description": "Footage bab: Stoking alami tubuh. (Antigravitasi kaki). Narasi: Di kakinya, katup vena khusus mencegah darah mengalir balik turun akibat gravitasi yang kuat itu. Kulit kaki jerapah yang ketat berfungsi persis sebagai stoking...",
+   "expectedFile": "footage/jerapah-jantung-tekanan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENUNDUK TANPA MELEDAK — Pelindung lonjakan otak.",
+   "description": "Footage bab: Pelindung lonjakan otak. (Minum di tanah). Narasi: Saat jerapah menundukkan kepalanya jauh ke tanah untuk minum, tekanan ke otak melonjak drastis. Jaringan pembuluh khusus di pangkal otaknya menyerap dan meredam...",
+   "expectedFile": "footage/jerapah-jantung-tekanan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua meter bukan masalah bagi jantungnya.",
+   "description": "Footage penutup jawaban: Jantung terkuat mamalia darat memompa darah bertekanan ganda ke otak atas. Katup dan kulit ketat menjaga kaki dari genangan gravitasi....",
+   "expectedFile": "footage/jerapah-jantung-tekanan/vonis.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Leher panjang adalah proyek gravitasi.",
+   "description": "Footage sesudahnya: Setiap tegukan daun tertinggi dibayar oleh kerja jantung yang luar biasa. Menjangkau awan adalah olahraga kardiovaskular seumur hidupnya....",
+   "expectedFile": "footage/jerapah-jantung-tekanan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/jerapah-jantung-tekanan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "slug": "jantung-berdetak-sendiri",
+ "channel": "korex",
+ "title": "Jantungmu Berdetak Sendiri, Tanpa Perintah Otak",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Jantungmu tidak menunggu perintah otak untuk berdetak. Di ruang kanan atasnya ada simpul kecil bernama simpul sinoatrial yang menyala sendiri puluhan ribu kali sehari, mengirim sinyal listrik ritmis ke seluruh otot jantung. Otak hanya menga",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Heart",
+    "title": "archive.org:this-city-is-alive-dont-get-too-close-or-shell-break-your-heart — this city is alive (don't get too close or she'll break your heart))",
+    "sourceUrl": "https://archive.org/download/this-city-is-alive-dont-get-too-close-or-shell-break-your-heart/this%20city%20is%20alive%20%28don%27t%20get%20too%20close%20or%20she%27ll%20break%20your%20heart%29.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PEMACU KECIL DI ATAS — Percik listrik pertama.",
+   "dateLabel": "Atrium kanan",
+   "brief": "Di dinding atrium kanan ada simpul kecil bernama simpul sinoatrial. Sel-selnya dapat terdepolarisasi sendiri tanpa rangsangan luar. Percik kecil itulah pemicu setiap denyutan jantungmu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Heart",
+    "title": "archive.org:billy-dean-somewhere-in-my-broken-heart-hd-4x-3 — Billy Dean Somewhere In My Broken Heart",
+    "sourceUrl": "https://archive.org/download/billy-dean-somewhere-in-my-broken-heart-hd-4x-3/Billy%20Dean%20-%20Somewhere%20In%20My%20Broken%20Heart%20%28HD%20%204x3%29%29.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LISTRIK MENYEBAR — Dari atas ke bawah bertahap.",
+   "dateLabel": "Urutan terkoordinasi",
+   "brief": "Impulse dari simpul SA menyebar ke atrium lalu tertahan sebentar di simpul AV. Penundaan singkat itu memberi waktu ventrikel terisi darah. Baru kemudian sinyal membanjiri ventrikel melalui berkas His-Purkinje dan jantung memompa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · OTAK HANYA MENGATUR TEMPO — Gas dan rem, bukan sakelar.",
+   "dateLabel": "Saraf otonom",
+   "brief": "Saraf simpatik mempercepat laju SA node saat kamu berolahraga atau takut. Saraf vagus parasimpatik memperlambatnya saat istirahat dan tidur. Namun pencetus denyutnya tetap simpul itu sendiri, bukan otak.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BERDENYUT DI LUAR TUBUH — Asal teroksigenasi.",
+   "dateLabel": "Eksperimen terisolasi",
+   "brief": "Jantung yang dipotong dari tubuh dapat berdenyut berjam-jam dalam larutan teroksigenasi. Irisan kecil otot ventrikel pun dapat berdenyut sendiri. Bukti langsung bahwa denyut jantung lahir dari jantung itu sendiri.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pacemaker bawaan di dalam dada.",
+   "dateLabel": "Fisiologi",
+   "brief": "Simpul sinoatrial menyala sendiri dan otak hanya mengatur tempo. Jantung adalah mesin listrik yang membawa baterai dan percikannya sendiri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Alat pacu jantung meniru SA node.",
+   "dateLabel": "Kedokteran",
+   "brief": "Pacemaker buatan meniru ritme simpul sinoatrial saat simpul alami gagal. Teknik medis modern belajar dari percik kecil di atrium kanan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Simpul sinoatrial",
+   "caption": "Pemacu alami jantung di atrium kanan yang menghasilkan impuls listrik mandiri.",
+   "role": "60–100 x/MENIT",
+   "wikiTitle": "Sinoatrial node",
+   "sourceUrl": "https://www.mdpi.com/2308-3425/9/11/402",
+   "imageUrl": "https://www.mdpi.com/jcdd/jcdd-09-00402/article_deploy/html/images/jcdd-09-00402-g001.png",
+   "pageTitle": "Novel Insights into the Sinoatrial Node in Single-Cell RNA Sequencing: From Developmental Biology to Physiological Function",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/simpul-sinoatrial.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Reizleitungssystem_1.png?width=1400",
+   "existingFile": "photos/simpul-sinoatrial.png",
+   "sizeBytes": 1197247,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/simpul-sinoatrial.png",
+   "searchQuery": "Sinoatrial node sinoatrial"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sistem otonom",
+   "caption": "Pengatur tempo denyut dari saraf simpatik dan parasimpatik yang memodulasi laju SA node.",
+   "role": "MODULATOR, BUKAN PENCETUS",
+   "wikiTitle": "Sinoatrial node",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sinoatrial_node",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Reizleitungssystem_1.png",
+   "pageTitle": "File:Reizleitungssystem 1.png",
+   "credit": "J. Heuser",
+   "license": "CC BY 2.5",
+   "targetPath": "photos/sistem-otonom.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Reizleitungssystem_1.png?width=1400",
+   "existingFile": "photos/sistem-otonom.png",
+   "sizeBytes": 1197247
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Atrium kanan jantung",
+   "caption": "Ruang jantung tempat simpul sinoatrial berada dan memicu setiap denyutan.",
+   "role": null,
+   "wikiTitle": "Heart",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Heart",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png",
+   "pageTitle": "File:Heart anterior exterior view.png",
+   "credit": "Jerm",
+   "license": "CC BY 2.5",
+   "targetPath": "photos/atrium-kanan-jantung.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_anterior_exterior_view.png?width=1400",
+   "existingFile": "photos/atrium-kanan-jantung.png",
+   "sizeBytes": 1573306
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Eksperimen jantung terisolasi",
+   "caption": "Bukti laboratorium bahwa jantung dapat berdenyut tanpa koneksi saraf bila teroksigenasi.",
+   "role": null,
+   "wikiTitle": "Heart",
+   "sourceUrl": "https://www.mdpi.com/2308-3425/8/4/40",
+   "imageUrl": "https://pub.mdpi-res.com/jcdd/jcdd-08-00040/article_deploy/html/images/jcdd-08-00040-g001.png?1628090534",
+   "pageTitle": "Assembly of the Cardiac Pacemaking Complex: Electrogenic Principles of Sinoatrial Node Morphogenesis",
+   "credit": "www.mdpi.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/eksperimen-jantung-terisolasi.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_anterior_exterior_view.png?width=1400",
+   "existingFile": "photos/eksperimen-jantung-terisolasi.png",
+   "sizeBytes": 1573306,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/eksperimen-jantung-terisolasi.png",
+   "searchQuery": "Heart sinoatrial"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

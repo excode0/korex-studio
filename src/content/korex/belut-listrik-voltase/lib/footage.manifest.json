@@ -1,0 +1,79 @@
+{
+ "slug": "belut-listrik-voltase",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"860 volt dari tubuhnya. Belut listrik sungai Amazon menghasilkan kejutan listrik yang terbesar pernah terukur pada hewan...\"",
+   "expectedFile": "footage/belut-listrik-voltase/prolog.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BATERAI HIDUP SERATUSAN SEL — Tegangan bertambah.",
+   "description": "Footage bab: Tegangan bertambah. (Elektroplas seri). Narasi: Tubuh belut listrik mengandung ribuan sel listrik khusus yang tersusun seri sepanjang tubuh panjangnya. Susunan seri itu menjumlahkan tegangan tiap sel menjadi ...",
+   "expectedFile": "footage/belut-listrik-voltase/bab-1.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · VOLTAI MENEMBUS REKOR 2019 — 860 volt tercatat.",
+   "description": "Footage bab: 860 volt tercatat. (Spesies baru terukur). Narasi: Pada 2019 ilmuwan mendeskripsikan spesies baru Electrophorus voltai dari perairan Amazon yang keruh. Pengukuran lapangan atas spesies itu mencatat tegangan hing...",
+   "expectedFile": "footage/belut-listrik-voltase/bab-2.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MELUMPUHKAN MANGSA SEKETIKA — Kejutan sekaligus senjata.",
+   "description": "Footage bab: Kejutan sekaligus senjata. (Berburu dan bela diri). Narasi: Kejutan ratusan volt itu melumpuhkan ikan mangsa dan mengusir predator berbahaya seketika di air Amazon. Belut listrik memakai tegangan tertingginya hanya untuk...",
+   "expectedFile": "footage/belut-listrik-voltase/bab-3.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LISTRIK UNTUK MELIHAT — Radar biologisnya.",
+   "description": "Footage bab: Radar biologisnya. (Elektrolokasi air keruh). Narasi: Di air Amazon yang keruh belut listrik memakai denyut listrik lemah untuk membaca lingkungannya. Denyut itu memantul dari benda di sekitarnya dan kembali sebaga...",
+   "expectedFile": "footage/belut-listrik-voltase/bab-4.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 860 volt dari baterai biologis hidup.",
+   "description": "Footage penutup jawaban: Ribuan sel seri E. voltai menghasilkan kejutan terbesar hewan mana pun yang terukur. Pengukuran lapangan 2019 menetapkannya sebagai rekor bi...",
+   "expectedFile": "footage/belut-listrik-voltase/vonis.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pembangkit tegangan hidup paling ekstrem.",
+   "description": "Footage sesudahnya: Belut listrik Amazon adalah baterai seri berjalan sepanjang sungai keruh itu. Tegangan tertingginya adalah bahasa berburu dan bertahannya se...",
+   "expectedFile": "footage/belut-listrik-voltase/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/belut-listrik-voltase/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

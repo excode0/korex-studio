@@ -1,0 +1,79 @@
+{
+ "slug": "peta-bawah-es-antarktika",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ribuan bukit tersembunyi di bawah es. Peta baru Antarktika mengungkap bentang alam di bawah lapisan es dengan detail lua...\"",
+   "expectedFile": "footage/peta-bawah-es-antarktika/prolog.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DARI FILM BURAM KE DIGITAL — Ketajaman melonjak.",
+   "description": "Footage bab: Ketajaman melonjak. (Analogi Ockenden). Narasi: Pemimpin penelitian Dr Helen Ockenden menganalogikan lompatannya dari film berbintik ke foto digital tajam. Bentang alam bawah es kini terbaca dengan detail yan...",
+   "expectedFile": "footage/peta-bawah-es-antarktika/bab-1.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEMBACA DARI ATAS ES — Dua data digabung.",
+   "description": "Footage bab: Dua data digabung. (Satelit + gerak gletser). Narasi: Peneliti menggabungkan data satelit permukaan dengan pengetahuan pergerakan gletser. Gerakan es di permukaan membocorkan bentuk lembah dan bukit di bawahnya. Ko...",
+   "expectedFile": "footage/peta-bawah-es-antarktika/bab-2.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RIBUAN BUKIT BARU — Peta yang bertambah padat.",
+   "description": "Footage bab: Peta yang bertambah padat. (Bawah lapisan es). Narasi: Pengungkapan itu mengungkap ribuan bukit dan punggung bukit yang sebelumnya tidak diketahui. Letak dan ketinggiannya kini tercatat dalam peta yang dapat dibagik...",
+   "expectedFile": "footage/peta-bawah-es-antarktika/bab-3.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UNTUK IKLIM KE DEPAN — Peta untuk masa depan.",
+   "description": "Footage bab: Peta untuk masa depan. (Respons es). Narasi: Para ilmuwan berharap peta ini membantu memahami bagaimana Antarktika akan merespons perubahan iklim. Bentuk dasar es menentukan seberapa cepat gletser dapat me...",
+   "expectedFile": "footage/peta-bawah-es-antarktika/bab-4.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pegunungan di bawah es terpetakan.",
+   "description": "Footage penutup jawaban: Ribuan bukit dan punggung bukit Antarktika kini terbaca tajam dari gabungan satelit dan gletser. Peta itu menjadi alat baru memahami respons...",
+   "expectedFile": "footage/peta-bawah-es-antarktika/vonis.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Model es diperbarui.",
+   "description": "Footage sesudahnya: Model-model iklim kini dapat memasukkan bentuk dasar es yang lebih akurat. Setiap gletser besar mendapat nomor dan wajah barunya sendiri....",
+   "expectedFile": "footage/peta-bawah-es-antarktika/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/peta-bawah-es-antarktika/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

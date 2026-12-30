@@ -1,0 +1,59 @@
+DOWNLOAD LIST — platipus-indra-listrik (channel korex)
+Judul: Platipus — Mamalia yang Berparuh Listrik
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Platypus, Monotreme, Platipus
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Waktu platipus pertama dikirim ke Eropa pada 1799, ilmuwan mengira itu bohongan — bebek yang dijahit ke ekor berang-berang. Ternyata itu hew
+     Isi narasi:  Platipus — Mamalia yang Berparuh Listrik
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bebek jahit ekor berang?
+     Isi narasi:  Spesimen platipus pertama tiba di Inggris pada 1799. Beberapa ilmuwan awalnya mengira itu hewan buatan: paruh bebek dijahit ke tubuh berang-berang. Ternyata hew
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Membaca otot mangsa.
+     Isi narasi:  Paruh platipus adalah antena listrik sensitif dengan puluhan ribu elektroreseptor. Saat berburu di air keruh, ia menutup mata, telinga, dan hidung. Ia menavigas
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Mamalia yang melanggar aturan.
+     Isi narasi:  Platipus betina bertelur seperti reptil. Anaknya kemudian menjilat susu yang keluar dari kulit perutnya — tanpa puting. Ia mamalia sejati, tapi memakai cara rep
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Senjata musim kawin.
+     Isi narasi:  Platipus jantan dewasa memiliki taji di pergelangan kaki belakang. Taji itu terhubung ke kelenjar yang menghasilkan bisa, terutama saat musim kawin. Sangat meny
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Hewan yang melanggar semua aturan.
+     Isi narasi:  Bertelur, menyusui, berbisa, dan berburu dengan mata listrik. Platipus adalah bukti evolusi tidak pernah kehabisan ide aneh.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tetap misterius bagi sains.
+     Isi narasi:  Genom platipus menunjukkan campuran gen reptil, burung, dan mamalia. Hewan aneh 1799 itu kini menjadi kunci memahami evolusi mamalia.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

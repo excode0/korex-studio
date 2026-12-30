@@ -1,0 +1,79 @@
+{
+ "slug": "katak-goliath-terbesar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"3 kilogram katak raksasa. Katak Goliath Kamerun adalah katak terbesar di dunia sebesar kucing rumah dewasa....\"",
+   "expectedFile": "footage/katak-goliath-terbesar/prolog.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEBESAR KUCING DEWASA — Raksasa sungai hutan.",
+   "description": "Footage bab: Raksasa sungai hutan. (Tiga kilogram amfibi). Narasi: Katak Goliath dewasa dapat memiliki panjang tubuh lebih dari tiga puluh sentimeter dari moncong sampai ujung badannya. Berat jantan dewasa terbesarnya mencapai ...",
+   "expectedFile": "footage/katak-goliath-terbesar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JANTAN MEMBANGUN SARANG — Rumah bertelur betina.",
+   "description": "Footage bab: Rumah bertelur betina. (Batu dasar sungai). Narasi: Katak Goliath jantan menghabiskan usaha besar memindahkan batu-batu dasar sungai hutan dengan mulut dan kakinya. Dari batu-batu itu ia membangun sarang kolam ke...",
+   "expectedFile": "footage/katak-goliath-terbesar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RAKSASA YANG RENTAN — Hutan menyusut cepat.",
+   "description": "Footage bab: Hutan menyusut cepat. (Spesies terancam). Narasi: Katak Goliath yang besar dan mudah terlihat kini terancam oleh hilangnya hutan hujan Kamerun tempatnya hidup. Perdagangan dan koleksi juga menekan populasinya y...",
+   "expectedFile": "footage/katak-goliath-terbesar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RAKSASA SUNGAI TERAKHIR — Penguasa amfibi besar.",
+   "description": "Footage bab: Penguasa amfibi besar. (Conraua goliath unik). Narasi: Tidak ada katak hidup lain yang mendekati ukuran katak Goliath dewasa di sungai-sungai hutan hujan Afrika Barat itu. Keunikannya sebagai raksasa amfibi menjadik...",
+   "expectedFile": "footage/katak-goliath-terbesar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Katak sebesar kucing rumah.",
+   "description": "Footage penutup jawaban: Katak Goliath hingga tiga kilogram adalah katak terbesar yang hidup di Bumi hari ini. Jantannya membangun sarang batu dasar sungai untuk tel...",
+   "expectedFile": "footage/katak-goliath-terbesar/vonis.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa sungai yang rentan hutan.",
+   "description": "Footage sesudahnya: Hutan hujan Kamerun adalah rumah satu-satunya raksasa amfibi sebesar kucing itu. Hilangnya hutan berarti hilangnya katak terbesar dunia dari...",
+   "expectedFile": "footage/katak-goliath-terbesar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/katak-goliath-terbesar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

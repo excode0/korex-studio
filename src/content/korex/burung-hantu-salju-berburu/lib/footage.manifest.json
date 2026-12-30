@@ -1,0 +1,79 @@
+{
+ "slug": "burung-hantu-salju-berburu",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Berburu di siang bolong. Burung hantu salju berburu siang hari di tundra Arktik di tengah salju musim dinginnya yang ter...\"",
+   "expectedFile": "footage/burung-hantu-salju-berburu/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SIANG HARI POLAR — Bukan malam seperti kerabat.",
+   "description": "Footage bab: Bukan malam seperti kerabat. (Berburu siang hari). Narasi: Burung hantu salju berburu terutama pada siang hari, kebalikan dari hampir semua kerabat burung hantu lainnya di dunia. Di tundra Arktik musim panas siang hari ...",
+   "expectedFile": "footage/burung-hantu-salju-berburu/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PUTIH SALJU MENYAMAR — Tak terlihat mangsanya.",
+   "description": "Footage bab: Tak terlihat mangsanya. (Kamuflase tundra). Narasi: Bulu putih saljunya yang tebal menyamarkan burung hantu salju sempurna di atas dataran tundra bersalju yang luas. Leming mangsanya kesulitan membedakannya dari ...",
+   "expectedFile": "footage/burung-hantu-salju-berburu/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENDENGAR DI BAWAH SALJU — Presisi di bawah lapisan.",
+   "description": "Footage bab: Presisi di bawah lapisan. (Telinga asimetris). Narasi: Telinganya yang posisinya asimetris satu lebih tinggi dari lainnya memberinya pendengaran spasial yang luar biasa presisi. Dengan pendengaran itu ia dapat menen...",
+   "expectedFile": "footage/burung-hantu-salju-berburu/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RAJA SIANG TUNDRA — Leming pengendali populasi.",
+   "description": "Footage bab: Leming pengendali populasi. (Pemburu Arktik). Narasi: Burung hantu salju adalah pemburu puncak tundra yang populasinya mengikuti naik turun populasi leming mangsanya. Pada tahun leming melimpah ia membiak lebih ban...",
+   "expectedFile": "footage/burung-hantu-salju-berburu/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Berburu siang di dataran putihnya.",
+   "description": "Footage penutup jawaban: Burung hantu salju adalah burung hantu diurnal yang berburu siang hari di tundra Arktik bersalju. Pendengaran asimetrisnya mendeteksi leming...",
+   "expectedFile": "footage/burung-hantu-salju-berburu/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Penguasa siang tundra yang bersalju.",
+   "description": "Footage sesudahnya: Di bawah matahari tengah malam Arktik burung hantu salju adalah pemburu siang yang tak tertandingi. Bulu putih dan telinganya adalah mesin b...",
+   "expectedFile": "footage/burung-hantu-salju-berburu/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-salju-berburu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

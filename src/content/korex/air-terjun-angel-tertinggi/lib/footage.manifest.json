@@ -1,0 +1,79 @@
+{
+ "slug": "air-terjun-angel-tertinggi",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ada air terjun yang airnya tidak pernah menyentuh tanah dengan utuh. Di Angel Falls, air jatuh hampir satu kilometer, la...\"",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/prolog.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HAMPIR SATU KILOMETER — Tiga Eiffel ditumpuk.",
+   "description": "Footage bab: Tiga Eiffel ditumpuk. (979 meter total). Narasi: Total ketinggian Angel Falls sekitar 979 meter dari bibir tepui ke dasar. Jatuhan tak terputusnya saja sekitar 807 meter — tanpa pijakan di tengah. Itu kira-kir...",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/bab-1.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · AIR YANG MENGUAP — Tidak semua air sampai bawah.",
+   "description": "Footage bab: Tidak semua air sampai bawah. (Kabut sebelum tanah). Narasi: Air Sungai Churún mengalir di atas tepui lalu melompat ke jurang. Saking jauhnya jatuh, sebagian besar air pecah menjadi kabut halus sebelum menyentuh tanah. Da...",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/bab-2.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAMU TAK DIUNDANG — Jimmie Angel dan pesawat kecilnya.",
+   "description": "Footage bab: Jimmie Angel dan pesawat kecilnya. (1933). Narasi: Pada 1933 penerbang Jimmie Angel melaporkan air terjun raksasa ini kepada dunia. Pesawatnya sempat mendarat di atas tepui dan tertahan berminggu-minggu. Nama An...",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/bab-3.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GUNUNG MEJA — Pulau-meja kuno di langit.",
+   "description": "Footage bab: Pulau-meja kuno di langit. (Tepui). Narasi: Angel Falls lahir dari tepui, gunung dengan puncak datar seperti meja. Tepui adalah sisa dataran tinggi purba yang tererosi selama jutaan tahun. Di atasnya meng...",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/bab-4.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu lompatan, hampir satu kilometer.",
+   "description": "Footage penutup jawaban: Angel Falls adalah jatuhan tanpa putus tertinggi di Bumi. Airnya bahkan tidak sepenuhnya sampai ke tanah — ia menyerah menjadi kabut di teng...",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/vonis.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bagian Taman Nasional Canaima.",
+   "description": "Footage sesudahnya: Kawasan Canaima adalah Situs Warisan Dunia UNESCO dengan tepui-tepui lain di sekitarnya. Di musim hujan, debit airnya membesar dan kabutnya ...",
+   "expectedFile": "footage/air-terjun-angel-tertinggi/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/air-terjun-angel-tertinggi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

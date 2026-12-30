@@ -1,0 +1,79 @@
+{
+ "slug": "katak-terbang-wallace",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Meluncur dari pohon ke pohon. Katak terbang Wallace meluncur dengan selaput jari kakinya sebagai parasut hidupnya....\"",
+   "expectedFile": "footage/katak-terbang-wallace/prolog.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KAKI berselaput lebar — Jari membuka payung.",
+   "description": "Footage bab: Jari membuka payung. (Parasut alami katak). Narasi: Kaki katak terbang Wallace memiliki selaput yang sangat lebar membentang di antara setiap jari-jari kakinya yang panjang. Selaput lebar itulah parasut alami yan...",
+   "expectedFile": "footage/katak-terbang-wallace/bab-1.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELOMPAT DARI KANOPI TINGGI — Bermeter-meter melayang.",
+   "description": "Footage bab: Bermeter-meter melayang. (Luncur antarpohon). Narasi: Dari cabang kanopi tertinggi katak Wallace melompat keluar dengan keempat kakinya terentang selaput parasutnya terbuka penuh. Ia meluncur bermeter-meter melinta...",
+   "expectedFile": "footage/katak-terbang-wallace/bab-2.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENDARAT DI BATANG SEBERANG — Aman di kanopi lagi.",
+   "description": "Footage bab: Aman di kanopi lagi. (Tanpa jatuh ke lantai). Narasi: Katak terbang Wallace mendarat dengan aman pada batang atau cabang pohon di seberang celah hutan yang diluncurnya itu. Bantalan jari kakinya yang lengket menemp...",
+   "expectedFile": "footage/katak-terbang-wallace/bab-3.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DEFENSI DARI LANTAI HUTAN — Parit berbahaya di bawah.",
+   "description": "Footage bab: Parit berbahaya di bawah. (Pemangsa lantai bawah). Narasi: Lantai hutan hujan dipenuhi pemangsa berbahaya yang membuat katak pohon harus tetap berada di kanopi sepanjang hidupnya. Kemampuan meluncur antarpohon itulah ca...",
+   "expectedFile": "footage/katak-terbang-wallace/bab-4.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Parasut jari yang meluncur antarpohon.",
+   "description": "Footage penutup jawaban: Katak terbang Wallace membuka selaput lebar jari kakinya sebagai parasut alami meluncur bermeter-meter antarpohon kanopi hutan hujannya. Ia ...",
+   "expectedFile": "footage/katak-terbang-wallace/vonis.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pesawat layang katak dari Borneo.",
+   "description": "Footage sesudahnya: Dengan kaki terentang selaputnya, katak Wallace melayang seperti parasut hidup melintasi celah kanopi hutan hujannya. Tidak ada katak terban...",
+   "expectedFile": "footage/katak-terbang-wallace/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/katak-terbang-wallace/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

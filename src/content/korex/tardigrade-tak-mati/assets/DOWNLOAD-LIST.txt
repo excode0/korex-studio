@@ -1,0 +1,59 @@
+DOWNLOAD LIST — tardigrade-tak-mati (channel korex)
+Judul: Tardigrade — Hewan Kecil yang Praktis Tak Bisa Mati
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Tardigrade, Tardigrade
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ada hewan mikroskopis yang bertahan di vakum luar angkasa, suhu ekstrem, dan pengeringan total. Caranya bukan melawan, melainkan berhenti hi
+     Isi narasi:  Tardigrade — Hewan Kecil yang Praktis Tak Bisa Mati
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Beruang air mini.
+     Isi narasi:  Tardigrade berukuran sepersepuluh milimeter sampai satu milimeter. Ia berkaki delapan yang pendek dan berjalan seperti beruang kecil — karena itu julukannya ber
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Mengering untuk hidup.
+     Isi narasi:  Saat lingkungan mengering, tardigrade menyusut menjadi bola kering bernama tun. Ia membuang hampir seluruh air tubuhnya dan metabolismenya berhenti. Seolah-olah
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Selamat pulang dari orbit.
+     Isi narasi:  Pada 2007 tardigrade kering diterbangkan dalam eksperimen orbit — makhluk pertama kelompoknya di luar angkasa. Ia terpapar vakum, radiasi ultraviolet keras, dan
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Medan yang ekstrem bukan masalah.
+     Isi narasi:  Tardigrade ditemukan di dasar laut dalam, puncak Himalaya, dan hutan hujan tropis. Selama ada lapisan air tipis, ia dapat hidup. Hewan kecil ini telah menjelaja
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kecil, kering, dan tetap hidup.
+     Isi narasi:  Strategi tardigrade adalah berhenti total hingga kondisi membaik. Dari lumut sampai vakum antariksa, ia membuktikan bertahan bisa berarti mengering.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipelajari untuk bioteknologi.
+     Isi narasi:  Protein pelindung tardigrade diteliti untuk pengawetan vaksin dan makanan tanpa pendingin. Hewan milimeter ini menginspirasi teknologi berskala manusia.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

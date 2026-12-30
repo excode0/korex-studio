@@ -1,0 +1,237 @@
+{
+ "slug": "great-blue-hole",
+ "channel": "korex",
+ "title": "Great Blue Hole — Lubang Biru Raksasa di Laut Karibia",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bayangkan tiga lapangan sepak bola. Sekarang tempatkan semuanya di tengah laut, lalu beri warna biru pekat seperti tinta. Itulah yang terlihat dari udara di Lighthouse Reef, Belize. Pertanyaannya, kenapa laut di sekitarnya tetap bening, sem",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Jacques Cousteau",
+    "title": "archive.org:16834nasaoceansearchvwr — JACQUES COUSTEAU DEEP SEA RESEARCH IN ANTARCTICA for NASA 16835",
+    "sourceUrl": "https://archive.org/download/16834nasaoceansearchvwr/16835%20NASA%20Ocean%20Research_scan_vwr.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LUBANG DI LAUT — Tiga lapangan bola, tenggelam.",
+   "dateLabel": "Lighthouse Reef, Belize",
+   "brief": "Namanya Great Blue Hole. Letaknya di Lighthouse Reef, sekitar seratus kilometer dari daratan Belize. Garis tengahnya sekitar 318 meter. Kalau dibandingkan, itu kira-kira tiga lapangan sepak bola yang disusun berdampingan. Dari udara, bentuk",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GUA ZAMAN ES — Dulu ini gua di daratan.",
+   "dateLabel": "Zaman Es",
+   "brief": "Lubang ini bukan buatan manusia. Ribuan tahun lalu, permukaan laut dunia jauh lebih rendah. Yang sekarang dasar laut, dulu masih berupa daratan. Di situlah air hujan perlahan melarutkan batu kapur, sampai membentuk gua raksasa di bawah tana",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ATAP RUNTUH — Saat laut naik, atapnya jatuh.",
+   "dateLabel": "Pasca-Zaman Es",
+   "brief": "Ketika zaman es berakhir, permukaan laut naik kembali. Air merembes dan menekan atap gua yang sudah rapuh, sampai akhirnya runtuh dan terendam. Sejak itu, lubang ini menyimpan air yang dalam dan tenang. Arus permukaan tidak banyak masuk ke ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DI BAWAH PERMUKAAN — 124 meter, seperti 40 lantai.",
+   "dateLabel": "Dinding Gua",
+   "brief": "Kedalamannya sekitar 124 meter. Setara gedung empat puluh lantai yang ditenggelamkan. Di dinding bawahnya, penyelam menemukan stalaktit. Ini penting: stalaktit hanya terbentuk di udara terbuka, bukan di dalam air. Artinya, gua ini memang pe",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jendela ke zaman es.",
+   "dateLabel": "Lighthouse Reef",
+   "brief": "Jadi Great Blue Hole bukan sekadar lubang indah di laut. Ia jendela ke lanskap purba: gua zaman es yang tenggelam, lalu terawetkan di dasar laut.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Warisan dunia sejak 1996.",
+   "dateLabel": "Situs Warisan Dunia",
+   "brief": "Sejak 1996, Lighthouse Reef System masuk daftar Situs Warisan Dunia UNESCO. Dan dari udara, ia tetap terlihat seperti setetes tinta di atas piring biru.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jacques Cousteau",
+   "caption": "Menjelajah Great Blue Hole pada 1971 dan mempopulerkannya ke dunia.",
+   "role": "Penjelajah",
+   "wikiTitle": null,
+   "sourceUrl": "https://teleprogramma.org/persons/zhak-kusto",
+   "imageUrl": "https://teleprogramma.org/sites/default/files/text-images/2023-09/2.0_1695961600_1695963102.jpg",
+   "pageTitle": "ÐÐ°Ðº-ÐÐ² ÐÑÑÑÐ¾ / Jacques-Yves Cousteau - Ð±Ð¸Ð¾Ð³ÑÐ°ÑÐ¸Ñ, Ð»Ð¸ÑÐ½Ð°Ñ Ð¶Ð¸Ð·Ð½Ñ, ÑÐ¾ÑÐ¾ Ð¸ Ð²Ð¸Ð´ÐµÐ¾, ÑÐ¾ÑÑ Ð¸ Ð²ÐµÑ, Ð½Ð¾Ð²Ð¾ÑÑÐ¸ Ð¢ÐµÐ»ÐµÐ¿ÑÐ¾Ð³ÑÐ°Ð¼Ð¼Ð°",
+   "credit": "teleprogramma.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jacques-cousteau",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jacques-cousteau.jpg",
+   "searchQuery": "Jacques Cousteau"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "UNESCO",
+   "caption": "Menetapkan Lighthouse Reef System sebagai Situs Warisan Dunia pada 1996.",
+   "role": "Pelindung",
+   "wikiTitle": null,
+   "sourceUrl": "https://unesco.ru/unesco/about/",
+   "imageUrl": "https://unesco.ru/wp-content/uploads/2020/03/567.png",
+   "pageTitle": "Ð¦ÐµÐ»Ð¸ Ð¸ Ð¸ÑÑÐ¾ÑÐ¸Ñ Ð¾ÑÐ³Ð°Ð½Ð¸Ð·Ð°ÑÐ¸Ð¸ - ÐÐ¾Ð¼Ð¸ÑÑÐ¸Ñ Ð Ð¾ÑÑÐ¸Ð¹ÑÐºÐ¾Ð¹Â Ð¤ÐµÐ´ÐµÑÐ°ÑÐ¸Ð¸ Ð¿Ð¾Â Ð´ÐµÐ»Ð°Ð¼Â Ð®ÐÐÐ¡ÐÐ",
+   "credit": "unesco.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/unesco",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/unesco.png",
+   "searchQuery": "UNESCO"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Lighthouse Reef, Belize",
+   "caption": "Atol karang di lepas pantai Belize tempat Great Blue Hole berada.",
+   "role": null,
+   "wikiTitle": null,
+   "sourceUrl": "http://www.island-on-map.com/lighthouse-reef.html?from=belize",
+   "imageUrl": "http://www.island-on-map.com/img/3/belize-lighthouse-reef-atoll-orig.jpg",
+   "pageTitle": "Lighthouse Reef atoll, Belize - Ultimate guide (June 2026)",
+   "credit": "www.island-on-map.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lighthouse-reef-belize",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lighthouse-reef-belize.jpg",
+   "searchQuery": "Lighthouse Reef, Belize"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Citura udara Great Blue Hole",
+   "caption": "Citra satelit Copernicus Sentinel-2 (14 April 2024) yang menunjukkan lubang biru di Lighthouse Reef.",
+   "role": null,
+   "wikiTitle": "The Great Blue Hole in Belize (Copernicus 2024-04-14)",
+   "sourceUrl": "https://www.sandypointresorts.com/blog/exploring-belizes-great-blue-hole-must-visit-natural-wonder/",
+   "imageUrl": "https://www.sandypointresorts.com/wp-content/uploads/2024/05/2024_Resized-Photos_1000x666_8.jpg",
+   "pageTitle": "Explore the Great Blue Hole Belize Sandy Point Resorts",
+   "credit": "www.sandypointresorts.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/citura-udara-great-blue-hole",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/citura-udara-great-blue-hole.jpg",
+   "searchQuery": "The Great Blue Hole in Belize (Copernicus 2024-04-14) great"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": [
+  {
+   "file": "photos/great-blue-hole.jpg",
+   "targetPath": "photos/great-blue-hole.jpg",
+   "sizeBytes": 205709
+  }
+ ]
+}

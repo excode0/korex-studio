@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-sungai-berbelok",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Sungai hampir tak pernah lurus. Belokan demi belokan terbentuk perlahan oleh air itu sendiri selama ribuan tahun....\"",
+   "expectedFile": "footage/mengapa-sungai-berbelok/prolog.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LURUS ITU PENGECUALIAN — Belok adalah bawaan.",
+   "description": "Footage bab: Belok adalah bawaan. (Hukum aliran). Narasi: Sungai hampir tidak pernah mengalir benar-benar lurus dalam jangka panjang di dataran rendah. Gangguan kecil pada aliran awal cukup untuk memulai belokan pertam...",
+   "expectedFile": "footage/mengapa-sungai-berbelok/bab-1.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LUAR MENGIKIS, DALAM MENGENDAP — Dua pekerjaan berlawanan.",
+   "description": "Footage bab: Dua pekerjaan berlawanan. (Asimetri tikungan). Narasi: Di tikungan, air tercepat menekan tebing luar dan mengikisnya sedikit demi sedikit. Air lambat di sisi dalam kehilangan energi dan menjatuhkan lumpur endapannya...",
+   "expectedFile": "footage/mengapa-sungai-berbelok/bab-2.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAPAL KUDA BESAR — Lekukan raksasa.",
+   "description": "Footage bab: Lekukan raksasa. (Ribuan tahun). Narasi: Selama ribuan tahun belokan itu melebar menjadi lekuk tapal kuda yang megah di dataran banjir. Sungai bisa tampak mengalir berlawanan arah untuk sementara sebel...",
+   "expectedFile": "footage/mengapa-sungai-berbelok/bab-3.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PETA BERUBAH SENDIRI — Jalur tak pernah permanen.",
+   "description": "Footage bab: Jalur tak pernah permanen. (Arsip sungai). Narasi: Peta historis menunjukkan jalur sungai yang sama bisa bergeser ratusan meter dalam seabad. Rekayasa manusia berupa tanggul melawan meander dengan biaya perawata...",
+   "expectedFile": "footage/mengapa-sungai-berbelok/bab-4.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sungai menggambar belokannya sendiri.",
+   "description": "Footage penutup jawaban: Erosi luar dan endapan dalam memperdalam setiap tikungan. Meander adalah karya air selama ribuan tahun....",
+   "expectedFile": "footage/mengapa-sungai-berbelok/vonis.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lurus adalah keadaan sementara.",
+   "description": "Footage sesudahnya: Perubahan jalur sungai adalah hukum, bukan pengecualian. Danau tapal kuda adalah bekas belokan yang ditinggalkan....",
+   "expectedFile": "footage/mengapa-sungai-berbelok/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/mengapa-sungai-berbelok/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

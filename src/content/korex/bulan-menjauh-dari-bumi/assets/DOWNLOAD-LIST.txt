@@ -1,0 +1,69 @@
+DOWNLOAD LIST — bulan-menjauh-dari-bumi (channel korex)
+Judul: Bulan Menjauh — 3,8 Sentimeter per Tahun
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Lunar distance, Apollo program, Bulan Menjauh
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bulan tidak diam diam di langit. Ia menjauh dari Bumi sekitar 3,8 sentimeter setiap tahun — kira-kira kecepatan kuku tumbuh. Pasang surut me
+     Isi narasi:  Bulan Menjauh — 3,8 Sentimeter per Tahun
+     Sumber ditemukan sebelumnya (authentic): File:Moon Phase and Libration, 2023 South Up (SVS5049 - distance 2023 s 2160p30).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/4/40/Moon_Phase_and_Libration%2C_2023_South_Up_%28SVS5049_-_distance_2023_s_2160p30%29.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kecil, konstan, tak berhenti.
+     Isi narasi:  Bulan menjauh dari Bumi sekitar 3,8 sentimeter setiap tahun. Itu kira-kira kecepatan tumbuh kuku manusia. Kecil per tahun, raksasa dalam skala miliaran tahun.
+     Sumber ditemukan sebelumnya (authentic): File:Moon Phase and Libration, 2025 (SVS5415 - moon distance 2025 2160p30).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/8/86/Moon_Phase_and_Libration%2C_2025_%28SVS5415_-_moon_distance_2025_2160p30%29.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Hari Bumi memanjang.
+     Isi narasi:  Tonjolan pasang di samudra diseret lebih dulu oleh rotasi Bumi. Gravitasi Bulan menarik balik tonjolan itu, mengerem putaran Bumi. Hari Bumi bertambah kira-kira
+     Sumber ditemukan sebelumnya (authentic): File:Moon Phase and Libration, 2024 (SVS5187 - distance 2024 2160p30).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/3/32/Moon_Phase_and_Libration%2C_2024_%28SVS5187_-_distance_2024_2160p30%29.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Bulan dibayar naik orbit.
+     Isi narasi:  Momentum sudut yang hilang dari rotasi Bumi ditransfer ke orbit Bulan. Bulan menerima dorongan dan naik ke orbit yang lebih tinggi dan lambat. Pasangan Bumi-Bul
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Sentimeter dari Bumi.
+     Isi narasi:  Reflektor cermin misi Apollo dan Lunokhod masih dipakai sampai hari ini. Observatorium menembakkan pulsa laser dan menghitung waktu pulangnya. Jarak Bulan kini 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pasangan yang perlahan berjauhan.
+     Isi narasi:  Pasang surut mengerem Bumi dan mendorong Bulan naik orbit. 3,8 cm per tahun adalah kecepatan kuku menuju langit.
+     Sumber ditemukan sebelumnya (authentic): File:Moon Phase and Libration, 2023 (SVS5048 - distance 2023 2160p30).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/a/a1/Moon_Phase_and_Libration%2C_2023_%28SVS5048_-_distance_2023_2160p30%29.webm
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Diukur terus oleh laser.
+     Isi narasi:  Stasiun laser di beberapa negara terus memantau jarak Bulan setiap minggu. Kita tinggal di planet yang harinya sangat pelan-pelan menjadi lebih panjang.
+     Sumber ditemukan sebelumnya (authentic): File:Moon distance 2020 4K.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/4/44/Moon_distance_2020_4K.webm
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

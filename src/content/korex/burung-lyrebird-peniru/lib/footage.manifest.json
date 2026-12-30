@@ -1,0 +1,79 @@
+{
+ "slug": "burung-lyrebird-peniru",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Suaranya meniru gergaji dan kamera. Lyrebird jantan Australia meniru hampir semua bunyi di hutan....\"",
+   "expectedFile": "footage/burung-lyrebird-peniru/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PANGGUNG TANAH BERSIH — Panggung pribadi.",
+   "description": "Footage bab: Panggung pribadi. (Pertunjukan kawin). Narasi: Lyrebird jantan membersihkan sebidang tanah hutan hingga tampak seperti panggung kecil. Di atasnya ia membentangkan ekor panjangnya yang megah sambil bernyanyi....",
+   "expectedFile": "footage/burung-lyrebird-peniru/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENIRU SEGALA BUNYI — Hutan sampai mesin.",
+   "description": "Footage bab: Hutan sampai mesin. (Repertoar raksasa). Narasi: Repertoar lyrebird mencakup nyanyian puluhan spesies burung lain dengan akurat menakjubkan. Ia juga meniru gergaji mesin, rantai, klakson, dan suara peralatan m...",
+   "expectedFile": "footage/burung-lyrebird-peniru/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · OTAK BELAJAR SEUMUR HIDUP — Latihan tanpa henti.",
+   "description": "Footage bab: Latihan tanpa henti. (Sirings raksasa). Narasi: Lyrebird memiliki sirings (organ suara burung) besar dengan kendali otot halus. Ia terus mempelajari bunyi baru sepanjang hidupnya, bukan hanya saat muda. Belaj...",
+   "expectedFile": "footage/burung-lyrebird-peniru/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UNTUK APA SEMUA ITU — Memukau betina.",
+   "description": "Footage bab: Memukau betina. (Seleksi seksual). Narasi: Semakin kompleks dan panjang tiruannya, semakin besar peluang jantan dipilih betina. Pertunjukan itu adalah iklan genetika: otak, paruh, dan stamina sekaligus. ...",
+   "expectedFile": "footage/burung-lyrebird-peniru/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Konser untuk satu penonton.",
+   "description": "Footage penutup jawaban: Tiruan rumit itu adalah bahasa cinta lyrebird. Betina menilai dari kerumitan suaranya....",
+   "expectedFile": "footage/burung-lyrebird-peniru/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hutan yang meniru dirinya sendiri.",
+   "description": "Footage sesudahnya: Di hutan Australia, bunyi bisa datang dari paruh yang sama berkali-kali. Lyrebird adalah perpustakaan suara yang berjalan....",
+   "expectedFile": "footage/burung-lyrebird-peniru/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-lyrebird-peniru/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "venus-perangkap-lalat",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Menjepret dalam sepersepuluh detik. Venus flytrap menjepret daun perangkapnya setelah serangga menyentuh rambut pemicuny...\"",
+   "expectedFile": "footage/venus-perangkap-lalat/prolog.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DAUN MENJADI PERANGKAP — Rambut pemicu di dalam.",
+   "description": "Footage bab: Rambut pemicu di dalam. (Dua belah bergigi buku). Narasi: Setiap daun Venus flytrap termodifikasi menjadi perangkap dua belah yang terbuka seperti buku dengan gigi-gigi tepi yang saling mengunci. Di permukaan dalam tia...",
+   "expectedFile": "footage/venus-perangkap-lalat/bab-1.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DUA SENTUHAN MEMICU JEPRET — Sepersepuluh detik menutup.",
+   "description": "Footage bab: Sepersepuluh detik menutup. (Serangga berjalan masuk). Narasi: Serangga yang berjalan melintasi permukaan dalam perangkap menyentuh rambut-rambut pemicunya secara tidak sengaja berulang kali. Dua sentuhan rambut pemicu dala...",
+   "expectedFile": "footage/venus-perangkap-lalat/bab-2.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENCERNA HIDUP-HIDUP DI DALAM — Nitrogen dari mangsa tanah miskin.",
+   "description": "Footage bab: Nitrogen dari mangsa tanah miskin. (Enzim pencernaan perangkap). Narasi: Setelah terjepret tertutup rapat, perangkap Venus flytrap mengeluarkan enzim pencernaan yang melarutkan tubuh serangga mangsanya di dalamnya. Nitrogen dan nutri...",
+   "expectedFile": "footage/venus-perangkap-lalat/bab-3.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TANAH MISKIN KARNIVORA LAHIR — Tumbuhan jadi pemburu.",
+   "description": "Footage bab: Tumbuhan jadi pemburu. (Rawa Carolina miskin). Narasi: Venus flytrap liar hanya tumbuh alami di tanah rawa Carolina Utara yang sangat miskin nutrisi dan asam luar biasa sepanjang tahun. Tanah miskin itulah tekanan s...",
+   "expectedFile": "footage/venus-perangkap-lalat/bab-4.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Daun yang menjepret dalam sepersepuluh detik.",
+   "description": "Footage penutup jawaban: Venus flytrap menjepret daun perangkapnya menutup setelah serangga menyentuh rambut pemicunya dua kali dalam waktu singkat. Perangkap itu me...",
+   "expectedFile": "footage/venus-perangkap-lalat/vonis.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Buku bergigi yang membaca sentuhan serangga.",
+   "description": "Footage sesudahnya: Setiap daun Venus flytrap adalah buku perangkap hidup dengan enam rambut pemicu menunggu langkah serangga mangsanya yang lewat. Tanah miskin...",
+   "expectedFile": "footage/venus-perangkap-lalat/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/venus-perangkap-lalat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

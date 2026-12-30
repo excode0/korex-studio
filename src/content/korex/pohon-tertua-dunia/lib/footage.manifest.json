@@ -1,0 +1,79 @@
+{
+ "slug": "pohon-tertua-dunia",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bayangkan sesuatu yang sudah hidup sebelum piramida pertama Mesir berdiri. Bukan bangunan, bukan batu. Sebatang pohon. N...\"",
+   "expectedFile": "footage/pohon-tertua-dunia/prolog.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEBELUM PIRAMIDA — Mulai tumbuh sekitar 2831 sebelum Masehi.",
+   "description": "Footage bab: Mulai tumbuh sekitar 2831 sebelum Masehi. (White Mountains, California). Narasi: Methuselah adalah pinus bristlecone, spesies Pinus longaeva, yang tumbuh di pegunungan White Mountains, California. Ia mulai tumbuh sekitar 2831 sebelum Masehi....",
+   "expectedFile": "footage/pohon-tertua-dunia/bab-1.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEMBACA CINCIN — Dihitung tanpa ditebang.",
+   "description": "Footage bab: Dihitung tanpa ditebang. (Satu Cincin = Satu Tahun). Narasi: Umur pohon bisa dibaca dari cincin tahunan di batangnya. Satu cincin, satu tahun. Tapi bagaimana menghitung pohon tua tanpa merusaknya? Ilmuwan cukup mengambil ...",
+   "expectedFile": "footage/pohon-tertua-dunia/bab-2.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HIDUP DI BATAS — Makin keras tempatnya, makin awet kayunya.",
+   "description": "Footage bab: Makin keras tempatnya, makin awet kayunya. (Tanah Miskin, Angin Kencang). Narasi: Methuselah tidak tumbuh di tempat yang nyaman. Ia hidup di ketinggian, di tanah miskin, dan diterpa angin kencang. Kondisi sekeras itu membuat pertumbuhannya sa...",
+   "expectedFile": "footage/pohon-tertua-dunia/bab-3.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LOKASI RAHASIA — Dijaga karena satu pelajaran.",
+   "description": "Footage bab: Dijaga karena satu pelajaran. (Prometheus, 1964). Narasi: Lokasi persis Methuselah dirahasiakan oleh Dinas Kehutanan Amerika Serikat. Tujuannya satu: mencegah vandalisme. Alasannya bukan tanpa sejarah. Pada 1964, pohon...",
+   "expectedFile": "footage/pohon-tertua-dunia/bab-4.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tertua, bukan terbesar.",
+   "description": "Footage penutup jawaban: Methuselah bukan pohon terbesar, bukan yang tertinggi. Tapi ia organisme hidup non-klonal tertua yang terverifikasi. Bukan karena dilindungi...",
+   "expectedFile": "footage/pohon-tertua-dunia/vonis.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Arsip iklim ribuan tahun.",
+   "description": "Footage sesudahnya: Setiap cincin di batangnya menyimpan catatan iklim dari tahun itu. Panas, dingin, kering, basah. Selama lokasinya dijaga, ia terus menambah ...",
+   "expectedFile": "footage/pohon-tertua-dunia/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/pohon-tertua-dunia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

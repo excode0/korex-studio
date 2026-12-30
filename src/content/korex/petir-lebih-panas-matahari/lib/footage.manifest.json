@@ -1,0 +1,79 @@
+{
+ "slug": "petir-lebih-panas-matahari",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"30.000 Kelvin. Suhu inti sambaran petir mencapai lima kali permukaan Matahari — dalam sepersejuta detik, udara di jalurn...\"",
+   "expectedFile": "footage/petir-lebih-panas-matahari/prolog.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LIMA KALI LEBIH PANAS — Permukaan Matahari kalah.",
+   "description": "Footage bab: Permukaan Matahari kalah. (30.000 vs 5.500 K). Narasi: Suhu kanal petir mencapai sekitar 30.000 Kelvin pada puncaknya. Permukaan Matahari yang kita lihat hanya sekitar 5.500 Kelvin. Sambaran sesaat di atmosfer kita ...",
+   "expectedFile": "footage/petir-lebih-panas-matahari/bab-1.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UDARA JADI PLASMA — Gelombang kejut lahir.",
+   "description": "Footage bab: Gelombang kejut lahir. (Ionisasi sesaat). Narasi: Panas ekstrem itu mengionisasi udara di sepanjang jalur sambaran seketika. Udara yang mengembang mendadak menciptakan gelombang kejut bunyi. Guntur adalah bunyi...",
+   "expectedFile": "footage/petir-lebih-panas-matahari/bab-2.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEPERSERATUS DETIK — Ekstrem yang singkat.",
+   "description": "Footage bab: Ekstrem yang singkat. (Durasi sambaran). Narasi: Suhu setinggi itu hanya bertahan sepersekian milidetik selama arus mengalir. Setelah sambaran lewat, kanal mendingin kembali dalam sekejap. Ekstremnya energi pe...",
+   "expectedFile": "footage/petir-lebih-panas-matahari/bab-3.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LEBIH BESAR DARI BAHAYA — Listrik langit ke tanah.",
+   "description": "Footage bab: Listrik langit ke tanah. (Arus raksasa). Narasi: Sambaran mengalirkan muatan listrik raksasa antara petir awan dan permukaan bumi. Kekuatannya cukup untuk melelehkan pasir menjadi tabung kaca fulgurit di tanah...",
+   "expectedFile": "footage/petir-lebih-panas-matahari/bab-4.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 30.000 Kelvin dalam sepersekian detik.",
+   "description": "Footage penutup jawaban: Kanal petir mengalahkan suhu permukaan Matahari sekitar lima kali lipat. Panas ekstremnya hanya hidup sepersekian milidetik — cukup untuk gu...",
+   "expectedFile": "footage/petir-lebih-panas-matahari/vonis.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kamera kilat membacanya.",
+   "description": "Footage sesudahnya: Instrumentasi modern mengukur suhu dan spektrum sambaran dengan presisi waktu nanodetik. Setiap sambaran adalah laboratorium plasma alami ya...",
+   "expectedFile": "footage/petir-lebih-panas-matahari/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/petir-lebih-panas-matahari/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

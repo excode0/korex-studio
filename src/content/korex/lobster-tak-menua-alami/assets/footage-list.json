@@ -1,0 +1,226 @@
+{
+ "slug": "lobster-tak-menua-alami",
+ "channel": "korex",
+ "title": "Lobster — Penuaan yang Nyaris Tak Terlihat",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Tak pernah benar-benar tua. Lobster diduga menua nyaris tak terlihat berkat enzim telomerase yang aktif seumur hidupnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TUMBUH TERUS SEUMUR HIDUP — Makin tua makin besar.",
+   "dateLabel": "Tanpa batas jelas",
+   "brief": "Lobster tidak memiliki ukuran dewasa final melainkan terus tumbuh setiap kali berganti kulit sepanjang hidupnya yang panjang. Individu-individu tertua yang terukur beratnya dapat mencapai belasan kilogram jauh melampaui lobster pasar biasa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TELOMERASE TAK PERNAH PADAM — Sel terus membelah-sehat.",
+   "dateLabel": "Enzim perbaikan kromosom",
+   "brief": "Telomerase enzim pemanjang ujung kromosom yang padam pada manusia dewasa tampaknya tetap aktif pada lobster sepanjang umur hidupnya. Aktivitas telomerase seumur hidup itulah yang memungkinkan sel-sel lobster terus membelah tanpa kelelahan r",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MOLT EKSKALATOR KEMATIAN — Risiko terbesar hidupnya.",
+   "dateLabel": "Ganti kulit raksasa",
+   "brief": "Lobster harus melepaskan cangkang kerasnya secara berkala dan tumbuh cangkang baru yang lebih besar setiap kali molting. Pada ukuran raksasa tua, molt itu sendiri adalah momen paling mematikan karena tubuh lunak lobster sangat rentan sesuda",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SERATUS TAHUN TANPA TUA JELAS — Hipotesis para ilmuwan.",
+   "dateLabel": "Negligible senescence",
+   "brief": "Lobster dapat hidup lebih dari seratus tahun di dasar laut dingin dan tetap subur bereproduksi sepanjang umurnya yang panjang itu. Tidak teramatinya penurunan kesuburan dan kesehatan jelas seiring usia itulah yang disebut negligible senesce",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tak menua jelas, hanya berganti kulit.",
+   "dateLabel": "Biologi penuaan",
+   "brief": "Lobster diduga mengalami negligible senescence berkat telomerase yang tetap aktif seumur hidupnya sehingga terus tumbuh dan subur. Molt berkala tetap menjadi risiko kematian terbesar lobster raksasa tua di dasar laut dinginnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa laut yang menolak tua.",
+   "dateLabel": "Atlantik dalam",
+   "brief": "Di dasar Atlantik dingin lobster raksasa terus tumbuh melintasi abad tanpa tanda penuaan yang jelas itu. Enzim telomerase yang tak pernah padam adalah rahasia umur panjangnya yang luar biasa.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Telomerase lobster aktif",
+   "caption": "Enzim pemanjang kromosom yang tetap aktif pada lobster dewasa menopang pembelahan sel tanpa kelelahan replikatif normalnya.",
+   "role": "TELOMERASE AKTIF",
+   "wikiTitle": "Telomerase",
+   "sourceUrl": "https://www.britannica.com/science/telomerase",
+   "imageUrl": "https://cdn.britannica.com/61/259561-050-1744E3F1/structure-of-telomerase.jpg",
+   "pageTitle": "Telomerase Description, Function, & Facts Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/telomerase-lobster-aktif",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/telomerase-lobster-aktif.jpg",
+   "searchQuery": "Telomerase lobster"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lobster seratus tahun",
+   "caption": "Lobster raksasa tua yang terus tumbuh dan bereproduksi sepanjang hidup lebih dari seabadnya di dasar laut dalam.",
+   "role": "UMUR PANJANG",
+   "wikiTitle": "Lobster",
+   "sourceUrl": "https://www.pinterest.com/pin/lobster-reference--679621400065406187/",
+   "imageUrl": "https://i.pinimg.com/736x/b1/9b/a0/b19ba055b10d6ae9ce1411acc36b8bf3.jpg",
+   "pageTitle": "Lobster reference Crabs reference photo, Sea life reference photos, Ocean creatures art",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lobster-seratus-tahun.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/KreeftbijDenOsse.jpg?width=1400",
+   "existingFile": "photos/lobster-seratus-tahun.jpg",
+   "sizeBytes": 1061598,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lobster-seratus-tahun.jpg",
+   "searchQuery": "Lobster"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Dasar laut Atlantik dingin",
+   "caption": "Perairan dalam dingin tempat lobster raksasa tua terus tumbuh seumur hidupnya tanpa penuaan yang jelas.",
+   "role": null,
+   "wikiTitle": "Atlantic seabed",
+   "sourceUrl": "https://ru.pinterest.com/pin/lobster-on-the-seabed--327636941658771667/",
+   "imageUrl": "https://i.pinimg.com/originals/a8/fa/68/a8fa68a4e2822de2ec29a9c4f4bbf75e.jpg",
+   "pageTitle": "Lobster on the Seabed Lobster in the sea, Lobster walking, Lobster front view",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dasar-laut-atlantik-dingin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dasar-laut-atlantik-dingin.jpg",
+   "searchQuery": "Atlantic seabed lobster"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penelitian telomerase lobster",
+   "caption": "Studi penuaan komparatif yang menguji aktivitas telomerase dan pertumbuhan tanpa batas jelas pada lobster dewasa.",
+   "role": null,
+   "wikiTitle": "Lobster aging research",
+   "sourceUrl": "https://www.pinterest.com/pin/lobsters-aging-gracefully-research-reveals-surprising-facts--65231894595551798/",
+   "imageUrl": "https://i.pinimg.com/736x/39/fc/19/39fc195c3ea9475183d7f91936595ac3.jpg",
+   "pageTitle": "Lobsters Aging Gracefully: Research Reveals Surprising Facts Lobster walking, Lobster front view, Lobster side profile",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penelitian-telomerase-lobster",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penelitian-telomerase-lobster.jpg",
+   "searchQuery": "Lobster aging research lobster"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

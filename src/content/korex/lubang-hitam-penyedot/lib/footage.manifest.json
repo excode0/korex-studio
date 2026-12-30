@@ -1,0 +1,79 @@
+{
+ "slug": "lubang-hitam-penyedot",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Film menggambarkan lubang hitam menelan segalanya. Kenyataannya? Pada jarak yang sama, gravitasinya persis sama dengan b...\"",
+   "expectedFile": "footage/lubang-hitam-penyedot/prolog.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PENYEDOT ITU FILM — Kenyataannya lebih tenang.",
+   "description": "Footage bab: Kenyataannya lebih tenang. (Ikon budaya pop). Narasi: Film sering menggambarkan lubang hitam mengisap segalanya dari jauh. Di alam nyata, tarikannya tunduk pada hukum yang sama seperti bintang lain. Tidak ada mode ...",
+   "expectedFile": "footage/lubang-hitam-penyedot/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GANTI MATAHARI, ORBIT TETAP — Bumi tak sadar bedanya.",
+   "description": "Footage bab: Bumi tak sadar bedanya. (Massa sama, jarak sama). Narasi: Jika Matahari diganti lubang hitam bermassa Matahari, Bumi tetap mengorbit normal. Gravitasi pada jarak orbit Bumi akan identik. Yang hilang adalah cahaya dan p...",
+   "expectedFile": "footage/lubang-hitam-penyedot/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BAHAYA HANYA DEKAT — Batas tak kembali.",
+   "description": "Footage bab: Batas tak kembali. (Horizon peristiwa). Narasi: Bahaya lubang hitam terkonsentrasi pada jarak sangat dekat dengan pusatnya. Di dalam horizon peristiwa, tidak ada lintasan keluar bahkan bagi cahaya. Di luar ra...",
+   "expectedFile": "footage/lubang-hitam-penyedot/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GALAKSI TIDAK DISEDOT — Semua patuh hukum yang sama.",
+   "description": "Footage bab: Semua patuh hukum yang sama. (Orbit tetap). Narasi: Bintang di galaksi mengorbit lubang hitam pusat seperti planet mengorbit Matahari. Mereka tidak tersedot masuk massal; orbitnya stabil selama miliaran tahun. Lu...",
+   "expectedFile": "footage/lubang-hitam-penyedot/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gravitasi tidak pilih bulu.",
+   "description": "Footage penutup jawaban: Lubang hitam menarik persis seperti massa apa pun pada jarak yang sama. Penyedot kosmik adalah fiksi — hukum kuadrat terbalik adalah kenyata...",
+   "expectedFile": "footage/lubang-hitam-penyedot/vonis.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipoto pertama kali 2019.",
+   "description": "Footage sesudahnya: Foto bayangan lubang hitam M87 pada 2019 memperlihatkan horizon peristiwa nyata, bukan lubang sedot film. Objek paling ekstrem itu justru pa...",
+   "expectedFile": "footage/lubang-hitam-penyedot/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lubang-hitam-penyedot/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

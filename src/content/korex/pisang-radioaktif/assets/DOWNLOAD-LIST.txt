@@ -1,0 +1,59 @@
+DOWNLOAD LIST — pisang-radioaktif (channel korex)
+Judul: Pisang Radioaktif — Kalium-40 di Buahmu
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Banana equivalent dose, Pisang Radioaktif
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pisang terdeteksi sedikit radioaktif oleh pemindai keamanan. Itu bukan kontaminasi — pisang mengandung kalium alami, dan sebagian kecil kali
+     Isi narasi:  Pisang Radioaktif — Kalium-40 di Buahmu
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Alarm radiasi dari buah.
+     Isi narasi:  Muatan pisang dalam jumlah sangat besar pernah memicu sensor radiasi di pelabuhan dan perbatasan. Petugas mendapati sumbernya bukan bahan berbahaya, melainkan k
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Radioaktivitas memang alami.
+     Isi narasi:  Semua makhluk hidup mengandung kalium, dan sebagian kecilnya selalu kalium-40. Tubuhmu sendiri memancarkan radiasi kalium setiap detik. Pisang hanya menonjol ka
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Sangat jauh di bawah latar.
+     Isi narasi:  Satu pisang memberi dosis orde sekitar sepersepuluh mikrosievert. Paparan latar alami yang diterima manusia dalam setahun berukuran milisievert — puluhan ribu k
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Komunikasi, bukan regulasi.
+     Isi narasi:  Untuk menjelaskan dosis kecil, fisikawan memakai pisang sebagai pembanding yang akrab. Satu BED (banana equivalent dose) = dosis dari satu pisang. Satuan inform
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Radioaktif, tapi tidak berbahaya.
+     Isi narasi:  Kalium-40 membuat pisang terdeteksi pemindai, tetapi dosisnya sepermille latar alami. Pisang adalah pengingat: radiasi ada di meja makan, dan dosislah yang mene
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Satuan tetap dipakai edukator.
+     Isi narasi:  Banana equivalent dose masih dipakai dalam pendidikan dan komunikasi sains. Buah kuning itu mengajarkan dosimetri dengan cara paling sederhana.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

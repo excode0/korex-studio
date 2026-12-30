@@ -1,0 +1,272 @@
+{
+ "slug": "bunyi-tidak-di-vakum",
+ "channel": "korex",
+ "title": "Di Luar Angkasa Tidak Ada Bunyi Ledakan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ledakan luar angkasa di film selalu bersuara keras. Di ruang hampa, ledakan sebesar apa pun sunyi total. Bunyi bukan benda yang merambat sendiri — ia getaran yang membutuhkan medium. Tanpa udara antarbintang yang rapat, tidak ada yang memba",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Sound",
+    "title": "File:Water flow sound.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Water_flow_sound.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BUNYI ADALAH GETARAN — Tidak bisa merambat sendiri.",
+   "dateLabel": "Butuh perantara",
+   "brief": "Bunyi adalah getaran molekul yang saling mendorong berurutan. Tanpa molekul sebagai perantara, tidak ada yang didorong. Getaran tanpa medium berhenti di sumbernya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Sound",
+    "title": "File:Wikimedia Sound Logo meeting 1 part 2.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Wikimedia_Sound_Logo_meeting_1_part_2.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LONCENG DALAM BEL — Makin hampa makin sunyi.",
+   "dateLabel": "Eksperimen sekolah klasik",
+   "brief": "Lonceng berdering di dalam bel yang udaranya dipompa keluar. Bunyinya melemah sampai praktis tak terdengar, meski palu tetap memukul. Itulah vakum antarbintang dalam skala meja.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Sound",
+    "title": "File:Farting sound effects.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Farting_sound_effects.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LEDAKAN FILM ITU FIKSI — Demi drama telinga.",
+   "dateLabel": "Suara ditambahkan editor",
+   "brief": "Suara ledakan antariksa dalam film adalah efek pasca-produksi. Di kenyataan, kru di kapal yang sama hanya mendengar lewat struktur logam dan udara kabin. Sunyinya ruang adalah salah satu fakta yang paling sering dikhianati film.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENEMPEL MASIH BISA — Jalur alternatifnya ada.",
+   "dateLabel": "Kontak padat",
+   "brief": "Astronot dapat mendengar getaran melalui badan pesawat yang mereka sentuh. Padatan adalah medium bunyi yang justru sangat baik. Sunyi antariksa adalah soal jarak dan medium, bukan kegelapan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ledakan tanpa suara adalah kebenaran.",
+   "dateLabel": "Fisika Gelombang",
+   "brief": "Tanpa medium, getaran tidak kemana-mana. Film memilih drama; fisika memilih sunyi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Outer space",
+    "title": "archive.org:outer-space-visitor-1959 — Outer Space Visitor (1959)",
+    "sourceUrl": "https://archive.org/download/outer-space-visitor-1959/Outer%20Space%20Visitor%20%281959%29.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai di misi nyata.",
+   "dateLabel": "Antariksa",
+   "brief": "Komunikasi antariksa memakai gelombang radio, bukan bunyi. Film senyap luar angkasa belakangan mulai lebih jujur soal ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Outer space",
+    "title": "archive.org:gbtv_19994533_1200K — The BlazeTV Highlights: Junk Filling Up Outer Space?",
+    "sourceUrl": "https://archive.org/download/gbtv_19994533_1200K/gbtv_19994533_1200K.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bunyi butuh medium",
+   "caption": "Gelombang mekanik yang hanya merambat melalui materi: gas, cair, atau padat.",
+   "role": "TANPA MEDIUM = SUNYI",
+   "wikiTitle": "Sound",
+   "sourceUrl": "https://reolink.com/blog/doorbell-chime-sound/",
+   "imageUrl": "https://home-cdn.reolink.us/wp-content/uploads/2024/12/doorbell-chime-sound.jpg",
+   "pageTitle": "Doorbell Chime Sound Top 8 Sound Effects 2026",
+   "credit": "reolink.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bunyi-butuh-medium.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Thoth08BigasDrumEvansChalmette.jpg?width=1400",
+   "existingFile": "photos/bunyi-butuh-medium.jpg",
+   "sizeBytes": 817687,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bunyi-butuh-medium.jpg",
+   "searchQuery": "Sound"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Vakum antarbintang",
+   "caption": "Ruang hampir hampa di antara bintang yang tidak membawa gelombang bunyi.",
+   "role": "TERLALU RENGGANG",
+   "wikiTitle": "Outer space",
+   "sourceUrl": "https://www.youtube.com/watch?v=OOizZC-W4uc",
+   "imageUrl": "https://i.ytimg.com/vi/OOizZC-W4uc/maxresdefault.jpg",
+   "pageTitle": "SOUNDS FROM OUTER SPACE (30+ FREE SOUND EFFECTS-NO COPYRIGHT) - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vakum-antarbintang.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Webb's_First_Deep_Field.jpg?width=1400",
+   "existingFile": "photos/vakum-antarbintang.jpg",
+   "sizeBytes": 492787,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vakum-antarbintang.jpg",
+   "searchQuery": "Outer space sound"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang antarbintang",
+   "caption": "Kekosongan nyaris total tempat ledakan film seharusnya sunyi.",
+   "role": null,
+   "wikiTitle": "Outer space",
+   "sourceUrl": "https://www.youtube.com/watch?v=vXbrOmBflyw",
+   "imageUrl": "https://i.ytimg.com/vi/vXbrOmBflyw/maxresdefault.jpg",
+   "pageTitle": "Top 10 SCARY Sounds From Outer Space - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-antarbintang.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Webb's_First_Deep_Field.jpg?width=1400",
+   "existingFile": "photos/ruang-antarbintang.jpg",
+   "sizeBytes": 492787,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-antarbintang.jpg",
+   "searchQuery": "Outer space sound"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Eksperimen bel vakum",
+   "caption": "Demonstrasi klasik lonceng yang berbunyi makin pelan saat udaranya dipompa keluar.",
+   "role": null,
+   "wikiTitle": "Sound",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sound",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Thoth08BigasDrumEvansChalmette.jpg",
+   "pageTitle": "File:Thoth08BigasDrumEvansChalmette.jpg",
+   "credit": "Infrogmation of New Orleans",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/eksperimen-bel-vakum.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Thoth08BigasDrumEvansChalmette.jpg?width=1400",
+   "existingFile": "photos/eksperimen-bel-vakum.jpg",
+   "sizeBytes": 817687
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

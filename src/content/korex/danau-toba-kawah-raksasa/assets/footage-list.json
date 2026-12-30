@@ -1,0 +1,265 @@
+{
+ "slug": "danau-toba-kawah-raksasa",
+ "channel": "korex",
+ "title": "Danau Toba — Kawah Raksasa Seluas Pulau",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Danau ini terlalu besar untuk disebut danau biasa. Permukaannya membentang sekitar 100 kilometer panjangnya — seukuran negara kecil. Dan pulau di tengahnya, Samosir, punya danau sendiri di atasnya. Danau di dalam pulau di dalam danau.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Lake Toba",
+    "title": "archive.org:youtube-QFD3Cu6E7Sk — AirAsia | Lake Toba - It's more than just a lake",
+    "sourceUrl": "https://archive.org/download/youtube-QFD3Cu6E7Sk/QFD3Cu6E7Sk.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DANAU DI ATAS DANAU — Pulau di tengah danau, danau di atas pulau.",
+   "dateLabel": "Samosir, Sumatra Utara",
+   "brief": "Di tengah Danau Toba ada Pulau Samosir, salah satu pulau vulkanik besar di dalam danau. Di atas Samosir sendiri ada danau-danau kecil, termasuk Danau Sidihoni. Jadi kalau dipeta, ini danau di dalam pulau di dalam danau — tiga lapis sekaligu",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Lake Toba",
+    "title": "archive.org:filmcollectief-1443-indonesia-toba-lake-1987 — Filmcollectief-1443 Indonesia, Sumatra around the Toba-lake",
+    "sourceUrl": "https://archive.org/download/filmcollectief-1443-indonesia-toba-lake-1987/1443-indonesia-toba-lake-1987_512kb.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LETUSAN SUPER — Ledakan yang mengguncang iklim.",
+   "dateLabel": "±74.000 tahun lalu",
+   "brief": "Sekitar 74.000 tahun lalu, gunung purba di lokasi ini meletus luar biasa besar. Lapisan abunya, Youngest Toba Tuff, tersebar luas sampai ke India dan Laut Arab. Letusan sebesar ini melepaskan begitu banyak sulfur sampai iklim Bumi mendingin",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Danau Toba",
+    "title": "archive.org:hero-section-jetski-danau-toba-samosir_202506 — Hero Section Jetski Danau Toba Samosir",
+    "sourceUrl": "https://archive.org/download/hero-section-jetski-danau-toba-samosir_202506/Hero%20Section%20Jetski%20Danau%20Toba%20Samosir.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KALDERA JADI DANAU — Cekungan raksasa terisi air.",
+   "dateLabel": "Ribuan tahun berikutnya",
+   "brief": "Setelah letusan, atap dapur magma runtuh membentuk kaldera luas sekitar seratus kilometer. Air hujan dan sungai perlahan mengisinya selama ribuan tahun. Lama-lama terbentuk danau vulkanik terluas di permukaan Bumi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ANTARA DANAU DAN GUNUNG — Masih ada aktivitas geologi.",
+   "dateLabel": "Hari ini",
+   "brief": "Toba bukan danau mati: di sekitarnya masih ada mata air panas dan aktivitas tektonik. Kedalaman airnya mencapai ratusan meter, dan dasarnya masih jauh di bawah permukaan. Kaldera sebesar ini selalu mengingatkan kita: danau terluas itu lahir",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bukan sekadar danau yang besar.",
+   "dateLabel": "Sumatra Utara",
+   "brief": "Toba adalah kaldera letusan super yang terisi air — bekas gunung purba yang kini menampung danau terluas di dunia. Dan di tengahnya, Samosir menambahkan satu lapis keunikan lagi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Danau Toba",
+    "title": "archive.org:hero-section-jetski-danau-toba-samosir-1 — Hero Section Jetski Danau Toba Samosir ( 1)",
+    "sourceUrl": "https://archive.org/download/hero-section-jetski-danau-toba-samosir-1/Hero%20Section%20Jetski%20Danau%20Toba%20Samosir%20%281%29.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dijaga sebagai taman bumi dan destinasi.",
+   "dateLabel": "Geopark Toba",
+   "brief": "Kawasan Toba kini menjadi bagian Geopark dan tujuan wisata, dengan masyarakat Batak yang tinggal di tepinya. Di permukaan yang tenang itu, geolog tetap membaca sejarah letusan raksasa.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Lake Toba",
+    "title": "File:Sunset in Lake Toba.webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sunset_in_Lake_Toba.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Letusan Super Toba",
+   "caption": "Letusan raksasa sekitar 74.000 tahun lalu yang membentuk kaldera Danau Toba.",
+   "role": "LETUSAN SUPER · ±74 RIBU TAHUN LALU",
+   "wikiTitle": "Youngest Toba Tuff",
+   "sourceUrl": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2014.00016/full",
+   "imageUrl": "https://www.frontiersin.org/files/Articles/97734/xml-images/feart-02-00016-g0001.webp",
+   "pageTitle": "Frontiers The magnitude and impact of the Youngest Toba Tuff super-eruption",
+   "credit": "www.frontiersin.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/letusan-super-toba",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/letusan-super-toba.webp",
+   "searchQuery": "Youngest Toba Tuff toba"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pulau Samosir",
+   "caption": "Pulau besar di tengah Danau Toba, dengan danau kawah kecil di atas permukaannya.",
+   "role": "PULAU DI TENGAH DANAU",
+   "wikiTitle": "Samosir Island",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Samosir_Island",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/pulau-samosir.jpg",
+   "folder": "photos",
+   "status": "available",
+   "existingFile": "photos/pulau-samosir.jpg",
+   "sizeBytes": 147944
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Danau Toba, Sumatra Utara",
+   "caption": "Danau kaldera vulkanik terluas di dunia dengan Pulau Samosir di tengahnya.",
+   "role": null,
+   "wikiTitle": "Lake Toba",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Toba",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Lake_Toba_and_the_surrounding_hills.jpg",
+   "pageTitle": "File:Lake Toba and the surrounding hills.jpg",
+   "credit": "Bisajunisa",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/danau-toba-sumatra-utara.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Toba_and_the_surrounding_hills.jpg?width=1400",
+   "existingFile": "photos/danau-toba-sumatra-utara.jpg",
+   "sizeBytes": 786449
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kaldera Toba",
+   "caption": "Cekungan raksasa bekas letusan super, kini terisi air danau sedalam ratusan meter.",
+   "role": null,
+   "wikiTitle": "Lake Toba",
+   "sourceUrl": "https://dolanesia.travel/destinations/lake-toba",
+   "imageUrl": "https://cms.dolanesia.travel/files/2020/09/Lake-Toba-view-from-TelePhoto-by-Martin-Lukas.jpeg",
+   "pageTitle": "Lake Toba - North Sumatra",
+   "credit": "dolanesia.travel",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kaldera-toba.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Toba_and_the_surrounding_hills.jpg?width=1400",
+   "existingFile": "photos/kaldera-toba.jpg",
+   "sizeBytes": 786449,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kaldera-toba.jpg",
+   "searchQuery": "Lake Toba toba"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

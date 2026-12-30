@@ -1,0 +1,217 @@
+{
+ "slug": "voynich-manuskrip-kode",
+ "channel": "korex",
+ "title": "Manuskrip Voynich — Buku yang Tak Bisa Dibaca Siapa pun",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Buku abad ke-15 ini belum bisa dibaca siapa pun. Manuskrip Voynich dipenuhi tulisan tak dikenal dan gambar tumbuhan yang tidak ada di Bumi. Kode para kriptografer terbaik dunia, termasuk NSA, gagal memecahkannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BUKU DARI ABAD KE-15 — Tua, tapi tak terbaca.",
+   "dateLabel": "Penanggalan karbon",
+   "brief": "Perkamen manuskrip ini ditanggalkan karbon ke awal 1400-an. Isinya sekitar 240 halaman tulisan dan gambar. Enam abad berlalu dan bahasanya tetap diam.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TUMBUHAN YANG TAK ADA — Botani dari planet lain?",
+   "dateLabel": "Ilustrasi aneh",
+   "brief": "Many ilustrasinya menggambarkan tumbuhan yang tidak cocok dengan flora Bumi mana pun. Ada pula diagram astronomi dan wanita telanjang dalam tabung. Gambarnya memperdalam misteri, bukan memecahkannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · NSA PUN GAGAL — Kode yang menolak.",
+   "dateLabel": "Kriptografer terbaik",
+   "brief": "Pemecah kode militer berbagai negara, termasuk tim NSA, pernah mencoba dan menyerah. Klaim pemecahan baru muncul berkala, namun belum diterima luas. Struktur statistik tulisannya berperilaku seperti bahasa — tapi pesan apa, belum ada yang t",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TERBUKA UNTUK SEMUA — Dunia boleh mengintip.",
+   "dateLabel": "Beinecke Yale",
+   "brief": "Kini manuskripnya disimpan Perpustakaan Beinecke dan dapat dilihat publik daring. Setiap orang bisa mengunduh halamannya dan ikut menebak. Buku paling teka-teki itu menjadi milik bersama rasa penasaran.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Buku yang menolak dibaca.",
+   "dateLabel": "Kode Belum Terpecahkan",
+   "brief": "240 halaman, enam abad, dan satu bahasa yang belum dipecahkan siapa pun. Voynich adalah pengingat bahwa pengetahuan bisa hilang meski fisiknya selamat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dibuka untuk publik.",
+   "dateLabel": "Yale",
+   "brief": "Beinecke mempublikasikan pindaian resolusi tinggi manuskrip ini untuk siapa saja. Misteri terbesarnya kini bisa diunduh siapa pun dari rumah.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Manuskrip Voynich",
+   "caption": "Buku abad ke-15 berisi aksara tak terpecahkan dan ilustrasi aneh.",
+   "role": "±240 HALAMAN",
+   "wikiTitle": "Voynich manuscript",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Voynich_manuscript",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/manuskrip-voynich",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Perpustakaan Beinecke Yale",
+   "caption": "Pemilik dan penjaga manuskrip Voynich saat ini.",
+   "role": "YALE",
+   "wikiTitle": "Beinecke Rare Book and Manuscript Library",
+   "sourceUrl": "https://www.the1960sproject.com/arts/gordon-bunshaft-the-beinecke-rare-book-and-manuscript-library/",
+   "imageUrl": "https://www.the1960sproject.com/wp-content/uploads/2020/07/beinecke-library-145.jpg",
+   "pageTitle": "Gordon Bunshaft: the Beinecke Rare Book and Manuscript Library, New Haven - The 1960s Project",
+   "credit": "www.the1960sproject.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perpustakaan-beinecke-yale",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perpustakaan-beinecke-yale.jpg",
+   "searchQuery": "Beinecke Rare Book and Manuscript Library manuscript"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "New Haven, Connecticut",
+   "caption": "Lokasi Perpustakaan Beinecke tempat manuskrip disimpan terbuka untuk umum.",
+   "role": null,
+   "wikiTitle": "Beinecke Rare Book and Manuscript Library",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Beinecke_Rare_Book_and_Manuscript_Library",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/new-haven-connecticut",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Penanggalan karbon perkamen",
+   "caption": "Analisis radiokarbon yang menempatkan perkamennya di awal abad ke-15.",
+   "role": null,
+   "wikiTitle": "Voynich manuscript",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wojnicz_manuscript",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Voynich_Manuscript_%28167%29.jpg/500px-Voynich_Manuscript_%28167%29.jpg",
+   "pageTitle": "Voynich manuscript - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penanggalan-karbon-perkamen",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penanggalan-karbon-perkamen.jpg",
+   "searchQuery": "Voynich manuscript manuscript"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

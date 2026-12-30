@@ -1,0 +1,79 @@
+{
+ "slug": "crispr-cas12a2-sel-kanker",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tidak menyentuh gennya sama sekali. Enzim CRISPR-Cas12a2 membunuh sel kanker dalam kultur laboratorium dalam penelitian ...\"",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/prolog.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERBEDA DARI CRISPR BIASA — Memotong satu titik.",
+   "description": "Footage bab: Memotong satu titik. (Penyuntingan klasik). Narasi: CRISPR klasik memotong DNA pada satu titik tepat sasaran untuk menyunting gen. Cas9 terkenal karena presisi potong tunggalnya di lokasi yang dituju. Pendekatan ...",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/bab-1.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELEDAK SAAT MENGENALI — Hancur membabi-buta.",
+   "description": "Footage bab: Hancur membabi-buta. (Efek collateral). Narasi: Saat Cas12a2 mengenali DNA targetnya, enzim itu aktif memotong DNA di sekitarnya secara membabi-buta. Di dalam sel kanker, penghancuran acak itu merusak materi ...",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/bab-2.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · UJI DI CAWAN LAB — Belum ke manusia.",
+   "description": "Footage bab: Belum ke manusia. (Hasil 2026). Narasi: Penelitian 2026 menguji efek ini terhadap sel kanker dalam kultur laboratorium. Sel kanker kultur terbunuh setelah enzimnya teraktivasi oleh penanda target. Par...",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/bab-3.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JALAN MENUJU TERAPI — Seleksi target jadi kunci.",
+   "description": "Footage bab: Seleksi target jadi kunci. (Tantangan berikut). Narasi: Tantangan utamanya adalah mengarahkan aktivasi hanya pada sel kanker, bukan sel sehat. Pengiriman enzim ke tumor manusia juga menjadi persoalan tersendiri di ke...",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/bab-4.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Membunuh tanpa menyunting.",
+   "description": "Footage penutup jawaban: Cas12a2 tidak memperbaiki gen — ia menghancurkan sel yang ditandai. Hasil 2026 itu masih hidup di cawan laboratorium....",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/vonis.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dari cawan menuju klinik masih jauh.",
+   "description": "Footage sesudahnya: Uji keamanan dan pengiriman ke tumor manusia adalah bab-bab berikutnya. Presisi seleksi target menentukan masa depan pendekatan ini....",
+   "expectedFile": "footage/crispr-cas12a2-sel-kanker/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/crispr-cas12a2-sel-kanker/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

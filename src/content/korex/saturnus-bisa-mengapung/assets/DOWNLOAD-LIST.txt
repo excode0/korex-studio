@@ -1,0 +1,59 @@
+DOWNLOAD LIST — saturnus-bisa-mengapung (channel korex)
+Judul: Saturnus Bisa Mengapung — Jika Ada Bak Raksasa
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Saturn, Rings of Saturn, Saturnus Bisa Mengapung
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Cincin Saturnus yang megah menutupi fakta sederhana: planet itu lebih ringan daripada air. Massa jenis rata-ratanya hanya sekitar 0,69 gram 
+     Isi narasi:  Saturnus Bisa Mengapung — Jika Ada Bak Raksasa
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Planet gabus raksasa.
+     Isi narasi:  Massa jenis rata-rata Saturnus hanya sekitar 0,69 gram per sentimeter kubik. Air adalah 1,0 — Saturnus lebih ringan darinya. Secara prinsip ia akan mengapung di
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tidak ada permukaan padat.
+     Isi narasi:  Sebagian besar Saturnus adalah hidrogen dan helium yang terkompresi. Tidak ada tanah untuk diinjak seperti planet berbatu. Semakin dalam memang semakin padat di
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Es setipis kertas dinding.
+     Isi narasi:  Cincin utama Saturnus membentang sekitar 280.000 kilometer. Ketebalannya di banyak tempat hanya sekitar sepuluh meter. Seluas stadion, setipis sehelai kertas — 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Untuk merasakan ringannya.
+     Isi narasi:  Tidak ada bak sebesar itu, dan tidak akan pernah ada. Ilustrasi itu hanya mengubah massa jenis menjadi pengalaman visual. Saturnus tetap mengapung di tata surya
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Planet yang lolos uji apung.
+     Isi narasi:  Massa jenis 0,687 membuat Saturnus lebih ringan daripada air. Raksasa gas bercincin itu adalah gabus terbesar tata surya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipelajari Cassini 13 tahun.
+     Isi narasi:  Misi Cassini mengorbit Saturnus 2004–2017 dan mengukur cincin serta bulannya. Gabus raksasa itu kini adalah planet paling terpetakan di luar.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

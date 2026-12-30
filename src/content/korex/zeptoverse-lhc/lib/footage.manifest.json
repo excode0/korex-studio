@@ -1,0 +1,79 @@
+{
+ "slug": "zeptoverse-lhc",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"100 miliar kali lebih kecil dari atom. Para ilmuwan di LHC mendeteksi sinyal pada skala zeptoverse — dunia terkecil yang...\"",
+   "expectedFile": "footage/zeptoverse-lhc/prolog.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DI BAWAH ATOM — 100 miliar kali lebih kecil.",
+   "description": "Footage bab: 100 miliar kali lebih kecil. (Zeptoverse). Narasi: Para ilmuwan mendeteksi partikel yang saling berinteraksi pada skala seratus miliar kali lebih kecil daripada atom. Skala sekecil itu disebut zeptoverse dalam l...",
+   "expectedFile": "footage/zeptoverse-lhc/bab-1.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITUMBUKKAN DI LHC — Mesin raksasa bawah tanah.",
+   "description": "Footage bab: Mesin raksasa bawah tanah. (CERN Prancis–Swiss). Narasi: Large Hadron Collider menumbukkan atom dalam terowongannya di perbatasan Prancis dan Swiss. Dari tumbukan itulah partikel-partikel baru lahir dan terdeteksi. Si...",
+   "expectedFile": "footage/zeptoverse-lhc/bab-2.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERBISIK PADA MATERI GELAP — Mungkin, belum terbukti.",
+   "description": "Footage bab: Mungkin, belum terbukti. (Teori interaksi). Narasi: Beberapa teori memprediksi partikel materi gelap berinteraksi tepat pada skala sekecil itu. Mendeteksi sinyal di sana membuka jendela baru untuk mengujinya. Nam...",
+   "expectedFile": "footage/zeptoverse-lhc/bab-3.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TERBESAR 2026 VERSI BBC — Skala terkecil, sorotan terbesar.",
+   "description": "Footage bab: Skala terkecil, sorotan terbesar. (Daftar temuan sains). Narasi: Penemuan skala zeptoverse masuk daftar temuan sains terbesar 2026 versi BBC bersama lukisan gua Sulawesi. Alasannya sederhana: ia menggeser batas bawah eksplora...",
+   "expectedFile": "footage/zeptoverse-lhc/bab-4.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dunia terkecil yang pernah disentuh.",
+   "description": "Footage penutup jawaban: Sinyal pada skala seratus miliar kali lebih kecil dari atom terdeteksi di LHC. Di kedalaman itu, materi gelap mungkin meninggalkan jejaknya....",
+   "expectedFile": "footage/zeptoverse-lhc/vonis.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Data tumbukan terus dianalisis.",
+   "description": "Footage sesudahnya: Para fisikawan melanjutkan analisis lanjutan dari sinyal skala zepto tersebut. Batas bawah alam semesta kemungkinan belum selesai digali....",
+   "expectedFile": "footage/zeptoverse-lhc/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/zeptoverse-lhc/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

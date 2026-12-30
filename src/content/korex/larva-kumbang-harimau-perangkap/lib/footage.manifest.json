@@ -1,0 +1,79 @@
+{
+ "slug": "larva-kumbang-harimau-perangkap",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Perangkap pasir pembunuh mungil. Larva kumbang harimau menggali pitfall kerucut pasir menyambar serangga yang terperosok...\"",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/prolog.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENGALI KERUCUT PASIR — Dinding licin runtuh.",
+   "description": "Footage bab: Dinding licin runtuh. (Lubang perangkap curam). Narasi: Larva kumbang harimau menggali lubang berbentuk kerucut curam sempurna di tanah pasir yang gembur dan kering. Dinding-dinding kerucutnya dibuat sangat curam dan...",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/bab-1.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENUNGGU DI DASAR GELAP — Mangsa terperosok masuk.",
+   "description": "Footage bab: Mangsa terperosok masuk. (Rahang terbuka sabar). Narasi: Di dasar kerucut pasirnya larva harimau bersembunyi dengan hanya rahang besar sabitnya yang terbuka di permukaan lubangnya. Semut dan serangga kecil yang berjal...",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/bab-2.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SAMBARAN RAHANG SABIT — Dimakan di lubang gelap.",
+   "description": "Footage bab: Dimakan di lubang gelap. (Mangsa diseret bawah). Narasi: Begitu mangsa menyentuh dasar kerucut, larva harimau menyambarnya sekejap dengan rahang sabit raksasanya yang kuat. Mangsa yang tertangkap itu diseret ke bawah ...",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/bab-3.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TERSEBAR DISTRIBUSI GLOBAL — Pemburu statis universal.",
+   "description": "Footage bab: Pemburu statis universal. (Pasir seluruh dunia). Narasi: Larva-larva kumbang harimau ditemukan menggali perangkap kerucut pasirnya di tanah gembur di hampir semua benua di dunia. Strategi pitfall statis itu adalah sal...",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/bab-4.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Perangkap kerucut yang menunggu mangsanya.",
+   "description": "Footage penutup jawaban: Larva kumbang harimau menggali pitfall kerucut pasir curam licin lalu bersembunyi di dasarnya menyambar serangga terperosok dengan rahang sa...",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/vonis.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pemburu diam di dasar kerucut pasirnya.",
+   "description": "Footage sesudahnya: Tanpa bergerak berbulan-bulan larva harimau menunggu serangga terperosok ke perangkap kerucut licinnya setiap hari. Satu sambaran rahang dar...",
+   "expectedFile": "footage/larva-kumbang-harimau-perangkap/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/larva-kumbang-harimau-perangkap/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

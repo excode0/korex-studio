@@ -1,0 +1,59 @@
+DOWNLOAD LIST — pohon-tertua-dunia (channel korex)
+Judul: Methuselah — Pohon Tertua di Dunia
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Bristlecone-pine-forest-janine-sprout, Methuselah
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bayangkan sesuatu yang sudah hidup sebelum piramida pertama Mesir berdiri. Bukan bangunan, bukan batu. Sebatang pohon. Namanya Methuselah, d
+     Isi narasi:  Methuselah — Pohon Tertua di Dunia
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Mulai tumbuh sekitar 2831 sebelum Masehi.
+     Isi narasi:  Methuselah adalah pinus bristlecone, spesies Pinus longaeva, yang tumbuh di pegunungan White Mountains, California. Ia mulai tumbuh sekitar 2831 sebelum Masehi.
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dihitung tanpa ditebang.
+     Isi narasi:  Umur pohon bisa dibaca dari cincin tahunan di batangnya. Satu cincin, satu tahun. Tapi bagaimana menghitung pohon tua tanpa merusaknya? Ilmuwan cukup mengambil 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Makin keras tempatnya, makin awet kayunya.
+     Isi narasi:  Methuselah tidak tumbuh di tempat yang nyaman. Ia hidup di ketinggian, di tanah miskin, dan diterpa angin kencang. Kondisi sekeras itu membuat pertumbuhannya sa
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Dijaga karena satu pelajaran.
+     Isi narasi:  Lokasi persis Methuselah dirahasiakan oleh Dinas Kehutanan Amerika Serikat. Tujuannya satu: mencegah vandalisme. Alasannya bukan tanpa sejarah. Pada 1964, pohon
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tertua, bukan terbesar.
+     Isi narasi:  Methuselah bukan pohon terbesar, bukan yang tertinggi. Tapi ia organisme hidup non-klonal tertua yang terverifikasi. Bukan karena dilindungi, melainkan karena b
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Arsip iklim ribuan tahun.
+     Isi narasi:  Setiap cincin di batangnya menyimpan catatan iklim dari tahun itu. Panas, dingin, kering, basah. Selama lokasinya dijaga, ia terus menambah cincin, tahun demi t
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

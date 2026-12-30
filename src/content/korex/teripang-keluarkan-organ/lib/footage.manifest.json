@@ -1,0 +1,79 @@
+{
+ "slug": "teripang-keluarkan-organ",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Memberi isi perutnya untuk kabur. Teripang melempar organnya keluar sebagai umpan lalu menumbuhkannya kembali berminggu-...\"",
+   "expectedFile": "footage/teripang-keluarkan-organ/prolog.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERANCAM, BEDAH DIRI — Organ dilempar keluar.",
+   "description": "Footage bab: Organ dilempar keluar. (Eviserasi teripang). Narasi: Saat predator mencengkeramnya, teripang tertentu menyemburkan organ dalamnya yang lengket keluar dari tubuhnya. Organ yang dilempar itu menjadi pengalih perhati...",
+   "expectedFile": "footage/teripang-keluarkan-organ/bab-1.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UMPAAN BERACUN LENGKET — Harga kabur murah.",
+   "description": "Footage bab: Harga kabur murah. (Pengalih predator). Narasi: Beberapa spesies melengkapi organ lemparannya dengan filamen lengket beracun yang menghalau predator. Predator yang sibuk dengan organ beracun itu kehilangan je...",
+   "expectedFile": "footage/teripang-keluarkan-organ/bab-2.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENUMBUHKAN KEMBALI — Organ lahir lagi.",
+   "description": "Footage bab: Organ lahir lagi. (Regenerasi berminggu). Narasi: Dalam berminggu-minggu teripang menumbuhkan kembali organ pencernaannya yang hilang itu secara bertahap. Proses regenerasi echinodermata inilah yang mengembalik...",
+   "expectedFile": "footage/teripang-keluarkan-organ/bab-3.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HIDUP TANPA ISI SEMENTARA — Bertahan dulu.",
+   "description": "Footage bab: Bertahan dulu. (Tanpa pencernaan). Narasi: Selama organ belum tumbuh kembali teripang bertahan hidup dengan simpanan energi tubuhnya. Ia tetap merayap dan bergabung kembali ke terumbu setelah ancaman itu...",
+   "expectedFile": "footage/teripang-keluarkan-organ/bab-4.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Isi perut adalah harga kaburnya.",
+   "description": "Footage penutup jawaban: Teripang melempar organnya sebagai pengalih predator lapar. Regenerasi berminggu-minggu menumbuhkannya kembali utuh....",
+   "expectedFile": "footage/teripang-keluarkan-organ/vonis.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kehilangan yang direncanakan evolusi.",
+   "description": "Footage sesudahnya: Membuang organ adalah strategi bertahan yang lebih tua dari predatornya. Terumbu mengembalikan teripang utuh setelah kabur darinya....",
+   "expectedFile": "footage/teripang-keluarkan-organ/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/teripang-keluarkan-organ/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

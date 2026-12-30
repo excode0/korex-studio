@@ -1,0 +1,79 @@
+{
+ "slug": "lobster-tak-menua-alami",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tak pernah benar-benar tua. Lobster diduga menua nyaris tak terlihat berkat enzim telomerase yang aktif seumur hidupnya....\"",
+   "expectedFile": "footage/lobster-tak-menua-alami/prolog.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TUMBUH TERUS SEUMUR HIDUP — Makin tua makin besar.",
+   "description": "Footage bab: Makin tua makin besar. (Tanpa batas jelas). Narasi: Lobster tidak memiliki ukuran dewasa final melainkan terus tumbuh setiap kali berganti kulit sepanjang hidupnya yang panjang. Individu-individu tertua yang teru...",
+   "expectedFile": "footage/lobster-tak-menua-alami/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TELOMERASE TAK PERNAH PADAM — Sel terus membelah-sehat.",
+   "description": "Footage bab: Sel terus membelah-sehat. (Enzim perbaikan kromosom). Narasi: Telomerase enzim pemanjang ujung kromosom yang padam pada manusia dewasa tampaknya tetap aktif pada lobster sepanjang umur hidupnya. Aktivitas telomerase seumur...",
+   "expectedFile": "footage/lobster-tak-menua-alami/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MOLT EKSKALATOR KEMATIAN — Risiko terbesar hidupnya.",
+   "description": "Footage bab: Risiko terbesar hidupnya. (Ganti kulit raksasa). Narasi: Lobster harus melepaskan cangkang kerasnya secara berkala dan tumbuh cangkang baru yang lebih besar setiap kali molting. Pada ukuran raksasa tua, molt itu sendi...",
+   "expectedFile": "footage/lobster-tak-menua-alami/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SERATUS TAHUN TANPA TUA JELAS — Hipotesis para ilmuwan.",
+   "description": "Footage bab: Hipotesis para ilmuwan. (Negligible senescence). Narasi: Lobster dapat hidup lebih dari seratus tahun di dasar laut dingin dan tetap subur bereproduksi sepanjang umurnya yang panjang itu. Tidak teramatinya penurunan k...",
+   "expectedFile": "footage/lobster-tak-menua-alami/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tak menua jelas, hanya berganti kulit.",
+   "description": "Footage penutup jawaban: Lobster diduga mengalami negligible senescence berkat telomerase yang tetap aktif seumur hidupnya sehingga terus tumbuh dan subur. Molt berk...",
+   "expectedFile": "footage/lobster-tak-menua-alami/vonis.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa laut yang menolak tua.",
+   "description": "Footage sesudahnya: Di dasar Atlantik dingin lobster raksasa terus tumbuh melintasi abad tanpa tanda penuaan yang jelas itu. Enzim telomerase yang tak pernah pa...",
+   "expectedFile": "footage/lobster-tak-menua-alami/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lobster-tak-menua-alami/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

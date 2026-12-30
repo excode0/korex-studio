@@ -1,0 +1,59 @@
+DOWNLOAD LIST — raja-ampat-surga-laut (channel korex)
+Judul: Raja Ampat — Laut Paling Kaya di Planet Ini
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Coral Triangle, Raja Ampat Islands, Raja Ampat
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kalau ada satu tempat di Bumi yang disebut pusatnya kehidupan laut, kandidat terkuatnya ada di Papua Barat Daya. Di perairan Raja Ampat, pen
+     Isi narasi:  Raja Ampat — Laut Paling Kaya di Planet Ini
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Namanya berarti empat raja.
+     Isi narasi:  Raja Ampat secara harfiah berarti empat raja. Itu merujuk pada empat pulau besarnya: Waigeo, Batanta, Salawati, dan Misool. Di antara keempatnya tersebar ratusa
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Titik paling kaya di lautan.
+     Isi narasi:  Raja Ampat berada di jantung Segitiga Karang, kawasan laut yang membentang dari Indonesia sampai Pasifik. Para ilmuwan menyebutnya episentrum keanekaragaman hay
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Satu perairan, ribuan spesies.
+     Isi narasi:  Survei mencatat lebih dari 1.500 spesies ikan karang di perairan Raja Ampat. Itu sekitar seperempat dari seluruh spesies ikan laut yang dikenal sains. Belum lag
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Taman di bawah permukaan.
+     Isi narasi:  Di perairan dangkalnya, terumbu karang tumbuh dalam berbagai bentuk dan warna. Arus laut membawa nutrien dan larva dari seluruh Pasifik ke sini. Itulah bahan ba
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bukan cuma indah, tapi pusat kehidupan.
+     Isi narasi:  Raja Ampat adalah titik paling kaya di lautan Bumi versi survei modern. Empat pulau besar, ribuan spesies, dan satu ekosistem yang dijaga dunia.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dijaga sebagai kawasan konservasi laut.
+     Isi narasi:  Sebagian besar perairan Raja Ampat kini masuk kawasan konservasi laut dan taman nasional. Setiap survei baru masih menemukan spesies yang belum tercatat — pusat
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "tardigrade-tahan-luar-angkasa",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bertahan di luar angkasa. Tardigrade mikroskopis bertahan hidup dalam vakum antariksa dalam keadaan kriptobiotik keringn...\"",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/prolog.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENGERING MENJADI TUN — Metabolisme berhenti.",
+   "description": "Footage bab: Metabolisme berhenti. (Kriptobiosis kering). Narasi: Saat lingkungannya mengering tardigrade mengerutkan tubuhnya dan memasuki keadaan tun yang nyaris tanpa air sama sekali. Metabolismenya berhenti total seperti b...",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERPAPAR VAKUM ORBIT — FOTON luar angkasa Eropa.",
+   "description": "Footage bab: FOTON luar angkasa Eropa. (Eksperimen 2007–2008). Narasi: Pada 2007 dan 2008 misi luar angkasa Eropa memaparkan tardigrade kering ke vakum ruang terbuka di orbit rendah Bumi. Di luar sana tidak ada udara, tidak ada tek...",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BANYAK BERTAHAN HIDUP — Bangun setelah orbit.",
+   "description": "Footage bab: Bangun setelah orbit. (Kembali bereproduksi). Narasi: Setelah kembali ke Bumi, banyak tardigrade kering yang terpapar vakum itu bangun hidup kembali dalam air. Mereka kemudian bergerak, makan, dan bereproduksi norm...",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EXTREMOFIL PALING TANGGUH — Tidak terkalahkan kering.",
+   "description": "Footage bab: Tidak terkalahkan kering. (Beruang air mikro). Narasi: Tardigrade kini dianggap salah satu hewan ekstremofil paling tangguh yang diketahui sains di Bumi dan luar angkasa. Kemampuannya bertahan vakum, radiasi, dan ke...",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hewan kecil yang menaklukkan vakum.",
+   "description": "Footage penutup jawaban: Tardigrade kering bertahan hidup terpapar vakum luar angkasa pada eksperimen 2007–2008 dan bereproduksi kembali. Tun kriptobiotiknya menghen...",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/vonis.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tun kering yang pergi ke luar angkasa.",
+   "description": "Footage sesudahnya: Beruang air mikroskopis itu tidur kering bertahun-tahun lalu bangun di lingkungannya yang basah. Ekstremofil paling tangguh Bumi itu tersemb...",
+   "expectedFile": "footage/tardigrade-tahan-luar-angkasa/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tahan-luar-angkasa/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

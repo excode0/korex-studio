@@ -1,0 +1,79 @@
+{
+ "slug": "langit-biru-rayleigh",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Langit biru bukan pantulan laut. Cahaya Matahari yang putih dilempar molekul udara kecil ke segala arah — biru dihamburk...\"",
+   "expectedFile": "footage/langit-biru-rayleigh/prolog.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PUTIH YANG BERISI SEMUA WARNA — Bukan biru sejak awal.",
+   "description": "Footage bab: Bukan biru sejak awal. (Spektrum Matahari). Narasi: Sinar Matahari di luar atmosfer tampak putih bersih. Putih itu sebenarnya campuran semua warna pelangi. Birunya langit lahir setelah cahaya masuk atmosfer....",
+   "expectedFile": "footage/langit-biru-rayleigh/bab-1.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MOLEKUL MELEMPAR BIRU — Biru tersebar ke mana-mana.",
+   "description": "Footage bab: Biru tersebar ke mana-mana. (Hamburan Rayleigh). Narasi: Molekul udara jauh lebih kecil daripada panjang gelombang cahaya. Benda sekecil itu menghamburkan biru jauh lebih kuat daripada merah. Ke mana pun kamu menoleh,...",
+   "expectedFile": "footage/langit-biru-rayleigh/bab-2.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KENAPA TIDAK UNGU? — Mata dan Matahari berperan.",
+   "description": "Footage bab: Mata dan Matahari berperan. (Ungu lebih tersebar lagi). Narasi: Secara teknis ungu dihamburkan lebih kuat daripada biru. Tapi cahaya Matahari mengandung lebih sedikit ungu, dan mata kita kurang peka padanya. Kombinasi itu me...",
+   "expectedFile": "footage/langit-biru-rayleigh/bab-3.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SENJA MERAH — Biru habis di tengah jalan.",
+   "description": "Footage bab: Biru habis di tengah jalan. (Jalan lebih panjang). Narasi: Saat Matahari rendah, cahayanya menempuh lapisan udara jauh lebih panjang. Biru yang tersebar habis di tengah jalan, merah yang lolos menjadi dominan. Itulah me...",
+   "expectedFile": "footage/langit-biru-rayleigh/bab-4.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Biru adalah cahaya yang tersesat.",
+   "description": "Footage penutup jawaban: Langit biru karena molekul udara melempar biru ke segala arah. Senja merah membalik logikanya: hanya merah yang selamat menempuh perjalanan ...",
+   "expectedFile": "footage/langit-biru-rayleigh/vonis.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dihitung untuk satelit dan iklim.",
+   "description": "Footage sesudahnya: Hamburan Rayleigh diperhitungkan dalam penginderaan jauh satelit dan model iklim. Fenomena langit sehari-hari itu adalah hukum fisika yang b...",
+   "expectedFile": "footage/langit-biru-rayleigh/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/langit-biru-rayleigh/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

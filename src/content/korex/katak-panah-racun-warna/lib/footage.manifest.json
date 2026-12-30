@@ -1,0 +1,79 @@
+{
+ "slug": "katak-panah-racun-warna",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Warnanya memperingatkan racun. Katak panah racun memakai warna menyala sebagai papan larangan hidup di hutan tropis....\"",
+   "expectedFile": "footage/katak-panah-racun-warna/prolog.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · WARNA SEBAGAI LARANGAN — Jangan makan aku.",
+   "description": "Footage bab: Jangan makan aku. (Sinyal aposematik). Narasi: Warna menyala katak panah adalah bahasa peringatan yang dipahami predator dari jauh. Corak kontras merah, biru, dan kuning adalah papan larangan hidup yang mele...",
+   "expectedFile": "footage/katak-panah-racun-warna/bab-1.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RACUN DARI MAKANAN — Bukan dibuat sendiri.",
+   "description": "Footage bab: Bukan dibuat sendiri. (Alkaloid diet). Narasi: Katak panah tidak memproduksi racunnya sendiri di dalam tubuhnya sejak lahir. Alkaloid itu datang dari tungau dan serangga kecil yang dimakannya di hutan liar. ...",
+   "expectedFile": "footage/katak-panah-racun-warna/bab-2.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PENANGKARAN MEMUTIHKAN — Pakan mengubah racun.",
+   "description": "Footage bab: Pakan mengubah racun. (Hilang di zoo). Narasi: Katak panah yang dibesarkan di penangkaran dengan pakan biasa tumbuh tanpa racun kulit. Begitu sumber alkaloidnya hilang dari menu, warna terangnya menjadi gert...",
+   "expectedFile": "footage/katak-panah-racun-warna/bab-3.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · EMAS PALING BERBAHAYA — Satu kelompok terkuat.",
+   "description": "Footage bab: Satu kelompok terkuat. (Phyllobates terribilis). Narasi: Katak emas Kolombia menyimpan alkaloid kulit yang termasuk paling beracun di antara vertebrata. Jumlah racun dalam satu katak kecil cukup untuk membahayakan ban...",
+   "expectedFile": "footage/katak-panah-racun-warna/bab-4.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terang adalah cara berkata jangan.",
+   "description": "Footage penutup jawaban: Warna menyala katak panah adalah sinyal aposematik yang jujur. Racunnya dipinjam dari mangsa hutan liarnya....",
+   "expectedFile": "footage/katak-panah-racun-warna/vonis.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dirawat tanpa racun, warna tetap ada.",
+   "description": "Footage sesudahnya: Katak penangkaran kehilangan racunnya tetapi tetap terlarang disentuh predator liar. Bahasa warna hutan tropis ditulis oleh diet, bukan gen ...",
+   "expectedFile": "footage/katak-panah-racun-warna/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/katak-panah-racun-warna/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

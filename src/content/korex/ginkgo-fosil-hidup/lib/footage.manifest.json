@@ -1,0 +1,79 @@
+{
+ "slug": "ginkgo-fosil-hidup",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pohon ini berusia 270 juta tahun. Ginkgo fosil hidup nyaris tak berubah sejak zaman dinosaurus hingga trotoar kotamu....\"",
+   "expectedFile": "footage/ginkgo-fosil-hidup/prolog.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DARI ZAMAN DINOSAURUS — Kipas yang sama.",
+   "description": "Footage bab: Kipas yang sama. (270 juta tahun fosil). Narasi: Fosil kerabat ginkgo telah ada sejak lebih dari 270 juta tahun silam pada era Permian akhir. Daun kipas dan biji purba di batu itu nyaris identik dengan yang tu...",
+   "expectedFile": "footage/ginkgo-fosil-hidup/bab-1.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SENDIRI TERAKHIR — Semua kerabat punah.",
+   "description": "Footage bab: Semua kerabat punah. (Genus tersisa satu). Narasi: Seluruh genus Ginkgo selain biloba telah punah dan hanya meninggalkan fosilnya di batu. Biloba adalah satu-satunya cabang hidup dari pohon keluarga raksasa yang...",
+   "expectedFile": "footage/ginkgo-fosil-hidup/bab-2.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · HAMPIR LENYAP DI ALAM — Tiongkok memelihara.",
+   "description": "Footage bab: Tiongkok memelihara. (Diselamatkan kuil). Narasi: Di alam liar ginkgo mendekati kepunahan dan hanya bertahan di hutan kuil Tiongkok. Para biksu menanam dan memeliharanya selama berabad-abad tanpa menyadari gamb...",
+   "expectedFile": "footage/ginkgo-fosil-hidup/bab-3.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KINI DI TROTOAR DUNIA — Tahan polusi.",
+   "description": "Footage bab: Tahan polusi. (Pohon kota global). Narasi: Ginkgo kini ditanam sebagai pohon jalan di kota-kota seluruh dunia berkat ketahanan polusinya. Daun kipasnya yang menguning di musim gugur menjadi penanda musim...",
+   "expectedFile": "footage/ginkgo-fosil-hidup/bab-4.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 270 juta tahun tanpa berubah pikiran.",
+   "description": "Footage penutup jawaban: Ginkgo adalah kerabat fosil terakhir yang masih hidup. Kuil Tiongkok menyelamatkannya menuju trotoar dunia....",
+   "expectedFile": "footage/ginkgo-fosil-hidup/vonis.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Daun kipas zaman dinosaurus di trotoarmu.",
+   "description": "Footage sesudahnya: Setiap musim gugur daun kipas yang sama menguning di kota modern. Garis purba ini berjalan bersama manusia tanpa berubah....",
+   "expectedFile": "footage/ginkgo-fosil-hidup/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/ginkgo-fosil-hidup/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

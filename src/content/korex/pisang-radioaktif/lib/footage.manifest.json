@@ -1,0 +1,79 @@
+{
+ "slug": "pisang-radioaktif",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pisang terdeteksi sedikit radioaktif oleh pemindai keamanan. Itu bukan kontaminasi — pisang mengandung kalium alami, dan...\"",
+   "expectedFile": "footage/pisang-radioaktif/prolog.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PISANG TERDETEKSI — Alarm radiasi dari buah.",
+   "description": "Footage bab: Alarm radiasi dari buah. (Pemindai pelabuhan). Narasi: Muatan pisang dalam jumlah sangat besar pernah memicu sensor radiasi di pelabuhan dan perbatasan. Petugas mendapati sumbernya bukan bahan berbahaya, melainkan k...",
+   "expectedFile": "footage/pisang-radioaktif/bab-1.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEMUA MAKHLUK BERKALIUM — Radioaktivitas memang alami.",
+   "description": "Footage bab: Radioaktivitas memang alami. (Di mana-mana). Narasi: Semua makhluk hidup mengandung kalium, dan sebagian kecilnya selalu kalium-40. Tubuhmu sendiri memancarkan radiasi kalium setiap detik. Pisang hanya menonjol ka...",
+   "expectedFile": "footage/pisang-radioaktif/bab-2.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEKECIL APA DOSISNYA — Sangat jauh di bawah latar.",
+   "description": "Footage bab: Sangat jauh di bawah latar. (±0,1 mikrosievert). Narasi: Satu pisang memberi dosis orde sekitar sepersepuluh mikrosievert. Paparan latar alami yang diterima manusia dalam setahun berukuran milisievert — puluhan ribu k...",
+   "expectedFile": "footage/pisang-radioaktif/bab-3.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATUAN LUCU FISIKAWAN — Komunikasi, bukan regulasi.",
+   "description": "Footage bab: Komunikasi, bukan regulasi. (Banana equivalent dose). Narasi: Untuk menjelaskan dosis kecil, fisikawan memakai pisang sebagai pembanding yang akrab. Satu BED (banana equivalent dose) = dosis dari satu pisang. Satuan inform...",
+   "expectedFile": "footage/pisang-radioaktif/bab-4.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Radioaktif, tapi tidak berbahaya.",
+   "description": "Footage penutup jawaban: Kalium-40 membuat pisang terdeteksi pemindai, tetapi dosisnya sepermille latar alami. Pisang adalah pengingat: radiasi ada di meja makan, da...",
+   "expectedFile": "footage/pisang-radioaktif/vonis.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satuan tetap dipakai edukator.",
+   "description": "Footage sesudahnya: Banana equivalent dose masih dipakai dalam pendidikan dan komunikasi sains. Buah kuning itu mengajarkan dosimetri dengan cara paling sederha...",
+   "expectedFile": "footage/pisang-radioaktif/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/pisang-radioaktif/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

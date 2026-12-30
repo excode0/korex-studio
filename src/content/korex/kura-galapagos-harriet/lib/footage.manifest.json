@@ -1,0 +1,79 @@
+{
+ "slug": "kura-galapagos-harriet",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"182 tahun seekor kura. Harriet kura raksasa Galapagos hidup hampir dua abad sebelum wafat di Australia pada 2006....\"",
+   "expectedFile": "footage/kura-galapagos-harriet/prolog.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HADIAH UNTUK AUSTRALIA — Kebun binatang menerima.",
+   "description": "Footage bab: Kebun binatang menerima. (1950an tiba Australia). Narasi: Harriet tiba di Australia pada pertengahan 1950-an sebagai hadiah dan ditempatkan di kebun binatang yang akan merawatnya selama lima dekade berikutnya. Selama h...",
+   "expectedFile": "footage/kura-galapagos-harriet/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HIDUP HAMPIR DUA ABAD — Ikon konservasi global.",
+   "description": "Footage bab: Ikon konservasi global. (Seratus delapan puluh dua tahun). Narasi: Harriet hidup hingga usia sekitar seratus delapan puluh dua tahun menurut catatan kebun binatang Australia yang merawatnya sejak 1950-an itu. Umur hampir dua ab...",
+   "expectedFile": "footage/kura-galapagos-harriet/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RATUSAN KILOGRAM REPTIL DARAT — Galapagos raksasa itu.",
+   "description": "Footage bab: Galapagos raksasa itu. (Terbesar yang masih hidup). Narasi: Kura-kura raksasa Galapagos dewasa dapat memiliki berat ratusan kilogram dengan cangkang kubah raksasanya yang melengkung besar itu. Ukuran reptil darat terbesa...",
+   "expectedFile": "footage/kura-galapagos-harriet/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2006 DILINDUNGI — Warisan konservasi abadi.",
+   "description": "Footage bab: Warisan konservasi abadi. (Juni 2006 Australia). Narasi: Harriet wafat di kebun binatang Australia pada Juni 2006 setelah hidup sekitar seratus delapan puluh dua tahun dalam perawatan manusia modernnya itu. Kematianny...",
+   "expectedFile": "footage/kura-galapagos-harriet/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hampir dua abad satu kehidupan kura.",
+   "description": "Footage penutup jawaban: Harriet kura raksasa Galapagos hidup sekitar seratus delapan puluh dua tahun di Australia sebelum wafatnya pada 2006 sebagai ikon konservasi...",
+   "expectedFile": "footage/kura-galapagos-harriet/vonis.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa pulau yang hidup dua abad.",
+   "description": "Footage sesudahnya: Tidak banyak hewan yang hidup hampir dua ratus tahun seperti Harriet kura raksasa Galapagos yang dirawat kebun binatang Australia itu. Berat...",
+   "expectedFile": "footage/kura-galapagos-harriet/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kura-galapagos-harriet/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

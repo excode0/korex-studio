@@ -1,0 +1,79 @@
+{
+ "slug": "rafflesia-bunga-terbesar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Tiga meter dan hidup di udara. Rafflesia mekar selebar satu meter terbesar di dunia tumbuhan tanpa batang maupun daun....\"",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/prolog.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATU METER TANPA BATANG — Hanya bunga muncul.",
+   "description": "Footage bab: Hanya bunga muncul. (Bunga raksasa parasit). Narasi: Rafflesia arnoldii hanya memperlihatkan bunganya yang raksasa di permukaan tanah hutan hujan tropisnya. Tumbuhan itu sendiri hidup sepenuhnya di dalam tanaman i...",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BAU BANGKAI MENARIK LALAT — Lalat tertipu bangkai.",
+   "description": "Footage bab: Lalat tertipu bangkai. (Penyerbukan tipuan). Narasi: Bunga rafflesia yang mekar mengeluarkan bau daging membusuk kuat yang menyebar di hutan sekitarnya. Lalat pemakan bangkai datang mengira menemukan daging busuk ...",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MEKAR LANGKA BERHARI-HARI — Hanya beberapa hari.",
+   "description": "Footage bab: Hanya beberapa hari. (Kejadian langka). Narasi: Bunga rafflesia yang mekar hanya bertahan beberapa hari saja sebelum layu dan membusuk di lantai hutan. Pembungaan penuhnya adalah kejadian langka yang dicari p...",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PARASIT PENUH TANPA FOTOSINTESIS — Tetrastigma tuan rumah.",
+   "description": "Footage bab: Tetrastigma tuan rumah. (Hidup dari inang). Narasi: Rafflesia tidak dapat membuat makanannya sendiri dan sepenuhnya mengisap nutrisi dari tanaman inang Tetrastigma. Tanpa batang dan daun hijau ia tidak pernah ber...",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bunga terbesar tanpa tumbuhan terlihat.",
+   "description": "Footage penutup jawaban: Rafflesia arnoldii mekar selebar satu meter tanpa batang, daun, maupun akar sejati. Bau bangkai nya menipu lalat menjadi penyerbuk raksasa p...",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/vonis.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mekar langka beraroma busuk di lantai hutan.",
+   "description": "Footage sesudahnya: Beberapa hari mekar dalam seumur hidup parasit raksasa hutan hujan tropisnya. Bau busuk adalah undangan penyerbukan paling jujur di rimba....",
+   "expectedFile": "footage/rafflesia-bunga-terbesar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/rafflesia-bunga-terbesar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

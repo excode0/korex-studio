@@ -1,0 +1,79 @@
+{
+ "slug": "rayap-jamur-termitarium",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Rumah rayap ber-AC alami. Koloni rayap memelihara kebun jamur di dalam termitarium bertingkat yang sejuknya diatur sendi...\"",
+   "expectedFile": "footage/rayap-jamur-termitarium/prolog.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GUNDUKAN RAKSASA GURUN — Arsitektur iklim.",
+   "description": "Footage bab: Arsitektur iklim. (Termitarium Macrotermes). Narasi: Koloni rayap jamur membangun gundukan tanah bertingkat yang jauh lebih tinggi dari tubuh mereka sendiri. Di dalamnya terdapat ruang-ruang kebun jamur yang luas ...",
+   "expectedFile": "footage/rayap-jamur-termitarium/bab-1.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SALURAN SEPERTI PARU-PARU — Udara bersirkulasi terus.",
+   "description": "Footage bab: Udara bersirkulasi terus. (Ventilasi alami). Narasi: Saluran internal termitarium mengalirkan udara masuk dan keluar seperti paru-paru raksasa yang bernapas. Sirkulasi udara itu membawa panas siang keluar dan mena...",
+   "expectedFile": "footage/rayap-jamur-termitarium/bab-2.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KEBUN JAMUR DI DALAM — Diatur suhunya.",
+   "description": "Footage bab: Diatur suhunya. (Makanan koloni). Narasi: Di ruang dalam yang ber-AC alami itu rayap menanam jamur pada bahan tumbuhan yang dikunyah. Jamur kebun tumbuh subur pada suhu dan kelembapan stabil yang dijaga...",
+   "expectedFile": "footage/rayap-jamur-termitarium/bab-3.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JUTAAN PEKERJA PENDINGIN RUANGAN — Tungku dan AC alami.",
+   "description": "Footage bab: Tungku dan AC alami. (Koloni sebagai sistem). Narasi: Jutaan pekerja rayap menjaga saluran tetap bersih dan kebun terus dirawat sepanjang waktu. Panas tubuh kolektif mereka bahkan turut menjadi bagian dari sistem p...",
+   "expectedFile": "footage/rayap-jamur-termitarium/bab-4.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gundukannya adalah mesin iklimnya.",
+   "description": "Footage penutup jawaban: Saluran termitarium menjaga kebun jamur tetap sejuk stabil di gurun ekstrem. Jutaan rayap adalah petugas pengatur iklim koloni mereka sendir...",
+   "expectedFile": "footage/rayap-jamur-termitarium/vonis.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pendingin ruangan tertua di Bumi.",
+   "description": "Footage sesudahnya: Sejuta tahun sebelum AC ditemukan manusia, rayap telah ber-AC dengan arsitektur tanahnya. Kebun jamur gurun bertahan karena kota tanahnya be...",
+   "expectedFile": "footage/rayap-jamur-termitarium/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/rayap-jamur-termitarium/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

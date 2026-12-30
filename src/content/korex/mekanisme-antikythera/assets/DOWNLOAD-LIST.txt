@@ -1,0 +1,59 @@
+DOWNLOAD LIST — mekanisme-antikythera (channel korex)
+Judul: Mekanisme Antikythera — Komputer Analog Purba
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Antikythera mechanism, Antikythera, Mekanisme Antikythera
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pada 1901 penyelam menemukan bangkai kapal Yunani berisi benda perunggu yang ternyata mesin astronomi berusia dua ribu tahun. Mekanisme Anti
+     Isi narasi:  Mekanisme Antikythera — Komputer Analog Purba
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Perunggu tak dikenal.
+     Isi narasi:  Penyelam pengambil spons menemukan bangkai kapal kuno di lepas Antikythera pada 1901. Di antara patung dan tembikar ada gumpalan perunggu berkarat yang membingu
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Meramalkan langit.
+     Isi narasi:  Pemindaian modern menunjukkan setidaknya 37 roda gigi perunggu saling terkait. Putaran engkol menggerakkan penunjuk Matahari, Bulan, dan planet. Alat ini adalah
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Siklus Saros terukir.
+     Isi narasi:  Dialnya memprediksi gerhana berdasarkan siklus Saros sekitar 18 tahun. Penunjuk lain menandai jadwal Pesta Olahraga termasuk Olimpiade setiap empat tahun. Obser
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Teknologi yang melompong.
+     Isi narasi:  Tidak ada perangkat sekompleks ini tercatat lagi selama lebih dari seribu tahun. Baru pada abad ke-14 jam astronomi Eropa mendekati kemampuannya. Antikythera ad
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Masa depan yang datang terlalu dini.
+     Isi narasi:  37 roda gigi perunggu meramalkan gerhana dan Olimpiade dua ribu tahun lalu. Mekanisme Antikythera adalah komputer analog pertama — dan yang hilang paling lama.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipindai terus, masih bicara.
+     Isi narasi:  Pemindaian CT dan rekonstruksi digital masih mengungkap detail prasatinya. Perunggu karat 1901 itu belum selesai bercerita.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

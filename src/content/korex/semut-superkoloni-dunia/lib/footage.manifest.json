@@ -1,0 +1,79 @@
+{
+ "slug": "semut-superkoloni-dunia",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"6.000 kilometer satu koloni. Semut Argentina di Eropa selatan membentuk superkoloni yang membentang sejauh itu — ratu-ra...\"",
+   "expectedFile": "footage/semut-superkoloni-dunia/prolog.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 6.000 KILOMETER SATU KOLONI — Italia ke Iberia.",
+   "description": "Footage bab: Italia ke Iberia. (Eropa selatan). Narasi: Superkoloni semut Argentina membentang sekitar 6.000 kilometer di Eropa selatan. Ia membentang dari Italia melintasi Prancis selatan hingga Spanyol dan Portugal...",
+   "expectedFile": "footage/semut-superkoloni-dunia/bab-1.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TAK BERPERANG SESAMA MEREKA — Satu aroma bersama.",
+   "description": "Footage bab: Satu aroma bersama. (Kerabat genetik). Narasi: Semut dari lokasi jauh dalam superkoloni saling memperlakukan sebagai saudara sekoloni. Mereka berbagi makanan dan merawat keturunan bersama tanpa konflik asal-...",
+   "expectedFile": "footage/semut-superkoloni-dunia/bab-2.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DI TANAH ASALNYA BERBEDA — Perang sesama koloni.",
+   "description": "Footage bab: Perang sesama koloni. (Argentina). Narasi: Di Argentina, spesies yang sama hidup sebagai koloni-koloni kecil yang agresif. Semut dari koloni berbeda saling menyerang dan membunuh di sana. Kemiskinan gene...",
+   "expectedFile": "footage/semut-superkoloni-dunia/bab-3.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · INVASIF YANG BERBEDA — Satu spesies, dua perilaku.",
+   "description": "Footage bab: Satu spesies, dua perilaku. (Ekologi berubah). Narasi: Di Eropa selatan superkoloni semut ini mendominasi serangga asli dan mengubah ekosistemnya. Ukuran superkoloninya menjadi paradoks ekologi invasif yang paling d...",
+   "expectedFile": "footage/semut-superkoloni-dunia/bab-4.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu koloni, satu benua kecil.",
+   "description": "Footage penutup jawaban: ±6.000 kilometer superkoloni semut Argentina membentang di Eropa selatan tanpa perang internal. Di tanah asalnya, spesies yang sama berperan...",
+   "expectedFile": "footage/semut-superkoloni-dunia/vonis.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipetakan terus genetiknya.",
+   "description": "Footage sesudahnya: Para ilmuwan terus memetakan batas dan keragaman superkoloni invasif ini. Setiap kilometer baru adalah pengingat betapa lenturnya semut meng...",
+   "expectedFile": "footage/semut-superkoloni-dunia/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/semut-superkoloni-dunia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

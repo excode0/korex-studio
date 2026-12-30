@@ -1,0 +1,79 @@
+{
+ "slug": "burung-navigasi-bintang",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Burung belajar peta bintang. Anak burung migrasi mempelajari langit malam sebelum perjalanan pertamanya ribuan kilometer...\"",
+   "expectedFile": "footage/burung-navigasi-bintang/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MALAM PERTAMA HIDUP — Peta dipelajari muda.",
+   "description": "Footage bab: Peta dipelajari muda. (Belajar langit). Narasi: Anak burung migrasi menghabiskan malam-malam awal hidupnya mengamati langit berbintang di atas sarangnya. Dari pengamatan berulang itu ia belajar menemukan pusa...",
+   "expectedFile": "footage/burung-navigasi-bintang/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PLANETARIUM MEMBUKTIKAN — Bintang buatan cukup.",
+   "description": "Footage bab: Bintang buatan cukup. (Eksperimen Emlen). Narasi: Para peneliti menempatkan burung muda di planetarium dengan langit bintang buatan yang dapat diputar. Burung-burung itu membuktikan dapat menentukan arah hanya ...",
+   "expectedFile": "footage/burung-navigasi-bintang/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU DARI BANYAK KOMPAS — Bintang, Matahari, magnet.",
+   "description": "Footage bab: Bintang, Matahari, magnet. (Sistem gabungan). Narasi: Kompas bintang hanya satu dari beberapa sistem navigasi yang dimiliki burung migrasi. Kompas Matahari membimbing di siang hari dan medan magnet Bumi memberi pet...",
+   "expectedFile": "footage/burung-navigasi-bintang/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TERBANG RIBUAN KILOMETER — Peta masa kecil bekerja.",
+   "description": "Footage bab: Peta masa kecil bekerja. (Migrasi pertama). Narasi: Burung muda kemudian terbang ribuan kilometer pada migrasi pertamanya mengikuti peta langit masa kecilnya. Mereka tiba di daerah musim dingin yang tak pernah me...",
+   "expectedFile": "footage/burung-navigasi-bintang/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Langit adalah buku pelajaran pertama.",
+   "description": "Footage penutup jawaban: Anak burung membaca peta bintang sebelum bisa terbang jauh. Planetarium membuktikan peta itu dipelajari, bukan sekadar bawaan....",
+   "expectedFile": "footage/burung-navigasi-bintang/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Migrasi dimulai di sarang.",
+   "description": "Footage sesudahnya: Pelajaran langit malam pertama menentukan arah perjalanan seumur hidupnya. Setiap musim gugur, peta masa kecil dipakai kembali....",
+   "expectedFile": "footage/burung-navigasi-bintang/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-navigasi-bintang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

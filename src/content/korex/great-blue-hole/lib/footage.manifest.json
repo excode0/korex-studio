@@ -1,0 +1,79 @@
+{
+ "slug": "great-blue-hole",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bayangkan tiga lapangan sepak bola. Sekarang tempatkan semuanya di tengah laut, lalu beri warna biru pekat seperti tinta...\"",
+   "expectedFile": "footage/great-blue-hole/prolog.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LUBANG DI LAUT — Tiga lapangan bola, tenggelam.",
+   "description": "Footage bab: Tiga lapangan bola, tenggelam. (Lighthouse Reef, Belize). Narasi: Namanya Great Blue Hole. Letaknya di Lighthouse Reef, sekitar seratus kilometer dari daratan Belize. Garis tengahnya sekitar 318 meter. Kalau dibandingkan, itu ...",
+   "expectedFile": "footage/great-blue-hole/bab-1.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GUA ZAMAN ES — Dulu ini gua di daratan.",
+   "description": "Footage bab: Dulu ini gua di daratan. (Zaman Es). Narasi: Lubang ini bukan buatan manusia. Ribuan tahun lalu, permukaan laut dunia jauh lebih rendah. Yang sekarang dasar laut, dulu masih berupa daratan. Di situlah air ...",
+   "expectedFile": "footage/great-blue-hole/bab-2.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ATAP RUNTUH — Saat laut naik, atapnya jatuh.",
+   "description": "Footage bab: Saat laut naik, atapnya jatuh. (Pasca-Zaman Es). Narasi: Ketika zaman es berakhir, permukaan laut naik kembali. Air merembes dan menekan atap gua yang sudah rapuh, sampai akhirnya runtuh dan terendam. Sejak itu, luban...",
+   "expectedFile": "footage/great-blue-hole/bab-3.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DI BAWAH PERMUKAAN — 124 meter, seperti 40 lantai.",
+   "description": "Footage bab: 124 meter, seperti 40 lantai. (Dinding Gua). Narasi: Kedalamannya sekitar 124 meter. Setara gedung empat puluh lantai yang ditenggelamkan. Di dinding bawahnya, penyelam menemukan stalaktit. Ini penting: stalaktit ...",
+   "expectedFile": "footage/great-blue-hole/bab-4.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jendela ke zaman es.",
+   "description": "Footage penutup jawaban: Jadi Great Blue Hole bukan sekadar lubang indah di laut. Ia jendela ke lanskap purba: gua zaman es yang tenggelam, lalu terawetkan di dasar ...",
+   "expectedFile": "footage/great-blue-hole/vonis.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Warisan dunia sejak 1996.",
+   "description": "Footage sesudahnya: Sejak 1996, Lighthouse Reef System masuk daftar Situs Warisan Dunia UNESCO. Dan dari udara, ia tetap terlihat seperti setetes tinta di atas ...",
+   "expectedFile": "footage/great-blue-hole/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/great-blue-hole/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

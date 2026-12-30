@@ -1,0 +1,79 @@
+{
+ "slug": "semut-penenun-daun-jahit",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Menjahit daun dengan bayi sutranya. Semut penenun menjahit daun menjadi sarang memakai larva hidup sebagai jarum sutrany...\"",
+   "expectedFile": "footage/semut-penenun-daun-jahit/prolog.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENARIK TEPI DAUN BERTEMU — Daun ditarik rapat.",
+   "description": "Footage bab: Daun ditarik rapat. (Pekerja bergotong royong). Narasi: Pekerja semut penenun bergotong royong menarik tepi dua daun pohon hingga kedua tepinya bertemu rapat satu sama lain. Rantai pekerja semut membentuk jembatan hi...",
+   "expectedFile": "footage/semut-penenun-daun-jahit/bab-1.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LARVA DIPERAS SEBAGAI LEM — Jarum sutra dari bayi.",
+   "description": "Footage bab: Jarum sutra dari bayi. (Sutra hidup dialirkan). Narasi: Pekerja lain membawa larva koloni di rahangnya lalu memerasnya seperti tabung lem di sepanjang jahitan tepi daun yang rapat itu. Larva semut penenun mengeluarka...",
+   "expectedFile": "footage/semut-penenun-daun-jahit/bab-2.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SARANG DAUN HIDUP TERBENTUK — Ratusan ribu anggota.",
+   "description": "Footage bab: Ratusan ribu anggota. (Ruang kolonial tertutup). Narasi: Jahitan sutra larva yang mengeras menyatukan daun-daun itu menjadi ruang sarang tertutup yang aman bagi seluruh koloni. Satu koloni semut penenun dapat menghuni...",
+   "expectedFile": "footage/semut-penenun-daun-jahit/bab-3.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RATUSAN RIBU PERAJIN KECIL — Pohon demi pohon.",
+   "description": "Footage bab: Pohon demi pohon. (Koloni raksasa tersebar). Narasi: Satu koloni semut penenun dapat terdiri atas ratusan ribu pekerja yang tersebar di banyak sarang daun antar pohon. Mereka mempertahankan teritorial kanopi yang ...",
+   "expectedFile": "footage/semut-penenun-daun-jahit/bab-4.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Larva hidup menjahit sarang daunnya.",
+   "description": "Footage penutup jawaban: Semut penenun menarik tepi daun lalu memeras larvanya sebagai penghasil sutra perekat jahitan sarang mereka. Koloni raksasanya tinggal di ba...",
+   "expectedFile": "footage/semut-penenun-daun-jahit/vonis.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kota daun yang dijahit sutra bayi.",
+   "description": "Footage sesudahnya: Setiap sarang semut penenun adalah jahitan sutra larva yang menyatukan daun-daun kanopi hidup menjadi rumah kolektif. Ratusan ribu perajin k...",
+   "expectedFile": "footage/semut-penenun-daun-jahit/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/semut-penenun-daun-jahit/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

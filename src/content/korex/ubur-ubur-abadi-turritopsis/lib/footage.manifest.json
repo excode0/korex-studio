@@ -1,0 +1,79 @@
+{
+ "slug": "ubur-ubur-abadi-turritopsis",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ubur-ubur yang tak menua. Turritopsis mengulang hidupnya kembali menjadi bayi setelah dewasa dan menggagalkan kematian a...\"",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/prolog.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DEWASA, LUKA, MENUA — Jalan keluar lain ada.",
+   "description": "Footage bab: Jalan keluar lain ada. (Siklus normal terancam). Narasi: Seperti ubur-ubur lain, Turritopsis mencapai tahap dewasa berenang bebas setelah tumbuh dari polip mudanya. Pada titik dewasa, luka, atau penuaan itu biasanya b...",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/bab-1.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BERUBAH KEMBALI JADI POLIP — Bayi lagi dari dewasa.",
+   "description": "Footage bab: Bayi lagi dari dewasa. (Transdiferensiasi sel). Narasi: Sel-sel dewasa Turritopsis dapat bertransformasi langsung menjadi jenis sel lain dalam proses transdiferensiasi uniknya. Medusa dewasa itu tenggelam ke dasar la...",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/bab-2.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TUMBUH DEWASA LAGI — Hidup kedua ketiga dst.",
+   "description": "Footage bab: Hidup kedua ketiga dst. (Siklus berulang). Narasi: Polip muda hasil pembalikan itu kemudian tumbuh kembali menjadi ubur-ubur dewasa yang berenang bebas. Siklus dewasa-pembalikan-tumbuh itu dapat terulang berkali...",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/bab-3.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ABADI TEORETIS SAJA — Dimakan penyakit tetap.",
+   "description": "Footage bab: Dimakan penyakit tetap. (Di alam tetap rentan). Narasi: Di alam liar Turritopsis tetap dapat dimakan predator, terinfeksi penyakit, atau mati oleh lingkungan sekitarnya. Keabadian biologisnya hanya berarti bebas dari...",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/bab-4.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Abadi dari penuaan, bukan dari kematian.",
+   "description": "Footage penutup jawaban: Turritopsis membalik siklus hidupnya menjadi polip muda lewat transdiferensiasi seluler. Secara biologis bebas menua tetapi tetap rentan pre...",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/vonis.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ubur-ubur yang menolak tua.",
+   "description": "Footage sesudahnya: Setiap akhir siklus hidup adalah awal kembali menjadi bayi bagi Turritopsis dohrnii. Laut Mediterania menyimpan hewan yang membalikkan waktu...",
+   "expectedFile": "footage/ubur-ubur-abadi-turritopsis/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/ubur-ubur-abadi-turritopsis/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "lebah-tari-goyang",
+ "channel": "korex",
+ "title": "Lebah Menari untuk Menunjukkan Jalan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Lebah tidak punya peta, tapi ia bisa menggambarkannya dengan tarian. Gerakan angka delapan di sarang memberi tahu arah terbang lewat sudut terhadap Matahari, dan panjang goyangannya memberi tahu jarak. Penemunya, Karl von Frisch, memenangka",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ANGKA DELAPAN — Peta tanpa kertas.",
+   "dateLabel": "Di sarang gelap",
+   "brief": "Lebah yang kembali dengan makanan menari di permukaan sarang yang vertikal. Tariannya berbentuk angka delapan yang berpusat pada garis lurus bergoyang. Di dalam gelap total, penari lain hanya merasakan getaran dan sentuhan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SUDUT = ARAH — Kode arah matahari.",
+   "dateLabel": "Relatif terhadap Matahari",
+   "brief": "Sudut garis goyang dibaca terhadap vertikal sarang mewakili sudut bunga terhadap Matahari. Goyangan singkat ke kiri berarti belok kiri dari arah Matahari. Pengikut mengonversi tarian menjadi koordinat terbang di luar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LAMA = JARAK — Semakin lama semakin jauh.",
+   "dateLabel": "Durasi goyang",
+   "brief": "Berapa lama fase goyang berlangsung berkorelasi dengan seberapa jauh bunga berada. Tarian panjang berarti perjalanan kilometeran; tarian singkat berarti dekat. Pengikut tahu seberapa jauh harus terbang sebelum memeriksa ulang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · NOBEL UNTUK MEMBACA TARI — Bahasa yang terlihat.",
+   "dateLabel": "Karl von Frisch 1973",
+   "brief": "Karl von Frisch menghabiskan puluhan tahun memecahkan kode tarian ini. Ia menerima Nobel Fisiologi atau Kedokteran pada 1973 atas karyanya tentang komunikasi lebah. Tarian sederhana itu diakui sebagai salah satu sistem komunikasi hewan pali",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Peta yang ditarikan.",
+   "dateLabel": "Di mana-mana",
+   "brief": "Sudut tarian adalah arah, durasinya adalah jarak. Lebah menavigasi sarangnya dengan koreografi — dan manusia butuh Nobel untuk membacanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dialek sedikit berbeda.",
+   "dateLabel": "Etologi",
+   "brief": "Subspesies lebah punya dialek tarian sedikit berbeda soal jarak. Bahasa lebah ternyata punya logat regional.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lebah penari",
+   "caption": "Lebah pekerja yang kembali ke sarang dan menari untuk membagikan lokasi bunga.",
+   "role": "PENGIRIM PESAN",
+   "wikiTitle": "Waggle dance",
+   "sourceUrl": "https://www.youtube.com/watch?v=N63In2o8-xY",
+   "imageUrl": "https://i.ytimg.com/vi/N63In2o8-xY/maxresdefault.jpg",
+   "pageTitle": "ð  THE WAGGLE DANCE ð ð¯ - Kids Songs l Earth To Luna! - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lebah-penari",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lebah-penari.jpg",
+   "searchQuery": "Waggle dance waggle"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Karl von Frisch",
+   "caption": "Ahli etologi yang menguraikan bahasa tarian lebah dan meraih Nobel.",
+   "role": "NOBEL 1973",
+   "wikiTitle": "Karl von Frisch",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Karl_von_Frisch",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Karl_von_Frisch_-_Atelier_Veritas,_c._1926.jpg",
+   "pageTitle": "File:Karl von Frisch - Atelier Veritas, c. 1926.jpg",
+   "credit": "Stefanie Ludwig",
+   "license": "Public domain",
+   "targetPath": "photos/karl-von-frisch.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_von_Frisch_-_Atelier_Veritas,_c._1926.jpg?width=1400",
+   "existingFile": "photos/karl-von-frisch.jpg",
+   "sizeBytes": 120555
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sarang lebah madu",
+   "caption": "Permukaan sarang vertikal tempat tarian angka delapan dilakukan.",
+   "role": null,
+   "wikiTitle": "Waggle dance",
+   "sourceUrl": "https://www.science-sparks.com/do-the-waggle-dance/",
+   "imageUrl": "https://www.science-sparks.com/wp-content/uploads/2021/09/Waggle-Dance-diagram-2048x683.jpeg",
+   "pageTitle": "Do the Waggle Dance - Bee Facts for Kids",
+   "credit": "www.science-sparks.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sarang-lebah-madu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sarang-lebah-madu.jpg",
+   "searchQuery": "Waggle dance waggle"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sudut dan durasi goyang",
+   "caption": "Hubungan terukur antara sudut tarian terhadap arah bunga dan lamanya fase goyang terhadap jarak.",
+   "role": null,
+   "wikiTitle": "Waggle dance",
+   "sourceUrl": "https://www.youtube.com/watch?v=dnGcKjt9gT8",
+   "imageUrl": "https://i.ytimg.com/vi/dnGcKjt9gT8/maxresdefault.jpg",
+   "pageTitle": "Waggle Dance Instructions - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sudut-dan-durasi-goyang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sudut-dan-durasi-goyang.jpg",
+   "searchQuery": "Waggle dance waggle"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

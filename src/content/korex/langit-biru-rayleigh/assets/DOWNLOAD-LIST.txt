@@ -1,0 +1,59 @@
+DOWNLOAD LIST — langit-biru-rayleigh (channel korex)
+Judul: Kenapa Langit Biru — Rayleigh Scattering
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Rayleigh scattering, Lord Rayleigh, Kenapa Langit Biru
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Langit biru bukan karena memantulkan laut, dan bukan pula warna cahaya Matahari. Cahaya biru dilempar ke segala arah oleh molekul-molekul ud
+     Isi narasi:  Kenapa Langit Biru — Rayleigh Scattering
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bukan biru sejak awal.
+     Isi narasi:  Sinar Matahari di luar atmosfer tampak putih bersih. Putih itu sebenarnya campuran semua warna pelangi. Birunya langit lahir setelah cahaya masuk atmosfer.
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Biru tersebar ke mana-mana.
+     Isi narasi:  Molekul udara jauh lebih kecil daripada panjang gelombang cahaya. Benda sekecil itu menghamburkan biru jauh lebih kuat daripada merah. Ke mana pun kamu menoleh,
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Mata dan Matahari berperan.
+     Isi narasi:  Secara teknis ungu dihamburkan lebih kuat daripada biru. Tapi cahaya Matahari mengandung lebih sedikit ungu, dan mata kita kurang peka padanya. Kombinasi itu me
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Biru habis di tengah jalan.
+     Isi narasi:  Saat Matahari rendah, cahayanya menempuh lapisan udara jauh lebih panjang. Biru yang tersebar habis di tengah jalan, merah yang lolos menjadi dominan. Itulah me
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Biru adalah cahaya yang tersesat.
+     Isi narasi:  Langit biru karena molekul udara melempar biru ke segala arah. Senja merah membalik logikanya: hanya merah yang selamat menempuh perjalanan panjang.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dihitung untuk satelit dan iklim.
+     Isi narasi:  Hamburan Rayleigh diperhitungkan dalam penginderaan jauh satelit dan model iklim. Fenomena langit sehari-hari itu adalah hukum fisika yang bekerja terus.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

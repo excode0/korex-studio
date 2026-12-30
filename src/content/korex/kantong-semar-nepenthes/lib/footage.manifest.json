@@ -1,0 +1,79 @@
+{
+ "slug": "kantong-semar-nepenthes",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Serangga terperosok tenggelam di dalamnya. Kantong semar menjerat serangga dalam cairan pencerna kantongnya yang mematik...\"",
+   "expectedFile": "footage/kantong-semar-nepenthes/prolog.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DAUN JADI KANTONG PERANGKAP — Bibir licin mematikan.",
+   "description": "Footage bab: Bibir licin mematikan. (Kendi berisi cairan). Narasi: Daun kantong semar termodifikasi menjadi kantong berbentuk kendi yang menggantung dari ujung daunnya berisi cairan pencerna di dasarnya. Bibir kantong yang lici...",
+   "expectedFile": "footage/kantong-semar-nepenthes/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERPEROSOK TENGGELAM DI CAIRAN — Dinding licin kantong.",
+   "description": "Footage bab: Dinding licin kantong. (Serangga tak memanjat keluar). Narasi: Serangga yang mengejar nektar di bibir kantong yang licin itu mudah terperosok masuk ke dalam cairan pencerna di dasar kantongnya. Dinding dalam kantong yang sa...",
+   "expectedFile": "footage/kantong-semar-nepenthes/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DICERNA ENZIM KANTONGNYA — Tanah miskin dilengkapi serangga.",
+   "description": "Footage bab: Tanah miskin dilengkapi serangga. (Nitrogen dari mangsa). Narasi: Di dalam cairan pencerna kantongnya serangga mangsa yang tenggelam itu dilarutkan perlahan-lahan oleh enzim tumbuhan karnivora itu. Nutrisi nitrogen dan fosfat ...",
+   "expectedFile": "footage/kantong-semar-nepenthes/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RATUSAN SPESIES TROPIS BERAGAM — Kantong raksasa sampai kecil.",
+   "description": "Footage bab: Kantong raksasa sampai kecil. (Nepenthes Asia Tenggara). Narasi: Genus kantong semar Nepenthes mencakup ratusan spesies tropis dari Asia Tenggara yang kantongnya berukuran mungil hingga sebesar ember besar. Spesies-spesies ra...",
+   "expectedFile": "footage/kantong-semar-nepenthes/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kendi cair yang mencerna serangganya hidup-hidup.",
+   "description": "Footage penutup jawaban: Kantong semar menjerat serangga yang terperosok dari bibir licinnya ke dalam cairan pencerna kantongnya dan mencernanya menyerahkan nitrogen...",
+   "expectedFile": "footage/kantong-semar-nepenthes/vonis.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perangkap kendi pemakan serangga tropis.",
+   "description": "Footage sesudahnya: Setiap kantong semar adalah perangkap hidup berisi cairan pencerna yang menunggu serangga terperosok ke dalamnya di hutan tropis Asia Tengga...",
+   "expectedFile": "footage/kantong-semar-nepenthes/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kantong-semar-nepenthes/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "daun-musim-gugur-warna",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Hijau itu ditinggalkan, bukan dicat ulang. Saat klorofil rusak di musim gugur, warna asli daun terungkap — dan pohon men...\"",
+   "expectedFile": "footage/daun-musim-gugur-warna/prolog.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HIJAU ITU DITINGGALKAN — Topeng hijau dibuka.",
+   "description": "Footage bab: Topeng hijau dibuka. (Klorofil berhenti). Narasi: Saat hari memendek, pohon berhenti memproduksi klorofil baru. Klorofil yang ada terurai dan warna hijau fotosintesis memudar. Daun tidak dicat ulang — topeng hi...",
+   "expectedFile": "footage/daun-musim-gugur-warna/bab-1.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KUNING YANG SELALU ADA — Tidak tertutupi lagi.",
+   "description": "Footage bab: Tidak tertutupi lagi. (Karotenoid terungkap). Narasi: Pigmen karotenoid kuning dan oranye sudah lama berada di daun. Selama musim panas mereka tertutupi oleh dominasi klorofil hijau. Begitu hijau pergi, kuning-oran...",
+   "expectedFile": "footage/daun-musim-gugur-warna/bab-2.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MERAH YANG BARU DIBUAT — Produksi musim gugur.",
+   "description": "Footage bab: Produksi musim gugur. (Antosianin dari gula). Narasi: Warna merah dan ungu diproduksi baru oleh pohon menjelang daun gugur. Gula yang terperangkap di daun diubah menjadi pigmen antosianin. Hari cerah dan malam ding...",
+   "expectedFile": "footage/daun-musim-gugur-warna/bab-3.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAMPU LALU LINTAS ALAM — Hijau ke kuning ke merah.",
+   "description": "Footage bab: Hijau ke kuning ke merah. (Urutan warna). Narasi: Urutan musim gugur berjalan hijau ke kuning-oranye lalu merah sebelum daun jatuh. Pohon berpigmen berbeda menunjukkan urutan dan intensitas berbeda. Hutan berik...",
+   "expectedFile": "footage/daun-musim-gugur-warna/bab-4.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Musim gugur adalah pengungkapan, bukan pengecatan.",
+   "description": "Footage penutup jawaban: Klorofil pergi, karotenoid lama terungkap, antosianin baru diproduksi dari gula. Palet musim gugur adalah tiga pigmen yang bergiliran tampil...",
+   "expectedFile": "footage/daun-musim-gugur-warna/vonis.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Daun jatuh menjadi pupuk.",
+   "description": "Footage sesudahnya: Daun gugur yang terurai mengembalikan nutrien ke tanah hutan. Siklus warna itu berputar lagi setiap tahun berikutnya....",
+   "expectedFile": "footage/daun-musim-gugur-warna/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/daun-musim-gugur-warna/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

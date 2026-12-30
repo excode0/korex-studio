@@ -1,0 +1,79 @@
+{
+ "slug": "wombat-kotoran-kubus",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kotorannya berbentuk kubus. Wombat Australia mengeluarkan kotoran kotak yang ditumpuknya sebagai penanda wilayah di huta...\"",
+   "expectedFile": "footage/wombat-kotoran-kubus/prolog.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KUBUS DI BATU — Tak menggelinding pergi.",
+   "description": "Footage bab: Tak menggelinding pergi. (Penanda teritorial). Narasi: Wombat menumpuk kotorannya di batu, kayu mati, dan tempat-tempat tinggi di wilayahnya. Kubus-kubus kecil berbau menyengat itu menjadi rambu batas teritorial yan...",
+   "expectedFile": "footage/wombat-kotoran-kubus/bab-1.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · USUS SEBAGAI CETAKAN — Segmen menekan ritmis.",
+   "description": "Footage bab: Segmen menekan ritmis. (Elastisitas berbeda). Narasi: Usus wombat memiliki segmen-segmen dengan elastisitas berbeda sepanjang panjangnya yang berkelok. Gerakan ritmis segmen-segmen itu menekankan massa kotoran menj...",
+   "expectedFile": "footage/wombat-kotoran-kubus/bab-2.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU DI DUNIA HEWAN — Tak ada hewan lain.",
+   "description": "Footage bab: Tak ada hewan lain. (Keunikan biologis). Narasi: Tidak ada hewan lain di Bumi yang diketahui menghasilkan kotoran berbentuk kubus sempurna persis seperti wombat. Bentuk kubus itu adalah efek samping tak diseng...",
+   "expectedFile": "footage/wombat-kotoran-kubus/bab-3.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BAU BICARA WILAYAH — Batas ditulis kotoran.",
+   "description": "Footage bab: Batas ditulis kotoran. (Komunikasi bau). Narasi: Tumpukan kubus berbau adalah bahasa batas teritorial wombat kepada sesama marsupial di hutannya. Wombat lain membaca bau dan ketinggian tumpukan itu sebagai pes...",
+   "expectedFile": "footage/wombat-kotoran-kubus/bab-4.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kubus yang tidak menggelinding.",
+   "description": "Footage penutup jawaban: Usus elastis wombat mencetak kotoran kubus dua sentimeter yang ritmis. Tumpukannya menjadi penanda teritorial yang bertahan di tempat....",
+   "expectedFile": "footage/wombat-kotoran-kubus/vonis.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satu-satunya tukang kubus alami.",
+   "description": "Footage sesudahnya: Tidak ada hewan lain yang menghasilkan kotoran berbentuk kotak sempurna. Anatomi usus menulis geometri ke dalam perilaku tersederhana hewan....",
+   "expectedFile": "footage/wombat-kotoran-kubus/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/wombat-kotoran-kubus/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

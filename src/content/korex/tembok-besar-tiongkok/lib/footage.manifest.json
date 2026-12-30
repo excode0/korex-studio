@@ -1,0 +1,79 @@
+{
+ "slug": "tembok-besar-tiongkok",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu-satunya bangunan yang terlihat dari Bulan? Astronot pertama yang pergi ke sana membantahnya: dari orbit pun Tembok ...\"",
+   "expectedFile": "footage/tembok-besar-tiongkok/prolog.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BUKAN SATU TEMBOK — Jaringan, bukan garis tunggal.",
+   "description": "Footage bab: Jaringan, bukan garis tunggal. (Banyak dinasti, banyak cabang). Narasi: Tembok Besar adalah jaringan dinding yang dibangun banyak dinasti selama berabad-abad. Bagian Ming yang terkenal hanya sebagian dari keseluruhan. Menganggapnya ...",
+   "expectedFile": "footage/tembok-besar-tiongkok/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 21.196 KILOMETER — Setengah keliling Bumi.",
+   "description": "Footage bab: Setengah keliling Bumi. (Survei resmi 2012). Narasi: Survei Tiongkok 2012 menghitung total semua dindingnya sekitar 21.196 kilometer. Itu setengah keliling Bumi bila direntangkan. Angka itu termasuk cabang, parit,...",
+   "expectedFile": "footage/tembok-besar-tiongkok/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MITOS DARI BULAN — Klaim yang bertahan karena enak.",
+   "description": "Footage bab: Klaim yang bertahan karena enak. (Dibantah astronot). Narasi: Astronot dari berbagai misi menyatakan tembok tak terlihat mata telanjang dari orbit. Dari Bulan, mustahil — tembok itu terlalu tipis dan menyatu dengan lanskap...",
+   "expectedFile": "footage/tembok-besar-tiongkok/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DIBANGUN ULANG TERUS — Penjaga warisan raksasa.",
+   "description": "Footage bab: Penjaga warisan raksasa. (Perawatan darurat). Narasi: Era modern memfokuskan preservasi pada bagian-bagian paling ikonik dan rentan. Erosi, bahan bangunan diambil warga, dan cuaca menggerogoti dinding kuno. Tembok ...",
+   "expectedFile": "footage/tembok-besar-tiongkok/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terpanjang nyata, terlihat mitos.",
+   "description": "Footage penutup jawaban: Total temboknya 21.196 km — tetapi tidak terlihat mata telanjang dari Bulan. Faktanya cukup gila tanpa perlu mitos antariksa....",
+   "expectedFile": "footage/tembok-besar-tiongkok/vonis.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Warisan Dunia sejak 1987.",
+   "description": "Footage sesudahnya: Tembok Besar masuk daftar Warisan Dunia UNESCO pada 1987. Astronot masih terus membantah mitosnya sambil mengagumi aslinya....",
+   "expectedFile": "footage/tembok-besar-tiongkok/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tembok-besar-tiongkok/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

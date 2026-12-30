@@ -1,0 +1,79 @@
+{
+ "slug": "lumba-lumba-echolokasi",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Melihat dengan suara kliknya. Lumba-lumba hidung botol menavigasi berburu memakai klik sonar echolocation dahinya....\"",
+   "expectedFile": "footage/lumba-lumba-echolokasi/prolog.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KLIK ULTRASONIK DARI HIDUNG — Tidak terdengar manusia biasa.",
+   "description": "Footage bab: Tidak terdengar manusia biasa. (Sonar dahi lumba). Narasi: Di dalam saluran hidungnya di dahi, lumba-lumba menghasilkan klik-klik ultrasonik sangat pendek yang memfokuskan melon lemak kepalanya ke depan. Klik ultrasonik...",
+   "expectedFile": "footage/lumba-lumba-echolokasi/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELON MEMFOKUSKAN BERKAS — Klik terarah presisi.",
+   "description": "Footage bab: Klik terarah presisi. (Lemak dahi lensa suara). Narasi: Melon lemak besar di dahi lumba-lumba berfungsi sebagai lensa akustik yang memfokuskan klik-klik sonar hidungnya menjadi berkas suara terarah ke depan. Berkas t...",
+   "expectedFile": "footage/lumba-lumba-echolokasi/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RAHANG MENERIMA PANTULAN — Gema menjadi gambar.",
+   "description": "Footage bab: Gema menjadi gambar. (Telinga dalam bawah air). Narasi: Gema pantulan klik sonar itu dari ikan dan rintangan di depannya kembali diterima rahang bawah lumba-lumba yang berongga lemak di dalamnya. Getaran gemaditerusk...",
+   "expectedFile": "footage/lumba-lumba-echolokasi/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PETA AKUSTIK TIGA DIMENSI — Lebih baik dari mata.",
+   "description": "Footage bab: Lebih baik dari mata. (Melihat dengan suara). Narasi: Dari pola gema yang kembali itu lumba-lumba hidung botol menyusun peta akustik tiga dimensi tentang posisi, ukuran, dan gerakan mangsanya di depannya. Peta sona...",
+   "expectedFile": "footage/lumba-lumba-echolokasi/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Melihat dengan klik sonar dahinya.",
+   "description": "Footage penutup jawaban: Lumba-lumba hidung botol menghasilkan klik ultrasonik yang difokuskan melon lemak dahinya menjadi berkas sonar terarah memantul dari mangsa ...",
+   "expectedFile": "footage/lumba-lumba-echolokasi/vonis.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mata akustik yang lebih baik dari mata.",
+   "description": "Footage sesudahnya: Lumba-lumba hidung botol tidak mengandalkan matanya di air keruh melainkan klik sonar dahinya yang memantul membentuk gambar lingkungannya. ...",
+   "expectedFile": "footage/lumba-lumba-echolokasi/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lumba-lumba-echolokasi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

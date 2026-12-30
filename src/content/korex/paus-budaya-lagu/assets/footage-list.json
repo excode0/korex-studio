@@ -1,0 +1,226 @@
+{
+ "slug": "paus-budaya-lagu",
+ "channel": "korex",
+ "title": "Lagu Paus Bungkuk Menyebar Seperti Mode",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Lagu paus bisa viral. Paus bungkuk menyalin lagu tetangganya antarsamudra — budaya menyebar di bawah laut tanpa satu sekolah pun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LAGU YANG BERUBAH — Tidak pernah statis.",
+   "dateLabel": "Musim ke musim",
+   "brief": "Paus bungkuk jantan menyanyikan lagu panjang yang rumit selama musim kawin. Lagu itu berubah dari musim ke musim — ditambah dan dibuang elemennya. Tidak ada dua musim dengan lagu yang persis sama di populasi yang sama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MENYEBAR ANTARPOPULASI — Mode bawah laut.",
+   "dateLabel": "Gelombang Pasifik",
+   "brief": "Varian lagu baru muncul di satu populasi lalu menular ke populasi tetangga di samudra yang sama. Penyebaran itu bergerak bertahap melintasi Pasifik dari musim ke musim. Para ilmuwan menyebutnya difusi budaya vokal antar populasi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DIALEK SAMUDRA BERBEDA — Aksen berisi lagu.",
+   "dateLabel": "Wilayah berbeda",
+   "brief": "Populasi di samudra berbeda mempertahankan dialek lagu yang berbeda satu sama lain. Perbatasan dialek itu bergerak mengikuti arah penyebaran musimnya. Peta lagu paus menjadi peta budaya yang hidup di air.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TANPA SEKOLAH, TETAP BELAJAR — Budaya tanpa guru formal.",
+   "dateLabel": "Pembelajaran sosial",
+   "brief": "Paus muda mempelajari lagu dengan mendengarkan paus dewasa di sekitarnya. Tidak ada sekolah paus — hanya telinga yang terbuka di lautan. Budaya vokal itu membuktikan pembelajaran sosial bukan milik manusia saja.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lagu yang menjadi mode samudra.",
+   "dateLabel": "Etologi Kelautan",
+   "brief": "Varian lagu paus bungkuk menyebar antarpopulasi Pasifik dari musim ke musim. Budaya vokal bergerak di bawah gelombang tanpa satu pun sekolah.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dialek terus bergerak.",
+   "dateLabel": "Samudra Pasifik",
+   "brief": "Lagu musim berikutnya akan kembali berubah dan menyebar dengan pola yang sama. Samudra terus menjadi radio budaya terbesar di planet ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lagu paus bungkuk",
+   "caption": "Nyanyian kompleks jantan yang berubah musiman dan menyebar antarpopulasi.",
+   "role": "BUDAYA VOKAL",
+   "wikiTitle": "Humpback whale song",
+   "sourceUrl": "https://www.youtube.com/watch?v=Jhkxb_qiy9Y",
+   "imageUrl": "https://i.ytimg.com/vi/Jhkxb_qiy9Y/maxresdefault.jpg",
+   "pageTitle": "60 MINUTES SONG OF HUMPBACK WHALES IN HD. IMMEDIATE RELAXATION. - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lagu-paus-bungkuk",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lagu-paus-bungkuk.jpg",
+   "searchQuery": "Humpback whale song whale"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Populasi Pasifik",
+   "caption": "Jejaring samudra tempat varian lagu menyebar dari populasi ke populasi.",
+   "role": "LINTAS SAMUDRA",
+   "wikiTitle": "Humpback whale",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Humpback_Whale",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Humpback_whale_%28Megaptera_novaeangliae%29_calf_Moorea_2.jpg/960px-Humpback_whale_%28Megaptera_novaeangliae%29_calf_Moorea_2.jpg",
+   "pageTitle": "Humpback whale - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/populasi-pasifik.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg?width=1400",
+   "existingFile": "photos/populasi-pasifik.jpg",
+   "sizeBytes": 2256270,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/populasi-pasifik.jpg",
+   "searchQuery": "Humpback whale whale"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Samudra Pasifik",
+   "caption": "Lautan tempat gelombang lagu paus menyebar antarpopulasi selama musim kawin.",
+   "role": null,
+   "wikiTitle": "Pacific Ocean",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_en.png",
+   "pageTitle": "File:Pacific Ocean - en.png",
+   "credit": "CIA World Factbook",
+   "license": "Public domain",
+   "targetPath": "photos/samudra-pasifik.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_Ocean_-_en.png?width=1400",
+   "existingFile": "photos/samudra-pasifik.png",
+   "sizeBytes": 16510
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Difusi lagu antarpopulasi",
+   "caption": "Bukti lagu baru menyebar bertahap melintasi populasi Pasifik dari musim ke musim.",
+   "role": null,
+   "wikiTitle": "Humpback whale song",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=M01-qBei5J0",
+   "imageUrl": "https://i.ytimg.com/vi/M01-qBei5J0/maxresdefault.jpg",
+   "pageTitle": "Humpback Whale Song, Humpback Whale Singing Live...watch till end! - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/difusi-lagu-antarpopulasi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/difusi-lagu-antarpopulasi.jpg",
+   "searchQuery": "Humpback whale song whale"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

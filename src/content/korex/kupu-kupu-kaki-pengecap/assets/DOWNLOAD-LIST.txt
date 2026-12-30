@@ -1,0 +1,61 @@
+DOWNLOAD LIST — kupu-kupu-kaki-pengecap (channel korex)
+Judul: Kupu-kupu Mengecap dengan Kaki
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Butterfly, Kupu-kupu Mengecap dengan Kaki
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kupu-kupu tidak punya lidah seperti kita. Cara ia mencicipi daun — calon makanan anaknya — adalah menginjaknya. Di ujung kakinya tersembunyi
+     Isi narasi:  Kupu-kupu Mengecap dengan Kaki
+     Sumber ditemukan sebelumnya (authentic): archive.org:220802-loona-butterfly-los-angeles-4-k — 220802 LOONA (이달의 소녀) Butterfly LOS ANGELES 4 K
+       -> https://archive.org/download/220802-loona-butterfly-los-angeles-4-k/220802%20LOONA%20%28%EC%9D%B4%EB%8B%AC%EC%9D%98%20%EC%86%8C%EB%85%80%29%20-%20Butterfly-%20LOS%20ANGELES%204K.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Injak dulu, nilai kemudian.
+     Isi narasi:  Saat kupu-kupu hinggap di daun, ia tidak langsung tahu daun itu aman. Ujung kakinya mencicipi permukaan daun dan membaca senyawa kimianya. Langkah pertama kupu-
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu daun bisa menentukan hidup.
+     Isi narasi:  Kupu-kupu betina menghabiskan banyak waktu memilih daun untuk telurnya. Ulat yang menetas umumnya hanya bisa makan satu jenis tumbuhan inang. Salah pilih daun b
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Gula terbaca jauh lebih kuat.
+     Isi narasi:  Reseptor kaki kupu-kupu sangat peka terhadap gula dibanding lidah manusia. Ia juga membaca senyawa pahit dan khas tumbuhan inang. Kaki mungil ini adalah panel i
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Ketuk, cicip, putuskan.
+     Isi narasi:  Banyak kupu-kupu mengetuk daun berulang kali sebelum bertelur. Setiap ketukan adalah sampel kimia baru yang dibaca kakinya. Baru setelah cocok, telur diletakkan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Kaki adalah lidah.
+     Isi narasi:  Kupu-kupu mencicipi dunia dengan kakinya, bukan mulutnya. Setiap langkah di daun adalah keputusan hidup-mati bagi keturunannya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Menjadi inspirasi sensor kimia.
+     Isi narasi:  Reseptor pengecap kupu-kupu diteliti untuk sensor kimia mini. Panel rasa paling sensitif di alam ternyata berukuran sepersekian milimeter.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

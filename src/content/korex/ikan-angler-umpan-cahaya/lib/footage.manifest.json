@@ -1,0 +1,79 @@
+{
+ "slug": "ikan-angler-umpan-cahaya",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Umpannya menyala sendiri. Ikan angler menggantung lentera bakteri bercahaya di depan mulutnya untuk memikat mangsa di ge...\"",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/prolog.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GELAP TANPA MATAHARI — Cahaya hanya dari makhluk.",
+   "description": "Footage bab: Cahaya hanya dari makhluk. (Laut dalam zona bathial). Narasi: Di kedalaman ratusan meter, cahaya Matahari sama sekali tidak pernah mencapai dasar laut. Hewan-hewan di sana harus menciptakan cahayanya sendiri atau hidup sep...",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/bab-1.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LENTERA BERISI BAKTERI — Bakteri menyala untuknya.",
+   "description": "Footage bab: Bakteri menyala untuknya. (Esca simbiotik). Narasi: Di ujung tangkai di atas mulutnya, betina angler menggantung organ esca berisi bakteri bercahaya. Bakteri simbiotik itu menyala terus-menerus di dalam lentera t...",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/bab-2.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MANGSA DATANG SENDIRI — Masuk ke mulut raksasa.",
+   "description": "Footage bab: Masuk ke mulut raksasa. (Pancing cahaya). Narasi: Ikan kecil yang penasaran berenang mendekati świet... cahaya lentera yang terlihat menggoda di gelap. Mereka mendekati sumber cahaya itu tepat ke mulut raksasa ...",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/bab-3.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BETINA RAKSASA, JANTAN KECIL — Jantan menempel seumur hidup.",
+   "description": "Footage bab: Jantan menempel seumur hidup. (Dimorfisme ekstrem). Narasi: Betina angler berukuran raksasa dibanding jantannya yang mungil dan berumur pendek. Jantan beberapa spesies menempel permanen pada tubuh betina setelah kawin. G...",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/bab-4.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Lentera hidup memikat kematian.",
+   "description": "Footage penutup jawaban: Bakteri simbiotik menyalakan umpan esca di atas mulut angler. Mangsa datang sendiri ke cahaya yang menelannya....",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/vonis.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Di gelap, cahaya adalah bahasa.",
+   "description": "Footage sesudahnya: Ikan angler berbicara cahaya kepada mangsa yang penasaran. Lentera bakteri adalah pancing tertua di kedalaman tak bermatahari....",
+   "expectedFile": "footage/ikan-angler-umpan-cahaya/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/ikan-angler-umpan-cahaya/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

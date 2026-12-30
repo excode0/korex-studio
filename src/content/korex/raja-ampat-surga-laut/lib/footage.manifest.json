@@ -1,0 +1,79 @@
+{
+ "slug": "raja-ampat-surga-laut",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pusat kehidupan laut Bumi ada di Papua Barat Daya. Di perairan Raja Ampat, penyelam bisa melihat lebih banyak jenis ikan...\"",
+   "expectedFile": "footage/raja-ampat-surga-laut/prolog.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · EMPAT RAJA — Namanya berarti empat raja.",
+   "description": "Footage bab: Namanya berarti empat raja. (Papua Barat Daya). Narasi: Raja Ampat secara harfiah berarti empat raja. Itu merujuk pada empat pulau besarnya: Waigeo, Batanta, Salawati, dan Misool. Di antara keempatnya tersebar ratusa...",
+   "expectedFile": "footage/raja-ampat-surga-laut/bab-1.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JANTUNG SEGITIGA KARANG — Titik paling kaya di lautan.",
+   "description": "Footage bab: Titik paling kaya di lautan. (Segitiga Karang). Narasi: Raja Ampat berada di jantung Segitiga Karang, kawasan laut yang membentang dari Indonesia sampai Pasifik. Para ilmuwan menyebutnya episentrum keanekaragaman hay...",
+   "expectedFile": "footage/raja-ampat-surga-laut/bab-2.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RIBUAN IKAN — Satu perairan, ribuan spesies.",
+   "description": "Footage bab: Satu perairan, ribuan spesies. (Hasil survei). Narasi: Survei mencatat lebih dari 1.500 spesies ikan karang di perairan Raja Ampat. Itu sekitar seperempat dari seluruh spesies ikan laut yang dikenal sains. Belum lag...",
+   "expectedFile": "footage/raja-ampat-surga-laut/bab-3.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KARANG YANG HIDUP — Taman di bawah permukaan.",
+   "description": "Footage bab: Taman di bawah permukaan. (Terumbu dangkal). Narasi: Di perairan dangkalnya, terumbu karang tumbuh dalam berbagai bentuk dan warna. Arus laut membawa nutrien dan larva dari seluruh Pasifik ke sini. Itulah bahan ba...",
+   "expectedFile": "footage/raja-ampat-surga-laut/bab-4.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bukan cuma indah, tapi pusat kehidupan.",
+   "description": "Footage penutup jawaban: Raja Ampat adalah titik paling kaya di lautan Bumi versi survei modern. Empat pulau besar, ribuan spesies, dan satu ekosistem yang dijaga du...",
+   "expectedFile": "footage/raja-ampat-surga-laut/vonis.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dijaga sebagai kawasan konservasi laut.",
+   "description": "Footage sesudahnya: Sebagian besar perairan Raja Ampat kini masuk kawasan konservasi laut dan taman nasional. Setiap survei baru masih menemukan spesies yang be...",
+   "expectedFile": "footage/raja-ampat-surga-laut/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/raja-ampat-surga-laut/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

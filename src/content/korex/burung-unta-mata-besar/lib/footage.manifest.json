@@ -1,0 +1,79 @@
+{
+ "slug": "burung-unta-mata-besar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Mata unta lebih besar dari otaknya. Burung unta memiliki mata terbesar di antara hewan darat yang melebihi ukuran otakny...\"",
+   "expectedFile": "footage/burung-unta-mata-besar/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MATA LIMA SENTIMETER — Bola mata raksasa.",
+   "description": "Footage bab: Bola mata raksasa. (Terbesar di darat). Narasi: Mata burung unta dapat mencapai diameter sekitar lima sentimeter pada individu dewasa yang penuh tumbuh. Ukuran itu menjadikannya mata terbesar di antara semua ...",
+   "expectedFile": "footage/burung-unta-mata-besar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEBIH BESAR DARI OTAK — Bola mata mengalahkan otak.",
+   "description": "Footage bab: Bola mata mengalahkan otak. (Perbandingan mustahil). Narasi: Otak unta dewasa yang kecil sering berukuran lebih kecil daripada bola matanya sendiri yang raksasa. Perbandingan anatomi yang terdengar mustahil itu benar-bena...",
+   "expectedFile": "footage/burung-unta-mata-besar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PENGAWAS SABANA JAUH — Singa terlihat awal.",
+   "description": "Footage bab: Singa terlihat awal. (Deteksi predator). Narasi: Dari leher panjangnya yang tegak, mata raksasa unta memindai cakrawala sabana terbuka dengan sangat tajam. Predator yang bergerak jauh di kejauhan terdeteksi un...",
+   "expectedFile": "footage/burung-unta-mata-besar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TAK BISA TERBANG, HARUS MELIHAT — Lari dan lihat jauh.",
+   "description": "Footage bab: Lari dan lihat jauh. (Kompensasi indra). Narasi: Burung unta tidak dapat terbang atau bersembunyi sehingga pelarian dan penglihatan jauh adalah andalannya. Mata raksasanya berfungsi sebagai menara pengawas bio...",
+   "expectedFile": "footage/burung-unta-mata-besar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mata yang mengalahkan otaknya sendiri.",
+   "description": "Footage penutup jawaban: Mata unta hingga lima sentimeter adalah yang terbesar di antara hewan darat. Otaknya yang kecil sering lebih mungil daripada bola matanya se...",
+   "expectedFile": "footage/burung-unta-mata-besar/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menara pengawas sabana yang hidup.",
+   "description": "Footage sesudahnya: Leher tegak dan mata lima sentimeter menjadikan unta pengawas terbaik sabana terbuka. Tanpa sayap terbang, penglihatannya adalah keselamatan...",
+   "expectedFile": "footage/burung-unta-mata-besar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-unta-mata-besar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

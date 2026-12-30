@@ -1,0 +1,79 @@
+{
+ "slug": "hiu-hantu-chimaera-csiro",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ukuran tubuhnya lebih dari 1,8 meter. Chimaera baru dari laut dalam Australia membuat ilmuwan CSIRO dideskripsikan sebag...\"",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/prolog.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LAUT DALAM YANG GELAP — Kerabat hiu yang terlupakan.",
+   "description": "Footage bab: Kerabat hiu yang terlupakan. (Australia). Narasi: Chimaera adalah ikan bertulang rawan yang berkerabat jauh dengan hiu dan pari. Mereka hidup di kedalaman ratusan meter tempat cahaya matahari nyaris tak sampai....",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/bab-1.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MATA BERCAHAYA CERMIN — Cermin di dalam mata.",
+   "description": "Footage bab: Cermin di dalam mata. (Adaptasi gelap). Narasi: Mata chimaera memiliki lapisan reflektif yang memantulkan cahaya kembali ke retina. Adaptasi itu menggandakan peluang menangkap foton langka di kedalaman gelap....",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/bab-2.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIANTARA JUTAAN SPESIES — Baru diakui sains.",
+   "description": "Footage bab: Baru diakui sains. (Deskripsi 2026). Narasi: Pada 2026 ilmuwan CSIRO mendeskripsikan satu spesies chimaera dari perairan Australia sebagai spesies baru. Deskripsi itu berdasar gabungan morfologi tubuh dan ...",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/bab-3.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAUT MASIH MENYIMPAN NAMA — Daftar terus bertambah.",
+   "description": "Footage bab: Daftar terus bertambah. (Status taksonomi). Narasi: Laut dalam diperkirakan masih menyimpan jutaan spesies yang belum dideskripsikan sains. Setiap spesies baru mengubah peta keragaman dan rantai makanan di sana. ...",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/bab-4.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Baru di atas kertas, lama di laut.",
+   "description": "Footage penutup jawaban: Chimaera ini hidup jauh sebelum namanya ditulis manusia. Ilmuwan CSIRO baru pada 2026 yang memberinya pengakuan formal....",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/vonis.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Laut dalam masih berbisik nama.",
+   "description": "Footage sesudahnya: Spesies lain di kedalaman Australia menunggu dideskripsikan serupa. Setiap nama baru adalah satu cabang pohon kehidupan yang terpetakan....",
+   "expectedFile": "footage/hiu-hantu-chimaera-csiro/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/hiu-hantu-chimaera-csiro/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

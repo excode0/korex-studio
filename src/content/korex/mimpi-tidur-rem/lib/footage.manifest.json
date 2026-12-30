@@ -1,0 +1,79 @@
+{
+ "slug": "mimpi-tidur-rem",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Setiap 90 menit, otakmu memasuki tidur REM yang aneh. Fase ini ditemukan pada 1953 — dan untuk apa persisnya kita bermim...\"",
+   "expectedFile": "footage/mimpi-tidur-rem/prolog.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 1953, MATA BERGERAK — Tanda di balik kelopak.",
+   "description": "Footage bab: Tanda di balik kelopak. (Aserinsky & Kleitman). Narasi: Pada 1953 Eugene Aserinsky dan Nathaniel Kleitman melaporkan gerakan mata cepat saat tidur. Subjek yang dibangunkan pada fase itu melaporkan mimpi vivid. Fase b...",
+   "expectedFile": "footage/mimpi-tidur-rem/bab-1.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TUBUH LUMPUH SEMENTARA — Aman dalam mimpi.",
+   "description": "Footage bab: Aman dalam mimpi. (Atonia otot). Narasi: Selama REM, otot rangka-Volunter praktis lumpuh. Kelumpuhan sementara ini mencegah tubuh memeragakan mimpi. Otak yang aktif di tengah tubuh yang diam adalah par...",
+   "expectedFile": "footage/mimpi-tidur-rem/bab-2.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SIKLUS SEMBILAN PULUH MENIT — Porsi REM membesar ke pagi.",
+   "description": "Footage bab: Porsi REM membesar ke pagi. (Berulang semalaman). Narasi: Tidur manusia berputar melalui fase-fasenya kira-kira tiap sembilan puluh menit. Episode REM pertama singkat; yang dekat pagi jauh lebih panjang. Karena itu mim...",
+   "expectedFile": "footage/mimpi-tidur-rem/bab-3.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · UNTUK APA BERMIMPI? — Emosi, memori, atau sampingan?",
+   "description": "Footage bab: Emosi, memori, atau sampingan? (Pertanyaan terbuka). Narasi: Teori mengaitkan mimpi dengan pemrosesan emosi dan konsolidasi memori. Teori lain menganggap mimpi sekadar produk samping aktivitas otak REM. Sains belum mengun...",
+   "expectedFile": "footage/mimpi-tidur-rem/bab-4.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bioskop malam tanpa proyektor.",
+   "description": "Footage penutup jawaban: REM adalah fase otak aktif dengan tubuh lumpuh, berputar tiap ±90 menit. Mimpinya vivid, fungsinya masih misteri yang produktif....",
+   "expectedFile": "footage/mimpi-tidur-rem/vonis.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Diteliti di semua lab tidur.",
+   "description": "Footage sesudahnya: Elektroensefalografi modern memetakan REM dengan presisi jauh melampaui 1953. Mata yang bergerak di balik kelopak itu masih menyimpan pertan...",
+   "expectedFile": "footage/mimpi-tidur-rem/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/mimpi-tidur-rem/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

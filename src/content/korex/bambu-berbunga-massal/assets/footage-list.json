@@ -1,0 +1,222 @@
+{
+ "slug": "bambu-berbunga-massal",
+ "channel": "korex",
+ "title": "Bambu Berbunga Massal — Hutan yang Berbunga Sekaligus Mati",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Berbunga sekali lalu mati semua. Bambu tropis berbunga serentak seumur hidupnya lalu mati massal di hutan Asia.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DEKADE TANPA BUNGA SEKALI — Rumpun bambu menunggu.",
+   "dateLabel": "Tumbuh vegetatif puluhan tahun",
+   "brief": "Tegakan-tegakan bambu tropis tumbuh vegetatif selama puluhan tahun tanpa pernah berbunga sama sekali sepanjang hidupnya itu. Selama dekade-dekade itu rumpun bambu hanya memperbanyak batangnya secara vegetatif tanpa menghasilkan biji apa pun",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MEKAR SERENTAK SELURUH HUTAN — Satu tahun luar biasa.",
+   "dateLabel": "Gregarious flowering terjadi",
+   "brief": "Pada satu tahun tertentu yang telah ditentukan jam biologisnya seluruh populasi bambu satu spesies itu berbunga serentak di seluruh hutan tropis habitatnya. Pembungaan serentak gregarious itu menghasilkan ledakan biji dalam jumlah raksasa y",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SETELAH BERBUNGA SEMUA MATI — Energi habis berbiji.",
+   "dateLabel": "Kematian massal tegakan",
+   "brief": "Setelah menghasilkan biji dalam jumlah raksasa itu seluruh tegakan bambu yang berbunga massal kemudian mati secara serentak di hutan tropisnya. Kematian massal itu terjadi karena seluruh energi hidup bambu telah habis dibayarkan untuk satu ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PENGERAT MELEDAK POPULASINYA — Ledakan ekologis sesudahnya.",
+   "dateLabel": "Biji melimpah mengundang",
+   "brief": "Ledakan biji bambu yang melimpah itu kemudian mendatangkan ledakan populasi hewan pengerat pemakan biji di hutan-hutan tropis yang terdampak pembungaan massal itu. Populasi tikus dan hewan pemakan biji lainnya melonjak drastis memakan biji-",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sekali berbunga, hutan berubah total.",
+   "dateLabel": "Ekologi bambu",
+   "brief": "Bambu gregarious flowering mekar serentak seumur hidupnya puluhan tahun sekali menghasilkan biji raksasa lalu seluruh tegakannya mati massal. Ledakan biji itu mendatangkan ledakan populasi hewan pengerat pemakan biji di hutan tropis yang te",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hutan yang berbunga lalu lenyap bersamaan.",
+   "dateLabel": "Hutan tropis",
+   "brief": "Tidak ada pohon lain yang menunggu puluhan tahun untuk sekali berbunga lalu mati serentak seperti bambu gregarious flowering tropis itu. Sinkronisasi mekar dan mati massalnya adalah salah satu strategi reproduksi paling ekstrem yang pernah ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bambu berbunga massal gregarious",
+   "caption": "Bambu tropis berbunga serentak seumur hidupnya puluhan tahun lalu mati massal setelah bijinya melimpah di hutan-hutan tropisnya.",
+   "role": "MEKAR SERENTAK MATI",
+   "wikiTitle": "Gregarious flowering",
+   "sourceUrl": "https://ebmaterial.com/blogs-detail/the-flowering-cycle-of-mao-bamboo",
+   "imageUrl": "https://ueeshop.ly200-cdn.com/u_file/UPAW/UPAW689/2505/photo/72c99412da.png",
+   "pageTitle": "China moso bamboo flowering cycle",
+   "credit": "ebmaterial.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bambu-berbunga-massal-gregarious",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bambu-berbunga-massal-gregarious.jpg",
+   "searchQuery": "Gregarious flowering bamboo"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ledakan biji bambu hutan",
+   "caption": "Produksi biji raksasa pembungaan massal bambu yang mendatangkan ledakan populasi hewan pemakan biji di hutan tropisnya sesudahnya.",
+   "role": "BIJI MELIMPAH",
+   "wikiTitle": "Bamboo seeding",
+   "sourceUrl": "https://bambubatu.com/bamboo-flowering-a-botanical-phenomenon/bamboo-flowering-cycle/",
+   "imageUrl": "https://bambubatu.com/wp-content/uploads/2019/06/Bamboo-flowering-cycle.jpeg",
+   "pageTitle": "Bamboo flowering cycle - Bambu Batu",
+   "credit": "bambubatu.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ledakan-biji-bambu-hutan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ledakan-biji-bambu-hutan.jpg",
+   "searchQuery": "Bamboo seeding Gregarious flowering"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan bambu tropis Asia Afrika Amerika",
+   "caption": "Hutan-hutan tropis tempat bambu gregarious flowering mekar serentak puluhan tahun sekali lalu mati massal di seluruh tegakannya.",
+   "role": null,
+   "wikiTitle": "Tropical bamboo forests",
+   "sourceUrl": "https://environesia.co.id/blog/10-Fakta-Menakjubkan-tentang-Hutan-Hujan-Tropis-Indonesia",
+   "imageUrl": "https://environesia.co.id/uploads/blog/20250429094811-2025-04-29blog094800.jpg",
+   "pageTitle": "10 Fakta Menakjubkan Tentang Hutan Hujan Tropis Indonesia - Environesia",
+   "credit": "environesia.co.id",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-bambu-tropis-asia-afrika-amerika",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "localFile": "assets/photos/hutan-bambu-tropis-asia-afrika-amerika.jpg",
+   "searchQuery": "Hutan bambu tropis Asia Afrika Amerika"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Ekologi pembungaan massal bambu",
+   "caption": "Dokumentasi siklus berbunga serentak dan kematian massal bambu tropis yang dipelajari ahli ekologi tumbuhan dunia.",
+   "role": null,
+   "wikiTitle": "Bamboo mass flowering ecology",
+   "sourceUrl": "https://www.guaduabamboo.com/bamboo-flowering-habits/",
+   "imageUrl": "https://www.guaduabamboo.com/wp-content/uploads/2026/03/flowering-bamboo-banner.jpg",
+   "pageTitle": "The Mysterious Flowering Cycles of Bamboo Plants - Guadua Bamboo",
+   "credit": "www.guaduabamboo.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ekologi-pembungaan-massal-bambu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ekologi-pembungaan-massal-bambu.webp",
+   "searchQuery": "Bamboo mass flowering ecology Gregarious flowering"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

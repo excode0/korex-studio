@@ -1,0 +1,79 @@
+{
+ "slug": "tupai-terbang-selaput",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Meluncur dengan selaput kulitnya. Tupai terbang meluncur antarpohon dengan patagium membentang di antara kaki-kakinya....\"",
+   "expectedFile": "footage/tupai-terbang-selaput/prolog.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SELAPUT MEMBENTANG PARASUT — Kaki empat terbentang.",
+   "description": "Footage bab: Kaki empat terbentang. (Patagium kulit berbulu). Narasi: Di kedua sisi tubuh tupai terbang membentang patagium, selaput kulit berbulu dari pergelangan kaki depan hingga kaki belakangnya. Dengan membentangkan keempat k...",
+   "expectedFile": "footage/tupai-terbang-selaput/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELUNCUR PULUHAN METER — Tanpa mengepak sayap.",
+   "description": "Footage bab: Tanpa mengepak sayap. (Antarpohon malam hari). Narasi: Dari cabang tinggi tupai terbang melompat keluar dengan keempat kakinya terentang penuh membuka patagium parasutnya lebar-lebar. Ia meluncur puluhan hingga ratu...",
+   "expectedFile": "footage/tupai-terbang-selaput/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENDARAT TEGAK DI BATANG — Bantal pendaratan kulit.",
+   "description": "Footage bab: Bantal pendaratan kulit. (Kaki depan menempel). Narasi: Tupai terbang mendarat tegak pada batang pohon tujuan luncurannya dengan kaki depan dan bantal patagiumnya menyerap benturannya. Bantalan kaki berbulu dan selap...",
+   "expectedFile": "footage/tupai-terbang-selaput/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NOKTURNAL PENJELAJAH KANOPI — Mata besar gelap.",
+   "description": "Footage bab: Mata besar gelap. (Hidup malam hari). Narasi: Tupai terbang adalah hewan nokturnal yang matanya besar sesuai untuk navigasi gelap malam hutan habitatnya yang lebat itu. Seluruh aktivitas luncur, makan, dan ...",
+   "expectedFile": "footage/tupai-terbang-selaput/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Parasut kulit yang meluncur malam hari.",
+   "description": "Footage penutup jawaban: Tupai terbang membentangkan patagium selaput kulitnya menjadi parasut datar meluncur puluhan meter antarpohon pada malam hari di hutan habit...",
+   "expectedFile": "footage/tupai-terbang-selaput/vonis.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pesawat layang malam berselaput kulit.",
+   "description": "Footage sesudahnya: Tanpa sayap sejati tupai terbang melintasi kegelapan kanopi hutan dengan parasut kulit hidupnya yang membentang lebar. Setiap malam ia adala...",
+   "expectedFile": "footage/tupai-terbang-selaput/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tupai-terbang-selaput/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

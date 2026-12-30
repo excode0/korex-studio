@@ -1,0 +1,59 @@
+DOWNLOAD LIST — piramida-agung-giza (channel korex)
+Judul: Piramida Agung Giza — Tertinggi Selama 3.800 Tahun
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Great Pyramid of Giza, Khufu, Giza pyramid complex, Piramida Agung Giza
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Piramida Agung Khufu berdiri sekitar 146 meter — bangunan tertinggi buatan manusia selama lebih dari 3.800 tahun, sampai Katedral Lincoln me
+     Isi narasi:  Piramida Agung Giza — Tertinggi Selama 3.800 Tahun
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Rekor 38 abad bermula.
+     Isi narasi:  Piramida Agung Khufu selesai dengan tinggi asli sekitar 146,6 meter. Itu kira-kira gedung 48 lantai, dibangun dengan pahat tembaga dan tenaga manusia. Tidak ada
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Setiap blok proyek tim.
+     Isi narasi:  Perkiraan umum menyebut sekitar 2,3 juta blok batu menyusun piramida ini. Blok terbesar di ruang raja beratnya puluhan ton. Seluruhnya dipasang dengan presisi s
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Bukan budak seperti film-film.
+     Isi narasi:  Bukti arkeologi menunjukkan para pekerja Mesir yang makan dan ditata dengan baik. Kota pekerja di Giza memiliki roti, bir, dan perawatan medis. Piramida adalah 
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Yang lain tinggal nama.
+     Isi narasi:  Dari tujuh keajaiban dunia kuno, hanya Piramida Agung yang masih utuh berdiri. Yang lain runtuh oleh gempa, api, dan waktu ribuan tahun. Piramida ini melewati s
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Rekor terlama dalam sejarah bangunan.
+     Isi narasi:  146,6 meter, 2,3 juta blok, dan 3.800 tahun sebagai yang tertinggi. Piramida Agung bukan hanya makam — ia adalah demonstrasi organisasi peradaban.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Tetap dikagumi dan diteliti.
+     Isi narasi:  Bagian dalam piramida terus dipindai teknologi modern seperti muon tomography. Bangunan tertua yang paling terkenal itu masih menyimpan rahasia kecilnya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "semut-tentara-afrika",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jutaan semut buta menyerbu hutan. Koloni semut tentara Afrika menyerbu lantai hutan dalam gelombang pemakan segalanya....\"",
+   "expectedFile": "footage/semut-tentara-afrika/prolog.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KOLONI TANPA SARANG TETAP — Rumah berpindah terus.",
+   "description": "Footage bab: Rumah berpindah terus. (Nomaden semut tentara). Narasi: Semut tentara Afrika tidak membangun sarang permanen melainkan hidup nomaden berpindah-pindah mengikuti mangsa buruannya. Koloni raksasanya beranggotakan jutaan...",
+   "expectedFile": "footage/semut-tentara-afrika/bab-1.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GELOMBANG MENYAPU LANTAI HUTAN — Semua serangga lari.",
+   "description": "Footage bab: Semua serangga lari. (Serbuan harian koloni). Narasi: Setiap hari gelombang jutaan semut tentara menyerbu lantai hutan menyapu semua serangga dan invertebrata kecil di jalur serbuannya. Serangga yang tidak sempat m...",
+   "expectedFile": "footage/semut-tentara-afrika/bab-2.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PRAJURIT PENJAGA GELOMBANG — Melindungi penyerbuan.",
+   "description": "Footage bab: Melindungi penyerbuan. (Rahang raksasa semut). Narasi: Prajurit semut tentara berahang raksasa berbaris di tepi gelombang serbuan melindungi pekerja-pekerja kecil di tengahnya. Rahang kuat kasta prajurit itu memoton...",
+   "expectedFile": "footage/semut-tentara-afrika/bab-3.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PEMBERSIH ALAMI DESA MANUSIA — Hama dibersihkan gratis.",
+   "description": "Footage bab: Hama dibersihkan gratis. (Manfaat tak terduga). Narasi: Penduduk desa Afrika Barat menyambut gelombang semut tentara yang menyerbu rumah mereka karena menghilangkan hama dan kecoa. Semut-semut penyerbu itu membersihk...",
+   "expectedFile": "footage/semut-tentara-afrika/bab-4.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gelombang buta yang membersihkan hutan.",
+   "description": "Footage penutup jawaban: Koloni semut tentara Afrika menyerbu lantai hutan sebagai gelombang nomaden jutaan pekerja buta yang menyapu semua serangga di jalurnya. Pra...",
+   "expectedFile": "footage/semut-tentara-afrika/vonis.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Rumah yang berjalan di lantai hutan.",
+   "description": "Footage sesudahnya: Semut tentara tidak memiliki sarang tetap melainkan gelombang hidup yang berpindah mengikuti mangsanya. Lantai hutan Afrika dibersihkan hama...",
+   "expectedFile": "footage/semut-tentara-afrika/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/semut-tentara-afrika/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

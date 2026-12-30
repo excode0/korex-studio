@@ -1,0 +1,79 @@
+{
+ "slug": "voynich-manuskrip-kode",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Buku abad ke-15 ini belum bisa dibaca siapa pun. Manuskrip Voynich dipenuhi tulisan tak dikenal dan gambar tumbuhan yang...\"",
+   "expectedFile": "footage/voynich-manuskrip-kode/prolog.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BUKU DARI ABAD KE-15 — Tua, tapi tak terbaca.",
+   "description": "Footage bab: Tua, tapi tak terbaca. (Penanggalan karbon). Narasi: Perkamen manuskrip ini ditanggalkan karbon ke awal 1400-an. Isinya sekitar 240 halaman tulisan dan gambar. Enam abad berlalu dan bahasanya tetap diam....",
+   "expectedFile": "footage/voynich-manuskrip-kode/bab-1.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TUMBUHAN YANG TAK ADA — Botani dari planet lain?",
+   "description": "Footage bab: Botani dari planet lain? (Ilustrasi aneh). Narasi: Many ilustrasinya menggambarkan tumbuhan yang tidak cocok dengan flora Bumi mana pun. Ada pula diagram astronomi dan wanita telanjang dalam tabung. Gambarnya me...",
+   "expectedFile": "footage/voynich-manuskrip-kode/bab-2.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · NSA PUN GAGAL — Kode yang menolak.",
+   "description": "Footage bab: Kode yang menolak. (Kriptografer terbaik). Narasi: Pemecah kode militer berbagai negara, termasuk tim NSA, pernah mencoba dan menyerah. Klaim pemecahan baru muncul berkala, namun belum diterima luas. Struktur st...",
+   "expectedFile": "footage/voynich-manuskrip-kode/bab-3.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TERBUKA UNTUK SEMUA — Dunia boleh mengintip.",
+   "description": "Footage bab: Dunia boleh mengintip. (Beinecke Yale). Narasi: Kini manuskripnya disimpan Perpustakaan Beinecke dan dapat dilihat publik daring. Setiap orang bisa mengunduh halamannya dan ikut menebak. Buku paling teka-teki...",
+   "expectedFile": "footage/voynich-manuskrip-kode/bab-4.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Buku yang menolak dibaca.",
+   "description": "Footage penutup jawaban: 240 halaman, enam abad, dan satu bahasa yang belum dipecahkan siapa pun. Voynich adalah pengingat bahwa pengetahuan bisa hilang meski fisikn...",
+   "expectedFile": "footage/voynich-manuskrip-kode/vonis.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dibuka untuk publik.",
+   "description": "Footage sesudahnya: Beinecke mempublikasikan pindaian resolusi tinggi manuskrip ini untuk siapa saja. Misteri terbesarnya kini bisa diunduh siapa pun dari rumah...",
+   "expectedFile": "footage/voynich-manuskrip-kode/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/voynich-manuskrip-kode/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

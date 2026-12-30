@@ -1,0 +1,79 @@
+{
+ "slug": "refleks-bersin-cahaya",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Cahaya terang membuatmu bersin. Refleks fotik membuat sebagian orang bersin setiap kali menoleh ke matahari....\"",
+   "expectedFile": "footage/refleks-bersin-cahaya/prolog.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIBA-TIBA BERSIN — Matahari menyergap.",
+   "description": "Footage bab: Matahari menyergap. (Keluar ruangan gelap). Narasi: Keluar dari bioskop atau terowongan menuju cahaya terang sering memicu bersin beruntun. Bukan alergi dan bukan debu — pemicunya murni cahaya yang tiba-tiba tera...",
+   "expectedFile": "footage/refleks-bersin-cahaya/bab-1.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SEKITAR SEPERTIGA ORANG — Bukan semua orang.",
+   "description": "Footage bab: Bukan semua orang. (Prevalensi dunia). Narasi: Perkiraan literatur menempatkan penderitanya sekitar 18 sampai 35 persen populasi. Artinya kira-kira satu dari tiga orang yang bersin menanggapi cahaya mendadak...",
+   "expectedFile": "footage/refleks-bersin-cahaya/bab-2.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENURUN DALAM KELUARGA — Anak mirip orang tua.",
+   "description": "Footage bab: Anak mirip orang tua. (Sifat genetik). Narasi: Studi keluarga menemukan refleks ini cenderung menurun dari orang tua ke anak. Pola pewarisannya diduga berkaitan dengan variasi gen pengatur ambang refleks par...",
+   "expectedFile": "footage/refleks-bersin-cahaya/bab-3.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUGAAN JALUR SARAF — Cahaya menyasar saraf.",
+   "description": "Footage bab: Cahaya menyasar saraf. (Mekanisme tubuh). Narasi: Sinyal cahaya kuat dari mata diduga ikut mengaktivasi jalur parasimpatis di dekat hidung. Aktivasi berlebih itu memicu rangkaian bersin hingga reda setelah bebe...",
+   "expectedFile": "footage/refleks-bersin-cahaya/bab-4.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bersin karena silau adalah genetika.",
+   "description": "Footage penutup jawaban: Sekitar sepertiga manusia memang dirancang lebih peka cahaya. Jika keluargamu sama, itu bukan kebetulan....",
+   "expectedFile": "footage/refleks-bersin-cahaya/vonis.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Matahari menyalakan bersin bawaan.",
+   "description": "Footage sesudahnya: Refleks fotik adalah pengingat kecil bahwa saraf tubuh saling terhubung. Cahaya yang menyebrang ke jalur saraf hidung memicu ledakan sehat....",
+   "expectedFile": "footage/refleks-bersin-cahaya/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/refleks-bersin-cahaya/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

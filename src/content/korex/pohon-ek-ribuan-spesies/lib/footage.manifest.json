@@ -1,0 +1,79 @@
+{
+ "slug": "pohon-ek-ribuan-spesies",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ribuan spesies di satu pohon. Pohon ek menampung ribuan spesies serangga burung jamur dalam satu pohon temperate saja....\"",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/prolog.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · HOTEL RIBUAN KAMAR — Setiap bagian penghuninya.",
+   "description": "Footage bab: Setiap bagian penghuninya. (Satu pohon ek dewasa). Narasi: Satu pohon ek dewasa menjadi rumah bagi ratusan spesies serangga yang masing-masing bergantung pada bagian spesifik pohonnya. Daunnya dimakan ulat tertentu, bat...",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/bab-1.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BIJI DIJATUHKAN UNTUK HUTAN — Makanan semua penghuni.",
+   "description": "Footage bab: Makanan semua penghuni. (Acorn musim gugur). Narasi: Setiap musim gugur pohon ek menjatuhkan ribuan biji acorn yang menjadi makanan vital tupai, rusa, babi hutan, dan burung-burung hutan. Biji-biji yang tidak dima...",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/bab-2.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CABANG BERONGGA TEMPAT BERSARANG — Lubang pohon berharga.",
+   "description": "Footage bab: Lubang pohon berharga. (Burung dan mamalia kecil). Narasi: Cabang-cabang ek yang berongga dan berlubang menjadi tempat bersarang burung-burung hutan dan berlindung mamalia-mamalia kecil di hutannya. Pepagan ek yang kasa...",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/bab-3.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · POHON EK TERKAYA TEMPERATE — Ribuan spesies bergantung.",
+   "description": "Footage bab: Ribuan spesies bergantung. (Hotel alam terkaya). Narasi: Pohon ek menampung lebih banyak spesies dibandingkan pohon temperate lain mana pun di hutan-hutan iklim sedang Bumi. Serangganya lebih banyak, burungnya lebih b...",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/bab-4.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Placeholder vonis kepala.",
+   "description": "Footage penutup jawaban: Pohon ek bukan sekadar pohon melainkan hotel ribuan spesies yang menopang seluruh ekosistem hutan temperate Bumi. Biji musim gugurnya member...",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/vonis.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pohon yang menjadi kota seluruh hutan.",
+   "description": "Footage sesudahnya: Setiap musim gugur hujan biji ek memberi makan seluruh hutan temperate dari tupai hingga rusa besarnya. Satu pohon ek dewasa adalah kota eko...",
+   "expectedFile": "footage/pohon-ek-ribuan-spesies/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/pohon-ek-ribuan-spesies/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

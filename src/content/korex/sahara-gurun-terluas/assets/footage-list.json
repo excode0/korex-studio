@@ -1,0 +1,232 @@
+{
+ "slug": "sahara-gurun-terluas",
+ "channel": "korex",
+ "title": "Sahara — Gurun Terluas yang Bukan Es",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Sahara itu bukan sekadar gurun besar. Luasnya sekitar 9,2 juta kilometer persegi — hampir sebesar Amerika Serikat. Dan yang menarik: ini gurun panas terluas, bukan gurun terluas mutlak. Gelar terakhir masih dipegang Antartika yang dingin.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SEBESAR NEGARA — Sembilan juta kilometer persegi.",
+   "dateLabel": "Afrika Utara",
+   "brief": "Sahara membentang melintasi sebelas negara di Afrika Utara. Luasnya sekitar 9,2 juta kilometer persegi. Itu kira-kira sebesar wilayah daratan Amerika Serikat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BUKAN GURUN TERLUAS MUTLAK — Kategori itu penting.",
+   "dateLabel": "Antartika lebih luas",
+   "brief": "Secara teknis, gurun adalah wilayah dengan curah hujan sangat rendah — bukan soal panas. Antartika menerima salju sangat sedikit sehingga masuk kategori gurun kutub yang lebih luas. Sahara adalah juara untuk kategori gurun panas.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · DUNE LEBIH TINGGI GEDUNG — Pasir yang terus bergerak.",
+   "dateLabel": "Angin memahat",
+   "brief": "Sebagian Sahara tertutup dune, bukit pasir yang bisa lebih dari 180 meter tingginya. Angin mendorong butiran pasir satu per satu, membentuk permukaan seperti ombak beku. Bentuk dune berubah mengikuti arah angin dominan setempat.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DULU HIJAU — Danau dan lukisan gua.",
+   "dateLabel": "Ribuan tahun lalu",
+   "brief": "Fosil danau dan lukisan dinding gua menunjukkan Sahara pernah jauh lebih basah. Sekitar 6.000–10.000 tahun lalu, savana dan danau menutupi wilayah yang kini kering. Perubahan orbit Bumi membuat monsun Afrika berkurang dan Sahara mengering.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bukan gurun terbesar mutlak, tapi terbesar yang panas.",
+   "dateLabel": "Afrika Utara",
+   "brief": "Sahara adalah gurun panas terluas di dunia: 9,2 juta km² pasir, kerikil, dan sejarah iklim purba. Dulu hijau, kini kering — Sahara adalah catatan iklim raksasa yang terbuka.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap mengering dan bergerak.",
+   "dateLabel": "Debu Lintas Atlantik",
+   "brief": "Sahara masih menjadi penghalang alami besar di Afrika Utara, dengan oasis dan kota gurun di tepinya. Debu dari Sahara bahkan terbawa angin menyeberangi Atlantik sampai Amerika setiap tahun.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Sahara",
+   "caption": "Gurun panas terluas di dunia di Afrika Utara.",
+   "role": "GURUN PANAS TERLUAS",
+   "wikiTitle": "Sahara",
+   "sourceUrl": "https://ca.pinterest.com/ideas/sahara-desert-habitat/914717224264/",
+   "imageUrl": "https://i.pinimg.com/originals/94/d0/55/94d0555acdd5397b286ef3b3c9fe26b6.jpg?nii=t",
+   "pageTitle": "Sahara Desert Habitat",
+   "credit": "ca.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sahara.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahara_real_color.jpg?width=1400",
+   "existingFile": "photos/sahara.jpg",
+   "sizeBytes": 395609,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sahara.jpg",
+   "searchQuery": "Sahara"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Duna raksasa",
+   "caption": "Pegunungan pasir yang tingginya bisa melebihi 180 meter dan bergerak oleh angin.",
+   "role": "LAUTAN PASIR",
+   "wikiTitle": "Sahara",
+   "sourceUrl": "https://www.kimkim.com/c/sahara-desert-in-morocco-in-april-travel-tips-weather-and-more",
+   "imageUrl": "https://cdn.kimkim.com/files/a/content_articles/featured_photos/6a8b5b0fd35664540ef3229f780572445777899a/big-94b3b80847536badcc5c489d24b971c9.jpg",
+   "pageTitle": "Morocco's Sahara Desert in April: Travel Tips, Weather, and More kimkim",
+   "credit": "www.kimkim.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/duna-raksasa.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahara_real_color.jpg?width=1400",
+   "existingFile": "photos/duna-raksasa.jpg",
+   "sizeBytes": 395609,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/duna-raksasa.jpg",
+   "searchQuery": "Sahara"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Afrika Utara",
+   "caption": "Kawasan sebelas negara yang sebagian besar wilayahnya ditutupi Sahara.",
+   "role": null,
+   "wikiTitle": "Sahara",
+   "sourceUrl": "https://leovtwa.net/360photo/algeria-sahara-2/",
+   "imageUrl": "https://leovtwa.net/files/algeria-sahara-1/images/image4.jpg",
+   "pageTitle": "Sahara Desert, Algeria. Part II",
+   "credit": "leovtwa.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/afrika-utara.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahara_real_color.jpg?width=1400",
+   "existingFile": "photos/afrika-utara.jpg",
+   "sizeBytes": 395609,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/afrika-utara.jpg",
+   "searchQuery": "Sahara"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Bukti iklim purba",
+   "caption": "Lukisan gua dan fosil danau menunjukkan Sahara pernah jauh lebih hijau ribuan tahun lalu.",
+   "role": null,
+   "wikiTitle": "Sahara",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sahara",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Sahara_real_color.jpg",
+   "pageTitle": "File:Sahara real color.jpg",
+   "credit": "Project Apollo Archive",
+   "license": "Public domain",
+   "targetPath": "photos/bukti-iklim-purba.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahara_real_color.jpg?width=1400",
+   "existingFile": "photos/bukti-iklim-purba.jpg",
+   "sizeBytes": 395609
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

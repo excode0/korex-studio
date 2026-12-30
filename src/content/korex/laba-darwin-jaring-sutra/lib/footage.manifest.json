@@ -1,0 +1,79 @@
+{
+ "slug": "laba-darwin-jaring-sutra",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Jaring menyeberangi sungai. Laba Darwin menenun sutra terkuat di dunia melintasi sungai Madagaskar untuk menangkap mangs...\"",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/prolog.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MENJEMBATANI SUNGAI — Benang melintasi air.",
+   "description": "Footage bab: Benang melintasi air. (Jaring selebar sungai). Narasi: Laba Darwin menenun jaringnya membentang hingga melintasi sungai-sungai kecil dan jalan setapak di hutan Madagaskar. Benang jembatan pertamanya dilepaskan ke an...",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/bab-1.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SUTRA TERKUAT TERUKUR — Material biologis mana pun.",
+   "description": "Footage bab: Material biologis mana pun. (Kekuatan tarik tertinggi). Narasi: Pengukuran laboratorium menemukan sutra laba Darwin memiliki kekuatan tarik tertinggi yang pernah tercatat pada material biologis. Kekuatannya melampaui sutra l...",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/bab-2.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENANGKAP DI ATAS AIR — Serangga malam tertangkap.",
+   "description": "Footage bab: Serangga malam tertangkap. (Jaring penghalang sungai). Narasi: Jaring raksasa yang membentang di atas sungai itu berfungsi sebagai penghalang raksasa bagi serangga terbang malam hari. Serangga yang menabrak jembatan sutra k...",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/bab-3.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KULIT KAYU KAMUFLASE — Laba kecil tak terlihat.",
+   "description": "Footage bab: Laba kecil tak terlihat. (Berkamu di batang). Narasi: Di siang hari laba Darwin berkamuflase sempurna menyerupai potongan kulit kayu di batang pohon tempatnya menunggu. Tubuhnya yang kecil berbaur tanda tekstur kul...",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/bab-4.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sutra terkuat menenun sungai.",
+   "description": "Footage penutup jawaban: Laba Darwin menghasilkan serat sutra dengan kekuatan tarik tertinggi material biologis terukur. Jaring raksasanya membentang melintasi sunga...",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/vonis.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jembatan sutra di atas sungai hutan.",
+   "description": "Footage sesudahnya: Laba kulit kayu kecil itu menenun jaring selebar sungai dengan sutra terkuat di Bumi. Kamuflase kulit kayunya siang hari menyembunyikan pene...",
+   "expectedFile": "footage/laba-darwin-jaring-sutra/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/laba-darwin-jaring-sutra/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

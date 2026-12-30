@@ -1,0 +1,79 @@
+{
+ "slug": "rubah-kutub-ganti-bulu",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bulunya berganti warna. Rubah kutub mengubah mantel putihnya menjadi cokelat setiap pergantian musim Arktik....\"",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/prolog.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PUTIH SALJU MUSIM DINGIN — Menyatu total.",
+   "description": "Footage bab: Menyatu total. (Kamuflase beku). Narasi: Di musim dingin tundra rubah arktik berbulu putih salju sempurna hingga nyaris tak terlihat dari jauh. Keputihan total itu menyatu dengan salju dan es abadi di ...",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/bab-1.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · COKELAT BATU MUSIM PANAS — Wajah gelap musim.",
+   "description": "Footage bab: Wajah gelap musim. (Tundra terbuka). Narasi: Saat salju mencair di musim panas rubah itu menanggalkan mantel putihnya dan berganti cokelat berbintik. Warna cokelat keabuan itu menyamai bebatuan, lumut, dan...",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/bab-2.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TERPICU PANJANG SIANG — Jam biologis musim.",
+   "description": "Footage bab: Jam biologis musim. (Fotoperiod hormonal). Narasi: Pergantian mantel lengkap itu dipicu perubahan panjang siang malam yang dirasakan rubah sepanjang tahun. Hormon musiman memerintahkan pergantian bulu dua kali s...",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/bab-3.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUA KALI SETAHUN SELAMANYA — Seumur hidup tundra.",
+   "description": "Footage bab: Seumur hidup tundra. (Pergantian terus). Narasi: Rubah arktik berganti mantel lengkap dua kali setiap tahun dari putih ke cokelat dan kembali lagi. Adaptasi itu membuatnya menjadi salah satu hewan pertunjukan ...",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/bab-4.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua mantel untuk dua musim.",
+   "description": "Footage penutup jawaban: Rubah arktik berganti putih salju ke cokelat berbintik dua kali setahun. Fotoperiod adalah kalender kamuflase musiman tubuhnya....",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/vonis.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tundra yang berubah, rubah berubah bersamanya.",
+   "description": "Footage sesudahnya: Setiap pergantian musim rubah menyamai wajah baru tundranya. Kamuflase musiman adalah seni bertahan hidup Arktik....",
+   "expectedFile": "footage/rubah-kutub-ganti-bulu/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/rubah-kutub-ganti-bulu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

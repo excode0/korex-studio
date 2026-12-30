@@ -1,0 +1,229 @@
+{
+ "slug": "penguin-adelie-batu-cinta",
+ "channel": "korex",
+ "title": "Penguin Adelie — Batu Kecil sebagai Lamaran Cinta",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Batu kerikil adalah lamaran cintanya. Penguin Adelie jantan menghadiahkan batu halus kepada betina pilihannya di Antarktika.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KERIKIL TERINDAH DICARI — Hadiah untuk betina.",
+   "dateLabel": "Jantan memilih batu",
+   "brief": "Penguin Adelie jantan berjalan menyusuri pantai berbatu Antarktika mencari kerikil paling halus dan bulat yang dapat ditemukannya. Kerikil terpilih itu dibawa dengan paruhnya kepada betina yang telah menarik perhatiannya di koloni setempat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HADIAH DITERIMA TANDA SETUJU — Ikatan pasangan terbentuk.",
+   "dateLabel": "Betina menerima kerikil",
+   "brief": "Betina yang menerima kerikil hadiah dari jantan menerimanya ke dalam lingkaran sarang yang sedang dibangun berdua itu. Penerimaan batu itu secara perilaku adalah persetujuan kawin yang menandai terbentuknya ikatan pasangan Adelie. Tidak sem",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SARANG BATU DIBANGUN BERDUA — Telur terlindung aman.",
+   "dateLabel": "Pasangan membangun",
+   "brief": "Pasangan penguin Adelie yang terbentuk kemudian membangun sarang mereka bersama dari tumpukan batu-batu kerikil kecil. Sarang batu itu melindungi telur mereka dari angin dingin Antarktika dan dari pencuri telur di koloni yang ramai. Batu la",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENCURI BATU TETANGGA? — Kejahatan koloni kecil.",
+   "dateLabel": "Suami istri lain nakal",
+   "brief": "Di koloni yang ramai beberapa penguin Adelie nakal mencuri kerikil sarang terbaik dari tetangga koloni sebelahnya diam-diam. Pencurian batu sarang itu adalah salah satu perilaku sosial paling sering diamati pengamat koloni Adelie Antarktika",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Batu kerikil adalah cincin lamarannya.",
+   "dateLabel": "Perilaku Adelie",
+   "brief": "Penguin Adelie jantan menghadiahkan batu terhalus kepada betina pilihannya sebagai lamaran kawin Antarktika. Batu yang sama menjadi fondasi sarang pasangan yang membangun bersama melindungi telur mereka.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lamaran dengan batu terindah di pantai.",
+   "dateLabel": "Antarktika",
+   "brief": "Di pantai berbatu Antarktika cincin lamaran penguin terbuat dari kerikil halus yang dipilih teliti. Penerimaan kerikil oleh betina adalah janji kawin paling sederhana di kerajaan penguin.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Penguin Adelie pelamar",
+   "caption": "Penguin jantan Antarktika yang menghadiahkan batu kerikil halus kepada betina pilihannya sebagai lamaran kawin.",
+   "role": "KERIKIL LAMARAN",
+   "wikiTitle": "Adélie penguin",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Adelie_penguin",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Hope_Bay-2016-Trinity_Peninsula%E2%80%93Ad%C3%A9lie_penguin_%28Pygoscelis_adeliae%29_04.jpg/960px-Hope_Bay-2016-Trinity_Peninsula%E2%80%93Ad%C3%A9lie_penguin_%28Pygoscelis_adeliae%29_04.jpg",
+   "pageTitle": "AdÃ©lie penguin - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/penguin-adelie-pelamar.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hope_Bay-2016-Trinity_Peninsula–Adélie_penguin_(Pygoscelis_adeliae)_04.jpg?width=1400",
+   "existingFile": "photos/penguin-adelie-pelamar.jpg",
+   "sizeBytes": 1149314,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/penguin-adelie-pelamar.jpg",
+   "searchQuery": "Adélie penguin penguin"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Batu sarang Adelie",
+   "caption": "Kerikil halus bahan sarang pasangan penguin Adelie yang melindungi telur dari angin dan pencuri koloni.",
+   "role": "BAHAN SARANG",
+   "wikiTitle": "Adélie penguin",
+   "sourceUrl": "https://www.britannica.com/animal/Adelie-penguin",
+   "imageUrl": "https://cdn.britannica.com/77/81277-050-2A6A35B2/Adelie-penguin.jpg",
+   "pageTitle": "AdÃ©lie penguin Description, Habitat, & Facts Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/batu-sarang-adelie.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Hope_Bay-2016-Trinity_Peninsula–Adélie_penguin_(Pygoscelis_adeliae)_04.jpg?width=1400",
+   "existingFile": "photos/batu-sarang-adelie.jpg",
+   "sizeBytes": 1149314,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/batu-sarang-adelie.jpg",
+   "searchQuery": "Adélie penguin penguin"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pantai berbatu Antarktika",
+   "caption": "Pantai kerikil tempat koloni penguin Adelie berkumpul memilih pasangan dan membangun sarang batunya.",
+   "role": null,
+   "wikiTitle": "Antarctic rocky beaches",
+   "sourceUrl": "https://ru.pinterest.com/pin/environment--107664247312025966/",
+   "imageUrl": "https://i.pinimg.com/736x/2b/9e/ab/2b9eab6076866c0df6fdcc83ddde2fef.jpg",
+   "pageTitle": "Group of Penguins on Rocky Beach Adelie penguin funny, Penguin yawning on beach, Penguin rookery pictures",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pantai-berbatu-antarktika",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pantai-berbatu-antarktika.jpg",
+   "searchQuery": "Antarctic rocky beaches penguin"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Observasi lamaran Adelie",
+   "caption": "Dokumentasi lapangan ritual pemberian batu dan pembangunan sarang penguin Adelie di Antarktika.",
+   "role": null,
+   "wikiTitle": "Adélie courtship observation",
+   "sourceUrl": "https://www.ifaw.org/international/animals/adelie-penguins",
+   "imageUrl": "https://d1jyxxz9imt9yb.cloudfront.net/medialib/4768/image/s1300x1300/DSC_0075_2_reduced.jpg",
+   "pageTitle": "AdÃ©lie Penguins: Facts, Habitat, Threats, & Conservation IFAW",
+   "credit": "www.ifaw.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/observasi-lamaran-adelie",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/observasi-lamaran-adelie.jpg",
+   "searchQuery": "Penguin Adelie"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

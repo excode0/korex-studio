@@ -1,0 +1,79 @@
+{
+ "slug": "great-barrier-reef-kehidupan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di lepas pantai Queensland membentang rangkaian terumbu sepanjang lebih dari dua ribu kilometer. Kalau dilihat dari luar...\"",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/prolog.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEPANJANG BENUA — Satu kota karang raksasa.",
+   "description": "Footage bab: Satu kota karang raksasa. (2.300 km). Narasi: Great Barrier Reef membentang lebih dari 2.300 kilometer di sepanjang pantai Queensland. Di dalamnya ada ribuan terumbu terpisah dan ratusan pulau pasir. Total ...",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIBANGUN MILYARAN POLIP — Arsitektur hewan kecil.",
+   "description": "Footage bab: Arsitektur hewan kecil. (Kerangka kapur). Narasi: Setiap terumbu dibangun polip karang mungil yang mensekresikan kerangka kalsium karbonat. Polip generasi demi generasi menumpuk kerangka itu selama ribuan tahun...",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · RUMAH BAGI SEGALA — Kota yang tidak pernah sepi.",
+   "description": "Footage bab: Kota yang tidak pernah sepi. (Keanekaragaman). Narasi: Terumbu ini menjadi rumah bagi ribuan spesies ikan, kura-kura, duyung, dan ikan hiu. Formasi terumbu memberi tempat berlindung, kawin, dan tumbuh bagi banyak sp...",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · AIR YANG MEMANAS — Karang kehilangan warnanya.",
+   "description": "Footage bab: Karang kehilangan warnanya. (Pemutihan massal). Narasi: Saat suhu air naik, karang mengeluarkan alga simbiosis yang memberi warna dan makanan. Karang lalu memucat — fenomena yang disebut pemutihan. Peristiwa pemutiha...",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Struktur hidup terbesar di Bumi.",
+   "description": "Footage penutup jawaban: Great Barrier Reef dibangun hewan mikroskopis, membentang 2.300 km, dan terlihat dari orbit. Ia juga pengingat: yang terbesar pun bisa pucat...",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/vonis.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dilindungi, tapi tetap rapuh.",
+   "description": "Footage sesudahnya: Taman laut ini dikelola sebagai kawasan konservasi sejak lama dan masuk Warisan Dunia UNESCO sejak 1981. Nasibnya bergantung pada suhu laut ...",
+   "expectedFile": "footage/great-barrier-reef-kehidupan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/great-barrier-reef-kehidupan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

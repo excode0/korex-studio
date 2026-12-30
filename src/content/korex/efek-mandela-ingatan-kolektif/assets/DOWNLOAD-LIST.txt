@@ -1,0 +1,63 @@
+DOWNLOAD LIST — efek-mandela-ingatan-kolektif (channel korex)
+Judul: Efek Mandela — Ingatan Palsu yang Berbagi Banyak Orang
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Mandela effect, Efek Mandela
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Banyak orang yakin ingat logo mobil dengan gambar berbeda, atau Monopoli mengenakan monokel. Mereka tidak berbohong dan tidak gila — mereka 
+     Isi narasi:  Efek Mandela — Ingatan Palsu yang Berbagi Banyak Orang
+     Sumber ditemukan sebelumnya (authentic): archive.org:mandela-effect-at-its-best — Mandela Effect At Its Best
+       -> https://archive.org/download/mandela-effect-at-its-best/Mandela%20Effect%20At%20Its%20Best.ia.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ingatan 1980-an yang keliru.
+     Isi narasi:  Sekitar 2009 Fiona Broome menemukan banyak orang ‘mengingat’ Mandela meninggal di penjara pada 1980-an. Faktanya Mandela wafat pada 2013 setelah bebas dan menja
+     Sumber ditemukan sebelumnya (authentic): archive.org:howifoundoutihadthemandelaeffect — How I Found Out I Had The Mandela Effect
+       -> https://archive.org/download/howifoundoutihadthemandelaeffect/how%20I%20found%20out%20I%20had%20The%20Mandela%20Effect.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Setiap panggil, setiap rakit.
+     Isi narasi:  Ingatan manusia bersifat rekonstruktif: kita merakit ulang dari potongan dan skema. Bagian yang hilang diisi oleh tebakan masuk akal otak. Hasil rakitan itu ter
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Setuju menjadi bukti.
+     Isi narasi:  Begitu satu orang ‘mengingat’ detail tertentu, orang lain cenderung ikut mengingatnya. Saran berulang di media dan percakapan memperkuat versi yang salah. Kesep
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Detail kecil, salah besar.
+     Isi narasi:  Contoh populernya meliputi monokel pada tokoh Monopoli dan bentuk logo mobil tertentu. Memeriksa sumber asli hampir selalu membetulkan ingatan kolektif itu. Efe
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Salah bersama-sama terasa benar.
+     Isi narasi:  Ingatan bersifat rekonstruktif dan mudah diselaraskan oleh saran serta konformitas. Efek Mandela adalah pengingat bahwa ingatan kolektif pun perlu diperiksa ke 
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Menjadi pelajaran literasi ingatan.
+     Isi narasi:  Kasus-kasus efek Mandela dipakai mengajarkan kerentanan ingatan manusia. Bahkan kenangan yang paling yakin pun layak dicek.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

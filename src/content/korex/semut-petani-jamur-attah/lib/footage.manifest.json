@@ -1,0 +1,79 @@
+{
+ "slug": "semut-petani-jamur-attah",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Semut memanen daun. Koloni Atta memotong daun untuk memberi makan jamur yang menjadi makanan satu-satunya koloni....\"",
+   "expectedFile": "footage/semut-petani-jamur-attah/prolog.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PANEN TANPA MEMAKAN — Daun untuk jamur.",
+   "description": "Footage bab: Daun untuk jamur. (Kepingan daun). Narasi: Pekerja Atta memotong kepingan daun berbentuk bulan sabit dan memanggulnya pulang berairing-iringan. Daun-daun itu tidak dimakan semut sama sekali di sepanjang ...",
+   "expectedFile": "footage/semut-petani-jamur-attah/bab-1.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KEBUN JAMUR HIDUP — Pupuk pulp daun.",
+   "description": "Footage bab: Pupuk pulp daun. (Di dalam sarang). Narasi: Semut mengunyah kepingan daun menjadi pulp halus dan menanamkannya pada kebun jamur koloni. Jamur kebun tumbuh subur dari pulp itu dan menghasilkan tubuh buah k...",
+   "expectedFile": "footage/semut-petani-jamur-attah/bab-2.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PETANI SEBELUM MANUSIA — Mendahului ladang.",
+   "description": "Footage bab: Mendahului ladang. (Puluhan juta tahun). Narasi: Kemitraan semut dan jamur Atta diperkirakan berevolusi puluhan juta tahun sebelum manusia bertani. Semut pemanen daun adalah petani pertama di Bumi jauh sebelum...",
+   "expectedFile": "footage/semut-petani-jamur-attah/bab-3.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATU KEBUN SATU KOLONI — Tak bisa pisah.",
+   "description": "Footage bab: Tak bisa pisah. (Ketergantungan penuh). Narasi: Jamur kebun Atta tidak lagi mampu hidup bebas di alam tanpa perawatan semutnya. Semutnya pun tidak dapat bertahan tanpa hasil kebun jamur sebagai makanan utama....",
+   "expectedFile": "footage/semut-petani-jamur-attah/bab-4.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pertanian mendahului petani manusia.",
+   "description": "Footage penutup jawaban: Atta menanam jamur dari daun untuk makanan koloninya. Kemitraan purba ini berusia puluhan juta tahun....",
+   "expectedFile": "footage/semut-petani-jamur-attah/vonis.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jalur daun adalah jalan ke ladang.",
+   "description": "Footage sesudahnya: Setiap kepingan hijau yang dipanggul semut adalah pupuk masa depan. Koloni Atta adalah peradaban pertanian mini yang hidup....",
+   "expectedFile": "footage/semut-petani-jamur-attah/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/semut-petani-jamur-attah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

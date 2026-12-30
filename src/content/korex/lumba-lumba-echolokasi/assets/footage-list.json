@@ -1,0 +1,223 @@
+{
+ "slug": "lumba-lumba-echolokasi",
+ "channel": "korex",
+ "title": "Lumba-lumba Echolokasi — Melihat dengan Suara Kliknya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Melihat dengan suara kliknya. Lumba-lumba hidung botol menavigasi berburu memakai klik sonar echolocation dahinya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KLIK ULTRASONIK DARI HIDUNG — Tidak terdengar manusia biasa.",
+   "dateLabel": "Sonar dahi lumba",
+   "brief": "Di dalam saluran hidungnya di dahi, lumba-lumba menghasilkan klik-klik ultrasonik sangat pendek yang memfokuskan melon lemak kepalanya ke depan. Klik ultrasonik itu jauh melampaui pendengaran manusia biasa dan sama sekali tidak terdengar ol",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MELON MEMFOKUSKAN BERKAS — Klik terarah presisi.",
+   "dateLabel": "Lemak dahi lensa suara",
+   "brief": "Melon lemak besar di dahi lumba-lumba berfungsi sebagai lensa akustik yang memfokuskan klik-klik sonar hidungnya menjadi berkas suara terarah ke depan. Berkas terarah itulah yang dikirimkan lumba-lumba memindai lingkungannya di depan kepala",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · RAHANG MENERIMA PANTULAN — Gema menjadi gambar.",
+   "dateLabel": "Telinga dalam bawah air",
+   "brief": "Gema pantulan klik sonar itu dari ikan dan rintangan di depannya kembali diterima rahang bawah lumba-lumba yang berongga lemak di dalamnya. Getaran gemaditeruskan rahang lemak itu langsung ke tulang telinga dalamnya sehingga lumba-lumba men",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PETA AKUSTIK TIGA DIMENSI — Lebih baik dari mata.",
+   "dateLabel": "Melihat dengan suara",
+   "brief": "Dari pola gema yang kembali itu lumba-lumba hidung botol menyusun peta akustik tiga dimensi tentang posisi, ukuran, dan gerakan mangsanya di depannya. Peta sonar itulah yang memungkinkannya berburu ikan secara presisi di perairan keruh dan ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Melihat dengan klik sonar dahinya.",
+   "dateLabel": "Biosonar lumba",
+   "brief": "Lumba-lumba hidung botol menghasilkan klik ultrasonik yang difokuskan melon lemak dahinya menjadi berkas sonar terarah memantul dari mangsa dan rintangan di depannya. Rahang bawahnya yang berlemak menerima gema itu meneruskannya ke telinga ",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mata akustik yang lebih baik dari mata.",
+   "dateLabel": "Laut dangkal",
+   "brief": "Lumba-lumba hidung botol tidak mengandalkan matanya di air keruh melainkan klik sonar dahinya yang memantul membentuk gambar lingkungannya. Melon lemak di dahinya adalah lensa sonar biologis yang memfokuskan setiap klik pencari mangsanya ke",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Echolokasi lumba hidung botol",
+   "caption": "Sistem sonar biologis lumba-lumba yang klik ultrasonik dahinya memantul dari mangsa dan rintangan bawah air keruh habitatnya.",
+   "role": "SONAR HIDUP",
+   "wikiTitle": "Dolphin echolocation",
+   "sourceUrl": "https://encyclopedia.pub/entry/59132",
+   "imageUrl": "https://encyclopedia.pub/media/item_content/202510/mceclip0-68ecb24222002.jpg",
+   "pageTitle": "Dolphin Echolocation Encyclopedia MDPI",
+   "credit": "encyclopedia.pub",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/echolokasi-lumba-hidung-botol",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/echolokasi-lumba-hidung-botol.jpg",
+   "searchQuery": "Dolphin echolocation dolphin"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Melon dahi lumba-lumba",
+   "caption": "Organ lemak dahi lumba-lumba yang berfungsi sebagai lensa akustik pemfokus klik sonar hidungnya ke depan lingkungannya.",
+   "role": "LENSA dahi",
+   "wikiTitle": "Melon (whale)",
+   "sourceUrl": "https://www.bigfishexpeditions.com/melon-headed-whale-2/",
+   "imageUrl": "https://www.bigfishexpeditions.com/wp-content/uploads/2019/03/Melonheaded-Whale-Diving-007.jpg",
+   "pageTitle": "Melon-headed Whale Diving Big Fish Expeditions",
+   "credit": "www.bigfishexpeditions.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/melon-dahi-lumba-lumba",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/melon-dahi-lumba-lumba.jpg",
+   "searchQuery": "Melon (whale) dolphin"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laut dangkal tropis sedang",
+   "caption": "Perairan dangkal tempat lumba-lumba hidung botol berburu ikan memakai echolocation sonar dahinya setiap hari.",
+   "role": null,
+   "wikiTitle": "Shallow seas",
+   "sourceUrl": "https://www.bbc.co.uk/programmes/p0038t5t",
+   "imageUrl": "https://ichef.bbci.co.uk/images/ic/1200x675/p02bgtfs.jpg",
+   "pageTitle": "BBC One - Planet Earth, Shallow Seas, Hydroplaning dolphins",
+   "credit": "www.bbc.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laut-dangkal-tropis-sedang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laut-dangkal-tropis-sedang.jpg",
+   "searchQuery": "Shallow seas dolphin"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Biosonar lumba-lumba hidung botol",
+   "caption": "Penelitian akustik yang memetakan klik sonar dan pantulan rahang lumba-lumba hidung botol di perairan dangkalnya.",
+   "role": null,
+   "wikiTitle": "Dolphin biosonar research",
+   "sourceUrl": "https://www.nature.com/articles/s41598-017-04608-6?error=cookies_not_supported&code=e12eb48f-cd28-4400-aae6-ea664d652c9a",
+   "imageUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-017-04608-6/MediaObjects/41598_2017_4608_Fig5_HTML.jpg",
+   "pageTitle": "Long-Term Monitoring of Dolphin Biosonar Activity in Deep Pelagic Waters of the Mediterranean Sea Scientific Reports",
+   "credit": "www.nature.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/biosonar-lumba-lumba-hidung-botol",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/biosonar-lumba-lumba-hidung-botol.jpg",
+   "searchQuery": "Dolphin biosonar research dolphin"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

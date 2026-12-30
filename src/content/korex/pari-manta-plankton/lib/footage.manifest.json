@@ -1,0 +1,79 @@
+{
+ "slug": "pari-manta-plankton",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"7 meter sayap meluncurnya. Pari manta raksasa menyaring plankton samudra tropis dengan mulut lebarnya yang terbuka melun...\"",
+   "expectedFile": "footage/pari-manta-plankton/prolog.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TUJU METER RENTANG SAYAP — Lima ton beratnya.",
+   "description": "Footage bab: Lima ton beratnya. (Iwak pari terbesar dunia). Narasi: Pari manta dewasa terbesar memiliki rentang sayap mencapai sekitar tujuh meter dari ujung sayap kiri ke ujung sayap kanannya yang lebar. Beratnya dapat mencapai...",
+   "expectedFile": "footage/pari-manta-plankton/bab-1.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MULUT LEBAR TERBUKA MELUNCUR — Air mengalir masuk saringan.",
+   "description": "Footage bab: Air mengalir masuk saringan. (Menyaring jutaan plankton). Narasi: Selama meluncur perlahan pari manta membuka mulut lebarnya di ujung depan kepalanya yang datar hingga air samudra mengalir deras melaluinya. Air yang masuk itu ...",
+   "expectedFile": "footage/pari-manta-plankton/bab-2.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SAYAP MENGEPAK PERLAHAN — Anggun raksasa lautan.",
+   "description": "Footage bab: Anggun raksasa lautan. (Meluncur tanpa usaha besar). Narasi: Sayap-sayap pari manta yang lebar dan melengkung mengepakkan perlahan-lahan menggerakkan tubuh raksasanya meluncur anggun melintasi arus tropis samudranya itu. ...",
+   "expectedFile": "footage/pari-manta-plankton/bab-3.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LOMPATAN KELUAR AIR RAKSASA — Belum terpecahkan alasannya.",
+   "description": "Footage bab: Belum terpecahkan alasannya. (Melompat spektakuler manta). Narasi: Pari manta sesekali melompat keluar sepenuhnya dari permukaan samudra tropis dan jatuh kembali dengan suara debuk raksasa yang terdengar jauh. Alasan pasti lomp...",
+   "expectedFile": "footage/pari-manta-plankton/bab-4.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Raksasa penyaring plankton tujuh meter.",
+   "description": "Footage penutup jawaban: Pari manta raksasa bersayap hingga tujuh meter menyaring jutaan plankton samudra tropis dengan mulut lebarnya yang terbuka meluncur dan pela...",
+   "expectedFile": "footage/pari-manta-plankton/vonis.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sayap raksasa meluncur menyaring lautan.",
+   "description": "Footage sesudahnya: Tidak ada ikan pari lain yang sebesar pari manta tujuh meter penyaring plankton samudra tropis yang melompat keluar air secara spektakuler i...",
+   "expectedFile": "footage/pari-manta-plankton/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/pari-manta-plankton/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

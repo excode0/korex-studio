@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-laut-asin",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Garam laut bukan dari laut itu sendiri. Sungai membawanya butir demi butir dari batuan darat selama miliaran tahun — lau...\"",
+   "expectedFile": "footage/mengapa-laut-asin/prolog.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SUNGAI MEMBAWA BATUAN PULANG — Butir demi butir.",
+   "description": "Footage bab: Butir demi butir. (Pelapukan darat). Narasi: Air hujan dan sungai melarutkan mineral dari batuan darat setiap hari. Ion-ion terlarut — terutama natrium dan klorida — terbawa arus hingga ke muara. Laut mene...",
+   "expectedFile": "footage/mengapa-laut-asin/bab-1.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENGUAPAN MENINGGALKAN GARAM — Air pergi, garam tinggal.",
+   "description": "Footage bab: Air pergi, garam tinggal. (Siklus air). Narasi: Panas Matahari menguapkan air laut kembali ke langit sebagai hujan tawar. Garam yang terlarut tidak ikut menguap dan tertinggal di laut. Setiap siklus penguapan...",
+   "expectedFile": "footage/mengapa-laut-asin/bab-2.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MILIARAN TAHUN MENUMPUK — Waktu adalah resepnya.",
+   "description": "Footage bab: Waktu adalah resepnya. (Akumulasi geologi). Narasi: Proses itu berjalan miliaran tahun sepanjang usia laut modern terbentuk. Garam sungai yang tipis menjadi konsentrasi global sekitar 35 permil hari ini. Keseimba...",
+   "expectedFile": "footage/mengapa-laut-asin/bab-3.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DANAU GARAM ADALAH LEBIHAN — Tanpa muara ke laut.",
+   "description": "Footage bab: Tanpa muara ke laut. (Danau tertutup). Narasi: Danau pedalaman tanpa outlet menumpuk garam sungai tanpa jalan keluar. Laut Mati menunjukkan ujung ekstrem akumulasi yang sama di cekungan tertutup. Keduanya ad...",
+   "expectedFile": "footage/mengapa-laut-asin/bab-4.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Laut asin karena sungai setia.",
+   "description": "Footage penutup jawaban: Batuan darat larut oleh sungai dan garamnya terakumulasi miliaran tahun di laut. Penguapan hanya mengambil airnya — garam selalu ditinggalka...",
+   "expectedFile": "footage/mengapa-laut-asin/vonis.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Siklus berlanjut hari ini.",
+   "description": "Footage sesudahnya: Sungai-sungai sekarang masih mengirim jutaan ton mineral terlarut ke laut setiap tahun. Laut asin itu adalah arsip pelapukan benua yang belu...",
+   "expectedFile": "footage/mengapa-laut-asin/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/mengapa-laut-asin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

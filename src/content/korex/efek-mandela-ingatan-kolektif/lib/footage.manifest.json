@@ -1,0 +1,79 @@
+{
+ "slug": "efek-mandela-ingatan-kolektif",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Banyak orang yakin ingat logo mobil dengan gambar berbeda, atau Monopoli mengenakan monokel. Mereka tidak berbohong dan ...\"",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/prolog.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · FIONA BROOME DAN 2013 — Ingatan 1980-an yang keliru.",
+   "description": "Footage bab: Ingatan 1980-an yang keliru. (Nelson Mandela wafat 2013). Narasi: Sekitar 2009 Fiona Broome menemukan banyak orang ‘mengingat’ Mandela meninggal di penjara pada 1980-an. Faktanya Mandela wafat pada 2013 setelah bebas dan menja...",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/bab-1.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · INGATAN BUKAN REKAMAN — Setiap panggil, setiap rakit.",
+   "description": "Footage bab: Setiap panggil, setiap rakit. (Dibangun ulang). Narasi: Ingatan manusia bersifat rekonstruktif: kita merakit ulang dari potongan dan skema. Bagian yang hilang diisi oleh tebakan masuk akal otak. Hasil rakitan itu ter...",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/bab-2.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SARAN DAN KONFORMITAS — Setuju menjadi bukti.",
+   "description": "Footage bab: Setuju menjadi bukti. (Orang lain menguatkan). Narasi: Begitu satu orang ‘mengingat’ detail tertentu, orang lain cenderung ikut mengingatnya. Saran berulang di media dan percakapan memperkuat versi yang salah. Kesep...",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/bab-3.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · CONTOH YANG TERKENAL — Detail kecil, salah besar.",
+   "description": "Footage bab: Detail kecil, salah besar. (Logo dan karakter). Narasi: Contoh populernya meliputi monokel pada tokoh Monopoli dan bentuk logo mobil tertentu. Memeriksa sumber asli hampir selalu membetulkan ingatan kolektif itu. Efe...",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/bab-4.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Salah bersama-sama terasa benar.",
+   "description": "Footage penutup jawaban: Ingatan bersifat rekonstruktif dan mudah diselaraskan oleh saran serta konformitas. Efek Mandela adalah pengingat bahwa ingatan kolektif pun...",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/vonis.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menjadi pelajaran literasi ingatan.",
+   "description": "Footage sesudahnya: Kasus-kasus efek Mandela dipakai mengajarkan kerentanan ingatan manusia. Bahkan kenangan yang paling yakin pun layak dicek....",
+   "expectedFile": "footage/efek-mandela-ingatan-kolektif/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/efek-mandela-ingatan-kolektif/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

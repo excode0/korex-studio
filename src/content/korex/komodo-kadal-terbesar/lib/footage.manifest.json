@@ -1,0 +1,79 @@
+{
+ "slug": "komodo-kadal-terbesar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di NTT hidup kadal raksasa: panjangnya bisa 3 meter. Lidahnya bercabang dua dan terus menjilat udara — bukan gaya, itu a...\"",
+   "expectedFile": "footage/komodo-kadal-terbesar/prolog.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEBESAR APA? — Tiga meter, tujuh puluh kilogram.",
+   "description": "Footage bab: Tiga meter, tujuh puluh kilogram. (Jantan besar). Narasi: Komodo jantan besar bisa mencapai panjang sekitar tiga meter dari ujung moncong ke ujung ekor. Beratnya sendiri dapat melebihi 70 kilogram — sebesar orang dewas...",
+   "expectedFile": "footage/komodo-kadal-terbesar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HIDUNG SEJATI — Mencium dari kilometer jauhnya.",
+   "description": "Footage bab: Mencium dari kilometer jauhnya. (Lidah bercabang dua). Narasi: Komodo terus menjilat udara dengan lidah bercabangnya yang berwarna kuning. Partikel bau ditangkap lalu dibawa ke organ penciuman di langit-langit mulut. Dengan...",
+   "expectedFile": "footage/komodo-kadal-terbesar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SANG PEMBURU SABAR — Mengintai, menyerang, menunggu.",
+   "description": "Footage bab: Mengintai, menyerang, menunggu. (Mamalia besar). Narasi: Mangsanya adalah hewan besar seperti rusa dan kerbau. Serangan komodo sering berupa gigitan cepat, lalu ia mengikuti mangsa yang melemah. Strategi ini hemat ene...",
+   "expectedFile": "footage/komodo-kadal-terbesar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERACUN, NYATA — Bukan sekadar infeksi.",
+   "description": "Footage bab: Bukan sekadar infeksi. (Kelenjar di rahang). Narasi: Dulu orang mengira air liur komodo mematikan karena infeksi. Kajian anatomis modern menemukan kelenjar bisa di rahang bawahnya. Bisanya membantu mencegah perdar...",
+   "expectedFile": "footage/komodo-kadal-terbesar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Raksasa yang lebih halus dari kelihatannya.",
+   "description": "Footage penutup jawaban: Komodo adalah kadal terbesar di Bumi: besar, berindra tajam, dan kini terbukti beracun. Di pulau-pulau NTT, ia tetap penguasa puncak rantai ...",
+   "expectedFile": "footage/komodo-kadal-terbesar/vonis.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dilindungi di taman nasional.",
+   "description": "Footage sesudahnya: Populasi liar komodo diperkirakan beberapa ribu ekor dan dilindungi di Taman Nasional Komodo. Mengamati dari jauh dengan pemandu adalah cara...",
+   "expectedFile": "footage/komodo-kadal-terbesar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/komodo-kadal-terbesar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

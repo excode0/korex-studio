@@ -1,0 +1,79 @@
+{
+ "slug": "koala-sidik-jari-manusia",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Sidik jarinya mirip manusia. Koala memiliki pola sidik jari yang secara mikroskopis sulit dibedakan dari manusia....\"",
+   "expectedFile": "footage/koala-sidik-jari-manusia/prolog.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JARI PEMANJAT EUKALIPTUS — Cengkeraman khusus.",
+   "description": "Footage bab: Cengkeraman khusus. (Kehidupan di pohon). Narasi: Koala menghabiskan hampir seluruh hidupnya memanjat dan bertengger di cabang pohon eukaliptus Australia. Jari-jarinya yang kuat dan berlawanan arah mencengkeram...",
+   "expectedFile": "footage/koala-sidik-jari-manusia/bab-1.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PUSARAN DI SETIAP JARI — Seperti manusia.",
+   "description": "Footage bab: Seperti manusia. (Sidik jari unik). Narasi: Setiap ujung jari koala memiliki pola guratan pusaran sidik jari yang unik bagi individu hewan tersebut. Pola itu berfungsi persis seperti sidik jari manusia: m...",
+   "expectedFile": "footage/koala-sidik-jari-manusia/bab-2.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAK TERBEDAKAN MIKROSKOPIS — Ahli pun tertipu?",
+   "description": "Footage bab: Ahli pun tertipu? (Di bawah mikroskop). Narasi: Di bawah mikroskop pola sidik jari koala sulit dibedakan dari sidik jari manusia oleh ahli sekalipun. Struktur guratan, pori, dan pola lekuknya mengikuti rancan...",
+   "expectedFile": "footage/koala-sidik-jari-manusia/bab-3.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KACAUN FORENSIK TEORETIS — Cetakan menyesatkan?",
+   "description": "Footage bab: Cetakan menyesatkan? (Jika koala di TKP). Narasi: Jika koala menyentuh permukaan di tempat kejadian perkara, cetakan jarinya dapat mengacaukan sidik jari manusia. Skenario itu bersifat teoretis dalam literatur ...",
+   "expectedFile": "footage/koala-sidik-jari-manusia/bab-4.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sidik jari imposter dari pohon.",
+   "description": "Footage penutup jawaban: Pola pusaran koala nyaris tak terbedakan dari sidik jari manusia di mikroskop. Evolusi konvergen menulis sidik jari dua kali secara independ...",
+   "expectedFile": "footage/koala-sidik-jari-manusia/vonis.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pemanjat yang menyamar sebagai manusia.",
+   "description": "Footage sesudahnya: Jari koala membawa pola identik manusia di hutan eukaliptus Australia. Forensik pun harus belajar membedakan pemanjat dari primata....",
+   "expectedFile": "footage/koala-sidik-jari-manusia/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/koala-sidik-jari-manusia/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

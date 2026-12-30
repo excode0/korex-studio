@@ -1,0 +1,79 @@
+{
+ "slug": "kanguru-tak-bisa-mundur",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kanguru tak bisa mundur. Kaki belakang raksasanya dan ekor tripod membuat kanguru tidak pernah melangkah ke belakang....\"",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/prolog.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KAKI UNTUK MELOMPAT — Tendon penyimpan energi.",
+   "description": "Footage bab: Tendon penyimpan energi. (Belakang raksasa). Narasi: Kaki belakang kanguru yang panjang dan berotot besar dirancang khusus untuk melompat jauh ke depan. Tendon besarnya menyimpan dan melepaskan energi elastis pada...",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · EKOR SEBAGAI TRIPOD — Penyeimbang tetrapod.",
+   "description": "Footage bab: Penyeimbang tetrapod. (Kaki kelima). Narasi: Ekor kanguru yang berotot besar menapak tanah sebagai tripod ketiga di samping dua kaki belakangnya. Tripod ekor itu menopang tubuhnya saat merumput dan mendoro...",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MUNDUR SECARA MUSTAHIL — Tak ada langkah belakang.",
+   "description": "Footage bab: Tak ada langkah belakang. (Batasan anatomi). Narasi: Struktur pergelangan kaki belakang kanguru tidak memungkinkan gerakan mundur yang berarti baginya. Saat terpojok ia terpaksa berputar utuh dan melompat ke depan...",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAMBANG KEMAJUAN NASIONAL — Tak pernah mundur.",
+   "description": "Footage bab: Tak pernah mundur. (Simbol Australia). Narasi: Kanguru diabadikan dalam lambang nasional Australia sebagai simbol bangsa yang selalu maju. Pemilihan hewan yang secara fisik tidak bisa mundur itu disengaja se...",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hanya mengenal arah depan.",
+   "description": "Footage penutup jawaban: Kaki belakang lompat dan ekor tripod membuat mundur mustahil bagi kanguru. Australia menjadikannya simbol nasional kemajuan tanpa mundur....",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/vonis.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lompatan adalah satu-satunya bahasa jalannya.",
+   "description": "Footage sesudahnya: Kanguru tidak berjalan mundur bahkan saat terpojok bahaya. Seluruh tubuhnya dirancang untuk melompat maju selamanya....",
+   "expectedFile": "footage/kanguru-tak-bisa-mundur/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kanguru-tak-bisa-mundur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

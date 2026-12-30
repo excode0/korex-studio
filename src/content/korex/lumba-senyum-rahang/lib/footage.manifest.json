@@ -1,0 +1,79 @@
+{
+ "slug": "lumba-senyum-rahang",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dia tidak benar-benar tersenyum. Rahang lumba-lumba melengkung permanen membuatnya tampak tersenyum abadi apa pun perasa...\"",
+   "expectedFile": "footage/lumba-senyum-rahang/prolog.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SELALU TERSENYUM DI FOTO — Rahang tak berubah.",
+   "description": "Footage bab: Rahang tak berubah. (Bahagia atau anatomi?). Narasi: Di setiap foto lumba-lumba tampak tersenyum ramah seolah selalu bahagia dalam setiap momen yang terekam kamera. Namun lengkungan mulut itu tidak pernah berubah ...",
+   "expectedFile": "footage/lumba-senyum-rahang/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TULANG MENENTUKAN LENGKUNG — Sudut bibir permanen.",
+   "description": "Footage bab: Sudut bibir permanen. (Struktur tengkorak rahang). Narasi: Struktur tulang tengkorak dan otot rahang lumba-lumba secara permanen melengkungkan sudut bibirnya ke atas sejak lahir. Bentuk anatomi tetap itulah yang mencipt...",
+   "expectedFile": "footage/lumba-senyum-rahang/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BUKAN INDIKATOR KESEJAHTERAAN — Bahagia tak terbaca rahang.",
+   "description": "Footage bab: Bahagia tak terbaca rahang. (Miskonsepsi publik). Narasi: Senyum abadi lumba-lumba tidak dapat dipakai sebagai indikator kebahagiaan atau kesejahteraan hewan tersebut sama sekali. Lumba-lumba yang stres atau kesakitan ...",
+   "expectedFile": "footage/lumba-senyum-rahang/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MANUSIA MEMPROYEKSIKAN EMOSI — Rahang dibaca sebagai perasaan.",
+   "description": "Footage bab: Rahang dibaca sebagai perasaan. (Antropomorfisme senyum). Narasi: Manusia secara alami memproyeksikan pembacaan emosi wajah sesamanya kepada wajah lumba-lumba yang melengkung itu. Proyeksi antropomorfis itulah yang mengubah an...",
+   "expectedFile": "footage/lumba-senyum-rahang/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Senyumnya adalah tulang, bukan perasaan.",
+   "description": "Footage penutup jawaban: Struktur rahang permanen lumba-lumba melengkungkan sudut bibirnya ke atas seumur hidup tanpa perubahan emosi apa pun. Senyum abadi itu bukan...",
+   "expectedFile": "footage/lumba-senyum-rahang/vonis.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bahagia palsu dalam lengkung rahang.",
+   "description": "Footage sesudahnya: Foto lumba-lumba yang tersenyum abadi adalah potret anatomi, bukan potret kebahagiaan hewan itu. Rahang melengkungnya menipu mata manusia se...",
+   "expectedFile": "footage/lumba-senyum-rahang/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lumba-senyum-rahang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

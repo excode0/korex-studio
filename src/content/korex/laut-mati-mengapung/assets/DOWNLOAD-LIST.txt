@@ -1,0 +1,59 @@
+DOWNLOAD LIST — laut-mati-mengapung (channel korex)
+Judul: Laut Mati — Tempat Orang Mengapung Tanpa Usaha
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Dead Sea, Laut Mati
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di Laut Mati kamu tidak bisa tenggelam dengan mudah. Airnya sangat asin, jauh lebih berat daripada air laut biasa, jadi tubuhmu terangkat se
+     Isi narasi:  Laut Mati — Tempat Orang Mengapung Tanpa Usaha
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Permukaan air paling rendah.
+     Isi narasi:  Permukaan Laut Mati berada sekitar 430 meter di bawah permukaan laut biasa. Itulah titik daratan terendah yang bisa kamu injak di Bumi. Tidak ada danau lain yan
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Air yang terlalu asin untuk hidup.
+     Isi narasi:  Kadar garam Laut Mati sekitar 34%, kira-kira sepuluh kali air laut pada umumnya. Saking asinnya, hanya mikroba ekstrem yang bisa hidup di sana. Ikan besar dan t
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Gabus raksasa.
+     Isi narasi:  Air asin yang pekat jauh lebih berat per liter daripada air laut biasa. Tubuhmu yang sebagian besar air jadi jauh lebih ringan relatif terhadapnya. Hasilnya kam
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Permukaan terus turun.
+     Isi narasi:  Permukaan Laut Mati menyusut dan turun perlahan karena penguapan dan berkurangnya aliran masuk. Pantai-pantainya berubah, dan muncul lubang-lubang amblesan di t
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terendah, terasin, terapung.
+     Isi narasi:  Laut Mati adalah permukaan daratan terendah di Bumi dengan air sepuluh kali lebih asin dari laut. Itulah resep mengapung tanpa usaha — dan tanpa kehidupan besar
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Perhatian lingkungan naik.
+     Isi narasi:  Penyusutan Laut Mati memicu upaya konservasi lintas negara di sekitarnya. Keunikannya justru jadi alasan untuk menjaganya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

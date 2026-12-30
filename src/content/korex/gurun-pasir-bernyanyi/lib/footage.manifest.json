@@ -1,0 +1,79 @@
+{
+ "slug": "gurun-pasir-bernyanyi",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Gunung pasir bisa bernyanyi. Bukit pasir di gurun dan pantai mengeluarkan dengung rendah saat pasirnya longsor serempak ...\"",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/prolog.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GUNUNG BISA BERDENGUNG — Pasir yang bersuara.",
+   "description": "Footage bab: Pasir yang bersuara. (Fenomena lapangan). Narasi: Di gurun Tiongkok, Amerika, dan Namibia, lereng pasir tertentu berdengung rendah saat longsor. Suara itu terdengar seperti gumaman jauh atau dengung alat musik ...",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/bab-1.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KERING DAN SERAGAM — Butiran harus mirip.",
+   "description": "Footage bab: Butiran harus mirip. (Syarat utama). Narasi: Hanya pasir yang sangat kering dan ukurannya nyaris seragam yang bisa bernyanyi bersama. Longsor lereng yang serempak membuat butiran bergoyang berirama sama. K...",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/bab-2.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BADAIN JARAN TERKENAL — Lokasi masyhur.",
+   "description": "Footage bab: Lokasi masyhur. (Tiongkok dan dunia). Narasi: Bukit pasir di Gurun Badain Jaran Tiongkok adalah contoh paling terkenal di dunia. Pantai Barkley di Kanada dan gurun Namibia juga memiliki bukit bernyanyi send...",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/bab-3.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ILMUWAN MASIH MENDEBAT — Belum final.",
+   "description": "Footage bab: Belum final. (Mekanisme diperdebatkan). Narasi: Apakah resonansi berasal dari gesekan butir, gelombang di permukaan, atau kantong udara di pasir masih diperdebatkan. Eksperimen laboratorium berhasil meniru de...",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/bab-4.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pasir seragam bernyanyi bersama.",
+   "description": "Footage penutup jawaban: Dengung lahir dari keserempakan butiran kering yang longsor. Mekanisme persisnya masih menjadi perdebatan ilmiah....",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/vonis.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gurun punya suara sendiri.",
+   "description": "Footage sesudahnya: Di lokasi tertentu, gurun tidak sunyi melainkan berdengung. Legenda lokal mendahului penjelasan laboratoriumnya....",
+   "expectedFile": "footage/gurun-pasir-bernyanyi/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/gurun-pasir-bernyanyi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

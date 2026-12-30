@@ -1,0 +1,79 @@
+{
+ "slug": "mengapa-bintang-berkelip",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bintang berkedip semalaman. Planet di sebelahnya bersinar tenang — bedanya ada di atmosfer Bumi yang bergolak....\"",
+   "expectedFile": "footage/mengapa-bintang-berkelip/prolog.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BINTANG ITU TITIK — Seberkas jarum cahaya.",
+   "description": "Footage bab: Seberkas jarum cahaya. (Jarak ekstrem). Narasi: Bintang terdekat pun berjarak sangat jauh sehingga tampak sebagai titik tanpa lebar sama sekali. Berkas cahayanya tiba di Bumi nyaris sejajar sempurna seperti j...",
+   "expectedFile": "footage/mengapa-bintang-berkelip/bab-1.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UDARA MEMBELOKKAN — Kantong panas dan dingin.",
+   "description": "Footage bab: Kantong panas dan dingin. (Atmosfer bergolak). Narasi: Matahari memanaskan permukaan yang memanaskan udara, menciptakan kantong panas dan dingin yang terus bergerak. Setiap kantong membelokkan berkas cahaya bintang ...",
+   "expectedFile": "footage/mengapa-bintang-berkelip/bab-2.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PLANET TENANG BUKAN ANEH — Belokan saling merata.",
+   "description": "Footage bab: Belokan saling merata. (Piringan lebih lebar). Narasi: Planet tampak sebagai piringan cahaya kecil, bukan titik, dari pengamatan Bumi. Belokan udara atas satu titik piringan diimbangi belokan titik lainnya. Hasil ga...",
+   "expectedFile": "footage/mengapa-bintang-berkelip/bab-3.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TELESKOP PUN TERSANDUNG — Mengapa observatorium di gunung.",
+   "description": "Footage bab: Mengapa observatorium di gunung. (Batas penglihatan). Narasi: Turbulensi atmosfer membatasi ketajaman gambar teleskop permukaan Bumi sebesar apa pun cerminnya. Observatorium besar dibangun di puncak gersang dan tinggi untu...",
+   "expectedFile": "footage/mengapa-bintang-berkelip/bab-4.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Berkelipnya di Bumi, bukan di bintang.",
+   "description": "Footage penutup jawaban: Sintilasi adalah kelakuan udara kita sendiri yang menari. Planet mengalahkannya dengan lebar cahayanya....",
+   "expectedFile": "footage/mengapa-bintang-berkelip/vonis.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Langit cerah adalah bengkel optik raksasa.",
+   "description": "Footage sesudahnya: Setiap kelip adalah berkas cahaya yang dibelokkan kantong udara. Membaca langit berarti membaca udara di atas kepala....",
+   "expectedFile": "footage/mengapa-bintang-berkelip/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/mengapa-bintang-berkelip/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

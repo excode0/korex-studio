@@ -1,0 +1,79 @@
+{
+ "slug": "kunang-kunang-cahaya-dingin",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"100 persen jadi cahaya. Kunang-kunang menghasilkan cahaya dingin tanpa panas yang terbuang sama sekali....\"",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/prolog.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PERUT BERCAHAYA TANPA API — Dingin tanpa panas.",
+   "description": "Footage bab: Dingin tanpa panas. (Organ luciferase). Narasi: Di ujung perutnya kunang-kunang memiliki organ khusus yang dapat menyala terang di kegelapan malam. Cahaya itu dihasilkan tanpa api, tanpa pijar panas, dan tanp...",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LUCIFERIN BERTEMU OKSIGEN — Enzim pemicu cahaya.",
+   "description": "Footage bab: Enzim pemicu cahaya. (Reaksi kimia perut). Narasi: Molekul luciferin di perut kunang-kunang bereaksi dengan oksigen dibantu enzim bernama luciferase. Reaksi itu melepaskan energinya langsung sebagai cahaya dingi...",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · EFISIENSI NYARIS SEMPURNA — 100 lawan 10 persen.",
+   "description": "Footage bab: 100 lawan 10 persen. (Dibanding lampu pijar). Narasi: Perhitungan fisiologi menempatkan efisiensi cahaya kunang-kunang mendekati 100 persen energi menjadi cahaya. Lampu pijar manusia sebaliknya membuang sekitar 90 ...",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BAHASA KEDEPAN KAWIN — Spesies saling kenal.",
+   "description": "Footage bab: Spesies saling kenal. (Pola kedip unik). Narasi: Setiap spesies kunang-kunang berkedip dengan pola waktu dan jumlah kedip yang khas dan berbeda. Pola kedip unik itulah bahasa kawin yang dikenali sesama spesies...",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 100 persen cahaya, nol persen panas.",
+   "description": "Footage penutup jawaban: Reaksi luciferin kunang-kunang mengubah hampir seluruh energi menjadi cahaya dingin. Bahasa kedipnya adalah komunikasi kawin antar spesies d...",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/vonis.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lampu paling efisien adalah serangga.",
+   "description": "Footage sesudahnya: Kunang-kunang mengalahkan lampu pijar manusia dalam efisiensi cahaya berlipat-lipat. Kedipnya di padang malam adalah surat cinta kimiawi yan...",
+   "expectedFile": "footage/kunang-kunang-cahaya-dingin/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kunang-kunang-cahaya-dingin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

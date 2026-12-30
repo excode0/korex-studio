@@ -1,0 +1,79 @@
+{
+ "slug": "otak-86-miliar-neuron",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kamu pasti pernah mendengar otak manusia punya 100 miliar neuron. Angka bulat yang enak itu ternyata cara lama yang kasa...\"",
+   "expectedFile": "footage/otak-86-miliar-neuron/prolog.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MITOS SERATUS MILIAR — Enak didengar, salah hitung.",
+   "description": "Footage bab: Enak didengar, salah hitung. (Angka bulat lama). Narasi: Selama puluhan tahun buku teks menyebut 100 miliar neuron sebagai fakta. Angka itu hasil ekstrapolasi kasar dari potongan kecil jaringan otak. Terlalu bulat unt...",
+   "expectedFile": "footage/otak-86-miliar-neuron/bab-1.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CARA BARU MENGHITUNG — Homogenkan, lalu hitung inti.",
+   "description": "Footage bab: Homogenkan, lalu hitung inti. (Fraksionator isotropik 2009). Narasi: Herculano-Houzel melarutkan otak menjadi suspensi homogen. Inti sel dihitung dari sampel-sampel representatif di bawah mikroskop. Hasilnya jauh lebih dapat dipe...",
+   "expectedFile": "footage/otak-86-miliar-neuron/bab-2.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ANGKA BARUNYA — Plus ±85 miliar glia.",
+   "description": "Footage bab: Plus ±85 miliar glia. (±86 miliar neuron). Narasi: Otak dewasa rata-rata kini ditaksir sekitar 86 miliar neuron. Jumlah sel glia pendukungnya kira-kira sebanding, bukan sepuluh kali lipat seperti mitos lama. Ras...",
+   "expectedFile": "footage/otak-86-miliar-neuron/bab-3.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MAYORITAS DI OTak KECIL — Korteks hanya 16 miliar.",
+   "description": "Footage bab: Korteks hanya 16 miliar. (Serebelum 69 miliar). Narasi: Dari 86 miliar itu, sekitar 69 miliar neuron berada di serebelum — otak kecil di belakang kepala. Korteks serebri yang kita asosiasikan dengan berpikir hanya me...",
+   "expectedFile": "footage/otak-86-miliar-neuron/bab-4.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 86, bukan 100.",
+   "description": "Footage penutup jawaban: Fraksionator isotropik membetulkan mitos seratus miliar menjadi sekitar 86 miliar neuron. Dan mayoritasnya tinggal di serebelum, bukan korte...",
+   "expectedFile": "footage/otak-86-miliar-neuron/vonis.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Metode dipakai di banyak spesies.",
+   "description": "Footage sesudahnya: Hitungan yang sama diterapkan pada otak berbagai hewan dan merevisi pohon keluarga evolusi otak. Angka bulat yang salah itu kini tinggal sej...",
+   "expectedFile": "footage/otak-86-miliar-neuron/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/otak-86-miliar-neuron/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

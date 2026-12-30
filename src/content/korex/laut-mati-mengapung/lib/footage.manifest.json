@@ -1,0 +1,79 @@
+{
+ "slug": "laut-mati-mengapung",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Di Laut Mati kamu tidak bisa tenggelam dengan mudah. Airnya sangat asin, jauh lebih berat daripada air laut biasa, jadi ...\"",
+   "expectedFile": "footage/laut-mati-mengapung/prolog.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERENDAH DI DARAT — Permukaan air paling rendah.",
+   "description": "Footage bab: Permukaan air paling rendah. (±430 meter di bawah laut). Narasi: Permukaan Laut Mati berada sekitar 430 meter di bawah permukaan laut biasa. Itulah titik daratan terendah yang bisa kamu injak di Bumi. Tidak ada danau lain yan...",
+   "expectedFile": "footage/laut-mati-mengapung/bab-1.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · GARAM SEPULUH LIPAT — Air yang terlalu asin untuk hidup.",
+   "description": "Footage bab: Air yang terlalu asin untuk hidup. (±34% garam). Narasi: Kadar garam Laut Mati sekitar 34%, kira-kira sepuluh kali air laut pada umumnya. Saking asinnya, hanya mikroba ekstrem yang bisa hidup di sana. Ikan besar dan t...",
+   "expectedFile": "footage/laut-mati-mengapung/bab-2.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAPUNG SENDIRI — Gabus raksasa.",
+   "description": "Footage bab: Gabus raksasa. (Massa jenis tinggi). Narasi: Air asin yang pekat jauh lebih berat per liter daripada air laut biasa. Tubuhmu yang sebagian besar air jadi jauh lebih ringan relatif terhadapnya. Hasilnya kam...",
+   "expectedFile": "footage/laut-mati-mengapung/bab-3.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENYUSUT PELAN — Permukaan terus turun.",
+   "description": "Footage bab: Permukaan terus turun. (Beberapa dekade terakhir). Narasi: Permukaan Laut Mati menyusut dan turun perlahan karena penguapan dan berkurangnya aliran masuk. Pantai-pantainya berubah, dan muncul lubang-lubang amblesan di t...",
+   "expectedFile": "footage/laut-mati-mengapung/bab-4.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terendah, terasin, terapung.",
+   "description": "Footage penutup jawaban: Laut Mati adalah permukaan daratan terendah di Bumi dengan air sepuluh kali lebih asin dari laut. Itulah resep mengapung tanpa usaha — dan t...",
+   "expectedFile": "footage/laut-mati-mengapung/vonis.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perhatian lingkungan naik.",
+   "description": "Footage sesudahnya: Penyusutan Laut Mati memicu upaya konservasi lintas negara di sekitarnya. Keunikannya justru jadi alasan untuk menjaganya....",
+   "expectedFile": "footage/laut-mati-mengapung/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/laut-mati-mengapung/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

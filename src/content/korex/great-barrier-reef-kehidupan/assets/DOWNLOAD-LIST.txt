@@ -1,0 +1,69 @@
+DOWNLOAD LIST — great-barrier-reef-kehidupan (channel korex)
+Judul: Great Barrier Reef — Kota Karang Terbesar di Bumi
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Great Barrier Reef, Coral Sea, Great Barrier Reef
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Di lepas pantai Queensland membentang rangkaian terumbu sepanjang lebih dari dua ribu kilometer. Kalau dilihat dari luar angkasa, ini satu-s
+     Isi narasi:  Great Barrier Reef — Kota Karang Terbesar di Bumi
+     Sumber ditemukan sebelumnya (authentic): File:Davies Reef (GBR) Underwater Camera 18 Month Time Lapse in 30 sec.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/9/9d/Davies_Reef_%28GBR%29_Underwater_Camera_18_Month_Time_Lapse_in_30_sec.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Satu kota karang raksasa.
+     Isi narasi:  Great Barrier Reef membentang lebih dari 2.300 kilometer di sepanjang pantai Queensland. Di dalamnya ada ribuan terumbu terpisah dan ratusan pulau pasir. Total 
+     Sumber ditemukan sebelumnya (authentic): File:A series of stills from Davies Reef, Great Barrier Reef (1st July - 31st July 2011).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/7/77/A_series_of_stills_from_Davies_Reef%2C_Great_Barrier_Reef_%281st_July_-_31st_July_2011%29.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Arsitektur hewan kecil.
+     Isi narasi:  Setiap terumbu dibangun polip karang mungil yang mensekresikan kerangka kalsium karbonat. Polip generasi demi generasi menumpuk kerangka itu selama ribuan tahun
+     Sumber ditemukan sebelumnya (thematic): File:Panulirus argus.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/6/6a/Panulirus_argus.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kota yang tidak pernah sepi.
+     Isi narasi:  Terumbu ini menjadi rumah bagi ribuan spesies ikan, kura-kura, duyung, dan ikan hiu. Formasi terumbu memberi tempat berlindung, kawin, dan tumbuh bagi banyak sp
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Karang kehilangan warnanya.
+     Isi narasi:  Saat suhu air naik, karang mengeluarkan alga simbiosis yang memberi warna dan makanan. Karang lalu memucat — fenomena yang disebut pemutihan. Peristiwa pemutiha
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Struktur hidup terbesar di Bumi.
+     Isi narasi:  Great Barrier Reef dibangun hewan mikroskopis, membentang 2.300 km, dan terlihat dari orbit. Ia juga pengingat: yang terbesar pun bisa pucat saat airnya memanas
+     Sumber ditemukan sebelumnya (authentic): archive.org:km_20260427-1_1080p_12f_20260427_062305 — Voyage to the Great Barrier Reef end credits Tubi
+       -> https://archive.org/download/km_20260427-1_1080p_12f_20260427_062305/km_20260427-1_1080p_12f_20260427_062305.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dilindungi, tapi tetap rapuh.
+     Isi narasi:  Taman laut ini dikelola sebagai kawasan konservasi sejak lama dan masuk Warisan Dunia UNESCO sejak 1981. Nasibnya bergantung pada suhu laut global dalam dekade 
+     Sumber ditemukan sebelumnya (authentic): archive.org:twitter-1271095307573637120 — TIME - Drone video helps researchers count up to 64,000 green turtles on Raine Island in the Great Barrier Reef
+       -> https://archive.org/download/twitter-1271095307573637120/1271095307573637120.mp4
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "burung-hantu-gudang-jantung",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Wajahnya berbentuk jantung putih. Burung hantu gudang berburu tikus malam hari dengan pendengaran presisinya yang luar b...\"",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · WAJAH BERBENTUK JANTUNG — Bingkai mata gelap.",
+   "description": "Footage bab: Bingkai mata gelap. (Putih mencolok Tyto alba). Narasi: Wajah burung hantu gudang berbentuk jantung putih sempurna yang membingkai kedua mata gelap dan paruh kecilnya di tengahnya. Bentuk jantung wajah yang cekung ke...",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PARABOLA AKUSTIK ALAMI — Bunyi mangsa terkumpul.",
+   "description": "Footage bab: Bunyi mangsa terkumpul. (Cekungan wajah memfokuskan). Narasi: Cekungan wajah berbentuk jantung burung hantu gudang itu berfungsi sebagai parabola akustik alami yang memfokuskan bunyi-bunyi kecil mangsanya ke arah telingany...",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENDENGAR DALAM GELAP TOTAL — Di bawah gelap gulita.",
+   "description": "Footage bab: Di bawah gelap gulita. (Lokalisasi presisi tikus). Narasi: Telinga asimetris burung hantu gudang yang satu lebih tinggi dari lainnya memungkinkannya menentukan posisi bunyi mangsanya secara tiga dimensi yang presisi lua...",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENGENDALI TIKUS LUMBUNG GLOBAL — Jasa petani tak ternilai.",
+   "description": "Footage bab: Jasa petani tak ternilai. (Kosmopolit seluruh benua). Narasi: Burung hantu gudang ditemukan menghuni lumbung, gudang, dan bangunan pertanian di hampir setiap benua beriklim sedang dan tropis di dunia. Setiap malam ia memak...",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Jantung putih yang mendengar dalam gelap total.",
+   "description": "Footage penutup jawaban: Wajah berbentuk jantung burung hantu gudang berfungsi sebagai parabola akustik alami yang memfokuskan bunyi mangsanya ke telinga asimetris t...",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Wajah jantung pemburu tikus lumbung malam.",
+   "description": "Footage sesudahnya: Tidak ada burung hantu lain yang wajahnya berbentuk jantung putih sempurna seperti Tyto alba kosmopolit yang berburu tikus di lumbung-lumbun...",
+   "expectedFile": "footage/burung-hantu-gudang-jantung/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-gudang-jantung/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

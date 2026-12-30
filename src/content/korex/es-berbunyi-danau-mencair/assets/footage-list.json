@@ -1,0 +1,226 @@
+{
+ "slug": "es-berbunyi-danau-mencair",
+ "channel": "korex",
+ "title": "Es yang Berbunyi — Nyanyian Danau yang Mencair",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Danau es bisa berbunyi. Gelembung metan yang terperangkap di es danau mengeluarkan bunyi nyanyian saat musim semi mencairkannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · GAS TERKURUNG — Metan di bawah es.",
+   "dateLabel": "Musim dingin",
+   "brief": "Di dasar danau yang membeku, lumpur danau terus menghasilkan gas metan sepanjang musim dingin. Gas itu naik perlahan lalu terperangkap menjadi gelembung-gelembung di dalam lapisan es. Sepanjang bulan-bulan beku, es menjadi gudang gelembung ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MENCair MELEPASKAN SUARA — Es tipis bernyanyi.",
+   "dateLabel": "Musim semi",
+   "brief": "Saat musim semi tiba, lapisan es menipis dan melepaskan gelembung-gelembung yang terperangkap satu per satu. Setiap pelepasan membuat es di sekitarnya bergetar pada frekuensi yang berbeda-beda. Rangkaian getaran itu terdengar seperti nyanyi",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TERJADI DI MANA-MANA — Tak hanya satu danau.",
+   "dateLabel": "Belahan utara",
+   "brief": "Fenomena ini terdokumentasi dari danau Alaska, Kanada, Skandinavia, hingga pegunungan Alpen. Es laut yang retak dan mencair juga mengeluarkan bunyi-bunyi khas serupa. Di mana pun air membeku lalu mencair bergelembung, es dapat berbunyi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENJADI PENANDA MUSIM — Bunyi sebagai kalender.",
+   "dateLabel": "Iklim dan waktu",
+   "brief": "Bunyi es menjadi penanda pendengaran bahwa musim semi benar-benar tiba di danau utara. Perubahan waktu mencair dari tahun ke tahun turut terbaca dalam bunyi-bunyi itu. Danau yang mencair lebih awal memberi pertunjukan akustik lebih dini di ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Musim semi terdengar sebelum terlihat.",
+   "dateLabel": "Danau utara",
+   "brief": "Gelembung metan yang lepas membuat es bernyanyi turun naik. Fenomena ini menyebar di danau-danau belahan utara.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Es adalah alat musik musiman.",
+   "dateLabel": "Musim semi",
+   "brief": "Setiap musim semi danau memainkan lagu pelepasan gelembungnya. Pendengar di tepi danau tahu musim telah berganti dari suaranya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Gelembung metan danau",
+   "caption": "Gas dari lumpur dasar danau yang terperangkap membeku di dalam es sepanjang musim dingin.",
+   "role": "TERPERANGKAP ES",
+   "wikiTitle": "Lake ice",
+   "sourceUrl": "https://www.pinterest.com/pin/ice-lake-annapurna-region-nepal-oc-4659x3106--289426713539010177/",
+   "imageUrl": "https://i.pinimg.com/originals/e8/cb/f9/e8cbf9cc3fbc61a001798709cdb5a516.jpg",
+   "pageTitle": "Ice Lake, Annapurna region, Nepal Annapurna, Ice lake, Mountain photos",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gelembung-metan-danau",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gelembung-metan-danau.jpg",
+   "searchQuery": "Lake ice lake"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Es danau menipis",
+   "caption": "Lapisan es musim semi yang bergetar mengeluarkan bunyi nyanyian unik saat mencair.",
+   "role": "MUSIM SEMI",
+   "wikiTitle": "Ice",
+   "sourceUrl": "https://www.uncovercolorado.com/activities/ice-lakes-basin/",
+   "imageUrl": "https://www.uncovercolorado.com/wp-content/uploads/2021/11/Ice_lakes_main-scaled-e1638124795682.jpg",
+   "pageTitle": "Ice Lakes Basin - Silverton, CO Hiking Trailhead - Uncover Colorado",
+   "credit": "www.uncovercolorado.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/es-danau-menipis.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_Block,_Canal_Park,_Duluth_(32752478892).jpg?width=1400",
+   "existingFile": "photos/es-danau-menipis.jpg",
+   "sizeBytes": 410497,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/es-danau-menipis.jpg",
+   "searchQuery": "Ice lake"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Danau utara musim semi",
+   "caption": "Danau pegunungan dan tundra tempat bunyi es paling sering terdengar saat mencair.",
+   "role": null,
+   "wikiTitle": "Northern lakes",
+   "sourceUrl": "https://news.yorku.ca/2021/01/13/northern-lakes-at-risk-of-losing-ice-cover-permanently-impacting-drinking-water/",
+   "imageUrl": "https://news.yorku.ca/files/Kananaskis-Country-2-Alberta.-Photo-by-Alessandro-Filazzola-1536x1152.jpg",
+   "pageTitle": "Northern lakes at risk of losing ice cover permanently, impacting drinking water News@York",
+   "credit": "news.yorku.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/danau-utara-musim-semi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/danau-utara-musim-semi.jpg",
+   "searchQuery": "Northern lakes lake"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rekaman bunyi es danau",
+   "caption": "Dokumentasi audio nyanyian es yang beredar dari para peneliti dan pengamat danau.",
+   "role": null,
+   "wikiTitle": "Singing ice recording",
+   "sourceUrl": "https://www.youtube.com/watch?v=Q3QWZQCMAW4",
+   "imageUrl": "https://i.ytimg.com/vi/Q3QWZQCMAW4/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgQihaMA8=&amp;rs=AOn4CLDKRv9v_vItMry5pIkH8c2lqlVVpQ",
+   "pageTitle": "The singing lake, the sound of ice cracking and shifting at dawn. - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rekaman-bunyi-es-danau",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rekaman-bunyi-es-danau.jpg",
+   "searchQuery": "Singing ice recording lake"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

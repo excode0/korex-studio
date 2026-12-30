@@ -1,0 +1,79 @@
+{
+ "slug": "katak-kayu-beku-hidup",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dibekukan sendiri lalu hidup lagi. Katak kayu membekukan tubuhnya sepanjang musim dingin dan mencair hidup di musim semi...\"",
+   "expectedFile": "footage/katak-kayu-beku-hidup/prolog.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DINGIN MEMATIKAN BAGI LAIN — Es di dalam tubuh.",
+   "description": "Footage bab: Es di dalam tubuh. (Musim dingin boreal). Narasi: Bagi kebanyakan hewan pembekuan air di dalam tubuh adalah vonis mati yang tak terhindarkan. Di hutan boreal Amerika Utara musim dingin membekukan tanah dan kola...",
+   "expectedFile": "footage/katak-kayu-beku-hidup/bab-1.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · HATI MEMBUAT ANTIGAS — Sel diselamatkan gula.",
+   "description": "Footage bab: Sel diselamatkan gula. (Glukosa pelindung). Narasi: Saat suhu mulai jatuh di bawah nol, hati katak kayu membanjiri darahnya dengan glukosa dalam jumlah besar. Glukosa itu berfungsi sebagai antigas alami yang meli...",
+   "expectedFile": "footage/katak-kayu-beku-hidup/bab-2.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JANTUNG BERHENTI BERBULAN — Es merata di tubuh.",
+   "description": "Footage bab: Es merata di tubuh. (Beku total). Narasi: Sebagian besar air tubuh katak kayu membeku menjadi es di musim dingin boreal yang panjang itu. Jantungnya berhenti berdenyut dan pernapasannya berhenti total s...",
+   "expectedFile": "footage/katak-kayu-beku-hidup/bab-3.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · CAIR HIDUP KEMBALI — Bangun dalam hari.",
+   "description": "Footage bab: Bangun dalam hari. (Musim semi tiba). Narasi: Saat musim semi mencairkan hutan boreal, katak kayu itu menghangat dan jantungnya mulai berdetak kembali. Dalam beberapa hari setelah pencairan ia sudah aktif k...",
+   "expectedFile": "footage/katak-kayu-beku-hidup/bab-4.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Membeku bukan mati baginya.",
+   "description": "Footage penutup jawaban: Glukosa hati melindungi sel katak kayu saat sebagian besar tubuhnya membeku. Jantung berhenti berbulan-bulan lalu berdetak lagi di musim sem...",
+   "expectedFile": "footage/katak-kayu-beku-hidup/vonis.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kebangkitan musiman di lantai hutan.",
+   "description": "Footage sesudahnya: Setiap musim semi katak kayu bangun dari kematian bekunya sendiri untuk kawin. Es di dalam tubuh adalah strategi bertahan musim dinginnya ya...",
+   "expectedFile": "footage/katak-kayu-beku-hidup/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/katak-kayu-beku-hidup/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

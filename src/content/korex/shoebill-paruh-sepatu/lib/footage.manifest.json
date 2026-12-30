@@ -1,0 +1,79 @@
+{
+ "slug": "shoebill-paruh-sepatu",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Paruhnya sebesar sepatu. Shoebill berdiri mematung berjam-jam lalu menyerang lungfish rawa dengan paruh raksasanya sekej...\"",
+   "expectedFile": "footage/shoebill-paruh-sepatu/prolog.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SEPATU DI UJUNG PARUH — Paruh berkantung raksasa.",
+   "description": "Footage bab: Paruh berkantung raksasa. (Sangkar sepatu Belanda). Narasi: Paruh shoebill yang besar berkantung itu menyerupai sepatu kayu Belanda yang kokoh dan lebar di wajahnya. Ujung paruhnya berkait tajam yang sempurna untuk mence...",
+   "expectedFile": "footage/shoebill-paruh-sepatu/bab-1.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MEMATUNG BERJAM-JAM — Tanpa gerak berjam-jam.",
+   "description": "Footage bab: Tanpa gerak berjam-jam. (Pemburu diam). Narasi: Shoebill berdiri mematung tanpa bergerak sama sekali berjam-jam di air dangkal rawa papirus Afrika tempatnya berburu. Kesabaran mematung itu adalah strategi ber...",
+   "expectedFile": "footage/shoebill-paruh-sepatu/bab-2.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SERANG KILAT PARUH RAKSASA — Utuh ditelan lumpur.",
+   "description": "Footage bab: Utuh ditelan lumpur. (Lungfish disambar). Narasi: Saat lungfish besar bergerak di air dangkal, shoebill menyerang dengan kecepatan dan kekuatan paruhnya yang dahsyat sekejap. Mangsa itu ditangkap cengkeraman pa...",
+   "expectedFile": "footage/shoebill-paruh-sepatu/bab-3.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATU SETENGAH METER BERDIRI — Sayap dua meter.",
+   "description": "Footage bab: Sayap dua meter. (Raksasa rawa Afrika). Narasi: Shoebill dewasa berdiri setinggi hingga satu setengah meter dengan rentang sayap lebih dari dua meter lebarnya. Tubuhnya yang raksasa itu menjadikan setiap sera...",
+   "expectedFile": "footage/shoebill-paruh-sepatu/bab-4.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Paruh sepatu, serangan kilat.",
+   "description": "Footage penutup jawaban: Shoebill berdiri mematung berjam-jam lalu menyerang lungfish dengan paruh sepatu raksasanya sekejap. Tingginya satu setengah meter menjadika...",
+   "expectedFile": "footage/shoebill-paruh-sepatu/vonis.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sepatu kayu yang berburu diam.",
+   "description": "Footage sesudahnya: Burung berparuh sepatu terbesar itu menunggu berjam-jam untuk satu serangan kilatnya. Rawa papirus Afrika adalah panggung diam mematungnya y...",
+   "expectedFile": "footage/shoebill-paruh-sepatu/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/shoebill-paruh-sepatu/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "salamander-raksasa-jepang",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"1,5 meter dan seratus tahun. Salamander raksasa Jepang adalah amfibi terbesar yang hidup hingga berusia seratusan tahun....\"",
+   "expectedFile": "footage/salamander-raksasa-jepang/prolog.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 1,5 METER AMFIBI — Sebesar anak manusia.",
+   "description": "Footage bab: Sebesar anak manusia. (Terbesar yang hidup). Narasi: Salamander raksasa Jepang dewasa dapat tumbuh hingga sekitar satu setengah meter panjangnya dari moncong sampai ekor. Berat individu terbesarnya dapat mencapai ...",
+   "expectedFile": "footage/salamander-raksasa-jepang/bab-1.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BRATUS TAHUN HIDUPNYA — Fosil hidup raksasa.",
+   "description": "Footage bab: Fosil hidup raksasa. (Umur seratus tahun). Narasi: Salamander raksasa Jepang dapat hidup lebih dari seratus tahun di sungai pegunungan dingin tempatnya berburu diam. Sebagian besar hidup panjangnya dihabiskan ny...",
+   "expectedFile": "footage/salamander-raksasa-jepang/bab-2.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · BERBURU DIAM DI DASAR — Ikan lewat disergap.",
+   "description": "Footage bab: Ikan lewat disergap. (Menunggu berbulan). Narasi: Selama siang salamander raksasa berdiam di bawah batu dasar sungai tanpa bergerak hampir sepanjang hari penuh. Pada malam hari ia menyer... menyergap ikan dan u...",
+   "expectedFile": "footage/salamander-raksasa-jepang/bab-3.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DILINDUNGI NEGARA JEPANG — Terancam habitatnya.",
+   "description": "Footage bab: Terancam habitatnya. (Monumen alam nasional). Narasi: Salamander raksasa Jepang ditetapkan sebagai monumen alam nasional yang dilindungi undang-undang Jepang secara ketat. Populasinya kini terancam oleh bendungan s...",
+   "expectedFile": "footage/salamander-raksasa-jepang/bab-4.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Amfibi terbesar, fosil hidup seratus tahun.",
+   "description": "Footage penutup jawaban: Salamander raksasa Jepang hingga 1,5 meter adalah amfibi hidup terbesar di Bumi dari sungai pegunungannya. Umur lebih dari seratus tahun dan...",
+   "expectedFile": "footage/salamander-raksasa-jepang/vonis.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Raksasa sungai yang hidup seabad.",
+   "description": "Footage sesudahnya: Di dasar sungai jernih Jepang raksasa amfibi itu berdiam seratus tahun menunggu mangsa malamnya. Monumen alam nasional itu adalah fosilTimur...",
+   "expectedFile": "footage/salamander-raksasa-jepang/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/salamander-raksasa-jepang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+DOWNLOAD LIST — bunyi-tidak-di-vakum (channel korex)
+Judul: Di Luar Angkasa Tidak Ada Bunyi Ledakan
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Sound, Outer space, Di Luar Angkasa Tidak Ada Bunyi Ledakan
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ledakan luar angkasa di film selalu bersuara keras. Di ruang hampa, ledakan sebesar apa pun sunyi total. Bunyi bukan benda yang merambat sen
+     Isi narasi:  Di Luar Angkasa Tidak Ada Bunyi Ledakan
+     Sumber ditemukan sebelumnya (authentic): File:Water flow sound.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/1/13/Water_flow_sound.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tidak bisa merambat sendiri.
+     Isi narasi:  Bunyi adalah getaran molekul yang saling mendorong berurutan. Tanpa molekul sebagai perantara, tidak ada yang didorong. Getaran tanpa medium berhenti di sumbern
+     Sumber ditemukan sebelumnya (authentic): File:Wikimedia Sound Logo meeting 1 part 2.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/4/4f/Wikimedia_Sound_Logo_meeting_1_part_2.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Makin hampa makin sunyi.
+     Isi narasi:  Lonceng berdering di dalam bel yang udaranya dipompa keluar. Bunyinya melemah sampai praktis tak terdengar, meski palu tetap memukul. Itulah vakum antarbintang 
+     Sumber ditemukan sebelumnya (authentic): File:Farting sound effects.webm
+       -> https://upload.wikimedia.org/wikipedia/commons/e/e3/Farting_sound_effects.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Demi drama telinga.
+     Isi narasi:  Suara ledakan antariksa dalam film adalah efek pasca-produksi. Di kenyataan, kru di kapal yang sama hanya mendengar lewat struktur logam dan udara kabin. Sunyin
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Jalur alternatifnya ada.
+     Isi narasi:  Astronot dapat mendengar getaran melalui badan pesawat yang mereka sentuh. Padatan adalah medium bunyi yang justru sangat baik. Sunyi antariksa adalah soal jara
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Ledakan tanpa suara adalah kebenaran.
+     Isi narasi:  Tanpa medium, getaran tidak kemana-mana. Film memilih drama; fisika memilih sunyi.
+     Sumber ditemukan sebelumnya (authentic): archive.org:outer-space-visitor-1959 — Outer Space Visitor (1959)
+       -> https://archive.org/download/outer-space-visitor-1959/Outer%20Space%20Visitor%20%281959%29.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipakai di misi nyata.
+     Isi narasi:  Komunikasi antariksa memakai gelombang radio, bukan bunyi. Film senyap luar angkasa belakangan mulai lebih jujur soal ini.
+     Sumber ditemukan sebelumnya (authentic): archive.org:gbtv_19994533_1200K — The BlazeTV Highlights: Junk Filling Up Outer Space?
+       -> https://archive.org/download/gbtv_19994533_1200K/gbtv_19994533_1200K.mp4
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

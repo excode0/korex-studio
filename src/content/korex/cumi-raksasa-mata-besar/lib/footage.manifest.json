@@ -1,0 +1,79 @@
+{
+ "slug": "cumi-raksasa-mata-besar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Matanya sebesar bola basket. Cumi raksasa memiliki mata terbesar di kerajaan hewan untuk melihat dalam gelap abadi....\"",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/prolog.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MATA SEBESAR BOLA BASKET — Terbesar di hewan.",
+   "description": "Footage bab: Terbesar di hewan. (Rekor anatomi). Narasi: Mata cumi raksasa berdiameter hingga sekitar dua puluh tujuh sentimeter, kira-kira sebesar bola basket. Tidak ada hewan lain di Bumi yang memiliki mata sebesar ...",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELIHAT BIOLUMINESENSI — Setiap foton berharga.",
+   "description": "Footage bab: Setiap foton berharga. (Cahaya mangsa predator). Narasi: Di kedalaman tanpa Matahari, sumber cahaya utama adalah bioluminesensi makhluk hidup lain di sekitarnya. Mata raksasa cumi mengumpulkan foton langka itu secara ...",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MATA SEDERHANA EFEKTIF — Bukan mata kompleks.",
+   "description": "Footage bab: Bukan mata kompleks. (Lensa tunggal besar). Narasi: Struktur mata cumi raksasa relatif sederhana dibanding mata vertebrata yang kompleks secara optik. Lensa tunggal besar dan pupil lebarnya memaksimalkan jumlah c...",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · INVERTEBRATA RAKSASA — Penguasa kedalaman.",
+   "description": "Footage bab: Penguasa kedalaman. (Architeuthis raksasa). Narasi: Cumi raksasa adalah invertebrata terbesar yang diketahui dengan tentakel sepanjang belasan meter. Mata sebesar bola basketnya adalah mahkota anatomi hewan laut ...",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mata untuk kegelapan abadi.",
+   "description": "Footage penutup jawaban: Mata cumi raksasa sebesar bola basket adalah yang terbesar di kerajaan hewan. Setiap foton bioluminesen adalah sinyal hidup di gelap laut da...",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/vonis.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bola basket untuk melihat hantu cahaya.",
+   "description": "Footage sesudahnya: Di kedalaman tanpa Matahari, mata raksasa membaca bahasa bioluminesensi. Architeuthis membawa rekor penglihatan terbesar di Bumi....",
+   "expectedFile": "footage/cumi-raksasa-mata-besar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/cumi-raksasa-mata-besar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

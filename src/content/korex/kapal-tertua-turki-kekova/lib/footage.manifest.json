@@ -1,0 +1,79 @@
+{
+ "slug": "kapal-tertua-turki-kekova",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"4.700 tahun di dasar laut. Bangkai kapal tertua ditemukan di lepas Kekova, Turki — seangkatan dengan pembangunan Piramid...\"",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/prolog.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TANPA KAYU TERSISA — Hanya batu dan tembikar.",
+   "description": "Footage bab: Hanya batu dan tembikar. (Di dasar laut Kekova). Narasi: Penyelam menemukan tiga jangkar batu dan sekitar 30 wadah tembikar di lepas Pulau Kekova, Turki. Tidak ada bagian kayu kapal yang tersisa sama sekali di lokasi ...",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DITANGGALKAN DARI TEMBIKAR — Usia dari wadahnya.",
+   "description": "Footage bab: Usia dari wadahnya. (Bentuk dan gaya). Narasi: Bentuk dan gaya wadah tembikar itu menjadi penanggal utama kapal. Para ilmuwan memperkirakan usianya antara 4.400 hingga 4.700 tahun. Angka itulah yang menjadik...",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEZAMAN PIRAMIDA AGUNG — Kira-kira 2560 SM ke belakang.",
+   "description": "Footage bab: Kira-kira 2560 SM ke belakang. (Zaman Perunggu Awal). Narasi: Periode kapal itu kira-kira bersamaan dengan masa pembangunan Piramida Agung di Mesir. Dua dunia laut dan padang pasir itu berbagi milenium yang sama. Kapal Per...",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · LAUT MENYIMPAN ARSIP — Kayu hilang, informasi bertahan.",
+   "description": "Footage bab: Kayu hilang, informasi bertahan. (Arkeologi bawah laut). Narasi: Kayu kapal membusuk habis di dasar laut selama ribuan tahun. Batu dan tembikar bertahan dan bercerita menggantikannya. Arkeologi bawah laut membaca kapal dari a...",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kapal tertua, tanpa satu papan pun.",
+   "description": "Footage penutup jawaban: Tiga jangkar batu dan 30 amfora menandai kapal berusia 4.400–4.700 tahun di Kekova. Ia sezaman dengan Piramida Agung — dan berlayar tiga mil...",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/vonis.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dasar laut terus dibaca.",
+   "description": "Footage sesudahnya: Para arkeolog kelautan memperkirakan masih banyak kapal kuno di dasar Mediterania. Setiap jangkar batu baru menulis ulang peta perdagangan k...",
+   "expectedFile": "footage/kapal-tertua-turki-kekova/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kapal-tertua-turki-kekova/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

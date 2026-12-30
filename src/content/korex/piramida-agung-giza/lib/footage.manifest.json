@@ -1,0 +1,79 @@
+{
+ "slug": "piramida-agung-giza",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Piramida Agung Khufu: tertinggi di dunia selama 3.800 tahun. Dan itu dibangun dari sekitar 2,3 juta blok batu tanpa roda...\"",
+   "expectedFile": "footage/piramida-agung-giza/prolog.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 146 METER TANPA BESI — Rekor 38 abad bermula.",
+   "description": "Footage bab: Rekor 38 abad bermula. (±2560 SM). Narasi: Piramida Agung Khufu selesai dengan tinggi asli sekitar 146,6 meter. Itu kira-kira gedung 48 lantai, dibangun dengan pahat tembaga dan tenaga manusia. Tidak ada...",
+   "expectedFile": "footage/piramida-agung-giza/bab-1.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · 2,3 JUTA BLOK — Setiap blok proyek tim.",
+   "description": "Footage bab: Setiap blok proyek tim. (Perkiraan umum). Narasi: Perkiraan umum menyebut sekitar 2,3 juta blok batu menyusun piramida ini. Blok terbesar di ruang raja beratnya puluhan ton. Seluruhnya dipasang dengan presisi s...",
+   "expectedFile": "footage/piramida-agung-giza/bab-2.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KARYA JUTAAN TANGAN — Bukan budak seperti film-film.",
+   "description": "Footage bab: Bukan budak seperti film-film. (Pekerja Mesir kuno). Narasi: Bukti arkeologi menunjukkan para pekerja Mesir yang makan dan ditata dengan baik. Kota pekerja di Giza memiliki roti, bir, dan perawatan medis. Piramida adalah ...",
+   "expectedFile": "footage/piramida-agung-giza/bab-3.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATU-SATUNYA YANG BERTAHAN — Yang lain tinggal nama.",
+   "description": "Footage bab: Yang lain tinggal nama. (Tujuh Keajaiban kuno). Narasi: Dari tujuh keajaiban dunia kuno, hanya Piramida Agung yang masih utuh berdiri. Yang lain runtuh oleh gempa, api, dan waktu ribuan tahun. Piramida ini melewati s...",
+   "expectedFile": "footage/piramida-agung-giza/bab-4.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Rekor terlama dalam sejarah bangunan.",
+   "description": "Footage penutup jawaban: 146,6 meter, 2,3 juta blok, dan 3.800 tahun sebagai yang tertinggi. Piramida Agung bukan hanya makam — ia adalah demonstrasi organisasi pera...",
+   "expectedFile": "footage/piramida-agung-giza/vonis.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap dikagumi dan diteliti.",
+   "description": "Footage sesudahnya: Bagian dalam piramida terus dipindai teknologi modern seperti muon tomography. Bangunan tertua yang paling terkenal itu masih menyimpan raha...",
+   "expectedFile": "footage/piramida-agung-giza/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/piramida-agung-giza/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

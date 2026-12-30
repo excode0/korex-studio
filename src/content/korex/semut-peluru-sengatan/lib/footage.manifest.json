@@ -1,0 +1,79 @@
+{
+ "slug": "semut-peluru-sengatan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"24 jam nyeri sengatannya. Semut peluru Amazon dinilai pemilik sengatan paling menyakitkan di indeks Schmidt seluruh sera...\"",
+   "expectedFile": "footage/semut-peluru-sengatan/prolog.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA SENTIMETER PENYENGAT — Raksasa semut Amazon.",
+   "description": "Footage bab: Raksasa semut Amazon. (Paraponera clavata). Narasi: Semut peluru adalah semut terbesar di dunia dengan pekerja betina berukuran mencapai tiga sentimeter panjangnya. Ia hidup di pohon-pohon Amazon dan turun ke lan...",
+   "expectedFile": "footage/semut-peluru-sengatan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · INDEKS SCHMIDT MENILAI — Puncak rasa nyeri.",
+   "description": "Footage bab: Puncak rasa nyeri. (Justin Schmidt menguji). Narasi: Entomolog Justin Schmidt sengaja disengat ratusan spesies serangga untuk menyusun indeks rasa sakit sengatannya. Dalam skala pengalamannya sendiri, sengatan sem...",
+   "expectedFile": "footage/semut-peluru-sengatan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 24 JAM BERDENYUT — Nyeri tak kunjung reda.",
+   "description": "Footage bab: Nyeri tak kunjung reda. (Poneratoksin bekerja). Narasi: Racun poneratoksin semut peluru mengganggu transmisi saraf sehingga nyeri sengatannya berdenyut hebat berjam-jam. Nyeri sengatan beratnya dapat bertahan hingga ...",
+   "expectedFile": "footage/semut-peluru-sengatan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RITUAL KETAHANAN SUKU — Ujian sarung semut.",
+   "description": "Footage bab: Ujian sarung semut. (Sateré-Mawé Brasil). Narasi: Pemuda suku Sateré-Mawé di Amazon Brasil menjalani ritual memakai sarung berisi semut peluru hidup sebagai ujian ketahanan. Ritual inisiasi berulang itu menggun...",
+   "expectedFile": "footage/semut-peluru-sengatan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Sengatan ternyeri menurut sainsnya sendiri.",
+   "description": "Footage penutup jawaban: Indeks Schmidt menempatkan semut peluru Amazon di puncak rasa nyeri semua serangga. Nyeri sengatan beratnya dapat berdenyut hingga dua puluh...",
+   "expectedFile": "footage/semut-peluru-sengatan/vonis.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Semut tiga sentimeter, nyeri sehari penuh.",
+   "description": "Footage sesudahnya: Sengatan semut peluru adalah ujian sakit yang diakui sains dan ritual suku Amazon sekaligus. Ukuran raksasanya sebanding dengan reputasi nye...",
+   "expectedFile": "footage/semut-peluru-sengatan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/semut-peluru-sengatan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

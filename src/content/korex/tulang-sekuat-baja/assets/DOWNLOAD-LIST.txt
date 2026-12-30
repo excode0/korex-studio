@@ -1,0 +1,59 @@
+DOWNLOAD LIST — tulang-sekuat-baja (channel korex)
+Judul: Tulangmu Lebih Kuat dari Baja per Berat
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Bone, Tulangmu Lebih Kuat dari Baja per Berat
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Perbandingan yang sering dikutip para ilmuwan material: per gram beratnya, tulang dapat menahan beban tekan setara atau melampaui baja. Raha
+     Isi narasi:  Tulangmu Lebih Kuat dari Baja per Berat
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Perbandingan yang adil memakai massa.
+     Isi narasi:  Sebatang baja tentu lebih kuat daripada sebatang tulang yang sama volumenya. Tapi per gram beratnya, kisahnya berbalik: tulang menahan beban tekan sangat indruk
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Keras dan lentur sekaligus.
+     Isi narasi:  Sebagian besar tulang adalah mineral kalsium fosfat yang keras dan rapuh sendirian. Kolagen yang lentur mengikat mineral itu menjadi satu kesatuan tangguh. Hasi
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Serat menahan retakan.
+     Isi narasi:  Saat retakan mulai terbentuk, serat kolagen menahan ujungnya. Energi retak diserap, bukan diteruskan menjadi patahan besar. Tulang patah memang, tapi jauh lebih
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Baja tidak bisa.
+     Isi narasi:  Tulang adalah jaringan hidup yang terus-menerus dirombak dan diperbaiki sel-selnya. Bagian lemah diganti, kepadatan disesuaikan dengan beban harian. Baja buatan
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Beton bertulang versi kehidupan.
+     Isi narasi:  Mineral keras plus kolagen lentur membuat tulang tangguh per beratnya. Ia bukan sekadar penyangga — ia material komposit yang hidup dan memperbaiki diri.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Ditiru rekayasa material.
+     Isi narasi:  Struktur komposit tulang menginspirasi material rekayasa tangguh dan ringan. Kerangka 200 juta tahun evolusi itu masih memimpin kelasnya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

@@ -1,0 +1,79 @@
+{
+ "slug": "ingatan-palsu-saran",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dalam eksperimen klasik Elizabeth Loftus, satu kata mengubah ingatan saksi. Mobil yang ‘saling menghantam’ diingat lebih...\"",
+   "expectedFile": "footage/ingatan-palsu-saran/prolog.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · SATU KATA MENGUBAH INGATAN — Film yang sama, kata berbeda.",
+   "description": "Footage bab: Film yang sama, kata berbeda. (Smashed vs hit 1974). Narasi: Subjek menonton film kecelakaan mobil yang sama. Satu kelompok ditanya dengan kata ‘smashed’, kelompok lain dengan ‘hit’. Kelompok smashed mengestimasi kecepata...",
+   "expectedFile": "footage/ingatan-palsu-saran/bab-1.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PECAHAN KACA KHAYALAN — Detail yang ditambahkan saran.",
+   "description": "Footage bab: Detail yang ditambahkan saran. (Pertanyaan jebakan). Narasi: Seminggu kemudian subjek ditanya apakah ada pecahan kaca di film itu. Padahal tidak ada pecahan kaca sama sekali di filmnya. Kelompok yang mendengar kata kerja ...",
+   "expectedFile": "footage/ingatan-palsu-saran/bab-2.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · INGATAN DITULIS ULANG — Pasca-kejadian masuk rekaman.",
+   "description": "Footage bab: Pasca-kejadian masuk rekaman. (Misinformation effect). Narasi: Informasi setelah kejadian dapat menyatu dengan ingatan asli. Saksi kemudian tidak bisa membedakan mana yang dilihat dan mana yang disarankan. Ingatan saksi mat...",
+   "expectedFile": "footage/ingatan-palsu-saran/bab-3.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · IMPLIKASI HUKUM — Interogasi bisa mencemari.",
+   "description": "Footage bab: Interogasi bisa mencemari. (Pengadilan belajar). Narasi: Temuan ini mengubah cara hukum menilai kesaksian saksi mata. Pertanyaan yang mengarahkan kini dihindari dalam praktik terbaik. Keadilan mendapat pelajaran dari ...",
+   "expectedFile": "footage/ingatan-palsu-saran/bab-4.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ingatan bukan arsip yang terkunci.",
+   "description": "Footage penutup jawaban: Saran pasca-kejadian dapat ditulis ulang menjadi ‘ingatan’ yang diyakini tulus. Saksi yang jujur tetap bisa keliru — dan eksperimen 1974 mem...",
+   "expectedFile": "footage/ingatan-palsu-saran/vonis.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menjadi standar litigasi.",
+   "description": "Footage sesudahnya: Profesi hukum dan kepolisian kini melatih interogasi tanpa sugesti. Satu kata kerja mengubah cara saksi diperiksa di seluruh dunia....",
+   "expectedFile": "footage/ingatan-palsu-saran/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/ingatan-palsu-saran/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

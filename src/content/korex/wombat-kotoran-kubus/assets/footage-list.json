@@ -1,0 +1,223 @@
+{
+ "slug": "wombat-kotoran-kubus",
+ "channel": "korex",
+ "title": "Wombat — Kotoran Kubus yang Tak Menggelinding",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kotorannya berbentuk kubus. Wombat Australia mengeluarkan kotoran kotak yang ditumpuknya sebagai penanda wilayah di hutan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KUBUS DI BATU — Tak menggelinding pergi.",
+   "dateLabel": "Penanda teritorial",
+   "brief": "Wombat menumpuk kotorannya di batu, kayu mati, dan tempat-tempat tinggi di wilayahnya. Kubus-kubus kecil berbau menyengat itu menjadi rambu batas teritorial yang bertahan lama. Karena berbentuk kotak, tumpukan itu tidak menggelinding pergi ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · USUS SEBAGAI CETAKAN — Segmen menekan ritmis.",
+   "dateLabel": "Elastisitas berbeda",
+   "brief": "Usus wombat memiliki segmen-segmen dengan elastisitas berbeda sepanjang panjangnya yang berkelok. Gerakan ritmis segmen-segmen itu menekankan massa kotoran menjadi sudut-sudut tajam dan rata. Hasil akhirnya adalah balok-balok kecil kubus du",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SATU DI DUNIA HEWAN — Tak ada hewan lain.",
+   "dateLabel": "Keunikan biologis",
+   "brief": "Tidak ada hewan lain di Bumi yang diketahui menghasilkan kotoran berbentuk kubus sempurna persis seperti wombat. Bentuk kubus itu adalah efek samping tak disengaja dari anatomi ususnya yang khusus itu. Keanehan biologis inilah yang membuat ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BAU BICARA WILAYAH — Batas ditulis kotoran.",
+   "dateLabel": "Komunikasi bau",
+   "brief": "Tumpukan kubus berbau adalah bahasa batas teritorial wombat kepada sesama marsupial di hutannya. Wombat lain membaca bau dan ketinggian tumpukan itu sebagai pesan wilayah yang sudah ditempati. Kubus yang tak menggelinding membuat pesan bata",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kubus yang tidak menggelinding.",
+   "dateLabel": "Anatomi wombat",
+   "brief": "Usus elastis wombat mencetak kotoran kubus dua sentimeter yang ritmis. Tumpukannya menjadi penanda teritorial yang bertahan di tempat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satu-satunya tukang kubus alami.",
+   "dateLabel": "Australia",
+   "brief": "Tidak ada hewan lain yang menghasilkan kotoran berbentuk kotak sempurna. Anatomi usus menulis geometri ke dalam perilaku tersederhana hewan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Wombat biasa",
+   "caption": "Marsupial penggali Australia penghasil satu-satunya kotoran kubus di dunia hewan.",
+   "role": "KUBUS UNIK",
+   "wikiTitle": "Common wombat",
+   "sourceUrl": "https://www.britannica.com/animal/common-wombat",
+   "imageUrl": "https://cdn.britannica.com/22/65322-050-5AA2B60C/Common-wombat.jpg",
+   "pageTitle": "Common wombat marsupial Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wombat-biasa",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wombat-biasa.jpg",
+   "searchQuery": "Common wombat wombat"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Usus elastis wombat",
+   "caption": "Usus bersegmen elastis berbeda kekerasan yang membentuk kubus kotoran secara ritmis.",
+   "role": "CETAKAN KUBUS",
+   "wikiTitle": "Common wombat",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Common_Wombats",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Common_wombat_%28Vombatus_ursinus%29_female_with_juvenile_Maria_Island_2.jpg/960px-Common_wombat_%28Vombatus_ursinus%29_female_with_juvenile_Maria_Island_2.jpg",
+   "pageTitle": "Common wombat - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/usus-elastis-wombat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/usus-elastis-wombat.jpg",
+   "searchQuery": "Common wombat wombat"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan dan semak Australia",
+   "caption": "Habitat tempat wombat menandai teritorialnya dengan tumpukan kubus kotoran di batu dan kayu.",
+   "role": null,
+   "wikiTitle": "Australian bushland",
+   "sourceUrl": "https://uk.pinterest.com/pin/australian-bush--368661919508693936/",
+   "imageUrl": "https://i.pinimg.com/originals/8c/83/c2/8c83c216aa6beb49fbaba76a8487ed34.jpg",
+   "pageTitle": "Australian bush Koala bear, Wombat, Deering",
+   "credit": "uk.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-dan-semak-australia",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-dan-semak-australia.jpg",
+   "searchQuery": "Australian bushland wombat"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Studi anatomi usus wombat",
+   "caption": "Penelitian elastisitas usus yang menjelaskan pembentukan kubus kotoran wombat secara mekanis.",
+   "role": null,
+   "wikiTitle": "Wombat cube poop study",
+   "sourceUrl": "https://www.youtube.com/watch?v=gd6dEtLDuDM",
+   "imageUrl": "https://i.ytimg.com/vi/gd6dEtLDuDM/maxresdefault.jpg",
+   "pageTitle": "Why is wombat poop cube-shaped? Researchers reveal its mystery. - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/studi-anatomi-usus-wombat",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/studi-anatomi-usus-wombat.jpg",
+   "searchQuery": "Wombat cube poop study wombat"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

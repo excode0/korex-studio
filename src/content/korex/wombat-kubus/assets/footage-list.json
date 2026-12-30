@@ -1,0 +1,232 @@
+{
+ "slug": "wombat-kubus",
+ "channel": "korex",
+ "title": "Wombat — Hewan yang Membuat Kotoran Kubus",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ada hewan yang kotorannya berbentuk kubus sempurna. Itu wombat: mamalia Australia yang ususnya bisa mencapai delapan meter dan di ujungnya mencetak kubus-kubus kecil yang ditumpuk wombat sebagai penanda wilayah agar tidak menggelinding.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KUBUS DARI USUS — Bukan digulirkan, dicetak.",
+   "dateLabel": "±2 cm per kubus",
+   "brief": "Wombat tidak menggulung kotorannya menjadi bola seperti kebanyakan hewan. Di ujung ususnya yang panjang, materi dipadatkan menjadi kubus sekitar dua sentimeter. Setiap malam satu wombat bisa membuat puluhan sampai seratus kubus.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · USUS YANG BERBEDA KEKERASANNYA — Elastisitas tidak merata.",
+   "dateLabel": "Penelitian 2018–2021",
+   "brief": "Para peneliti menemukan dinding usus wombat punya kekakuan berbeda antar-bagian. Bagian yang lebih keras menekuk, bagian lentur meregang — kombinasi itu mencetak sudut kubus. Di bagian akhir, penyerapan air membuat kubus itu kering dan stab",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · UNTUK APA DITUMPUK? — Tidak menggelinding.",
+   "dateLabel": "Penanda wilayah",
+   "brief": "Wombat menumpuk kubusnya di batu, kayu, dan tanah sebagai sinyal bau wilayah. Bentuk kubus membuatnya tidak mudah menggelinding ke bawah. Strategi penanda yang sangat... kotak.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HARAP MAKLUM — Pekerja malam Australia.",
+   "dateLabel": "Marsupial penggali",
+   "brief": "Di balik kubusnya, wombat adalah marsupial penggali yang kuat dengan gigi pengerat untuk mengupas rumput. Ia menggali liang luas di tanah Australia. Seekor hewan malam yang teliti sekaligus arsitek kotoran paling unik di dunia.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kubus bukan kecelakaan.",
+   "dateLabel": "Australia",
+   "brief": "Usus elastis tidak merata mencetak kubus, lalu kubus itu menjadi papan nama wilayah. Wombat adalah satu-satunya hewan pencetak kotoran kubus di Bumi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Menginspirasi insinyur.",
+   "dateLabel": "Australia",
+   "brief": "Penelitian usus wombat menginspirasi gagasan pencetakan material lunak. Kubus dari perut marsupial kini dibaca sebagai rekayasa biologis.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Wombat hidung telanjang",
+   "caption": "Marsupial Australia yang terkenal menghasilkan kotoran kubus.",
+   "role": "PENCETAK KUBUS",
+   "wikiTitle": "Wombat",
+   "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/common-wombat?source=A-to-Z/%253Fprototype_section=animal_finder",
+   "imageUrl": "https://i.natgeofe.com/n/39f36197-f1e7-4c9e-8bf9-73aab3e23ac2/NationalGeographic_2785275_16x9.jpg?w=1200",
+   "pageTitle": "Wombat, facts and photos National Geographic",
+   "credit": "www.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wombat-hidung-telanjang.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Vombatus_ursinus_-Maria_Island_National_Park.jpg?width=1400",
+   "existingFile": "photos/wombat-hidung-telanjang.jpg",
+   "sizeBytes": 1878576,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wombat-hidung-telanjang.jpg",
+   "searchQuery": "Wombat"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Usus delapan meter",
+   "caption": "Saluran pencernaan panjang wombat yang elastisitasnya berbeda antar-bagian.",
+   "role": "±8 METER",
+   "wikiTitle": "Wombat",
+   "sourceUrl": "https://www.nationalparks.nsw.gov.au/plants-and-animals/bare-nosed-wombat",
+   "imageUrl": "https://www.nationalparks.nsw.gov.au/-/media/npws/images/conservation-and-heritage/animal-profile-stock-images/bare-nosed-wombat/wombat-grass.jpg",
+   "pageTitle": "Bare-nosed Wombat Australian animals NSW National Parks NSW National Parks",
+   "credit": "www.nationalparks.nsw.gov.au",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/usus-delapan-meter.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Vombatus_ursinus_-Maria_Island_National_Park.jpg?width=1400",
+   "existingFile": "photos/usus-delapan-meter.jpg",
+   "sizeBytes": 1878576,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/usus-delapan-meter.jpg",
+   "searchQuery": "Wombat"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Australia",
+   "caption": "Habitat wombat di hutan dan semak Australia.",
+   "role": null,
+   "wikiTitle": "Wombat",
+   "sourceUrl": "https://disgustingmen.com/zhizn/his-majesty-wombat/",
+   "imageUrl": "https://disgustingmen.com/wp-content/uploads/2018/10/wombat-11.jpg",
+   "pageTitle": "ÐÐ¾Ð¼Ð±Ð°Ñ - ÑÐ¾ÑÐµÐ¼Ð½Ð¾Ðµ Ð¶Ð¸Ð²Ð¾ÑÐ½Ð¾Ðµ ÐÑÐ²ÑÐ°ÑÐ¸ÑÐµÐ»ÑÐ½Ð¾Ð³Ð¾ Ð¼ÑÐ¶Ð¸ÐºÐ°",
+   "credit": "disgustingmen.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/australia.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Vombatus_ursinus_-Maria_Island_National_Park.jpg?width=1400",
+   "existingFile": "photos/australia.jpg",
+   "sizeBytes": 1878576,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/australia.jpg",
+   "searchQuery": "Wombat"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Feses kubus ±2 cm",
+   "caption": "Kubus-kubus penanda wilayah yang ditumpuk wombat di batuan dan batang kayu.",
+   "role": null,
+   "wikiTitle": "Wombat",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wombat",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+   "pageTitle": "File:Vombatus ursinus -Maria Island National Park.jpg",
+   "credit": "JJ Harrison ( jjharrison89@facebook.com )",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/feses-kubus-2-cm.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Vombatus_ursinus_-Maria_Island_National_Park.jpg?width=1400",
+   "existingFile": "photos/feses-kubus-2-cm.jpg",
+   "sizeBytes": 1878576
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,226 @@
+{
+ "slug": "gurun-pasir-bernyanyi",
+ "channel": "korex",
+ "title": "Bukit Pasir Bernyanyi — Gurun yang Mengeluarkan Dengung",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Gunung pasir bisa bernyanyi. Bukit pasir di gurun dan pantai mengeluarkan dengung rendah saat pasirnya longsor serempak bersama.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · GUNUNG BISA BERDENGUNG — Pasir yang bersuara.",
+   "dateLabel": "Fenomena lapangan",
+   "brief": "Di gurun Tiongkok, Amerika, dan Namibia, lereng pasir tertentu berdengung rendah saat longsor. Suara itu terdengar seperti gumaman jauh atau dengung alat musik berfrekuensi sangat rendah. Pendengar pertama kali umumnya mengira ada mesin ata",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KERING DAN SERAGAM — Butiran harus mirip.",
+   "dateLabel": "Syarat utama",
+   "brief": "Hanya pasir yang sangat kering dan ukurannya nyaris seragam yang bisa bernyanyi bersama. Longsor lereng yang serempak membuat butiran bergoyang berirama sama. Keserempakan itulah yang mengubah gesekan biasa menjadi dengung yang terdengar ja",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BADAIN JARAN TERKENAL — Lokasi masyhur.",
+   "dateLabel": "Tiongkok dan dunia",
+   "brief": "Bukit pasir di Gurun Badain Jaran Tiongkok adalah contoh paling terkenal di dunia. Pantai Barkley di Kanada dan gurun Namibia juga memiliki bukit bernyanyi sendiri. Warga setempat kerap mengaitkan dengungnya dengan legenda dan roh gurun.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ILMUWAN MASIH MENDEBAT — Belum final.",
+   "dateLabel": "Mekanisme diperdebatkan",
+   "brief": "Apakah resonansi berasal dari gesekan butir, gelombang di permukaan, atau kantong udara di pasir masih diperdebatkan. Eksperimen laboratorium berhasil meniru dengung, tetapi model fisiknya belum disepakati sepenuhnya. Fenomena yang terdenga",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pasir seragam bernyanyi bersama.",
+   "dateLabel": "Gurun dunia",
+   "brief": "Dengung lahir dari keserempakan butiran kering yang longsor. Mekanisme persisnya masih menjadi perdebatan ilmiah.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Gurun punya suara sendiri.",
+   "dateLabel": "Badain Jaran",
+   "brief": "Di lokasi tertentu, gurun tidak sunyi melainkan berdengung. Legenda lokal mendahului penjelasan laboratoriumnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bukit pasir longsor",
+   "caption": "Lereng pasir kering yang longsor serempak dan mengeluarkan dengungan rendah bersama-sama.",
+   "role": "DENGUNG ALAM",
+   "wikiTitle": "Singing sand",
+   "sourceUrl": "https://wkdq.com/indiana-singing-sand-phenomenon/",
+   "imageUrl": "https://townsquare.media/site/71/files/2025/02/attachment-Untitled-design-2025-02-05T123450.038.jpg?w=1200&q=75&format=natural",
+   "pageTitle": "Did You Know Sand Can Sing? Hear This Phenomenon in Indiana",
+   "credit": "wkdq.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bukit-pasir-longsor.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Altynemel_dune.jpg?width=1400",
+   "existingFile": "photos/bukit-pasir-longsor.jpg",
+   "sizeBytes": 67200,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bukit-pasir-longsor.jpg",
+   "searchQuery": "Singing sand singing"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Butiran pasir seragam",
+   "caption": "Pasir kering berukuran mirip yang memungkinkan getaran bersama pada frekuensi sama.",
+   "role": "SYARAT SERAGAM",
+   "wikiTitle": "Singing sand",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Singing_sand",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Altynemel_dune.jpg",
+   "pageTitle": "File:Altynemel dune.jpg",
+   "credit": "Jonas Satkauskas",
+   "license": "Attribution",
+   "targetPath": "photos/butiran-pasir-seragam.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Altynemel_dune.jpg?width=1400",
+   "existingFile": "photos/butiran-pasir-seragam.jpg",
+   "sizeBytes": 67200
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Gurun Badain Jaran, Tiongkok",
+   "caption": "Lokasi bukit pasir bernyanyi yang paling masyhur dan sering dikunjungi peneliti.",
+   "role": null,
+   "wikiTitle": "Badain Jaran",
+   "sourceUrl": "https://ru.pinterest.com/pin/exploring-the-majestic-badain-jaran-desert--449234131565498551/",
+   "imageUrl": "https://i.pinimg.com/736x/93/d2/25/93d225edf118705526944ac75bc20ea4.jpg",
+   "pageTitle": "Exploring the Majestic Badain Jaran Desert Mongolia desert map, Mongolian desert 12 in, Inner mongolia",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/gurun-badain-jaran-tiongkok",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/gurun-badain-jaran-tiongkok.jpg",
+   "searchQuery": "Badain Jaran singing"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rekaman dengung lapangan",
+   "caption": "Dokumentasi audio dengungan bukit pasir bernyanyi di banyak lokasi dunia.",
+   "role": null,
+   "wikiTitle": "Singing dune recording",
+   "sourceUrl": "https://eurasia.travel/kazakhstan/almaty/singing-dune/",
+   "imageUrl": "https://eurasia.travel/wp-content/uploads/2024/10/4.-Singing-Dune-around-Almaty.jpg",
+   "pageTitle": "The Singing Dune, Altyn-Emel National Park - Tours to Uzbekistan & Central Asia & Caucasus",
+   "credit": "eurasia.travel",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rekaman-dengung-lapangan",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rekaman-dengung-lapangan.jpg",
+   "searchQuery": "Singing dune recording singing"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

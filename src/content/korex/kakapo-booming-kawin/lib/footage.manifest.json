@@ -1,0 +1,79 @@
+{
+ "slug": "kakapo-booming-kawin",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Berdengung bermil-mil tanpa terbang. Kakapo jantan tak bisa terbang berdengung booming rendah memanggil betina dari jauh...\"",
+   "expectedFile": "footage/kakapo-booming-kawin/prolog.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BEO TAK BISA TERBANG — Berjalan dan memanjat saja.",
+   "description": "Footage bab: Berjalan dan memanjat saja. (Nokturnal Selandia Baru). Narasi: Kakapo adalah satu-satunya burung beo di dunia yang sama sekali tidak dapat terbang dan hidup nokturnal sepenuhnya. Sayap pendeknya hanya membantunya meluncur t...",
+   "expectedFile": "footage/kakapo-booming-kawin/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · BOOMING BERKILOMETER JAUH — Betina mendengar jauh.",
+   "description": "Footage bab: Betina mendengar jauh. (Dengung frekuensi rendah). Narasi: Pada musim kawin yang langka jantan kakapo berdengung booming frekuensi sangat rendah dari arena lek bukit mereka di malam hari. Dengung rendah itu merambat ber...",
+   "expectedFile": "footage/kakapo-booming-kawin/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ARENA LEK PUNCAK BUKIT — Jantan berkumpul berdengung.",
+   "description": "Footage bab: Jantan berkumpul berdengung. (Mangsa... arena kawin). Narasi: Jantan-jantan kakapo berkumpul di arena lek yang sama di puncak-puncak bukit hutan pada musim kawin langkanya itu. Dari mangkuk-mangkuk dangkal galiannya mereka...",
+   "expectedFile": "footage/kakapo-booming-kawin/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUA RATUS EKOR TERAKHIR — Pemulihan pulau aman.",
+   "description": "Footage bab: Pemulihan pulau aman. (Kritis terancam punah). Narasi: Populasi kakapo kini hanya sekitar dua ratus ekor yang dijaga ketat di pulau-pulau bebas predator Selandia Baru oleh program pemulihannya. Setiap individu kakap...",
+   "expectedFile": "footage/kakapo-booming-kawin/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Booming bermil-mil dari beo tak terbang.",
+   "description": "Footage penutup jawaban: Kakapo jantan berdengung frekuensi rendah bermil-mil jauhnya dari arena lek mereka untuk memanggil betina yang berjalan mendekat di hutan ma...",
+   "expectedFile": "footage/kakapo-booming-kawin/vonis.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Burung beo terakhir yang berdengung di hutan.",
+   "description": "Footage sesudahnya: Kakapo adalah satu-satunya beo tak terbang dan nokturnal yang kawin dengan dengungan bermil-mil jauhnya di hutan Selandia Baru. Dua ratus ek...",
+   "expectedFile": "footage/kakapo-booming-kawin/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kakapo-booming-kawin/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

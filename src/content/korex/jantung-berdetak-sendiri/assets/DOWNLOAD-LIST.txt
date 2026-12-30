@@ -1,0 +1,63 @@
+DOWNLOAD LIST — jantung-berdetak-sendiri (channel korex)
+Judul: Jantungmu Berdetak Sendiri, Tanpa Perintah Otak
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Sinoatrial node, Heart, Jantungmu Berdetak Sendiri, Tanpa Perintah Otak
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Jantungmu tidak menunggu perintah otak untuk berdetak. Di ruang kanan atasnya ada simpul kecil bernama simpul sinoatrial yang menyala sendir
+     Isi narasi:  Jantungmu Berdetak Sendiri, Tanpa Perintah Otak
+     Sumber ditemukan sebelumnya (authentic): archive.org:this-city-is-alive-dont-get-too-close-or-shell-break-your-heart — this city is alive (don't get too close or she'll break your heart))
+       -> https://archive.org/download/this-city-is-alive-dont-get-too-close-or-shell-break-your-heart/this%20city%20is%20alive%20%28don%27t%20get%20too%20close%20or%20she%27ll%20break%20your%20heart%29.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Percik listrik pertama.
+     Isi narasi:  Di dinding atrium kanan ada simpul kecil bernama simpul sinoatrial. Sel-selnya dapat terdepolarisasi sendiri tanpa rangsangan luar. Percik kecil itulah pemicu s
+     Sumber ditemukan sebelumnya (authentic): archive.org:billy-dean-somewhere-in-my-broken-heart-hd-4x-3 — Billy Dean Somewhere In My Broken Heart
+       -> https://archive.org/download/billy-dean-somewhere-in-my-broken-heart-hd-4x-3/Billy%20Dean%20-%20Somewhere%20In%20My%20Broken%20Heart%20%28HD%20%204x3%29%29.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dari atas ke bawah bertahap.
+     Isi narasi:  Impulse dari simpul SA menyebar ke atrium lalu tertahan sebentar di simpul AV. Penundaan singkat itu memberi waktu ventrikel terisi darah. Baru kemudian sinyal 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Gas dan rem, bukan sakelar.
+     Isi narasi:  Saraf simpatik mempercepat laju SA node saat kamu berolahraga atau takut. Saraf vagus parasimpatik memperlambatnya saat istirahat dan tidur. Namun pencetus deny
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Asal teroksigenasi.
+     Isi narasi:  Jantung yang dipotong dari tubuh dapat berdenyut berjam-jam dalam larutan teroksigenasi. Irisan kecil otot ventrikel pun dapat berdenyut sendiri. Bukti langsung
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pacemaker bawaan di dalam dada.
+     Isi narasi:  Simpul sinoatrial menyala sendiri dan otak hanya mengatur tempo. Jantung adalah mesin listrik yang membawa baterai dan percikannya sendiri.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Alat pacu jantung meniru SA node.
+     Isi narasi:  Pacemaker buatan meniru ritme simpul sinoatrial saat simpul alami gagal. Teknik medis modern belajar dari percik kecil di atrium kanan.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

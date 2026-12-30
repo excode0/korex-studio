@@ -1,0 +1,79 @@
+{
+ "slug": "beruang-madu-terkecil",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"60 kilogram beruang terkecil. Beruang madu adalah beruang terkecil di dunia pemanjat sarang lebah hutan Asia Tenggara....\"",
+   "expectedFile": "footage/beruang-madu-terkecil/prolog.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ENAM PULUH KILOGRAM SAJA — Jauh dari kutub raksasa.",
+   "description": "Footage bab: Jauh dari kutub raksasa. (Terkecil beruang dunia). Narasi: Beruang madu dewasa hanya memiliki berat sekitar tiga puluh hingga enam puluh lima kilogram yang jauh lebih kecil daripada kerabat beruang raksasanya. Ukuran mu...",
+   "expectedFile": "footage/beruang-madu-terkecil/bab-1.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LADAM ORANYE DI DADA — Seperti sidik jari visual.",
+   "description": "Footage bab: Seperti sidik jari visual. (Tanda unik individu). Narasi: Di dadanya beruang madu memiliki corak oranye terang berbentuk ladam kuda yang bentuknya unik bagi setiap individunya. Peneliti satwa liar menggunakan pola lada...",
+   "expectedFile": "footage/beruang-madu-terkecil/bab-2.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LIDAH PANJANG PEMBURU MADU — Rayap dan buah hutan.",
+   "description": "Footage bab: Rayap dan buah hutan. (Menjilati sarang lebah). Narasi: Beruang madu menggunakan lidahnya yang panjang untuk menjilati madu dan serangga dari sarang lebah dan rayap yang dibukanya dengan cakar kuatnya. Cakar sabit de...",
+   "expectedFile": "footage/beruang-madu-terkecil/bab-3.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TIDUR DI KANOPI DAUN — Sekecil raksasa tidur tinggi.",
+   "description": "Footage bab: Sekecil raksasa tidur tinggi. (Sarang pohon siang hari). Narasi: Pada siang hari beruang madu tidur meringkuk di sarang daun yang dibangunnya di cabang-cabang kanopi pohon hutan Asia Tenggara. Sarang daun sederhana itu menjad...",
+   "expectedFile": "footage/beruang-madu-terkecil/bab-4.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terkecil di antara beruang raksasa dunia.",
+   "description": "Footage penutup jawaban: Beruang madu hanya tiga puluh hingga enam puluh lima kilogram adalah beruang terkecil yang hidup dengan tanda ladam oranye unik di dadanya. ...",
+   "expectedFile": "footage/beruang-madu-terkecil/vonis.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Ladam oranye di dada pemanjat madu kecil.",
+   "description": "Footage sesudahnya: Tidak ada beruang lain yang sekecil beruang madu Asia Tenggara yang dadanya bertanda ladam unik setiap individunya itu. Tidur di sarang kano...",
+   "expectedFile": "footage/beruang-madu-terkecil/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/beruang-madu-terkecil/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

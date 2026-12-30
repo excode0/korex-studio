@@ -1,0 +1,79 @@
+{
+ "slug": "saturnus-bisa-mengapung",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Cincin Saturnus yang megah menutupi fakta sederhana: planet itu lebih ringan daripada air. Massa jenis rata-ratanya hany...\"",
+   "expectedFile": "footage/saturnus-bisa-mengapung/prolog.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LEBIH RINGAN DARI AIR — Planet gabus raksasa.",
+   "description": "Footage bab: Planet gabus raksasa. (0,687 g/cm³). Narasi: Massa jenis rata-rata Saturnus hanya sekitar 0,69 gram per sentimeter kubik. Air adalah 1,0 — Saturnus lebih ringan darinya. Secara prinsip ia akan mengapung di...",
+   "expectedFile": "footage/saturnus-bisa-mengapung/bab-1.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RAKSASA GAS — Tidak ada permukaan padat.",
+   "description": "Footage bab: Tidak ada permukaan padat. (Hidrogen dan helium). Narasi: Sebagian besar Saturnus adalah hidrogen dan helium yang terkompresi. Tidak ada tanah untuk diinjak seperti planet berbatu. Semakin dalam memang semakin padat di...",
+   "expectedFile": "footage/saturnus-bisa-mengapung/bab-2.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CINCIN SETIPIS SEPULUH METER — Es setipis kertas dinding.",
+   "description": "Footage bab: Es setipis kertas dinding. (Lebar 280.000 km). Narasi: Cincin utama Saturnus membentang sekitar 280.000 kilometer. Ketebalannya di banyak tempat hanya sekitar sepuluh meter. Seluas stadion, setipis sehelai kertas — ...",
+   "expectedFile": "footage/saturnus-bisa-mengapung/bab-3.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BAK TIDAK PERLU NYATA — Untuk merasakan ringannya.",
+   "description": "Footage bab: Untuk merasakan ringannya. (Ilustrasi massa jenis). Narasi: Tidak ada bak sebesar itu, dan tidak akan pernah ada. Ilustrasi itu hanya mengubah massa jenis menjadi pengalaman visual. Saturnus tetap mengapung di tata surya...",
+   "expectedFile": "footage/saturnus-bisa-mengapung/bab-4.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Planet yang lolos uji apung.",
+   "description": "Footage penutup jawaban: Massa jenis 0,687 membuat Saturnus lebih ringan daripada air. Raksasa gas bercincin itu adalah gabus terbesar tata surya....",
+   "expectedFile": "footage/saturnus-bisa-mengapung/vonis.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipelajari Cassini 13 tahun.",
+   "description": "Footage sesudahnya: Misi Cassini mengorbit Saturnus 2004–2017 dan mengukur cincin serta bulannya. Gabus raksasa itu kini adalah planet paling terpetakan di luar...",
+   "expectedFile": "footage/saturnus-bisa-mengapung/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/saturnus-bisa-mengapung/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

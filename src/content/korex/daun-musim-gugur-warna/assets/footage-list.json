@@ -1,0 +1,232 @@
+{
+ "slug": "daun-musim-gugur-warna",
+ "channel": "korex",
+ "title": "Kenapa Daun Berubah Warna di Musim Gugur",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Hijau itu ditinggalkan, bukan dicat ulang. Saat klorofil rusak di musim gugur, warna asli daun terungkap — dan pohon menabung merah baru dari gula yang terperangkap.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HIJAU ITU DITINGGALKAN — Topeng hijau dibuka.",
+   "dateLabel": "Klorofil berhenti",
+   "brief": "Saat hari memendek, pohon berhenti memproduksi klorofil baru. Klorofil yang ada terurai dan warna hijau fotosintesis memudar. Daun tidak dicat ulang — topeng hijaunya dilepas.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KUNING YANG SELALU ADA — Tidak tertutupi lagi.",
+   "dateLabel": "Karotenoid terungkap",
+   "brief": "Pigmen karotenoid kuning dan oranye sudah lama berada di daun. Selama musim panas mereka tertutupi oleh dominasi klorofil hijau. Begitu hijau pergi, kuning-oranye yang setia menampakkan diri.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MERAH YANG BARU DIBUAT — Produksi musim gugur.",
+   "dateLabel": "Antosianin dari gula",
+   "brief": "Warna merah dan ungu diproduksi baru oleh pohon menjelang daun gugur. Gula yang terperangkap di daun diubah menjadi pigmen antosianin. Hari cerah dan malam dingin memperdalam warna merah tersebut.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LAMPU LALU LINTAS ALAM — Hijau ke kuning ke merah.",
+   "dateLabel": "Urutan warna",
+   "brief": "Urutan musim gugur berjalan hijau ke kuning-oranye lalu merah sebelum daun jatuh. Pohon berpigmen berbeda menunjukkan urutan dan intensitas berbeda. Hutan beriklim sedang menjadi kanvas pigmen musiman yang berputar.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Musim gugur adalah pengungkapan, bukan pengecatan.",
+   "dateLabel": "Botani",
+   "brief": "Klorofil pergi, karotenoid lama terungkap, antosianin baru diproduksi dari gula. Palet musim gugur adalah tiga pigmen yang bergiliran tampil.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Daun jatuh menjadi pupuk.",
+   "dateLabel": "Ekosistem Hutan",
+   "brief": "Daun gugur yang terurai mengembalikan nutrien ke tanah hutan. Siklus warna itu berputar lagi setiap tahun berikutnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Klorofil",
+   "caption": "Pigmen hijau fotosintesis yang terurai saat musim gugur tiba.",
+   "role": "HIJAU PERGI",
+   "wikiTitle": "Autumn leaf color",
+   "sourceUrl": "https://co.pinterest.com/ideas/autumn-leaf-color-contrast/942777771231/",
+   "imageUrl": "https://i.pinimg.com/originals/ae/9b/eb/ae9beb725e6194151befbc859af718a0.jpg?nii=t",
+   "pageTitle": "Autumn Leaf Color Contrast",
+   "credit": "co.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/klorofil.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Momiji_紅葉するヤマモミジ_B221212.JPG?width=1400",
+   "existingFile": "photos/klorofil.jpg",
+   "sizeBytes": 283428,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/klorofil.jpg",
+   "searchQuery": "Autumn leaf color color"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Antosianin",
+   "caption": "Pigmen merah-ungu yang diproduksi baru di daun musim gugur.",
+   "role": "MERAH BARU",
+   "wikiTitle": "Anthocyanin",
+   "sourceUrl": "https://holyskin.ru/product/anthocyanin_second_edition_230g",
+   "imageUrl": "https://hscdn.ru/productimg/big_11525283_1553806189.jpg",
+   "pageTitle": "Anthocyanin Second Edition 230g ÐºÑÐ°ÑÐºÐ° Ð´Ð»Ñ Ð²Ð¾Ð»Ð¾Ñ Ð¾Ñ anthocyanin ÐºÑÐ¿Ð¸ÑÑ",
+   "credit": "holyskin.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/antosianin.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Purplec.png?width=1400",
+   "existingFile": "photos/antosianin.png",
+   "sizeBytes": 674144,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/antosianin.jpg",
+   "searchQuery": "Anthocyanin color"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan beriklim sedang",
+   "caption": "Ekosistem pohon gugur tempat palet musim gugur paling terlihat.",
+   "role": null,
+   "wikiTitle": "Autumn leaf color",
+   "sourceUrl": "https://www.youtube.com/watch?v=IPvbl1mu7kM",
+   "imageUrl": "https://i.ytimg.com/vi/IPvbl1mu7kM/maxresdefault.jpg",
+   "pageTitle": "Why Do Autumn Leaves Change Color? - Instant Egghead #51 - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-beriklim-sedang.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Momiji_紅葉するヤマモミジ_B221212.JPG?width=1400",
+   "existingFile": "photos/hutan-beriklim-sedang.jpg",
+   "sizeBytes": 283428,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-beriklim-sedang.jpg",
+   "searchQuery": "Autumn leaf color color"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Klorofil terurai, karotenoid terungkap",
+   "caption": "Mekanisme pigmen yang menjelaskan urutan perubahan warna daun.",
+   "role": null,
+   "wikiTitle": "Autumn leaf color",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Autumn_leaf_color",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Momiji_%E7%B4%85%E8%91%89%E3%81%99%E3%82%8B%E3%83%A4%E3%83%9E%E3%83%A2%E3%83%9F%E3%82%B8_B221212.JPG",
+   "pageTitle": "File:Momiji 紅葉するヤマモミジ B221212.JPG",
+   "credit": "松岡明芳",
+   "license": "CC BY 3.0",
+   "targetPath": "photos/klorofil-terurai-karotenoid-terungkap.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Momiji_紅葉するヤマモミジ_B221212.JPG?width=1400",
+   "existingFile": "photos/klorofil-terurai-karotenoid-terungkap.jpg",
+   "sizeBytes": 283428
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

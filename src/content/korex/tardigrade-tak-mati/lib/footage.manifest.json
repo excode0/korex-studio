@@ -1,0 +1,79 @@
+{
+ "slug": "tardigrade-tak-mati",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Ada hewan mikroskopis yang bertahan di vakum luar angkasa, suhu ekstrem, dan pengeringan total. Caranya bukan melawan, m...\"",
+   "expectedFile": "footage/tardigrade-tak-mati/prolog.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KECIL TAPI DELAPAN KAKI — Beruang air mini.",
+   "description": "Footage bab: Beruang air mini. (0,1–1 mm). Narasi: Tardigrade berukuran sepersepuluh milimeter sampai satu milimeter. Ia berkaki delapan yang pendek dan berjalan seperti beruang kecil — karena itu julukannya ber...",
+   "expectedFile": "footage/tardigrade-tak-mati/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · CARA BERTAHAN: BERHENTI — Mengering untuk hidup.",
+   "description": "Footage bab: Mengering untuk hidup. (Kriptobiosis). Narasi: Saat lingkungan mengering, tardigrade menyusut menjadi bola kering bernama tun. Ia membuang hampir seluruh air tubuhnya dan metabolismenya berhenti. Seolah-olah...",
+   "expectedFile": "footage/tardigrade-tak-mati/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DI VAKUM ANTARIKSA — Selamat pulang dari orbit.",
+   "description": "Footage bab: Selamat pulang dari orbit. (Eksperimen 2007). Narasi: Pada 2007 tardigrade kering diterbangkan dalam eksperimen orbit — makhluk pertama kelompoknya di luar angkasa. Ia terpapar vakum, radiasi ultraviolet keras, dan...",
+   "expectedFile": "footage/tardigrade-tak-mati/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DARI DASAR SAMPAI PUNCAK — Medan yang ekstrem bukan masalah.",
+   "description": "Footage bab: Medan yang ekstrem bukan masalah. (Di mana-mana). Narasi: Tardigrade ditemukan di dasar laut dalam, puncak Himalaya, dan hutan hujan tropis. Selama ada lapisan air tipis, ia dapat hidup. Hewan kecil ini telah menjelaja...",
+   "expectedFile": "footage/tardigrade-tak-mati/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kecil, kering, dan tetap hidup.",
+   "description": "Footage penutup jawaban: Strategi tardigrade adalah berhenti total hingga kondisi membaik. Dari lumut sampai vakum antariksa, ia membuktikan bertahan bisa berarti me...",
+   "expectedFile": "footage/tardigrade-tak-mati/vonis.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipelajari untuk bioteknologi.",
+   "description": "Footage sesudahnya: Protein pelindung tardigrade diteliti untuk pengawetan vaksin dan makanan tanpa pendingin. Hewan milimeter ini menginspirasi teknologi bersk...",
+   "expectedFile": "footage/tardigrade-tak-mati/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tardigrade-tak-mati/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

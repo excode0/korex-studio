@@ -1,0 +1,79 @@
+{
+ "slug": "burung-hantu-leher-putar",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kepala burung hantu berputar 270 derajat. Rahasia lehernya adalah pembuluh darah khusus yang mencegah otak kekurangan al...\"",
+   "expectedFile": "footage/burung-hantu-leher-putar/prolog.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MATA YANG TAK BERGERAK — Kepala harus menoleh.",
+   "description": "Footage bab: Kepala harus menoleh. (Keterbatasan ukiran). Narasi: Mata burung hantu terfiksasi dalam soket tulang dan tidak dapat bergerak ke samping seperti mata manusia. Satu-satunya cara menoleh adalah memutar seluruh kepal...",
+   "expectedFile": "footage/burung-hantu-leher-putar/bab-1.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SATU POROS LEHER — Lebih dari mamalia.",
+   "description": "Footage bab: Lebih dari mamalia. (270 derajat). Narasi: Manusia memiliki tujuh tulang leher yang membatasi putaran kepala sekitar 90 derajat. Burung hantu hanya memiliki satu tulang poros besar yang memungkinkan puta...",
+   "expectedFile": "footage/burung-hantu-leher-putar/bab-2.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DARAH TAK TERPUTUS — Reservoir di tengkorak.",
+   "description": "Footage bab: Reservoir di tengkorak. (Mekanisme pengaman). Narasi: Memuntir leher sebesar itu seharusnya dapat memuntir pembuluh darah dan memutus aliran ke otak. Burung hantu memiliki pembuluh longgar dan reservoir darah di da...",
+   "expectedFile": "footage/burung-hantu-leher-putar/bab-3.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TEKANAN DIMERATAKAN — Anti ledakan pembuluh.",
+   "description": "Footage bab: Anti ledakan pembuluh. (Kantong udara leher). Narasi: Kantong udara kecil di leher burung hantu membantu memeratakan tekanan darah saat memuntir. Rangkaian pengaman vaskular ini adalah hasil evolusi jutaan tahun be...",
+   "expectedFile": "footage/burung-hantu-leher-putar/bab-4.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 270 derajat tanpa putus darah.",
+   "description": "Footage penutup jawaban: Poros leher tunggal memberi rentang putar raksasanya. Reservoir tengkorak menjaga otak tetap tersuplai aman....",
+   "expectedFile": "footage/burung-hantu-leher-putar/vonis.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mata diam, kepala bekerja.",
+   "description": "Footage sesudahnya: Burung hantu melihat ke samping dengan memutar seluruh kepalanya. Matanya yang tetap adalah harga dari penglihatan malamnya yang tajam....",
+   "expectedFile": "footage/burung-hantu-leher-putar/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/burung-hantu-leher-putar/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

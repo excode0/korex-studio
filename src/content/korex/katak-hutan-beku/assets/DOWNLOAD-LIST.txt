@@ -1,0 +1,59 @@
+DOWNLOAD LIST — katak-hutan-beku (channel korex)
+Judul: Katak Hutan yang Membeku Lalu Hidup Lagi
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Wood frog, Katak Hutan yang Membeku Lalu Hidup Lagi
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Setiap musim dingin Alaska, katak hutan membiarkan tubuhnya membeku padat sampai sembilan bulan. Jantungnya berhenti. Napasnya berhenti. Lal
+     Isi narasi:  Katak Hutan yang Membeku Lalu Hidup Lagi
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Berhenti total berbulan-bulan.
+     Isi narasi:  Saat musim dingin tiba, katak hutan menggali ke serasah daun lalu membiarkan dirinya membeku. Hingga dua pertiga air tubuhnya dapat membeku di luar sel. Jantung
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pelindung sel alami.
+     Isi narasi:  Sebelum membeku total, hati katak membanjiri darahnya dengan glukosa. Gula itu menarik air keluar sel dan melindungi jaringan dari kerusakan kristal es. Manusia
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Seperti tidak mati.
+     Isi narasi:  Saat suhu naik, katak mencair dari luar ke dalam. Jantungnya berdenyut kembali, darah berputar, dan ia melompat mencari pasangan. Seluruh proses pembekuan dan p
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Hewan pembeku lainnya.
+     Isi narasi:  Selain katak hutan, beberapa serangga dan ular garter juga bertahan dari pembekuan sebagian. Namun katak hutan adalah vertebrata darat paling dikenal yang membe
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Hidup dengan berhenti hidup.
+     Isi narasi:  Katak hutan membeku, jantungnya diam, lalu mencair dan melompat lagi. Antibekunya bukan kimia lab — ia gula di darahnya sendiri.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Menginspirasi pengawetan organ.
+     Isi narasi:  Mekanisme krioproteksi katak diteliti untuk pengawetan jaringan medis. Es batu kecil musim dingin itu mengajar sains tentang bertahan.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

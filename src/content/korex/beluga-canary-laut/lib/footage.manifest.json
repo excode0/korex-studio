@@ -1,0 +1,79 @@
+{
+ "slug": "beluga-canary-laut",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"170 suara dari mulut kecilnya. Beluga Arktik dijuluki kanari laut karena repertoar vokalnya yang sangat luas dan meniru....\"",
+   "expectedFile": "footage/beluga-canary-laut/prolog.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KANARI LAUT ARKTIK — Ratus bunyi berbeda.",
+   "description": "Footage bab: Ratus bunyi berbeda. (Julukan pelaut lama). Narasi: Pelaut-pelaut Arktik berabad-abad lalu menjuluki beluga sebagai kanari laut karena keramaian suaranya yang luar biasa di perairan utara. Beluga putih yang kecil...",
+   "expectedFile": "footage/beluga-canary-laut/bab-1.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RATUSAN JENIS VOKALISASI — Siulan dengung jeritan.",
+   "description": "Footage bab: Siulan dengung jeritan. (Repertoar terluas paus). Narasi: Komunikasi sosial beluga mencakup ratusan jenis vokalisasi berbeda yang telah dikatalogkan peneliti akustik mamalia laut modern. Setiap jenis suara memiliki kon...",
+   "expectedFile": "footage/beluga-canary-laut/bab-2.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENIRU SUARA ASING — Tiruan luar biasa beluga.",
+   "description": "Footage bab: Tiruan luar biasa beluga. (Bunyi kapal dan manusia). Narasi: Beluga terbukti mampu meniru sumber-sumber suara asing seperti bunyi mesin kapal dan dalam kasus langka bahasa manusia dari sekitarnya. Individu-individu beluga...",
+   "expectedFile": "footage/beluga-canary-laut/bab-3.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PUTIH ARKTIK YANG BERBUNYI — Suara diarahkan presisi.",
+   "description": "Footage bab: Suara diarahkan presisi. (Kepala melon berdenyut). Narasi: Kepala beluga yang membulat dengan melon lemak di dahinya berfungsi sebagai lensa akustik pengarah suara vokalisasinya. Melon itu memfokuskan bunyi-bunyi beluga...",
+   "expectedFile": "footage/beluga-canary-laut/bab-4.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kanari laut beratus suara dari Arktik.",
+   "description": "Footage penutup jawaban: Beluga putih dijuluki kanari laut karena repertoar vokalnya ratusan jenis suara termasuk tiruan bunyi asing yang kompleks. Kepala ber-melonn...",
+   "expectedFile": "footage/beluga-canary-laut/vonis.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Paus putih paling cerewet di utara.",
+   "description": "Footage sesudahnya: Tidak ada mamalia laut lain yang repertoar vokalnya seluas beluga Arktik yang dijuluki kanari laut itu. Siulan dan dengungannya mengisi pera...",
+   "expectedFile": "footage/beluga-canary-laut/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/beluga-canary-laut/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

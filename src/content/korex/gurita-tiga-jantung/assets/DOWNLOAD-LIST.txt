@@ -1,0 +1,63 @@
+DOWNLOAD LIST — gurita-tiga-jantung (channel korex)
+Judul: Gurita — Tiga Jantung dan Darah Biru
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Octopus, Gurita
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Gurita punya tiga jantung, dua di dekat insang dan satu untuk tubuh. Darahnya biru karena pembawa oksigennya berbasis tembaga. Dan kalau sat
+     Isi narasi:  Gurita — Tiga Jantung dan Darah Biru
+     Sumber ditemukan sebelumnya (authentic): archive.org:TikTok-7353023373250710817 — I’ve switched my Electricity Provider to Octopus Energy #electricity ...
+       -> https://archive.org/download/TikTok-7353023373250710817/7353023373250710817.ia.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua untuk insang, satu untuk tubuh.
+     Isi narasi:  Gurita punya tiga jantung yang bekerja bersamaan. Dua jantung branchial memompa darah melewati insang untuk mengambil oksigen. Satu jantung sistemik lalu menyeb
+     Sumber ditemukan sebelumnya (authentic): archive.org:ochisorii-nasul-si-gurita-from-nadia-comaneci-raluca-moianu-1 — Ochișorii, nasul și gurița from Nadia Comaneci & Raluca Moianu (1)
+       -> https://archive.org/download/ochisorii-nasul-si-gurita-from-nadia-comaneci-raluca-moianu-1/Ochi%C8%99orii%2C%20nasul%20%C8%99i%20guri%C8%9Ba%20from%20Nadia%20Comaneci%20%26%20Raluca%20Moianu%20%281%29.ia.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Biru di laut dingin.
+     Isi narasi:  Darah manusia merah karena hemoglobin berbasis besi. Gurita memakai hemosianin berbasis tembaga yang berwarna biru saat terikat oksigen. Protein ini bekerja efi
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dua pertiga di lengan.
+     Isi narasi:  Perkiraan kajian menyebut gurita punya sekitar setengah miliar neuron. Sekitar dua pertiga dari itu berada di delapan lengannya, bukan di kepala. Karena itu sat
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Hilang bukan akhir.
+     Isi narasi:  Jika lengan gurita hilang karena predator atau cedera, ia dapat menumbuhkannya kembali. Prosesnya memakan waktu berminggu-minggu sampai berbulan-bulan. Regenera
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Alien yang ternyata tetangga laut kita.
+     Isi narasi:  Tiga jantung, darah biru, otak di lengan, dan kemampuan tumbuh kembali. Gurita adalah cetak biru alternatif kehidupan cerdas di laut.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terus dipelajari sains saraf.
+     Isi narasi:  Gurita menjadi model untuk mempelajari kecerdasan tanpa tulang belakang dan robotik lunak. Setiap lengan adalah laboratorium kecil yang bergerak sendiri.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

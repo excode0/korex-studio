@@ -1,0 +1,220 @@
+{
+ "slug": "lebah-tukang-kayu",
+ "channel": "korex",
+ "title": "Lebah Tukang Kayu — Penebang Kayu Amatir Soliter",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Menggalinya sendiri rumah kayunya. Lebah tukang kayu menggali galeri di kayu mati untuk sarang telurnya sendirian soliter.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SOLITER TANPA KOLONI RATU — Betina sendiri mengurusnya.",
+   "dateLabel": "Hidup sendiri lebah kayu",
+   "brief": "Lebah tukang kayu hidup soliter tanpa ratu koloni, tanpa pekerja pembantu, dan tanpa sarang bersama yang diatur ratu mana pun. Setiap betina lebah tukang kayu sendiri-sendiri menggali, menyimpan perbekalan, dan menjaga sarang galeri kayunya",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · MENGGALI DENGAN MANDIBULA KUAT — Terowongan demi terowongan.",
+   "dateLabel": "Memahat kayu mati",
+   "brief": "Betina lebah tukang kayu menggerogoti kayu mati dan batang lapuk dengan mandibula kuatnya membuat terowongan galeri lurus ke dalamnya. Galeri kayu yang digalinya itu kemudian dibagi menjadi sel-sel kecil tempat setiap telurnya disimpan bers",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · JANTAN PENJAGA PALSU — Lesung... tanpa bisa.",
+   "dateLabel": "Sengatnya palsu belaka",
+   "brief": "Jantan lebah tukang kayu mendengung agresif di sekitar sarang betina seolah penjaga bersengat yang sangat berbahaya bagi pengganggu. Kenyataannya jantan lebah tukang kayu tidak memiliki sengat sejati sama sekali yang dapat digunakan untuk m",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TUKANG KAYU GLOBAL SOLITER — Galeri tiap benua.",
+   "dateLabel": "Seluruh dunia kayu mati",
+   "brief": "Lebah-lebah tukang kayu genus Xylocopa dan kerabatnya ditemukan menggali galeri kayunya di kayu mati hampir di setiap benua di dunia. Dari hutan tropis hingga perkotaan beriklim sedang, betina-betina soliter itu terus memahat rumah kayu lar",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Soliter yang memahat rumah kayunya sendiri.",
+   "dateLabel": "Entomologi tukang kayu",
+   "brief": "Lebah tukang kayu betina menggali galeri di kayu mati dengan mandibula kuatnya menyimpan telur dan perbekalan larvanya tanpa koloni ratu pembantu sama sekali. Jantan-jantannya penjaga palsu tanpa sengat sejati mengandalkan dengung agresif u",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Apartemen kayu dibangun rahang sendiri.",
+   "dateLabel": "Kayu mati global",
+   "brief": "Setiap betina lebah tukang kayu adalah tukang kayu sekaligus ibu soliter yang mengurus seluruh keturunannya sendiri di galeri kayunya. Kayu mati di seluruh dunia adalah lahan pembangunan sarang lebah besar yang paling kuat dan mandiri itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lebah tukang kayu soliter",
+   "caption": "Lebah besar soliter penggali kayu mati yang betinanya menggali galeri sarang telurnya sendiri dengan mandibula kuatnya.",
+   "role": "PENGGALI SOLITER",
+   "wikiTitle": "Carpenter bee",
+   "sourceUrl": "https://www.environmentalpestcontrol.ca/bees/carpenter-bee",
+   "imageUrl": "https://www.environmentalpestcontrol.ca/a/uploads/Carpenter_Bee_Environmental_Pest_Control_Carpenter_Bee_Control.png",
+   "pageTitle": "Carpenter Bee Information & Facts Environmental Pest Control",
+   "credit": "www.environmentalpestcontrol.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lebah-tukang-kayu-soliter",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lebah-tukang-kayu-soliter.png",
+   "searchQuery": "Carpenter bee carpenter"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Galeri kayu lebah tukang kayu",
+   "caption": "Terowongan larva galeri yang digali betina lebah tukang kayu pada kayu mati untuk menyimpan telur dan perbekalan larvanya.",
+   "role": "GALERI KAYU",
+   "wikiTitle": "Carpenter bee nest",
+   "sourceUrl": "https://www.diy.org/article/carpenter_bee",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Carpenter-bee.JPG/960px-Carpenter-bee.JPG",
+   "pageTitle": "carpenter bee Facts For Kids DIY.org",
+   "credit": "www.diy.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/galeri-kayu-lebah-tukang-kayu",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/galeri-kayu-lebah-tukang-kayu.jpg",
+   "searchQuery": "Carpenter bee nest carpenter"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Kayu mati global",
+   "caption": "Kayu mati dan batang pohon lapuk tempat lebah tukang kayu menggali galeri sarang soliternya di seluruh dunia.",
+   "role": null,
+   "wikiTitle": "Dead wood worldwide",
+   "sourceUrl": "https://pxhere.com/en/photo/1064481",
+   "imageUrl": "https://get.pxhere.com/photo/wood-building-construction-equipment-usa-industrial-carpenter-tools-labor-job-workers-marines-laborer-sawing-men-working-1064481.jpg",
+   "pageTitle": "Free Images : wood, building, construction, equipment, usa, industrial, carpenter, tools, labor, job, workers, marines, laborer,",
+   "credit": "pxhere.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kayu-mati-global",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kayu-mati-global.jpg",
+   "searchQuery": "Dead wood worldwide carpenter"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Galeri kayu lebah tukang kayu",
+   "caption": "Dokumentasi entomologi atas terowongan galeri kayu yang digali betina lebah tukang kayu soliter untuk larvanya.",
+   "role": null,
+   "wikiTitle": "Carpenter bee galleries",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Carpenter_bee_galleries",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/galeri-kayu-lebah-tukang-kayu",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

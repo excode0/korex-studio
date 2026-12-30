@@ -1,0 +1,229 @@
+{
+ "slug": "pohon-ek-ribuan-spesies",
+ "channel": "korex",
+ "title": "Pohon Ek — Hotel Ribuan Spesies Alam",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Ribuan spesies di satu pohon. Pohon ek menampung ribuan spesies serangga burung jamur dalam satu pohon temperate saja.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · HOTEL RIBUAN KAMAR — Setiap bagian penghuninya.",
+   "dateLabel": "Satu pohon ek dewasa",
+   "brief": "Satu pohon ek dewasa menjadi rumah bagi ratusan spesies serangga yang masing-masing bergantung pada bagian spesifik pohonnya. Daunnya dimakan ulat tertentu, batangnya digerek kumbang khusus, dan bunganya diserbuki serangga penyerbuk yang ha",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BIJI DIJATUHKAN UNTUK HUTAN — Makanan semua penghuni.",
+   "dateLabel": "Acorn musim gugur",
+   "brief": "Setiap musim gugur pohon ek menjatuhkan ribuan biji acorn yang menjadi makanan vital tupai, rusa, babi hutan, dan burung-burung hutan. Biji-biji yang tidak dimakan itu berkecambah menjadi pohon-pohon ek baru yang meneruskan hotel spesiesnya",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · CABANG BERONGGA TEMPAT BERSARANG — Lubang pohon berharga.",
+   "dateLabel": "Burung dan mamalia kecil",
+   "brief": "Cabang-cabang ek yang berongga dan berlubang menjadi tempat bersarang burung-burung hutan dan berlindung mamalia-mamalia kecil di hutannya. Pepagan ek yang kasar dan beralur menjadi habitat lumut, jamur, dan invertebrata kecil yang tak terh",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · POHON EK TERKAYA TEMPERATE — Ribuan spesies bergantung.",
+   "dateLabel": "Hotel alam terkaya",
+   "brief": "Pohon ek menampung lebih banyak spesies dibandingkan pohon temperate lain mana pun di hutan-hutan iklim sedang Bumi. Serangganya lebih banyak, burungnya lebih banyak, jamurnya lebih banyak, dan lumutnya lebih banyak daripada hutan temperate",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Placeholder vonis kepala.",
+   "dateLabel": "Ekologi ek",
+   "brief": "Pohon ek bukan sekadar pohon melainkan hotel ribuan spesies yang menopang seluruh ekosistem hutan temperate Bumi. Biji musim gugurnya memberi makan hutan dan cabangnya yang berongga menjadi rumah bagi semua penghuninya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pohon yang menjadi kota seluruh hutan.",
+   "dateLabel": "Hutan temperate",
+   "brief": "Setiap musim gugur hujan biji ek memberi makan seluruh hutan temperate dari tupai hingga rusa besarnya. Satu pohon ek dewasa adalah kota ekologis lengkap berisi ribuan spesies yang bergantung padanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Pohon ek hotel spesies",
+   "caption": "Pohon temperate terkaya ekologis yang menampung ribuan spesies serangga burung jamur dalam satu pohon dewasanya saja.",
+   "role": "HOTEL ALAM",
+   "wikiTitle": "Oak",
+   "sourceUrl": "https://www.freepik.com/photos/oak-acorn/2",
+   "imageUrl": "https://img.magnific.com/premium-photo/acorns-oak-branch-autumn-sunny-park_157823-1071.jpg?semt=ais_hybrid&w=740",
+   "pageTitle": "Page 2 Oak Acorn Photos - Download Free High-Quality Pictures Freepik",
+   "credit": "www.freepik.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pohon-ek-hotel-spesies.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Quercus_robur.jpg?width=1400",
+   "existingFile": "photos/pohon-ek-hotel-spesies.jpg",
+   "sizeBytes": 102389,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pohon-ek-hotel-spesies.jpg",
+   "searchQuery": "Oak acorn"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Biji ek makanan hutan",
+   "caption": "Buah acorn pohon ek menjadi makanan vital tupai rusa dan burung-burung hutan temperate sepanjang musim gugurnya.",
+   "role": "MAKANAN HUTAN",
+   "wikiTitle": "Acorn",
+   "sourceUrl": "https://uk.pinterest.com/ideas/different-types-of-acorn/935767193286/",
+   "imageUrl": "https://i.pinimg.com/originals/67/ca/b7/67cab791163d79543b168be0549b8f8e.jpg?nii=t",
+   "pageTitle": "Different Types of Acorn",
+   "credit": "uk.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/biji-ek-makanan-hutan.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Quercus_robur_acorn_-_Keila.jpg?width=1400",
+   "existingFile": "photos/biji-ek-makanan-hutan.jpg",
+   "sizeBytes": 708640,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/biji-ek-makanan-hutan.jpg",
+   "searchQuery": "Acorn"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Hutan temperate utara",
+   "caption": "Hutan iklim sedang tempat pohon-pohon ek menjadi hotel ribuan spesies sepanjang tahun ekologinya.",
+   "role": null,
+   "wikiTitle": "Temperate forests",
+   "sourceUrl": "https://www.pinterest.com/pin/12-temperate-rainforests-around-the-world--539306124108904877/",
+   "imageUrl": "https://i.pinimg.com/originals/53/b9/6c/53b96ccdd6cd43e65d12f05f45f9ff8b.jpg",
+   "pageTitle": "12 rain forests that aren't on the equator Temperate rainforest trees, Tundra rainforest, Temperate forest biome",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hutan-temperate-utara",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hutan-temperate-utara.jpg",
+   "searchQuery": "Temperate forests acorn"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Keanekaragaman pohon ek",
+   "caption": "Studi ekologi yang mencatat ratusan hingga ribuan spesies organisme yang bergantung pada satu pohon ek dewasa.",
+   "role": null,
+   "wikiTitle": "Oak biodiversity studies",
+   "sourceUrl": "https://www.oneearth.org/oak-trees-kings-of-biodiversity/",
+   "imageUrl": "https://images.takeshape.io/86ce9525-f5f2-4e97-81ba-54e8ce933da7/dev/569210a2-924f-415c-95be-4c15c7cf6e92/Blenheim%20oak.jpg?auto=compress%2Cformat&w=1440",
+   "pageTitle": "Oak trees & biodiversity: Why oaks are ecosystem powerhouses One Earth",
+   "credit": "www.oneearth.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/keanekaragaman-pohon-ek",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/keanekaragaman-pohon-ek.jpg",
+   "searchQuery": "Oak biodiversity studies"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

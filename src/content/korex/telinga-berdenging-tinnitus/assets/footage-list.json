@@ -1,0 +1,223 @@
+{
+ "slug": "telinga-berdenging-tinnitus",
+ "channel": "korex",
+ "title": "Telinga Berdenging — Bunyi Hantu bernama Tinnitus",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Suara itu tidak datang dari luar. Tinnitus adalah bunyi hantu yang diciptakan otak sendiri tanpa sumber suara di sekitarnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · DENGING TANPA SUMBER — Tidak ada yang berdering.",
+   "dateLabel": "Persepsi bunyi",
+   "brief": "Penderita tinnitus mendengar denging atau desis terus-menerus tanpa sumber bunyi di sekitarnya. Pemeriksaan lingkungan selalu negatif: tidak ada mesin, tidak ada serangga, tidak ada alat. Sumber bunyinya adalah sistem pendengaran itu sendir",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · KOKLEA YANG LELAH — Sinyal berkurang.",
+   "dateLabel": "Kerusakan bising",
+   "brief": "Kebisingan keras berulang merusak sel rambut koklea yang menangkap bunyi frekuensi tertentu. Sinyal yang mencapai otak menjadi lebih sedikit dari biasanya, terutama di frekuensi tinggi. Otak membaca kekosongan itu sebagai keadaan yang harus",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · OTAK MENAIKKAN VOLUME — Bunyi diciptakan sendiri.",
+   "dateLabel": "Kompensasi gain",
+   "brief": "Untuk mengimbangi sinyal berkurang, otak menaikkan gain pusat pendengarannya secara otomatis. Kenaikan gain itu memperkuat aktivitas latar menjadi bunyi hantu yang persisten. Inilah sebabnya tinnitus paling keras terdengar di ruangan yang b",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PENGELOLAAN BUKAN SULAP — Habituasi jadi kunci.",
+   "dateLabel": "Terapi saat ini",
+   "brief": "Tidak ada obat kuratif universal untuk tinnitus kronik sampai hari ini. Terapi berfokus membantu otak mengabaikan bunyi itu melalui habituasi dan alat bantu dengar bila perlu. Pencegahan terpenting tetap sederhana: lindungi telinga dari bis",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Otak menciptakannya, otak juga bisa mengabaikannya.",
+   "dateLabel": "Audiologi",
+   "brief": "Tinnitus lahir dari kompensasi gain otak terhadap sinyal hilang. Habituasi adalah jalan pengelolaan utama saat ini.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sunyi yang berbunyi adalah telinga yang berteriak minta sinyal.",
+   "dateLabel": "Kesehatan pendengaran",
+   "brief": "Semakin sunyi ruangan, semakin jelas bunyi ciptaan otak itu. Melindungi koklea hari ini adalah mencegah denging esok hari.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Koklea rusak",
+   "caption": "Sel rambut pendengaran yang rusak oleh bising membuat sinyal ke otak berkurang kronis.",
+   "role": "SUMBER UMUM",
+   "wikiTitle": "Tinnitus",
+   "sourceUrl": "https://liqmed.ru/disease/tinnitus/",
+   "imageUrl": "https://liqmed.ru/wp-content/uploads/2015/06/tinnitus.jpg",
+   "pageTitle": "Ð¢Ð¸Ð½Ð½Ð¸ÑÑÑ (ÑÑÐ¼ Ð² ÑÑÐ°Ñ): Ð»ÐµÑÐµÐ½Ð¸Ðµ Ð¸ Ð¿ÑÐ¾ÑÐ¸Ð»Ð°ÐºÑÐ¸ÐºÐ°. ÐÑÐ¸ÑÐ¸Ð½Ñ ÑÐ¸Ð½Ð½Ð¸ÑÑÑÐ° (ÑÑÐ¼Ð° Ð² ÑÑÐ°Ñ)",
+   "credit": "liqmed.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/koklea-rusak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/koklea-rusak.jpg",
+   "searchQuery": "Tinnitus"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Otak pendengaran",
+   "caption": "Pusat pendengaran yang menaikkan gain saat sinyal berkurang dan menciptakan bunyi hantu.",
+   "role": "GAIN NAIK",
+   "wikiTitle": "Tinnitus",
+   "sourceUrl": "https://www.sciencealert.com/TINNITUS-TRIGGERS-YOUR-BODYS-FIGHT-OR-FLIGHT-RESPONSE-STUDY-FINDS",
+   "imageUrl": "https://www.sciencealert.com/images/2025/12/tinnitus-ear-pain.jpg",
+   "pageTitle": "Tinnitus Triggers Your Body's 'Fight or Flight' Response, Study Finds : ScienceAlert",
+   "credit": "www.sciencealert.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/otak-pendengaran",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/otak-pendengaran.jpg",
+   "searchQuery": "Tinnitus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Ruang yang sunyi",
+   "caption": "Tempat tinnitus paling terasa karena tak ada bunyi luar yang menutupinya.",
+   "role": null,
+   "wikiTitle": "Quiet room",
+   "sourceUrl": "https://de.pinterest.com/pin/553731716712186457/",
+   "imageUrl": "https://i.pinimg.com/originals/1d/31/02/1d310231a3b757b684c149e19be32a84.jpg",
+   "pageTitle": "Quiet room design Quiet space, Quiet minimal interior design, Interior residential",
+   "credit": "de.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ruang-yang-sunyi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ruang-yang-sunyi.jpg",
+   "searchQuery": "Quiet room"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Audiometri klinis",
+   "caption": "Pemeriksaan pendengaran yang memetakan kerusakan frekuensi terkait tinnitus pasien.",
+   "role": null,
+   "wikiTitle": "Audiometry",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Audiometry",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Audiologist,_2015.jpg",
+   "pageTitle": "File:Audiologist, 2015.jpg",
+   "credit": "Bundesinnung Hörakustiker (bundesinnung_ha)",
+   "license": "CC BY-SA 2.0",
+   "targetPath": "photos/audiometri-klinis.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Audiologist,_2015.jpg?width=1400",
+   "existingFile": "photos/audiometri-klinis.jpg",
+   "sizeBytes": 415284
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

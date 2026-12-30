@@ -1,0 +1,79 @@
+{
+ "slug": "penguin-gentoo-renang-cepat",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"36 kilometer per jam berenang. Penguin gentoo adalah perenang tercepat di antara semua spesies penguin di lautan dingin....\"",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/prolog.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERCEPAT DI KELUARGA PENGUIN — Kaisar pun kalah.",
+   "description": "Footage bab: Kaisar pun kalah. (Rekor renang 36 km/jam). Narasi: Penguin gentoo berenang dengan kecepatan terukur hingga sekitar 36 kilometer per jam di air laut dinginnya. Kecepatan itu adalah yang tertinggi di antara semua ...",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/bab-1.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TUBUH STREAMLINED — Pendorong kuat dan ramping.",
+   "description": "Footage bab: Pendorong kuat dan ramping. (Sayap menjadi sirip). Narasi: Tubuh gentoo yang ramping streamlined memotong air dengan hambatan minimal selama perburuan akuatiknya. Sayap-sayap pendeknya yang kaku bekerja bergantian seper...",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/bab-2.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · MENGEJAR IKAN DAN KRILL — Lincah di bawah es.",
+   "description": "Footage bab: Lincah di bawah es. (Pemburu akuatik). Narasi: Gentoo menyelam mengejar ikan dan krill dengan kecepatan penuhnya di bawah permukaan perairan dingin selatan. Kecepatannya memungkinkannya menangkap mangsa yang...",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/bab-3.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PARUH ORANYE CERAH — Pemburu cepat selatan.",
+   "description": "Footage bab: Pemburu cepat selatan. (Tanda gentoo). Narasi: Paruh oranye cerah gentoo membedakannya dari penguin selatan lain di koloni-koloni Antarktika dan sub-Antarktika. Di darat ia terkesan lamban berjalan, tetapi b...",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/bab-4.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tercepat berenang di keluarga penguin.",
+   "description": "Footage penutup jawaban: Penguin gentoo berenang hingga 36 kilometer per jam mengejar ikan di perairan dingin selatan. Tubuh streamlined dan sirip pendorongnya adala...",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/vonis.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Peluru oranye di perairan dingin.",
+   "description": "Footage sesudahnya: Di darat gentoo lamban, di air ia adalah sanak penguin tercepat yang terukur sains. Kecepatan 36 per jamnya adalah rekor renang keluarganya ...",
+   "expectedFile": "footage/penguin-gentoo-renang-cepat/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/penguin-gentoo-renang-cepat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

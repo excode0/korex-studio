@@ -1,0 +1,79 @@
+{
+ "slug": "nil-vs-amazon-terpanjang",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Mana sungai terpanjang di dunia, Nil atau Amazon? Jawabannya ternyata tergantung cara mengukurnya. Nil tradisionalnya di...\"",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/prolog.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KLAIM TRADISIONAL — Terpanjang di peta lama.",
+   "description": "Footage bab: Terpanjang di peta lama. (Nil ±6.650 km). Narasi: Selama puluhan tahun, Nil disebut sungai terpanjang di dunia. Pengukuran umumnya sekitar 6.650 kilometer dari hulu di Afrika Timur sampai Mediterania. Nama Nil ...",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/bab-1.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · PENGUKURAN BARU — Amazon diklaim lebih panjang.",
+   "description": "Footage bab: Amazon diklaim lebih panjang. (2007 · Brasil). Narasi: Pada 2007 tim Brasil mengukur Amazon dari titik hulu terjauh yang mereka tetapkan. Hasilnya sedikit melampaui angka Nil tradisional. Sejak itu, rekor panjang re...",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/bab-2.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · JUARA DEBIT — Air terbanyak, tanpa lawan.",
+   "description": "Footage bab: Air terbanyak, tanpa lawan. (Amazon). Narasi: Soal volume air, Amazon tidak ada lawannya. Alirannya rata-rata jauh melampaui Nil, Mississippi, dan Yangtze yang digabung. Amazon mengalirkan sekitar seperlima...",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/bab-3.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUA REKOR BERBEDA — Tergantung alat ukurnya.",
+   "description": "Footage bab: Tergantung alat ukurnya. (Panjang vs debit). Narasi: Nil memimpin versi pengukuran tradisional untuk panjang. Amazon memimpin mutlak untuk debit dan cekungan drainase. Jadi jawabannya bukan satu nama — tergantung ...",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/bab-4.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tergantung cara mengukurnya.",
+   "description": "Footage penutup jawaban: Nil adalah terpanjang versi tradisional; Amazon terpanjang versi pengukuran 2007 tertentu dan selalu terbesar soal debit. Dua sungai, dua re...",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/vonis.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Diukur dengan satelit terus-menerus.",
+   "description": "Footage sesudahnya: Pemetaan satelit modern terus memperbarui data kedua sungai ini. Sungai raksasa selalu mengingatkan: rekor alam sering bergantung definisi m...",
+   "expectedFile": "footage/nil-vs-amazon-terpanjang/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/nil-vs-amazon-terpanjang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

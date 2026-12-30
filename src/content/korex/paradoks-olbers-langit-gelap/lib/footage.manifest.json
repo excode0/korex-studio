@@ -1,0 +1,79 @@
+{
+ "slug": "paradoks-olbers-langit-gelap",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Alam semesta terisi bintang. Lalu mengapa langit malam justru gelap gulita di tengah galaksi yang tak terhitung jumlahny...\"",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/prolog.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LANGIT HARUS MENYALA — Setiap arah kena bintang.",
+   "description": "Footage bab: Setiap arah kena bintang. (Logika sederhana). Narasi: Jika bintang tersebar tak berhingga ke segala arah, setiap arah pandang akhirnya menabrak permukaan bintang. Seluruh langit malam seharusnya menyala seterang pe...",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/bab-1.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · UMUR ADA BATASNYA — Cahaya belum sempat tiba.",
+   "description": "Footage bab: Cahaya belum sempat tiba. (13,8 miliar tahun). Narasi: Alam semesta berumur sekitar 13,8 miliar tahun dan tidak kekal abadi ke masa lalu. Cahaya bintang terjauh membutuhkan miliaran tahun perjalanan sehingga belum s...",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/bab-2.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · CAHAYA PUN MEREGANG — Merah dan meredup.",
+   "description": "Footage bab: Merah dan meredup. (Perluasan ruang). Narasi: Ruang alam semesta mengembang dan meregangkan gelombang cahaya yang merambat di dalamnya. Cahaya kuno bergeser ke merah dan energinya berkurang selama perjalana...",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/bab-3.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · GELAP ADALAH BUKTI — Hitam yang berbicara.",
+   "description": "Footage bab: Hitam yang berbicara. (Pembacaan terbalik). Narasi: Paradoks ini berubah menjadi bukti: kegelapan langit malam mengonfirmasi alam semesta berumur terbatas. Ia juga menjadi bukti awal bahwa ruang sendiri mengemban...",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/bab-4.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gelap karena muda dan mengembang.",
+   "description": "Footage penutup jawaban: Umur terbatas dan perluasan bersama-sama menggelapkan langit malam. Paradoks Olbers kini adalah bukti, bukan teka-teki....",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/vonis.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Langit hitam bukan kehampaan.",
+   "description": "Footage sesudahnya: Di balik gelap itu cahaya bintang tertua masih dalam perjalanan tiba. Setiap era teleskop baru membaca kegelapan itu dengan cara baru....",
+   "expectedFile": "footage/paradoks-olbers-langit-gelap/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/paradoks-olbers-langit-gelap/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

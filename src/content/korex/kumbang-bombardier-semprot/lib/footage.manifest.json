@@ -1,0 +1,79 @@
+{
+ "slug": "kumbang-bombardier-semprot",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Meriam kimia di ekornya. Kumbang bombardier menyemprotkan ledakan mendidih berbunyi letupan untuk mengusir predator mana...\"",
+   "expectedFile": "footage/kumbang-bombardier-semprot/prolog.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DUA BAHAN TERPISAH — Tidak bercampur dulu.",
+   "description": "Footage bab: Tidak bercampur dulu. (Ruang penyimpanan). Narasi: Kumbang bombardier menyimpan dua kelompok bahan kimia berbeda di kantong-kantong terpisah perutnya. Kedua bahan itu tidak berbahaya selama tetap terpisah di dal...",
+   "expectedFile": "footage/kumbang-bombardier-semprot/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELEDAK DI RUANG KHUSUS — Letupan keras terjadi.",
+   "description": "Footage bab: Letupan keras terjadi. (Ruang reaksi ujung perut). Narasi: Saat terancam, kedua bahan itu didorong masuk ke ruang reaksi khusus di ujung perutnya. Di sana enzim memicu ledakan kimiawi yang menghangat hingga mendidih dal...",
+   "expectedFile": "footage/kumbang-bombardier-semprot/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SEMPROTAN MENGUSIR PREDATOR — Panas dan kimia menyerang.",
+   "description": "Footage bab: Panas dan kimia menyerang. (Tembakan defensif). Narasi: Semprotan panas mendidih itu disemburkan langsung ke wajah atau tubuh predator yang mendekat. Predator yang terkena serangan kimiawi itu mundur dan membatalkan ...",
+   "expectedFile": "footage/kumbang-bombardier-semprot/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BISA DIULANG BERKALI — Ledakan berkali-kali.",
+   "description": "Footage bab: Ledakan berkali-kali. (Cadangan kimia). Narasi: Selama cadangan kedua bahan kimianya masih tersisa, kumbang dapat menembakkan meriamnya berulang kali. Pengulangan itulah yang membuat pertahanan ini efektif me...",
+   "expectedFile": "footage/kumbang-bombardier-semprot/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ledakan kecil penyelamat nyawa.",
+   "description": "Footage penutup jawaban: Dua bahan terpisah meledak hanya di ruang reaksi ujung perutnya. Semprotan mendidih mengusir predator mana pun yang mendekat....",
+   "expectedFile": "footage/kumbang-bombardier-semprot/vonis.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perut kecil, meriam besar.",
+   "description": "Footage sesudahnya: Kumbang bombardier membawa pabrik ledakan kimia mini di ekornya. Letupannya yang keras adalah bahasa peringatan yang tak terlupakan predator...",
+   "expectedFile": "footage/kumbang-bombardier-semprot/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kumbang-bombardier-semprot/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

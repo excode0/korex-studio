@@ -1,0 +1,79 @@
+{
+ "slug": "eukaliptus-pelangi-kulit",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Batangnya dilukis pelangi alam. Eukaliptus pelangi menanggalkan kulit batangnya berlapis menampilkan warna-warni abstrak...\"",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/prolog.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LUKISAN DI BATANG POHON — Kuaskuas alam abstrak.",
+   "description": "Footage bab: Kuaskuas alam abstrak. (Spektrum warna-warni). Narasi: Batang eukaliptus pelangi dihiasi warna-warna cerah bergantian hijau, biru, ungu, oranye, hingga merah yang tersebar acak di permukaannya. Tidak ada dua batang ...",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/bab-1.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KULIT MENGELUPAS TAHUNAN — Warna baru terungkap.",
+   "description": "Footage bab: Warna baru terungkap. (Lemparan lembaran panjang). Narasi: Setiap tahun kulit luar eukaliptus pelangi mengelupas dalam lembaran-lembaran panjang yang terlepas dari batangnya. Di balik kulit lama yang terlepas itu tersin...",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/bab-2.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · USIA LAPISAN MENENTUKAN WARNA — Penuaan terlihat jelas.",
+   "description": "Footage bab: Penuaan terlihat jelas. (Hijau ke merah gradasi). Narasi: Lapisan kulit baru yang tersingkap berwarna hijau muda cerah sebelum berangsur berubah tua menjadi biru dan ungu. Seiring berbulan-bulan lapisan itu beroksidasi...",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/bab-3.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SATU-SATUNYA EUKALIPTUS HUJAN — Rumah basah tropis.",
+   "description": "Footage bab: Rumah basah tropis. (Filipina Papua Indonesia). Narasi: Eukaliptus pelangi adalah satu-satunya anggota keluarga eukaliptus Australia yang secara alami hidup di hutan hujan tropis basah. Habitat aslinya membentang Fil...",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/bab-4.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Batang pelangi yang berganti lukisan.",
+   "description": "Footage penutup jawaban: Eukaliptus pelangi menanggalkan kulit batangnya tahunan menampilkan spektrum warna-warni abstrak yang berubah menurut usia lapisannya. Satu-...",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/vonis.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Lukisan abstrak tahunan di batang hutan hujan.",
+   "description": "Footage sesudahnya: Setiap pengelupasan tahunan memperbarui palet warna batang eukaliptus pelangi menjadi lukisan yang selalu berbeda. Hutan hujan Filipina hing...",
+   "expectedFile": "footage/eukaliptus-pelangi-kulit/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/eukaliptus-pelangi-kulit/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "lumba-lumba-tidur-separuh",
+ "channel": "korex",
+ "title": "Lumba-lumba Tidur Separuh Otak",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Lumba-lumba tidak pernah benar-benar tidur penuh. Ia menidurkan separuh otaknya secara bergantian, membiarkan separuhnya tetap terjaga untuk bernapas dan mengawasi predator. Dan dalam keadaan separuh tidur pun, ia masih bisa berenang, berbu",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIDAK PERNAH PADAM PENUH — Separuh selalu siaga.",
+   "dateLabel": "Bergantian tiap sisi",
+   "brief": "Saat satu hemisfer otak lumba-lumba tidur, hemisfer lainnya tetap terjaga. Setelah beberapa jam, giliran sisi itu yang beristirahat. Kesadaran total tidak pernah hilang sekaligus.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · BERNAPAS DENGAN SADAR — Harus diingat, bukan refleks.",
+   "dateLabel": "Naik ke permukaan",
+   "brief": "Berbeda dengan kita, napas lumba-lumba dikendalikan secara sadar. Hemisfer yang terjaga memastikan ia naik ke permukaan untuk bernapas. Tidur penuh akan berbahaya — ia bisa tenggelam.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MATA SEBELAH — Mengintip sambil tidur.",
+   "dateLabel": "Mata sisi siaga terbuka",
+   "brief": "Mata di sisi hemisfer yang terjaga tetap terbuka. Yang di sisi tidur menutup. Lumba-lumba praktis tidur dengan satu mata mengintip.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BERENANG DALAM MIMPI — Tetap sosial dan reaktif.",
+   "dateLabel": "Aktif separuh",
+   "brief": "Selama tidur separuh, lumba-lumba tetap berenang dan mengikuti kelompoknya. Ia merespons ancaman dan kontak sosial dengan normal. Istirahat total digantikan istirahat bergilir yang efisien.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tidur bergiliran.",
+   "dateLabel": "Samudra",
+   "brief": "Separuh otak tidur, separuh berjaga — bernapas, mengawasi, berenang. Lumba-lumba menemukan kompromi sempurna antara istirahat dan siaga.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Juga pada burung bermigrasi.",
+   "dateLabel": "Biologi",
+   "brief": "Tidur unihemisferik juga dipakai burung dalam migrasi dan ikan hiu tertentu. Evolusi menemukan solusi tidur terbagi di banyak cabang pohon kehidupan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lumba-lumba",
+   "caption": "Mamalia laut yang bernapas sadar dan tidur separuh otak bergantian.",
+   "role": "TIDUR UNIHEMISFERIK",
+   "wikiTitle": "Dolphin",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Delphinus_bairdii",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Common_dolphin_noaa.jpg/1280px-Common_dolphin_noaa.jpg",
+   "pageTitle": "Common dolphin - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lumba-lumba.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Tursiops_truncatus_01.jpg?width=1400",
+   "existingFile": "photos/lumba-lumba.jpg",
+   "sizeBytes": 820741,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lumba-lumba.jpg",
+   "searchQuery": "Dolphin"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hemisfer terjaga",
+   "caption": "Sisi otak yang tetap aktif untuk bernapas dan mengawasi saat sisi lain tidur.",
+   "role": "SIAGA TERUS",
+   "wikiTitle": "Dolphin",
+   "sourceUrl": "https://ru.pinterest.com/pin/dolphin--177751516540505476/",
+   "imageUrl": "https://i.pinimg.com/originals/e6/e7/8d/e6e78dd77c21826b9e58a0d6516bfe71.jpg",
+   "pageTitle": "Dolphin Dolphin jumping out of water",
+   "credit": "ru.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hemisfer-terjaga.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Tursiops_truncatus_01.jpg?width=1400",
+   "existingFile": "photos/hemisfer-terjaga.jpg",
+   "sizeBytes": 820741,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hemisfer-terjaga.jpg",
+   "searchQuery": "Dolphin"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Samudra terbuka",
+   "caption": "Perairan tempat lumba-lumba berenang tanpa henti sambil bergantian tidur.",
+   "role": null,
+   "wikiTitle": "Dolphin",
+   "sourceUrl": "https://kids.nationalgeographic.com/animals/mammals/facts/bottlenose-dolphin",
+   "imageUrl": "https://i.natgeofe.com/k/5508021e-2814-42ef-87eb-8dccf24ea9ba/dolphin-communication-leaping_16x9.jpg?w=1200",
+   "pageTitle": "Bottlenose Dolphin National Geographic Kids",
+   "credit": "kids.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/samudra-terbuka.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Tursiops_truncatus_01.jpg?width=1400",
+   "existingFile": "photos/samudra-terbuka.jpg",
+   "sizeBytes": 820741,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/samudra-terbuka.jpg",
+   "searchQuery": "Dolphin"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rekaman gelombang otak",
+   "caption": "Pengukuran aktivitas listrik otak lumba-lumba yang menunjukkan tidur separuh bergantian.",
+   "role": null,
+   "wikiTitle": "Dolphin",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dolphin",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg",
+   "pageTitle": "File:Tursiops truncatus 01.jpg",
+   "credit": "NASA",
+   "license": "Public domain",
+   "targetPath": "photos/rekaman-gelombang-otak.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Tursiops_truncatus_01.jpg?width=1400",
+   "existingFile": "photos/rekaman-gelombang-otak.jpg",
+   "sizeBytes": 820741
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

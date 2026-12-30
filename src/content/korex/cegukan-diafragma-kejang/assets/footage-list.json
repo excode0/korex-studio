@@ -1,0 +1,261 @@
+{
+ "slug": "cegukan-diafragma-kejang",
+ "channel": "korex",
+ "title": "Cegukan — Diafragmamu Mengalami Keseleo Kecil",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 6,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Terdengar lucu, sebabnya kejang. Diafragmamu berkedut tanpa izin, glotis menutup tiba-tiba: hik! Cegukan biasanya hilang sendiri dalam 48 jam. Lewat dari itu, dokter mulai memperhatikan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KEJANG KECIL DI DIAFRAGMA — Tanpa aba-aba.",
+   "dateLabel": "Otot napas berkedut",
+   "brief": "Diafragmamu tiba-tiba berkedut berulang tanpa kendalimu. Setiap kedutan menarik napas masuk secara mendadak. Rangkaian kedutan itulah seluruh bunyi dan sensasi cegukan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HIK DARI GLOTIS — Bunyi lahir di tenggorokan.",
+   "dateLabel": "Penutupan mendadak",
+   "brief": "Tepat setelah kedutan, celah di antara pita suara menutup tiba-tiba. Penutupan itu menekan aliran napas dan menghasilkan bunyi hik. Tanpa penutupan glotis, cegukan hanyalah napas yang tersentak sunyi.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BIASANYA PERGI SENDIRI — Episode akut umum.",
+   "dateLabel": "<48 jam",
+   "brief": "Sebagian besar episode cegukan berhenti sendiri dalam hitungan menit sampai jam. Ambang 48 jam dipakai literatur untuk membedakan episode akut dan persisten. Makan terlalu cepat atau perubahan suhu lambung adalah pemicu harian yang umum.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEWAT 48 JAM, PERIKSAKAN — Sinyal untuk dokter.",
+   "dateLabel": "Cegukan persisten",
+   "brief": "Cegukan yang bertahan melebihi 48 jam disebut persisten dan perlu evaluasi. Penyebabnya dapat berupa iritasi saraf vagus atau frenikus hingga kondisi lain. Dokter memeriksa penyebabnya, bukan sekadar menghentikan bunyinya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kedutan kecil, bunyi besar.",
+   "dateLabel": "Fisiologi",
+   "brief": "Diafragma kejang dan glotis menutup adalah seluruh resep hik itu. Lewat 48 jam, cegukan berubah dari lucu menjadi gejala yang diperiksa.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hilang sendiri hampir selalu.",
+   "dateLabel": "Fisiologi Tubuh",
+   "brief": "Sebuah episode tertahan biasanya berakhir tanpa intervensi apa pun. Tubuhmu mengembalikan ritmenya seperti semula.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Diafragma",
+   "caption": "Otot utama pernapasan yang kejangnya memicu rangkaian cegukan.",
+   "role": "KEJANG",
+   "wikiTitle": "Diaphragm",
+   "sourceUrl": "https://wiki.mcmaster.ca/LIFESCI_4M03/_export/xhtml/group_1_presentation_2_-_hiccups",
+   "imageUrl": "https://wiki.mcmaster.ca/LIFESCI_4M03/_media/biologyof.jpg?w=450&tok=3c4bbc",
+   "pageTitle": "group_1_presentation_2-hiccups",
+   "credit": "wiki.mcmaster.ca",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/diafragma",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/diafragma.jpg",
+   "searchQuery": "Diaphragm hiccups"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Glotis",
+   "caption": "Celah pita suara yang menutup tiba-tiba dan menciptakan bunyi hik.",
+   "role": "PENUTUP SUARA",
+   "wikiTitle": "Hiccups",
+   "sourceUrl": "https://www.medscape.com/viewarticle/844420",
+   "imageUrl": "https://img.medscape.com/thumbnail_library/dt_150507_hiccups_angry_upset_800x600.jpg",
+   "pageTitle": "What Is the Latest on Treatment for Hiccups?",
+   "credit": "www.medscape.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/glotis",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/glotis.jpg",
+   "searchQuery": "Hiccups"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "D",
+   "caption": "a",
+   "role": null,
+   "wikiTitle": "d",
+   "sourceUrl": "https://www.youtube.com/watch?v=y332jiUgBNE",
+   "imageUrl": "https://i.ytimg.com/vi/y332jiUgBNE/maxresdefault.jpg",
+   "pageTitle": "42 Hiccups - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/d",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/d.jpg",
+   "searchQuery": "d hiccups"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "J",
+   "caption": "a",
+   "role": null,
+   "wikiTitle": "l",
+   "sourceUrl": "https://www.science-sparks.com/why-do-we-hiccup/",
+   "imageUrl": "https://www.science-sparks.com/wp-content/uploads/2024/03/Hiccup-scaled.jpeg",
+   "pageTitle": "What causes hiccups?",
+   "credit": "www.science-sparks.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/j",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/j.jpg",
+   "searchQuery": "l hiccups"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "H",
+   "caption": "i",
+   "role": null,
+   "wikiTitle": "c",
+   "sourceUrl": "https://thelifesciencesmagazine.com/get-your-child-to-drink-more-water/",
+   "imageUrl": "https://thelifesciencesmagazine.com/wp-content/uploads/2023/07/1.7.-Keep-a-special-water-bottle-for-them.jpg",
+   "pageTitle": "How To Get Your Child To Drink More Water? 8 Best Tips The Lifesciences Magazine",
+   "credit": "thelifesciencesmagazine.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/h",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/h.jpg",
+   "searchQuery": "hiccups child drinking water"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Batas cegukan persisten",
+   "caption": "Ambang 48 jam yang membedakan episode umum dan yang memerlukan pemeriksaan.",
+   "role": null,
+   "wikiTitle": "Hiccups",
+   "sourceUrl": "https://www.nutritionfact.in/faqs/why-are-hiccups-caused?amp=1",
+   "imageUrl": "https://www.nutritionfact.in/wp-content/uploads/2023/10/Hiccup.jpg",
+   "pageTitle": "Why are Hiccups Caused? - NutritionFact.in",
+   "credit": "www.nutritionfact.in",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/batas-cegukan-persisten",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/batas-cegukan-persisten.jpg",
+   "searchQuery": "Hiccups"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "pisang-beri-botani",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Secara sains, pisang itu berry. Stroberi — meski namanya berry — justru bukan. Dan anggur? Berry sejati. Definisi botani...\"",
+   "expectedFile": "footage/pisang-beri-botani/prolog.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PISANG ADALAH BERRY — Ovarium tunggal, daging berisi.",
+   "description": "Footage bab: Ovarium tunggal, daging berisi. (Definisi botani). Narasi: Secara botani pisang memenuhi definisi berry sejati. Ia berkembang dari satu ovarium bunga dan dagingnya mengelilingi biji. Ketiadaan biji pada kultivar modern ...",
+   "expectedFile": "footage/pisang-beri-botani/bab-1.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · STROBERI BUKAN — Reseptakel yang berdaging.",
+   "description": "Footage bab: Reseptakel yang berdaging. (Buah aksesori). Narasi: Bagian merah stroberi yang kita makan berasal dari reseptakel bunga, bukan dinding ovarium. Biji sejati stroberi adalah bintik-bintik kecil di permukaannya, mas...",
+   "expectedFile": "footage/pisang-beri-botani/bab-2.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ANGGUR DAN TOMAT LULUS — Buah dapur lainnya.",
+   "description": "Footage bab: Buah dapur lainnya. (Anggota tak terduga). Narasi: Anggur dan tomat memenuhi definisi berry sejati yang sama dengan pisang. Keduanya berasal dari satu ovarium bunga dengan daging buah berbiji. Dapur menamai keti...",
+   "expectedFile": "footage/pisang-beri-botani/bab-3.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · DUA KAMUS BERBEDA — Keduanya benar pada tempatnya.",
+   "description": "Footage bab: Keduanya benar pada tempatnya. (Botani vs dapur). Narasi: Kata berry dalam bahasa sehari-hari menunjuk buah kecil manis apa pun. Dalam botani ia adalah istilah struktur khusus yang ketat. Konflik nama ini mengajarkan d...",
+   "expectedFile": "footage/pisang-beri-botani/bab-4.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pisang berry, stroberi bukan.",
+   "description": "Footage penutup jawaban: Satu ovarium dan daging berbiji adalah tiket berry sejati — pisang, anggur, tomat lulus. Stroberi gugur karena dagingnya reseptakel, bijinya...",
+   "expectedFile": "footage/pisang-beri-botani/vonis.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Klasifikasi tak mengubah rasa.",
+   "description": "Footage sesudahnya: Pisang tetap pisang dan stroberi tetap stroberi di meja makan. Hanya label ilmiahnya yang bertukar tempat....",
+   "expectedFile": "footage/pisang-beri-botani/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/pisang-beri-botani/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "saturnus-bisa-mengapung",
+ "channel": "korex",
+ "title": "Saturnus Bisa Mengapung — Jika Ada Bak Raksasa",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Cincin Saturnus yang megah menutupi fakta sederhana: planet itu lebih ringan daripada air. Massa jenis rata-ratanya hanya sekitar 0,69 gram per sentimeter kubik. Kalau ada bak air sebesar tata surya, Saturnus akan mengapung — cincinnya yang",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · LEBIH RINGAN DARI AIR — Planet gabus raksasa.",
+   "dateLabel": "0,687 g/cm³",
+   "brief": "Massa jenis rata-rata Saturnus hanya sekitar 0,69 gram per sentimeter kubik. Air adalah 1,0 — Saturnus lebih ringan darinya. Secara prinsip ia akan mengapung di bak yang cukup besar.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RAKSASA GAS — Tidak ada permukaan padat.",
+   "dateLabel": "Hidrogen dan helium",
+   "brief": "Sebagian besar Saturnus adalah hidrogen dan helium yang terkompresi. Tidak ada tanah untuk diinjak seperti planet berbatu. Semakin dalam memang semakin padat di inti, tapi rata-ratanya tetap ringan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · CINCIN SETIPIS SEPULUH METER — Es setipis kertas dinding.",
+   "dateLabel": "Lebar 280.000 km",
+   "brief": "Cincin utama Saturnus membentang sekitar 280.000 kilometer. Ketebalannya di banyak tempat hanya sekitar sepuluh meter. Seluas stadion, setipis sehelai kertas — itulah cincin itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BAK TIDAK PERLU NYATA — Untuk merasakan ringannya.",
+   "dateLabel": "Ilustrasi massa jenis",
+   "brief": "Tidak ada bak sebesar itu, dan tidak akan pernah ada. Ilustrasi itu hanya mengubah massa jenis menjadi pengalaman visual. Saturnus tetap mengapung di tata surya — oleh gravitasi, bukan air.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Planet yang lolos uji apung.",
+   "dateLabel": "Tata Surya Luar",
+   "brief": "Massa jenis 0,687 membuat Saturnus lebih ringan daripada air. Raksasa gas bercincin itu adalah gabus terbesar tata surya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipelajari Cassini 13 tahun.",
+   "dateLabel": "Misi Cassini",
+   "brief": "Misi Cassini mengorbit Saturnus 2004–2017 dan mengukur cincin serta bulannya. Gabus raksasa itu kini adalah planet paling terpetakan di luar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Saturnus",
+   "caption": "Raksasa gas bercincin dengan massa jenis lebih kecil dari air.",
+   "role": "0,687 G/CM³",
+   "wikiTitle": "Saturn",
+   "sourceUrl": "https://www.britannica.com/place/Saturn-planet/The-ring-system",
+   "imageUrl": "https://cdn.britannica.com/81/145481-050-F73198DB/Image-Saturn-radio-occultation-observation-planet-Cassini-2005.jpg",
+   "pageTitle": "Saturn - Rings, Moons, Gas Giant Britannica",
+   "credit": "www.britannica.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/saturnus.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png?width=1400",
+   "existingFile": "photos/saturnus.png",
+   "sizeBytes": 687890,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/saturnus.jpg",
+   "searchQuery": "Saturn"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Cincin Saturnus",
+   "caption": "Sabuk es dan batu lebar yang hanya setebal sekitar sepuluh meter di banyak tempat.",
+   "role": "TIPIS ±10 M",
+   "wikiTitle": "Rings of Saturn",
+   "sourceUrl": "https://www.livescience.com/space/saturn/saturn-facts-about-the-ringed-planet",
+   "imageUrl": "https://cdn.mos.cms.futurecdn.net/wyNyKMWgwKpeCREYv5s29i.jpg",
+   "pageTitle": "Saturn: Facts about the ringed planet Live Science",
+   "credit": "www.livescience.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cincin-saturnus.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg?width=1400",
+   "existingFile": "photos/cincin-saturnus.jpg",
+   "sizeBytes": 103468,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cincin-saturnus.jpg",
+   "searchQuery": "Rings of Saturn saturn"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Orbit keenam dari Matahari",
+   "caption": "Raksasa gas bercincin di tata surya luar.",
+   "role": null,
+   "wikiTitle": "Saturn",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Saturn",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+   "pageTitle": "File:Saturn global view from Cassini, rings open Better Colour.png",
+   "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+   "license": "Public domain",
+   "targetPath": "photos/orbit-keenam-dari-matahari.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png?width=1400",
+   "existingFile": "photos/orbit-keenam-dari-matahari.png",
+   "sizeBytes": 687890
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Data misi Cassini",
+   "caption": "Pengukuran massa dan volume Saturnus oleh wahana Cassini.",
+   "role": null,
+   "wikiTitle": "Saturn",
+   "sourceUrl": "https://www.esa.int/ESA_Multimedia/Images/2017/09/The_ringed_planet_Saturn_is_sometimes_called_the_jewel_of_the_Solar_System_because_it_is_so_beautiful",
+   "imageUrl": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2017/09/the_ringed_planet_saturn_is_sometimes_called_the_jewel_of_the_solar_system_because_it_is_so_beautiful/17907754-2-eng-GB/The_ringed_planet_Saturn_is_sometimes_called_the_jewel_of_the_Solar_System_because_it_is_so_beautiful.jpg",
+   "pageTitle": "ESA - The ringed planet Saturn is sometimes called \"the jewel of the Solar System\" because it is so beautiful",
+   "credit": "www.esa.int",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/data-misi-cassini.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png?width=1400",
+   "existingFile": "photos/data-misi-cassini.png",
+   "sizeBytes": 687890,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/data-misi-cassini.jpg",
+   "searchQuery": "Saturn"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "ilusi-bulan-horizon",
+ "channel": "korex",
+ "title": "Ilusi Bulan — Kenapa Bulan Terlihat Raksasa di Horizon",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bulan yang sama, foto yang sama — tapi di horizon ia terlihat raksasa. Ukurannya di film sama dengan saat tinggi di langit. Otakmulah yang menipumu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · UKURANNYA SAMA PERSIS — Bukan Bulan yang berubah.",
+   "dateLabel": "Foto membuktikan",
+   "brief": "Foto Bulan di horizon dan di puncak langit menunjukkan ukuran sudut yang hampir identik. Bola langit itu tidak berubah besar sama sekali selama naik di langit. Perubahan besarnya hanya terjadi di dalam persepsimu.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · OTAK MEMBACA JARAK — Koreksi ukuran keliru.",
+   "dateLabel": "Konteks darat",
+   "brief": "Di dekat horizon, Bulan dinilai otak berdampingan dengan pohon dan gedung yang dikenal ukurannya. Otak menyimpulkan Bulan pasti jauh, lalu memperbesarnya secara mental. Hasilnya Bulan terasa raksasa di dekat cakrawala senja.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TANPA PEMBANDING, TANPA ILUSI — Koreksi kehilangan jangkar.",
+   "dateLabel": "Langit kosong",
+   "brief": "Di puncak langit yang kosong hampir tidak ada pembanding jarak di sekitar Bulan. Tanpa petunjuk kedalaman, otak tidak melakukan koreksi yang sama. Karena itu Bulan yang sama terlihat biasa saja di atas sana.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · ILUSI ADALAH FITUR — Harga kewaspadaan ukuran.",
+   "dateLabel": "Sistem persepsi",
+   "brief": "Otak selalu menebak ukuran benda dari konteks jaraknya, bukan hanya dari citra retina. Kebanyakan tebakan itu berguna untuk benda sehari-hari yang nyata. Ilusi Bulan adalah harga kecil dari sistem tebakan yang menyelamatkan kita.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bukan Bulan yang membesar, otak yang mengoreksi.",
+   "dateLabel": "Psikologi Persepsi",
+   "brief": "Ukuran sudut Bulan sama di horizon dan puncak langit menurut foto. Konteks darat membuat otak menilainya lebih jauh — lalu lebih besar.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Fotografer memanfaatkannya.",
+   "dateLabel": "Fotografi Langit",
+   "brief": "Foto Bulan raksasa di horizon adalah ilusi yang disengaja untuk komposisi dramatis. Setiap senja daftar itu terulang tanpa satu foton pun berubah besarnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Ilusi Bulan",
+   "caption": "Fenomena persepsi Bulan membesar di horizon meski ukuran retina sama.",
+   "role": "PERSEPSI",
+   "wikiTitle": "Moon illusion",
+   "sourceUrl": "https://petapixel.com/2023/03/21/photographers-optical-illusion-photos-make-the-moon-look-gigantic/",
+   "imageUrl": "https://petapixel.com/assets/uploads/2023/03/20220417-_1136412-2-706x800.jpg",
+   "pageTitle": "Photographer's Optical Illusion Photos Make the Moon Look Gigantic PetaPixel",
+   "credit": "petapixel.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/ilusi-bulan.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvest_moon.jpg?width=1400",
+   "existingFile": "photos/ilusi-bulan.jpg",
+   "sizeBytes": 231590,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/ilusi-bulan.jpg",
+   "searchQuery": "Moon illusion illusion"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Petunjuk jarak visual",
+   "caption": "Isyarat kedalaman yang membuat otak mengoreksi ukuran benda langit.",
+   "role": "KONTEKS",
+   "wikiTitle": "Moon illusion",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC26692/",
+   "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d56/26692/f41dde05870c/pq2694626003.jpg",
+   "pageTitle": "Explaining the moon illusion - PMC",
+   "credit": "pmc.ncbi.nlm.nih.gov",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/petunjuk-jarak-visual.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvest_moon.jpg?width=1400",
+   "existingFile": "photos/petunjuk-jarak-visual.jpg",
+   "sizeBytes": 231590,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/petunjuk-jarak-visual.jpg",
+   "searchQuery": "Moon illusion illusion"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Cakrawala senja",
+   "caption": "Zona langit tempat Bulan tampak raksasa dibanding puncak langit.",
+   "role": null,
+   "wikiTitle": "Moon illusion",
+   "sourceUrl": "https://www.pinterest.com/pin/moon-optical-illusion--461478293039350916/",
+   "imageUrl": "https://i.pinimg.com/736x/79/11/d8/7911d8897ba420b2be17e80f0b480d80.jpg",
+   "pageTitle": "Moon Optical Illusion - http://www.moillusions.com/moon-optical-illusion/ Optical illusions, Illusions, Look at the moon",
+   "credit": "www.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/cakrawala-senja.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvest_moon.jpg?width=1400",
+   "existingFile": "photos/cakrawala-senja.jpg",
+   "sizeBytes": 231590,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/cakrawala-senja.jpg",
+   "searchQuery": "Moon illusion illusion"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Foto ukuran sama",
+   "caption": "Pengukuran fotografi yang menunjukkan Bulan berukuran sudut sama di horizon dan puncak langit.",
+   "role": null,
+   "wikiTitle": "Moon illusion",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Moon_illusion",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Harvest_moon.jpg",
+   "pageTitle": "File:Harvest moon.jpg",
+   "credit": "The original uploader was Roadcrusher at English Wikipedia .",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/foto-ukuran-sama.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvest_moon.jpg?width=1400",
+   "existingFile": "photos/foto-ukuran-sama.jpg",
+   "sizeBytes": 231590
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

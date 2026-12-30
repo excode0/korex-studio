@@ -1,0 +1,79 @@
+{
+ "slug": "kuda-nil-keringat-merah",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Kulitnya mengeluarkan tabir surya sendiri. Kuda nil merembeskan cairan kemerahan berbau dari kulitnya saat berjemur di s...\"",
+   "expectedFile": "footage/kuda-nil-keringat-merah/prolog.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BERDARAH TAPI BUKAN LUKA — IluSi pengamat awam.",
+   "description": "Footage bab: IluSi pengamat awam. (Keringat merah muda). Narasi: Pada hari-hari terik kuda nil yang berjemur di tepi sungai tampak mengeluarkan cairan kemerahan dari sekujur kulitnya yang luas. Pengamat awam sering menyalahar...",
+   "expectedFile": "footage/kuda-nil-keringat-merah/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TABIR SURYA KULIT SENDIRI — Melindungi sengatan matahari.",
+   "description": "Footage bab: Melindungi sengatan matahari. (Pigmen merah muda). Narasi: Pigmen merah muda dalam sekresi kulit kuda nil menyerap radiasi ultraviolet Matahari yang merusak kulitnya yang sensitif. Lapisan tabir surya alami itulah yang ...",
+   "expectedFile": "footage/kuda-nil-keringat-merah/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ANTIBAKTERI PENYEMBUH LUKA — Hipposudoric acid bekerja.",
+   "description": "Footage bab: Hipposudoric acid bekerja. (Sifat penyembuh sekresi). Narasi: Penelitian fisiologi menemukan pigmen merah muda sekresi kuda nil memiliki sifat antibakteri yang kuat melawan infeksi luka. Luka-luka pertarungan antar jantan ...",
+   "expectedFile": "footage/kuda-nil-keringat-merah/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KULIT TEBAL TANPA BULU — Tabir surya wajib ada.",
+   "description": "Footage bab: Tabir surya wajib ada. (Hampir gundul besar). Narasi: Kulit kuda nil yang sangat tebal itu nyaris tanpa bulu pelindung sehingga sangat rentan terhadap sengatan Matahari terik Afrika. Sekresi kemerahan dari kelenjar...",
+   "expectedFile": "footage/kuda-nil-keringat-merah/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Tabir surya kemerahan dari kulitnya sendiri.",
+   "description": "Footage penutup jawaban: Sekresi merah muda berminyak kuda nil berfungsi sebagai tabir surya alami dan antibiotik penyembuh luka kulitnya yang hampir tanpa bulu. Cai...",
+   "expectedFile": "footage/kuda-nil-keringat-merah/vonis.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Keringat merah yang menyelamatkan kulitnya.",
+   "description": "Footage sesudahnya: Di bawah Matahari Afrika kuda nil merembeskan tabir suryanya sendiri dari kelenjar-kelenjar kulit yang luas di tubuhnya. Ilusi darah itu ada...",
+   "expectedFile": "footage/kuda-nil-keringat-merah/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kuda-nil-keringat-merah/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

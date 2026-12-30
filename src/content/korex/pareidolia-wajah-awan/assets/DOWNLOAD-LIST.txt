@@ -1,0 +1,59 @@
+DOWNLOAD LIST — pareidolia-wajah-awan (channel korex)
+Judul: Pareidolia — Otak yang Melihat Wajah di Mana-mana
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Pareidolia, Pareidolia
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kamu melihat wajah tersenyum di awan, di permukaan Bulan, bahkan di stopkontak listrik. Itu pareidolia: otak manusia yang sangat peka terhad
+     Isi narasi:  Pareidolia — Otak yang Melihat Wajah di Mana-mana
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dua titik mata, satu garis mulut.
+     Isi narasi:  Otak membaca dua titik di atas satu garis lengkung sebagai wajah. Pola itu muncul di awan, permukaan Bulan, dan benda buatan manusia. Begitu pola cocok, wajah l
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Modul deteksi wajah.
+     Isi narasi:  Otak manusia punya region khusus yang sangat responsif terhadap pola wajah. Region ini menyala bahkan untuk wajah semu pada objek acak. Pencitraan otak memperli
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Aman daripada akurat.
+     Isi narasi:  Bagi nenek moyang, melewatkan wajah musuh jauh lebih berbahaya daripada salah melihat wajah. Sistem deteksi yang terlalu peka menurunkan risiko kegagalan fatal.
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Dari Bulan sampai lukisan.
+     Isi narasi:  Manusia menamai wajah di Bulan sebagai ‘Pria di Bulan’ dalam banyak budaya. Seniman memakai pareidolia untuk membuat objek terasa hidup. Kecenderungan yang sama
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Otak adalah pendeteksi wajah berlebihan.
+     Isi narasi:  Dua titik dan satu lengkung cukup untuk menyulut modul wajah. Pareidolia adalah bukti sistem persepsi memilih aman daripada akurat.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipakai dalam desain produk.
+     Isi narasi:  Desainer sadar produk bisa ‘berwajah’ tanpa sengaja dan mengaturnya. Setiap benda dengan dua lampu dan satu grille ikut aturan pareidolia.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

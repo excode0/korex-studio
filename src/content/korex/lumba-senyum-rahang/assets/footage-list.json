@@ -1,0 +1,226 @@
+{
+ "slug": "lumba-senyum-rahang",
+ "channel": "korex",
+ "title": "Lumba-lumba Senyum Palsu — Rahang yang Selalu Tersenyum",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Dia tidak benar-benar tersenyum. Rahang lumba-lumba melengkung permanen membuatnya tampak tersenyum abadi apa pun perasaannya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SELALU TERSENYUM DI FOTO — Rahang tak berubah.",
+   "dateLabel": "Bahagia atau anatomi?",
+   "brief": "Di setiap foto lumba-lumba tampak tersenyum ramah seolah selalu bahagia dalam setiap momen yang terekam kamera. Namun lengkungan mulut itu tidak pernah berubah sama sekali sepanjang hidup lumba-lumba tersebut dalam keadaan emosional apa pun",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TULANG MENENTUKAN LENGKUNG — Sudut bibir permanen.",
+   "dateLabel": "Struktur tengkorak rahang",
+   "brief": "Struktur tulang tengkorak dan otot rahang lumba-lumba secara permanen melengkungkan sudut bibirnya ke atas sejak lahir. Bentuk anatomi tetap itulah yang menciptakan garis mulut melengkung khas yang tampak seperti senyuman abadi. Tidak ada o",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BUKAN INDIKATOR KESEJAHTERAAN — Bahagia tak terbaca rahang.",
+   "dateLabel": "Miskonsepsi publik",
+   "brief": "Senyum abadi lumba-lumba tidak dapat dipakai sebagai indikator kebahagiaan atau kesejahteraan hewan tersebut sama sekali. Lumba-lumba yang stres atau kesakitan tetap tampak tersenyum persis sama di mata pengamat manusia yang tidak tahu. Kes",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MANUSIA MEMPROYEKSIKAN EMOSI — Rahang dibaca sebagai perasaan.",
+   "dateLabel": "Antropomorfisme senyum",
+   "brief": "Manusia secara alami memproyeksikan pembacaan emosi wajah sesamanya kepada wajah lumba-lumba yang melengkung itu. Proyeksi antropomorfis itulah yang mengubah anatomi rahang permanen menjadi anggapan kebahagiaan abadi lumba-lumba. Memahami s",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Senyumnya adalah tulang, bukan perasaan.",
+   "dateLabel": "Zoologi lumba",
+   "brief": "Struktur rahang permanen lumba-lumba melengkungkan sudut bibirnya ke atas seumur hidup tanpa perubahan emosi apa pun. Senyum abadi itu bukan indikator kebahagiaan melainkan anatomi tengkorak mamalia laut tersebut.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bahagia palsu dalam lengkung rahang.",
+   "dateLabel": "Mamalia laut",
+   "brief": "Foto lumba-lumba yang tersenyum abadi adalah potret anatomi, bukan potret kebahagiaan hewan itu. Rahang melengkungnya menipu mata manusia sejak pertama kali lumba-lumba dikenal publik modern.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Rahang melengkung lumba-lumba",
+   "caption": "Struktur rahang permanen lumba-lumba yang sudut bibirnya melengkung ke atas memberi kesan selalu tersenyum.",
+   "role": "SENYUM PERMANEN",
+   "wikiTitle": "Dolphin",
+   "sourceUrl": "https://www.nps.gov/places/common-dolphin.htm",
+   "imageUrl": "https://www.nps.gov/common/uploads/cropped_image/primary/3B0E5A88-E556-FDFE-9AE0EFD757715600.jpg?width=1600&quality=90&mode=crop",
+   "pageTitle": "Common Dolphin (U.S. National Park Service)",
+   "credit": "www.nps.gov",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rahang-melengkung-lumba-lumba.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Tursiops_truncatus_01.jpg?width=1400",
+   "existingFile": "photos/rahang-melengkung-lumba-lumba.jpg",
+   "sizeBytes": 820741,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rahang-melengkung-lumba-lumba.jpg",
+   "searchQuery": "Dolphin"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Senyum manusia emosi",
+   "caption": "Ekspresi wajah manusia yang berubah sesuai emosi sesaat pembawanya dan sering disamakan publik dengan lumba-lumba.",
+   "role": "EKSPRESI EMOSI",
+   "wikiTitle": "Facial expression",
+   "sourceUrl": "https://www.freepik.com/free-photos-vectors/woman-facial-expression",
+   "imageUrl": "https://img.magnific.com/premium-photo/close-up-portrait-young-cute-woman-with-different-emotions_488220-58233.jpg?semt=ais_hybrid&w=740",
+   "pageTitle": "Woman Facial Expression Images - Free Download on Freepik",
+   "credit": "www.freepik.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/senyum-manusia-emosi",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/senyum-manusia-emosi.jpg",
+   "searchQuery": "Facial expression"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Perairan dan penangkaran lumba",
+   "caption": "Tempat senyum palsu lumba-lumba paling sering disalahartikan manusia sebagai kebahagiaan abadi hewan itu.",
+   "role": null,
+   "wikiTitle": "Dolphin facilities",
+   "sourceUrl": "https://greenglobaltravel.com/captive-dolphin-facilities/",
+   "imageUrl": "https://greenglobaltravel.com/wp-content/uploads/costaMaya-loc2.jpg",
+   "pageTitle": "How to Grade Captive Dolphin Facilities: 12 Key Factors",
+   "credit": "greenglobaltravel.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perairan-dan-penangkaran-lumba",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perairan-dan-penangkaran-lumba.jpg",
+   "searchQuery": "Dolphin facilities dolphin"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Anatomi rahang lumba-lumba",
+   "caption": "Studi struktur tengkorak dan otot rahang yang membuktikan lengkungan permanen sudut bibir lumba-lumba.",
+   "role": null,
+   "wikiTitle": "Dolphin jaw anatomy",
+   "sourceUrl": "https://egelsky.artstation.com/projects/Zer1om",
+   "imageUrl": "https://cdna.artstation.com/p/assets/images/images/056/459/176/large/sergey-egelsky-dolphin-anatomy-viewport-016.jpg?1669289997",
+   "pageTitle": "Sergey Egelsky - Dolphin anatomy",
+   "credit": "egelsky.artstation.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/anatomi-rahang-lumba-lumba",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/anatomi-rahang-lumba-lumba.jpg",
+   "searchQuery": "Dolphin jaw anatomy dolphin"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

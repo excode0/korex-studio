@@ -1,0 +1,247 @@
+{
+ "slug": "es-mengapung-anomali-air",
+ "channel": "korex",
+ "title": "Kenapa Es Mengapung — Anomali Air",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kebanyakan benda menyusut saat membeku. Air justru mengembang — karena itu es mengapung, bukan tenggelam. Tanpa keanehan ini, danau akan membeku dari bawah ke atas, dan kehidupan air musim dingin hampir mustahil. Es yang mengapung adalah pe",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Water properties",
+    "title": "archive.org:tohsnc-Water_Properties — Water Properties",
+    "sourceUrl": "https://archive.org/download/tohsnc-Water_Properties/Water_Properties.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KEBALIKAN DARI BIASA — Es menolak tenggelam.",
+   "dateLabel": "Mengembang saat beku",
+   "brief": "Umumnya zat menyusut saat dingin dan membeku. Air melakukan sebaliknya: ia mengembang saat menjadi es. Volume es lebih besar daripada air yang sama — karena itu ia mengapung.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Water properties",
+    "title": "archive.org:youtube-6xzusSrFDNA — Bromine part 2 - Preparation and properties of bromine water",
+    "sourceUrl": "https://archive.org/download/youtube-6xzusSrFDNA/6xzusSrFDNA.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · PUNCAK 4 DERAJAT — Air terberat di 4°C.",
+   "dateLabel": "Densitas maksimum",
+   "brief": "Saat didinginkan dari panas, air terus menyusut sampai sekitar 4°C. Aturan itu berbalik di bawah 4°C: air mulai mengembang lagi. Di titik 4 derajat itulah air berada paling padat.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Water properties",
+    "title": "archive.org:youtube-RVgFGmpd9Tw — Watch Now, 5 Properties of Water",
+    "sourceUrl": "https://archive.org/download/youtube-RVgFGmpd9Tw/RVgFGmpd9Tw.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KISI TERBUKA — Ruang kosong di dalam es.",
+   "dateLabel": "Ikatan hidrogen",
+   "brief": "Saat membeku, molekul air menyusun diri menjadi kisi heksagonal terbuka. Kisi itu menyimpan ruang kosong sehingga massa per volumenya turun. Hasil akhirnya es lebih ringan daripada air cair di bawahnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PENYELAMAT DANAU — Bawah tetap cair.",
+   "dateLabel": "Isolasi musim dingin",
+   "brief": "Es yang mengapung menutupi permukaan danau dan mengisolasi air di bawahnya. Air bawah tetap dekat 4°C dan cair sepanjang musim dingin. Ikan dan makhluk air lain bertahan hidup berkat tutup es itu.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Es mengapung karena ia cacat dengan sengaja.",
+   "dateLabel": "Fisika Air",
+   "brief": "Struktur heksagonal terbuka mengembang saat membeku dan mencegah danau membeku total. Anomali kecil air adalah penyesuaian besar bagi kehidupan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Diukur di segala es.",
+   "dateLabel": "Hidrologi",
+   "brief": "Sifat anomali air dipelajari dalam klimatologi, hidrologi, dan astrobiologi es. Satu kekhasan molekul menyelamatkan ekosistem beku di seluruh planet.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Anomali air",
+   "caption": "Air paling padat pada 4°C dan mengembang saat menjadi es.",
+   "role": "MAKSIMUM ±4°C",
+   "wikiTitle": "Water properties",
+   "sourceUrl": "https://www.theteachingastrophysicist.com/post/what-in-the-water-a-guide-for-middle-and-high-school-classrooms-about-the-phenomenal-physical-pro",
+   "imageUrl": "https://static.wixstatic.com/media/58d9c4_ed32d11d91484b6eae133c50b43982f6~mv2.jpg/v1/fill/w_650,h_700,al_c,q_85/58d9c4_ed32d11d91484b6eae133c50b43982f6~mv2.jpg",
+   "pageTitle": "What in the Water?!: A Guide for Middle and High School Classrooms About the Phenomenal Physical Properties of Water",
+   "credit": "www.theteachingastrophysicist.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/anomali-air",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/anomali-air.jpg",
+   "searchQuery": "Water properties water"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Es heksagonal (Ih)",
+   "caption": "Struktur kristal terbuka es yang membuatnya lebih ringan dari air cair.",
+   "role": "LEBIH RINGAN DARI AIR",
+   "wikiTitle": "Ice Ih",
+   "sourceUrl": "https://tr.pinterest.com/pin/699887598315118242/",
+   "imageUrl": "https://i.pinimg.com/originals/f7/24/9f/f7249f11bf7586a5811cbcd82bb2f84a.jpg",
+   "pageTitle": "DIY Shower Steamers Icy water surface, Close-up of ice cubes in water, Samsung fridge freezer",
+   "credit": "tr.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/es-heksagonal-ih",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/es-heksagonal-ih.jpg",
+   "searchQuery": "Ice Ih water"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Danau musim dingin",
+   "caption": "Permukaan danau yang membeku dan melindungi air di bawahnya.",
+   "role": null,
+   "wikiTitle": "Water properties",
+   "sourceUrl": "https://studylib.net/doc/17723303/water-%EF%82%A9-most-important-and-abundant-biological-molecule",
+   "imageUrl": "https://s2.studylib.net/store/data/017723303_1-86459aba6770eb5bd2a54076ff7d23d9.png",
+   "pageTitle": "Chemistry Lecture Notes: Properties of Water and pH",
+   "credit": "studylib.net",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/danau-musim-dingin",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/danau-musim-dingin.png",
+   "searchQuery": "Water properties water"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Struktur heksagonal es",
+   "caption": "Ikatan hidrogen yang membentuk kisi terbuka saat air membeku.",
+   "role": null,
+   "wikiTitle": "Ice Ih",
+   "sourceUrl": "https://chemistry.stackexchange.com/questions/73664/why-is-ice-less-dense-than-water?lq=1",
+   "imageUrl": "https://i.sstatic.net/TIEko.png",
+   "pageTitle": "phase - Why is ice less dense than water? - Chemistry Stack Exchange",
+   "credit": "chemistry.stackexchange.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/struktur-heksagonal-es",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/struktur-heksagonal-es.png",
+   "searchQuery": "Ice Ih water"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

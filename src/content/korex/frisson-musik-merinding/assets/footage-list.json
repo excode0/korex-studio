@@ -1,0 +1,239 @@
+{
+ "slug": "frisson-musik-merinding",
+ "channel": "korex",
+ "title": "Frisson — Merinding karena Musik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bulu kudukmu berdiri di bagian lagu yang tepat — sensasi singkat itu namanya frisson. Pencitraan otak 2011 menunjukkan dopamin melonjak di sirkuit penghargaanmu saat itu. Sekitar 50–70% manusia pernah merasakannya. Kenapa lagu yang sama mem",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Frisson",
+    "title": "archive.org:final-destination-cineplus-frisson — Final Destination - Ciné+ Frisson Intro",
+    "sourceUrl": "https://archive.org/download/final-destination-cineplus-frisson/IMG_5086.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MERINDING DALAM LAGU — Tubuh ikut mendengar.",
+   "dateLabel": "Puncak yang ditunggu",
+   "brief": "Di tengah lagu favorit ada momen yang membuat bulu kuduk berdiri. Anda mungkin tidak bisa menjelaskan mengapa bagian itu bekerja. Sensasi singkat itu bernama frisson.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Frisson",
+    "title": "archive.org:final-destination-3-cineplus-frisson — Final Destination 3 - Ciné+ Frisson Intro",
+    "sourceUrl": "https://archive.org/download/final-destination-3-cineplus-frisson/FullSizeRender.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DOPAMIN MENAIK — Antisipasi sudah berhadiah.",
+   "dateLabel": "2011 dipetakan",
+   "brief": "Studi Salimpoor 2011 menemukan dopamin naik di nucleus accumbens menjelang puncak lagu. Saat puncak itu tiba, sirkuit striatum lain ikut menyala. Otak memberi hadiah bahkan sebelum hadiahnya sampai.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TIDAK SEMUA ORANG — Perbedaan antarmanusia.",
+   "dateLabel": "±50–70% merasakan",
+   "brief": "Survei menunjukkan sekitar separuh sampai tujuh dari sepuluh orang pernah merasakan frisson. Sisanya menikmati musik tanpa merinding yang nyata. Perbedaannya diduga berkaitan dengan keterhubungan sirkuit auditori dan penghargaan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENUNGGU ADALAH BAGIAN MUSIK — Tegang sebelum lepas.",
+   "dateLabel": "Antisipasi ketegangan",
+   "brief": "Frisson paling kuat sering datang saat lagu menunda resolusi yang dijanjikan. Otak memprediksi puncak dan tubuh merayakan prediksinya sendiri. Musik yang pandai menunda adalah musik yang membuat kita merinding.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Merinding adalah hadiah antisipasi.",
+   "dateLabel": "Neurosains Musik",
+   "brief": "Dopamin menyala menjelang puncak lagu dan meledak saat ia tiba. Frisson adalah bukti otak ikut bermain musik bersama musisinya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai dalam terapi dan riset.",
+   "dateLabel": "Riset Musik",
+   "brief": "Frisson diteliti untuk memahami anhedonia dan respons emosi pada musik. Merinding beberapa detik itu kini punya peta kimianya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Frisson (musical chills)",
+   "caption": "Sensasi merinding akibat puncak musik yang dialami sebagian besar pendengar.",
+   "role": "±50–70% ORANG",
+   "wikiTitle": "Musical frisson",
+   "sourceUrl": "https://www.kickstarter.com/projects/frissonseason3/frisson-season-3",
+   "imageUrl": "https://i.kickstarter.com/assets/026/164/014/1ffbe882c37b8192e9ed00b042ff3bce_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1565979303&width=1552&sig=eXZN%2BwhqUUXJwVL7r2GRIQvoE00AA%2By5hgKwS6gXe6U%3D",
+   "pageTitle": "Frisson - Season 3! by Caeli Smith \" Frisson - Season 3! by Caeli Smith - Kickstarter",
+   "credit": "www.kickstarter.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/frisson-musical-chills",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/frisson-musical-chills.jpg",
+   "searchQuery": "Musical frisson frisson"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Salimpoor et al. 2011",
+   "caption": "Penelitian pencitraan otak yang memetakan dopamin saat antisipasi dan puncak musik.",
+   "role": "2011",
+   "wikiTitle": "Musical frisson",
+   "sourceUrl": "https://m.vk.ru/musical_frisson/Okain",
+   "imageUrl": "https://sun9-88.vkuserphoto.ru/s/v1/ig1/9oj7VNx7HTfPsz6JWnsAcH5Gem12WKaNNerlqyfMQ_t0Y_Cs38eQihXS7ucQFDIGPJfU0WXB.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,500x500&from=bu",
+   "pageTitle": "Musical Frisson Deep\\House\\Electronica\\Downtempo\\Indie Dance\\Nu Disco\\Left.. 2026 ÐÐÐ¾Ð½ÑÐ°ÐºÑÐµ",
+   "credit": "m.vk.ru",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/salimpoor-et-al-2011",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/salimpoor-et-al-2011.jpg",
+   "searchQuery": "Musical frisson frisson"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Teater dan headphone",
+   "caption": "Tempat frisson paling sering dipicu oleh musik live dan rekaman favorit.",
+   "role": null,
+   "wikiTitle": "Musical frisson",
+   "sourceUrl": "https://www.youtube.com/watch?v=9iNqnXwPWIM",
+   "imageUrl": "https://i.ytimg.com/vi/9iNqnXwPWIM/maxresdefault.jpg",
+   "pageTitle": "Musical frisson meaning! What this phenomenon causes you to do? What exactly causes frisson? - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/teater-dan-headphone",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/teater-dan-headphone.jpg",
+   "searchQuery": "Musical frisson frisson"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pencitraan dopamin 2011",
+   "caption": "Studi PET/fMRI yang merekam pelepasan dopamin pada antisipasi dan puncak lagu favorit.",
+   "role": null,
+   "wikiTitle": "Musical frisson",
+   "sourceUrl": "https://music.youtube.com/watch?v=2gUVEUubka8",
+   "imageUrl": "https://i.ytimg.com/vi/2gUVEUubka8/maxresdefault.jpg",
+   "pageTitle": "Harvey Causon - Frisson (Official Visual) - YouTube Music",
+   "credit": "music.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pencitraan-dopamin-2011",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pencitraan-dopamin-2011.jpg",
+   "searchQuery": "Musical frisson frisson"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

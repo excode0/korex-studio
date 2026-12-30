@@ -1,0 +1,79 @@
+{
+ "slug": "everest-masih-tumbuh",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Everest bukan gunung yang sudah selesai. Setiap tahun ia naik beberapa milimeter karena lempeng India masih terus menabr...\"",
+   "expectedFile": "footage/everest-masih-tumbuh/prolog.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TABRAKAN YANG BELUM SELESAI — Benua masih bergerak.",
+   "description": "Footage bab: Benua masih bergerak. (India vs Asia). Narasi: Lempeng India bergerak ke utara beberapa sentimeter setiap tahun. Ia menabrak lempeng Eurasia dan mengangkat dasar laut purba menjadi Himalaya. Everest adalah h...",
+   "expectedFile": "footage/everest-masih-tumbuh/bab-1.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · NAIK MILIMETER DEMI MILIMETER — Puncak yang bergerak naik.",
+   "description": "Footage bab: Puncak yang bergerak naik. (Data GPS). Narasi: Stasiun GPS di sekitar Himalaya mencatat puncak-puncak naik beberapa milimeter per tahun. Penyebabnya dorongan tektonik ditambah pantulan kerak setelah beban es...",
+   "expectedFile": "footage/everest-masih-tumbuh/bab-2.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · EROSI MELAWAN — Gunung juga terkikis.",
+   "description": "Footage bab: Gunung juga terkikis. (Es dan longsor). Narasi: Bersamaan dengan naiknya, permukaan Everest terus tererosi oleh es, angin, dan longsor. Ada perdebatan ilmiah soal seberapa besar erosi sungai di sekitarnya mem...",
+   "expectedFile": "footage/everest-masih-tumbuh/bab-3.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ANGKA RESMI BERUBAH — Diukur berdua, Nepal–Tiongkok.",
+   "description": "Footage bab: Diukur berdua, Nepal–Tiongkok. (2020 · 8.848,86 m). Narasi: Pada 2020 Nepal dan Tiongkok mengumumkan angka bersama 8.848,86 meter. Pengukuran ini menggabungkan survei darat, GPS, dan data satelit. Rekor tertinggi Bumi it...",
+   "expectedFile": "footage/everest-masih-tumbuh/bab-4.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Rekor yang masih bergerak.",
+   "description": "Footage penutup jawaban: Everest naik walau terkikis, karena tabrakan lempengnya belum berhenti. Jadi 8.848,86 m itu potret sesaat dari gunung yang hidup....",
+   "expectedFile": "footage/everest-masih-tumbuh/vonis.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Diukur terus oleh teknologi.",
+   "description": "Footage sesudahnya: Stasiun pemantau dan satelit terus merekam perubahan kecil Himalaya. Gunung tertinggi di Bumi adalah gunung yang tidak pernah benar-benar di...",
+   "expectedFile": "footage/everest-masih-tumbuh/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/everest-masih-tumbuh/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

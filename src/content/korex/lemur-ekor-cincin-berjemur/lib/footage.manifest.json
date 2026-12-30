@@ -1,0 +1,79 @@
+{
+ "slug": "lemur-ekor-cincin-berjemur",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Beratnya berjemur pagi ala yoga. Lemur ekor cincin duduk tegak berjemur matahari pagi di bebatuan Madagaskar....\"",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/prolog.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · POSE TEGAK PAGI HARI — Perut terbuka matahari.",
+   "description": "Footage bab: Perut terbuka matahari. (Berjemur khas lemur). Narasi: Setiap pagi lemur ekor cincin duduk tegak di atas batu atau cabang dengan perut terbuka menghadap sinar matahari pagi. Kaki depan mereka terentang ke samping da...",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENGHANGATKAN TUBUH DINGIN — Semalaman kedinginan.",
+   "description": "Footage bab: Semalaman kedinginan. (Termoregulasi matahari). Narasi: Semalaman di hutan Madagaskar yang dingin, tubuh lemur ekor cincin kehilangan panas yang harus digantikannya pagi hari. Berjemur di bawah Matahari pagi menghang...",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · EKOR CINCIN SEIMBANG — Hitam putih mencolok.",
+   "description": "Footage bab: Hitam putih mencolok. (Penyeimbang pose). Narasi: Ekor mereka yang panjang bercincin hitam-putih mencolok mengalung di antara cabang saat berjemur pagi hari itu. Ekor penyeimbang itulah yang membantu lemur menj...",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · HIDUP BERKELOMPOK PAGI — Kelompok berjemur bersama.",
+   "description": "Footage bab: Kelompok berjemur bersama. (Torpor sosial pagi). Narasi: Kelompok lemur ekor cincin berjemur bersama-sama di tempat terbuka yang sama setiap pagi secara sosial. Setelah cukup hangat mereka mulai berkeliling mencari ma...",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Yoga matahari lemur Madagaskar.",
+   "description": "Footage penutup jawaban: Lemur ekor cincin berjemur pagi tegak dengan perut terbuka untuk menghangatkan tubuh kedinginan semalamannya. Pose khas itu adalah termoregu...",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/vonis.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Pose pagi yang menghangatkan koloni.",
+   "description": "Footage sesudahnya: Tidak ada primata lain yang membuka pagi harinya dengan ritual berjemur tegak seperti lemur ekor cincin. Matahari pagi adalah tungku hangat ...",
+   "expectedFile": "footage/lemur-ekor-cincin-berjemur/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lemur-ekor-cincin-berjemur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

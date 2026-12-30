@@ -1,0 +1,59 @@
+DOWNLOAD LIST — tembok-besar-tiongkok (channel korex)
+Judul: Tembok Besar — Mitos Terlihat dari Luar Angkasa
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Great Wall of China, Tembok Besar
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kamu mungkin pernah mendengar Tembok Besar adalah satu-satunya bangunan manusia yang terlihat dari Bulan. Astronot yang benar-benar pergi ke
+     Isi narasi:  Tembok Besar — Mitos Terlihat dari Luar Angkasa
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Jaringan, bukan garis tunggal.
+     Isi narasi:  Tembok Besar adalah jaringan dinding yang dibangun banyak dinasti selama berabad-abad. Bagian Ming yang terkenal hanya sebagian dari keseluruhan. Menganggapnya 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Setengah keliling Bumi.
+     Isi narasi:  Survei Tiongkok 2012 menghitung total semua dindingnya sekitar 21.196 kilometer. Itu setengah keliling Bumi bila direntangkan. Angka itu termasuk cabang, parit,
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Klaim yang bertahan karena enak.
+     Isi narasi:  Astronot dari berbagai misi menyatakan tembok tak terlihat mata telanjang dari orbit. Dari Bulan, mustahil — tembok itu terlalu tipis dan menyatu dengan lanskap
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Penjaga warisan raksasa.
+     Isi narasi:  Era modern memfokuskan preservasi pada bagian-bagian paling ikonik dan rentan. Erosi, bahan bangunan diambil warga, dan cuaca menggerogoti dinding kuno. Tembok 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terpanjang nyata, terlihat mitos.
+     Isi narasi:  Total temboknya 21.196 km — tetapi tidak terlihat mata telanjang dari Bulan. Faktanya cukup gila tanpa perlu mitos antariksa.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Warisan Dunia sejak 1987.
+     Isi narasi:  Tembok Besar masuk daftar Warisan Dunia UNESCO pada 1987. Astronot masih terus membantah mitosnya sambil mengagumi aslinya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

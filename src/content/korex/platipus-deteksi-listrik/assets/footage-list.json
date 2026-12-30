@@ -1,0 +1,223 @@
+{
+ "slug": "platipus-deteksi-listrik",
+ "channel": "korex",
+ "title": "Platipus — Berburu dengan Listrik di Paruhnya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Paruhnya mendeteksi listrik. Platipus berburu mangsa tertutup mata dan telinganya dengan sensor listrik di paruh bebeknya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BERBURU DENGAN MATA TERTUTUP — Indra lain bekerja.",
+   "dateLabel": "Di bawah air",
+   "brief": "Saat menyelam platipus menutup mata, telinga, dan lubang hidungnya rapat-rapat. Ia berburu sepenuhnya buta dan tuli di air sungai yang keruh itu. Paruhnya yang besar adalah satu-satunya jendela indranya ke dunia mangsa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · LISTRIK OTOT MANGSA — Medan kecil terdeteksi.",
+   "dateLabel": "Elektrosensitivitas",
+   "brief": "Otot udang dan larva mangsa menghasilkan medan listrik lemah yang merambat di air sungai. Ribuan sensor elektrosensitif di kulit paruh platipus menangkap medan sekecil itu. Paruhnya membaca peta listrik mangsa yang tak terlihat mata sekalip",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SENTUHAN DAN LISTRIK BERSAMA — Dua sistem satu paruh.",
+   "dateLabel": "Indra ganda",
+   "brief": "Di samping sensor listrik, paruh platipus juga penuh sensor mekanis untuk sentuhan dan tekanan. Kedua sistem itu bersama-sama memetakan posisi dan gerakan mangsa di dasar sungai keruh. Tidak ada mamalia lain yang menggabungkan kedua indra i",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MAMALIA BERTELUR ANEH — Satu-satunya jenisnya.",
+   "dateLabel": "Ornithorhynchus paradoxus",
+   "brief": "Platipus adalah mamalia yang bertelur dan menyusui anaknya — kombinasi yang membingungkan sains awalnya. Paruh bebek, ekor berang-berang, dan kaki berkaki renang itulah anatomi paradoxus-nya. Elektrosensornya adalah satu lagi keanehan yang ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Paruh yang membaca listrik.",
+   "dateLabel": "Australia",
+   "brief": "Platipus berburu buta memakai ribuan sensor listrik di paruhnya. Indra ganda sentuh-listrik itu tak dimiliki mamalia lain.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Mamalia paling aneh tetap yang paling canggih.",
+   "dateLabel": "Australia timur",
+   "brief": "Dari telur hingga listrik paruh, platipus membangkang kategori sains. Sungai keruh Australia adalah laboratorium indra alaminya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Platipus",
+   "caption": "Mamalia bertelur Australia yang berburu buta dengan sensor listrik di paruhnya.",
+   "role": "ELEKTROSENSOR",
+   "wikiTitle": "Platypus",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Platypus",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+   "pageTitle": "File:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg",
+   "credit": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/platipus.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg?width=1400",
+   "existingFile": "photos/platipus.jpg",
+   "sizeBytes": 362367
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Paruh bebek platipus",
+   "caption": "Organ paruh unik berisi puluhan ribu sensor listrik dan mekanis untuk berburu mangsa.",
+   "role": "ORGAN GANDA",
+   "wikiTitle": "Platypus",
+   "sourceUrl": "https://australian.museum/learn/animals/mammals/platypus/?utm_source=earthconsciouslife.org&utm_medium=referral&utm_campaign=phytoestrogens-uncomfortable-growth-platypus",
+   "imageUrl": "https://media.australian.museum/media/dd/images/Paul_some_rights_reserved_CC_BY-NC-SA.e889d05.width-1600.643d047.jpg",
+   "pageTitle": "Platypus - The Australian Museum",
+   "credit": "australian.museum",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/paruh-bebek-platipus.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg?width=1400",
+   "existingFile": "photos/paruh-bebek-platipus.jpg",
+   "sizeBytes": 362367,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/paruh-bebek-platipus.jpg",
+   "searchQuery": "Platypus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Sungai Australia timur",
+   "caption": "Habitat air tawar tempat platipus berburu udang dengan paruhnya yang sensitif listrik.",
+   "role": null,
+   "wikiTitle": "Eastern Australia rivers",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_Australia_rivers",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/sungai-australia-timur",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Sensor elektro paruh platipus",
+   "caption": "Rekaman saraf yang membuktikan respons paruh platipus terhadap medan listrik mangsa.",
+   "role": null,
+   "wikiTitle": "Platypus electroreception",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monotremes_oviparous,_ovum_meroblastic",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Platypus_electrolocation.svg/1280px-Platypus_electrolocation.svg.png",
+   "pageTitle": "Platypus - Wikipedia",
+   "credit": "en.wikipedia.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/sensor-elektro-paruh-platipus",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/sensor-elektro-paruh-platipus.png",
+   "searchQuery": "Platypus electroreception platypus"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

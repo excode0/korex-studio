@@ -1,0 +1,232 @@
+{
+ "slug": "pisang-radioaktif",
+ "channel": "korex",
+ "title": "Pisang Radioaktif — Kalium-40 di Buahmu",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Pisang terdeteksi sedikit radioaktif oleh pemindai keamanan. Itu bukan kontaminasi — pisang mengandung kalium alami, dan sebagian kecil kalium itu adalah isotop radioaktif kalium-40. Paparannya sangat kecil, tapi cukup nyata untuk menjadi s",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PISANG TERDETEKSI — Alarm radiasi dari buah.",
+   "dateLabel": "Pemindai pelabuhan",
+   "brief": "Muatan pisang dalam jumlah sangat besar pernah memicu sensor radiasi di pelabuhan dan perbatasan. Petugas mendapati sumbernya bukan bahan berbahaya, melainkan kalium dalam buah itu sendiri. Pisang memang terdeteksi — tapi deteksinya membukt",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SEMUA MAKHLUK BERKALIUM — Radioaktivitas memang alami.",
+   "dateLabel": "Di mana-mana",
+   "brief": "Semua makhluk hidup mengandung kalium, dan sebagian kecilnya selalu kalium-40. Tubuhmu sendiri memancarkan radiasi kalium setiap detik. Pisang hanya menonjol karena kandungan kaliumnya yang relatif tinggi untuk buah.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SEKECIL APA DOSISNYA — Sangat jauh di bawah latar.",
+   "dateLabel": "±0,1 mikrosievert",
+   "brief": "Satu pisang memberi dosis orde sekitar sepersepuluh mikrosievert. Paparan latar alami yang diterima manusia dalam setahun berukuran milisievert — puluhan ribu kali lipat. Kamu butuh ribuan pisang sekaligus untuk sekadar menyentuh fluktuasi ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SATUAN LUCU FISIKAWAN — Komunikasi, bukan regulasi.",
+   "dateLabel": "Banana equivalent dose",
+   "brief": "Untuk menjelaskan dosis kecil, fisikawan memakai pisang sebagai pembanding yang akrab. Satu BED (banana equivalent dose) = dosis dari satu pisang. Satuan informal ini membantu publik merasakan skala radiasi tanpa rumus.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Radioaktif, tapi tidak berbahaya.",
+   "dateLabel": "Di Meja Makan",
+   "brief": "Kalium-40 membuat pisang terdeteksi pemindai, tetapi dosisnya sepermille latar alami. Pisang adalah pengingat: radiasi ada di meja makan, dan dosislah yang menentukan bahaya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Satuan tetap dipakai edukator.",
+   "dateLabel": "Fisika Kesehatan",
+   "brief": "Banana equivalent dose masih dipakai dalam pendidikan dan komunikasi sains. Buah kuning itu mengajarkan dosimetri dengan cara paling sederhana.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kalium-40",
+   "caption": "Isotop radioaktif alami dalam kalium yang ditemukan pada pisang dan banyak makanan.",
+   "role": "0,012% DARI KALIUM",
+   "wikiTitle": "Banana equivalent dose",
+   "sourceUrl": "https://etn.redmud.org/banana-equivalent-dose/",
+   "imageUrl": "https://etn.redmud.org/wp-content/uploads/2018/01/banana_chart.png",
+   "pageTitle": "Banana Equivalent Dose European Training Network for Zero-Waste Valorisation of Bauxite Residue (Red Mud)",
+   "credit": "etn.redmud.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kalium-40.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=1400",
+   "existingFile": "photos/kalium-40.jpg",
+   "sizeBytes": 162147,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kalium-40.png",
+   "searchQuery": "Banana equivalent dose banana"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Banana equivalent dose",
+   "caption": "Satuan komunikasi informal untuk menggambarkan dosis radiasi kecil.",
+   "role": "ILUSTRASI, BUKAN RESMI",
+   "wikiTitle": "Banana equivalent dose",
+   "sourceUrl": "https://www.nextbigfuture.com/2011/03/banana-dose-equivalents-of-radiation.html",
+   "imageUrl": "https://lh6.googleusercontent.com/-SekTX4iXd44/TX5VQgZh9CI/AAAAAAAAKtI/N0zqzkC_rDg/s1600/radioactive_bananas.jpg",
+   "pageTitle": "Banana dose equivalents of radiation - NextBigFuture.com",
+   "credit": "www.nextbigfuture.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/banana-equivalent-dose.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=1400",
+   "existingFile": "photos/banana-equivalent-dose.jpg",
+   "sizeBytes": 162147,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/banana-equivalent-dose.jpg",
+   "searchQuery": "Banana equivalent dose banana"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pemindai keamanan pelabuhan",
+   "caption": "Tempat pisang dalam jumlah besar pernah memicu deteksi radiasi awal sistem pemindai.",
+   "role": null,
+   "wikiTitle": "Banana equivalent dose",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Banana_equivalent_dose",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+   "pageTitle": "File:Banana-Single.jpg",
+   "credit": "Evan-Amos",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/pemindai-keamanan-pelabuhan.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=1400",
+   "existingFile": "photos/pemindai-keamanan-pelabuhan.jpg",
+   "sizeBytes": 162147
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Deteksi pemindai",
+   "caption": "Sistem deteksi radiasi yang cukup sensitif untuk bereaksi pada muatan pisang besar.",
+   "role": null,
+   "wikiTitle": "Banana equivalent dose",
+   "sourceUrl": "https://www.pinterest.co.uk/pin/whats-a-banana-equivalent-dose-a-unit-that-compares-radiation-exposure-to-the-amount-you-get-naturally-from-eating-a-banana-illustration-by-the-talented-le--1548181108442799/",
+   "imageUrl": "https://i.pinimg.com/736x/95/52/d4/9552d461a692f37fdb633288a0939fba.jpg",
+   "pageTitle": "ð What's a banana equivalent dose? A unit that compares radiation exposure to the amount you get naturally from eating a . Radi",
+   "credit": "www.pinterest.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/deteksi-pemindai.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=1400",
+   "existingFile": "photos/deteksi-pemindai.jpg",
+   "sizeBytes": 162147,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/deteksi-pemindai.jpg",
+   "searchQuery": "Banana equivalent dose banana"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

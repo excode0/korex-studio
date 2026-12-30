@@ -1,0 +1,79 @@
+{
+ "slug": "sidik-lidah-unik",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lidahmu juga punya sidik jari — pola unik di permukaannya. Peneliti sejak 1990-an menyebutnya tongue print, sidik lidah,...\"",
+   "expectedFile": "footage/sidik-lidah-unik/prolog.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · LIDAH PUNYA POLA — Tekstur yang berbeda-beda.",
+   "description": "Footage bab: Tekstur yang berbeda-beda. (Permukaan lidah). Narasi: Permukaan lidah ditutupi papila-papila kecil dengan susunan yang berbeda pada setiap orang. Bentuk dan teksturnya lebih khas daripada yang terlihat sekilas. Itu...",
+   "expectedFile": "footage/sidik-lidah-unik/bab-1.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIPINDAI 3D — Dari foto ke model volume.",
+   "description": "Footage bab: Dari foto ke model volume. (Penelitian 1990-an ke atas). Narasi: Para peneliti mulai memotret dan memindai lidah secara tiga dimensi sejak akhir 1990-an. Pola dari pemindaian dapat dibandingkan antarwaktu pada orang yang sama...",
+   "expectedFile": "footage/sidik-lidah-unik/bab-2.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TERLINDUNGI ALAMI — Sulit diubah atau dipalsu.",
+   "description": "Footage bab: Sulit diubah atau dipalsu. (Di dalam mulut). Narasi: Lidah berada di dalam mulut yang tertutup, terlindungi dari goresan dan paparan luar. Pola permukaannya tidak mudah diubah tanpa intervensi besar. Keamanan alam...",
+   "expectedFile": "footage/sidik-lidah-unik/bab-3.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BELUM JADI STANDAR — Harapan di depan sidik jari.",
+   "description": "Footage bab: Harapan di depan sidik jari. (Masih penelitian). Narasi: Sidik lidah belum menjadi alat identifikasi standar kepolisian di mana pun. Data besar dan standardisasi perekaman masih menjadi pekerjaan rumah. Sidik jari tet...",
+   "expectedFile": "footage/sidik-lidah-unik/bab-4.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Ujung lidahmu punya tanda tangan.",
+   "description": "Footage penutup jawaban: Pola lidah unik seperti sidik jari dan relatif terlindungi di mulut. Tongue print masih janji riset — sidik jari masih juaranya....",
+   "expectedFile": "footage/sidik-lidah-unik/vonis.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terus diteliti sebagai biometrik.",
+   "description": "Footage sesudahnya: Pemindaian lidah tiga dimensi terus disempurnakan dalam literatur biometrik. Bagian tubuh yang paling terlihat saat menjilat itu ternyata me...",
+   "expectedFile": "footage/sidik-lidah-unik/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/sidik-lidah-unik/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

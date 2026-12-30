@@ -1,0 +1,59 @@
+DOWNLOAD LIST — lubang-hitam-penyedot (channel korex)
+Judul: Lubang Hitam Bukan Penyedot Kosmik
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Black hole, Lubang Hitam Bukan Penyedot Kosmik
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Film membuat lubang hitam seperti penyedot debu kosmik yang menelan galaksi. Kenyataannya jauh lebih membosankan dan lebih aman: pada jarak 
+     Isi narasi:  Lubang Hitam Bukan Penyedot Kosmik
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Kenyataannya lebih tenang.
+     Isi narasi:  Film sering menggambarkan lubang hitam mengisap segalanya dari jauh. Di alam nyata, tarikannya tunduk pada hukum yang sama seperti bintang lain. Tidak ada mode 
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Bumi tak sadar bedanya.
+     Isi narasi:  Jika Matahari diganti lubang hitam bermassa Matahari, Bumi tetap mengorbit normal. Gravitasi pada jarak orbit Bumi akan identik. Yang hilang adalah cahaya dan p
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Batas tak kembali.
+     Isi narasi:  Bahaya lubang hitam terkonsentrasi pada jarak sangat dekat dengan pusatnya. Di dalam horizon peristiwa, tidak ada lintasan keluar bahkan bagi cahaya. Di luar ra
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Semua patuh hukum yang sama.
+     Isi narasi:  Bintang di galaksi mengorbit lubang hitam pusat seperti planet mengorbit Matahari. Mereka tidak tersedot masuk massal; orbitnya stabil selama miliaran tahun. Lu
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Gravitasi tidak pilih bulu.
+     Isi narasi:  Lubang hitam menarik persis seperti massa apa pun pada jarak yang sama. Penyedot kosmik adalah fiksi — hukum kuadrat terbalik adalah kenyataannya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipoto pertama kali 2019.
+     Isi narasi:  Foto bayangan lubang hitam M87 pada 2019 memperlihatkan horizon peristiwa nyata, bukan lubang sedot film. Objek paling ekstrem itu justru patuh hukum yang palin
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

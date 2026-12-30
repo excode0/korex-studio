@@ -1,0 +1,79 @@
+{
+ "slug": "tarian-lebah-waggle",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lebah menari memberi tahu alamat. Tarian waggle lebah pekerja adalah peta bunga lengkap dalam gerakan angka delapan....\"",
+   "expectedFile": "footage/tarian-lebah-waggle/prolog.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PULANG MEMBAWA KABAR — Sarang menunggu berita.",
+   "description": "Footage bab: Sarang menunggu berita. (Dari ladang bunga). Narasi: Lebah pekerja yang menemukan ladang bunga kaya nektar pulang ke sarangnya dengan muatan penuh. Di lantai sarang ia segera menari untuk memberi tahu teman-temann...",
+   "expectedFile": "footage/tarian-lebah-waggle/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · ANGKA DELAPAN BERGOYANG — Segmen lurus berbicara.",
+   "description": "Footage bab: Segmen lurus berbicara. (Pola waggle). Narasi: Tarian itu membentuk pola angka delapan dengan segmen lurus bergoyang di bagian tengahnya. Sudut segmen lurus terhadap garis tegak menunjukkan arah bunga relati...",
+   "expectedFile": "footage/tarian-lebah-waggle/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DIBACA TANPA KATA — Terbang langsung ke bunga.",
+   "description": "Footage bab: Terbang langsung ke bunga. (Penjelajah lain). Narasi: Lebah penjelajah lain menyentuh penari dan membaca pola goyangannya dengan antena mereka. Seketika sesudahnya mereka terbang keluar mengikuti sudut dan jarak ya...",
+   "expectedFile": "footage/tarian-lebah-waggle/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NOBEL UNTUK SEBUAH TARIAN — Bahasa simbolik hewan.",
+   "description": "Footage bab: Bahasa simbolik hewan. (Karl von Frisch 1973). Narasi: Karl von Frisch memecahkan kode tarian waggle melalui puluhan tahun percobaan yang cermat. Karyanya membuka pemahaman bahasa simbolik hewan dan meraih Nobel Fis...",
+   "expectedFile": "footage/tarian-lebah-waggle/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Angka delapan yang berbicara alamat.",
+   "description": "Footage penutup jawaban: Sudut dan durasi waggle memberi arah dan jarak bunga sekaligus. Von Frisch memecahkan kodenya dan meraih Nobel 1973....",
+   "expectedFile": "footage/tarian-lebah-waggle/vonis.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sarang adalah perpustakaan peta gerak.",
+   "description": "Footage sesudahnya: Setiap tarian pulang adalah laporan ladang untuk ratusan penjelajah. Bahasa tanpa kata itu bekerja di gelap lantai sarang....",
+   "expectedFile": "footage/tarian-lebah-waggle/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tarian-lebah-waggle/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

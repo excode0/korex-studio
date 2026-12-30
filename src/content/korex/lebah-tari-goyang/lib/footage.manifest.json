@@ -1,0 +1,79 @@
+{
+ "slug": "lebah-tari-goyang",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Lebah tidak punya peta, tapi ia bisa menggambarkannya dengan tarian. Gerakan angka delapan di sarang memberi tahu arah t...\"",
+   "expectedFile": "footage/lebah-tari-goyang/prolog.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ANGKA DELAPAN — Peta tanpa kertas.",
+   "description": "Footage bab: Peta tanpa kertas. (Di sarang gelap). Narasi: Lebah yang kembali dengan makanan menari di permukaan sarang yang vertikal. Tariannya berbentuk angka delapan yang berpusat pada garis lurus bergoyang. Di dalam...",
+   "expectedFile": "footage/lebah-tari-goyang/bab-1.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SUDUT = ARAH — Kode arah matahari.",
+   "description": "Footage bab: Kode arah matahari. (Relatif terhadap Matahari). Narasi: Sudut garis goyang dibaca terhadap vertikal sarang mewakili sudut bunga terhadap Matahari. Goyangan singkat ke kiri berarti belok kiri dari arah Matahari. Pengi...",
+   "expectedFile": "footage/lebah-tari-goyang/bab-2.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · LAMA = JARAK — Semakin lama semakin jauh.",
+   "description": "Footage bab: Semakin lama semakin jauh. (Durasi goyang). Narasi: Berapa lama fase goyang berlangsung berkorelasi dengan seberapa jauh bunga berada. Tarian panjang berarti perjalanan kilometeran; tarian singkat berarti dekat. ...",
+   "expectedFile": "footage/lebah-tari-goyang/bab-3.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · NOBEL UNTUK MEMBACA TARI — Bahasa yang terlihat.",
+   "description": "Footage bab: Bahasa yang terlihat. (Karl von Frisch 1973). Narasi: Karl von Frisch menghabiskan puluhan tahun memecahkan kode tarian ini. Ia menerima Nobel Fisiologi atau Kedokteran pada 1973 atas karyanya tentang komunikasi le...",
+   "expectedFile": "footage/lebah-tari-goyang/bab-4.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Peta yang ditarikan.",
+   "description": "Footage penutup jawaban: Sudut tarian adalah arah, durasinya adalah jarak. Lebah menavigasi sarangnya dengan koreografi — dan manusia butuh Nobel untuk membacanya....",
+   "expectedFile": "footage/lebah-tari-goyang/vonis.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dialek sedikit berbeda.",
+   "description": "Footage sesudahnya: Subspesies lebah punya dialek tarian sedikit berbeda soal jarak. Bahasa lebah ternyata punya logat regional....",
+   "expectedFile": "footage/lebah-tari-goyang/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/lebah-tari-goyang/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

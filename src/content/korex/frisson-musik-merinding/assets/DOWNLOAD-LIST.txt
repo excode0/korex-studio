@@ -1,0 +1,63 @@
+DOWNLOAD LIST — frisson-musik-merinding (channel korex)
+Judul: Frisson — Merinding karena Musik
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Musical frisson, Frisson
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Saat lagu favorit sampai di bagian yang tepat, bulu kudukmu berdiri. Sensasi singkat itu namanya frisson — dan pencitraan otak menunjukkan i
+     Isi narasi:  Frisson — Merinding karena Musik
+     Sumber ditemukan sebelumnya (authentic): archive.org:final-destination-cineplus-frisson — Final Destination - Ciné+ Frisson Intro
+       -> https://archive.org/download/final-destination-cineplus-frisson/IMG_5086.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tubuh ikut mendengar.
+     Isi narasi:  Di tengah lagu favorit ada momen yang membuat bulu kuduk berdiri. Anda mungkin tidak bisa menjelaskan mengapa bagian itu bekerja. Sensasi singkat itu bernama fr
+     Sumber ditemukan sebelumnya (authentic): archive.org:final-destination-3-cineplus-frisson — Final Destination 3 - Ciné+ Frisson Intro
+       -> https://archive.org/download/final-destination-3-cineplus-frisson/FullSizeRender.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Antisipasi sudah berhadiah.
+     Isi narasi:  Studi Salimpoor 2011 menemukan dopamin naik di nucleus accumbens menjelang puncak lagu. Saat puncak itu tiba, sirkuit striatum lain ikut menyala. Otak memberi h
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Perbedaan antarmanusia.
+     Isi narasi:  Survei menunjukkan sekitar separuh sampai tujuh dari sepuluh orang pernah merasakan frisson. Sisanya menikmati musik tanpa merinding yang nyata. Perbedaannya di
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tegang sebelum lepas.
+     Isi narasi:  Frisson paling kuat sering datang saat lagu menunda resolusi yang dijanjikan. Otak memprediksi puncak dan tubuh merayakan prediksinya sendiri. Musik yang pandai
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Merinding adalah hadiah antisipasi.
+     Isi narasi:  Dopamin menyala menjelang puncak lagu dan meledak saat ia tiba. Frisson adalah bukti otak ikut bermain musik bersama musisinya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipakai dalam terapi dan riset.
+     Isi narasi:  Frisson diteliti untuk memahami anhedonia dan respons emosi pada musik. Merinding beberapa detik itu kini punya peta kimianya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

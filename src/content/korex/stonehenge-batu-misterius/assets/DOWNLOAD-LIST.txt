@@ -1,0 +1,59 @@
+DOWNLOAD LIST — stonehenge-batu-misterius (channel korex)
+Judul: Stonehenge — Lingkaran Batu yang Belum Selesai Dibaca
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Stonehenge, Stonehenge
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Sebagian batu Stonehenge berasal dari perbukitan Wales, sekitar 240 kilometer jauhnya — diangkut orang-orang Neolitikum dan Zaman Perunggu r
+     Isi narasi:  Stonehenge — Lingkaran Batu yang Belum Selesai Dibaca
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Perjalanan batu yang mustahil mudah.
+     Isi narasi:  Batu biru Stonehenge berasal dari Pegunungan Preseli di Wales barat. Jaraknya ke Wiltshire sekitar 240 kilometer. Mengangkutnya tanpa roda besi dan mesin adalah
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Lima generasi proyek.
+     Isi narasi:  Stonehenge dibangun bertahap selama sekitar seribu tahun. Parit dan lingkaran kayu pertama, kemudian lingkaran batu besar-besar. Situs ini adalah catedral ala N
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Kubur, langit, sembuh.
+     Isi narasi:  Penggalian menemukan kuburan kremasi orang-orang penting di awal situs. Keselarasan solstis musim panas menguatkan tafsir astronomi. Batu birunya juga dikaitkan
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Tidak ada jawaban final.
+     Isi narasi:  Teknologi pemindaian dan analisis DNA terbaru terus menambah data. Namun fungsi utamanya tetap diperdebatkan di jurnal arkeologi. Stonehenge adalah contoh terba
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Batu jauh, fungsi jauh lebih jauh.
+     Isi narasi:  Bluestone datang 240 km dari Wales untuk alasan yang belum disepakati. Stonehenge tetap membaca kita — bukan sebaliknya.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Ikon Inggris yang dijaga UNESCO.
+     Isi narasi:  Stonehenge kini Situs Warisan Dunia dan dilindungi ketat. Lingkaran batunya tetap mengumpulkan solstis setiap tahun.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

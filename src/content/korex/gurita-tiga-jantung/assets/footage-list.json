@@ -1,0 +1,248 @@
+{
+ "slug": "gurita-tiga-jantung",
+ "channel": "korex",
+ "title": "Gurita — Tiga Jantung dan Darah Biru",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Gurita punya tiga jantung, dua di dekat insang dan satu untuk tubuh. Darahnya biru karena pembawa oksigennya berbasis tembaga. Dan kalau satu lengan dipotong, ia bahkan bisa menumbuhkannya lagi. Hewan ini terasa seperti alien yang kebetulan",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Octopus",
+    "title": "archive.org:TikTok-7353023373250710817 — I’ve switched my Electricity Provider to Octopus Energy #electricity ...",
+    "sourceUrl": "https://archive.org/download/TikTok-7353023373250710817/7353023373250710817.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIGA JANTUNG — Dua untuk insang, satu untuk tubuh.",
+   "dateLabel": "Sistem distribusi",
+   "brief": "Gurita punya tiga jantung yang bekerja bersamaan. Dua jantung branchial memompa darah melewati insang untuk mengambil oksigen. Satu jantung sistemik lalu menyebarkannya ke seluruh tubuh.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Gurita",
+    "title": "archive.org:ochisorii-nasul-si-gurita-from-nadia-comaneci-raluca-moianu-1 — Ochișorii, nasul și gurița from Nadia Comaneci & Raluca Moianu (1)",
+    "sourceUrl": "https://archive.org/download/ochisorii-nasul-si-gurita-from-nadia-comaneci-raluca-moianu-1/Ochi%C8%99orii%2C%20nasul%20%C8%99i%20guri%C8%9Ba%20from%20Nadia%20Comaneci%20%26%20Raluca%20Moianu%20%281%29.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DARAH BIRU — Biru di laut dingin.",
+   "dateLabel": "Tembaga, bukan besi",
+   "brief": "Darah manusia merah karena hemoglobin berbasis besi. Gurita memakai hemosianin berbasis tembaga yang berwarna biru saat terikat oksigen. Protein ini bekerja efisien di air dingin dan miskin oksigen tempat banyak gurita hidup.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · OTAK DI LENGAN — Dua pertiga di lengan.",
+   "dateLabel": "±500 juta neuron",
+   "brief": "Perkiraan kajian menyebut gurita punya sekitar setengah miliar neuron. Sekitar dua pertiga dari itu berada di delapan lengannya, bukan di kepala. Karena itu satu lengan bisa mencium, merasakan, dan bereaksi bahkan sebelum sinyal sampai ke o",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BISA TUMBUH LAGI — Hilang bukan akhir.",
+   "dateLabel": "Regenerasi lengan",
+   "brief": "Jika lengan gurita hilang karena predator atau cedera, ia dapat menumbuhkannya kembali. Prosesnya memakan waktu berminggu-minggu sampai berbulan-bulan. Regenerasi lengkap dengan jaringan saraf dan penghisapnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Alien yang ternyata tetangga laut kita.",
+   "dateLabel": "Laut Dangkal–Dalam",
+   "brief": "Tiga jantung, darah biru, otak di lengan, dan kemampuan tumbuh kembali. Gurita adalah cetak biru alternatif kehidupan cerdas di laut.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terus dipelajari sains saraf.",
+   "dateLabel": "Riset Saraf",
+   "brief": "Gurita menjadi model untuk mempelajari kecerdasan tanpa tulang belakang dan robotik lunak. Setiap lengan adalah laboratorium kecil yang bergerak sendiri.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Tiga jantung gurita",
+   "caption": "Dua jantung ke insang dan satu jantung sistemik untuk seluruh tubuh.",
+   "role": "3 JANTUNG · DARAH BIRU",
+   "wikiTitle": "Octopus",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Octopus",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+   "pageTitle": "File:Octopus2.jpg",
+   "credit": "albert kok",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/tiga-jantung-gurita.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Octopus2.jpg?width=1400",
+   "existingFile": "photos/tiga-jantung-gurita.jpg",
+   "sizeBytes": 530691
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Delapan lengan saraf",
+   "caption": "Lengan gurita mengandung sebagian besar neuronnya dan bergerak semi-otonom.",
+   "role": "±500 JT NEURON (PERKIRAAN)",
+   "wikiTitle": "Octopus",
+   "sourceUrl": "https://www.americanoceans.org/facts/types-of-octopus/",
+   "imageUrl": "https://www.americanoceans.org/wp-content/uploads/2023/02/common-octopus.jpg",
+   "pageTitle": "What Are the Different Types of Octopus",
+   "credit": "www.americanoceans.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/delapan-lengan-saraf.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Octopus2.jpg?width=1400",
+   "existingFile": "photos/delapan-lengan-saraf.jpg",
+   "sizeBytes": 530691,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/delapan-lengan-saraf.jpg",
+   "searchQuery": "Octopus"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Terumbu dan dasar laut",
+   "caption": "Habitat gurita dari perairan dangkal tropis sampai laut dalam.",
+   "role": null,
+   "wikiTitle": "Octopus",
+   "sourceUrl": "https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus?source=A-to-Z/%253Fprototype_section=animal_finder",
+   "imageUrl": "https://i.natgeofe.com/n/7c170327-796c-413c-a1c1-ad459883888b/common-octopus_thumb_16x9.JPG?w=1200",
+   "pageTitle": "Common Octopus National Geographic",
+   "credit": "www.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/terumbu-dan-dasar-laut.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Octopus2.jpg?width=1400",
+   "existingFile": "photos/terumbu-dan-dasar-laut.jpg",
+   "sizeBytes": 530691,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/terumbu-dan-dasar-laut.jpg",
+   "searchQuery": "Octopus"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Hemosianin tembaga",
+   "caption": "Protein pembawa oksigen berbasis tembaga yang membuat darah gurita biru.",
+   "role": null,
+   "wikiTitle": "Octopus",
+   "sourceUrl": "https://chirpypages.com/biggest-octopuses/",
+   "imageUrl": "https://chirpypages.com/wp-content/uploads/2024/08/common-octopus-Octopus-vulgaris-jpg.webp",
+   "pageTitle": "Top 10 Biggest Octopuses: What Is The Worldâs Largest Octopus?",
+   "credit": "chirpypages.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hemosianin-tembaga.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Octopus2.jpg?width=1400",
+   "existingFile": "photos/hemosianin-tembaga.jpg",
+   "sizeBytes": 530691,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hemosianin-tembaga.webp",
+   "searchQuery": "Octopus"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

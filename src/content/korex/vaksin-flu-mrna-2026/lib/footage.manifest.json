@@ -1,0 +1,79 @@
+{
+ "slug": "vaksin-flu-mrna-2026",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Pertama kalinya vaksin flu mRNA disetujui. FDA menyetujui mFLUSIVA Moderna pada 5 Agustus 2026 untuk dewasa 50 tahun ke ...\"",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/prolog.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PERTAMA UNTUK FLU — Platform mRNA meluas.",
+   "description": "Footage bab: Platform mRNA meluas. (5 Agustus 2026). Narasi: Pada 5 Agustus 2026 FDA menyetujui vaksin influenza berbasis mRNA pertama untuk dewasa 50 tahun ke atas. Produknya adalah mFLUSIVA (mRNA-1010) dari Moderna. Tek...",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/bab-1.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · DIUJI PADA ±50 RIBU ORANG — Angka di balik persetujuan.",
+   "description": "Footage bab: Angka di balik persetujuan. (Uji double-blind). Narasi: Uji coba double-blindnya melibatkan hampir 50 ribu peserta berusia 50 tahun ke atas. Hasilnya diterbitkan dalam jurnal medis terkemuka sebelum persetujuan. Skal...",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/bab-2.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 26,6% LEBIH EFEKTIF — Klaim relatif uji.",
+   "description": "Footage bab: Klaim relatif uji. (Versus vaksin biasa). Narasi: Vaksin tersebut dilaporkan 26,6% lebih efektif daripada vaksin flu konvensional dalam uji itu. Ukuran itu bersifat relatif terhadap pembandingnya pada musim uji...",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/bab-3.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MUSIMAN YANG BARU — Flu memaksa platform baru.",
+   "description": "Footage bab: Flu memaksa platform baru. (Platform vs tahunan). Narasi: Virus influenza berubah tiap musim sehingga vaksinnya harus diperbarui tahunan. Platform mRNA menjanjikan pembaruan urutan yang lebih cepat di masa depan. Perse...",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/bab-4.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Flu punya vaksin mRNA pertama.",
+   "description": "Footage penutup jawaban: FDA menyetujui mFLUSIVA pada 5 Agustus 2026 untuk usia 50 tahun ke atas. Uji ±50 ribu orang melaporkan keunggulan relatif 26,6%....",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/vonis.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Platform diuji tiap musim.",
+   "description": "Footage sesudahnya: Vaksin flu mRNA akan dievaluasi efektivitas musimannya seperti vaksin konvensional. Kecepatan pembaruan urutan menjadi taruhan platform ini ...",
+   "expectedFile": "footage/vaksin-flu-mrna-2026/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/vaksin-flu-mrna-2026/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

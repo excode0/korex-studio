@@ -1,0 +1,79 @@
+{
+ "slug": "madu-tak-basi",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Madu Mesir kuno berusia ribuan tahun masih bisa dimakan. Madu sangat rendah air, cukup asam, dan lebah menambahkan senya...\"",
+   "expectedFile": "footage/madu-tak-basi/prolog.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · POT DARI MAKAM MESIR — Masih bisa dituang.",
+   "description": "Footage bab: Masih bisa dituang. (Ribuan tahun lalu). Narasi: Arkeolog menemukan pot madu di makam Mesir kuno berumur ribuan tahun. Isinya dilaporkan masih cair dan manis menurut literatur populer. Tidak ada makanan lain d...",
+   "expectedFile": "footage/madu-tak-basi/bab-1.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERLALU KERING UNTUK HIDUP — Mikroba kehausan.",
+   "description": "Footage bab: Mikroba kehausan. (Aktivitas air ±0,6). Narasi: Madu hanya mengandung sekitar 17% air. Hampir semua bakteri dan jamur butuh air lebih banyak untuk tumbuh. Madu praktis mengeringkan mikroba yang mencoba hidup ...",
+   "expectedFile": "footage/madu-tak-basi/bab-2.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · ASAM DAN PEROKSIDA — Dua lapis pertahanan.",
+   "description": "Footage bab: Dua lapis pertahanan. (pH 3,2–4,5). Narasi: Madu bersifat asam dengan pH sekitar tiga sampai empat setengah. Enzim lebah juga menghasilkan hidrogen peroksida dalam jumlah kecil. Asam plus peroksida adalah...",
+   "expectedFile": "footage/madu-tak-basi/bab-3.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN ABADI MUTLAK — Awet bukan berarti sempurna.",
+   "description": "Footage bab: Awet bukan berarti sempurna. (Kualitas berubah). Narasi: Selama ribuan tahun madu tetap aman secara kimiawi untuk banyak kasus. Namun rasa, aroma, dan warna dapat berubah seiring waktu. Jangan meniru penggalian makam:...",
+   "expectedFile": "footage/madu-tak-basi/bab-4.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Resep awet dari lebah dan kimia.",
+   "description": "Footage penutup jawaban: Air sangat rendah, asam, dan peroksida membuat madu hampir tak bisa dibusukkan. Ribuan tahun dalam makam adalah bukti terlama atas resep itu...",
+   "expectedFile": "footage/madu-tak-basi/vonis.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Madu tetap dipelajari.",
+   "description": "Footage sesudahnya: Sifat antimikroba madu diteliti untuk aplikasi medis dan pengawetan. Lebah telah mempraktikkan kimia pangan jauh sebelum manusia menamakanny...",
+   "expectedFile": "footage/madu-tak-basi/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/madu-tak-basi/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

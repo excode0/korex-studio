@@ -1,0 +1,79 @@
+{
+ "slug": "danau-baikal",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu danau di Siberia menyimpan sekitar seperlima air tawar permukaan dunia. Tempatnya sangat dalam, sampai lebih dari s...\"",
+   "expectedFile": "footage/danau-baikal/prolog.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · TERDALAM DI DUNIA — 1.642 meter ke bawah.",
+   "description": "Footage bab: 1.642 meter ke bawah. (Siberia, Rusia). Narasi: Ini Danau Baikal, di Siberia, Rusia. Kedalaman maksimumnya sekitar 1.642 meter. Kalau dibandingkan, itu seperti lima Menara Eiffel ditumpuk jadi satu. Belum ada...",
+   "expectedFile": "footage/danau-baikal/bab-1.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · RETAKAN RAKSASA — Lahir dari kerak bumi yang terbelah.",
+   "description": "Footage bab: Lahir dari kerak bumi yang terbelah. (Puluhan Juta Tahun). Narasi: Baikal bukan hasil letusan gunung, bukan juga ukiran gletser. Ia terbentuk dari retakan raksasa di kerak bumi. Retakan ini sudah berlangsung puluhan juta tahun....",
+   "expectedFile": "footage/danau-baikal/bab-2.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · PENGHUNI ASLI — Dua pertiga hanya ada di sini.",
+   "description": "Footage bab: Dua pertiga hanya ada di sini. (±1.700 Spesies). Narasi: Di dalam Baikal hidup sekitar 1.700 spesies tumbuhan dan hewan. Sekitar dua pertiganya endemik, artinya tidak ditemukan di tempat lain di dunia. Yang paling ter...",
+   "expectedFile": "footage/danau-baikal/bab-3.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MUSIM BEKU — Es satu meter yang bergerak.",
+   "description": "Footage bab: Es satu meter yang bergerak. (Musim Dingin). Narasi: Saat musim dingin, permukaan Baikal membeku total selama berbulan-bulan. Ketebalan esnya mendekati satu meter. Meski terlihat diam, es itu retak dan berdenyut, ...",
+   "expectedFile": "footage/danau-baikal/bab-4.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bukan sekadar danau dalam.",
+   "description": "Footage penutup jawaban: Baikal adalah retakan aktif tertua yang terendam air. Di dalamnya tersimpan sekitar seperlima air tawar permukaan planet ini....",
+   "expectedFile": "footage/danau-baikal/vonis.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Tetap hidup di bawah es.",
+   "description": "Footage sesudahnya: Setiap musim dingin permukaannya membeku, lalu pecah lagi saat musim semi. Danau berusia puluhan juta tahun itu terus hidup di bawah lapisan...",
+   "expectedFile": "footage/danau-baikal/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/danau-baikal/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

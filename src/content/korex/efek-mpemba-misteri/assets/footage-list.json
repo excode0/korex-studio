@@ -1,0 +1,247 @@
+{
+ "slug": "efek-mpemba-misteri",
+ "channel": "korex",
+ "title": "Efek Mpemba — Air Panas yang Membeku Lebih Cepat?",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Es krim panas siswa Tanzania ini membeku lebih cepat dari yang dingin. Pengamatan Erasto Mpemba itu diterbitkan pada 1969 dan sampai sekarang para fisikawan masih berdebat: efek ini nyata dalam kondisi tertentu, atau sekadar kesalahan pengu",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Tanzania",
+    "title": "File:Wiki4Inclusion Tanzania Patandi Maalum Sec. School club member 02 (deaf).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wiki4Inclusion_Tanzania_Patandi_Maalum_Sec._School_club_member_02_%28deaf%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · ES KRIM SEKOLAH — Pengamatan dari dapur sekolah.",
+   "dateLabel": "Tanzania, 1960-an",
+   "brief": "Erasto Mpemba, siswa sekolah di Tanzania, membuat es krim dari campuran susu panas. Ia memperhatikan campurannya membeku lebih cepat daripada campuran dingin teman-temannya. Guru fisika Denis Osborne mendengar cerita itu dan memutuskan meng",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Tanzania",
+    "title": "File:Wiki4Inclusion Tanzania Patandi Maalum Sec. School club member (deaf).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wiki4Inclusion_Tanzania_Patandi_Maalum_Sec._School_club_member_%28deaf%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TERBIT 1969 — Dari anekdot ke jurnal.",
+   "dateLabel": "Mpemba & Osborne",
+   "brief": "Pada 1969 kedua nama itu menerbitkan artikel di Physics Education. Mereka melaporkan kondisi di mana air panas memang membeku lebih dulu. Sejak itulah fenomena ini punya nama dan perdebatan panjangnya sendiri.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Tanzania",
+    "title": "File:Tanzanian Sign Language - Maeneo ya Tanzania 01 (Areas of Tanzania).webm",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tanzanian_Sign_Language_-_Maeneo_ya_Tanzania_01_%28Areas_of_Tanzania%29.webm",
+    "mime": "video/webm",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · KANDIDAT PENJELASAN — Evaporasi, konveksi, kontak.",
+   "dateLabel": "Banyak, belum final",
+   "brief": "Para peneliti mengusulkan banyak mekanisme: penguapan mengurangi massa air panas. Konveksi mengaduk air panas sehingga dingin lebih merata. Kontak termal dengan dasar freezer juga dapat mempercepat sebagian percobaan.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MASIH DIPERDEBATKAN — Sangat bergantung kondisi.",
+   "dateLabel": "Eksperimen modern",
+   "brief": "Eksperimen 2010-an–2020-an menunjukkan efek ini muncul hanya pada jendela kondisi sempit. Mengubah volume, wadah, atau pendinginan dapat menghapus atau membaliknya. Sains belum selesai dengan Mpemba — dan itulah bagian menariknya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pengamatan nyata, penjelasan terbuka.",
+   "dateLabel": "Tanzania – Fisika",
+   "brief": "Air panas kadang membeku lebih cepat dalam kondisi khusus. Efek Mpemba masih menjadi contoh bagus bagaimana sains bekerja: amati, uji, perdebatkan, ulangi.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Terus diuji ulang.",
+   "dateLabel": "Fisika",
+   "brief": "Setiap dekade, laboratorium baru menguji ulang Mpemba dengan instrumen lebih baik. Es krim sekolah Tanzania itu belum selesai dijelaskan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Erasto Mpemba",
+   "caption": "Siswa Tanzania yang melaporkan pengamatan air panas membeku lebih cepat pada 1960-an.",
+   "role": "LAPORAN 1969",
+   "wikiTitle": "Mpemba effect",
+   "sourceUrl": "https://www.yourweather.co.uk/news/science/the-surprising-mpemba-effect-why-hot-water-freezes-faster-than-cold-water.html",
+   "imageUrl": "https://services.meteored.com/img/article/el-sorprendente-efecto-mpemba-en-la-congelacion-del-agua-1741454397176_1280.jpg",
+   "pageTitle": "The surprising 'Mpemba Effect': Why hot water freezes faster than cold water",
+   "credit": "www.yourweather.co.uk",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/erasto-mpemba",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/erasto-mpemba.jpg",
+   "searchQuery": "Mpemba effect effect"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Denis Osborne",
+   "caption": "Fisikawan yang menerbitkan pengamatan Mpemba bersamanya pada 1969.",
+   "role": "PHYSICS EDUCATION 1969",
+   "wikiTitle": "Mpemba effect",
+   "sourceUrl": "https://phys.org/news/2010-03-mpemba-effect-hot-faster-cold.html?loadCommentsForm=1&deviceType=desktop",
+   "imageUrl": "https://scx2.b-cdn.net/gfx/news/hires/3Mar10A20St20420Web20page.jpg",
+   "pageTitle": "Mpemba effect: Why hot water can freeze faster than cold",
+   "credit": "phys.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/denis-osborne",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/denis-osborne.jpg",
+   "searchQuery": "Mpemba effect effect"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Tanzania",
+   "caption": "Negeri asal Erasto Mpemba, tempat pengamatan awal dilaporkan.",
+   "role": null,
+   "wikiTitle": "Mpemba effect",
+   "sourceUrl": "https://uniquetimes.org/the-mpemba-effect-hot-water-freezing-faster-than-cold-water/",
+   "imageUrl": "https://uniquetimes.org/wp-content/uploads/2023/04/mpemba.jpg",
+   "pageTitle": "The Mpemba Effect: Hot Water Freezing Faster than Cold Water Unique Times Magazine",
+   "credit": "uniquetimes.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/tanzania",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/tanzania.jpg",
+   "searchQuery": "Mpemba effect effect"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Artikel Mpemba & Osborne 1969",
+   "caption": "Publikasi ilmiah yang memperkenalkan fenomena ini ke literatur fisika.",
+   "role": null,
+   "wikiTitle": "Mpemba effect",
+   "sourceUrl": "https://polarpedia.eu/en/mpemba-effect/",
+   "imageUrl": "https://polarpedia.eu/wp-content/uploads/2019/07/mpemba-effect-3065338_1280.jpg",
+   "pageTitle": "Mpemba effect - Polarpedia",
+   "credit": "polarpedia.eu",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/artikel-mpemba-osborne-1969",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/artikel-mpemba-osborne-1969.jpg",
+   "searchQuery": "Mpemba effect effect"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

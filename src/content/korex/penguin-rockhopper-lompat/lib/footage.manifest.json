@@ -1,0 +1,79 @@
+{
+ "slug": "penguin-rockhopper-lompat",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Melompat di batu terjal. Penguin rockhopper melompat gesit melintasi bebatuan pulau sub-Antarktika tempat koloni bersara...\"",
+   "expectedFile": "footage/penguin-rockhopper-lompat/prolog.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · JAMBUL KUNING MENCOLOK — Ikonik jelas.",
+   "description": "Footage bab: Ikonik jelas. (Paruh oranye kemerahan). Narasi: Penguin rockhopper memiliki jambul bulu kuning panjang yang mencolok memanjang ke belakang dari atas mata kanannya dan kirinya. Jambul kuning mencolok dan paruh...",
+   "expectedFile": "footage/penguin-rockhopper-lompat/bab-1.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MELOMPAT ANTAR BATU TERJAL — Kaki oranye kuat.",
+   "description": "Footage bab: Kaki oranye kuat. (Gesitnya tak seperti penguin lain). Narasi: Alih-alih berjalan bergoyang seperti penguin lain, rockhopper melompat-lompat gesit melintasi bebatuan terjal dan tebing curam koloni pulau sub-Antarktika tempa...",
+   "expectedFile": "footage/penguin-rockhopper-lompat/bab-2.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · KOLONI RIBUAN DI PULAU BATU — Bebatuan sarang ramai.",
+   "description": "Footage bab: Bebatuan sarang ramai. (Sub-Antarktika dingin). Narasi: Koloni-koloni penguin rockhopper beranggotakan ribuan pasang bersarang di lereng-lereng bebatuan pulau-pulau sub-Antarktika yang dingin dan berangin itu. Dari k...",
+   "expectedFile": "footage/penguin-rockhopper-lompat/bab-3.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · ATLETIS DIANTARA PENGUIN — Lompatan bandingkan jalan.",
+   "description": "Footage bab: Lompatan bandingkan jalan. (Paling gesit di darat). Narasi: Di antara semua spesies penguin, rockhopper adalah yang paling atletis di darat dengan lompatan-lompatan batu panjangnya yang gesit itu. Sementara penguin lain ...",
+   "expectedFile": "footage/penguin-rockhopper-lompat/bab-4.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Pelompat batu berjambul kuning selatan.",
+   "description": "Footage penutup jawaban: Penguin rockhopper sub-Antarktika melompat gesit melintasi bebatuan terjal koloni pulau dinginnya dengan jambul kuning mencolok dan paruh or...",
+   "expectedFile": "footage/penguin-rockhopper-lompat/vonis.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Jambul kuning yang melompat di bebatuan dingin.",
+   "description": "Footage sesudahnya: Di pulau-pulau sub-Antarktika yang berbatu penguin rockhopper melompat-lompat antar batu seperti atlet kecil berkaki oranye kuatnya. Jambul ...",
+   "expectedFile": "footage/penguin-rockhopper-lompat/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/penguin-rockhopper-lompat/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

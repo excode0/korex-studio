@@ -1,0 +1,79 @@
+{
+ "slug": "telinga-berdenging-tinnitus",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Suara itu tidak datang dari luar. Tinnitus adalah bunyi hantu yang diciptakan otak sendiri tanpa sumber suara di sekitar...\"",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/prolog.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DENGING TANPA SUMBER — Tidak ada yang berdering.",
+   "description": "Footage bab: Tidak ada yang berdering. (Persepsi bunyi). Narasi: Penderita tinnitus mendengar denging atau desis terus-menerus tanpa sumber bunyi di sekitarnya. Pemeriksaan lingkungan selalu negatif: tidak ada mesin, tidak ad...",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/bab-1.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · KOKLEA YANG LELAH — Sinyal berkurang.",
+   "description": "Footage bab: Sinyal berkurang. (Kerusakan bising). Narasi: Kebisingan keras berulang merusak sel rambut koklea yang menangkap bunyi frekuensi tertentu. Sinyal yang mencapai otak menjadi lebih sedikit dari biasanya, teru...",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/bab-2.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · OTAK MENAIKKAN VOLUME — Bunyi diciptakan sendiri.",
+   "description": "Footage bab: Bunyi diciptakan sendiri. (Kompensasi gain). Narasi: Untuk mengimbangi sinyal berkurang, otak menaikkan gain pusat pendengarannya secara otomatis. Kenaikan gain itu memperkuat aktivitas latar menjadi bunyi hantu y...",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/bab-3.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · PENGELOLAAN BUKAN SULAP — Habituasi jadi kunci.",
+   "description": "Footage bab: Habituasi jadi kunci. (Terapi saat ini). Narasi: Tidak ada obat kuratif universal untuk tinnitus kronik sampai hari ini. Terapi berfokus membantu otak mengabaikan bunyi itu melalui habituasi dan alat bantu den...",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/bab-4.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Otak menciptakannya, otak juga bisa mengabaikannya.",
+   "description": "Footage penutup jawaban: Tinnitus lahir dari kompensasi gain otak terhadap sinyal hilang. Habituasi adalah jalan pengelolaan utama saat ini....",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/vonis.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Sunyi yang berbunyi adalah telinga yang berteriak minta sinyal.",
+   "description": "Footage sesudahnya: Semakin sunyi ruangan, semakin jelas bunyi ciptaan otak itu. Melindungi koklea hari ini adalah mencegah denging esok hari....",
+   "expectedFile": "footage/telinga-berdenging-tinnitus/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/telinga-berdenging-tinnitus/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

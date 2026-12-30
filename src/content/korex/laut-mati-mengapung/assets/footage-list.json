@@ -1,0 +1,232 @@
+{
+ "slug": "laut-mati-mengapung",
+ "channel": "korex",
+ "title": "Laut Mati — Tempat Orang Mengapung Tanpa Usaha",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Di Laut Mati kamu tidak bisa tenggelam dengan mudah. Airnya sangat asin, jauh lebih berat daripada air laut biasa, jadi tubuhmu terangkat seperti gabus. Tapi jangan tertawa di air itu: garamnya terasa seperti perih yang luar biasa di mata d",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TERENDAH DI DARAT — Permukaan air paling rendah.",
+   "dateLabel": "±430 meter di bawah laut",
+   "brief": "Permukaan Laut Mati berada sekitar 430 meter di bawah permukaan laut biasa. Itulah titik daratan terendah yang bisa kamu injak di Bumi. Tidak ada danau lain yang lebih rendah dari ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GARAM SEPULUH LIPAT — Air yang terlalu asin untuk hidup.",
+   "dateLabel": "±34% garam",
+   "brief": "Kadar garam Laut Mati sekitar 34%, kira-kira sepuluh kali air laut pada umumnya. Saking asinnya, hanya mikroba ekstrem yang bisa hidup di sana. Ikan besar dan tumbuhan air praktis tidak ada — karena itu disebut Laut Mati.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENGAPUNG SENDIRI — Gabus raksasa.",
+   "dateLabel": "Massa jenis tinggi",
+   "brief": "Air asin yang pekat jauh lebih berat per liter daripada air laut biasa. Tubuhmu yang sebagian besar air jadi jauh lebih ringan relatif terhadapnya. Hasilnya kamu mengapung tinggi — bisa membaca koran sambil rebahan di air.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · MENYUSUT PELAN — Permukaan terus turun.",
+   "dateLabel": "Beberapa dekade terakhir",
+   "brief": "Permukaan Laut Mati menyusut dan turun perlahan karena penguapan dan berkurangnya aliran masuk. Pantai-pantainya berubah, dan muncul lubang-lubang amblesan di tepi darat. Danau garam terunik ini juga danau yang sedang berubah cepat.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Terendah, terasin, terapung.",
+   "dateLabel": "Yordania–Israel",
+   "brief": "Laut Mati adalah permukaan daratan terendah di Bumi dengan air sepuluh kali lebih asin dari laut. Itulah resep mengapung tanpa usaha — dan tanpa kehidupan besar di dalamnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Perhatian lingkungan naik.",
+   "dateLabel": "Konservasi",
+   "brief": "Penyusutan Laut Mati memicu upaya konservasi lintas negara di sekitarnya. Keunikannya justru jadi alasan untuk menjaganya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Laut Mati",
+   "caption": "Danau garam terendah di darat dengan kadar garam sekitar 34%.",
+   "role": "DANAU GARAM · -430 M",
+   "wikiTitle": "Dead Sea",
+   "sourceUrl": "https://geologyscience.com/gallery/geological-wonders/the-dead-sea/?amp=1",
+   "imageUrl": "https://geologyscience.com/wp-content/uploads/2023/07/The-Dead-Sea-4-1-2048x1280.webp",
+   "pageTitle": "The Dead Sea, Jordan/Israel : Geology, Properties, Formation - Geology Science",
+   "credit": "geologyscience.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/laut-mati.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_beach_00.JPG?width=1400",
+   "existingFile": "photos/laut-mati.jpg",
+   "sizeBytes": 444108,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/laut-mati.webp",
+   "searchQuery": "Dead Sea dead"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Orang yang mengapung",
+   "caption": "Tubuh manusia terangkat tinggi karena massa jenis air asinnya jauh lebih besar.",
+   "role": "MENGAPUNG ALAMI",
+   "wikiTitle": "Dead Sea",
+   "sourceUrl": "https://www.touristisrael.com/dead-sea-beaches/9805/",
+   "imageUrl": "https://i0.wp.com/www.touristisrael.com/wp-content/uploads/2020/05/Dead-Sea-Beaches-scaled-e1589809735923.jpg?fit=1500%2C1000&amp;ssl=1",
+   "pageTitle": "Dead Sea Beaches Tourist Israel",
+   "credit": "www.touristisrael.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/orang-yang-mengapung.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_beach_00.JPG?width=1400",
+   "existingFile": "photos/orang-yang-mengapung.jpg",
+   "sizeBytes": 444108,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/orang-yang-mengapung.jpg",
+   "searchQuery": "Dead Sea dead"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laut Mati, Yordania–Israel",
+   "caption": "Danau garam di lembah Jordan dengan permukaan terendah di daratan Bumi.",
+   "role": null,
+   "wikiTitle": "Dead Sea",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dead_Sea",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Dead_Sea_beach_00.JPG",
+   "pageTitle": "File:Dead Sea beach 00.JPG",
+   "credit": "لا روسا",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/laut-mati-yordania-israel.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_beach_00.JPG?width=1400",
+   "existingFile": "photos/laut-mati-yordania-israel.jpg",
+   "sizeBytes": 444108
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kadar garam 34%",
+   "caption": "Pengukuran salinitas yang kira-kira sepuluh kali lipat air laut biasa.",
+   "role": null,
+   "wikiTitle": "Dead Sea",
+   "sourceUrl": "https://www.drmuddeadsea.com/visiting-the-dead-sea/",
+   "imageUrl": "https://www.drmuddeadsea.com/wp-content/uploads/2023/08/Dr-Mud-Dead-Sea-cosmetics-1024x768.jpg",
+   "pageTitle": "What Should You Know Before Visiting the Dead Sea?",
+   "credit": "www.drmuddeadsea.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kadar-garam-34.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_beach_00.JPG?width=1400",
+   "existingFile": "photos/kadar-garam-34.jpg",
+   "sizeBytes": 444108,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kadar-garam-34.jpg",
+   "searchQuery": "Dead Sea dead"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

@@ -1,0 +1,59 @@
+DOWNLOAD LIST — madu-tak-basi (channel korex)
+Judul: Madu — Makanan yang Hampir Tak Pernah Basi
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Honey, Madu
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun — klaim populer yang ternyata punya dasar kimia. Madu sangat
+     Isi narasi:  Madu — Makanan yang Hampir Tak Pernah Basi
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Masih bisa dituang.
+     Isi narasi:  Arkeolog menemukan pot madu di makam Mesir kuno berumur ribuan tahun. Isinya dilaporkan masih cair dan manis menurut literatur populer. Tidak ada makanan lain d
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Mikroba kehausan.
+     Isi narasi:  Madu hanya mengandung sekitar 17% air. Hampir semua bakteri dan jamur butuh air lebih banyak untuk tumbuh. Madu praktis mengeringkan mikroba yang mencoba hidup 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Dua lapis pertahanan.
+     Isi narasi:  Madu bersifat asam dengan pH sekitar tiga sampai empat setengah. Enzim lebah juga menghasilkan hidrogen peroksida dalam jumlah kecil. Asam plus peroksida adalah
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Awet bukan berarti sempurna.
+     Isi narasi:  Selama ribuan tahun madu tetap aman secara kimiawi untuk banyak kasus. Namun rasa, aroma, dan warna dapat berubah seiring waktu. Jangan meniru penggalian makam:
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Resep awet dari lebah dan kimia.
+     Isi narasi:  Air sangat rendah, asam, dan peroksida membuat madu hampir tak bisa dibusukkan. Ribuan tahun dalam makam adalah bukti terlama atas resep itu.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Madu tetap dipelajari.
+     Isi narasi:  Sifat antimikroba madu diteliti untuk aplikasi medis dan pengawetan. Lebah telah mempraktikkan kimia pangan jauh sebelum manusia menamakannya.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

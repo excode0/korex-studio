@@ -1,0 +1,232 @@
+{
+ "slug": "lubang-hitam-penyedot",
+ "channel": "korex",
+ "title": "Lubang Hitam Bukan Penyedot Kosmik",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Film menggambarkan lubang hitam menelan segalanya. Kenyataannya? Pada jarak yang sama, gravitasinya persis sama dengan bintang bermassa sama. Ganti Matahari dengan lubang hitam bermassa 1 Matahari — orbit Bumi tidak berubah sama sekali. Lal",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · PENYEDOT ITU FILM — Kenyataannya lebih tenang.",
+   "dateLabel": "Ikon budaya pop",
+   "brief": "Film sering menggambarkan lubang hitam mengisap segalanya dari jauh. Di alam nyata, tarikannya tunduk pada hukum yang sama seperti bintang lain. Tidak ada mode sedot khusus di horizon peristiwa.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · GANTI MATAHARI, ORBIT TETAP — Bumi tak sadar bedanya.",
+   "dateLabel": "Massa sama, jarak sama",
+   "brief": "Jika Matahari diganti lubang hitam bermassa Matahari, Bumi tetap mengorbit normal. Gravitasi pada jarak orbit Bumi akan identik. Yang hilang adalah cahaya dan panasnya — bukan stabilitas orbitnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · BAHAYA HANYA DEKAT — Batas tak kembali.",
+   "dateLabel": "Horizon peristiwa",
+   "brief": "Bahaya lubang hitam terkonsentrasi pada jarak sangat dekat dengan pusatnya. Di dalam horizon peristiwa, tidak ada lintasan keluar bahkan bagi cahaya. Di luar radius itu, perilakunya adalah gravitasi biasa yang bisa diprediksi.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · GALAKSI TIDAK DISEDOT — Semua patuh hukum yang sama.",
+   "dateLabel": "Orbit tetap",
+   "brief": "Bintang di galaksi mengorbit lubang hitam pusat seperti planet mengorbit Matahari. Mereka tidak tersedot masuk massal; orbitnya stabil selama miliaran tahun. Lubang hitam galaksi adalah jangkar, bukan mulut raksasa.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Gravitasi tidak pilih bulu.",
+   "dateLabel": "Astrofisika",
+   "brief": "Lubang hitam menarik persis seperti massa apa pun pada jarak yang sama. Penyedot kosmik adalah fiksi — hukum kuadrat terbalik adalah kenyataannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipoto pertama kali 2019.",
+   "dateLabel": "Astronomi",
+   "brief": "Foto bayangan lubang hitam M87 pada 2019 memperlihatkan horizon peristiwa nyata, bukan lubang sedot film. Objek paling ekstrem itu justru patuh hukum yang paling membosankan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lubang hitam",
+   "caption": "Objek runtuh gravitasi ekstrem yang batas kaburnya adalah horizon peristiwa.",
+   "role": "GRAVITASI = MASSA/JARAK",
+   "wikiTitle": "Black hole",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Black_hole",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
+   "pageTitle": "File:Black hole - Messier 87 crop max res.jpg",
+   "credit": "Event Horizon Telescope , uploader cropped and converted TIF to JPG",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/lubang-hitam.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1400",
+   "existingFile": "photos/lubang-hitam.jpg",
+   "sizeBytes": 69206
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hukum kuadrat terbalik",
+   "caption": "Aturan bahwa gravitasi melemah sangat cepat seiring jarak.",
+   "role": "NEWTON–EINSTEIN",
+   "wikiTitle": "Black hole",
+   "sourceUrl": "https://science.nasa.gov/universe/black-holes/",
+   "imageUrl": "https://science.nasa.gov/wp-content/uploads/2020/10/sub-warped-gaia-000000-14x5-1.webp?w=1600",
+   "pageTitle": "Black Holes - NASA Science",
+   "credit": "science.nasa.gov",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hukum-kuadrat-terbalik.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1400",
+   "existingFile": "photos/hukum-kuadrat-terbalik.jpg",
+   "sizeBytes": 69206,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hukum-kuadrat-terbalik.jpg",
+   "searchQuery": "Black hole hole"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Orbit Bumi hipotetis",
+   "caption": "Lintasan Bumi yang tak berubah bila Matahari diganti lubang hitam semassa.",
+   "role": null,
+   "wikiTitle": "Black hole",
+   "sourceUrl": "https://news.uchicago.edu/explainer/black-holes-explained?utm_source=uc_linkedin&utm_medium=social&utm_campaign=StackedMat",
+   "imageUrl": "https://news.uchicago.edu/sites/default/files/images/2022-10/sgr%20A%2A%20ESO%20and%20M.%20Kornmesser%20690.jpg",
+   "pageTitle": "What is a black hole? University of Chicago News",
+   "credit": "news.uchicago.edu",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/orbit-bumi-hipotetis.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1400",
+   "existingFile": "photos/orbit-bumi-hipotetis.jpg",
+   "sizeBytes": 69206,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/orbit-bumi-hipotetis.jpg",
+   "searchQuery": "Black hole hole"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Hukum gravitasi universal",
+   "caption": "Persamaan gaya yang hanya bergantung massa dan jarak, bukan jenis objek.",
+   "role": null,
+   "wikiTitle": "Black hole",
+   "sourceUrl": "https://greekreporter.com/2025/03/17/universe-rotate-inside-black-hole/",
+   "imageUrl": "https://greekreporter.com/wp-content/uploads/2025/03/james-webb-space-telescope-suggests-the-universe-rotates-inside-a-black-hole-credit-852278mcs-ccbysa4.jpg",
+   "pageTitle": "New Evidence Suggests Our Universe is Trapped Inside a Black Hole - GreekReporter.com",
+   "credit": "greekreporter.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/hukum-gravitasi-universal.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1400",
+   "existingFile": "photos/hukum-gravitasi-universal.jpg",
+   "sizeBytes": 69206,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/hukum-gravitasi-universal.jpg",
+   "searchQuery": "Black hole hole"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

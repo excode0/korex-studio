@@ -1,0 +1,79 @@
+{
+ "slug": "kolibri-terbang-mundur",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Satu-satunya yang terbang mundur. Kolibri adalah burungSendiri yang mampu melayang diam dan mundur dari bunga....\"",
+   "expectedFile": "footage/kolibri-terbang-mundur/prolog.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DELAPAN PULUH KALI PER DETIK — Kabur tak terlihat.",
+   "description": "Footage bab: Kabur tak terlihat. (Kepakan sayap kecil). Narasi: Sayap kolibri kecil mengepak hingga delapan puluh kali setiap detik pada spesies-spesies terkecilnya yang lincah. Kepakan secepat itu terlihat hanya sebagai kab...",
+   "expectedFile": "footage/kolibri-terbang-mundur/bab-1.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENJILATI SAMBIL MELAYANG — Diam di udara.",
+   "description": "Footage bab: Diam di udara. (Di bunga nektar). Narasi: Kolibri melayang diam persis di depan bunga sambil menjulurkan lidahnya yang panjang menjilati nektar di dalamnya. Paruhnya yang panjang menusuk ke dalam bunga ...",
+   "expectedFile": "footage/kolibri-terbang-mundur/bab-2.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SATU-SATUNYA TERBANG MUNDUR — Angka delapan sayap.",
+   "description": "Footage bab: Angka delapan sayap. (Sendi bahu berputar). Narasi: Kolibri adalah satu-satunya burung di Bumi yang dapat terbang mundur menjauhi bunga setelah selesai makan. Sendi bahunya yang memutar hingga 180 derajat memungk...",
+   "expectedFile": "footage/kolibri-terbang-mundur/bab-3.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · JANTUNG SERIBU DUA RATUS — Denyut per menit.",
+   "description": "Footage bab: Denyut per menit. (Metabolisme ekstrem). Narasi: Jantung kolibri kecil berdenyut hingga seribu dua ratus kali setiap menit saat terbang aktif mengejar bunga. Metabolisme penerbangan melayang mundur yang ekstre...",
+   "expectedFile": "footage/kolibri-terbang-mundur/bab-4.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hanya kolibri yang mengenal mundur.",
+   "description": "Footage penutup jawaban: Sayap delapan puluhan per detik dan sendi bahu berputar membuat kolibri satu-satunya burung terbang mundur. Ia melayang diam menjilati nekta...",
+   "expectedFile": "footage/kolibri-terbang-mundur/vonis.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Burung yang membalik arah sayapnya.",
+   "description": "Footage sesudahnya: Kolibri mundur dari bunga seperti pesawat kecil yang membalik pola terbangnya. Sendi bahunya yang unik adalah kunci penerbangan terbalik pal...",
+   "expectedFile": "footage/kolibri-terbang-mundur/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/kolibri-terbang-mundur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

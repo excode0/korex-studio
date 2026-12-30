@@ -1,0 +1,226 @@
+{
+ "slug": "refleks-bersin-cahaya",
+ "channel": "korex",
+ "title": "Refleks Bersin Fotik — Saat Cahaya Menyuruh Bersin",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Cahaya terang membuatmu bersin. Refleks fotik membuat sebagian orang bersin setiap kali menoleh ke matahari.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · TIBA-TIBA BERSIN — Matahari menyergap.",
+   "dateLabel": "Keluar ruangan gelap",
+   "brief": "Keluar dari bioskop atau terowongan menuju cahaya terang sering memicu bersin beruntun. Bukan alergi dan bukan debu — pemicunya murni cahaya yang tiba-tiba terang. Dokter menyebutnya refleks bersin fotik, disingkat ACHOO dalam literatur.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · SEKITAR SEPERTIGA ORANG — Bukan semua orang.",
+   "dateLabel": "Prevalensi dunia",
+   "brief": "Perkiraan literatur menempatkan penderitanya sekitar 18 sampai 35 persen populasi. Artinya kira-kira satu dari tiga orang yang bersin menanggapi cahaya mendadak. Dua pertiga lainnya menatap sinar yang sama tanpa efek apa pun.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENURUN DALAM KELUARGA — Anak mirip orang tua.",
+   "dateLabel": "Sifat genetik",
+   "brief": "Studi keluarga menemukan refleks ini cenderung menurun dari orang tua ke anak. Pola pewarisannya diduga berkaitan dengan variasi gen pengatur ambang refleks parasimpatis. Keluarganya yang fotik biasanya bersin sama-sama di bawah matahari.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · DUGAAN JALUR SARAF — Cahaya menyasar saraf.",
+   "dateLabel": "Mekanisme tubuh",
+   "brief": "Sinyal cahaya kuat dari mata diduga ikut mengaktivasi jalur parasimpatis di dekat hidung. Aktivasi berlebih itu memicu rangkaian bersin hingga reda setelah beberapa kali. Mekanisme pastinya masih diselidiki, tetapi hubungan familiernya suda",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Bersin karena silau adalah genetika.",
+   "dateLabel": "Fisiologi manusia",
+   "brief": "Sekitar sepertiga manusia memang dirancang lebih peka cahaya. Jika keluargamu sama, itu bukan kebetulan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Matahari menyalakan bersin bawaan.",
+   "dateLabel": "Tubuh manusia",
+   "brief": "Refleks fotik adalah pengingat kecil bahwa saraf tubuh saling terhubung. Cahaya yang menyebrang ke jalur saraf hidung memicu ledakan sehat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Orang refleks fotik",
+   "caption": "Sekitar sepertiga populasi yang bersin menanggapi cahaya terang mendadak.",
+   "role": "±1/3 POPULASI",
+   "wikiTitle": "Photic sneeze reflex",
+   "sourceUrl": "https://www.epainassist.com/face-mouth-throat/photic-sneeze-reflex",
+   "imageUrl": "https://www.epainassist.com/assets/face-mouth-throat/2018/photic-sneeze-reflex.jpg",
+   "pageTitle": "Photic Sneeze Reflex: Why Does It Happen & How to Treat Sun Sneezing?",
+   "credit": "www.epainassist.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/orang-refleks-fotik",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/orang-refleks-fotik.jpg",
+   "searchQuery": "Photic sneeze reflex sneeze"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Jalur parasimpatis",
+   "caption": "Sirkuit saraf otonom yang diduga terpicu sinyal cahaya kuat pada penderitanya.",
+   "role": "DUGAAN SARAF",
+   "wikiTitle": "Parasympathetic",
+   "sourceUrl": "https://www.simplypsychology.org/parasympathetic-nervous-system.html?trk=article-ssr-frontend-pulse_little-text-block",
+   "imageUrl": "https://www.simplypsychology.org/wp-content/uploads/sympathetic-vs-parasympathetic-768x375.jpg",
+   "pageTitle": "What Does The Parasympathetic Nervous System Do?",
+   "credit": "www.simplypsychology.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/jalur-parasimpatis.png",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen_0703_Parasympathetic_Innervation.png?width=1400",
+   "existingFile": "photos/jalur-parasimpatis.png",
+   "sizeBytes": 1884194,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/jalur-parasimpatis.jpg",
+   "searchQuery": "Parasympathetic sneeze"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Di bawah Matahari",
+   "caption": "Situasi klasik pemicu: keluar ruangan gelap menuju sinar terang tiba-tiba.",
+   "role": null,
+   "wikiTitle": "Bright light",
+   "sourceUrl": "https://co.pinterest.com/pin/bright-light-in-the-dark-room--294211788174562148/",
+   "imageUrl": "https://i.pinimg.com/736x/49/3b/31/493b31680a52d07e287b13f04bce9ff8.jpg",
+   "pageTitle": "Bright Light in the Dark Room Bright blue light on black background, Blue light beam in darkness, Guiding light",
+   "credit": "co.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/di-bawah-matahari",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/di-bawah-matahari.jpg",
+   "searchQuery": "Bright light"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Studi prevalensi keluarga",
+   "caption": "Penelitian yang menemukan sifat refleks ini cenderung menurun antarkerabat.",
+   "role": null,
+   "wikiTitle": "Photic sneeze inheritance",
+   "sourceUrl": "https://www.bilimoloji.com/isikta-hapsirma-geni/table-10-counts-for-photic-sneeze-reflex-versus-genotype-at-rs10427255/",
+   "imageUrl": "https://www.bilimoloji.com/wp-content/uploads/2017/08/Table-10-Counts-for-photic-sneeze-reflex-versus-genotype-at-rs10427255.png",
+   "pageTitle": "Table-10-Counts-for-photic-sneeze-reflex-versus-genotype-at-rs10427255 - Bilimoloji",
+   "credit": "www.bilimoloji.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/studi-prevalensi-keluarga",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/studi-prevalensi-keluarga.png",
+   "searchQuery": "Photic sneeze inheritance sneeze"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

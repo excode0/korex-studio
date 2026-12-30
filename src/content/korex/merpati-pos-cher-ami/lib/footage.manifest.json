@@ -1,0 +1,79 @@
+{
+ "slug": "merpati-pos-cher-ami",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Merpati menyelamatkan satu batalion. Cher Ami terbang puluhan kilometer membawa pesan yang menyelamatkan 194 prajurit Am...\"",
+   "expectedFile": "footage/merpati-pos-cher-ami/prolog.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · BATALION TERKEPUNG — Tanpa komunikasi keluar.",
+   "description": "Footage bab: Tanpa komunikasi keluar. (Argonne 1918). Narasi: Ratusan prajurit Amerika terkepung pasukan Jerman di Hutan Argonne pada Oktober 1918. Berbekal merpati pos sebagai satu-satunya komunikasi keluar yang tersisa. ...",
+   "expectedFile": "footage/merpati-pos-cher-ami/bab-1.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TERBANG 40 KILOMETER — Yang ketiga berhasil.",
+   "description": "Footage bab: Yang ketiga berhasil. (Cher Ami berangkat). Narasi: Cher Ami dilepaskan membawa pesan berisi koordinat batalion yang terkepung itu dari hutan. Ia terbang lebih dari 40 kilometer melintasi zona tembak menuju marka...",
+   "expectedFile": "footage/merpati-pos-cher-ami/bab-2.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · 194 SELAMAT — Artileri diarahkan.",
+   "description": "Footage bab: Artileri diarahkan. (Pesan tersampaikan). Narasi: Isi pesan di kaki Cher Ami langsung mengarahkan artileri Amerika ke posisi penyelamatan. Sekitar 194 prajurit batalion terkepung berhasil diselamatkan dari posi...",
+   "expectedFile": "footage/merpati-pos-cher-ami/bab-3.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MEDALI UNTUK MERPATI — Croix de Guerre.",
+   "description": "Footage bab: Croix de Guerre. (Penghargaan perang). Narasi: Cher Ami dirawat hingga pulih dan dianugerahi Croix de Guerre atas jasanya. Ia adalah salah satu dari puluhan merpati pos penerima Dickin Medal kelak. Namanya a...",
+   "expectedFile": "footage/merpati-pos-cher-ami/bab-4.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Satu terbang, 194 selamat.",
+   "description": "Footage penutup jawaban: Cher Ami mencapai markas membawa koordinat penyelamatan batalion. Dua pendahulunya gugur dalam misi yang sama....",
+   "expectedFile": "footage/merpati-pos-cher-ami/vonis.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Makhluk kecil, misi raksasa.",
+   "description": "Footage sesudahnya: Merpati pos adalah jaringan komunikasi perang sebelum radio portabel. Cher Ami membuktikan seekor burung dapat mengubah pertempuran....",
+   "expectedFile": "footage/merpati-pos-cher-ami/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/merpati-pos-cher-ami/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

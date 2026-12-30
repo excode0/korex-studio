@@ -1,0 +1,229 @@
+{
+ "slug": "mengapa-bintang-berkelip",
+ "channel": "korex",
+ "title": "Mengapa Bintang Berkelip — Planet Justru Tenang",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Bintang berkedip semalaman. Planet di sebelahnya bersinar tenang — bedanya ada di atmosfer Bumi yang bergolak.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · BINTANG ITU TITIK — Seberkas jarum cahaya.",
+   "dateLabel": "Jarak ekstrem",
+   "brief": "Bintang terdekat pun berjarak sangat jauh sehingga tampak sebagai titik tanpa lebar sama sekali. Berkas cahayanya tiba di Bumi nyaris sejajar sempurna seperti jarum lurus. Keteraturan berkas inilah yang membuatnya rapuh terhadap gangguan ke",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UDARA MEMBELOKKAN — Kantong panas dan dingin.",
+   "dateLabel": "Atmosfer bergolak",
+   "brief": "Matahari memanaskan permukaan yang memanaskan udara, menciptakan kantong panas dan dingin yang terus bergerak. Setiap kantong membelokkan berkas cahaya bintang sedikit berbeda arahnya. Belokan yang naik turun dengan cepat itulah yang mata k",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · PLANET TENANG BUKAN ANEH — Belokan saling merata.",
+   "dateLabel": "Piringan lebih lebar",
+   "brief": "Planet tampak sebagai piringan cahaya kecil, bukan titik, dari pengamatan Bumi. Belokan udara atas satu titik piringan diimbangi belokan titik lainnya. Hasil gabungannya stabil sehingga planet terlihat diam dan tenang.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · TELESKOP PUN TERSANDUNG — Mengapa observatorium di gunung.",
+   "dateLabel": "Batas penglihatan",
+   "brief": "Turbulensi atmosfer membatasi ketajaman gambar teleskop permukaan Bumi sebesar apa pun cerminnya. Observatorium besar dibangun di puncak gersang dan tinggi untuk meminimalkan lapisan udara bergolak. Teleskop luar angkasa kini bebas sepenuhn",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Berkelipnya di Bumi, bukan di bintang.",
+   "dateLabel": "Atmosfer Bumi",
+   "brief": "Sintilasi adalah kelakuan udara kita sendiri yang menari. Planet mengalahkannya dengan lebar cahayanya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Langit cerah adalah bengkel optik raksasa.",
+   "dateLabel": "Langit malam",
+   "brief": "Setiap kelip adalah berkas cahaya yang dibelokkan kantong udara. Membaca langit berarti membaca udara di atas kepala.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Atmosfer Bumi bergolak",
+   "caption": "Lapisan udara dengan kantong panas-dingin yang membelokkan cahaya bintang yang tiba.",
+   "role": "SINTILASI",
+   "wikiTitle": "Scintillation",
+   "sourceUrl": "https://www.wordgenius.com/words/scintillation",
+   "imageUrl": "https://assets.wordgenius.com/wordgenius/Word+of+The+Day+Images/WG-Scintillation.jpg",
+   "pageTitle": "Scintillation Word Genius",
+   "credit": "www.wordgenius.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/atmosfer-bumi-bergolak",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/atmosfer-bumi-bergolak.jpg",
+   "searchQuery": "Scintillation star"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Bintang jauh",
+   "caption": "Sumber cahaya titik yang berkasnya hampir sejajar sehingga mudah dibelokkan udara.",
+   "role": "CAHAYA TITIK",
+   "wikiTitle": "Star",
+   "sourceUrl": "https://ca.pinterest.com/pin/glossy-star--979744093942322126/",
+   "imageUrl": "https://i.pinimg.com/736x/9d/32/28/9d3228298bc35281dfe5195c3fff71ef.jpg",
+   "pageTitle": "Glossy star Purple star shape design, Pink and purple star png, A purple",
+   "credit": "ca.pinterest.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/bintang-jauh.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_in_white_light.jpg?width=1400",
+   "existingFile": "photos/bintang-jauh.jpg",
+   "sizeBytes": 625589,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/bintang-jauh.jpg",
+   "searchQuery": "Star"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Langit malam dari Bumi",
+   "caption": "Pengamatan yang menjadi tempat kita menyaksikan kelip bintang tiap malam cerah.",
+   "role": null,
+   "wikiTitle": "Night sky",
+   "sourceUrl": "https://wallpaperscraft.com/download/starry_sky_shine_night_blue_118888/2560x1440",
+   "imageUrl": "https://images.wallpaperscraft.com/image/single/starry_sky_shine_night_118888_2560x1440.jpg",
+   "pageTitle": "Download wallpaper 2560x1440 starry sky, shine, night, blue widescreen 16:9 hd background",
+   "credit": "wallpaperscraft.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/langit-malam-dari-bumi.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Свет_от_деревни_-_panoramio.jpg?width=1400",
+   "existingFile": "photos/langit-malam-dari-bumi.jpg",
+   "sizeBytes": 646671,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/langit-malam-dari-bumi.jpg",
+   "searchQuery": "Night sky star"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pengamatan planet vs bintang",
+   "caption": "Perbandingan visual planet yang stabil dan bintang yang berkelip berdampingan.",
+   "role": null,
+   "wikiTitle": "Twinkling star planet",
+   "sourceUrl": "https://elements.envato.com/planet-uranus-view-from-outer-space-and-twinkling--F38EEHA",
+   "imageUrl": "https://elements-resized.envatousercontent.com/elements-video-cover-images/163566fa-f234-4458-b7c3-eb3f1610d287/video_preview/video_preview_0000.jpg?w=700&cf_fit=cover&q=85&format=auto&s=38aec80d6f6558b477222bb31ead4f029c6d206f9d464dbfe2ab310f02923dce",
+   "pageTitle": "Planet Uranus view from outer space and twinkling stars in the Milky Way galaxy 3d render. Solar, Backgrounds Motion Graphics ft",
+   "credit": "elements.envato.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pengamatan-planet-vs-bintang",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pengamatan-planet-vs-bintang.jpg",
+   "searchQuery": "Twinkling star planet star"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

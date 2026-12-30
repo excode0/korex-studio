@@ -1,0 +1,79 @@
+{
+ "slug": "tikus-telanjang-eusosial",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Koloninya bagai semut. Tikus telanjang hidup eusosial berkoloni dengan ratu tunggal di terowongan bawah tanah Afrika....\"",
+   "expectedFile": "footage/tikus-telanjang-eusosial/prolog.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · KOLONI ALA SEMUT — Satu ratu pembiak.",
+   "description": "Footage bab: Satu ratu pembiak. (Eusosial mamalia). Narasi: Koloni tikus telanjang bekerja seperti koloni semut dengan pembagian tugas yang ketat antar anggotanya. Hanya satu ratu betina yang bereproduksi sementara ratus...",
+   "expectedFile": "footage/tikus-telanjang-eusosial/bab-1.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TAK MERASA NYERI — Tahan asam pedas.",
+   "description": "Footage bab: Tahan asam pedas. (Hilangnya substansi P). Narasi: Tikus telanjang nyaris tidak memiliki substansi P neuropeptida pemicu rasa nyeri dan perih pada kulitnya. Asam dan cabai yang membakar kulit hewan lain terasa j...",
+   "expectedFile": "footage/tikus-telanjang-eusosial/bab-2.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · NYARIS TAK MENUA — Fungsi tak menurun.",
+   "description": "Footage bab: Fungsi tak menurun. (Umur tiga puluh tahun). Narasi: Tikus telanjang hidup lebih dari tiga puluh tahun jauh melampaui tikus biasa yang hanya tiga tahun. Fungsi reproduksi dan kesehatan mereka nyaris tidak menurun ...",
+   "expectedFile": "footage/tikus-telanjang-eusosial/bab-3.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · KEBAL KANKER RELATIF — Dip elajari kedokteran.",
+   "description": "Footage bab: Dip elajari kedokteran. (Sel resisten tumor). Narasi: Tikus telanjang sangat resisten terhadap kanker berkat mekanisme penekanan tumor lintas sel yang unik baginya. Sel-sel mereka berhenti membelah lebih dini dan m...",
+   "expectedFile": "footage/tikus-telanjang-eusosial/bab-4.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Mamalia yang hidup sebagai koloni semut.",
+   "description": "Footage penutup jawaban: Satu ratu membiak bagi ratusan pekerja di terowongan gelap Afrika Timur. Nyaris tak menua dan resisten kanker membuat mereka model riset umu...",
+   "expectedFile": "footage/tikus-telanjang-eusosial/vonis.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Superorganisme berbulu jarang di bawah tanah.",
+   "description": "Footage sesudahnya: Koloni tikus telanjang adalah kota bawah tanah dengan ratu dan kasta pekerja. Tanpa nyeri, tanpa penuaan berarti, tanpa kanker mudah menyera...",
+   "expectedFile": "footage/tikus-telanjang-eusosial/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/tikus-telanjang-eusosial/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

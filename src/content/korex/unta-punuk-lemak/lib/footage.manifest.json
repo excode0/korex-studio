@@ -1,0 +1,79 @@
+{
+ "slug": "unta-punuk-lemak",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Punuk unta bukan air. Punuknya menyimpan lemak yang dipecah tubuh menjadi air dan energi saat gurun mengering....\"",
+   "expectedFile": "footage/unta-punuk-lemak/prolog.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PUNUK BUKAN TANGKI AIR — Isinya lemak murni.",
+   "description": "Footage bab: Isinya lemak murni. (Miskonsepsi populer). Narasi: Banyak orang percaya punuk unta adalah tangki air raksasa untuk perjalanan gurunnya yang panjang. Kenyataannya punuk itu berisi lemak murni yang berfungsi sebag...",
+   "expectedFile": "footage/unta-punuk-lemak/bab-1.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · LEMAK JADI ENERGI AIR — Cadangan perjalanan.",
+   "description": "Footage bab: Cadangan perjalanan. (Metabolisme punuk). Narasi: Saat makanan langka di gurun, tubuh unta memecah lemak punuknya menjadi energi yang dapat dipakai. Pemecahan lemak itu juga menghasilkan air sebagai produk samp...",
+   "expectedFile": "footage/unta-punuk-lemak/bab-2.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TAHAN HAUS EKSTREM — Kehilangan besar selamat.",
+   "description": "Footage bab: Kehilangan besar selamat. (Dehidrasi toleran). Narasi: Unta dapat kehilangan hingga sekitar sepertiga cairan tubuhnya dalam kekeringan ekstrem dan tetap hidup. Hewan lain akan mati pada kehilangan separuh angka itu ...",
+   "expectedFile": "footage/unta-punuk-lemak/bab-3.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · SUHU TUBUH BERAYUN — Naik alternatif malam.",
+   "description": "Footage bab: Naik alternatif malam. (Hemat air pendinginan). Narasi: Unta membiarkan suhu tubuhnya berayun lebar antara siang yang panas dan malam yang dingin. Ayunan suhu itu menghemat air yang biasanya terbuang untuk pendingina...",
+   "expectedFile": "footage/unta-punuk-lemak/bab-4.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Punuk adalah brankas lemaknya.",
+   "description": "Footage penutup jawaban: Lemak punuk dipecah menjadi energi dan air sampingan perjalanan. Toleransi dehidrasi dan ayunan suhu melengkapinya....",
+   "expectedFile": "footage/unta-punuk-lemak/vonis.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Kapal gurun berlayar dengan hemat.",
+   "description": "Footage sesudahnya: Unta tidak membawa tangki air melainkan cadangan lemak dan ketahanan tubuh. Miskonsepsi populer itulah yang dikoreksi ilmu fisiologinya....",
+   "expectedFile": "footage/unta-punuk-lemak/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/unta-punuk-lemak/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

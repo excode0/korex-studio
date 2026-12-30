@@ -1,0 +1,59 @@
+DOWNLOAD LIST — sinyal-wow-1977 (channel korex)
+Judul: Sinyal Wow! — Pesan 72 Detik dari Luar Angkasa
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Wow! signal, Big Ear (Ohio State University), Sinyal Wow!
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pada 15 Agustus 1977 teleskop Big Ear di Ohio menangkap sinyal radio 72 detik dari arah bintang samar, tepat pada frekuensi garis hidrogen. 
+     Isi narasi:  Sinyal Wow! — Pesan 72 Detik dari Luar Angkasa
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Teleskop part time menangkap penuh.
+     Isi narasi:  Sinyal muncul 72 detik — tepat selama jendela pengamatan teleskop itu melewati titik langitnya. Kekuatannya sekitar 30 kali derau latar biasa. Durasi persis itu
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Saluran natural alam semesta.
+     Isi narasi:  Sinyal terpusat pada 1420 MHz, frekuensi garis hidrogen di alam semesta. Frekuensi itu sering disebut ‘lubang air’ dalam pencarian kecerdasan luar Bumi. Posisin
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Satu kata di pinggir data.
+     Isi narasi:  Melihat deretan angka menonjol di cetak komputer, Jerry Ehman melingkari barisnya dan menulis Wow!. Cor six angka 6EQUJ5 itu menjadi ikon pencarian zek. Foto co
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Masih misteri resmi.
+     Isi narasi:  Teleskop itu dan teleskop lain mengintai arah yang sama berkali-kali sesudahnya. Tidak ada sinyal berulang sekuat itu yang terkonfirmasi. Sumber resminya tetap 
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: 72 detik yang belum terjawab.
+     Isi narasi:  Sinyal sekuat itu pada frekuensi hidrogen tidak pernah terulang terkonfirmasi. Wow! tetap menjadi misteri resmi astronomi radio — satu kata tercoret tangan manu
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Buruh pencarian terus berjalan.
+     Isi narasi:  Pencarian sinyal luar Bumi terus dilanjutkan teleskop modern di seluruh dunia. Coretan Wow! itu masih menjadi pembuka setiap kuliah SETI.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

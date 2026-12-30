@@ -1,0 +1,65 @@
+DOWNLOAD LIST — efek-mpemba-misteri (channel korex)
+Judul: Efek Mpemba — Air Panas yang Membeku Lebih Cepat?
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Mpemba effect, Efek Mpemba
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Seorang siswa di Tanzania memperhatikan es krim buatannya yang masih panas membeku lebih cepat daripada yang dingin. Pengamatan Erasto Mpemb
+     Isi narasi:  Efek Mpemba — Air Panas yang Membeku Lebih Cepat?
+     Sumber ditemukan sebelumnya (authentic): File:Wiki4Inclusion Tanzania Patandi Maalum Sec. School club member 02 (deaf).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/9/9d/Wiki4Inclusion_Tanzania_Patandi_Maalum_Sec._School_club_member_02_%28deaf%29.webm
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Pengamatan dari dapur sekolah.
+     Isi narasi:  Erasto Mpemba, siswa sekolah di Tanzania, membuat es krim dari campuran susu panas. Ia memperhatikan campurannya membeku lebih cepat daripada campuran dingin te
+     Sumber ditemukan sebelumnya (authentic): File:Wiki4Inclusion Tanzania Patandi Maalum Sec. School club member (deaf).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/4/4c/Wiki4Inclusion_Tanzania_Patandi_Maalum_Sec._School_club_member_%28deaf%29.webm
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Dari anekdot ke jurnal.
+     Isi narasi:  Pada 1969 kedua nama itu menerbitkan artikel di Physics Education. Mereka melaporkan kondisi di mana air panas memang membeku lebih dulu. Sejak itulah fenomena 
+     Sumber ditemukan sebelumnya (authentic): File:Tanzanian Sign Language - Maeneo ya Tanzania 01 (Areas of Tanzania).webm
+       -> https://upload.wikimedia.org/wikipedia/commons/d/d7/Tanzanian_Sign_Language_-_Maeneo_ya_Tanzania_01_%28Areas_of_Tanzania%29.webm
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Evaporasi, konveksi, kontak.
+     Isi narasi:  Para peneliti mengusulkan banyak mekanisme: penguapan mengurangi massa air panas. Konveksi mengaduk air panas sehingga dingin lebih merata. Kontak termal dengan
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Sangat bergantung kondisi.
+     Isi narasi:  Eksperimen 2010-an–2020-an menunjukkan efek ini muncul hanya pada jendela kondisi sempit. Mengubah volume, wadah, atau pendinginan dapat menghapus atau membalik
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Pengamatan nyata, penjelasan terbuka.
+     Isi narasi:  Air panas kadang membeku lebih cepat dalam kondisi khusus. Efek Mpemba masih menjadi contoh bagus bagaimana sains bekerja: amati, uji, perdebatkan, ulangi.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terus diuji ulang.
+     Isi narasi:  Setiap dekade, laboratorium baru menguji ulang Mpemba dengan instrumen lebih baik. Es krim sekolah Tanzania itu belum selesai dijelaskan.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

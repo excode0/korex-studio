@@ -1,0 +1,79 @@
+{
+ "slug": "es-berbunyi-danau-mencair",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Danau es bisa berbunyi. Gelembung metan yang terperangkap di es danau mengeluarkan bunyi nyanyian saat musim semi mencai...\"",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/prolog.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · GAS TERKURUNG — Metan di bawah es.",
+   "description": "Footage bab: Metan di bawah es. (Musim dingin). Narasi: Di dasar danau yang membeku, lumpur danau terus menghasilkan gas metan sepanjang musim dingin. Gas itu naik perlahan lalu terperangkap menjadi gelembung-gelembu...",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/bab-1.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · MENCair MELEPASKAN SUARA — Es tipis bernyanyi.",
+   "description": "Footage bab: Es tipis bernyanyi. (Musim semi). Narasi: Saat musim semi tiba, lapisan es menipis dan melepaskan gelembung-gelembung yang terperangkap satu per satu. Setiap pelepasan membuat es di sekitarnya bergetar ...",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/bab-2.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TERJADI DI MANA-MANA — Tak hanya satu danau.",
+   "description": "Footage bab: Tak hanya satu danau. (Belahan utara). Narasi: Fenomena ini terdokumentasi dari danau Alaska, Kanada, Skandinavia, hingga pegunungan Alpen. Es laut yang retak dan mencair juga mengeluarkan bunyi-bunyi khas s...",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/bab-3.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · MENJADI PENANDA MUSIM — Bunyi sebagai kalender.",
+   "description": "Footage bab: Bunyi sebagai kalender. (Iklim dan waktu). Narasi: Bunyi es menjadi penanda pendengaran bahwa musim semi benar-benar tiba di danau utara. Perubahan waktu mencair dari tahun ke tahun turut terbaca dalam bunyi-bun...",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/bab-4.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Musim semi terdengar sebelum terlihat.",
+   "description": "Footage penutup jawaban: Gelembung metan yang lepas membuat es bernyanyi turun naik. Fenomena ini menyebar di danau-danau belahan utara....",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/vonis.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Es adalah alat musik musiman.",
+   "description": "Footage sesudahnya: Setiap musim semi danau memainkan lagu pelepasan gelembungnya. Pendengar di tepi danau tahu musim telah berganti dari suaranya....",
+   "expectedFile": "footage/es-berbunyi-danau-mencair/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/es-berbunyi-danau-mencair/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

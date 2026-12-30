@@ -1,0 +1,261 @@
+{
+ "slug": "komodo-kadal-terbesar",
+ "channel": "korex",
+ "title": "Komodo — Kadal Terbesar yang Beracun",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 3,
+  "existingPhotoFiles": 3,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Di NTT hidup kadal raksasa: panjangnya bisa 3 meter. Lidahnya bercabang dua dan terus menjilat udara — bukan gaya, itu alat navigasi. Komodo mencium bau bangkai dari jarak kilometeran.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · SEBESAR APA? — Tiga meter, tujuh puluh kilogram.",
+   "dateLabel": "Jantan besar",
+   "brief": "Komodo jantan besar bisa mencapai panjang sekitar tiga meter dari ujung moncong ke ujung ekor. Beratnya sendiri dapat melebihi 70 kilogram — sebesar orang dewasa. Tidak ada kadal lain yang masih hidup yang sebesar ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Komodo dragon",
+    "title": "archive.org:TikTok-7127490757119757610 — Replying to @christophermena62 Komodo Dragon Fruit exceeded my expectations! so dang happy 😃 #megsmashables #mashables #dragonfruit #komododragon #ReTokforNature",
+    "sourceUrl": "https://archive.org/download/TikTok-7127490757119757610/7127490757119757610.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · HIDUNG SEJATI — Mencium dari kilometer jauhnya.",
+   "dateLabel": "Lidah bercabang dua",
+   "brief": "Komodo terus menjilat udara dengan lidah bercabangnya yang berwarna kuning. Partikel bau ditangkap lalu dibawa ke organ penciuman di langit-langit mulut. Dengan cara itu ia bisa menemukan bangkai atau mangsa dari jarak beberapa kilometer.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Komodo dragon",
+    "title": "archive.org:Ohx0oM3okah4Ca9tohc3 — The Komodo Dragon | Educational Video for Kids.",
+    "sourceUrl": "https://archive.org/download/Ohx0oM3okah4Ca9tohc3/The%20Komodo%20Dragon%20%7C%20Educational%20Video%20for%20Kids.-DLXsisLBfiw-nomusic.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · SANG PEMBURU SABAR — Mengintai, menyerang, menunggu.",
+   "dateLabel": "Mamalia besar",
+   "brief": "Mangsanya adalah hewan besar seperti rusa dan kerbau. Serangan komodo sering berupa gigitan cepat, lalu ia mengikuti mangsa yang melemah. Strategi ini hemat energi: tidak perlu mengejar lama-lama.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BERACUN, NYATA — Bukan sekadar infeksi.",
+   "dateLabel": "Kelenjar di rahang",
+   "brief": "Dulu orang mengira air liur komodo mematikan karena infeksi. Kajian anatomis modern menemukan kelenjar bisa di rahang bawahnya. Bisanya membantu mencegah perdarahan berhenti dan melemahkan mangsa — racun sungguhan, bukan mitos.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Raksasa yang lebih halus dari kelihatannya.",
+   "dateLabel": "NTT",
+   "brief": "Komodo adalah kadal terbesar di Bumi: besar, berindra tajam, dan kini terbukti beracun. Di pulau-pulau NTT, ia tetap penguasa puncak rantai makanan.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Komodo dragon",
+    "title": "archive.org:pxl-20260113-222719226 — Loose Komodo Dragon - Prank Call",
+    "sourceUrl": "https://archive.org/download/pxl-20260113-222719226/PXL_20260113_222719226.ia.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dilindungi di taman nasional.",
+   "dateLabel": "Taman Nasional Komodo",
+   "brief": "Populasi liar komodo diperkirakan beberapa ribu ekor dan dilindungi di Taman Nasional Komodo. Mengamati dari jauh dengan pemandu adalah cara aman menikmatinya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing-file-source-known",
+   "previousSource": {
+    "tier": "authentic",
+    "query": "Komodo Island",
+    "title": "archive.org:uberscubakomod — Komodo Island is ranked among the top 10 diving destinations.",
+    "sourceUrl": "https://archive.org/download/uberscubakomod/Uberscubo.mp4",
+    "mime": "video/mp4",
+    "note": "Sumber ditemukan panen sebelumnya. Unduh ulang ke targetPath bila masih relevan; potong/klip per slot saat download."
+   }
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Komodo raksasa",
+   "caption": "Kadal terbesar yang masih hidup, hanya ditemukan di beberapa pulau di NTT.",
+   "role": "KADAL TERBESAR DI DUNIA",
+   "wikiTitle": "Komodo dragon",
+   "sourceUrl": "https://globalconservation.org/endangered-species/komodo-dragon",
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/657b302ad0d11e71b22b40c3/ca5776fd-62f0-498a-bfb8-0322816e1d42/photo_1539.jpg",
+   "pageTitle": "Komodo Dragon - Global Conservation",
+   "credit": "globalconservation.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/komodo-raksasa.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/202306_Varanus_komodoensis.jpg?width=1400",
+   "existingFile": "photos/komodo-raksasa.jpg",
+   "sizeBytes": 585504,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/komodo-raksasa.jpg",
+   "searchQuery": "Komodo dragon komodo"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Lidah bercabang",
+   "caption": "Indra penciuman komodo yang bekerja dengan menjilat udara dan membaca partikel bau.",
+   "role": "INDRA PENCIUMAN",
+   "wikiTitle": "Komodo dragon",
+   "sourceUrl": "https://gomadnomad.com/2012/11/27/need-to-know-komodo-dragon-indonesia/?shared=email&msg=fail",
+   "imageUrl": "https://gomadnomad.com/wp-content/uploads/2012/11/Komodo-Dragon-Indonesia-9.jpg",
+   "pageTitle": "What you need to know about the Komodo Dragon - GoMad Nomad Travel Mag",
+   "credit": "gomadnomad.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/lidah-bercabang.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/202306_Varanus_komodoensis.jpg?width=1400",
+   "existingFile": "photos/lidah-bercabang.jpg",
+   "sizeBytes": 585504,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/lidah-bercabang.webp",
+   "searchQuery": "Komodo dragon komodo"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Pulau Komodo dan Rinca, NTT",
+   "caption": "Habitat utama komodo liar di Taman Nasional Komodo.",
+   "role": null,
+   "wikiTitle": "Komodo Island",
+   "sourceUrl": "https://indonesiaimpressiontour.com/destinations/discover-komodo-island/",
+   "imageUrl": "https://indonesiaimpressiontour.com/wp-content/uploads/2020/03/Komodo.jpg",
+   "pageTitle": "Discover Komodo in Rinca Island I Indonesia Impression",
+   "credit": "indonesiaimpressiontour.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pulau-komodo-dan-rinca-ntt",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pulau-komodo-dan-rinca-ntt.jpg",
+   "searchQuery": "Komodo Island komodo"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Kelenjar bisa komodo",
+   "caption": "Hasil kajian anatomis yang menunjukkan komodo memiliki bisa untuk melemahkan mangsa.",
+   "role": null,
+   "wikiTitle": "Komodo dragon",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Komodo_dragon",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg",
+   "pageTitle": "File:202306 Varanus komodoensis.jpg",
+   "credit": "James Jolokia ( james1203 )",
+   "license": "CC BY 4.0",
+   "targetPath": "photos/kelenjar-bisa-komodo.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/202306_Varanus_komodoensis.jpg?width=1400",
+   "existingFile": "photos/kelenjar-bisa-komodo.jpg",
+   "sizeBytes": 585504
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

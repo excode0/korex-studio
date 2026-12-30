@@ -1,0 +1,59 @@
+DOWNLOAD LIST — venus-panas-terbakar (channel korex)
+Judul: Venus — Planet Terpanas, Bukan Merkurius
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Venus, Venus
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Merkurius paling dekat Matahari, tapi bukan yang terpanas. Venus yang lebih jauh justru membakar pada lebih dari 460 derajat — cukup panas u
+     Isi narasi:  Venus — Planet Terpanas, Bukan Merkurius
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Jarak bukan satu-satunya variabel.
+     Isi narasi:  Merkurius mengorbit paling dekat Matahari. Namun suhu rata-rata Venus jauh melampaui Merkurius. Atmosfer tebal Venus memerangkap panas jauh lebih efektif daripa
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tekanan 92 kali Bumi.
+     Isi narasi:  Atmosfer Venus hampir seluruhnya karbon dioksida dengan tekanan permukaan sekitar 92 bar. Gas itu memerangkap radiasi inframerah yang terpantul dari permukaan. 
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Tak sampai menyentuh tanah.
+     Isi narasi:  Awan Venus mengandung asam sulfat yang membentuk hujan asam. Setetes pun menguap jauh sebelum mencapai permukaan yang membara. Hujan paling dramatis di tata sur
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Satu hari > satu tahun di sana.
+     Isi narasi:  Venus berotasi sangat lambat dan mundur, berlawanan dengan planet lain. Satu hari sideris Venus lebih panjang daripada satu tahun orbitnya mengelilingi Matahari
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Terpanas karena terperangkap.
+     Isi narasi:  Atmosfer CO2 raksasa membuat Venus lebih panas dari Merkurius. 464 derajat dan hujan yang menguap adalah fisika yang dibawa ke ekstrem.
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Dipetakan radar menembus awan.
+     Isi narasi:  Wahana pemetaan radar menembus awan tebal Venus dan memetakan permukaannya. Planet terpanas itu kini dibaca dari orbit, selapis demi selapis.
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

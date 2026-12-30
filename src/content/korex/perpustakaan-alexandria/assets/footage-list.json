@@ -1,0 +1,220 @@
+{
+ "slug": "perpustakaan-alexandria",
+ "channel": "korex",
+ "title": "Perpustakaan Alexandria — Kota Ilmu yang Hilang Perlahan",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 1,
+  "existingPhotoFiles": 1,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Terbakar sekali lalu hilang? Itu cerita populernya. Kenyataannya perpustakaan terbesar dunia kuno itu merosot selama ±700 tahun — dari kebakaran gudang 48 SM sampai dananya dipangkas — sampai gulungannya hilang satu demi satu. Jadi apa yang",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · MENGUMPULKAN SELURUH DUNIA — Ambisinya mustahil dan indah.",
+   "dateLabel": "Awal abad ke-3 SM",
+   "brief": "Penguasa Ptolemeus membangun perpustakaan untuk mengumpulkan salinan setiap buku di dunia beradab. Kapal yang merapat diperiksa dan gulungannya disalin, kadang ditahan aslinya. Hasilnya ratusan ribu gulungan versi taksiran kuno.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · UNIVERSITAS PERTAMA — Pemikir tinggal dan meneliti.",
+   "dateLabel": "Mouseion",
+   "brief": "Perpustakaan adalah jantung Mouseion, kompleks tempat ilmuwan tinggal dan dibiayai negara. Astronom, matematikawan, dan ahli bahasa bekerja di sini bersama. Alexandria menjadi ibu kota intelektual Mediterania.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · API CAESAR BUKAN AKHIR — Gudang terbakar, induk selamat sebagian.",
+   "dateLabel": "48 SM dan sesudahnya",
+   "brief": "Kebakaran masa kampanye Caesar pada 48 SM membakar gudang buku di pelabuhan. Perpustakaan induknya rusak namun tidak lenyap seketika. Kemunduran sesungguhnya berjalan pelan selama berabad-abad sesudahnya.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · LEGENDA PEMBAKARAN TUNGGAL — Sejarawan menilai belakangan.",
+   "dateLabel": "642 M yang populer",
+   "brief": "Kisah pembakaran total oleh penakluk Arab pada 642 M baru muncul berabad kemudian. Sejarawan modern umumnya menilai itu legenda belakangan. Kenyataannya institusi itu telah memudar jauh sebelum 642 M.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Hilangnya pelan, bukan sekejap.",
+   "dateLabel": "Alexandria, Mesir",
+   "brief": "Perpustakaan terbesar kuno itu mengering selama berabad-abad oleh politik, api gudang, dan dana. Legenda satu api besar adalah cerita yang terlalu mudah untuk tragedi yang kompleks.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Nama besarnya hidup lagi.",
+   "dateLabel": "Alexandria Modern",
+   "brief": "Bibliotheca Alexandrina modern dibuka 2002 di dekat lokasi lamanya. Mimpi mengumpulkan pengetahuan dunia itu belum selesai di zaman kita.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Perpustakaan Agung",
+   "caption": "Perpustakaan kuno terbesar untuk mengumpulkan karya seluruh dunia beradab.",
+   "role": "±300 SM",
+   "wikiTitle": "Great Library of Alexandria",
+   "sourceUrl": "https://www.luxorandaswan.com/blog/alexandria-attraction/library",
+   "imageUrl": "https://www.luxorandaswan.com/images/16587734190Eq4zdyjXEAUrnu6.jpg",
+   "pageTitle": "Alexandria Library History Alexandria Attraction Luxor and Aswan Travel",
+   "credit": "www.luxorandaswan.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/perpustakaan-agung",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/perpustakaan-agung.jpg",
+   "searchQuery": "Great Library of Alexandria alexandria"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Mouseion",
+   "caption": "Kompleks institusi ilmuwan dan perpustakaan tempat para pemikir tinggal.",
+   "role": "PUSAT RISET KUNO",
+   "wikiTitle": "Great Library of Alexandria",
+   "sourceUrl": "https://www.thegeographicalcure.com/post/library-of-alexandria-what-happened",
+   "imageUrl": "https://www.thegeographicalcure.com/wp-content/uploads/2026/03/Red-Minimalist-Merry-Christmas-Facebook-Post-9.jpeg",
+   "pageTitle": "The Great Library of Alexandria: Myth, Loss, and Reality - The Geographical Cure",
+   "credit": "www.thegeographicalcure.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/mouseion",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/mouseion.jpg",
+   "searchQuery": "Great Library of Alexandria alexandria"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Alexandria, Mesir",
+   "caption": "Kota pelabuhan Mediterania tempat perpustakaan itu berdiri.",
+   "role": null,
+   "wikiTitle": "Alexandria",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alexandria",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+   "pageTitle": "File:San Stefano Grand Plaza.JPG",
+   "credit": "TheEgyptian",
+   "license": "CC BY-SA 3.0",
+   "targetPath": "photos/alexandria-mesir.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Stefano_Grand_Plaza.JPG?width=1400",
+   "existingFile": "photos/alexandria-mesir.jpg",
+   "sizeBytes": 392799
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Gulungan yang dikumpulkan",
+   "caption": "Upaya sistematis Ptolemeus menyalin buku dari seluruh dunia kuno untuk perpustakaan.",
+   "role": null,
+   "wikiTitle": "Great Library of Alexandria",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Great_Library_of_Alexandria",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/gulungan-yang-dikumpulkan",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

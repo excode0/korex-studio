@@ -1,0 +1,79 @@
+{
+ "slug": "sinyal-wow-1977",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"15 Agustus 1977: sinyal radio 72 detik dari arah bintang samar. Peneliti Jerry Ehman menuliskan kata ‘Wow!’ dengan pena ...\"",
+   "expectedFile": "footage/sinyal-wow-1977/prolog.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · 72 DETIK YANG GANJIL — Teleskop part time menangkap penuh.",
+   "description": "Footage bab: Teleskop part time menangkap penuh. (15 Agustus 1977). Narasi: Sinyal muncul 72 detik — tepat selama jendela pengamatan teleskop itu melewati titik langitnya. Kekuatannya sekitar 30 kali derau latar biasa. Durasi persis itu...",
+   "expectedFile": "footage/sinyal-wow-1977/bab-1.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · FREKUENSI HIDROGEN — Saluran natural alam semesta.",
+   "description": "Footage bab: Saluran natural alam semesta. (±1420 MHz). Narasi: Sinyal terpusat pada 1420 MHz, frekuensi garis hidrogen di alam semesta. Frekuensi itu sering disebut ‘lubang air’ dalam pencarian kecerdasan luar Bumi. Posisin...",
+   "expectedFile": "footage/sinyal-wow-1977/bab-2.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · WOW! DITULISKAN TANGAN — Satu kata di pinggir data.",
+   "description": "Footage bab: Satu kata di pinggir data. (Jerry Ehman). Narasi: Melihat deretan angka menonjol di cetak komputer, Jerry Ehman melingkari barisnya dan menulis Wow!. Cor six angka 6EQUJ5 itu menjadi ikon pencarian zek. Foto co...",
+   "expectedFile": "footage/sinyal-wow-1977/bab-3.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · TAK PERNAH KEMBALI — Masih misteri resmi.",
+   "description": "Footage bab: Masih misteri resmi. (Pengamatan ulang). Narasi: Teleskop itu dan teleskop lain mengintai arah yang sama berkali-kali sesudahnya. Tidak ada sinyal berulang sekuat itu yang terkonfirmasi. Sumber resminya tetap ...",
+   "expectedFile": "footage/sinyal-wow-1977/bab-4.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 72 detik yang belum terjawab.",
+   "description": "Footage penutup jawaban: Sinyal sekuat itu pada frekuensi hidrogen tidak pernah terulang terkonfirmasi. Wow! tetap menjadi misteri resmi astronomi radio — satu kata ...",
+   "expectedFile": "footage/sinyal-wow-1977/vonis.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Buruh pencarian terus berjalan.",
+   "description": "Footage sesudahnya: Pencarian sinyal luar Bumi terus dilanjutkan teleskop modern di seluruh dunia. Coretan Wow! itu masih menjadi pembuka setiap kuliah SETI....",
+   "expectedFile": "footage/sinyal-wow-1977/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/sinyal-wow-1977/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

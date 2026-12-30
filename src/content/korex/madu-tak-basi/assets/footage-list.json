@@ -1,0 +1,232 @@
+{
+ "slug": "madu-tak-basi",
+ "channel": "korex",
+ "title": "Madu — Makanan yang Hampir Tak Pernah Basi",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Madu Mesir kuno berusia ribuan tahun masih bisa dimakan. Madu sangat rendah air, cukup asam, dan lebah menambahkan senyawa peroksida. Resep yang membuat bakteri dan jamur sulit hidup di dalamnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · POT DARI MAKAM MESIR — Masih bisa dituang.",
+   "dateLabel": "Ribuan tahun lalu",
+   "brief": "Arkeolog menemukan pot madu di makam Mesir kuno berumur ribuan tahun. Isinya dilaporkan masih cair dan manis menurut literatur populer. Tidak ada makanan lain dari zaman itu yang bertahan semenarik ini.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · TERLALU KERING UNTUK HIDUP — Mikroba kehausan.",
+   "dateLabel": "Aktivitas air ±0,6",
+   "brief": "Madu hanya mengandung sekitar 17% air. Hampir semua bakteri dan jamur butuh air lebih banyak untuk tumbuh. Madu praktis mengeringkan mikroba yang mencoba hidup di dalamnya.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · ASAM DAN PEROKSIDA — Dua lapis pertahanan.",
+   "dateLabel": "pH 3,2–4,5",
+   "brief": "Madu bersifat asam dengan pH sekitar tiga sampai empat setengah. Enzim lebah juga menghasilkan hidrogen peroksida dalam jumlah kecil. Asam plus peroksida adalah lingkungan yang sangat tidak ramah bagi kuman.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · BUKAN ABADI MUTLAK — Awet bukan berarti sempurna.",
+   "dateLabel": "Kualitas berubah",
+   "brief": "Selama ribuan tahun madu tetap aman secara kimiawi untuk banyak kasus. Namun rasa, aroma, dan warna dapat berubah seiring waktu. Jangan meniru penggalian makam: madu kuno dinilai ahli pangan sebelum disentuh.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Resep awet dari lebah dan kimia.",
+   "dateLabel": "Kimia Pangan",
+   "brief": "Air sangat rendah, asam, dan peroksida membuat madu hampir tak bisa dibusukkan. Ribuan tahun dalam makam adalah bukti terlama atas resep itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Madu tetap dipelajari.",
+   "dateLabel": "Riset Pangan",
+   "brief": "Sifat antimikroba madu diteliti untuk aplikasi medis dan pengawetan. Lebah telah mempraktikkan kimia pangan jauh sebelum manusia menamakannya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Madu Mesir kuno",
+   "caption": "Contoh madu arkeologis berumur ribuan tahun yang dilaporkan masih terawetkan.",
+   "role": "±3.000 TAHUN (POPULER)",
+   "wikiTitle": "Honey",
+   "sourceUrl": "https://www.arcamax.com/homeandleisure/recipes/varietymenu/s-2082970?print",
+   "imageUrl": "https://resources.arcamax.com/newspics/162/16289/1628971.jpg",
+   "pageTitle": "Environmental Nutrition: The sweet facts about honey Variety Menu ArcaMax Publishing",
+   "credit": "www.arcamax.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/madu-mesir-kuno.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Runny_hunny.jpg?width=1400",
+   "existingFile": "photos/madu-mesir-kuno.jpg",
+   "sizeBytes": 977498,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/madu-mesir-kuno.jpg",
+   "searchQuery": "Honey"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Hidrogen peroksida madu",
+   "caption": "Senyawa antibakteri alami hasil enzim glukosa oksidase lebah.",
+   "role": "PERTAHANAN KIMIA",
+   "wikiTitle": "Honey",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Honey",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+   "pageTitle": "File:Runny hunny.jpg",
+   "credit": "Scott Bauer, USDA ARS",
+   "license": "Public domain",
+   "targetPath": "photos/hidrogen-peroksida-madu.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Runny_hunny.jpg?width=1400",
+   "existingFile": "photos/hidrogen-peroksida-madu.jpg",
+   "sizeBytes": 977498
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Makam Mesir kuno",
+   "caption": "Lokasi penemuan pot madu arkeologis yang terawetkan.",
+   "role": null,
+   "wikiTitle": "Honey",
+   "sourceUrl": "https://www.beepods.com/pair-honey-and-savor-the-sweetness/",
+   "imageUrl": "https://www.beepods.com/wp-content/uploads/meggyn-pomerleau-ofAvwoZBTLI-unsplash-scaled.jpg",
+   "pageTitle": "3 New Ways to Pair Honey With Your Favorite Foods",
+   "credit": "www.beepods.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/makam-mesir-kuno.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Runny_hunny.jpg?width=1400",
+   "existingFile": "photos/makam-mesir-kuno.jpg",
+   "sizeBytes": 977498,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/makam-mesir-kuno.jpg",
+   "searchQuery": "Honey"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Aktivitas air rendah",
+   "caption": "Kadar air madu yang terlalu rendah bagi kebanyakan mikroba untuk tumbuh.",
+   "role": null,
+   "wikiTitle": "Honey",
+   "sourceUrl": "https://www.puriya.com/pages/honey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1072/6798/files/Honey_large.jpg?v=1559286350",
+   "pageTitle": "Honey- Puriya",
+   "credit": "www.puriya.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/aktivitas-air-rendah.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Runny_hunny.jpg?width=1400",
+   "existingFile": "photos/aktivitas-air-rendah.jpg",
+   "sizeBytes": 977498,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/aktivitas-air-rendah.jpg",
+   "searchQuery": "Honey"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

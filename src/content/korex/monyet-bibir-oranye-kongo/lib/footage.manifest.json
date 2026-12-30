@@ -1,0 +1,79 @@
+{
+ "slug": "monyet-bibir-oranye-kongo",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Bibinya oranye menyala. Monyet langka Kongo ini lama dikenal warga sebagai Likweli — sains baru mengakuinya sebagai spes...\"",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/prolog.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · DIKENAL WARGA, TAK DIKENAL SAINS — Nama lokal lebih dulu ada.",
+   "description": "Footage bab: Nama lokal lebih dulu ada. (Kongo). Narasi: Masyarakat setempat lama mengenal satwa berbibir oranye ini dengan nama Likweli. Ilmu pengetahuan formal belum pernah mengakuinya sebagai spesies tersendiri. Ke...",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/bab-1.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JARANG TERLIHAT — Sulit dijumpai peneliti.",
+   "description": "Footage bab: Sulit dijumpai peneliti. (Hutan dalam Kongo). Narasi: Likweli sangat jarang terlihat sehingga belum pernah berhasil diidentifikasi resmi oleh ilmuwan. Penampilannya yang mirip kerabatnya menutupi perbedaan spesiesn...",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/bab-2.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · TIGA BUKTI SEKALIGUS — 2026 dikonfirmasi.",
+   "description": "Footage bab: 2026 dikonfirmasi. (Suara, foto, genetik). Narasi: Para peneliti menggunakan rekaman suara, fotografi, dan analisis genetik mendalam untuk memastikannya. Ketiga lapis bukti itu bersepakat Likweli adalah spesies ...",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/bab-3.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BIBIR ORANYE JADI NAMA — Dari nama lokal ke sains.",
+   "description": "Footage bab: Dari nama lokal ke sains. (Likweli resmi). Narasi: Ciri bibir oranye yang menyala menjadi penanda visual paling khas spesies ini. Nama lokal Likweli dipertahankan dalam pengakuan ilmiahnya. Hutan Kongo kembali m...",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/bab-4.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dikenal warga, diakui sains.",
+   "description": "Footage penutup jawaban: Likweli naik dari nama lokal menjadi spesies terkonfirmasi pada 2026. Suara, foto, dan genetik bersama-sama menandatangani pengakuannya....",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/vonis.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Hutan Kongo masih menyimpan daftar.",
+   "description": "Footage sesudahnya: Para ilmuwan memperkirakan spesies lain di hutan Kongo masih menunggu pengakuan serupa. Setiap konfirmasi baru menulis ulang peta kehidupan ...",
+   "expectedFile": "footage/monyet-bibir-oranye-kongo/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/monyet-bibir-oranye-kongo/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

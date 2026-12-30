@@ -1,0 +1,232 @@
+{
+ "slug": "pareidolia-wajah-awan",
+ "channel": "korex",
+ "title": "Pareidolia — Otak yang Melihat Wajah di Mana-mana",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 4,
+  "existingPhotoFiles": 4,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Kamu melihat wajah tersenyum di awan, di permukaan Bulan, bahkan di stopkontak listrik. Itu pareidolia: otak manusia yang sangat peka terhadap pola wajah sampai pola acak pun diterjemahkannya sebagai wajah. Lebih baik salah melihat wajah da",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · WAJAH DI MANA-MANA — Dua titik mata, satu garis mulut.",
+   "dateLabel": "Awan sampai stopkontak",
+   "brief": "Otak membaca dua titik di atas satu garis lengkung sebagai wajah. Pola itu muncul di awan, permukaan Bulan, dan benda buatan manusia. Begitu pola cocok, wajah langsung ‘terlihat’.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · AREA KHUSUS WAJAH — Modul deteksi wajah.",
+   "dateLabel": "Fusiform face area",
+   "brief": "Otak manusia punya region khusus yang sangat responsif terhadap pola wajah. Region ini menyala bahkan untuk wajah semu pada objek acak. Pencitraan otak memperlihatkan aktivasi itu dalam eksperimen.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · LEBIH BAIK SALAH POSITIF — Aman daripada akurat.",
+   "dateLabel": "Logika evolusi",
+   "brief": "Bagi nenek moyang, melewatkan wajah musuh jauh lebih berbahaya daripada salah melihat wajah. Sistem deteksi yang terlalu peka menurunkan risiko kegagalan fatal. Pareidolia adalah harga dari kewaspadaan yang murah.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · SENI DAN MISTIK — Dari Bulan sampai lukisan.",
+   "dateLabel": "Dimanfaatkan budaya",
+   "brief": "Manusia menamai wajah di Bulan sebagai ‘Pria di Bulan’ dalam banyak budaya. Seniman memakai pareidolia untuk membuat objek terasa hidup. Kecenderungan yang sama juga melahirkan klaim penampakan pada foto acak.",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Otak adalah pendeteksi wajah berlebihan.",
+   "dateLabel": "Persepsi",
+   "brief": "Dua titik dan satu lengkung cukup untuk menyulut modul wajah. Pareidolia adalah bukti sistem persepsi memilih aman daripada akurat.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Dipakai dalam desain produk.",
+   "dateLabel": "Desain",
+   "brief": "Desainer sadar produk bisa ‘berwajah’ tanpa sengaja dan mengaturnya. Setiap benda dengan dua lampu dan satu grille ikut aturan pareidolia.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Fusiform face area",
+   "caption": "Region otak yang khusus merespons pola wajah.",
+   "role": "PEMDAAN WAJAH",
+   "wikiTitle": "Pareidolia",
+   "sourceUrl": "https://www.aarp.org/brain-health-action/action-of-the-week/pareidolia/",
+   "imageUrl": "https://aarp.widen.net/content/itygvsnlpt/jpeg/1140-pareidolia.jpg?crop=true&amp;anchor=0,0&amp;q=80&amp;color=ffffffff&amp;u=xp0vsk&amp;w=1140&amp;h=655",
+   "pageTitle": "Brain Health Action - See What Pareidolia Can Do",
+   "credit": "www.aarp.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/fusiform-face-area.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Felsengesicht_von_Dwejra_(Gozo,_Malta).jpg?width=1400",
+   "existingFile": "photos/fusiform-face-area.jpg",
+   "sizeBytes": 774314,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/fusiform-face-area.jpg",
+   "searchQuery": "Pareidolia"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Wajah di Bulan",
+   "caption": "Contoh klasik pareidolia pada permukaan Bulan yang menyerupai wajah.",
+   "role": "MAN IN THE MOON",
+   "wikiTitle": "Pareidolia",
+   "sourceUrl": "https://www.boredpanda.com/funny-pareidolia-pics/?ref=upstract.com",
+   "imageUrl": "https://static.boredpanda.com/blog/wp-content/uploads/2023/10/funny-pareidolia-pics-18-653ec276f1739__700.jpg",
+   "pageTitle": "50 Hilarious Examples Of Pareidolia That Prove Our Brains Will Truly Come Up With Anything Bored Panda",
+   "credit": "www.boredpanda.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/wajah-di-bulan.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Felsengesicht_von_Dwejra_(Gozo,_Malta).jpg?width=1400",
+   "existingFile": "photos/wajah-di-bulan.jpg",
+   "sizeBytes": 774314,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/wajah-di-bulan.jpg",
+   "searchQuery": "Pareidolia"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Awan dan permukaan Bulan",
+   "caption": "Objek acak yang paling sering dibaca otak sebagai wajah.",
+   "role": null,
+   "wikiTitle": "Pareidolia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pareidolia",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Felsengesicht_von_Dwejra_(Gozo,_Malta).jpg",
+   "pageTitle": "File:Felsengesicht von Dwejra (Gozo, Malta).jpg",
+   "credit": "Merlingenial",
+   "license": "CC BY-SA 4.0",
+   "targetPath": "photos/awan-dan-permukaan-bulan.jpg",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Felsengesicht_von_Dwejra_(Gozo,_Malta).jpg?width=1400",
+   "existingFile": "photos/awan-dan-permukaan-bulan.jpg",
+   "sizeBytes": 774314
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Pencitraan FFA",
+   "caption": "Data fMRI yang menunjukkan aktivasi area wajah saat subjek melihat pola wajah semu.",
+   "role": null,
+   "wikiTitle": "Pareidolia",
+   "sourceUrl": "https://www.sciencealert.com/turns-out-our-brains-+perceive-the-faces-of-pareidolia-with-an-unfortunate-side-of-gender-bias",
+   "imageUrl": "https://www.sciencealert.com/images/2022-02/face-pareidolia.jpg",
+   "pageTitle": "The Mysterious 'Pareidolia' Phenomenon Turns Out to Have a Surprising Bias : ScienceAlert",
+   "credit": "www.sciencealert.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/pencitraan-ffa.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Felsengesicht_von_Dwejra_(Gozo,_Malta).jpg?width=1400",
+   "existingFile": "photos/pencitraan-ffa.jpg",
+   "sizeBytes": 774314,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/pencitraan-ffa.jpg",
+   "searchQuery": "Pareidolia"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

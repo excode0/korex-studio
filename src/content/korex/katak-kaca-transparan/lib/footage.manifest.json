@@ -1,0 +1,79 @@
+{
+ "slug": "katak-kaca-transparan",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Organ dalamnya terlihat dari luar. Katak kaca berkulit transparan memperlihatkan jantung dan ususnya tembus pandang....\"",
+   "expectedFile": "footage/katak-kaca-transparan/prolog.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · PERUT TEMBUS PANDANG — Jantung berdetak tampak.",
+   "description": "Footage bab: Jantung berdetak tampak. (Organ terlihat luar). Narasi: Kulit perut katak kaca sangat transparan sehingga jantungnya yang berdenyut, usus, dan organ-organ dalamnya terlihat jelas dari luar tubuhnya. Pembuluh darah da...",
+   "expectedFile": "footage/katak-kaca-transparan/bab-1.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · TIDUR TERBALIK DI BAWAH DAUN — Samar cahaya hijau.",
+   "description": "Footage bab: Samar cahaya hijau. (Siang hari Centrolenidae). Narasi: Pada siang hari katak kaca tidur menempel terbalik di permukaan bawah daun-daun sungai hutan hujan tempat tinggalnya yang lembab itu. Transparansi tubuhnya memb...",
+   "expectedFile": "footage/katak-kaca-transparan/bab-2.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · AKTIF MALAM DI SUNGAI KECIL — Berkembang biak torus... suara.",
+   "description": "Footage bab: Berkembang biak torus... suara. (Berburu serangga sungai). Narasi: Pada malam hari katak kaca menjadi aktif di sungai-sungai kecil hutan hujan berburu serangga kecil di tepi-tepi perairannya yang jernih itu. Jantan-jantan katak...",
+   "expectedFile": "footage/katak-kaca-transparan/bab-3.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · RATUSAN SPESIES HUTAN HUJAN — Beragam transparansi.",
+   "description": "Footage bab: Beragam transparansi. (Centrolenidae Amerika). Narasi: Keluarga katak kaca Centrolenidae mencakup ratusan spesies di hutan-hutan hujan Amerika Tengah dan Selatan yang lingkungannya beragam. Setiap spesiesnya memilik...",
+   "expectedFile": "footage/katak-kaca-transparan/bab-4.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Organ dalamnya terlihat dari luar kulitnya.",
+   "description": "Footage penutup jawaban: Katak kaca Centrolenidae berkulit perut transparan tembus pandang memperlihatkan jantung dan organ dalamnya yang berdenyut terlihat dari lua...",
+   "expectedFile": "footage/katak-kaca-transparan/vonis.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Katak hidup yang tembus pandang.",
+   "description": "Footage sesudahnya: Di bawah daun sungai hutan hujan Amerika katak kaca tertidur transparan membaurkan siluetnya dengan cahaya hijau daun di atasnya. Jantung mu...",
+   "expectedFile": "footage/katak-kaca-transparan/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/katak-kaca-transparan/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

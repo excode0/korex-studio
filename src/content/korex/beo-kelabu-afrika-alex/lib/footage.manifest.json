@@ -1,0 +1,79 @@
+{
+ "slug": "beo-kelabu-afrika-alex",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"100 kata dipahaminya. Alex beo kelabu Afrika belajar seratus kata dengan pemahaman konsep warna bentuk jumlahnya....\"",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/prolog.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · ALEX BELAJAR KATA — Pertama kata benda.",
+   "description": "Footage bab: Pertama kata benda. (Pepperberg mengajarinya). Narasi: Alex menjadi murid pertama Irene Pepperberg yang mengajarkan bahasa Inggris kepadanya melalui pelatihan model-rival selama berjam-jam setiap hari di laboratorin...",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/bab-1.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · SERATUS KATA DIPAHAMI — Bukan sekadar tiruan.",
+   "description": "Footage bab: Bukan sekadar tiruan. (Konsep warna bentuk jumlah). Narasi: Pada akhirnya Alex menguasai lebih dari seratus kata Inggris yang dipahaminya sebagai label konsep benda, warna, bentuk, bahan, dan jumlah baginya. Ia dapat men...",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/bab-2.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · SETARA ANAK LIMA TAHUN — Uji terkontrol universitas.",
+   "description": "Footage bab: Uji terkontrol universitas. (Kecerdasan kognitif beo). Narasi: Pengujian terkontrol Pepperberg menyimpulkan kecerdasan kognitif Alex setara dengan anak manusia berusia sekitar lima tahun dalam banyak tugasnya. Alex dapat me...",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/bab-3.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · WAFAT 2007 WARISANNYA ABADI — Memahami bahasa hewan berubah.",
+   "description": "Footage bab: Memahami bahasa hewan berubah. (Penelitian tiga dekade). Narasi: Alex wafat pada September 2007 berusia sekitar tiga puluh satu tahun setelah tiga dekade menjadi subjek penelitian Pepperbergnya yang paling terkenal itu. Penel...",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/bab-4.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — 100 kata yang dipahami, bukan ditiru.",
+   "description": "Footage penutup jawaban: Alex beo kelabu Afrika belajar lebih dari seratus kata Inggris dengan pemahaman konsep warna, bentuk, bahan, dan jumlah yang terbukti uji te...",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/vonis.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Beo yang mengerti kata-katanya sendiri.",
+   "description": "Footage sesudahnya: Tidak ada beo lain yang dipelajari sains seintens Alex dalam memahami maknanya kata-kata yang diucapkannya selama tiga dekade laboratoriumny...",
+   "expectedFile": "footage/beo-kelabu-afrika-alex/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/beo-kelabu-afrika-alex/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}

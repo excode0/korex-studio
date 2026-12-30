@@ -1,0 +1,69 @@
+DOWNLOAD LIST — air-terjun-angel-tertinggi (channel korex)
+Judul: Air Terjun Angel — Jatuhan Tertinggi di Dunia
+========================================================================
+
+Tahap unduhan, VO, dan render dikerjakan pemilik proyek.
+Unduh footage ASLI per slot di bawah, lalu taruh di folder ini
+dengan nama PERSIS seperti tertulis (mis. prolog.mp4), lalu jalankan:
+  npm run footage:check
+
+Ketentuan footage:
+  - AUTENTIK (slot prioritas 1-3): benar-benar menggambarkan subjek bab ini
+    (orang/tempat/peristiwa/benda yang disebut narasi) — bukan stok generik.
+  - TEMATIK (slot prioritas 4-5): terkait erat konteks bab (lokasi, institusi,
+    suasana era) — beri label KONTEKS bila bukan peristiwa aslinya.
+  - Format: mp4 disarankan. Webm juga dapat diputar plate Remotion bila
+    disimpan sebagai <slot>.mp4 (terverifikasi). Hindari ogg/theora.
+  - Ukuran: usahakan <= 45 MB per berkas. Vertikal 1080x1920 ideal,
+    16:9 otomatis di-crop cover. Suara asli dibisukan saat render.
+  - Bila sumber sebelumnya ditemukan di bawah, unduh langsung dari URL itu.
+
+Kueri pencarian subjek (untuk footage autentik): Angel Falls, Jimmie Angel, Canaima National Park, Auyán-tepui, Air Terjun Angel
+
+[01] prolog.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Ada air terjun yang airnya tidak pernah menyentuh tanah dengan utuh. Di Angel Falls, air jatuh hampir satu kilometer, lalu berubah jadi kabu
+     Isi narasi:  Air Terjun Angel — Jatuhan Tertinggi di Dunia
+     Sumber ditemukan sebelumnya (authentic): archive.org:lansks-Angel_Falls_Trail_-_Aug._2023 — Angel Falls Trail - Aug. 2023
+       -> https://archive.org/download/lansks-Angel_Falls_Trail_-_Aug._2023/Angel_Falls_Trail_-_Aug._2023.mp4
+     Taruh sebagai: assets/prolog.mp4
+
+[02] bab-1.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tiga Eiffel ditumpuk.
+     Isi narasi:  Total ketinggian Angel Falls sekitar 979 meter dari bibir tepui ke dasar. Jatuhan tak terputusnya saja sekitar 807 meter — tanpa pijakan di tengah. Itu kira-kir
+     Sumber ditemukan sebelumnya (authentic): archive.org:lansks-Lansing_s_Angel_Falls_Trail_-_Spring_time — Lansing's Angel Falls Trail - Spring time!
+       -> https://archive.org/download/lansks-Lansing_s_Angel_Falls_Trail_-_Spring_time/Lansing_s_Angel_Falls_Trail_-_Spring_time.mp4
+     Taruh sebagai: assets/bab-1.mp4
+
+[03] bab-2.mp4  —  AUTENTIK (prioritas)
+     Subjek bab: Tidak semua air sampai bawah.
+     Isi narasi:  Air Sungai Churún mengalir di atas tepui lalu melompat ke jurang. Saking jauhnya jatuh, sebagian besar air pecah menjadi kabut halus sebelum menyentuh tanah. Da
+     Sumber ditemukan sebelumnya (authentic): archive.org:31711159776-offset-9322 — DJThatDude Angel falls asleep clip
+       -> https://archive.org/download/31711159776-offset-9322/31711159776-offset-9322.mp4
+     Taruh sebagai: assets/bab-2.mp4
+
+[04] bab-3.mp4  —  tambahan
+     Subjek bab: Jimmie Angel dan pesawat kecilnya.
+     Isi narasi:  Pada 1933 penerbang Jimmie Angel melaporkan air terjun raksasa ini kepada dunia. Pesawatnya sempat mendarat di atas tepui dan tertahan berminggu-minggu. Nama An
+     Taruh sebagai: assets/bab-3.mp4
+
+[05] bab-4.mp4  —  tambahan
+     Subjek bab: Pulau-meja kuno di langit.
+     Isi narasi:  Angel Falls lahir dari tepui, gunung dengan puncak datar seperti meja. Tepui adalah sisa dataran tinggi purba yang tererosi selama jutaan tahun. Di atasnya meng
+     Taruh sebagai: assets/bab-4.mp4
+
+[06] vonis.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Satu lompatan, hampir satu kilometer.
+     Isi narasi:  Angel Falls adalah jatuhan tanpa putus tertinggi di Bumi. Airnya bahkan tidak sepenuhnya sampai ke tanah — ia menyerah menjadi kabut di tengah jalan.
+     Sumber ditemukan sebelumnya (authentic): archive.org:prkcitut-Angel_Falls_Chad_Michael_Murray_Jessica_Lowndes — Angel Falls Chad Michael Murray & Jessica Lowndes
+       -> https://archive.org/download/prkcitut-Angel_Falls_Chad_Michael_Murray_Jessica_Lowndes/Angel_Falls_Chad_Michael_Murray_Jessica_Lowndes.mp4
+     Taruh sebagai: assets/vonis.mp4
+
+[07] sesudahnya.mp4  —  TEMATIK (prioritas)
+     Subjek bab: Bagian Taman Nasional Canaima.
+     Isi narasi:  Kawasan Canaima adalah Situs Warisan Dunia UNESCO dengan tepui-tepui lain di sekitarnya. Di musim hujan, debit airnya membesar dan kabutnya makin tebal.
+     Sumber ditemukan sebelumnya (authentic): archive.org:vts-1-01-1_20220419_1831 — Angel Falls Hike 11/20/2004 ->FB
+       -> https://archive.org/download/vts-1-01-1_20220419_1831/VTS1_01_3.mp4
+     Taruh sebagai: assets/sesudahnya.mp4
+
+Setelah semua berkas ditaruh: npm run footage:check (menyalin ke public/footage + registry).
+Slot tanpa berkas tetap tampil placeholder berlabel — aman untuk render awal.

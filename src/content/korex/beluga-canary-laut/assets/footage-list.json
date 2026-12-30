@@ -1,0 +1,226 @@
+{
+ "slug": "beluga-canary-laut",
+ "channel": "korex",
+ "title": "Beluga — Kanari Laut Ber170 Suara",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 2,
+  "existingPhotoFiles": 2,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "170 suara dari mulut kecilnya. Beluga Arktik dijuluki kanari laut karena repertoar vokalnya yang sangat luas dan meniru.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · KANARI LAUT ARKTIK — Ratus bunyi berbeda.",
+   "dateLabel": "Julukan pelaut lama",
+   "brief": "Pelaut-pelaut Arktik berabad-abad lalu menjuluki beluga sebagai kanari laut karena keramaian suaranya yang luar biasa di perairan utara. Beluga putih yang kecil itu menghasilkan siulan, dengungan, kicauan, dan bunyi-bunyi lain dalam satu re",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · RATUSAN JENIS VOKALISASI — Siulan dengung jeritan.",
+   "dateLabel": "Repertoar terluas paus",
+   "brief": "Komunikasi sosial beluga mencakup ratusan jenis vokalisasi berbeda yang telah dikatalogkan peneliti akustik mamalia laut modern. Setiap jenis suara memiliki konteks penggunaannya masing-masing dalam komunikasi kelompok sosial beluga Arktik ",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · MENIRU SUARA ASING — Tiruan luar biasa beluga.",
+   "dateLabel": "Bunyi kapal dan manusia",
+   "brief": "Beluga terbukti mampu meniru sumber-sumber suara asing seperti bunyi mesin kapal dan dalam kasus langka bahasa manusia dari sekitarnya. Individu-individu beluga tertentu yang teramati peneliti dapat menghasilkan tiruan bunyi yang sangat mir",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · PUTIH ARKTIK YANG BERBUNYI — Suara diarahkan presisi.",
+   "dateLabel": "Kepala melon berdenyut",
+   "brief": "Kepala beluga yang membulat dengan melon lemak di dahinya berfungsi sebagai lensa akustik pengarah suara vokalisasinya. Melon itu memfokuskan bunyi-bunyi beluga ke arah yang diinginkan untuk komunikasi ekologis bawah air yang kompleks di ke",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Kanari laut beratus suara dari Arktik.",
+   "dateLabel": "Akustik beluga",
+   "brief": "Beluga putih dijuluki kanari laut karena repertoar vokalnya ratusan jenis suara termasuk tiruan bunyi asing yang kompleks. Kepala ber-melonnya memfokuskan bunyi-bunyi itu sebagai lensa akustik komunikasi sosial kelompoknya di perairan dingi",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Paus putih paling cerewet di utara.",
+   "dateLabel": "Arktik dingin",
+   "brief": "Tidak ada mamalia laut lain yang repertoar vokalnya seluas beluga Arktik yang dijuluki kanari laut itu. Siulan dan dengungannya mengisi perairan beku utara dengan komunikasi sosial yang tak pernah berhenti itu.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Beluga kanari laut",
+   "caption": "Paus putih Arktik berjulukan kanari laut karena repertoar vokalnya ratusan jenis suara yang beragam dan meniru.",
+   "role": "RATUSAN SUARA",
+   "wikiTitle": "Beluga whale",
+   "sourceUrl": "https://www.worldwildlife.org/species/whale/beluga/",
+   "imageUrl": "https://assets.worldwildlife.org/www-prd/images/Medium_WW2153556.8d808131.fill-1200x630-c100.jpg",
+   "pageTitle": "Beluga Whale WWF",
+   "credit": "www.worldwildlife.org",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/beluga-kanari-laut.jpg",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Oceanogràfic_29102004.jpg?width=1400",
+   "existingFile": "photos/beluga-kanari-laut.jpg",
+   "sizeBytes": 170272,
+   "engine": "yandex-images",
+   "localFile": "assets/photos/beluga-kanari-laut.jpg",
+   "searchQuery": "Beluga whale beluga"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Vokalisasi beluga beragam",
+   "caption": "Suara-suara siulan dengungan dan tiruan beluga yang membentuk repertoar komunikasi sosial kelompoknya yang kompleks.",
+   "role": "REPERTOAR PANJANG",
+   "wikiTitle": "Beluga vocalizations",
+   "sourceUrl": "https://www.youtube.com/watch?app=desktop&v=1EN0zAegNKI",
+   "imageUrl": "https://i.ytimg.com/vi/1EN0zAegNKI/maxresdefault.jpg",
+   "pageTitle": "Learn About Beluga Whale Vocalizations - Sounds Of The Aquarium - YouTube",
+   "credit": "www.youtube.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/vokalisasi-beluga-beragam",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/vokalisasi-beluga-beragam.jpg",
+   "searchQuery": "Beluga vocalizations beluga"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Laut Arktik dan sub-Arktik",
+   "caption": "Perairan dingin utara tempat beluga putih berkomunikasi vokal beratus-ratus jenis suara antar kelompok sosialnya.",
+   "role": null,
+   "wikiTitle": "Arctic waters",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Arctic_waters",
+   "imageUrl": "https://commons.wikimedia.org/wiki/File:Arctic_Ocean_-_en.png",
+   "pageTitle": "File:Arctic Ocean - en.png",
+   "credit": "CIA",
+   "license": "Public domain",
+   "targetPath": "photos/laut-arktik-dan-sub-arktik.png",
+   "folder": "photos",
+   "status": "available",
+   "downloadUrlHint": "https://commons.wikimedia.org/wiki/Special:FilePath/Arctic_Ocean_-_en.png?width=1400",
+   "existingFile": "photos/laut-arktik-dan-sub-arktik.png",
+   "sizeBytes": 14587
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Rekaman katalog vokalisasi beluga",
+   "caption": "Dokumentasi akustik ratusan jenis suara beluga yang dicatalog peneliti mamalia laut modern di Arktik.",
+   "role": null,
+   "wikiTitle": "Beluga vocal repertoire",
+   "sourceUrl": "https://www.scielo.br/j/paz/a/8vkdN5SKwBnRpgsYpfR78km/?format=html&lang=en&ilang=pt_BR",
+   "imageUrl": "https://minio.scielo.br/documentstore/1807-0205/8vkdN5SKwBnRpgsYpfR78km/0350c9ebc9c9ecfa1c78d9d4ef74879a3f79c9b0.png",
+   "pageTitle": "Brasil - Vocal repertoire and group-specific signature in the Smooth-billed Ani, Crotophaga ani Linnaeus, 1758 (Cuculiformes, Av",
+   "credit": "www.scielo.br",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/rekaman-katalog-vokalisasi-beluga",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/rekaman-katalog-vokalisasi-beluga.png",
+   "searchQuery": "Beluga vocal repertoire"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

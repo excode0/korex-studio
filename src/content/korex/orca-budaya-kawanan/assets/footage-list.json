@@ -1,0 +1,220 @@
+{
+ "slug": "orca-budaya-kawanan",
+ "channel": "korex",
+ "title": "Orca — Budaya Kawanan yang Dipelajari Anaknya",
+ "version": 1,
+ "downloadStage": "paused-by-owner-review",
+ "notes": [
+  "Video autentik (bila ditemukan) ditaruh di assets/videos/<chapterId>.mp4; pada tahap download boleh dipotong/diklip per slot.",
+  "Bila video autentik tidak ditemukan, slot memakai foto asli subjek bab ini dari folder photos/ (lihat fallback tiap slot).",
+  "Pelengkap hanya footage/foto yang terkait erat dengan isi bab; jangan stok generik tak terkait.",
+  "Ilustrasi penjelasan dilapiskan di atas footage asli bila ada; bila tidak ada, ilustrasi scene yang lengkap yang tampil.",
+  "File ini dibuat tanpa jaringan oleh scripts/massgen/make_footage_lists.py; perbarui dengan menjalankan ulang skrip itu."
+ ],
+ "counts": {
+  "slots": 7,
+  "slotsWithVideoFile": 0,
+  "photosListed": 4,
+  "photosAvailable": 0,
+  "existingPhotoFiles": 0,
+  "existingVideoFiles": 0
+ },
+ "slots": [
+  {
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "dateLabel": "",
+   "brief": "Budayanya diwariskan ibu. Kawanan orca matrilineal mewariskan dialek dan teknik berburunya kepada anak-anaknya di lautan.",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/prolog.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/prolog.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-1",
+   "title": "BAB · INDUK MEMIMPIN KAWANAN — Budaya diwariskan turun.",
+   "dateLabel": "Matrilineal seumur hidup",
+   "brief": "Kawanan orca dipimpin oleh induk betina tertua yang memimpin kelompoknya dan anak-anaknya sepanjang umur hidupnya yang panjang. Anak-anak orca belajar segala sesuatu tentang berburu dan berkomunikasi dari induk dan anggota tertua kawanannya",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-1.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-1.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-2",
+   "title": "BAB · DIALEK KHUSUS TIAP KAWANAN — Bahasa lokal lautan.",
+   "dateLabel": "Bunyi berbeda antar kelompok",
+   "brief": "Setiap kawanan orca memiliki dialek vokalisasi khasnya sendiri yang berbeda dari dialek kawanan-kawanan orca lain di samudra yang sama. Dialek itu dipelajari anak-anak orca dari induk-induk kawanannya dan diwariskan lintas generasi dalam ka",
+   "tier": "AUTENTIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-2.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-2.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-3",
+   "title": "BAB · TEKNIK BERBURU DIPELAJARI — Anak meniru induknya.",
+   "dateLabel": "Khusus tiap populasi",
+   "brief": "Populasi-populasi orca yang berbeda mengembangkan teknik berburu khusus masing-masing yang dipelajari anak-anaknya dari anggota tertua kawanannya. Teknik-teknik itu berkisar dari menggiring kawanan ikan hingga menyerang mamalia laut besar s",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-3.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-3.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "bab-4",
+   "title": "BAB · HIDUP KOSMOPOLITAN GLOBAL — Budaya berbeda di mana-mana.",
+   "dateLabel": "Semua samudra Bumi",
+   "brief": "Orca ditemukan hidup di seluruh samudra Bumi dari perairan Arktik yang membeku hingga tropis yang hangat sepanjang tahunnya. Di setiap wilayah populasi-populasi orca hidup dengan dialek dan budaya berburu khas kawanannya masing-masing yang ",
+   "tier": "tambahan",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/bab-4.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/bab-4.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Budaya orca melintasi samudra.",
+   "dateLabel": "Budaya orca",
+   "brief": "Kawanan matrilineal orca mewariskan dialek vokalisasi khas dan teknik berburu khusus kelompoknya dari induk kepada anak-anaknya di seluruh samudra Bumi. Setiap populasi orca memiliki budaya lokalnya sendiri yang berbeda dari populasi lain d",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/vonis.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/vonis.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  },
+  {
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Bahasa lokal lautan yang diwariskan ibu.",
+   "dateLabel": "Samudra global",
+   "brief": "Di setiap samudra kawanan orca berbicara dengan dialek khasnya sendiri yang dipelajari anak-anaknya dari induk pemimpinnya. Budaya orca adalah sekolah sosial lautan yang berjalan tanpa henti lintas generasi matrilinealnya.",
+   "tier": "TEMATIK",
+   "preferredMedia": "video",
+   "targetVideoPath": "videos/sesudahnya.mp4",
+   "videoFolder": "videos",
+   "fallback": {
+    "media": "photo",
+    "targetPath": "photos/sesudahnya.jpg",
+    "folder": "photos",
+    "note": "Bila video autentik tidak ditemukan, pakai foto asli subjek bab ini (dari daftar photos); jangan stok generik tak terkait."
+   },
+   "status": "missing"
+  }
+ ],
+ "photos": [
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Kawanan matrilineal orca",
+   "caption": "Kelompok orca induk betina pemimpin yang mewariskan dialek bunyi dan teknik berburu khusus kawanannya kepada keturunannya.",
+   "role": "WARISAN BUDAYA",
+   "wikiTitle": "Orca",
+   "sourceUrl": "https://kids.nationalgeographic.com/animals/mammals/facts/orca",
+   "imageUrl": "https://i.natgeofe.com/k/c941b8d1-7a7b-45f1-aacf-299a75058a1f/orca-jumping_16x9.jpg?w=1200",
+   "pageTitle": "Orca National Geographic Kids",
+   "credit": "kids.nationalgeographic.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/kawanan-matrilineal-orca",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/kawanan-matrilineal-orca.jpg",
+   "searchQuery": "Orca"
+  },
+  {
+   "group": "cast",
+   "kind": "tokoh",
+   "label": "Dialek vokalisasi orca",
+   "caption": "Bahasa bunyi khas kawanan orca yang dipelajari anak-anaknya dari induk dan anggota tertua kelompoknya di lautan.",
+   "role": "DIALEK KHAS",
+   "wikiTitle": "Orca dialects",
+   "sourceUrl": "https://www.inkl.com/news/how-orca-dialects-could-help-solve-the-puzzle-of-why-killer-whales-keep-attacking-boats",
+   "imageUrl": "https://static.independent.co.uk/2025/01/02/22/ORCA-CR%C3%8DA_MUERTA_63884.jpg",
+   "pageTitle": "How orca 'dialects' could help solve the puzzle of why.",
+   "credit": "www.inkl.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dialek-vokalisasi-orca",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dialek-vokalisasi-orca.jpg",
+   "searchQuery": "Orca dialects orca"
+  },
+  {
+   "group": "places",
+   "kind": "tempat",
+   "label": "Samudra global dingin hangat",
+   "caption": "Perairan dunia tempat populasi-populasi orca berbudaya khasnya hidup berburu dengan teknik masing-masing kawanannya.",
+   "role": null,
+   "wikiTitle": "Global oceans",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Global_oceans",
+   "imageUrl": null,
+   "pageTitle": null,
+   "credit": null,
+   "license": null,
+   "targetPath": "photos/samudra-global-dingin-hangat",
+   "folder": "photos",
+   "status": "needs-source-resolution"
+  },
+  {
+   "group": "evidence",
+   "kind": "bukti",
+   "label": "Dialek kawanan orca",
+   "caption": "Rekaman akustik yang membuktikan dialek vokalisasi berbeda antar kawanan orca di samudra yang sama di dunia.",
+   "role": null,
+   "wikiTitle": "Orca dialect research",
+   "sourceUrl": "https://aipapersacademy.com/orca/",
+   "imageUrl": "https://aipapersacademy.com/wp-content/uploads/2023/10/ModelsDatasets.png",
+   "pageTitle": "Orca Research Paper Explained",
+   "credit": "aipapersacademy.com",
+   "license": "web-image; verifikasi lisensi sebelum publikasi",
+   "targetPath": "photos/dialek-kawanan-orca",
+   "folder": "photos",
+   "status": "downloaded-image-search",
+   "engine": "yandex-images",
+   "localFile": "assets/photos/dialek-kawanan-orca.png",
+   "searchQuery": "Orca dialect research orca"
+  }
+ ],
+ "existingVideos": [],
+ "existingPhotosUnlisted": []
+}

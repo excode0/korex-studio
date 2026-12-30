@@ -1,0 +1,79 @@
+{
+ "slug": "penguin-kaisar-erami-telur",
+ "channel": "korex",
+ "version": "footage-2.0-placeholder",
+ "note": "Placeholder footage ASLI. Pemilik proyek mengunduh footage sendiri, menaruhnya di assets/<chapterId>.mp4 (satu folder dengan konten ini), lalu menjalankan: npm run footage:check. Dilarang mengisi slot dengan stok generik/rekonstruksi yang diklaim sebagai peristiwa asli.",
+ "requirements": [
+  "Footage ASLI yang relevan dengan isi bab — bukan stok generik yang berpura-pura dokumentasi peristiwa.",
+  "Bila footage peristiwa tidak tersedia, gunakan footage konteks yang berlisensi dan beri label KONTEKS di layar.",
+  "Format video terbaca Remotion (mp4 disarankan; vertikal 1080x1920 ideal, 16:9 di-crop cover).",
+  "Pemilik proyek yang mengunduh dan menyimpan berkasnya; lisensi/tanggung jawab ada pada pemilik proyek.",
+  "Satu berkas per slot dengan nama persis <chapterId>.mp4 di folder assets konten.",
+  "Suara asli footage dibisukan di render (VO adalah audio utama)."
+ ],
+ "slots": [
+  {
+   "id": "prolog",
+   "chapterId": "prolog",
+   "title": "PROLOG — hook",
+   "description": "Footage pembuka untuk hook: \"Dua bulan tanpa makan. Penguin kaisar jantan mengerami telur di atas kakinya selama musim dingin Antarktika yang mematik...\"",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/prolog.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/prolog.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-1",
+   "chapterId": "bab-1",
+   "title": "BAB · MUSIM DINGIN PALING GELAP — Berkembang biak mustahil?",
+   "description": "Footage bab: Berkembang biak mustahil? (Antarktika polar). Narasi: Penguin kaisar memilih musim dingin Antarktika yang paling gelap dan dingin untuk berkembang biak. Telur yang menetas di musim semi memberi anaknya awal terbaik...",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/bab-1.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/bab-1.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-2",
+   "chapterId": "bab-2",
+   "title": "BAB · JANTAN MENERIMA TELUR — Kantung penghangat alami.",
+   "description": "Footage bab: Kantung penghangat alami. (Di atas kaki hangat). Narasi: Setelah betina bertelur satu telur tunggal, ia dengan hati-hati memindahkannya ke kaki jantan pasangannya. Jantan menempatkan telur itu di bawah lipatan perut h...",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/bab-2.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/bab-2.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-3",
+   "chapterId": "bab-3",
+   "title": "BAB · DUA BULAN TANPA MAKAN — Lemak jadi bahan bakar.",
+   "description": "Footage bab: Lemak jadi bahan bakar. (Jantan kelaparan). Narasi: Selama sekitar dua bulan jantan berdiri mengerami tanpa makan apa pun sama sekali di musim dingin Antarktika. Ia bertahan hidup semata-mata dari cadangan lemak ...",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/bab-3.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/bab-3.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "bab-4",
+   "chapterId": "bab-4",
+   "title": "BAB · BERKERUMUN MELAWAN ANGIN — Hangat berkelompok.",
+   "description": "Footage bab: Hangat berkelompok. (Huddle koloni). Narasi: Jantan-jantan pengemban telur berkerumun rapat berkelompok untuk menahan angin katabatik yang mematikan. Anggota kerumunan bergantian berpindah dari tepi dingin...",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/bab-4.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/bab-4.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "vonis",
+   "chapterId": "vonis",
+   "title": "JAWABAN / PUTUSAN — Dua bulan lapar demi satu telur.",
+   "description": "Footage penutup jawaban: Jantan penguin kaisar mengerami telur di atas kakinya tanpa makan selama musim dingin Antarktika. Kerumunan koloni menahannya melewati angin...",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/vonis.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/vonis.mp4",
+   "status": "placeholder-required"
+  },
+  {
+   "id": "sesudahnya",
+   "chapterId": "sesudahnya",
+   "title": "SESUDAHNYA — Musim dingin adalah rumah persalinan mereka.",
+   "description": "Footage sesudahnya: Penguin kaisar memilih malam terpanjang Bumi untuk mewariskan keturunannya. Jantan yang kelaparan adalah ayah paling sabar di kerajaan hewan...",
+   "expectedFile": "footage/penguin-kaisar-erami-telur/sesudahnya.mp4",
+   "sourceAsset": "src/content/korex/penguin-kaisar-erami-telur/assets/sesudahnya.mp4",
+   "status": "placeholder-required"
+  }
+ ]
+}
