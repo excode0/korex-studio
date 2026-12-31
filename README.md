@@ -22,6 +22,10 @@ Halaman: `/` ringkasan + pratinjau 9/channel · `/timenull|korex|excode` katalog
 
 ## Review ringan (disarankan, tanpa compiler dev)
 
+**Paling ringan — preview statis HTML:** buka **`preview/index.html`** dengan klik dua kali (tanpa server sama sekali).
+Galeri semua konten + halaman per konten (`preview/<channel>/<slug>/`) berisi poster, daftar bab, dan video bila sudah ter-render.
+Regenerasi setelah poster/render baru masuk: `node scripts/build-static-preview.mjs`.
+
 Mode `npm run dev` meng-compile on-demand dan terasa berat di laptop RAM kecil, terutama halaman preview.
 Untuk review massal, build produksi di GitHub Actions lalu jalankan server ringannya di lokal:
 
