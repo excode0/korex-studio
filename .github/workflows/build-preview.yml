@@ -1,0 +1,39 @@
+name: Build Preview (server produksi ringan)
+
+# Build produksi di runner GitHub (gratis untuk repo publik, standard runner),
+# hasilnya artifact server standalone untuk review lokal tanpa compiler dev:
+#   1. Actions -> Build Preview -> Run workflow
+#   2. Unduh artifact "preview-server", ekstrak ke folder preview-server/
+#   3. Jalankan: node preview-server/server.js  (PORT/HOSTNAME via env bila perlu)
+#   4. Buka http://localhost:3000/readiness dan /preview/<slug>
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Build produksi (standalone)
+        run: npm run build
+        env:
+          NEXT_OUTPUT_STANDALONE: "1"
+      - name: Lengkapi aset statis ke folder standalone
+        run: |
+          cp -r public .next/standalone/public
+          mkdir -p .next/standalone/.next
+          cp -r .next/static .next/standalone/.next/static
+      - name: Upload preview-server
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-server
+          path: .next/standalone
+          if-no-files-found: error
+          retention-days: 7

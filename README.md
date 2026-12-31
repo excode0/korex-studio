@@ -20,6 +20,16 @@ npm run dev         # http://localhost:3000 — katalog, riset, preview
 
 Halaman: `/` ringkasan + pratinjau 9/channel · `/timenull|korex|excode` katalog penuh · `/criminal/<slug>` berkas riset · `/preview/<slug>` player Remotion · `/sources` daftar sumber.
 
+## Review ringan (disarankan, tanpa compiler dev)
+
+Mode `npm run dev` meng-compile on-demand dan terasa berat di laptop RAM kecil, terutama halaman preview.
+Untuk review massal, build produksi di GitHub Actions lalu jalankan server ringannya di lokal:
+
+1. GitHub → **Actions → Build Preview → Run workflow** (repo publik = gratis).
+2. Unduh artifact `preview-server`, ekstrak ke folder `preview-server/`.
+3. Jalankan `node preview-server/server.js` lalu buka `http://localhost:3000/readiness` dan `/preview/<slug>`.
+4. Halaman awal hanya ±118 KB; chunk player dimuat sekali per slug lalu ter-cache browser. Tekan stop (Ctrl+C) bila selesai review.
+
 ## Gerbang kualitas (wajib lulus sebelum render)
 
 ```bash
