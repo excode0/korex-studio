@@ -1,13 +1,13 @@
 import React from "react";
 import {
-  AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig,
+  AbsoluteFill, Audio, Img, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { BACKSOUND, VO_SLUGS, sfxCuesFor, sfxFile, sfxOffsetFrame, sfxVolumeFor, voFile } from "../lib/audio";
 import type { CaseSeed } from "../content/types";
+import type { SceneProps } from "../content/dossier-types";
 import { captionChunks, chapterFrames, formatDay, type Chapter, type ChapterCue } from "../lib/story";
 import { chunkIndexAt, chunkStarts, cueWindows, narrationProgress } from "../lib/timing";
 import { NoirArt } from "./art/NoirArt";
-import { BESPOKE_SLUGS, CONTENT_SCENES, DOSSIER_SCENES } from "../content/registry";
 import { getContentArtDirection } from "../content/themes";
 import { getSceneSpec, type SceneSpec, type TransitionBehavior } from "../lib/director";
 import { LAYOUTS, type ArtChrome, type FrameLayout, type HeadVariant } from "../lib/layout";
@@ -16,8 +16,39 @@ import { loadFont as loadManrope } from "@remotion/google-fonts/Manrope";
 import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
 import { loadFont as loadDMSerif } from "@remotion/google-fonts/DMSerifDisplay";
 import { loadFont as loadPlexMono } from "@remotion/google-fonts/IBMPlexMono";
-import { ALL_CASES } from "../content/cases";
 import { buildChapters } from "../lib/story";
+
+/**
+ * Lazy per konten: layout per slug dimuat dinamis HANYA saat konten itu
+ * dibuka — registry statis seluruh 540 layout TIDAK lagi masuk bundle awal.
+ * Preview web hanya mengunduh layout slug terkait; render CLI/GitHub memuat
+ * slug yang sama lewat delayRender (frame ditahan sampai layout siap).
+ * Ilustrasi bespoke ArtBody memakai CONTENT_SCENES yang selalu kosong di
+ * registry lama (cabang mati) — di sini selalu NoirArt seperti sebelumnya.
+ */
+const BESPOKE_DOSSIER_SLUGS = new Set(["angeline-bali", "asabri", "kasus-duren-tiga-sambo"]);
+
+interface LoadedContentCtx {
+  c: CaseSeed;
+  scenes: Record<string, React.ComponentType<SceneProps>> | undefined;
+  bespoke: boolean;
+}
+
+async function loadContentCtx(slug: string, caseSeed?: CaseSeed): Promise<LoadedContentCtx> {
+  const c = caseSeed ?? (await import("../content/cases")).ALL_CASES.find((x) => x.slug === slug)
+    ?? (await import("../content/cases")).ALL_CASES[0];
+  const channel = c.channel ?? "timenull";
+  if (BESPOKE_DOSSIER_SLUGS.has(c.slug)) {
+    const mod = await import(`../content/timenull/${c.slug}/component`);
+    return { c, scenes: mod.DOSSIER_SCENES as Record<string, React.ComponentType<SceneProps>>, bespoke: true };
+  }
+  const mod = channel === "korex"
+    ? await import(`../content/korex/${c.slug}/layout`)
+    : channel === "excode"
+      ? await import(`../content/excode/${c.slug}/layout`)
+      : await import(`../content/timenull/${c.slug}/layout`);
+  return { c, scenes: mod.makeScenes(c), bespoke: false };
+}
 
 /**
  * Font produksi korex dimuat di sini — jalur render CLI & Player sama-sama lewat berkas ini.
@@ -233,24 +264,11 @@ function cameraStyle(camera: SceneSpec["camera"], frame: number, dur: number): R
 }
 
 /* ---------- art + chrome panggung ---------- */
-function ArtBody({ chapter, slug, crop, fit = "slice", progress, frame }: {
+function ArtBody({ chapter, slug: _slug, crop, fit = "slice", progress, frame }: {
   chapter: Chapter; slug: string; crop: string; fit?: "slice" | "meet"; progress: number; frame: number;
 }) {
-  const bespoke = CONTENT_SCENES[slug]?.[chapter.id];
-  const par = fit === "meet" ? "xMidYMid meet" : "xMidYMid slice";
-  if (bespoke) {
-    const gid = `korex-grain-${chapter.id}`;
-    return (
-      <svg viewBox={crop} width="100%" height="100%" preserveAspectRatio={par} fontFamily={DISPLAY} aria-hidden>
-        {bespoke({ p: progress, f: frame })}
-        <filter id={gid}>
-          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
-          <feColorMatrix type="saturate" values="0" />
-        </filter>
-        <rect x="0" y="0" width="1080" height="1920" filter={`url(#${gid})`} opacity="0.055" />
-      </svg>
-    );
-  }
+  // CONTENT_SCENES registry lama permanen kosong (cabang bespoke art mati);
+  // perilaku identik: selalu NoirArt.
   return <NoirArt kind={chapter.art} progress={progress} frame={frame} crop={crop} fit={fit} />;
 }
 
@@ -848,9 +866,28 @@ export function chapterDurationFrames(ch: Chapter): number {
   return chapterFrames(ch);
 }
 
-export function KorexVertical({ slug }: { slug: string }) {
-  const c = ALL_CASES.find((x) => x.slug === slug) ?? ALL_CASES[0];
-  const chapters = React.useMemo(() => buildChapters(c), [c]);
+export function KorexVertical({ slug, caseSeed }: { slug: string; caseSeed?: CaseSeed }) {
+  const [ctx, setCtx] = React.useState<LoadedContentCtx | null>(null);
+  const [handle] = React.useState(() => delayRender("Memuat layout konten"));
+  React.useEffect(() => {
+    let cancelled = false;
+    loadContentCtx(slug, caseSeed)
+      .then((loaded) => {
+        if (!cancelled) {
+          setCtx(loaded);
+          continueRender(handle);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) continueRender(handle);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, caseSeed, handle]);
+  if (!ctx) return null;
+  const { c, scenes: dossierScenes, bespoke: isBespokeSlug } = ctx;
+  const chapters = buildChapters(c);
   const totalDur = chapters.reduce((a, ch) => a + chapterDurationFrames(ch), 0);
   const backsound = BACKSOUND[c.slug];
   const hasVo = VO_SLUGS.has(c.slug);
@@ -874,11 +911,11 @@ export function KorexVertical({ slug }: { slug: string }) {
         at += dur;
         const spec = getSceneSpec(c, ch);
         const isLight = ch.kind === "sources";
-        const dossier = DOSSIER_SCENES[c.slug]?.[ch.id];
+        const dossier = dossierScenes?.[ch.id];
         const hasDossier = dossier !== undefined;
         // Konten premium generik memakai transisi profil art-direction-nya
         // (wipe/flash/push per genre); dossier bespoke Sambo dkk. tetap dip-to-black.
-        const isPremium = hasDossier && !BESPOKE_SLUGS.has(c.slug);
+        const isPremium = hasDossier && !isBespokeSlug;
         const profileTransition = getContentArtDirection(c).transition;
         const inType: TransitionBehavior = i === 0 ? "fade-from-black" : isPremium ? profileTransition : hasDossier ? "dip-to-black" : spec.transitionIn;
         const outType: TransitionBehavior = i === chapters.length - 1 ? "fade-to-black" : hasDossier ? "dip-to-black" : spec.transitionOut;

@@ -51,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/korex">Korex</Link>
               <Link href="/excode">EXCODE</Link>
               <Link href="/sources">Semua Sumber</Link>
+              <Link href="/readiness">Kesiapan</Link>
             </nav>
           </div>
         </header>

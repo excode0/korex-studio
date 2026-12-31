@@ -28,10 +28,12 @@ export function PreviewRoom({
   slug,
   durationInFrames,
   chapters,
+  caseSeed,
 }: {
   slug: string;
   durationInFrames: number;
   chapters: PreviewChapter[];
+  caseSeed: import("@/content/types").CaseSeed;
 }) {
   const playerRef = useRef<PlayerRef>(null);
   const [frame, setFrame] = useState(0);
@@ -55,7 +57,7 @@ export function PreviewRoom({
   return (
     <div>
       <div className="player-frame">
-        <VerticalPlayer ref={playerRef} slug={slug} durationInFrames={durationInFrames} />
+        <VerticalPlayer ref={playerRef} slug={slug} durationInFrames={durationInFrames} caseSeed={caseSeed} />
       </div>
       <div className="chaplist" aria-label="Daftar bab">
         {chapters.map((ch, i) => (

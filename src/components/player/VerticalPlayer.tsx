@@ -3,16 +3,18 @@
 import React from "react";
 import { Player, type PlayerRef } from "@remotion/player";
 import { KorexVertical } from "@/remotion/scenes";
+import type { CaseSeed } from "@/content/types";
 
-/** Player ramping: durasi dihitung server (halaman preview) dan diteruskan
- *  sebagai prop, supaya bundle client tidak perlu menarik seluruh katalog. */
-export const VerticalPlayer = React.forwardRef<PlayerRef, { slug: string; durationInFrames: number }>(
-  function VerticalPlayer({ slug, durationInFrames }, ref) {
+/** Player ramping: durasi + seed kasus dihitung server (halaman preview) dan
+ *  diteruskan sebagai prop, supaya bundle client tidak perlu menarik seluruh
+ *  katalog; layout konten dimuat dinamis per slug di dalam komposisi. */
+export const VerticalPlayer = React.forwardRef<PlayerRef, { slug: string; durationInFrames: number; caseSeed?: CaseSeed }>(
+  function VerticalPlayer({ slug, durationInFrames, caseSeed }, ref) {
     return (
       <Player
         ref={ref}
         component={KorexVertical}
-        inputProps={{ slug }}
+        inputProps={{ slug, caseSeed }}
         durationInFrames={durationInFrames}
         compositionWidth={1080}
         compositionHeight={1920}

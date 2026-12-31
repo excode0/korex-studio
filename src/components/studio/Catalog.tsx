@@ -6,6 +6,13 @@ import type { CardData } from "@/lib/card-data";
 import { STATUS_LABEL, SUBGENRE_LABEL } from "@/lib/labels";
 import { CaseCard } from "./CaseCard";
 
+let playerWarmed = false;
+function warmPlayerChunk() {
+  if (playerWarmed) return;
+  playerWarmed = true;
+  void import("@/components/player/VerticalPlayer");
+}
+
 const REGIONS = ["Semua", "Indonesia", "Dunia"] as const;
 const STATUSES: Array<CaseStatus | "semua"> = ["semua", "vonis-inkrah", "berjalan", "belum-terpecahkan", "historis"];
 const GENRES = Object.keys(SUBGENRE_LABEL) as SubGenre[];
@@ -57,7 +64,11 @@ export function Catalog({ cases }: { cases: CardData[] }) {
         <div className="empty">Tidak ada kasus yang cocok. Longgarkan filter atau kata pencarian.</div>
       ) : (
         <div className="grid">
-          {filtered.map((c) => <CaseCard key={c.slug} data={c} />)}
+          {filtered.map((c) => (
+            <div key={c.slug} onMouseEnter={warmPlayerChunk} onFocus={warmPlayerChunk}>
+              <CaseCard data={c} />
+            </div>
+          ))}
         </div>
       )}
     </>

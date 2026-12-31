@@ -27,7 +27,7 @@ export default async function PreviewPage({ params }: { params: Promise<{ slug: 
   return (
     <div className="preview-room">
       <div className="wrap preview-grid">
-        <PreviewRoom slug={c.slug} durationInFrames={at} chapters={chapters} />
+        <PreviewRoom slug={c.slug} durationInFrames={at} chapters={chapters} caseSeed={c} />
 
         <aside className="preview-side">
           <span className="kicker">Pratinjau Remotion · 1080×1920 · 30fps</span>

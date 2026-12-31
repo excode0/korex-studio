@@ -96,7 +96,6 @@ src/remotion/                    komposisi & scene premium
 src/app/                         halaman web studio
 scripts/                         gerbang, VO, render, upload (sumber kebenaran operasional)
 scripts/massgen/                 mesin produksi konten massal + harvest_subjects.py
-ext-tools/                       alat footage manual pemilik + daftar konten
 public/vo/                       VO final (dipakai render) · public/assets/ backsound+SFX
 out/<channel>/                   hasil render final
 out/youtube/                     metadata + state upload saja
