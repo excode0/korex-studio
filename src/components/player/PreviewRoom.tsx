@@ -72,6 +72,25 @@ export function PreviewRoom({
   }, [started]);
 
   const activeIdx = chapters.reduce((acc, o, i) => (frame >= o.start ? i : acc), 0);
+
+  // Mode langkah frame: hanya frame yang diklik yang dievaluasi — tidak ada
+  // pemutaran kontinu 30 fps yang membebani perangkat saat memeriksa konten.
+  const stepBy = (delta: number) => {
+    const p = playerRef.current;
+    if (!p) return;
+    p.pause();
+    const target = Math.max(0, Math.min(durationInFrames - 1, frame + delta));
+    p.seekTo(target);
+    setFrame(target);
+  };
+  const scrubTo = (value: number) => {
+    const p = playerRef.current;
+    if (!p) return;
+    p.pause();
+    p.seekTo(value);
+    setFrame(value);
+  };
+
   const jumpTo = (start: number) => {
     if (!started) {
       pendingSeek.current = start;
@@ -136,6 +155,43 @@ export function PreviewRoom({
           </button>
         )}
       </div>
+      {started ? (
+        <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginTop: 12 }} aria-label="Kontrol langkah frame">
+          <button type="button" className="chip" onClick={() => stepBy(-150)} title="Mundur 5 detik (150 frame)">⏮ −5s</button>
+          <button type="button" className="chip" onClick={() => stepBy(-30)} title="Mundur 1 detik (30 frame)">◀ −1s</button>
+          <button type="button" className="chip" onClick={() => stepBy(-1)} title="Mundur 1 frame">‹ 1f</button>
+          <button
+            type="button"
+            className="chip"
+            onClick={() => {
+              const p = playerRef.current;
+              if (!p) return;
+              if (p.isPlaying()) p.pause();
+              else p.play();
+            }}
+            title="Putar / jeda"
+          >
+            ▶ / ⏸
+          </button>
+          <button type="button" className="chip" onClick={() => stepBy(1)} title="Maju 1 frame">1f ›</button>
+          <button type="button" className="chip" onClick={() => stepBy(30)} title="Maju 1 detik (30 frame)">1s ▶</button>
+          <button type="button" className="chip" onClick={() => stepBy(150)} title="Maju 5 detik (150 frame)">5s ⏭</button>
+          <span style={{ fontFamily: "var(--mono, monospace)", fontSize: 12, opacity: 0.85 }}>
+            frame {frame}/{durationInFrames - 1}
+          </span>
+        </div>
+      ) : null}
+      {started ? (
+        <input
+          type="range"
+          min={0}
+          max={Math.max(0, durationInFrames - 1)}
+          value={frame}
+          onChange={(e) => scrubTo(Number(e.target.value))}
+          aria-label="Gosok timeline per frame"
+          style={{ width: "100%", marginTop: 8 }}
+        />
+      ) : null}
       <div className="chaplist" aria-label="Daftar bab">
         {chapters.map((ch, i) => (
           <button

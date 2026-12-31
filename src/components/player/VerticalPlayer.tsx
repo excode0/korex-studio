@@ -19,8 +19,8 @@ export const VerticalPlayer = React.forwardRef<PlayerRef, { slug: string; durati
         compositionWidth={1080}
         compositionHeight={1920}
         fps={30}
-        controls
-        clickToPlay
+      controls={false}
+      clickToPlay
         doubleClickToFullscreen
         style={{ width: "100%", aspectRatio: "9 / 16", background: "#000" }}
       />
