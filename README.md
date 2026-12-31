@@ -30,6 +30,8 @@ Untuk review massal, build produksi di GitHub Actions lalu jalankan server ringa
 3. Jalankan `node preview-server/server.js` lalu buka `http://localhost:3000/readiness` dan `/preview/<slug>`.
 4. Halaman awal hanya ±118 KB; chunk player dimuat sekali per slug lalu ter-cache browser. Tekan stop (Ctrl+C) bila selesai review.
 
+Preview per konten memakai **poster diam dulu** — Player baru dimuat saat tombol putar diklik, sehingga membuka daftar preview tetap ringan. Poster 540 konten digenerate workflow **Posters Preview** di GitHub (commit balik ke `public/posters/`); jalankan sekali dari tab Actions.
+
 ## Gerbang kualitas (wajib lulus sebelum render)
 
 ```bash

@@ -1,0 +1,45 @@
+name: Posters Preview (commit balik ke repo)
+
+# Render satu still poster per konten (public/posters/<slug>.jpg) di runner
+# GitHub, lalu commit balik ke repo. Preview web hanya memuat Player setelah
+# tombol putar diklik — poster membuat daftar preview ringan di laptop.
+# Gratis di repo publik (standard runner).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  posters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Cache browser Remotion
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/remotion
+            node_modules/.cache
+          key: remotion-${{ hashFiles('package-lock.json') }}
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Render posters
+        run: npx tsx scripts/render-posters.ts --frame=150
+      - name: Commit posters ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/posters
+          if git diff --cached --quiet; then
+            echo "Tidak ada poster baru."
+          else
+            git commit -m "posters: still preview per konten [skip ci]"
+            git push
+          fi

@@ -4,6 +4,9 @@ import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import type { PlayerRef } from "@remotion/player";
 
+// Player (chunk komposisi penuh) SENGAJA tidak dimuat sampai pengguna menekan
+// putar — membuka halaman preview tetap ringan (poster diam ±150 KB).
+// Poster digenerate workflow GitHub "Posters Preview" ke public/posters/.
 const VerticalPlayer = dynamic(
   () => import("@/components/player/VerticalPlayer").then((m) => m.VerticalPlayer),
   {
@@ -37,17 +40,44 @@ export function PreviewRoom({
 }) {
   const playerRef = useRef<PlayerRef>(null);
   const [frame, setFrame] = useState(0);
+  const [started, setStarted] = useState(false);
+  const [posterOk, setPosterOk] = useState(true);
+  const pendingSeek = useRef<number | null>(null);
 
   useEffect(() => {
+    if (!started) return;
     const p = playerRef.current;
     if (!p) return;
     const onFrame = () => setFrame(p.getCurrentFrame());
     p.addEventListener("frameupdate", onFrame);
     return () => p.removeEventListener("frameupdate", onFrame);
-  }, [slug]);
+  }, [slug, started]);
+
+  // Klik bab sebelum poster diputar: mulai player lalu lompat setelah mount.
+  useEffect(() => {
+    if (!started || pendingSeek.current === null) return;
+    let tries = 0;
+    const timer = setInterval(() => {
+      const p = playerRef.current;
+      if (p && pendingSeek.current !== null) {
+        p.seekTo(pendingSeek.current);
+        p.play();
+        pendingSeek.current = null;
+        clearInterval(timer);
+      } else if (++tries > 40) {
+        clearInterval(timer);
+      }
+    }, 300);
+    return () => clearInterval(timer);
+  }, [started]);
 
   const activeIdx = chapters.reduce((acc, o, i) => (frame >= o.start ? i : acc), 0);
   const jumpTo = (start: number) => {
+    if (!started) {
+      pendingSeek.current = start;
+      setStarted(true);
+      return;
+    }
     const p = playerRef.current;
     if (!p) return;
     p.seekTo(start);
@@ -57,7 +87,54 @@ export function PreviewRoom({
   return (
     <div>
       <div className="player-frame">
-        <VerticalPlayer ref={playerRef} slug={slug} durationInFrames={durationInFrames} caseSeed={caseSeed} />
+        {started ? (
+          <VerticalPlayer ref={playerRef} slug={slug} durationInFrames={durationInFrames} caseSeed={caseSeed} />
+        ) : (
+          <button
+            type="button"
+            onClick={() => setStarted(true)}
+            aria-label={`Putar preview ${caseSeed.title}`}
+            style={{
+              position: "relative", width: "100%", aspectRatio: "9/16", display: "block",
+              background: "#0a0e13", border: "none", padding: 0, cursor: "pointer", overflow: "hidden",
+            }}
+          >
+            {posterOk ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={`/posters/${slug}.jpg`}
+                alt={`Poster preview ${caseSeed.title}`}
+                onError={() => setPosterOk(false)}
+                style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
+              />
+            ) : (
+              <span style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", padding: 24, textAlign: "center" }}>
+                <span>
+                  <span style={{ display: "block", fontFamily: "var(--display)", letterSpacing: "0.14em", color: "var(--fog)", fontSize: 13 }}>
+                    POSTER BELUM TERSEDIA
+                  </span>
+                  <span style={{ display: "block", marginTop: 10, fontFamily: "var(--display)", fontSize: 22, color: "var(--ivory, #f2efe9)", lineHeight: 1.3 }}>
+                    {caseSeed.title}
+                  </span>
+                </span>
+              </span>
+            )}
+            <span style={{
+              position: "absolute", left: "50%", top: "50%", transform: "translate(-50%,-50%)",
+              display: "grid", placeItems: "center", width: 92, height: 92, borderRadius: "50%",
+              background: "rgba(10,14,19,0.82)", color: "#fff", fontSize: 34, lineHeight: 1,
+              border: "1px solid rgba(255,255,255,0.35)", boxShadow: "0 10px 40px rgba(0,0,0,0.5)",
+            }}>
+              ▶
+            </span>
+            <span style={{
+              position: "absolute", left: 0, right: 0, bottom: 18, textAlign: "center",
+              fontFamily: "var(--display)", letterSpacing: "0.18em", fontSize: 12, color: "#fff",
+            }}>
+              PUTAR PREVIEW
+            </span>
+          </button>
+        )}
       </div>
       <div className="chaplist" aria-label="Daftar bab">
         {chapters.map((ch, i) => (
