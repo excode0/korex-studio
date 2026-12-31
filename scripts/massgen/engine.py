@@ -905,23 +905,11 @@ def do_register():
          'export const CONTENT_CATEGORY = "timenull" as const;\n\n'
          f'export const ALL_CASES = [{", ".join(names)}] as unknown as CaseSeed[];\n\n'
          'export const CASE_IDS = ALL_CASES.map((c) => c.slug);\n')
-    # case-diagram-registry.ts (lewati specials: dossier bespoke penuh)
-    kits, kimps = [], []
-    for i, (ch, slug) in enumerate(contents):
-        if slug in SPECIALS: continue
-        alias = f"KIT_{pascal(slug).upper()}_{i}"
-        kimps.append(f'import {{ CASE_KIT as {alias} }} from "./{ch}/{slug}/component";')
-        kits.append(f'  {J(slug)}: {alias},')
-    save(CONTENT / "case-diagram-registry.ts",
-         'import type { ContentKit } from "./component-types";\nimport type { CustomDiagramComponent } from "./diagram-types";\n'
-         + "\n".join(kimps) + "\n\n"
-         'export type CaseDiagramEntry = Record<string, CustomDiagramComponent>;\n\n'
-         '/** REGISTRI KOMPONEN BESPOKE PER KONTEN (dibangkitkan engine massal). Konten dossier bespoke penuh memakai DOSSIER_SCENES di registry.ts dan tidak masuk sini. */\n'
-         'export const CASE_KITS: Record<string, ContentKit> = {\n' + "\n".join(kits) + '\n};\n\n'
-         'export const CASE_DIAGRAMS: Record<string, CaseDiagramEntry> = Object.fromEntries(\n  Object.entries(CASE_KITS).map(([slug, kit]) => [slug, { "*": kit.Diagram }]),\n);\n\n'
-         'export function caseKitFor(slug: string): ContentKit | undefined {\n  return CASE_KITS[slug];\n}\n\n'
-         'export function customDiagramFor(slug: string, chapterId: string): CustomDiagramComponent | undefined {\n'
-         '  const kit = CASE_KITS[slug];\n  if (!kit) return undefined;\n  return kit.Diagram;\n}\n')
+    # case-diagram-registry.ts — LAZY per slug (jangan impor statis semua kit).
+    # Data sinkron (channel + keyPoints) ada di kit-data.ts; setelah register,
+    # regenerasi dengan: NODE_OPTIONS="--require ./scripts/_asset_stub.cjs" npx tsx scripts/build-kit-data.ts
+    LAZY_KIT_REGISTRY = 'import React from "react";\nimport { continueRender, delayRender } from "remotion";\nimport type { ContentKit } from "./component-types";\nimport type { CustomDiagramComponent } from "./diagram-types";\nimport { KEYPOINTS, KIT_CHANNEL } from "./kit-data";\n\nexport type CaseDiagramEntry = Record<string, CustomDiagramComponent>;\n\n/**\n * REGISTRI KIT PER KONTEN — LAZY (digenerate ulang oleh engine.py mode register\n * dengan template yang sama; data sinkron di kit-data.ts via build-kit-data).\n *\n * Dulu file ini mengimpor statis CASE_KIT dari 540 konten sehingga bundle\n * awal preview memuat semua kit. Kini caseKitFor mengembalikan komponen\n * proxy yang memuat modul komponen slug bersangkutan secara dinamis\n * (delayRender menahan frame sampai siap — bekerja di Player web dan di\n * renderer headless). keyPoints tetap sinkron dari kit-data.ts.\n */\nconst kitPromises = new Map<string, Promise<ContentKit | undefined>>();\nconst kitObjects = new Map<string, ContentKit>();\n\nfunction loadKit(slug: string): Promise<ContentKit | undefined> {\n  const hit = kitPromises.get(slug);\n  if (hit) return hit;\n  const channel = KIT_CHANNEL[slug];\n  const p = (async (): Promise<ContentKit | undefined> => {\n    if (!channel) return undefined;\n    try {\n      const mod = (\n        channel === "korex"\n          ? await import(`./korex/${slug}/component`)\n          : channel === "excode"\n            ? await import(`./excode/${slug}/component`)\n            : await import(`./timenull/${slug}/component`)\n      ) as { CASE_KIT?: ContentKit };\n      return mod.CASE_KIT;\n    } catch {\n      return undefined;\n    }\n  })();\n  kitPromises.set(slug, p);\n  return p;\n}\n\ntype KitKind = "Narasi" | "Footage" | "Diagram";\n\nfunction lazyKitComponent<K extends KitKind>(slug: string, kind: K): ContentKit[K] {\n  const Comp = (props: Record<string, unknown>) => {\n    const [Real, setReal] = React.useState<React.ComponentType<Record<string, unknown>> | null>(null);\n    const [handle] = React.useState(() => delayRender(`Memuat kit ${slug}.${kind}`));\n    React.useEffect(() => {\n      let cancelled = false;\n      loadKit(slug)\n        .then((kit) => {\n          if (cancelled) return;\n          const RealComp = (kit?.[kind] ?? null) as React.ComponentType<Record<string, unknown>> | null;\n          setReal(() => RealComp);\n          continueRender(handle);\n        })\n        .catch(() => {\n          if (!cancelled) continueRender(handle);\n        });\n      return () => {\n        cancelled = true;\n      };\n    }, [slug, kind, handle]);\n    if (!Real) return null;\n    return React.createElement(Real, props);\n  };\n  Comp.displayName = `LazyKit(${slug}.${kind})`;\n  return Comp as unknown as ContentKit[K];\n}\n\nexport function caseKitFor(slug: string): ContentKit | undefined {\n  if (!(slug in KIT_CHANNEL)) return undefined;\n  const cached = kitObjects.get(slug);\n  if (cached) return cached;\n  const kit: ContentKit = {\n    Diagram: lazyKitComponent(slug, "Diagram"),\n    Narasi: lazyKitComponent(slug, "Narasi"),\n    Footage: lazyKitComponent(slug, "Footage"),\n    keyPoints: KEYPOINTS[slug],\n  };\n  kitObjects.set(slug, kit);\n  return kit;\n}\n\nexport function customDiagramFor(slug: string, chapterId: string): CustomDiagramComponent | undefined {\n  void chapterId;\n  return caseKitFor(slug)?.Diagram;\n}\n'
+    save(CONTENT / "case-diagram-registry.ts", LAZY_KIT_REGISTRY)
     # registry.ts
     limps, lmap, dimps, dmap = [], [], [], []
     for i, (ch, slug) in enumerate(contents):
